@@ -2,7 +2,6 @@ import { Suspense, useState, type ReactNode } from "react";
 import { lazyWithRetry } from "@/lib/lazy-with-retry";
 import { trackEvent } from "@/lib/analytics";
 import { PRIMARY_CTA_LABEL } from "@/lib/site-config";
-import { useChromeText } from "@/lib/i18n/chrome";
 
 // Modal code (and its booking form) is only fetched when a user opens it.
 const BookingModal = lazyWithRetry(() =>
@@ -16,14 +15,13 @@ const BookingModal = lazyWithRetry(() =>
 export function BookCallButton({
   source,
   className = "",
-  children,
+  children = PRIMARY_CTA_LABEL,
 }: {
   source: string;
   className?: string;
   children?: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
-  const t = useChromeText();
   return (
     <>
       <button
@@ -34,7 +32,7 @@ export function BookCallButton({
         }}
         className={`site-action ${className}`}
       >
-        {children ?? t(PRIMARY_CTA_LABEL)}
+        {children}
       </button>
       {open && (
         <Suspense fallback={null}>

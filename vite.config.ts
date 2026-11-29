@@ -87,7 +87,16 @@ export default defineConfig(({ command, mode }): UserConfig => {
     );
   }
 
-  plugins.push(viteReact());
+  // Visible JSX text goes through the i18n runtime (see config/i18n-jsx-plugin.cjs).
+  const i18nJsx = path.resolve(__dirname, "config/i18n-jsx-plugin.cjs");
+  plugins.push(
+    viteReact({
+      babel: (id) => ({
+        // Route components are split into `?tsr-split=` modules, so allow a query.
+        plugins: /\/src\/(routes|components)\/[^?]*\.tsx(\?|$)/.test(id) ? [i18nJsx] : [],
+      }),
+    }),
+  );
 
   return {
     define: envDefine,

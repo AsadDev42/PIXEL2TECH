@@ -1,0 +1,52 @@
+import { SITE } from "@/lib/site-config";
+import { LOCALES, localizedMeta, localizedPath } from "./index";
+import { loadStrings } from "./runtime";
+
+const OG_LOCALES: Record<string, string> = {
+  es: "es_ES",
+  de: "de_DE",
+  fr: "fr_FR",
+  it: "it_IT",
+  nl: "nl_NL",
+  ja: "ja_JP",
+  "zh-HK": "zh_HK",
+  ru: "ru_RU",
+  ar: "ar_AR",
+};
+
+type Meta = Record<string, string | undefined>;
+type Head = { meta?: Meta[]; links?: Meta[]; [key: string]: unknown } | undefined;
+type Ctx = { match?: { pathname?: string; context?: { locale?: string } } };
+
+/**
+ * Head tags of a translated URL: the English route's head with the localized
+ * title and description, a self canonical and the matching og:locale.
+ */
+export async function localizeHead(head: unknown, ctx: unknown): Promise<unknown> {
+  const { match } = (ctx ?? {}) as Ctx;
+  const code = match?.context?.locale ?? "en";
+  const locale = LOCALES.find((item) => item.code === code);
+  if (!locale || code === "en" || !head) return head;
+  const result = head as NonNullable<Head>;
+  const path = (match?.pathname ?? "/").replace(/\/$/, "") || "/";
+  const doc = localizedMeta(locale, path);
+  const dict = await loadStrings(code);
+  const tr = (text?: string) => (text ? (dict[text.trim()] ?? text) : text);
+  const url = `${SITE.url}${localizedPath(locale, path)}`;
+
+  return {
+    ...result,
+    meta: result.meta?.map((tag) => {
+      if (tag.title) return { title: doc ? `${doc.title} | Pixel2Tech` : tr(tag.title) };
+      const key = tag.name ?? tag.property;
+      if (key === "description" || key === "og:description" || key === "twitter:description")
+        return { ...tag, content: doc?.description ?? tr(tag.content) };
+      if (key === "og:title" || key === "twitter:title")
+        return { ...tag, content: doc?.title ?? tr(tag.content) };
+      if (key === "og:url") return { ...tag, content: url };
+      if (key === "og:locale") return { ...tag, content: OG_LOCALES[code] };
+      return tag;
+    }),
+    links: result.links?.map((link) => (link.rel === "canonical" ? { ...link, href: url } : link)),
+  };
+}

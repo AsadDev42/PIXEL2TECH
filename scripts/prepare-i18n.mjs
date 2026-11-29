@@ -101,6 +101,8 @@ export async function prepareI18n() {
           id: `${code}/${key}`,
           nav: document.nav,
           translatedAt: document.translatedAt,
+          title: document.title,
+          description: document.description,
         });
       }
     }
@@ -126,13 +128,43 @@ export async function prepareI18n() {
         Object.fromEntries(
           translated.map((entry) => [
             entry.id,
-            { nav: entry.nav, translatedAt: entry.translatedAt },
+            {
+              nav: entry.nav,
+              translatedAt: entry.translatedAt,
+              title: entry.title,
+              description: entry.description,
+            },
           ]),
         ),
         null,
         2,
       ) + "\n",
     );
+    // String tables for the render-time translator (src/lib/i18n/runtime.ts):
+    // strings/parts/<code>-*.json from translators plus the header/footer
+    // dictionary, merged into one strings/<code>.json per locale.
+    const stringsDir = path.join(directory, "strings");
+    const partsDir = path.join(stringsDir, "parts");
+    const parts = await readdir(partsDir).catch(() => []);
+    const chrome = JSON.parse(await readFile(path.join(directory, "chrome.json"), "utf8"));
+    for (const locale of i18n.LOCALES.filter((item) => item.code !== "en")) {
+      const table = {};
+      for (const file of parts.filter((name) => name.startsWith(`${locale.code}-`)).sort()) {
+        const part = JSON.parse(await readFile(path.join(partsDir, file), "utf8"));
+        for (const [english, text] of Object.entries(part))
+          if (typeof text === "string" && text.trim()) table[english.trim()] = text;
+      }
+      // The reviewed header/footer dictionary wins over batch copies of it.
+      for (const [english, byLocale] of Object.entries(chrome))
+        if (byLocale[locale.code]) table[english] = byLocale[locale.code];
+      const sorted = Object.fromEntries(
+        Object.entries(table).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)),
+      );
+      await writeFile(
+        path.join(stringsDir, `${locale.code}.json`),
+        JSON.stringify(sorted, null, 2) + "\n",
+      );
+    }
     await writeFile(
       path.join(root, "docs/i18n-coverage.json"),
       JSON.stringify(

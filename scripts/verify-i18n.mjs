@@ -51,9 +51,21 @@ test("published translations are complete, indexable and reciprocal", async () =
       inventory.pages.some((page) => page.path === entry.path),
       entry.path,
     );
-    const page = await i18n.loadLocalizedPage(locale, entry.path);
-    assert.equal(page.path, entry.path);
-    assert.ok(page.sections.length > 0);
+    const meta = i18n.localizedMeta(locale, entry.path);
+    assert.ok(meta?.title && meta.description, `meta for ${locale.code} ${entry.path}`);
+    if (entry.path.startsWith("/blog/")) {
+      const article = await i18n.loadLocalizedPage(locale, entry.path);
+      assert.equal(article.path, entry.path);
+      assert.ok(article.sections.length > 0);
+    }
+    const page = {
+      ...meta,
+      nav: entry.nav,
+      heading: meta.title,
+      intro: "",
+      sections: [],
+      translatedAt: entry.translatedAt,
+    };
     const head = seo.localizedHead(locale, entry.path, page);
     assert.equal(head.meta.find((meta) => meta.name === "robots").content, "index, follow");
     const canonical = head.links.filter((link) => link.rel === "canonical");
@@ -99,4 +111,17 @@ test("manifest.json lists exactly the translation files on disk", async () => {
       if (file.endsWith(".json")) onDisk.push(`${code}/${file.slice(0, -5)}`);
   const listed = i18n.TRANSLATIONS.map((t) => `${t.locale}/${i18n.pageKey(t.path)}`);
   assert.deepEqual(listed.sort(), onDisk.sort(), "run npm run i18n:prepare");
+});
+
+test("every language has a string table covering the same English keys", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const load = async (code) =>
+    JSON.parse(await readFile(new URL(`../src/lib/i18n/strings/${code}.json`, import.meta.url)));
+  const reference = Object.keys(await load("de"));
+  assert.ok(reference.length > 1000);
+  for (const locale of i18n.LOCALES.filter((item) => item.code !== "en")) {
+    const table = await load(locale.code);
+    const missing = reference.filter((key) => !table[key]);
+    assert.deepEqual(missing.slice(0, 5), [], `${locale.code} misses ${missing.length} strings`);
+  }
 });

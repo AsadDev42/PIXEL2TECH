@@ -2,7 +2,7 @@
 
 ## What is live
 
-English stays on its existing, unprefixed URLs. Seven market languages have full
+English stays on its existing, unprefixed URLs. Nine languages have full
 translations of the 41 commercial pages (home, about, services, pricing, for
 agencies, industries, the five landing pages and every `/services/*` page):
 
@@ -15,10 +15,11 @@ agencies, industries, the five landing pages and every `/services/*` page):
 | Dutch                      | `nl`    | `/nl`      | Netherlands and Flanders          |
 | Japanese                   | `ja`    | `/ja`      | Japan                             |
 | Chinese (Hong Kong, Trad.) | `zh-HK` | `/zh-hk`   | Hong Kong                         |
+| Russian                    | `ru`    | `/ru`      | Russian speakers in Europe        |
+| Arabic (right to left)     | `ar`    | `/ar`      | The Arab world                    |
 
-That is 287 localized URLs. Blog posts, portfolio projects, video pages and legal
-pages stay English only: their prefixed URLs return 404, and localized pages link
-to them labelled as English.
+That is 369 localized pages, plus 83 translated blog articles (Europe posts in de, fr, nl, it, es; Hong Kong posts in zh-HK; Japan posts in ja). Other blog posts, portfolio projects, video pages and legal pages stay English
+only: a language prefix on them redirects (301) to the English URL.
 
 The language set follows the owner's target markets (Europe, Hong Kong, Japan).
 Languages for markets the site does not serve were deliberately left out: thin or
@@ -27,20 +28,33 @@ without bringing buyers.
 
 ## How it works
 
-- One JSON file per translation: `src/lib/i18n/pages/<code>/<key>.json`, where
-  `<key>` is the English path with `/` replaced by `--` (`home` for `/`). A file
-  that exists is a finished, published page.
-- `npm run i18n:prepare` (also run automatically before every build) validates
-  every file against the English inventory and writes
-  `src/lib/i18n/manifest.json`, the small label/date index the shared bundle
-  uses. Run it after adding or removing translation files.
-- Page bodies are code-split and load only on their own route.
-- Each translation is `index, follow`, has a self canonical, and joins an
-  hreflang cluster (`en`, every translated locale, `x-default` = English) on
-  both the localized and the English page. `localized-sitemap.xml` lists them.
-- The language menu shows only the languages a page exists in, and is hidden on
-  pages with no translation.
-- UI strings for the localized layout live in `src/lib/i18n/ui.json`.
+Every language shows the exact English page. Only the words change.
+
+- **Routing.** `src/router.tsx` rewrites `/de/services/x` to the English route
+  `/services/x` internally (TanStack Router `rewrite`), and adds the prefix back
+  to every link when that page exists in the visitor's language. `src/start.ts`
+  301-redirects a prefixed URL to English when that page has no translation.
+- **Text.** A Babel plugin (`config/i18n-jsx-plugin.cjs`) wraps every JSX text,
+  every string child and the `alt`/`title`/`aria-label`/`placeholder` of HTML
+  elements in `__t`/`__tx` (`src/lib/i18n/runtime.ts`). On a translated URL these
+  look the string up in `src/lib/i18n/strings/<code>.json`; English and any
+  string without a translation pass through unchanged.
+- **String tables.** Translators write `strings/parts/<code>-<batch>.json`
+  (English string -> translation). `npm run i18n:prepare` (also run before every
+  build) merges them with the header/footer dictionary `chrome.json` into
+  `strings/<code>.json`. Each table loads once per visitor of that language.
+- **New or changed English copy.** Run the dev server, then extract the visible
+  strings of the changed pages and add the new keys to a parts file for every
+  language. `node scripts/collect-i18n-literals.mjs <out.json>` lists every static
+  JSX text, including text that only appears after interaction.
+- **Blogs.** Translated articles live in `pages/<code>/blog--<slug>.json`; the
+  English blog template renders them (`src/lib/i18n/article.ts`).
+- **Head tags.** Every route's head passes through `src/lib/i18n/head.ts`:
+  localized title and description (from `pages/<code>/<key>.json`, kept in
+  `manifest.json`), self canonical, `og:locale`. The root adds the hreflang
+  cluster (`en`, every translated locale, `x-default`), and
+  `localized-sitemap.xml` lists all translated URLs.
+- The language menu lists only the languages a page exists in.
 
 ## Checks
 
@@ -54,5 +68,4 @@ without bringing buyers.
 - Translations were written by Claude with local search terms per market, not
   reviewed by native speakers. A native review of the landing pages is the most
   valuable next step.
-- The cookie banner and the contact form are English on localized pages.
 - Search Console should be checked per language after Google recrawls.

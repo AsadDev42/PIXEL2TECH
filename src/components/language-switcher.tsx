@@ -16,7 +16,12 @@ import {
  */
 export function LanguageSwitcher() {
   const location = useRouterState({ select: (state) => state.location });
-  const { locale, sourcePath } = splitLocalePath(location.pathname);
+  // The router serves translated URLs from the English routes, so read the
+  // language from the public URL and the page from the internal one.
+  const { locale } = splitLocalePath(
+    new URL(location.publicHref, "https://pixel2tech.com").pathname,
+  );
+  const sourcePath = location.pathname.replace(/\/$/, "") || "/";
   const ui = localizedUI(locale) ?? ENGLISH_UI;
   const dialog = useRef<HTMLDialogElement>(null);
   const button = useRef<HTMLButtonElement>(null);

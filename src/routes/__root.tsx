@@ -10,7 +10,7 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { MotionConfig } from "framer-motion";
-import { useEffect, useState, type ReactNode } from "react";
+import { use, useEffect, useState, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { isChunkLoadError, reloadForStaleChunk } from "@/lib/lazy-with-retry";
@@ -24,6 +24,7 @@ import { CookieConsent } from "@/components/cookie-consent";
 import { ContentProtection } from "@/components/content-protection";
 import { CursorFollower } from "@/components/cursor-follower";
 import { splitLocalePath } from "@/lib/i18n";
+import { I18nContext, loadStrings } from "@/lib/i18n/runtime";
 import { alternateLinks } from "@/lib/i18n/seo";
 import inventory from "@/lib/i18n/inventory.json";
 
@@ -128,6 +129,11 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  // The public URL's language, read by the head localizer and loaders.
+  beforeLoad: ({ location }) => ({
+    locale: splitLocalePath(new URL(location.publicHref, "https://pixel2tech.com").pathname).locale
+      .code,
+  }),
   head: ({ matches }) => ({
     meta: [
       { charSet: "utf-8" },
@@ -259,8 +265,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
-  const pathname = useRouterState({ select: (state) => state.location.pathname });
-  const { locale } = splitLocalePath(pathname);
+  // The router strips the locale prefix internally (see router.tsx), so the
+  // language comes from the public URL.
+  const publicHref = useRouterState({ select: (state) => state.location.publicHref });
+  const { locale } = splitLocalePath(new URL(publicHref, "https://pixel2tech.com").pathname);
+  const dict = locale.code === "en" ? null : use(loadStrings(locale.code));
   return (
     // The inline boot script adds the theme class to <html> before hydration,
     // so attribute differences here are expected.
@@ -270,7 +279,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
-        {children}
+        <I18nContext value={{ code: locale.code, dict }}>{children}</I18nContext>
         <Scripts />
       </body>
     </html>

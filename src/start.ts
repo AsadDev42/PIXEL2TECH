@@ -65,6 +65,16 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
       locale.code === "en" ? `/${rest}` : `/${locale.segment}${rest ? `/${rest}` : ""}`;
     return new Response(null, { status: 301, headers: { location: target + url.search } });
   }
+  // A language prefix only exists for translated pages; anything else goes to English.
+  if (locale && locale.code !== "en") {
+    const rest = `/${url.pathname.split("/").slice(2).join("/")}`.replace(/\/$/, "") || "/";
+    if (!hasLocalizedPage(locale, rest)) {
+      return new Response(null, {
+        status: 301,
+        headers: { location: rest + url.search, "cache-control": "public, max-age=3600" },
+      });
+    }
+  }
   const verdict = locale ? null : classifyLegacyPath(url.pathname);
   if (verdict?.type === "redirect") {
     return new Response(null, {
@@ -106,9 +116,6 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
   const localized = splitLocalePath(url.pathname);
   if (localized.prefixed && localized.locale.code !== "en") {
     h.set("Content-Language", localized.locale.code);
-    if (!hasLocalizedPage(localized.locale, localized.sourcePath)) {
-      h.set("X-Robots-Tag", "noindex, follow");
-    }
   }
   // Content Security Policy — tuned for the current app (Google Fonts, Unsplash,
   // GA4 + Clarity analytics, native booking modal, YouTube/Vimeo videos).

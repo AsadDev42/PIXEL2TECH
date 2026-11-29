@@ -1,8 +1,6 @@
 import { MediaImage } from "@/components/media-image";
 import { LanguageSwitcher } from "@/components/language-switcher";
-import { Link as RouterLink, useRouterState } from "@tanstack/react-router";
-import { hasLocalizedPage, localizedPath, splitLocalePath } from "@/lib/i18n";
-import { useChromeText } from "@/lib/i18n/chrome";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { Suspense, useEffect, useId, useRef, useState } from "react";
 import {
   ArrowRight,
@@ -60,25 +58,6 @@ import { PRIMARY_CTA_LABEL, SERVICES, SITE, serviceAnchor } from "@/lib/site-con
 const BookingModal = lazyWithRetry(() =>
   import("@/components/booking-modal").then((m) => ({ default: m.BookingModal })),
 );
-
-/**
- * Router link that keeps visitors in their language: on a translated page,
- * any internal target that also exists in that language points there.
- */
-function LocaleLink(props: React.ComponentProps<typeof RouterLink>) {
-  const pathname = useRouterState({ select: (st) => st.location.pathname });
-  const { locale } = splitLocalePath(pathname);
-  if (locale.code !== "en" && typeof props.to === "string") {
-    const params = (props as { params?: Record<string, string> }).params ?? {};
-    const path = props.to.replace(/\$(\w+)/g, (_, key: string) => params[key] ?? "");
-    if (hasLocalizedPage(locale, path)) {
-      const { params: _params, to: _to, ...rest } = props as typeof props & { params?: unknown };
-      return <RouterLink {...(rest as object)} to={localizedPath(locale, path) as never} />;
-    }
-  }
-  return <RouterLink {...props} />;
-}
-const Link = LocaleLink as unknown as typeof RouterLink;
 
 type StaticTo =
   | "/"
@@ -443,7 +422,6 @@ function NavDropdown({
   openMenu: string | null;
   setOpenMenu: React.Dispatch<React.SetStateAction<string | null>>;
 }) {
-  const t = useChromeText();
   const open = openMenu === item.label;
   const ref = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -498,9 +476,9 @@ function NavDropdown({
           <Icon className="h-5 w-5" aria-hidden="true" />
         </span>
         <span className="min-w-0">
-          <span className="block text-sm font-medium text-foreground">{t(child.label)}</span>
+          <span className="block text-sm font-medium text-foreground">{child.label}</span>
           <span className="mt-1 block text-xs font-normal leading-snug text-muted-foreground">
-            {t(child.description)}
+            {child.description}
           </span>
         </span>
       </ChildLink>
@@ -524,9 +502,9 @@ function NavDropdown({
           aria-hidden="true"
         />
         <span className="min-w-0">
-          <span className="block text-sm font-medium text-foreground">{t(child.label)}</span>
+          <span className="block text-sm font-medium text-foreground">{child.label}</span>
           <span className="mt-1 block text-xs font-normal leading-snug text-muted-foreground">
-            {t(child.description)}
+            {child.description}
           </span>
         </span>
       </ChildLink>
@@ -539,7 +517,7 @@ function NavDropdown({
       hash={g.anchor}
       className="inline-flex min-h-10 items-center gap-1 rounded-full bg-primary/10 px-4 text-sm font-medium text-primary transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
-      {t(g.title)}
+      {g.title}
       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
     </Link>
   );
@@ -569,7 +547,7 @@ function NavDropdown({
             aria-current={pathname === item.to ? "page" : undefined}
             className="relative whitespace-nowrap py-2 transition-colors hover:text-primary"
           >
-            <span className={active ? "font-medium" : ""}>{t(item.label)}</span>
+            <span className={active ? "font-medium" : ""}>{item.label}</span>
             {active && (
               <span
                 aria-hidden="true"
@@ -675,7 +653,7 @@ function NavDropdown({
           aria-current={pathname === item.to ? "page" : undefined}
           className="relative whitespace-nowrap py-2 transition-colors hover:text-primary"
         >
-          <span className={active ? "font-medium" : ""}>{t(item.label)}</span>
+          <span className={active ? "font-medium" : ""}>{item.label}</span>
           {active && (
             <span
               aria-hidden="true"
@@ -766,11 +744,10 @@ function NavDropdown({
 
 /** Picture cards in a dropdown, beside its links. */
 function MenuFeature({ feature }: { feature: NonNullable<NavItem["feature"]> }) {
-  const t = useChromeText();
   const cards = feature.cards === "latest-posts" ? latestPostCards() : feature.cards;
   return (
     <div className="min-w-0 flex-1 border-l border-border p-3">
-      <p className="px-1 text-xs font-medium text-muted-foreground">{t(feature.title)}</p>
+      <p className="px-1 text-xs font-medium text-muted-foreground">{feature.title}</p>
       <ul className="mt-3 grid grid-cols-2 gap-3">
         {cards.map((card) => (
           <li key={card.to} data-stagger className="min-w-0">
@@ -790,10 +767,10 @@ function MenuFeature({ feature }: { feature: NonNullable<NavItem["feature"]> }) 
                 />
               </span>
               <span className="mt-3 block text-sm font-medium leading-snug text-foreground group-hover:text-primary">
-                {t(card.label)}
+                {card.label}
               </span>
               <span className="mt-1 block text-xs leading-snug text-muted-foreground">
-                {t(card.desc)}
+                {card.desc}
               </span>
             </Link>
           </li>
@@ -804,10 +781,7 @@ function MenuFeature({ feature }: { feature: NonNullable<NavItem["feature"]> }) 
 }
 
 export function SiteNav() {
-  const t = useChromeText();
-  const pathname = splitLocalePath(
-    useRouterState({ select: (s) => s.location.pathname }),
-  ).sourcePath;
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [open, setOpen] = useState(false);
   const [bookingOpen, setBookingOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
@@ -900,7 +874,7 @@ export function SiteNav() {
                   aria-current={active ? "page" : undefined}
                   className="relative whitespace-nowrap py-2 transition-colors hover:text-primary"
                 >
-                  <span className={active ? "font-medium" : ""}>{t(n.label)}</span>
+                  <span className={active ? "font-medium" : ""}>{n.label}</span>
                   {active && (
                     <span
                       aria-hidden="true"
@@ -920,7 +894,7 @@ export function SiteNav() {
               className="hidden min-h-11 shrink-0 items-center whitespace-nowrap rounded-full bg-foreground px-5 text-sm font-medium text-background transition hover:opacity-90 sm:inline-flex"
             >
               <span className="2xl:hidden">Book a call</span>
-              <span className="hidden 2xl:inline">{t(PRIMARY_CTA_LABEL)}</span>
+              <span className="hidden 2xl:inline">{PRIMARY_CTA_LABEL}</span>
             </button>
             <button
               type="button"
@@ -970,7 +944,7 @@ export function SiteNav() {
       >
         <div className="flex items-center justify-between px-6 pb-2 pt-5">
           <span className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
-            {t("Menu")}
+            Menu
           </span>
           <button
             type="button"
@@ -1013,7 +987,7 @@ export function SiteNav() {
                         groupActive ? "text-foreground" : "text-foreground/80"
                       }`}
                     >
-                      {t(n.label)}
+                      {n.label}
                     </Link>
                     <button
                       type="button"
@@ -1070,7 +1044,7 @@ export function SiteNav() {
                                   className="h-4 w-4 shrink-0 text-primary"
                                   aria-hidden="true"
                                 />
-                                {t(c.label)}
+                                {c.label}
                               </span>
                               {current && (
                                 <span
@@ -1097,7 +1071,7 @@ export function SiteNav() {
                   open ? "opacity-100" : "opacity-0"
                 } ${active ? "bg-muted text-foreground" : "text-foreground/80 active:bg-muted/60"}`}
               >
-                <span>{t(n.label)}</span>
+                <span>{n.label}</span>
                 {active && <span aria-hidden="true" className="h-2 w-2 rounded-full bg-brand" />}
               </Link>
             );
@@ -1113,7 +1087,7 @@ export function SiteNav() {
             }}
             className="inline-flex min-h-14 w-full items-center justify-center rounded-full bg-foreground px-6 text-base font-medium text-background transition active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            {t(PRIMARY_CTA_LABEL)}
+            {PRIMARY_CTA_LABEL}
           </button>
           <div className="flex flex-col gap-1 text-sm text-muted-foreground">
             <a href={`mailto:${SITE.email}`} className="min-h-11 py-2">
@@ -1191,13 +1165,12 @@ const FOOTER_NAV: { title: string; links: FooterLink[] }[] = [
 const FOOTER_SOCIALS = ["Instagram", "LinkedIn", "YouTube", "Facebook", "X / Twitter"];
 
 function FooterNavColumn({ title, links }: { title: string; links: FooterLink[] }) {
-  const t = useChromeText();
   const linkClass =
     "inline-flex min-h-11 items-center py-2 text-sm leading-relaxed text-muted-foreground transition-colors hover:text-primary focus-visible:text-primary focus-visible:underline sm:min-h-8 sm:py-1";
   return (
     <details className="group min-w-0 self-start rounded-xl border border-white/10 bg-card px-5">
       <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 text-sm font-medium text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary [&::-webkit-details-marker]:hidden">
-        {t(title)}
+        {title}
         <ChevronDown
           className="h-4 w-4 text-muted-foreground transition-transform group-open:rotate-180 motion-reduce:transition-none"
           aria-hidden="true"
@@ -1208,11 +1181,11 @@ function FooterNavColumn({ title, links }: { title: string; links: FooterLink[] 
           <li key={"slug" in link ? link.slug : link.to}>
             {"slug" in link ? (
               <Link to="/services/$slug" params={{ slug: link.slug }} className={linkClass}>
-                {t(link.label)}
+                {link.label}
               </Link>
             ) : (
               <Link to={link.to} className={linkClass}>
-                {t(link.label)}
+                {link.label}
               </Link>
             )}
           </li>
@@ -1223,7 +1196,6 @@ function FooterNavColumn({ title, links }: { title: string; links: FooterLink[] 
 }
 
 export function SiteFooter() {
-  const t = useChromeText();
   const year = new Date().getFullYear();
   const linkCls =
     "inline-flex min-h-11 items-center py-2 leading-relaxed text-muted-foreground md:min-h-8 md:py-1 transition-colors hover:text-foreground";
@@ -1237,18 +1209,17 @@ export function SiteFooter() {
           <div className="grid items-start gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-12">
             <div className="min-w-0">
               <p className="flex items-center gap-2 text-xs font-medium text-muted-foreground">
-                {t("Replies within one business day")}
+                Replies within one business day
               </p>
               <h2
                 id="footer-cta-title"
                 className="mt-4 max-w-lg text-3xl font-semibold leading-tight tracking-tight text-foreground text-balance sm:text-4xl"
               >
-                {t("Bring us your next brief")}
+                Bring us your next brief
               </h2>
               <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-                {t(
-                  "A brand, website, video or workflow. Tell us what needs to happen and who it needs to reach.",
-                )}
+                A brand, website, video or workflow. Tell us what needs to happen and who it needs
+                to reach.
               </p>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <BookCallButton
@@ -1259,15 +1230,13 @@ export function SiteFooter() {
                   to="/contact"
                   className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg px-4 text-sm font-medium text-white underline decoration-white/25 underline-offset-4 transition-colors hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
-                  {t("Send a project brief")}
+                  Send a project brief
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
             </div>
             <div className="min-w-0 border-t border-white/10 pt-6 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
-              <p className="text-xs font-medium text-muted-foreground">
-                {t("Start a conversation")}
-              </p>
+              <p className="text-xs font-medium text-muted-foreground">Start a conversation</p>
               <a
                 href={`mailto:${SITE.email}`}
                 onClick={() => trackEvent("email_click", { location: "footer" })}
@@ -1292,7 +1261,7 @@ export function SiteFooter() {
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
                 {SITE.location}
                 <br />
-                {t("Working with businesses worldwide.")}
+                Working with businesses worldwide.
               </p>
             </div>
           </div>
@@ -1313,7 +1282,7 @@ export function SiteFooter() {
                 />
               </Link>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                {t("Branding, websites, video and automation.")}
+                Branding, websites, video and automation.
               </p>
             </div>
             <div>
@@ -1330,7 +1299,7 @@ export function SiteFooter() {
                     to={to}
                     className="inline-flex min-h-11 items-center text-sm text-foreground transition-colors hover:text-primary"
                   >
-                    {t(label)}
+                    {label}
                   </Link>
                 ))}
               </nav>
@@ -1398,20 +1367,20 @@ export function SiteFooter() {
               to="/privacy-policy"
               className="inline-flex min-h-11 items-center px-2 hover:text-foreground"
             >
-              {t("Privacy policy")}
+              Privacy policy
             </Link>
             <Link
               to="/terms-and-conditions"
               className="inline-flex min-h-11 items-center px-2 hover:text-foreground"
             >
-              {t("Terms & conditions")}
+              Terms &amp; conditions
             </Link>
             <button
               type="button"
               onClick={openCookieSettings}
               className="inline-flex min-h-11 items-center px-2 hover:text-foreground"
             >
-              {t("Cookie settings")}
+              Cookie settings
             </button>
             <a
               href="#main-content"
@@ -1428,7 +1397,6 @@ export function SiteFooter() {
 }
 
 function WhatsAppButton() {
-  const t = useChromeText();
   return (
     <a
       href={SITE.whatsappUrl}
@@ -1440,7 +1408,7 @@ function WhatsAppButton() {
       className="group flex h-14 items-center gap-2 overflow-hidden rounded-full bg-[#25D366] pl-4 pr-4 text-white shadow-xl transition-all duration-300 hover:pr-5"
     >
       <span className="max-w-0 overflow-hidden whitespace-nowrap text-sm font-medium opacity-0 transition-all duration-300 group-hover:max-w-[160px] group-hover:pr-1 group-hover:opacity-100">
-        {t("WhatsApp us")}
+        WhatsApp us
       </span>
       <svg viewBox="0 0 32 32" className="h-7 w-7 shrink-0" fill="currentColor" aria-hidden="true">
         <path d="M19.11 17.205c-.372 0-1.088 1.39-1.518 1.39a.63.63 0 0 1-.315-.1c-.802-.402-1.504-.817-2.163-1.447-.545-.516-1.146-1.290-1.460-1.963a.426.426 0 0 1-.073-.215c0-.33.99-.945.99-1.490 0-.143-.73-2.090-.832-2.335-.143-.372-.214-.487-.6-.487-.187 0-.36-.043-.53-.043-.302 0-.53.115-.746.315-.688.645-1.032 1.318-1.06 2.264v.114c-.015.99.472 1.977 1.017 2.79 1.23 1.82 2.506 3.41 4.554 4.34.616.287 2.035.888 2.708.888.858 0 2.42-.516 2.75-1.404.13-.343.187-.744.187-1.117 0-.286-1.877-1.135-2.15-1.246Zm-2.895 7.208a10.086 10.086 0 0 1-5.13-1.404l-3.583.945.96-3.522A10.028 10.028 0 0 1 6.145 14.4 10.079 10.079 0 0 1 16.2 4.348a10.079 10.079 0 0 1 10.055 10.052 10.079 10.079 0 0 1-10.041 10.013Zm0-22.146A12.11 12.11 0 0 0 4.098 14.4c0 2.147.573 4.194 1.65 6.055L3.75 27.75l7.457-1.949a12.121 12.121 0 0 0 5.784 1.476h.014c6.694 0 12.176-5.474 12.176-12.166A12.15 12.15 0 0 0 25.638 5.5a12.005 12.005 0 0 0-9.423-4.233Z" />

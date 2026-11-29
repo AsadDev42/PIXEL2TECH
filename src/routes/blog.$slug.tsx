@@ -23,11 +23,14 @@ import { getAdjacentPostSummaries, getRelatedPostSummaries, loadPost } from "@/l
 import { authorProfile, buildBlogSeo } from "@/lib/blog-seo";
 import { getDefaultPostLinks } from "@/lib/blog-service-links";
 import { getReadingMinutes, toISODate } from "@/lib/blog-types";
+import { localizePost } from "@/lib/i18n/article";
 
 export const Route = createFileRoute("/blog/$slug")({
   // Only this article's body is downloaded (each post is its own chunk).
-  loader: async ({ params }) => {
-    const post = await loadPost(params.slug);
+  loader: async ({ params, context }) => {
+    const english = await loadPost(params.slug);
+    // On a translated URL the same template renders the translated body.
+    const post = english && (await localizePost(english, context.locale));
     // A slug that does not exist is a genuine 404. Redirecting every unknown
     // slug to /blog would be a soft 404, which Google reports as
     // "Crawled - currently not indexed" instead of dropping the URL.
