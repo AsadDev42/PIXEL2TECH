@@ -119,6 +119,852 @@
     "title": "أعمالنا ودراسات الحالة",
     "description": "أعمال Pixel2Tech للعملاء: هويات تجارية ومواقع وتصاميم لوسائل التواصل الاجتماعي وفيديو ومنصات مخصصة، مع دراسة حالة لكل مشروع."
   },
+  "ar/portfolio--accounting-client-onboarding": {
+    "nav": "أتمتة إعداد العملاء الجدد لمكتب محاسبة",
+    "translatedAt": "2026-11-29",
+    "title": "أتمتة إعداد العملاء الجدد لمكتب محاسبة",
+    "description": "مسار عمل على n8n يحوّل نموذج الاستقبال في الموقع إلى عميل جديد ومشروع إعداد ومهمة للفريق في Financial Cents لصالح مكتب محاسبة."
+  },
+  "ar/portfolio--acely-website": {
+    "nav": "Acely: موقع Next.js للتحضير لاختباري SAT وACT",
+    "translatedAt": "2026-11-29",
+    "title": "Acely: موقع Next.js للتحضير لاختباري SAT وACT",
+    "description": "موقع Next.js بنظام White Label لـ Acely، منصة تحضير لاختباري SAT وACT: تسجيل في التجربة المجانية، وخطوات العمل، وأسعار الخطط، وأسئلة شائعة، وصفحات للاختبارات."
+  },
+  "ar/portfolio--adoore-shopify-store": {
+    "nav": "متجر Shopify لعلامة الأزياء السويدية Adoore",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة الأزياء السويدية Adoore",
+    "description": "متجر Shopify لـ Adoore، علامة فساتين سويدية: فساتين حسب الطول والمناسبة والأكمام، وقوائم أمنيات، ونادي ولاء، وأسعار محلية في أنحاء أوروبا."
+  },
+  "ar/portfolio--affinity-law-social-media-ad-creatives": {
+    "nav": "تصاميم Affinity Law لوسائل التواصل الاجتماعي والإعلانات",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم Affinity Law لوسائل التواصل الاجتماعي والإعلانات",
+    "description": "إدارة التواصل الاجتماعي وتصاميم إعلانية لـ Affinity Law، مكتب محاماة لقضايا الإصابات في تورونتو: منشورات وإعلانات ثابتة وتصاميم لـ Meta وAppLovin وGoogle Ads."
+  },
+  "ar/portfolio--ai-calling-agent-with-compliance-checks": {
+    "nav": "وكيل اتصال بالذكاء الاصطناعي مع فحوصات امتثال",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل اتصال بالذكاء الاصطناعي مع فحوصات امتثال",
+    "description": "نظام اتصال مبني على n8n وRetell AI وYtel لمركز اتصال لتوليد العملاء المحتملين، يتحقق من قوائم DNC وساعات الاتصال والموافقة قبل كل مكالمة."
+  },
+  "ar/portfolio--ai-client-intake-and-welcome": {
+    "nav": "سير عمل ذكي لاستقبال العملاء والترحيب بهم",
+    "translatedAt": "2026-11-29",
+    "title": "سير عمل ذكي لاستقبال العملاء والترحيب بهم",
+    "description": "مسار تهيئة على n8n لوكالة: نموذج استقبال واحد يغذي وكيلين من OpenAI يكتبان رسالة ترحيب وسجل العميل، مع تنبيه للفريق على Slack."
+  },
+  "ar/portfolio--ai-clinic-receptionist-live-booking": {
+    "nav": "موظف استقبال صوتي بالذكاء الاصطناعي لحجوزات عيادة",
+    "translatedAt": "2026-11-29",
+    "title": "موظف استقبال صوتي بالذكاء الاصطناعي لحجوزات عيادة",
+    "description": "موظف استقبال هاتفي من Retell AI لعيادة، يتحقق من Google Calendar ثم يحجز المواعيد أو يغيّرها أو يلغيها أثناء المكالمة ويرسل تأكيدًا بالبريد."
+  },
+  "ar/portfolio--ai-email-assistant": {
+    "nav": "مساعد بريد ذكي لفرز رسائل Gmail",
+    "translatedAt": "2026-11-29",
+    "title": "مساعد بريد ذكي لفرز رسائل Gmail",
+    "description": "سيرا عمل على n8n لـ Gmail: مصنِّف على Groq يضع تصنيفًا لكل رسالة جديدة، ووكيل Gemini يصوغ ردودًا تنتظر في المسودات حتى يعتمدها شخص."
+  },
+  "ar/portfolio--ai-lead-research-and-scoring": {
+    "nav": "بحث وتقييم العملاء المحتملين بالذكاء الاصطناعي على n8n",
+    "translatedAt": "2026-11-29",
+    "title": "بحث وتقييم العملاء المحتملين بالذكاء الاصطناعي على n8n",
+    "description": "وكلاء ذكاء اصطناعي على n8n يبحثون في كل عميل محتمل عبر Perplexity، ويقيّمونه من 1 إلى 100، ويسجلونه في Google Sheets ويرسلون تنبيه Hot أو Warm أو Cold."
+  },
+  "ar/portfolio--ai-lead-vetting-and-follow-up": {
+    "nav": "نظام ذكي لفرز العملاء المحتملين ومتابعتهم عبر SMS",
+    "translatedAt": "2026-11-29",
+    "title": "نظام ذكي لفرز العملاء المحتملين ومتابعتهم عبر SMS",
+    "description": "نظام على GoHighLevel يصنّف ردود SMS بالذكاء الاصطناعي، ويؤهل البائعين، ويقيّم كل عميل محتمل وينقله عبر أربع جولات اتصال مع متابعة بالرسائل النصية."
+  },
+  "ar/portfolio--ai-outbound-lead-calling": {
+    "nav": "اتصال صادر بالعملاء المحتملين عبر VAPI وn8n",
+    "translatedAt": "2026-11-29",
+    "title": "اتصال صادر بالعملاء المحتملين عبر VAPI وn8n",
+    "description": "سير عمل على n8n وVAPI يتصل بالعملاء المحتملين الجدد من الموقع خلال ثوانٍ، وينظّف أرقام الهواتف أولًا، ويتابع كل مكالمة حتى نهايتها ويسجل نتيجتها في Sheets."
+  },
+  "ar/portfolio--ai-social-content-engine": {
+    "nav": "محرك محتوى ذكي لـ Instagram وLinkedIn",
+    "translatedAt": "2026-11-29",
+    "title": "محرك محتوى ذكي لـ Instagram وLinkedIn",
+    "description": "سير عمل يومي على n8n يقرأ تقويم المحتوى، ويكتب المنشورات بوكيل يعمل بـ Groq، وينشئ صورة عبر Runware، وينشر على Instagram وLinkedIn."
+  },
+  "ar/portfolio--ai-voice-receptionist-with-reminders": {
+    "nav": "موظف استقبال صوتي ذكي مع الحجز والتذكيرات",
+    "translatedAt": "2026-11-29",
+    "title": "موظف استقبال صوتي ذكي مع الحجز والتذكيرات",
+    "description": "سير عمل بنيناه على n8n يحوّل مكالمات الذكاء الاصطناعي الهاتفية إلى حجوزات في التقويم وسجلات CRM ورسائل تأكيد، ثم يرسل تذكيرات قبل الموعد بـ 24 ساعة."
+  },
+  "ar/portfolio--ak-galleria-shopify-store": {
+    "nav": "متجر Shopify لـ AK Galleria لبيع الأزياء بالتجزئة",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ AK Galleria لبيع الأزياء بالتجزئة",
+    "description": "متجر Shopify لـ AK Galleria، متجر أزياء باكستاني متعدد العلامات: للرجال والنساء والأطفال، مع عوامل تصفية للعلامات وبحث عن المنتجات ودفع بالتقسيط."
+  },
+  "ar/portfolio--alkhair-foam-shopify-store": {
+    "nav": "متجر Shopify لـ Alkhair Foam لبيع المراتب",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Alkhair Foam لبيع المراتب",
+    "description": "متجر Shopify لـ Alkhair Foam: مراتب إسفنجية ونوابض وطبية مع اختيار المقاس والسماكة، ومطالبات الضمان، والتجربة المنزلية، وصفحات المستثمرين."
+  },
+  "ar/portfolio--animated-explainer-videos": {
+    "nav": "فيديوهات توضيحية متحركة لشركات SaaS والتقنية والذكاء الاصطناعي",
+    "translatedAt": "2026-11-29",
+    "title": "فيديوهات توضيحية متحركة لشركات SaaS والتقنية والذكاء الاصطناعي",
+    "description": "تسعة أمثلة لفيديوهات توضيحية متحركة تتضمن جولات في المنتجات وطباعة متحركة وموشن جرافيك. شاهد المجموعة كاملة في معرض أعمال Pixel2Tech."
+  },
+  "ar/portfolio--anua-shopify-store": {
+    "nav": "متجر Shopify لـ Anua للعناية الكورية بالبشرة",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Anua للعناية الكورية بالبشرة",
+    "description": "متجر Shopify لـ Anua للعناية الكورية بالبشرة: تسوّق حسب مشكلة البشرة أو الفئة أو المكوّن، مع مجموعات الروتين والعينات المجانية وصفحات منتجات قابلة للطي."
+  },
+  "ar/portfolio--azure-shopify-store": {
+    "nav": "متجر Shopify لـ Azure للأزياء النسائية الاحتفالية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Azure للأزياء النسائية الاحتفالية",
+    "description": "متجر Shopify لـ Azure، علامة للأزياء النسائية الاحتفالية مع خط رجالي: مجموعات بأسماء، وخيار غير مخيط أو بالمقاس، وجداول مقاسات، وتقييمات، وتسوّق بالفيديو."
+  },
+  "ar/portfolio--bagallery-shopify-store": {
+    "nav": "متجر Shopify لـ Bagallery لبيع منتجات التجميل بالتجزئة",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Bagallery لبيع منتجات التجميل بالتجزئة",
+    "description": "متجر Shopify لـ Bagallery، متجر تجزئة متعدد العلامات للتجميل وأسلوب الحياة في باكستان: مكياج وعناية بالبشرة والشعر وأزياء، مع صفحات للعلامات وعوامل تصفية."
+  },
+  "ar/portfolio--big-voodoo-wordpress-website": {
+    "nav": "موقع WordPress لـ Big Voodoo لتسويق مكاتب المحاماة",
+    "translatedAt": "2026-11-29",
+    "title": "موقع WordPress لـ Big Voodoo لتسويق مكاتب المحاماة",
+    "description": "موقع WordPress بعلامة بيضاء لـ Big Voodoo، وكالة تسويق لمكاتب المحاماة: قوائم الخدمات، وصفحة تقييم الجاهزية للذكاء الاصطناعي، والمقالات، ونموذج تواصل."
+  },
+  "ar/portfolio--blackbeiger-shopify-store": {
+    "nav": "متجر Shopify لـ BlackBeiger للأحذية النسائية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ BlackBeiger للأحذية النسائية",
+    "description": "متجر Shopify لـ BlackBeiger، علامة أحذية نسائية: كعوب وأحذية مسطحة ومريحة، وتسوّق حسب ارتفاع الكعب، ومقاسات على بطاقات المنتجات، وطلب عبر WhatsApp."
+  },
+  "ar/portfolio--blog-posting-agent": {
+    "nav": "وكيل ذكي لنشر مقالات المدونة وفق جدول",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل ذكي لنشر مقالات المدونة وفق جدول",
+    "description": "سير عمل على n8n يكتب مقالة مدونة بـ Gemini وفق جدول زمني، وينظّمها، وينشئ صورة غلاف، وينشرها عبر واجهة API الخاصة بالمدونة."
+  },
+  "ar/portfolio--bls-uk-shopify-store": {
+    "nav": "متجر Shopify لـ British Lingerie Studio",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ British Lingerie Studio",
+    "description": "متجر Shopify لـ British Lingerie Studio، علامة ملابس داخلية باكستانية: حمالات صدر حسب الطراز والقماش، وملابس نوم، ومجموعات، وأدلة مقاسات، وصفحة غرفة قياس."
+  },
+  "ar/portfolio--bombas-shopify-store": {
+    "nav": "متجر Shopify بنظام Headless لـ Bombas مع Next.js",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify بنظام Headless لـ Bombas مع Next.js",
+    "description": "متجر Shopify بنظام Headless لـ Bombas للجوارب والملابس: واجهة أمامية بـ Next.js، وقوائم حسب الجنس والعمر والرياضة، وتصفية حسب طول الجورب، وأسعار العبوات."
+  },
+  "ar/portfolio--book-cover-design-portfolio": {
+    "nav": "معرض أعمال تصميم أغلفة الكتب",
+    "translatedAt": "2026-11-29",
+    "title": "معرض أعمال تصميم أغلفة الكتب",
+    "description": "أغلفة كتب من Pixel2Tech لعناوين في المال والأعمال وتطوير الذات، منها How to Start Your Own Private Bank وWealth Without Wall Street."
+  },
+  "ar/portfolio--boutique-jacques-shopify-store": {
+    "nav": "متجر Shopify لـ Boutique Jacques",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Boutique Jacques",
+    "description": "متجر Shopify لـ Boutique Jacques للأزياء الرجالية في مونتريال: علامات المصممين من A إلى Z، والتفصيل حسب المقاس، وحجز القياس، وصفحات بالإنجليزية والفرنسية."
+  },
+  "ar/portfolio--brackets-shopify-store": {
+    "nav": "متجر Shopify لـ Brackets لعلامة أزياء رجالية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Brackets لعلامة أزياء رجالية",
+    "description": "متجر Shopify لـ Brackets، علامة أزياء رجالية باكستانية: قمصان وتي شيرتات وبولو وسراويل، وقائمة قصيرة من أربعة روابط، وتصفية جانبية للمقاس واللون."
+  },
+  "ar/portfolio--brand-identity-design-collection": {
+    "nav": "مجموعة تصاميم الهوية البصرية",
+    "translatedAt": "2026-11-29",
+    "title": "مجموعة تصاميم الهوية البصرية",
+    "description": "لوحات هوية تجارية لعلامات في الطعام والقهوة والتجزئة والتقنية والوكالات: شعارات ولوحات ألوان وخطوط ونماذج عرض للمنتجات الترويجية والتغليف."
+  },
+  "ar/portfolio--breakout-shopify-store": {
+    "nav": "متجر Shopify بنظام Headless لـ Breakout للأزياء الغربية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify بنظام Headless لـ Breakout للأزياء الغربية",
+    "description": "متجر Shopify لـ Breakout، علامة أزياء غربية باكستانية: واجهة Hydrogen بنظام Headless للرجال والنساء والأطفال، مع صفحات تقودها الفيديوهات وقوائم الأمنيات."
+  },
+  "ar/portfolio--brentwood-bay-resort-wordpress-website": {
+    "nav": "موقع Brentwood Bay Resort",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Brentwood Bay Resort",
+    "description": "موقع WordPress وElementor بعلامة بيضاء لـ Brentwood Bay Resort: الغرف والمطاعم والسبا والمرسى والأعراس والفعاليات، مع حجز عبر الإنترنت من خلال Cloudbeds."
+  },
+  "ar/portfolio--bulir-website": {
+    "nav": "Bulir: موقع Next.js لتطبيق خدمات منزلية",
+    "translatedAt": "2026-11-29",
+    "title": "Bulir: موقع Next.js لتطبيق خدمات منزلية",
+    "description": "موقع Next.js بعلامة بيضاء لـ Bulir، تطبيق أنغولي يربط العملاء بحرفيين موثّقين: تنزيل التطبيق، وطريقة العمل، والدفع الآمن، والأسئلة الشائعة."
+  },
+  "ar/portfolio--cargo-health-wordpress-website": {
+    "nav": "موقع WordPress لـ carGO Health لخدمة التوصيل الطبي",
+    "translatedAt": "2026-11-29",
+    "title": "موقع WordPress لـ carGO Health لخدمة التوصيل الطبي",
+    "description": "موقع WordPress بعلامة بيضاء لـ carGO Health، خدمة توصيل طبي: صفحات للخدمات والقطاعات، وجولة في المنصة، وطلبات العروض التوضيحية، وأسئلة شائعة من 10 أسئلة."
+  },
+  "ar/portfolio--cash-cow-youtube-videos": {
+    "nav": "مونتاج فيديوهات YouTube دون ظهور وجه",
+    "translatedAt": "2026-11-29",
+    "title": "مونتاج فيديوهات YouTube دون ظهور وجه",
+    "description": "فيديوهات YouTube دون ظهور وجه مُنتجة لقنوات cash cow: لقطات ونصوص متحركة وتصميم صوتي وإيقاع لمقاطع 16:9، إضافة إلى نسخ عمودية لـ Shorts."
+  },
+  "ar/portfolio--charcoal-shopify-store": {
+    "nav": "متجر Shopify لـ Charcoal لعلامة أزياء رجالية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Charcoal لعلامة أزياء رجالية",
+    "description": "متجر Shopify لـ Charcoal، علامة أزياء رجالية باكستانية: ملابس رسمية وكاجوال وتقليدية، وعطور وإكسسوارات، مع جداول المقاسات والدفع بالتقسيط."
+  },
+  "ar/portfolio--charles-tyrwhitt-pakistan-shopify-store": {
+    "nav": "متجر Shopify لـ Charles Tyrwhitt Pakistan",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Charles Tyrwhitt Pakistan",
+    "description": "متجر Shopify لـ Charles Tyrwhitt Pakistan، المتجر الإلكتروني للعلامة في باكستان: قمصان حسب مقاس الياقة وطول الكم، وبدلات ومعاطف وإكسسوارات."
+  },
+  "ar/portfolio--chenone-shopify-store": {
+    "nav": "متجر Shopify لـ ChenOne لعلامة أسلوب حياة",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ ChenOne لعلامة أسلوب حياة",
+    "description": "متجر Shopify لـ ChenOne، علامة أسلوب حياة باكستانية: ملابس ومنسوجات منزلية وأثاث ومجوهرات، مع عوامل تصفية حسب النوع والدفع بالتقسيط."
+  },
+  "ar/portfolio--cross-stitch-shopify-store": {
+    "nav": "متجر Shopify لـ Cross Stitch للأزياء النسائية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Cross Stitch للأزياء النسائية",
+    "description": "متجر Shopify لـ Cross Stitch، علامة ملابس نسائية: قوائم للأقمشة غير المخيطة والملابس الجاهزة والإكسسوارات، وكتيّبات إطلالات للمجموعات، وطرق عرض مرنة للشبكة."
+  },
+  "ar/portfolio--customer-feedback-triage-agent": {
+    "nav": "وكيل ذكاء اصطناعي لفرز ملاحظات العملاء",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل ذكاء اصطناعي لفرز ملاحظات العملاء",
+    "description": "وكيل على n8n يصنّف ملاحظات النموذج إلى إطراء أو شكوى أو طلب ميزة، ويسجلها في Airtable وينبّه على Slack أو يرد عبر Gmail."
+  },
+  "ar/portfolio--dune-london-pakistan-shopify-store": {
+    "nav": "متجر Shopify لـ Dune London Pakistan",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Dune London Pakistan",
+    "description": "متجر Shopify لـ Dune London Pakistan، المتجر الإلكتروني للعلامة في باكستان: أحذية وصنادل وحقائب للنساء والرجال والأطفال، مع عوامل التصفية وجداول المقاسات."
+  },
+  "ar/portfolio--durafoam-shopify-store": {
+    "nav": "متجر Shopify لـ Durafoam لعلامة مراتب",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Durafoam لعلامة مراتب",
+    "description": "متجر Shopify لـ Durafoam، علامة مراتب باكستانية: مراتب إسفنجية ونوابض، ومرتبة في صندوق، وأسرّة قابلة للطي، مع خيارات المقاس والسماكة."
+  },
+  "ar/portfolio--email-sms-booking-nurture": {
+    "nav": "رعاية العملاء بالبريد وSMS حتى الحجز",
+    "translatedAt": "2026-11-29",
+    "title": "رعاية العملاء بالبريد وSMS حتى الحجز",
+    "description": "سير عمل لرعاية العملاء على GoHighLevel يبدأ من وسوم المنتجات، ويرسل بريدًا ورسائل SMS على فترات انتظار 1 و4 و10 أيام، ويتوقف لكل من يحجز مكالمة."
+  },
+  "ar/portfolio--ez-junk-removal-wordpress-website": {
+    "nav": "موقع WordPress لـ EZ Junk Removal لجذب العملاء المحتملين",
+    "translatedAt": "2026-11-29",
+    "title": "موقع WordPress لـ EZ Junk Removal لجذب العملاء المحتملين",
+    "description": "موقع WordPress بعلامة بيضاء لـ EZ Junk Removal في هاليفاكس: نموذج عرض سعر متعدد الخطوات، وصفحات إزالة المخلفات وتأجير الحاويات والمناطق المحلية، وتقييمات."
+  },
+  "ar/portfolio--feyenoord-fanshop-shopify-store": {
+    "nav": "متجر Shopify لـ Feyenoord Fanshop",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Feyenoord Fanshop",
+    "description": "متجر Shopify لـ Feyenoord Fanshop، المتجر الرسمي للنادي: أطقم الأرض والخارج والطقم الثالث، وملابس التدريب ويوم المباراة، وطباعة القمصان، ولغتان."
+  },
+  "ar/portfolio--fiona-shopify-store": {
+    "nav": "متجر Shopify لـ Fiona لعلامة أزياء نسائية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Fiona لعلامة أزياء نسائية",
+    "description": "متجر Shopify لـ Fiona، علامة أزياء نسائية باكستانية: تشكيلات موسمية من lawn وkarandi، وملابس جاهزة وأطقم متناسقة، وتصفية حسب القماش والمقاس، ومحوّل للعملات."
+  },
+  "ar/portfolio--florida-luxurious-website": {
+    "nav": "موقع Florida Luxurious Properties",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Florida Luxurious Properties",
+    "description": "موقع React بعلامة بيضاء لـ Florida Luxurious Properties، وساطة عقارية في فورت لودرديل: بحث عن العقارات، وقوائم MLS، والمجتمعات السكنية، ودليل المراسي."
+  },
+  "ar/portfolio--food-and-drink-social-media-creatives": {
+    "nav": "تصاميم التواصل الاجتماعي للأطعمة والمشروبات",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم التواصل الاجتماعي للأطعمة والمشروبات",
+    "description": "منشورات تواصل اجتماعي للمقاهي ومحلات العصائر وعلامات القهوة والمخابز والمطاعم: الأكثر مبيعًا وأصناف القائمة والعروض، مُعدّة لـ Instagram وFacebook."
+  },
+  "ar/portfolio--foreclosure-lead-to-crm-pipeline": {
+    "nav": "مسار عملاء محتملين من عقارات حبس الرهن إلى GoHighLevel",
+    "translatedAt": "2026-11-29",
+    "title": "مسار عملاء محتملين من عقارات حبس الرهن إلى GoHighLevel",
+    "description": "مسار على n8n لمستثمر عقاري يبحث عن بيانات اتصال العملاء المحتملين في عقارات حبس الرهن، ويقيّمهم Hot أو Warm أو Cold، ويضيفهم إلى GoHighLevel مع رسالة أولى."
+  },
+  "ar/portfolio--frank-and-oak-shopify-store": {
+    "nav": "متجر Shopify لـ Frank And Oak",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Frank And Oak",
+    "description": "متجر Shopify لـ Frank And Oak، علامة ملابس كندية: أساسيات للرجال والنساء، وتصفية حسب المقاس واللون، وإرشادات الملاءمة، وتقييمات المنتجات."
+  },
+  "ar/portfolio--gisada-shopify-store": {
+    "nav": "متجر Shopify لـ Gisada للعطور السويسرية الفاخرة",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Gisada للعطور السويسرية الفاخرة",
+    "description": "متجر Shopify لـ Gisada، علامة سويسرية للعطور والأزياء: صفحة رئيسية مقسومة بين العطور والأزياء، وخطوط العطور، وقوائم الملابس، والعملات المحلية."
+  },
+  "ar/portfolio--gomila-intersole-shopify-store": {
+    "nav": "متجر Shopify لـ Gomila Intersole",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Gomila Intersole",
+    "description": "متجر Shopify لـ Gomila Intersole، أحذية جلدية مصنوعة يدويًا من باكستان: تسوّق حسب الطراز، وجاهز أو حسب الطلب، وأدلة المقاسات، وإضافات للمنتجات."
+  },
+  "ar/portfolio--habitt-shopify-store": {
+    "nav": "متجر Shopify لـ Habitt للأثاث والديكور",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Habitt للأثاث والديكور",
+    "description": "متجر Shopify لـ Habitt، متجر منزلي باكستاني: أثاث حسب الغرفة، وديكور، ومفروشات، ومطبخ وأدوات تقديم، مع قوائم الأمنيات والدفع بالتقسيط."
+  },
+  "ar/portfolio--healthcare-meta-ad-creatives": {
+    "nav": "تصاميم إعلانات Meta للعيادات في الرعاية الصحية",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم إعلانات Meta للعيادات في الرعاية الصحية",
+    "description": "إعلانات Meta ثابتة للعيادات والمستشفيات: آلام الركبة والقدم والأعصاب، والأنف والأذن والحنجرة، والسمع، والقلب، والأسنان، والمكملات، سهلة القراءة على الهاتف."
+  },
+  "ar/portfolio--histreet-shopify-store": {
+    "nav": "متجر Shopify لـ Hi Street للأحذية الرجالية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لـ Hi Street للأحذية الرجالية",
+    "description": "متجر Shopify لـ Hi Street، علامة أحذية رجالية في باكستان: تسوّق حسب طراز الحذاء، وتشكيلات WOW Prices بسعر ثابت، وأزرار المقاسات، ودليل مقاسات لكل منتج."
+  },
+  "ar/portfolio--holloway-diamonds-wordpress-website": {
+    "nav": "موقع WooCommerce لـ Holloway Diamonds للمجوهرات",
+    "translatedAt": "2026-11-29",
+    "title": "موقع WooCommerce لـ Holloway Diamonds للمجوهرات",
+    "description": "موقع WordPress وWooCommerce لـ Holloway Diamonds، صائغ في ملبورن: متجر مجوهرات عبر الإنترنت، وقوائم لخواتم الخطوبة، وحجز مواعيد في صالات العرض."
+  },
+  "ar/portfolio--inquiry-to-invoice-automation": {
+    "nav": "أتمتة من الاستفسار إلى الفاتورة لاستوديو",
+    "translatedAt": "2026-11-29",
+    "title": "أتمتة من الاستفسار إلى الفاتورة لاستوديو",
+    "description": "سير عمل على n8n لاستوديو إبداعي ينقل الاستفسار الجديد عبر عروض Scoro والاعتماد والفوترة في Xero وانطلاق المشروع، مع متابعات موقوتة."
+  },
+  "ar/portfolio--instagram-dm-sales-assistant": {
+    "nav": "مساعد مبيعات لرسائل Instagram المباشرة لمتجر",
+    "translatedAt": "2026-11-29",
+    "title": "مساعد مبيعات لرسائل Instagram المباشرة لمتجر",
+    "description": "مساعد لرسائل Instagram المباشرة على n8n لمتجر أحذية إلكتروني، يجيب عن أسئلة الأسعار والمقاسات، ويحجز الزوج المطلوب، ويؤكد الطلب داخل المحادثة نفسها."
+  },
+  "ar/portfolio--interiorville-shopify-store": {
+    "nav": "متجر Interior Ville على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Interior Ville على Shopify",
+    "description": "متجر Shopify لـInterior Ville، متجر للديكور المنزلي: ديكور الجدران والإضاءة والمنسوجات وأدوات المائدة وديكور النباتات، مع خيارات للشحن وتتبع للطلبات."
+  },
+  "ar/portfolio--invoice-processing-agent": {
+    "nav": "سير عمل لمعالجة الفواتير بالذكاء الاصطناعي مع Gemini",
+    "translatedAt": "2026-11-29",
+    "title": "سير عمل لمعالجة الفواتير بالذكاء الاصطناعي مع Gemini",
+    "description": "سير عمل على n8n يقرأ ملفات PDF للفواتير الجديدة من Google Drive، ويستخرج الحقول الأساسية باستخدام Gemini، ويسجلها في Google Sheets، ويرسل ملخصًا عبر Gmail."
+  },
+  "ar/portfolio--jacques-international-affiliate-banner-designs": {
+    "nav": "تصاميم بانرات التسويق بالعمولة لـJacques International",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم بانرات التسويق بالعمولة لـJacques International",
+    "description": "مجموعة من 36 تصميمًا لبانرات التسويق بالعمولة أعددناها لـJacques International، تجمع صور الأزياء مع تخطيطات ترويجية واضحة في صيغ متعددة."
+  },
+  "ar/portfolio--jacques-international-social-media-post-designs": {
+    "nav": "تصاميم منشورات التواصل الاجتماعي لـJacques International",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم منشورات التواصل الاجتماعي لـJacques International",
+    "description": "19 تصميمًا لمنشورات وسائل التواصل الاجتماعي بطابع الأزياء لـJacques International، تستخدم صور المنتجات وخطوطًا بارزة لتبقى كل حملة واضحة في الخلاصة."
+  },
+  "ar/portfolio--jacques-last-call-shopify-store": {
+    "nav": "متجر Jacques Last Call على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Jacques Last Call على Shopify",
+    "description": "متجر Shopify للتخفيضات لـJacques Last Call: ملابس رجالية من مصممين بأسعار مخفضة، مع شارات التخفيض والتوفير على البطاقات وقوائم العلامات وخيارات الدفع لاحقًا."
+  },
+  "ar/portfolio--jazmin-shopify-store": {
+    "nav": "متجر Jazmin على Shopify للأزياء النسائية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Jazmin على Shopify للأزياء النسائية",
+    "description": "متجر Shopify لـJazmin، علامة أزياء نسائية باكستانية: ملابس سهرة مخملية، وأقمشة شتوية غير مخيطة، وملابس جاهزة، وأقسام لتسوّق الإطلالة، وفلاتر للأقمشة."
+  },
+  "ar/portfolio--khas-stores-shopify-store": {
+    "nav": "متجر Khas Stores على Shopify للأزياء والمنزل",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Khas Stores على Shopify للأزياء والمنزل",
+    "description": "متجر Shopify لـKhas Stores: أطقم موسمية مخيطة وغير مخيطة، وملابس رجالية، وعطور، وديكور منزلي، مع خيارات الدفع بالتقسيط ومكافآت برنامج الولاء."
+  },
+  "ar/portfolio--kiko-cosmetics-pakistan-shopify-store": {
+    "nav": "متجر KIKO Milano Pakistan على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر KIKO Milano Pakistan على Shopify",
+    "description": "متجر Shopify لـKIKO Milano في باكستان: المكياج والعناية بالبشرة والعطور والعناية بالشعر، مع عينات الدرجات والتحقق من التوفر في المتاجر والدفع بالتقسيط."
+  },
+  "ar/portfolio--klinik-schwarzwald-wordpress-website": {
+    "nav": "موقع Klinik am Schwarzwald",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Klinik am Schwarzwald",
+    "description": "موقع WordPress بنظام White Label لـKlinik am Schwarzwald، عيادة ألمانية للجراحة التجميلية: قوائم العلاجات والأطباء والوظائف والتمويل ونماذج الحجز."
+  },
+  "ar/portfolio--kross-kulture-shopify-store": {
+    "nav": "متجر Kross Kulture على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Kross Kulture على Shopify",
+    "description": "متجر Shopify لـKross Kulture، علامة ملابس نسائية جاهزة: إصدارات بأسماء خاصة، وقائمة من أربعة عناصر، وأدلة مقاسات، وشارات خصم، والدفع بالروبية أو بعملات أخرى."
+  },
+  "ar/portfolio--lawrencetown-candle-co-shopify-store": {
+    "nav": "متجر Lawrencetown Candle Co. على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Lawrencetown Candle Co. على Shopify",
+    "description": "متجر Shopify لـLawrencetown Candle Co.، صانع شموع في نوفا سكوشا: شموع الصويا وشمع الإذابة حسب عائلات الروائح، والباقات، وصفحات البيع بالجملة."
+  },
+  "ar/portfolio--le-sole-shopify-store": {
+    "nav": "متجر Le Sole على Shopify للأحذية الجلدية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Le Sole على Shopify للأحذية الجلدية",
+    "description": "متجر Shopify لـLe Sole، علامة أحذية جلدية من لاهور: أحذية لوفر وصنادل بيشاوري وصنادل وشباشب، مع أدوات لاختيار المقاس وقوائم أمنيات ودعم عبر WhatsApp."
+  },
+  "ar/portfolio--lean-life-essentials-shopify-store": {
+    "nav": "متجر Lean Life Essentials على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Lean Life Essentials على Shopify",
+    "description": "متجر Shopify لـLean Life Essentials، علامة مكملات غذائية أمريكية: ست عائلات منتجات، وأقسام تحريرية في الصفحة الرئيسية، وقوائم أمنيات، والتقسيط عبر Shop Pay."
+  },
+  "ar/portfolio--life-insurance-client-journey": {
+    "nav": "أتمتة رحلة العميل في التأمين على الحياة",
+    "translatedAt": "2026-11-29",
+    "title": "أتمتة رحلة العميل في التأمين على الحياة",
+    "description": "تصميم على n8n لرحلة عميل التأمين على الحياة في ثماني مراحل، من الاستقبال إلى Zoho CRM ومجلدات Box وتذكيرات الاجتماعات والفحوص والمراجعات السنوية."
+  },
+  "ar/portfolio--linkedin-posting-agent": {
+    "nav": "وكيل نشر على LinkedIn بالذكاء الاصطناعي في n8n",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل نشر على LinkedIn بالذكاء الاصطناعي في n8n",
+    "description": "وكيل على n8n يبحث في موضوع من Google Sheets، ويكتب منشورًا على LinkedIn، وينشئ صورة باستخدام FLUX وينشرها، ثم يسجل النتيجة في الجدول نفسه."
+  },
+  "ar/portfolio--logo-design-folio": {
+    "nav": "ملف تصاميم الشعارات: شعارات نصية وعلامات تجارية",
+    "translatedAt": "2026-11-29",
+    "title": "ملف تصاميم الشعارات: شعارات نصية وعلامات تجارية",
+    "description": "ملف لتصاميم شعارات من Pixel2Tech: شعارات نصية وشعارات مركبة لوكالات إبداعية وشركات تسويق وعلامات للعافية، معروضة على ألوان كل علامة."
+  },
+  "ar/portfolio--long-form-video-and-podcast-production": {
+    "nav": "إنتاج الفيديوهات الطويلة والبودكاست",
+    "translatedAt": "2026-11-29",
+    "title": "إنتاج الفيديوهات الطويلة والبودكاست",
+    "description": "تسعة أمثلة لفيديوهات أفقية، تشمل المقابلات والمحادثات والعروض التقديمية. شاهد المجموعة الكاملة من هذه الأعمال ضمن معرض أعمال Pixel2Tech."
+  },
+  "ar/portfolio--long-form-video-editing": {
+    "nav": "مونتاج الفيديوهات الطويلة",
+    "translatedAt": "2026-11-29",
+    "title": "مونتاج الفيديوهات الطويلة",
+    "description": "فيديوهات طويلة بنسبة 16:9 جرى مونتاجها لـYouTube: مقاطع لمتحدثين أمام الكاميرا مع لقطات b-roll وتسجيلات شاشة ونصوص ورسوم، بإيقاع يحافظ على الانتباه."
+  },
+  "ar/portfolio--luella-grey-shopify-store": {
+    "nav": "متجر Luella Grey Pakistan على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Luella Grey Pakistan على Shopify",
+    "description": "متجر Shopify لـLuella Grey Pakistan، متجر علامة حقائب لندنية في باكستان: محافظ وحقائب يد كبيرة وحقائب كروس، مع قصة العلامة والدفع بالتقسيط."
+  },
+  "ar/portfolio--luscious-cosmetics-shopify-store": {
+    "nav": "متجر Luscious Cosmetics على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Luscious Cosmetics على Shopify",
+    "description": "متجر Shopify لـLuscious Cosmetics، علامة مكياج باكستانية: الوجه والعيون والشفاه والفرش والرموش والأظافر، مع إضافات الروتين والمراجعات والمكافآت."
+  },
+  "ar/portfolio--madluvv-social-media-meta-ads": {
+    "nav": "MADLUVV: التواصل الاجتماعي وإعلانات Meta وShopify",
+    "translatedAt": "2026-11-29",
+    "title": "MADLUVV: التواصل الاجتماعي وإعلانات Meta وShopify",
+    "description": "كيف أدارت Pixel2Tech وسائل التواصل الاجتماعي وتصاميم إعلانات Meta لـMADLUVV، صانعة Brow Stamp Kit، وحسّنت صفحات منتجاتها على Shopify وسرعة الجوال."
+  },
+  "ar/portfolio--makeup-city-shopify-store": {
+    "nav": "متجر Makeup City على Shopify لتجارة مستحضرات التجميل",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Makeup City على Shopify لتجارة مستحضرات التجميل",
+    "description": "متجر Shopify لـMakeup City، متجر تجميل باكستاني: المكياج والعناية بالبشرة والعطور والملابس الداخلية، مع أدوات لاختيار الدرجات وفلاتر للعلامات والدفع لاحقًا."
+  },
+  "ar/portfolio--mannat-clothing-shopify-store": {
+    "nav": "متجر Mannat Clothing على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Mannat Clothing على Shopify",
+    "description": "متجر Shopify لـMannat Clothing، علامة أزياء نسائية باكستانية: أطقم وفساتين وشالات حسب الفئة أو المناسبة، مع فيديوهات قابلة للتسوق وجداول للمقاسات."
+  },
+  "ar/portfolio--maryum-n-maria-shopify-store": {
+    "nav": "متجر Maryum N Maria على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Maryum N Maria على Shopify",
+    "description": "متجر Shopify لـMaryum N Maria، علامة أزياء نسائية باكستانية: تسوق حسب الموسم والقصّة والفيديو، وملابس جاهزة مطرزة، وأقمشة لاون غير مخيطة، والدفع بالتقسيط."
+  },
+  "ar/portfolio--mendeez-shopify-store": {
+    "nav": "متجر Mendeez على Shopify للأساسيات الرجالية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Mendeez على Shopify للأساسيات الرجالية",
+    "description": "متجر Shopify لـMendeez، علامة باكستانية للأساسيات الرجالية: قمصان وملابس داخلية وملابس منزلية وأحذية، مع أدلة للمقاس وصفحة لعرض اشترِ 2 واحصل على 1."
+  },
+  "ar/portfolio--miniso-pakistan-shopify-store": {
+    "nav": "متجر Miniso Pakistan على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Miniso Pakistan على Shopify",
+    "description": "متجر Shopify لـMiniso Pakistan: منتجات أسلوب الحياة والألعاب والمنتجات المرخصة حسب الفئة أو الشخصية، مع قسائم هدايا إلكترونية وقوائم أمنيات وتقسيط."
+  },
+  "ar/portfolio--miss-rose-pakistan-shopify-store": {
+    "nav": "متجر Miss Rose Pakistan على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Miss Rose Pakistan على Shopify",
+    "description": "متجر Shopify لـMiss Rose Pakistan، المتجر المحلي لعلامة المكياج: فئات الوجه والعيون والشفاه، وأدوات اختيار الدرجات، والمراجعات، وبانر التحقق بالمسح."
+  },
+  "ar/portfolio--molty-foam-shopify-store": {
+    "nav": "متجر Master MoltyFoam على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Master MoltyFoam على Shopify",
+    "description": "متجر Shopify لـMaster MoltyFoam، علامة مراتب باكستانية: قوائم للعلامات الفرعية، وأداة لاختيار المرتبة، وتفعيل الضمان، والدفع على ثلاث دفعات."
+  },
+  "ar/portfolio--naughty-pizza-wordpress-website": {
+    "nav": "موقع Naughty Pizza على WordPress لمطعم بيتزا",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Naughty Pizza على WordPress لمطعم بيتزا",
+    "description": "موقع WordPress لـNaughty Pizza، مطعم بيتزا في بيدفورد ودبي: أداة لاختيار الفرع، وقائمة الطعام، وحجز الطاولات، والطلب للاستلام لكل مطعم."
+  },
+  "ar/portfolio--naveed-can-metal-works-social-media-posts": {
+    "nav": "منشورات التواصل الاجتماعي لـNaveed Can Metal Works",
+    "translatedAt": "2026-11-29",
+    "title": "منشورات التواصل الاجتماعي لـNaveed Can Metal Works",
+    "description": "12 تصميمًا لمنشورات التواصل الاجتماعي لـNaveed Can Metal Works، تستخدم صور المنتجات وعناوين حمراء بارزة ولوحات بهوية العلامة لعرض تشكيلة عبوات الصفيح."
+  },
+  "ar/portfolio--nayyer-carpets-creative-direction-mockups": {
+    "nav": "Nayyer Carpets: التوجيه الإبداعي والمرئيات",
+    "translatedAt": "2026-11-29",
+    "title": "Nayyer Carpets: التوجيه الإبداعي والمرئيات",
+    "description": "توجيه إبداعي وتصاميم لوسائل التواصل الاجتماعي ونماذج عرض واقعية للسجاد لـNayyer Carpets، تُستخدم على موقعها الإلكتروني وعبر قنواتها الاجتماعية."
+  },
+  "ar/portfolio--negative-apparel-shopify-store": {
+    "nav": "متجر Negative Apparel على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Negative Apparel على Shopify",
+    "description": "متجر Shopify لـNegative Apparel، علامة أزياء نسائية: فساتين وأطقم متناسقة وملابس داخلية ومنزلية، وتشكيلات للمقاسات الكبيرة والشتاء، وشريط سفلي للجوال."
+  },
+  "ar/portfolio--neom-wellbeing-shopify-store": {
+    "nav": "متجر NEOM Wellbeing على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر NEOM Wellbeing على Shopify",
+    "description": "متجر Shopify لـNEOM Wellbeing، علامة بريطانية لعطور المنزل: تسوق حسب النوم أو التوتر أو المزاج أو الطاقة، وأداة لتكوين الهدايا، وموزعات عطر، وبرنامج ولاء."
+  },
+  "ar/portfolio--new-era-uk-shopify-store": {
+    "nav": "متجر New Era UK على Shopify للقبعات والملابس",
+    "translatedAt": "2026-11-29",
+    "title": "متجر New Era UK على Shopify للقبعات والملابس",
+    "description": "متجر Shopify لـNew Era UK، متجر صانع القبعات في المملكة المتحدة: تصفح حسب الشكل والرياضة والفريق، مع فلاتر مفصلة وأدلة مقاسات وبرنامج Collectors Club."
+  },
+  "ar/portfolio--newscall-wordpress-website": {
+    "nav": "موقع Newscall على WordPress للبيانات الصحفية",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Newscall على WordPress للبيانات الصحفية",
+    "description": "موقع WordPress لـNewscall، خدمة لتوزيع البيانات الصحفية: الباقات، وشركاء النشر، وخدمات العلاقات العامة وSEO، وغرفة الأخبار، ونماذج العملاء المحتملين."
+  },
+  "ar/portfolio--nurse-hire-onboarding-automation": {
+    "nav": "أتمتة تأهيل الممرضين الجدد",
+    "translatedAt": "2026-11-29",
+    "title": "أتمتة تأهيل الممرضين الجدد",
+    "description": "سير عمل GoHighLevel لتأهيل الممرضين الجدد: مراحل المسار، ومهام الموارد البشرية والعمليات، ومجلدات Drive عبر Zapier، وعقود بتوقيع إلكتروني، ورسائل التدريب."
+  },
+  "ar/portfolio--one-creative-wordpress-website": {
+    "nav": "موقع One Creative على WordPress لتصميم المحتوى",
+    "translatedAt": "2026-11-29",
+    "title": "موقع One Creative على WordPress لتصميم المحتوى",
+    "description": "موقع WordPress لـOne Creative، فريق إبداعي بالاشتراك: صفحة رئيسية يقودها الفيديو، وطريقة العمل، والخدمات، والباقات، والأسئلة الشائعة، وحجز مكالمة."
+  },
+  "ar/portfolio--onieo-shopify-store": {
+    "nav": "متجر Onieo على Shopify للأزياء والأطفال والمنزل",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Onieo على Shopify للأزياء والأطفال والمنزل",
+    "description": "متجر Shopify لـOnieo، متجر أزياء وأسلوب حياة متعدد العلامات: تسوق حسب العلامة والرجال والنساء والأطفال والمنزل، مع مقاسات مخصصة وشريط سفلي للجوال."
+  },
+  "ar/portfolio--optislim-shopify-store": {
+    "nav": "متجر Optislim على Shopify لبدائل الوجبات",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Optislim على Shopify لبدائل الوجبات",
+    "description": "متجر Shopify لـOptislim، علامة أسترالية لبدائل الوجبات: تسوق حسب الهدف، وباقات مخفوقات اشترِ 3 واحصل على 1 مجانًا، وأداة لاختيار النكهات، وأدلة VLCD وLCD."
+  },
+  "ar/portfolio--panache-shopify-store": {
+    "nav": "متجر Panache Apparel على Shopify",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Panache Apparel على Shopify",
+    "description": "متجر Shopify لـPanache Apparel، علامة باكستانية للملابس النسائية الجاهزة: تشكيلات موسمية وأزياء غربية وأطفال، مع مراجعات وتسوق بالفيديو وتعدد العملات."
+  },
+  "ar/portfolio--performance-marketing-video-ads": {
+    "nav": "إعلانات فيديو للتسويق القائم على الأداء",
+    "translatedAt": "2026-11-29",
+    "title": "إعلانات فيديو للتسويق القائم على الأداء",
+    "description": "شاهد مجموعة Pixel2Tech من عشرة فيديوهات إعلانية للتسويق بالأداء، مع تشغيل الفيديو كاملًا بالصوت، وقارن بين البدايات والإيقاع والرسائل في كل إعلان منها."
+  },
+  "ar/portfolio--petal-paints-social-media-posts": {
+    "nav": "تصاميم منشورات التواصل الاجتماعي لـPetal Paints",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم منشورات التواصل الاجتماعي لـPetal Paints",
+    "description": "11 تصميمًا لمنشورات وسائل التواصل الاجتماعي لـPetal Paints، تجمع الصور المعمارية ورسائل المنتجات مع هوية Petal باللونين الأحمر والأزرق."
+  },
+  "ar/portfolio--petpads-shopify-store": {
+    "nav": "متجر PetsWorld على Shopify لفوط الكلاب والقطط",
+    "translatedAt": "2026-11-29",
+    "title": "متجر PetsWorld على Shopify لفوط الكلاب والقطط",
+    "description": "متجر Shopify لـPetsWorld، علامة أمريكية لفوط الحيوانات: فوط حسب الحجم والامتصاص، وسعر لكل قطعة، واشتراكات Autoship، ومكافآت PetsWorld+، والبيع بالجملة."
+  },
+  "ar/portfolio--rag-document-assistant": {
+    "nav": "مساعد RAG لمستندات PDF في الخدمات اللوجستية",
+    "translatedAt": "2026-11-29",
+    "title": "مساعد RAG لمستندات PDF في الخدمات اللوجستية",
+    "description": "مساعد ذكاء اصطناعي بالاسترجاع المعزز يجيب عن الأسئلة من مستندات PDF لشركة لوجستية، ويحلل الملفات ويتحقق منها قبل فهرستها في قاعدة البيانات."
+  },
+  "ar/portfolio--reacon-group-website": {
+    "nav": "موقع Reacon Group المخصص للطباعة والبريد B2B",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Reacon Group المخصص للطباعة والبريد B2B",
+    "description": "موقع مخصص لـReacon Group، شركة للطباعة والتغليف والبريد في سيدني: خطوط الخدمات، وصفحات القطاعات، وروابط الشركات الشقيقة، ودعوة لبدء طلب."
+  },
+  "ar/portfolio--real-estate-email-outreach-engine": {
+    "nav": "أتمتة حملات البريد الإلكتروني للعقارات",
+    "translatedAt": "2026-11-29",
+    "title": "أتمتة حملات البريد الإلكتروني للعقارات",
+    "description": "خمسة مسارات عمل على n8n لوكالة عقارية: جلب العملاء المحتملين من Apollo، ومزامنة قائمة العقارات، وتواصل يومي، وتقييم التفاعل في HubSpot، والمتابعات."
+  },
+  "ar/portfolio--red-winged-media-wordpress-website": {
+    "nav": "موقع Redwinged Media على WordPress من صفحة واحدة",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Redwinged Media على WordPress من صفحة واحدة",
+    "description": "موقع WordPress وBricks بنظام White Label لـRedwinged Media، وكالة إعلانات: تخطيط من صفحة واحدة، وجدول مقارنة، ومبدّل أسعار، وأسئلة شائعة، ودخول العملاء."
+  },
+  "ar/portfolio--reddit-market-research-agent": {
+    "nav": "وكيل ذكاء اصطناعي لأبحاث السوق على Reddit في n8n",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل ذكاء اصطناعي لأبحاث السوق على Reddit في n8n",
+    "description": "وكيل على n8n يبحث في Reddit، ويحتفظ بالمنشورات ذات الصلة، ويسجل الملخصات وأفكار الأعمال والمشاعر في Google Sheets، ويوجهها إلى Slack أو Gmail."
+  },
+  "ar/portfolio--rios-shopify-store": {
+    "nav": "متجر RIOS على Shopify لمستحضرات التجميل والعناية بالبشرة",
+    "translatedAt": "2026-11-29",
+    "title": "متجر RIOS على Shopify لمستحضرات التجميل والعناية بالبشرة",
+    "description": "متجر Shopify لـRIOS، متجر تجميل وملابس داخلية متعدد العلامات في باكستان: بحث حسب الفئة، وقوائم مفصلة، وفلاتر للعلامات، ومقارنة المنتجات، والشراء السريع."
+  },
+  "ar/portfolio--rsvlts-shopify-store": {
+    "nav": "متجر RSVLTS على Shopify لملابس المعجبين",
+    "translatedAt": "2026-11-29",
+    "title": "متجر RSVLTS على Shopify لملابس المعجبين",
+    "description": "بناء Shopify بنظام White Label لـRSVLTS، علامة ملابس مرخصة للمعجبين: تسوق حسب العالم من A إلى Z، وإصدارات موسمية، وخط غولف، ومكافآت، وAfterpay، وقوائم أمنيات."
+  },
+  "ar/portfolio--shahzeb-saeed-shopify-store": {
+    "nav": "متجر Shopify لعلامة Shahzeb Saeed",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Shahzeb Saeed",
+    "description": "متجر Shopify لعلامة Shahzeb Saeed الباكستانية للأزياء الرجالية: قمصان رسمية وكاجوال وبولو وأزياء شرقية وبدلات، مع التسوق حسب السعر والخصم."
+  },
+  "ar/portfolio--short-form-social-media-videos": {
+    "nav": "إنتاج فيديوهات قصيرة لوسائل التواصل الاجتماعي",
+    "translatedAt": "2026-11-29",
+    "title": "إنتاج فيديوهات قصيرة لوسائل التواصل الاجتماعي",
+    "description": "عشرة فيديوهات عمودية لوسائل التواصل الاجتماعي، من مقاطع البودكاست إلى قصص الحديث المباشر للكاميرا. شاهد المجموعة كاملة في أعمال Pixel2Tech."
+  },
+  "ar/portfolio--skin-care-social-media-creatives": {
+    "nav": "تصاميم التواصل الاجتماعي للعناية بالبشرة",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم التواصل الاجتماعي للعناية بالبشرة",
+    "description": "منشورات تواصل اجتماعي لعلامات العناية بالبشرة: إطلاق منتجات وأدلة روتين خطوة بخطوة ولقطات منتجات بارزة، مصممة لـ Instagram وإعلانات Meta."
+  },
+  "ar/portfolio--skin-deep-shopify-store": {
+    "nav": "متجر Shopify لعلامة Skin Deep للعناية الطبيعية بالبشرة",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Skin Deep للعناية الطبيعية بالبشرة",
+    "description": "متجر Shopify لعلامة Skin Deep للعناية الطبيعية بالبشرة: تسوق حسب المنتج أو مشكلة البشرة، وعرض لتكوين مجموعتك بنفسك، ومجموعات توفير وصفحات للجوال أولًا."
+  },
+  "ar/portfolio--sms-ai-lead-nurture-real-estate": {
+    "nav": "رعاية العملاء المحتملين عبر SMS بالذكاء الاصطناعي للعقارات",
+    "translatedAt": "2026-11-29",
+    "title": "رعاية العملاء المحتملين عبر SMS بالذكاء الاصطناعي للعقارات",
+    "description": "نظام على n8n لفريق عقاري: يرد OpenAI على العملاء المحتملين عبر SMS ويؤهلهم، ويحوّل المهتمين إلى وكيل في Lofty CRM ويعيد مراسلة من لم يردوا."
+  },
+  "ar/portfolio--social-media-and-ad-creative-collection": {
+    "nav": "تصاميم وسائل التواصل الاجتماعي والإعلانات، المجموعة 1",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم وسائل التواصل الاجتماعي والإعلانات، المجموعة 1",
+    "description": "مجموعة من منشورات التواصل الاجتماعي وتصاميم الإعلانات لعلامات التجميل والعناية بالبشرة والأزياء والملابس وأسلوب الحياة، مصممة لـ Meta وInstagram وTikTok."
+  },
+  "ar/portfolio--social-media-and-ad-creative-collection-2": {
+    "nav": "تصاميم وسائل التواصل الاجتماعي والإعلانات، المجموعة 2",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم وسائل التواصل الاجتماعي والإعلانات، المجموعة 2",
+    "description": "المجموعة الثانية المختارة من تصاميم التواصل الاجتماعي والإعلانات الثابتة في أعمال التصميم لدى Pixel2Tech، مع معاينات مكبّرة لكل تصميم."
+  },
+  "ar/portfolio--solar-lighting-designs-wordpress-website": {
+    "nav": "موقع Solar Lighting Designs",
+    "translatedAt": "2026-11-29",
+    "title": "موقع Solar Lighting Designs",
+    "description": "موقع WordPress لشركة Solar Lighting Designs الأسترالية للإنارة الشمسية: منتجات حسب الاستخدام، وصفحات مشاريع، وأسئلة شائعة، وسلة لطلب عروض الأسعار."
+  },
+  "ar/portfolio--sputnik-footwear-shopify-store": {
+    "nav": "متجر Shopify لعلامة Sputnik Footwear",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Sputnik Footwear",
+    "description": "متجر Shopify لعلامة Sputnik Footwear: تشكيلات أحذية رجالية ونسائية، وفلاتر للون والمقاس والنوع والسعر، وأزرار مقاسات، وجدول مقاسات، وتنبيهات المخزون."
+  },
+  "ar/portfolio--starlet-shopify-store": {
+    "nav": "متجر Shopify لعلامة Starlet للأحذية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Starlet للأحذية",
+    "description": "متجر Shopify لعلامة Starlet Shoes: أحذية للرجال والنساء والأطفال وعطور، وروابط فئات تتصدرها الصور، وشارات التخفيض، وقائمة أمنيات، وتتبع الطلبات."
+  },
+  "ar/portfolio--sweet-temptation-logo-menu-design": {
+    "nav": "هوية Sweet Temptation وتصاميم الإطلاق",
+    "translatedAt": "2026-11-29",
+    "title": "هوية Sweet Temptation وتصاميم الإطلاق",
+    "description": "شعار وتصميم قوائم وإعلانات ومنشورات تواصل اجتماعي لعميلنا في المملكة المتحدة Sweet Temptation، بما في ذلك تصاميم لمشروبات أُطلقت حديثًا."
+  },
+  "ar/portfolio--swishtag-social-media-management": {
+    "nav": "إدارة وسائل التواصل الاجتماعي لـ Swishtag",
+    "translatedAt": "2026-11-29",
+    "title": "إدارة وسائل التواصل الاجتماعي لـ Swishtag",
+    "description": "إدارة وسائل التواصل الاجتماعي لـ Swishtag من Pixel2Tech: تخطيط المحتوى، والرسومات الثابتة، وفيديوهات قصيرة لوسائل التواصل الاجتماعي."
+  },
+  "ar/portfolio--taylor-stitch-shopify-store": {
+    "nav": "متجر Shopify لعلامة Taylor Stitch",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Taylor Stitch",
+    "description": "بناء Shopify بنظام White Label لعلامة Taylor Stitch الرجالية: تسوق حسب الفئة والقصّة، وتخفيضات Last Call، ومدونة Dispatch، وFit Finder، وبطاقات الهدايا."
+  },
+  "ar/portfolio--telehealth-org-wordpress-website": {
+    "nav": "Telehealth.org: منصة WordPress للأطباء والممارسين",
+    "translatedAt": "2026-11-29",
+    "title": "Telehealth.org: منصة WordPress للأطباء والممارسين",
+    "description": "موقع WordPress لـ Telehealth.org، منصة تعليم الرعاية الصحية عن بُعد للممارسين: دورات وندوات عند الطلب، وأخبار حسب الموضوع، ونشرة إخبارية وتسجيل دخول."
+  },
+  "ar/portfolio--the-cambridge-shop-shopify-store": {
+    "nav": "متجر Shopify لعلامة Cambridge للأزياء الرجالية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Cambridge للأزياء الرجالية",
+    "description": "متجر Shopify لعلامة Cambridge الباكستانية للأزياء الرجالية: أزياء غربية وخط Mashriq للأزياء الشرقية، وأسعار بعملات متعددة ومواصفات مفصلة للمنتجات."
+  },
+  "ar/portfolio--the-linen-company-shopify-store": {
+    "nav": "متجر Shopify لعلامة The Linen Company",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة The Linen Company",
+    "description": "متجر Shopify لعلامة The Linen Company وخطها loomé: مفروشات حسب عدد الخيوط، ومنتجات الحمام، وعطور المنزل، وأزياء نسائية، مع مؤقتات العروض وجداول المقاسات."
+  },
+  "ar/portfolio--threads-and-motifs-shopify-store": {
+    "nav": "متجر Shopify لعلامة Threads & Motifs",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Threads & Motifs",
+    "description": "متجر Shopify لعلامة Threads & Motifs الباكستانية للأزياء الرسمية: أزياء رسمية فاخرة، وأزياء عرائس، وملابس جاهزة، وقماش لون غير مخيط، مع خيارات التوصيل."
+  },
+  "ar/portfolio--ugc-video-ad-pipeline": {
+    "nav": "خط إنتاج إعلانات فيديو UGC بمقاطع الذكاء الاصطناعي",
+    "translatedAt": "2026-11-29",
+    "title": "خط إنتاج إعلانات فيديو UGC بمقاطع الذكاء الاصطناعي",
+    "description": "خط إنتاج على n8n لعلامة عناية بالبشرة يحوّل قائمة موجزات إعلانية إلى نصوص بالذكاء الاصطناعي وثلاثة مقاطع مولّدة وفيديو بأسلوب UGC محفوظ في Drive."
+  },
+  "ar/portfolio--ugc-video-ads": {
+    "nav": "إعلانات فيديو UGC لعلامات البيع المباشر للمستهلك",
+    "translatedAt": "2026-11-29",
+    "title": "إعلانات فيديو UGC لعلامات البيع المباشر للمستهلك",
+    "description": "إعلانات فيديو عمودية بأسلوب UGC لعلامات DTC والتجارة الإلكترونية: لقطات صناع المحتوى ولقطات قريبة للمنتج وافتتاحيات نصية لـ Meta وInstagram وTikTok."
+  },
+  "ar/portfolio--unze-london-shopify-store": {
+    "nav": "متجر Shopify لعلامة Unze London للأحذية والحقائب",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Unze London للأحذية والحقائب",
+    "description": "متجر Shopify لعلامة Unze London: مداخل للنساء والرجال والأولاد والبنات، وقوائم مفصلة للأحذية والحقائب والملابس، وقائمة أمنيات، وعينات صور، وأقساط."
+  },
+  "ar/portfolio--urban-sole-shopify-store": {
+    "nav": "متجر Shopify لعلامة Urbansole للأحذية والحقائب",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Urbansole للأحذية والحقائب",
+    "description": "متجر Shopify لعلامة Urbansole الباكستانية للأحذية: أحذية للرجال والنساء والأطفال، وتسوق حسب الخصم، وجداول مقاسات، وأقساط في صفحات المنتجات."
+  },
+  "ar/portfolio--vestirde-shopify-store": {
+    "nav": "متجر Shopify لعلامة Vestir De للملابس الرجالية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Vestir De للملابس الرجالية",
+    "description": "متجر Shopify لعلامة Vestir De الباكستانية للملابس: بوسكي وكتان رجالي غير مخيط، وكورتا مخيطة، وشالات، وأزياء نسائية، ودفع بالأقساط."
+  },
+  "ar/portfolio--video-auto-posting-pipeline": {
+    "nav": "خط النشر التلقائي للفيديو على Make.com",
+    "translatedAt": "2026-11-29",
+    "title": "خط النشر التلقائي للفيديو على Make.com",
+    "description": "ثلاثة سيناريوهات على Make.com بنيناها لصانع محتوى: تصنيف الفيديوهات الجديدة بـ Deepgram وGPT، وكتابة التعليقات والوسوم، ثم نشرها على كل المنصات."
+  },
+  "ar/portfolio--vip-talking-head-videos": {
+    "nav": "مونتاج فيديوهات الحديث المباشر للكاميرا للمؤسسين",
+    "translatedAt": "2026-11-29",
+    "title": "مونتاج فيديوهات الحديث المباشر للكاميرا للمؤسسين",
+    "description": "فيديوهات عمودية للحديث المباشر للكاميرا للمؤسسين والمدربين والعلامات الشخصية: قطعات محكمة ونصوص على الشاشة وموشن جرافيك لـ Reels وTikTok وShorts."
+  },
+  "ar/portfolio--voice-reservation-agent": {
+    "nav": "وكيل صوتي بالذكاء الاصطناعي لحجوزات مطعم",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل صوتي بالذكاء الاصطناعي لحجوزات مطعم",
+    "description": "وكيل صوتي على ElevenLabs لمطعم يجمع تفاصيل الحجز، ويسجلها في Google Sheets، ويتحقق من Google Calendar عبر وكيل ذكاء اصطناعي على n8n."
+  },
+  "ar/portfolio--wedding-video-and-reel-editing": {
+    "nav": "مونتاج فيديوهات الأعراس ومقاطع Reels",
+    "translatedAt": "2026-11-29",
+    "title": "مونتاج فيديوهات الأعراس ومقاطع Reels",
+    "description": "28 فيلم زفاف ومقطع Reel بمونتاج Pixel2Tech: صور العروس، وجلسات العروسين، ومراسم النكاح والكنيسة، ووصول البارات، بنسبتي 16:9 و9:16."
+  },
+  "ar/portfolio--whatsapp-restaurant-assistant": {
+    "nav": "مساعد ذكاء اصطناعي على WhatsApp لمطعم",
+    "translatedAt": "2026-11-29",
+    "title": "مساعد ذكاء اصطناعي على WhatsApp لمطعم",
+    "description": "مساعد على WhatsApp مبني على n8n لمطعم، يجيب عن أسئلة القائمة والأسعار من الرسائل النصية والصوتية والصور، باستخدام قائمة في Google Docs."
+  },
+  "ar/portfolio--workshop-booking-and-coach-onboarding": {
+    "nav": "تدفق حجز ورش العمل وتهيئة المدربين",
+    "translatedAt": "2026-11-29",
+    "title": "تدفق حجز ورش العمل وتهيئة المدربين",
+    "description": "تدفق على n8n تشغّله حجوزات GoHighLevel: رسائل للضيوف، ومجلد Drive وورقة عمل لكل ضيف، ورسائل NDA، وتعيين المدرب، وخطوات قبل 24 ساعة و30 دقيقة."
+  },
+  "ar/portfolio--youtube-content-research-agent": {
+    "nav": "وكيل بحث محتوى YouTube على n8n",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل بحث محتوى YouTube على n8n",
+    "description": "وكيل على n8n يجمع فيديوهات YouTube ونصوصها عبر Apify، ثم يستخدم OpenAI لاستخراج المفاهيم والموضوعات وزوايا المحتوى الرئيسية إلى Google Sheets."
+  },
+  "ar/portfolio--youtube-shorts-posting-agent": {
+    "nav": "وكيل ذكاء اصطناعي لنشر YouTube Shorts",
+    "translatedAt": "2026-11-29",
+    "title": "وكيل ذكاء اصطناعي لنشر YouTube Shorts",
+    "description": "سير عمل على n8n يبحث في موضوع، ويولّد فيديو قصيرًا عبر Decart، وينتظر اكتمال التصيير، ويرفعه إلى YouTube ويسجله في جدول بيانات."
+  },
+  "ar/portfolio--youtube-thumbnail-designs": {
+    "nav": "تصاميم الصور المصغرة لـ YouTube",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم الصور المصغرة لـ YouTube",
+    "description": "استكشف 36 تصميمًا لصور YouTube المصغرة، تشمل تخطيطات للبودكاست والمقابلات والأعمال والألعاب والتقنية والأفلام الوثائقية."
+  },
+  "ar/portfolio--youtube-thumbnail-designs-2": {
+    "nav": "تصاميم الصور المصغرة لـ YouTube، المجموعة 2",
+    "translatedAt": "2026-11-29",
+    "title": "تصاميم الصور المصغرة لـ YouTube، المجموعة 2",
+    "description": "مجموعة ثانية من 21 تصميمًا أفقيًا لصور YouTube المصغرة، تضم صور أشخاص درامية وعناوين جريئة وتكوينات سينمائية وخلفيات داكنة."
+  },
+  "ar/portfolio--zay-beauty-shopify-store": {
+    "nav": "متجر Shopify لعلامة Zay Beauty للمكياج",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Zay Beauty للمكياج",
+    "description": "متجر Shopify لعلامة Zay Beauty الباكستانية للمكياج: الوجه والعيون والشفاه والأدوات، مع عينات الدرجات، وفيديو قابل للتسوق، وإضافات الروتين، وعروض المجموعات."
+  },
+  "ar/portfolio--zeen-woman-shopify-store": {
+    "nav": "متجر Shopify لعلامة Zeen للأزياء النسائية",
+    "translatedAt": "2026-11-29",
+    "title": "متجر Shopify لعلامة Zeen للأزياء النسائية",
+    "description": "متجر Shopify لعلامة Zeen الباكستانية للأزياء النسائية: مجموعات الملابس الجاهزة وغير المخيطة، وتسميات القماش على كل بطاقة، وطرق عرض مرنة للشبكة."
+  },
+  "ar/portfolio--zoho-crm-mailerlite-demo-booking": {
+    "nav": "Zaps لحجز العروض التوضيحية من Zoho CRM إلى MailerLite",
+    "translatedAt": "2026-11-29",
+    "title": "Zaps لحجز العروض التوضيحية من Zoho CRM إلى MailerLite",
+    "description": "Zapان يصنّفان العملاء المحتملين الجدد في Zoho CRM حسب حالة العرض التوضيحي، ويضيفان غير الحاجزين إلى مجموعة مالكهم في MailerLite، ويزيلانهم يوميًا بعد الحجز."
+  },
   "ar/press": {
     "nav": "الصحافة ومعلومات الاستوديو",
     "translatedAt": "2026-11-29",
@@ -334,6 +1180,48 @@
     "translatedAt": "2026-11-29",
     "title": "Superside مقابل Pixel2Tech: الأسعار والشروط",
     "description": "مقارنة بين Superside وPixel2Tech من معلومات منشورة: الاشتراك مقابل عروض أسعار ثابتة للمشاريع، والحدود الدنيا، والالتزام، والخدمات، وبناء المواقع."
+  },
+  "ar/terms-and-conditions": {
+    "nav": "الشروط والأحكام",
+    "translatedAt": "2026-11-29",
+    "title": "الشروط والأحكام",
+    "description": "الشروط التي تسري عند استخدامك pixel2tech.com أو تعاقدك مع Pixel2Tech على أعمال التصميم أو الويب أو الأتمتة أو الفيديو، بما فيها الدفع والملكية والمسؤولية."
+  },
+  "ar/trust-center": {
+    "nav": "مركز الثقة وحماية بيانات العملاء",
+    "translatedAt": "2026-11-29",
+    "title": "مركز الثقة وحماية بيانات العملاء",
+    "description": "كيف تحمي Pixel2Tech بيانات العملاء وبيانات تسجيل الدخول، ومتى تملك الملفات، وكيف تعمل السرية والمدفوعات وملفات تعريف الارتباط والخصوصية وفق شروطنا."
+  },
+  "ar/usama-farooq": {
+    "nav": "Usama Farooq | الرئيس التنفيذي والمؤسس",
+    "translatedAt": "2026-11-29",
+    "title": "Usama Farooq | الرئيس التنفيذي والمؤسس",
+    "description": "Usama Farooq، الرئيس التنفيذي ومؤسس Pixel2Tech، يجلب لعلامات B2B وSaaS والتجارة الإلكترونية العملاء والإيرادات عبر SEO والإعلانات المدفوعة والتواصل المباشر."
+  },
+  "ar/watch--affinity-law-social-media-ad-creatives--v-1bgdbf7": {
+    "nav": "هل تتحمل جزءًا من الخطأ؟ قد يظل لك حق في المطالبة",
+    "translatedAt": "2026-11-29",
+    "title": "هل تتحمل جزءًا من الخطأ؟ قد يظل لك حق في المطالبة",
+    "description": "هل تتحمل جزءًا من الخطأ؟ قد يظل لك حق في المطالبة: فيديو عمودي (9:16) 2 من 4 ضمن «Affinity Law، تصاميم التواصل الاجتماعي والإعلانات»، مونتاج Pixel2Tech."
+  },
+  "ar/watch--affinity-law-social-media-ad-creatives--v-1hmze9e": {
+    "nav": "قبل العرض الأول ولم يستطع التراجع",
+    "translatedAt": "2026-11-29",
+    "title": "قبل العرض الأول ولم يستطع التراجع",
+    "description": "قبل العرض الأول ولم يستطع التراجع: فيديو عمودي (9:16) رقم 1 من 4 ضمن «Affinity Law، تصاميم التواصل الاجتماعي والإعلانات»، بمونتاج من Pixel2Tech."
+  },
+  "ar/watch--affinity-law-social-media-ad-creatives--v-fr4kvq": {
+    "nav": "ما الذي تتوقعه بعد توكيل محامٍ",
+    "translatedAt": "2026-11-29",
+    "title": "ما الذي تتوقعه بعد توكيل محامٍ",
+    "description": "ما الذي تتوقعه بعد توكيل محامٍ: فيديو عمودي (9:16) رقم 4 من 4 ضمن «Affinity Law، تصاميم التواصل الاجتماعي والإعلانات»، بمونتاج من Pixel2Tech."
+  },
+  "ar/watch--affinity-law-social-media-ad-creatives--v-pf6e3a": {
+    "nav": "شركات التأمين تراجع حساباتك على وسائل التواصل الاجتماعي",
+    "translatedAt": "2026-11-29",
+    "title": "شركات التأمين تراجع حساباتك على وسائل التواصل الاجتماعي",
+    "description": "شركات التأمين تتفقد حساباتك على وسائل التواصل الاجتماعي: فيديو عمودي (9:16) 3 من 4 ضمن «Affinity Law، تصاميم التواصل الاجتماعي والإعلانات»، مونتاج Pixel2Tech."
   },
   "ar/watch--animated-explainer-videos--v-1cyt3rn": {
     "nav": "طباعة متحركة على هيئة فصول",
@@ -1126,6 +2014,12 @@
     "translatedAt": "2026-11-29",
     "title": "مونتاج فيديو زفاف للمصورين والعرسان",
     "description": "خدمات مونتاج فيديو الزفاف للمصورين والعرسان: أفلام ملخص ومونتاج كامل للحفل ومقاطع Reels عمودية من لقطاتك. اطلب عرض سعر ثابتًا ومكتوبًا."
+  },
+  "ar/whats-new": {
+    "nav": "ما الجديد: الخدمات والصفحات والمقالات",
+    "translatedAt": "2026-11-29",
+    "title": "ما الجديد: الخدمات والصفحات والمقالات",
+    "description": "الخدمات والصفحات والمقالات الجديدة من Pixel2Tech، استوديو التصميم والويب والفيديو والأتمتة في لاهور، مع تاريخ إطلاق كل منها على الموقع."
   },
   "ar/white-label-web-development": {
     "nav": "تطوير مواقع White Label",
