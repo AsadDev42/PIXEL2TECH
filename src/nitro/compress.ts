@@ -54,15 +54,43 @@ function addVary(headers: Headers) {
   else if (!/\baccept-encoding\b|\*/i.test(vary)) headers.set("vary", `${vary}, Accept-Encoding`);
 }
 
+/** Render timestamps TanStack writes into every page; they are not content. */
+const RENDER_STAMP = /\bu:\d{10,}\b/g;
+
+/**
+ * HTML pages: browsers keep a copy and revalidate it on every visit
+ * (`no-cache`). The ETag ignores the per-render timestamp, so an unchanged
+ * page answers 304 with no body and the browser reuses its copy at once,
+ * while any new deployment or content change gets a new ETag immediately.
+ */
+async function withHtmlCaching(req: Request, res: Response): Promise<Response> {
+  if (res.status !== 200 || !res.headers.get("content-type")?.startsWith("text/html")) return res;
+  const headers = new Headers(res.headers);
+  headers.set("cache-control", "no-cache");
+  if (req.method !== "GET" || !res.body) {
+    return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+  }
+  const html = await res.text();
+  const digest = await crypto.subtle.digest(
+    "SHA-1",
+    new TextEncoder().encode(html.replace(RENDER_STAMP, "u:0")),
+  );
+  const tag = `W/"${[...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("")}"`;
+  headers.set("etag", tag);
+  addVary(headers);
+  const match = req.headers.get("if-none-match");
+  if (match && match.split(",").some((value) => value.trim() === tag)) {
+    headers.delete("content-length");
+    return new Response(null, { status: 304, headers });
+  }
+  headers.delete("content-length");
+  return new Response(html, { status: 200, statusText: res.statusText, headers });
+}
+
 function compress(req: Request, res: Response): Response {
   // Portfolio media and portfolio HTML share a URL prefix. Keep the long-lived
   // media rules, but revalidate HTML so a deployment cannot leave old chunk URLs
   // cached in the browser for a week.
-  if (res.status === 200 && res.headers.get("content-type")?.startsWith("text/html")) {
-    const headers = new Headers(res.headers);
-    headers.set("cache-control", "no-cache");
-    res = new Response(res.body, { status: res.status, statusText: res.statusText, headers });
-  }
   if (!canCompress(req, res)) return res;
   const headers = new Headers(res.headers);
   // Both representations must vary so shared caches keep their encodings separate.
@@ -86,9 +114,9 @@ const compressPlugin: NitroAppPlugin = (nitroApp) => {
   const next = nitroApp.fetch;
   nitroApp.fetch = (req: Request) => {
     const result = next(req);
-    return result instanceof Promise
-      ? result.then((res) => compress(req, res))
-      : compress(req, result as Response);
+    return Promise.resolve(result).then(async (res) =>
+      compress(req, await withHtmlCaching(req, res as Response)),
+    );
   };
 };
 
