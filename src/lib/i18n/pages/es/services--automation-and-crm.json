@@ -1,0 +1,140 @@
+{
+  "path": "/services/automation-and-crm",
+  "nav": "Automatización y CRM",
+  "title": "Automatización de procesos e implantación de CRM para pymes",
+  "description": "Automatización de procesos e implantación de CRM para pymes: flujos en n8n, Make y Zapier que mueven leads, pedidos y datos entre tus herramientas.",
+  "heading": "Automatización de procesos y CRM que conectan a tu equipo",
+  "intro": "Conecta tus formularios, tus herramientas y tus tareas de seguimiento para que la información llegue a la persona adecuada, con controles de fallos y duplicados.",
+  "sections": [
+    {
+      "heading": "Para quién es",
+      "paragraphs": [
+        "Un equipo que dedica demasiado tiempo a pasar información de una herramienta a otra. Trabajamos con n8n, Make, Zapier y CRM a medida."
+      ]
+    },
+    {
+      "heading": "Un ejemplo de flujo: de la consulta al seguimiento",
+      "paragraphs": [
+        "Las herramientas, los accesos y las pruebas de aceptación se acuerdan en tu alcance."
+      ],
+      "bullets": [
+        "Captar la consulta: Un formulario o una bandeja de entrada acordados.",
+        "Crear el registro en el CRM: Mapear los campos y comprobar duplicados.",
+        "Asignar la siguiente acción: Una tarea con un responsable."
+      ]
+    },
+    {
+      "heading": "Qué incluye la automatización de procesos y CRM",
+      "paragraphs": [
+        "En la automatización de flujos de trabajo y la implantación de CRM, seguimos un proceso desde su disparador hasta el traspaso final. Acordamos qué sistema es el dueño de cada campo, dónde aprueban las personas las decisiones y cómo se detectan los errores, y después creamos las conexiones del alcance con controles de registros duplicados o incompletos."
+      ],
+      "bullets": [
+        "Mapa de flujos de trabajo: Un mapa por escrito del proceso tal como funciona hoy, dónde se pierde tiempo y qué pasos merece la pena automatizar.",
+        "Desarrollo de automatizaciones: Flujos en n8n, Make o Zapier que mueven datos entre tus formularios, tu bandeja de entrada, tu CRM, tu tienda y tus hojas de cálculo.",
+        "Implantación de CRM: Pipelines, campos, fuentes de leads y roles de usuario configurados en tu CRM, o un CRM a medida cuando las herramientas estándar no encajan.",
+        "Asignación y seguimiento de leads: Las nuevas consultas se asignan, etiquetan y siguen automáticamente, para que ninguna se quede sin respuesta.",
+        "Integraciones y webhooks: Conexiones entre herramientas que no tienen una integración ya hecha, desarrolladas sobre sus API.",
+        "Alertas y documentación: Alertas de error y notas en lenguaje claro sobre cómo funciona cada flujo, para que tu equipo no tenga que adivinar."
+      ]
+    },
+    {
+      "heading": "Cuándo te ayuda este servicio",
+      "paragraphs": [
+        "Las consultas llegan por distintos canales, los datos de contacto se copian a mano en un CRM y el seguimiento depende de que alguien se acuerde. Los registros duplicados y los traspasos que se pierden hacen difícil saber qué cliente necesita respuesta o quién debe actuar después."
+      ]
+    },
+    {
+      "heading": "Trabajos relacionados",
+      "paragraphs": ["Algunos proyectos de automatización y CRM de nuestro portfolio."],
+      "bullets": [
+        "Automatización de la consulta a la factura para un estudio creativo: Un flujo conectado para la entrada de consultas, las propuestas, los pasos de facturación y el seguimiento.",
+        "Nurturing de reservas de demos con Zoho CRM y MailerLite: Un flujo que conecta los registros del CRM, la comunicación por email y la reserva de demos."
+      ]
+    },
+    {
+      "heading": "Encaja con tu siguiente paso",
+      "paragraphs": ["Empieza por tu situación. Acordaremos el alcance a partir de ella."],
+      "bullets": [
+        "Startups: Tu pequeño equipo pierde horas en tareas administrativas que debería hacer el software.",
+        "Pequeñas empresas: Los leads llegan por formulario, teléfono y email, y algunos nunca reciben seguimiento.",
+        "Tiendas online: Los datos de pedidos, inventario y clientes se copian a mano entre Shopify y otras herramientas.",
+        "Agencias: Necesitas automatizaciones para tus clientes, o para tus propios informes y procesos de alta."
+      ]
+    },
+    {
+      "heading": "Cómo se desarrolla un proyecto",
+      "paragraphs": [
+        "Revisa registros representativos y casos de fallo antes de activar el flujo. En la entrega se indica el responsable, los accesos necesarios, las alertas y los pasos para pausarlo o corregirlo."
+      ],
+      "bullets": [
+        "Seguimos los traspasos manuales: Seguimos una consulta o una tarea real a través de tus herramientas actuales. La revisión identifica las entradas repetidas, las decisiones de aprobación y la persona responsable en cada traspaso.",
+        "Acordamos los registros y las reglas: Definimos los disparadores, los campos obligatorios y la fuente de verdad de cada registro. Incluimos la gestión de duplicados, los requisitos de consentimiento y las aprobaciones humanas donde el flujo los necesite.",
+        "Conectamos y probamos casos realistas: Creamos las conexiones con el CRM y los pasos automáticos acordados, y después probamos entradas válidas, incompletas y repetidas. Los fallos deben llegar de forma visible a la persona responsable.",
+        "Activamos con una guía de funcionamiento: Tu revisor aprueba los resultados de las pruebas antes de la activación. Explicamos el flujo, las dependencias de acceso y los pasos de recuperación, y la monitorización o los cambios continuos se presupuestan aparte cuando hacen falta."
+      ]
+    },
+    {
+      "heading": "Cómo funcionan nuestros precios",
+      "paragraphs": [
+        "No publicamos una lista de precios, porque el alcance cambia demasiado de un proyecto a otro. Recibes un presupuesto fijo por escrito antes de empezar cualquier trabajo."
+      ],
+      "bullets": [
+        "Llamada gratuita para definir el alcance: Hablamos de tus objetivos, tu audiencia y tu fecha límite antes de recomendar nada o dar una cifra.",
+        "Presupuesto fijo por escrito: Tu propuesta detalla el alcance, el precio, los hitos, las rondas de revisión, la moneda y el calendario. El trabajo empieza cuando la aceptas y se ha pagado el anticipo acordado.",
+        "Los cambios se presupuestan antes: Si pides algo fuera del alcance acordado, lo presupuestamos como trabajo adicional antes de empezarlo.",
+        "Costes de terceros detallados: Hosting, dominios, apps, recursos de stock y herramientas de pago van aparte de nuestros honorarios, salvo que la propuesta diga que están incluidos."
+      ]
+    },
+    {
+      "heading": "Qué influye en tu presupuesto",
+      "paragraphs": [
+        "Las condiciones de pago, las revisiones y la propiedad del trabajo se recogen en nuestros términos y condiciones."
+      ],
+      "bullets": [
+        "Número de flujos de trabajo y de pasos en cada uno",
+        "Qué herramientas hay que conectar y si tienen API",
+        "n8n autoalojado o una plataforma de pago como Make o Zapier",
+        "Implantar un CRM nuevo o poner en orden el que ya tienes",
+        "Migración de datos desde hojas de cálculo o un CRM antiguo"
+      ]
+    },
+    {
+      "heading": "Lecturas recomendadas",
+      "paragraphs": ["Guías relacionadas con la automatización y el CRM."],
+      "bullets": [
+        "Conecta un formulario de contacto con tu CRM: Planifica el mapeo de campos, la asignación de consultas, la gestión de duplicados y las comprobaciones de recuperación.",
+        "Planifica el seguimiento y la asignación de leads: Conecta la captación de consultas con un responsable claro de la respuesta y una siguiente acción.",
+        "Revisa los fallos de las automatizaciones: Detecta los fallos silenciosos y deja claras las responsabilidades de recuperación."
+      ]
+    },
+    {
+      "heading": "Descubre qué puede dejar de hacer a mano tu equipo",
+      "paragraphs": [
+        "Compártenos tu brief. Acordaremos el alcance, la entrega y un presupuesto por escrito."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué tipo de tareas se pueden automatizar?",
+      "a": "Las mejores candidatas son las tareas repetitivas y basadas en reglas que siguen siempre los mismos pasos: pasar los leads de un formulario a un CRM, enviar emails de seguimiento, crear facturas a partir de pedidos, actualizar hojas de cálculo o publicar alertas en Slack. Las tareas que requieren criterio cada vez es mejor dejarlas en manos de personas, con la automatización preparando la información que necesitan."
+    },
+    {
+      "q": "¿Uso n8n, Make o Zapier?",
+      "a": "Zapier es el más sencillo para empezar y tiene más integraciones ya hechas, pero el coste sube con el volumen. Make gestiona lógica más compleja a un precio menor por tarea. n8n se puede autoalojar, lo que encaja con volúmenes altos y con datos que prefieres mantener en tu propio servidor. Te recomendamos uno según el volumen, el presupuesto y quién se encargará del mantenimiento."
+    },
+    {
+      "q": "¿Implantáis un CRM nuevo o trabajáis con el que ya tenemos?",
+      "a": "Las dos cosas. Configuramos y conectamos el CRM que encaja con tu proceso comercial y tu presupuesto, o desarrollamos un CRM a medida cuando las herramientas estándar obligan a tu equipo a buscar apaños. Si ya usas un CRM, ordenamos los pipelines y los campos antes de automatizar nada, para que las automatizaciones trabajen con datos fiables."
+    },
+    {
+      "q": "¿Qué pasa si una automatización falla?",
+      "a": "Las automatizaciones pueden fallar cuando una herramienta conectada cambia su API o alguien cambia el nombre de un campo de un formulario. Añadimos alertas de error para detectar los fallos rápido y documentamos cada flujo para que tu equipo vea qué hace. Los defectos de nuestro trabajo se corrigen dentro del periodo de soporte de tu propuesta, y el mantenimiento continuo se puede presupuestar aparte."
+    },
+    {
+      "q": "¿Cuánto cuesta la automatización de procesos?",
+      "a": "Depende de cuántos flujos necesitas, cuántas herramientas conectan y el volumen con el que funcionan. Las tarifas de las plataformas Zapier o Make, o el hosting de n8n, van aparte de nuestros honorarios de desarrollo. Tras una llamada gratuita para definir el alcance, te enviamos un presupuesto fijo para el desarrollo, con los costes de plataforma previstos detallados para que veas el total."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

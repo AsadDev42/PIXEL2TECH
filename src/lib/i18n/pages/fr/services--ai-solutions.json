@@ -1,0 +1,132 @@
+{
+  "path": "/services/ai-solutions",
+  "nav": "Chatbots et agents IA",
+  "title": "Chatbot IA et agents vocaux pour entreprises",
+  "description": "Chatbot IA, agents vocaux et systèmes RAG qui répondent à vos clients et cherchent dans vos propres documents. Devis fixe après un appel gratuit.",
+  "heading": "Des assistants IA pour les questions du quotidien de votre entreprise",
+  "intro": "Nous développons des chatbots, des agents vocaux et des assistants documentaires autour de tâches définies, avec vérification des sources, règles d'accès et transfert vers un humain.",
+  "sections": [
+    {
+      "heading": "Ce que comprend le développement de votre chatbot IA",
+      "paragraphs": [
+        "Idéal pour : une tâche définie qui peut tirer parti d'une recherche documentaire ou d'un assistant IA. Au programme : chatbots, RAG et agents vocaux.",
+        "Notre développement de chatbots IA et d'agents vocaux part d'informations validées et d'un ensemble de tâches défini. Nous convenons de ce à quoi l'assistant peut répondre, de ce qu'il doit refuser et du moment où il passe la main à une personne, puis nous testons des conversations représentatives et les intégrations prévues avant la mise en service.",
+        "Quand ce service est utile : vos clients posent les mêmes questions par chat et par téléphone, mais une mauvaise réponse sur une politique ou une réservation peut créer plus de travail qu'elle n'en fait gagner. Votre équipe a besoin d'aide pour les conversations courantes tout en gardant la main sur les décisions sensibles."
+      ],
+      "bullets": [
+        "Cadrage des cas d'usage : nous choisissons les questions et les tâches à confier en premier à l'IA, et décidons de ce à quoi l'assistant ne doit jamais répondre seul.",
+        "Assistants pour site web et messageries : un chatbot sur votre site ou vos canaux de messagerie qui répond à partir de vos FAQ, de vos politiques et de vos informations produits.",
+        "Agents vocaux : des assistants téléphoniques qui répondent aux appels courants, prennent des messages ou recueillent les informations de réservation, et transfèrent l'appel à une personne si nécessaire.",
+        "Recherche documentaire (RAG) : un assistant privé qui cherche dans vos documents internes et indique la source de chaque réponse.",
+        "Capture de leads et transfert : des conversations qui recueillent les coordonnées et les envoient vers votre CRM ou votre boîte de réception, avec un chemin clair vers une personne.",
+        "Tests et garde-fous : des questions de test, des réponses de repli et des limites sur ce que dit l'assistant, vérifiées avec vous avant le lancement."
+      ]
+    },
+    {
+      "heading": "Exemple de workflow : une réponse traçable",
+      "paragraphs": [
+        "Les outils, les accès et les critères de recette sont définis dans votre périmètre."
+      ],
+      "bullets": [
+        "Étape 1, poser une question précise : une tâche issue du workflow de votre équipe.",
+        "Étape 2, récupérer les sources autorisées : les documents auxquels cet utilisateur a accès.",
+        "Étape 3, vérifier la réponse et les sources : tester l'exactitude et les réponses de repli utiles."
+      ]
+    },
+    {
+      "heading": "Réalisations associées",
+      "paragraphs": ["Une sélection de projets en lien avec ce service."],
+      "bullets": [
+        "Assistant RAG pour les documents de transport et de logistique : un workflow d'ingestion et de recherche documentaire qui répond aux questions à partir de PDF logistiques.",
+        "Assistant IA WhatsApp pour les questions sur le menu d'un restaurant : un workflow d'assistant WhatsApp pour les conversations avec les clients d'un restaurant.",
+        "Tri des retours clients par l'IA avec Airtable, Slack et Gmail : un workflow qui classe les retours clients entrants et les oriente vers la réponse appropriée."
+      ]
+    },
+    {
+      "heading": "Pour qui est ce service",
+      "paragraphs": ["Partez de votre situation. Nous définirons le périmètre autour d'elle."],
+      "bullets": [
+        "Startups : vous voulez une fonctionnalité IA dans votre produit ou votre parcours de support sans recruter une équipe de machine learning.",
+        "PME : votre équipe répond chaque jour aux mêmes questions par téléphone, e-mail et chat.",
+        "Boutiques en ligne : vos clients posent des questions sur les tailles, la livraison et les retours avant d'acheter, souvent en dehors des heures d'ouverture.",
+        "Agences : vous voulez proposer des assistants IA à vos clients et avez besoin d'une équipe pour les développer."
+      ]
+    },
+    {
+      "heading": "Le déroulement d'un projet",
+      "paragraphs": [
+        "Vérifiez les réponses, le comportement de repli et les transferts vers un humain à partir des exemples convenus. La transmission explique la mise à jour des contenus, l'accès aux canaux, les coûts d'utilisation des fournisseurs et la responsabilité de la relecture des conversations."
+      ],
+      "bullets": [
+        "Fixer les limites de l'assistant : nous choisissons les questions et les tâches à prendre en charge, en nous appuyant sur vos politiques validées. Les décisions sensibles, les demandes non prises en charge et les chemins d'escalade sont définis avant le développement.",
+        "Préparer les connaissances et les connexions : nous organisons les contenus sources convenus et connectons les canaux ou outils métier prévus. Les droits d'accès et les informations clients nécessaires sont revus avec votre équipe.",
+        "Tester les réponses et les transferts vers un humain : vos relecteurs essaient des questions représentatives, des demandes floues et des conversations hors périmètre. Nous vérifions l'utilisation des sources, les réponses de repli et le chemin vers une personne avant validation.",
+        "Mettre en service avec des responsabilités de suivi : nous convenons de la façon dont les modifications de contenus validés et les problèmes de conversation seront examinés. La propriété des canaux, les coûts des fournisseurs et les éventuelles améliorations continues sont documentés dans le périmètre convenu."
+      ]
+    },
+    {
+      "heading": "Comment fonctionnent nos tarifs",
+      "paragraphs": [
+        "Nous ne publions pas de grille tarifaire, car le périmètre varie trop d'un projet à l'autre. Vous recevez un devis fixe par écrit avant tout début de travail."
+      ],
+      "bullets": [
+        "Appel de cadrage gratuit : nous parlons de vos objectifs, de votre audience et de votre échéance avant de recommander quoi que ce soit ou d'avancer un chiffre.",
+        "Devis fixe par écrit : votre proposition précise le périmètre, le prix, les échéances, les cycles de révision, la devise et le calendrier. Le travail commence dès que vous l'acceptez et que l'acompte convenu est réglé.",
+        "Modifications chiffrées d'abord : si vous demandez quelque chose en dehors du périmètre convenu, nous le chiffrons comme travail supplémentaire avant de le commencer.",
+        "Coûts tiers listés : hébergement, noms de domaine, applications, ressources stock et outils payants sont en dehors de nos honoraires, sauf si la proposition indique qu'ils sont inclus."
+      ]
+    },
+    {
+      "heading": "Ce qui fait varier votre devis",
+      "paragraphs": [
+        "Les conditions de paiement, les révisions et la propriété sont détaillées dans nos conditions générales."
+      ],
+      "bullets": [
+        "Chat, voix ou les deux, et sur quels canaux",
+        "Le volume de contenu sur lequel l'assistant s'appuie pour répondre",
+        "Les intégrations avec votre CRM, votre agenda ou votre service d'assistance",
+        "Le volume de conversations et les frais d'utilisation du fournisseur d'IA",
+        "Les étapes de vérification et de validation pour les secteurs réglementés"
+      ]
+    },
+    {
+      "heading": "Pour aller plus loin",
+      "paragraphs": ["Nos guides sur le sujet."],
+      "bullets": [
+        "Coût d'un chatbot IA pour une PME : acheter ou développer, ce que coûte réellement un chatbot.",
+        "Réceptionnistes IA pour cabinets d'avocats : la mise en place de l'accueil des demandes, et ce que l'ABA Formal Opinion 512 implique.",
+        "Automatiser le suivi et l'attribution des leads : faire en sorte que chaque demande reçue par une PME obtienne une réponse rapide."
+      ]
+    },
+    {
+      "heading": "Découvrez où l'IA a sa place dans votre entreprise",
+      "paragraphs": [
+        "Partagez votre brief. Nous conviendrons ensemble du périmètre, de la livraison et d'un devis écrit.",
+        "Une seule équipe, entièrement en interne : design, développement web, vidéo et automatisation. Note client de 4,9 et plus de 140 projets livrés."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Que peut faire un chatbot IA pour une PME ?",
+      "a": "Il peut répondre aux questions récurrentes sur les prix, les horaires, la livraison, les retours ou les services, recueillir les coordonnées des nouveaux leads et transférer les conversations complexes ou sensibles à une personne. Les meilleurs résultats viennent d'une mission étroite et bien définie, avec de bons contenus sources, plutôt que de vouloir tout traiter dès le premier jour."
+    },
+    {
+      "q": "Qu'est-ce que le RAG ?",
+      "a": "Le RAG, ou génération augmentée par la recherche (retrieval-augmented generation), signifie que l'IA cherche les passages pertinents dans vos propres documents avant de répondre, au lieu de s'appuyer uniquement sur ce que le modèle a appris pendant son entraînement. Les réponses restent ainsi liées à vos politiques et à vos informations produits réelles, et il devient possible d'indiquer la source de chaque réponse."
+    },
+    {
+      "q": "Un chatbot IA va-t-il inventer des réponses ?",
+      "a": "Les modèles d'IA peuvent donner des réponses fausses avec assurance, c'est pourquoi nous concevons l'assistant pour l'éviter : il répond à partir des contenus que vous validez, dit quand il ne sait pas et passe la main à une personne pour tout ce qui sort de son périmètre. Nous le testons avec de vraies questions avant le lancement. Aucun système d'IA n'est exempt d'erreurs, et les sujets sensibles doivent donc toujours comporter une étape de vérification humaine."
+    },
+    {
+      "q": "Combien coûte un chatbot IA ?",
+      "a": "Le coût dépend des canaux, du volume de contenu utilisé par l'assistant, des intégrations nécessaires et du nombre de conversations traitées. Nos frais de développement font l'objet d'un prix fixe après un appel de cadrage gratuit. Les frais d'utilisation du fournisseur d'IA et de la plateforme sont à part et dépendent du volume, et nous les estimons dans la proposition."
+    },
+    {
+      "q": "Que deviennent nos données ?",
+      "a": "Avant le développement, nous vous montrons où vont vos données : quel fournisseur d'IA les traite, ce qui est stocké et qui peut consulter l'historique des conversations. Nous limitons les sources de l'assistant aux contenus que vous validez et évitons d'envoyer des données sensibles lorsque ce n'est pas nécessaire. Dans les secteurs réglementés comme le droit ou la santé, faites valider la configuration par votre conseiller en conformité avant le lancement."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

@@ -1,0 +1,133 @@
+{
+  "path": "/services/automation-and-crm",
+  "nav": "Automatisering en CRM",
+  "title": "Workflow automatisering en CRM inrichten voor het mkb",
+  "description": "Workflow automatisering en CRM inrichten voor kleine bedrijven: n8n, Make en Zapier die leads, bestellingen en data automatisch tussen je tools verplaatsen.",
+  "heading": "Automatisering en CRM die je team verbinden",
+  "intro": "Verbind je formulieren, tools en opvolgtaken zodat informatie bij de juiste persoon terechtkomt, met controles op fouten en dubbele gegevens.",
+  "sections": [
+    {
+      "heading": "Wanneer deze dienst helpt",
+      "paragraphs": [
+        "Aanvragen komen binnen via verschillende kanalen, contactgegevens worden handmatig in een CRM gezet en opvolging hangt af van iemand die eraan denkt. Dubbele records en gemiste overdrachten maken het lastig om te zien welke klant een reactie nodig heeft of wie de volgende stap moet zetten.",
+        "Geschikt voor: een team dat te veel tijd kwijt is aan het verplaatsen van informatie tussen tools.",
+        "Kern van deze dienst: n8n, Make, Zapier en maatwerk-CRM."
+      ]
+    },
+    {
+      "heading": "Voorbeeldworkflow: van aanvraag tot opvolging",
+      "paragraphs": ["Tools, toegang en acceptatiecontroles spreken we af in je scope."],
+      "bullets": [
+        "Leg de aanvraag vast: via een afgesproken formulier of inbox.",
+        "Maak het CRM-record aan: koppel velden en controleer op dubbele records.",
+        "Wijs de volgende actie toe: een taak met een eigenaar."
+      ]
+    },
+    {
+      "heading": "Wat je krijgt bij workflow automatisering en CRM",
+      "paragraphs": [
+        "Voor workflowautomatisering en CRM-inrichting volgen we één proces van de trigger tot de laatste overdracht. We spreken af welk systeem eigenaar is van elk veld, waar mensen beslissingen goedkeuren en hoe fouten zichtbaar worden, en bouwen daarna de afgesproken koppelingen met controles op dubbele of onvolledige records."
+      ],
+      "bullets": [
+        "Workflows in kaart brengen: een schriftelijke kaart van het proces zoals het nu loopt, waar tijd verloren gaat en welke stappen het automatiseren waard zijn.",
+        "Automatiseringen bouwen: workflows in n8n, Make of Zapier die data verplaatsen tussen je formulieren, inbox, CRM, webshop en spreadsheets.",
+        "CRM inrichten: pipelines, velden, leadbronnen en gebruikersrollen in je CRM, of een maatwerk-CRM als standaardtools niet passen.",
+        "Leadroutering en opvolging: nieuwe aanvragen worden automatisch toegewezen, gelabeld en opgevolgd, zodat er geen enkele onbeantwoord blijft.",
+        "Integraties en webhooks: koppelingen tussen tools zonder kant-en-klare integratie, gebouwd op hun API's.",
+        "Meldingen en documentatie: foutmeldingen en notities in begrijpelijke taal over hoe elke workflow werkt, zodat je team niet hoeft te gissen."
+      ]
+    },
+    {
+      "heading": "Relevant projectwerk",
+      "bullets": [
+        "Automatisering van aanvraag tot factuur voor een creatieve studio: een samenhangende workflow voor het binnenkomen van aanvragen, offertes, factuurstappen en opvolging.",
+        "Zoho CRM en MailerLite voor het opvolgen van demoafspraken: een workflow die CRM-records, e-mailcommunicatie en het boeken van demo's met elkaar verbindt."
+      ]
+    },
+    {
+      "heading": "Past dit bij jouw volgende stap?",
+      "paragraphs": ["Begin bij je eigen situatie. Daar stemmen we de scope op af."],
+      "bullets": [
+        "Startups: je kleine team besteedt uren aan administratief werk dat software zou moeten doen.",
+        "Kleine bedrijven: leads komen binnen via formulier, telefoon en e-mail, en sommige worden nooit opgevolgd.",
+        "Webshops: bestel-, voorraad- en klantgegevens worden met de hand gekopieerd tussen Shopify en andere tools.",
+        "Bureaus: je hebt automatiseringen nodig voor klanten, of voor je eigen rapportages en onboarding."
+      ]
+    },
+    {
+      "heading": "Zo verloopt een project",
+      "paragraphs": [
+        "Beoordeel representatieve records en foutgevallen voordat de workflow aangaat. In de overdracht staan de eigenaar, de benodigde toegang, de meldingen en de stappen om de workflow te pauzeren of te corrigeren."
+      ],
+      "bullets": [
+        "De handmatige overdrachten volgen: we volgen een echte aanvraag of taak door je bestaande tools. Zo zien we dubbel invoerwerk, goedkeuringsbeslissingen en wie bij elke overdracht verantwoordelijk is.",
+        "Records en regels afspreken: we leggen triggers, verplichte velden en de bron van waarheid voor elk record vast. Afhandeling van dubbele records, toestemmingseisen en menselijke goedkeuringen nemen we mee waar de workflow dat vraagt.",
+        "Koppelen en realistische gevallen testen: we bouwen de afgesproken CRM-koppelingen en geautomatiseerde stappen en testen daarna geldige, ontbrekende en herhaalde input. Fouten moeten een zichtbare route naar de verantwoordelijke persoon hebben.",
+        "Activeren met een handleiding: je reviewer keurt de testresultaten goed vóór de activering. We lichten de workflow, de afhankelijkheden van toegang en de herstelstappen toe; monitoring of doorlopende wijzigingen scopen we apart waar nodig."
+      ]
+    },
+    {
+      "heading": "Hoe onze prijzen werken",
+      "paragraphs": [
+        "We publiceren geen prijslijst, omdat de scope per project te sterk verschilt. Je krijgt een vaste offerte op papier voordat er werk begint."
+      ],
+      "bullets": [
+        "Gratis scopinggesprek: we bespreken je doelen, doelgroep en deadline voordat we iets aanraden of een bedrag noemen.",
+        "Vaste offerte op papier: je voorstel legt de scope, prijs, mijlpalen, feedbackrondes, valuta en planning vast. Het werk start zodra je akkoord geeft en een eventueel afgesproken aanbetaling is voldaan.",
+        "Wijzigingen eerst geoffreerd: vraag je iets buiten de afgesproken scope, dan offreren we dat als extra werk voordat we eraan beginnen.",
+        "Kosten van derden vermeld: hosting, domeinen, apps, stockmateriaal en betaalde tools staan los van ons honorarium, tenzij het voorstel zegt dat ze zijn inbegrepen."
+      ]
+    },
+    {
+      "heading": "Wat je offerte beïnvloedt",
+      "paragraphs": [
+        "Betalingsvoorwaarden, revisies en eigendom staan in onze algemene voorwaarden."
+      ],
+      "bullets": [
+        "Het aantal workflows en de stappen in elke workflow",
+        "Welke tools gekoppeld moeten worden en of ze een API hebben",
+        "Zelf gehoste n8n of een betaald platform zoals Make of Zapier",
+        "Een nieuwe CRM-inrichting, of het opschonen van je huidige CRM",
+        "Datamigratie vanuit spreadsheets of een oud CRM"
+      ]
+    },
+    {
+      "heading": "Verder lezen",
+      "bullets": [
+        "Een contactformulier aan je CRM koppelen: plan het koppelen van velden, het routeren van aanvragen, de afhandeling van dubbele records en herstelcontroles.",
+        "Opvolging en routering van leads plannen: verbind het binnenkomen van aanvragen met een duidelijke eigenaar en volgende actie.",
+        "Fouten in automatiseringen beoordelen: spoor stille fouten op en maak duidelijk wie verantwoordelijk is voor herstel."
+      ]
+    },
+    {
+      "heading": "Ontdek wat je team niet meer met de hand hoeft te doen",
+      "paragraphs": [
+        "Deel je briefing. We spreken de scope, de oplevering en een schriftelijke offerte af.",
+        "Eén team, alles in eigen huis: design, webontwikkeling, video en automatisering."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Welke soorten taken kun je automatiseren?",
+      "a": "Goede kandidaten zijn repetitieve taken met vaste regels die elke keer dezelfde stappen volgen: leads uit formulieren in een CRM zetten, opvolgmails versturen, facturen maken van bestellingen, spreadsheets bijwerken of meldingen in Slack plaatsen. Taken die elke keer een afweging vragen, laat je beter bij mensen, waarbij automatisering de informatie voorbereidt die ze nodig hebben."
+    },
+    {
+      "q": "Kies ik n8n, Make of Zapier?",
+      "a": "Zapier is het eenvoudigst om mee te beginnen en heeft de meeste kant-en-klare integraties, maar de kosten stijgen met het volume. Make kan complexere logica aan tegen een lagere prijs per taak. n8n kun je zelf hosten, wat past bij grote volumes en data die je liever op je eigen server houdt. We raden er een aan op basis van volume, budget en wie het gaat onderhouden."
+    },
+    {
+      "q": "Richten jullie een nieuw CRM in of werken jullie met ons huidige CRM?",
+      "a": "Allebei. We richten het CRM in dat bij je salesproces en budget past en koppelen het, of we bouwen een maatwerk-CRM als standaardtools je team tot omwegen dwingen. Gebruik je al een CRM, dan schonen we eerst pipelines en velden op voordat we iets automatiseren, zodat de automatiseringen op betrouwbare data draaien."
+    },
+    {
+      "q": "Wat gebeurt er als een automatisering stukgaat?",
+      "a": "Automatiseringen kunnen falen als een gekoppelde tool zijn API wijzigt of iemand een formulierveld hernoemt. We voegen foutmeldingen toe zodat storingen snel opvallen, en documenteren elke workflow zodat je team kan zien wat hij doet. Fouten in ons werk herstellen we binnen de supportperiode uit je voorstel, en doorlopend onderhoud kunnen we apart offreren."
+    },
+    {
+      "q": "Wat kost workflowautomatisering?",
+      "a": "Dat hangt af van hoeveel workflows je nodig hebt, hoeveel tools ze verbinden en met welk volume ze draaien. Platformkosten voor Zapier, Make of hosting van n8n staan los van ons honorarium voor de bouw. Na een gratis scopinggesprek sturen we een vaste offerte voor de bouw, met de verwachte platformkosten erbij, zodat je het totaal ziet."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

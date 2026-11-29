@@ -24,6 +24,7 @@ import { Route as ImagesSitemapDotxmlRouteImport } from './routes/images-sitemap
 import { Route as LlmInfoRouteImport } from './routes/llm-info'
 import { Route as LlmsFullDottxtRouteImport } from './routes/llms-full[.]txt'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
+import { Route as LocalizedSitemapDotxmlRouteImport } from './routes/localized-sitemap[.]xml'
 import { Route as OurPeopleRouteImport } from './routes/our-people'
 import { Route as OutsourceVideoEditingRouteImport } from './routes/outsource-video-editing'
 import { Route as PageSitemapDotxmlRouteImport } from './routes/page-sitemap[.]xml'
@@ -135,6 +136,11 @@ const LlmsFullDottxtRoute = LlmsFullDottxtRouteImport.update({
 const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   id: '/llms.txt',
   path: '/llms.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocalizedSitemapDotxmlRoute = LocalizedSitemapDotxmlRouteImport.update({
+  id: '/localized-sitemap.xml',
+  path: '/localized-sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const OurPeopleRoute = OurPeopleRouteImport.update({
@@ -343,6 +349,7 @@ export interface FileRoutesByFullPath {
   '/llm-info': typeof LlmInfoRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/localized-sitemap.xml': typeof LocalizedSitemapDotxmlRoute
   '/our-people': typeof OurPeopleRoute
   '/outsource-video-editing': typeof OutsourceVideoEditingRoute
   '/page-sitemap.xml': typeof PageSitemapDotxmlRoute
@@ -397,6 +404,7 @@ export interface FileRoutesByTo {
   '/llm-info': typeof LlmInfoRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/localized-sitemap.xml': typeof LocalizedSitemapDotxmlRoute
   '/our-people': typeof OurPeopleRoute
   '/outsource-video-editing': typeof OutsourceVideoEditingRoute
   '/page-sitemap.xml': typeof PageSitemapDotxmlRoute
@@ -452,6 +460,7 @@ export interface FileRoutesById {
   '/llm-info': typeof LlmInfoRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/localized-sitemap.xml': typeof LocalizedSitemapDotxmlRoute
   '/our-people': typeof OurPeopleRoute
   '/outsource-video-editing': typeof OutsourceVideoEditingRoute
   '/page-sitemap.xml': typeof PageSitemapDotxmlRoute
@@ -508,6 +517,7 @@ export interface FileRouteTypes {
     | '/llm-info'
     | '/llms-full.txt'
     | '/llms.txt'
+    | '/localized-sitemap.xml'
     | '/our-people'
     | '/outsource-video-editing'
     | '/page-sitemap.xml'
@@ -562,6 +572,7 @@ export interface FileRouteTypes {
     | '/llm-info'
     | '/llms-full.txt'
     | '/llms.txt'
+    | '/localized-sitemap.xml'
     | '/our-people'
     | '/outsource-video-editing'
     | '/page-sitemap.xml'
@@ -616,6 +627,7 @@ export interface FileRouteTypes {
     | '/llm-info'
     | '/llms-full.txt'
     | '/llms.txt'
+    | '/localized-sitemap.xml'
     | '/our-people'
     | '/outsource-video-editing'
     | '/page-sitemap.xml'
@@ -671,6 +683,7 @@ export interface RootRouteChildren {
   LlmInfoRoute: typeof LlmInfoRoute
   LlmsFullDottxtRoute: typeof LlmsFullDottxtRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
+  LocalizedSitemapDotxmlRoute: typeof LocalizedSitemapDotxmlRoute
   OurPeopleRoute: typeof OurPeopleRoute
   OutsourceVideoEditingRoute: typeof OutsourceVideoEditingRoute
   PageSitemapDotxmlRoute: typeof PageSitemapDotxmlRoute
@@ -815,6 +828,13 @@ declare module '@tanstack/react-router' {
       path: '/llms.txt'
       fullPath: '/llms.txt'
       preLoaderRoute: typeof LlmsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/localized-sitemap.xml': {
+      id: '/localized-sitemap.xml'
+      path: '/localized-sitemap.xml'
+      fullPath: '/localized-sitemap.xml'
+      preLoaderRoute: typeof LocalizedSitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/our-people': {
@@ -1095,6 +1115,7 @@ const rootRouteChildren: RootRouteChildren = {
   LlmInfoRoute: LlmInfoRoute,
   LlmsFullDottxtRoute: LlmsFullDottxtRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
+  LocalizedSitemapDotxmlRoute: LocalizedSitemapDotxmlRoute,
   OurPeopleRoute: OurPeopleRoute,
   OutsourceVideoEditingRoute: OutsourceVideoEditingRoute,
   PageSitemapDotxmlRoute: PageSitemapDotxmlRoute,

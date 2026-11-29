@@ -2,6 +2,7 @@ import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/r
 
 import { renderErrorPage } from "./lib/error-page";
 import { classifyLegacyPath, legacyAssetTarget, renderGonePage } from "./lib/legacy-urls";
+import { getLocale, hasLocalizedPage, splitLocalePath } from "./lib/i18n";
 
 const errorMiddleware = createMiddleware().server(async ({ next }) => {
   try {
@@ -53,7 +54,18 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
       headers: { location: assetTarget, "cache-control": "public, max-age=31536000" },
     });
   }
-  const verdict = classifyLegacyPath(url.pathname);
+  // English retains its established unprefixed URLs. Language choices never
+  // depend on browser settings, cookies, IP addresses or Accept-Language.
+  const firstSegment = url.pathname.split("/")[1] ?? "";
+  const locale = getLocale(firstSegment.toLowerCase());
+  if (locale && (firstSegment !== locale.segment || locale.code === "en")) {
+    // Keep exactly one leading slash in redirect targets, including /en//host.
+    const rest = url.pathname.split("/").slice(2).join("/").replace(/^\/+/, "");
+    const target =
+      locale.code === "en" ? `/${rest}` : `/${locale.segment}${rest ? `/${rest}` : ""}`;
+    return new Response(null, { status: 301, headers: { location: target + url.search } });
+  }
+  const verdict = locale ? null : classifyLegacyPath(url.pathname);
   if (verdict?.type === "redirect") {
     return new Response(null, {
       status: 301,
@@ -91,6 +103,13 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
   const response =
     result instanceof Response ? result : (result as { response: Response }).response;
   const h = response.headers;
+  const localized = splitLocalePath(url.pathname);
+  if (localized.prefixed && localized.locale.code !== "en") {
+    h.set("Content-Language", localized.locale.code);
+    if (!hasLocalizedPage(localized.locale, localized.sourcePath)) {
+      h.set("X-Robots-Tag", "noindex, follow");
+    }
+  }
   // Content Security Policy — tuned for the current app (Google Fonts, Unsplash,
   // GA4 + Clarity analytics, native booking modal, YouTube/Vimeo videos).
   h.set(

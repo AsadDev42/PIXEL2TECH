@@ -1,0 +1,156 @@
+{
+  "path": "/services/custom-platforms-and-apps",
+  "nav": "Apps y plataformas a medida",
+  "title": "Desarrollo de aplicaciones a medida y productos SaaS",
+  "description": "Desarrollo de aplicaciones a medida: apps web, SaaS, portales, dashboards y apps móviles para startups y pymes, con precio cerrado por escrito.",
+  "heading": "Desarrollo de aplicaciones a medida según tu forma de trabajar",
+  "intro": "Pixel2Tech, un estudio de producto con sede en Lahore que trabaja con empresas de todo el mundo, incluidos EE. UU., Reino Unido, Canadá y la UE, diseña y desarrolla apps móviles, productos SaaS, portales de clientes y dashboards internos según cómo funciona cada negocio, empezando por la versión más pequeña que demuestre la idea. Encaja bien con un proceso de negocio que necesita su propia interfaz, sus permisos o su modelo de datos.",
+  "sections": [
+    {
+      "heading": "Qué recibes",
+      "paragraphs": [
+        "Planteamos el desarrollo de aplicaciones a medida en torno a un recorrido útil y a las personas responsables de él. Revisamos juntos pantallas, datos, permisos y requisitos de integración. Después desarrollamos la primera versión acordada y la probamos con criterios de aceptación por escrito antes de valorar funciones más amplias.",
+        "Cuándo te ayuda este servicio: la solicitud de un cliente pasa por una bandeja de entrada, una hoja de cálculo y varias personas antes de que alguien sepa en qué estado está. Necesitas un flujo de trabajo compartido con los permisos adecuados, pero una larga lista de deseos hace difícil definir la primera versión."
+      ],
+      "bullets": [
+        "Descubrimiento y definición del alcance: roles de usuario, flujos clave y funciones imprescindibles por escrito antes de empezar el diseño, para que la primera versión no se disperse.",
+        "Diseño de producto y UX: pantallas y flujos diseñados y revisados antes de escribir código, para que los cambios salgan baratos mientras todavía son dibujos.",
+        "Desarrollo front-end y back-end: la interfaz, la base de datos, las cuentas de usuario y los permisos, desarrollados para las funciones de tu alcance.",
+        "Integraciones: conexiones con las herramientas que ya usas, como pagos, email, un CRM o un software de contabilidad.",
+        "Paneles de administración: vistas internas para que tu equipo gestione usuarios, contenidos, pedidos o informes.",
+        "Despliegue y entrega: hosting configurado, documentación redactada y código entregado una vez pagado el proyecto por completo."
+      ]
+    },
+    {
+      "heading": "Portales, dashboards y apps que comparten un mismo flujo",
+      "paragraphs": [
+        "Un portal para tus clientes, un dashboard para tu equipo o una app para quien trabaja en movimiento. Explora estos conceptos de interfaz para ver cómo un mismo flujo de trabajo se adapta a usuarios distintos.",
+        "Portal de clientes: tus clientes revisan todos los archivos en un solo lugar. Dales una vista clara de sus proyectos, archivos y aprobaciones, con acceso limitado al trabajo que deben ver. Diseñamos los roles, los permisos y la siguiente acción dentro del recorrido desde el principio.",
+        "Conceptos de interfaz ilustrativos con contenido de muestra, no capturas de proyectos de clientes. Tu interfaz se diseña según tu propia marca y el alcance acordado."
+      ]
+    },
+    {
+      "heading": "Comprueba la implementación por ti mismo",
+      "paragraphs": [
+        "El flujo de reserva y de briefing de proyecto de esta web: la propia web de Pixel2Tech incluye una interfaz de reserva de llamadas y un formulario de briefing hechos a medida. Muestran cómo una tarea de negocio concreta se convierte en un recorrido de usuario con validación, servicios externos y estados claros de confirmación o recuperación.",
+        "Es la implementación de nuestra propia web, no un caso de resultados de una app móvil o un SaaS de cliente. Demuestra un flujo de reserva y recogida de información; no se atribuye ningún crecimiento de clientes, aumento de conversión ni disponibilidad de terceros."
+      ],
+      "bullets": [
+        "Elige la hora de la llamada: abre la interfaz de reserva desde nuestra página de contacto para recorrer la selección de fecha, zona horaria y franja. La disponibilidad del calendario se comprueba antes de confirmar una reserva; si un calendario no está disponible o está desconectado, la reserva no se completa.",
+        "Envía un briefing de proyecto estructurado: el formulario recoge el servicio, el contexto y los datos de contacto, valida la solicitud y muestra el estado del envío. Demuestra un flujo de recogida de información concreto, no una galería de pantallas de apps.",
+        "Planifica la entrega: nuestro centro de confianza explica la propiedad del código, el acceso a las cuentas y el tratamiento de datos, aspectos que también deben acordarse al encargar una app o un portal."
+      ]
+    },
+    {
+      "heading": "Empieza con un flujo de trabajo completo",
+      "paragraphs": [
+        "Cuéntanos quién usará la plataforma, qué tarea necesita completar y qué herramientas o datos intervienen. Podemos definir el primer recorrido de usuario, los permisos, el prototipo y los criterios de aceptación antes de un desarrollo más amplio."
+      ],
+      "bullets": [
+        "Roles de usuario y una tarea importante",
+        "Herramientas, datos y traspasos actuales",
+        "Limitaciones y un responsable claro de aprobar"
+      ]
+    },
+    {
+      "heading": "Ejemplo: una cola de aprobación para clientes",
+      "paragraphs": [
+        "Briefing de ejemplo: un estudio necesita que sus clientes revisen un borrador sin ver los archivos de otros clientes. Creado para explicar el entregable. No es un caso de cliente ni un resultado medido.",
+        "La primera versión se acepta según el flujo y los permisos acordados, no solo según una lista de pantallas."
+      ],
+      "bullets": [
+        "Roles: Cliente, revisa su propio proyecto. Editor, sube una nueva versión. Responsable del proyecto, gestiona los accesos y marca el trabajo como aprobado.",
+        "Flujo: se sube el borrador, se invita al cliente, el cliente envía sus comentarios, se sube la revisión y el cliente aprueba esa versión.",
+        "Criterio de aceptación: un cliente que abre la URL de otro proyecto recibe una respuesta de acceso denegado. La aprobación registra quién revisa, la versión y la hora.",
+        "Entrega: matriz de roles, flujo clicable, modelo de datos versionado y un recorrido de aprobación funcional con casos de prueba."
+      ]
+    },
+    {
+      "heading": "Encaja con tu siguiente paso",
+      "paragraphs": ["Empieza por tu situación. Acordamos el alcance a partir de ella."],
+      "bullets": [
+        "Startups: necesitas un MVP para probar con usuarios o enseñar a inversores, construido para poder crecer.",
+        "Pequeñas empresas: llevas procesos clave en hojas de cálculo y cadenas de emails, y necesitas un único sistema para ellos.",
+        "Tiendas online: necesitas una herramienta a medida o una app privada de Shopify para un proceso que ninguna app pública resuelve bien.",
+        "Agencias: necesitas un equipo de desarrollo para un portal de clientes, un dashboard o una app web que tu agencia ha vendido."
+      ]
+    },
+    {
+      "heading": "Cómo se desarrolla un proyecto",
+      "paragraphs": [
+        "La aceptación se basa en los recorridos de usuario y las comprobaciones de permisos acordados. La propuesta define la entrega del código, el hosting, la documentación y el soporte, incluido quién asume los costes de los servicios recurrentes."
+      ],
+      "bullets": [
+        "Definir un primer flujo completo: identificamos a los usuarios, el evento de inicio y el resultado final. Separamos las funciones necesarias de las ideas para más adelante, para que la primera versión tenga un límite comprensible.",
+        "Revisar pantallas, datos y accesos: un prototipo ayuda a tu equipo a comprobar el recorrido antes del desarrollo. Acordamos los registros, los roles de usuario y las conexiones externas necesarias para que ese recorrido funcione.",
+        "Desarrollar y probar los recorridos acordados: implementamos la interfaz, la lógica de la aplicación y las integraciones incluidas. Las revisiones cubren las tareas normales, los límites de permisos y los fallos relevantes, con los criterios de aceptación acordados contigo.",
+        "Desplegar y transferir el conocimiento operativo: tras la aceptación, coordinamos el despliegue y la documentación acordada. El acceso al hosting, la entrega del código y el mantenimiento posterior se gestionan según la propuesta y las condiciones de pago."
+      ]
+    },
+    {
+      "heading": "Cómo funciona el precio",
+      "paragraphs": [
+        "No publicamos tarifas, porque el alcance cambia demasiado de un proyecto a otro. Recibes un presupuesto cerrado por escrito antes de empezar cualquier trabajo.",
+        "Las condiciones de pago, las revisiones y la propiedad se recogen en nuestros términos y condiciones."
+      ],
+      "bullets": [
+        "Llamada inicial gratuita: hablamos de tus objetivos, tu audiencia y tu plazo antes de recomendar nada o dar una cifra.",
+        "Presupuesto cerrado por escrito: tu propuesta detalla alcance, precio, hitos, rondas de revisión, moneda y calendario. El trabajo empieza cuando la aceptas y se abona el anticipo acordado, si lo hay.",
+        "Cambios presupuestados antes: si pides algo fuera del alcance acordado, lo presupuestamos como trabajo adicional antes de empezarlo.",
+        "Costes de terceros indicados: hosting, dominios, apps, recursos de stock y herramientas de pago van aparte de nuestros honorarios, salvo que la propuesta diga que están incluidos."
+      ]
+    },
+    {
+      "heading": "Qué influye en tu presupuesto",
+      "bullets": [
+        "Número de roles de usuario y de flujos principales",
+        "Integraciones con pagos, CRM u otras API",
+        "Solo una app web o también apps para iOS y Android",
+        "Requisitos de informes, administración y permisos",
+        "Costes de hosting y de API de terceros después del lanzamiento"
+      ]
+    },
+    {
+      "heading": "Lecturas recomendadas",
+      "bullets": [
+        "Coste de desarrollar una app web a medida: rangos de coste en EE. UU., Reino Unido y la UE, definición de un MVP y costes de mantenimiento.",
+        "Revisa una app creada con IA después del lanzamiento: comprueba accesos, copias de seguridad, formularios, visibilidad en buscadores y propiedad antes de que los clientes dependan de ella.",
+        "Proceso de diseño UX de apps móviles: cada paso desde la validación de la idea hasta el lanzamiento en la App Store, con costes y plazos."
+      ]
+    },
+    {
+      "heading": "Cuéntanos tu idea de app o plataforma",
+      "paragraphs": [
+        "Comparte tu briefing. Acordamos el alcance, la entrega y un presupuesto por escrito.",
+        "Un solo equipo, todo en casa: diseño, desarrollo web, vídeo y automatización."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuánto cuesta una app web a medida?",
+      "a": "Lo que más influye en el coste es el número de roles de usuario, los flujos que necesita cada rol, las integraciones con otro software y los informes. En lugar de adivinar, definimos contigo la primera versión en una llamada gratuita y después te enviamos una propuesta por escrito con un precio cerrado, hitos y un calendario. El hosting y las tarifas de API de terceros se indican aparte."
+    },
+    {
+      "q": "¿Nos conviene software a medida o una herramienta existente?",
+      "a": "Usa una herramienta existente si cubre casi todo lo que necesitas a un precio razonable; suele ser más rápido y más barato. Opta por desarrollo a medida cuando tu forma de trabajar es lo que te diferencia, cuando estás uniendo herramientas que no se comunican entre sí o cuando las tarifas por usuario crecen más rápido que tu equipo. Te diremos en qué caso estás."
+    },
+    {
+      "q": "¿Qué es un MVP y lo necesito?",
+      "a": "Un MVP, o producto mínimo viable, es la versión más pequeña de tu producto que pueden probar usuarios reales. Te permite comprobar la demanda y aprender qué usa la gente antes de pagar por todas las funciones. La mayoría de los productos nuevos deberían empezar así. Te ayudamos a decidir qué funciones van en la primera versión y cuáles pueden esperar."
+    },
+    {
+      "q": "¿El código fuente es mío?",
+      "a": "Sí. Los entregables finales, incluido el código escrito para tu proyecto, pasan a ser tuyos una vez pagado por completo, tal como se indica en tu propuesta. Solo conservamos la propiedad de nuestras herramientas y frameworks previos. Las librerías de código abierto y los servicios de pago que uses siguen sujetos a sus propias licencias."
+    },
+    {
+      "q": "¿Qué pasa después del lanzamiento?",
+      "a": "Corregimos los defectos del trabajo entregado cuando se comunican dentro del periodo de soporte indicado en tu propuesta. Las nuevas funciones, los cambios hechos por otros después de la entrega y los problemas causados por cambios en plataformas de terceros se presupuestan como trabajo nuevo, para que puedas seguir mejorando el producto por fases planificadas."
+    },
+    {
+      "q": "¿Puedo ver un ejemplo de vuestro software a medida?",
+      "a": "Puedes probar la interfaz de reserva de llamadas y el formulario de briefing de esta web. Demuestran nuestro propio flujo de reserva y recogida de información, no el lanzamiento de una app móvil de un cliente ni resultados de crecimiento de un SaaS. Para tu proyecto, acordamos los roles de usuario, los datos, las integraciones y las pruebas de aceptación antes de desarrollar, y después revisamos contigo el recorrido funcionando."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

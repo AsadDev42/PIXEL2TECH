@@ -1,0 +1,136 @@
+{
+  "path": "/services/automation-and-crm",
+  "nav": "Automazioni e CRM",
+  "title": "Automazione dei processi e configurazione CRM per PMI",
+  "description": "Automazione dei processi e configurazione CRM per PMI: flussi con n8n, Make e Zapier che spostano lead, ordini e dati tra i tuoi strumenti in automatico.",
+  "heading": "Automazione dei processi e CRM che collegano il tuo team",
+  "intro": "Collega moduli, strumenti e attività di follow-up perché le informazioni arrivino alla persona giusta, con controlli su errori e duplicati.",
+  "sections": [
+    {
+      "heading": "A chi è adatto",
+      "paragraphs": [
+        "A un team che perde troppo tempo a spostare informazioni da uno strumento all'altro. Lavoriamo con n8n, Make, Zapier e CRM su misura."
+      ]
+    },
+    {
+      "heading": "Dalla richiesta al follow-up",
+      "paragraphs": [
+        "Un esempio di flusso. Strumenti, accessi e controlli di accettazione vengono concordati nel tuo scope."
+      ],
+      "bullets": [
+        "Acquisire la richiesta: da un modulo o una casella email concordati.",
+        "Creare il record nel CRM: mappatura dei campi e controllo dei duplicati.",
+        "Assegnare l'azione successiva: un'attività con un responsabile."
+      ]
+    },
+    {
+      "heading": "Cosa ottieni con l'automazione dei processi",
+      "paragraphs": [
+        "Per l'automazione dei processi e la configurazione del CRM seguiamo un processo dal suo punto di partenza fino al passaggio finale. Concordiamo quale sistema è titolare di ogni campo, dove le persone approvano le decisioni e come emergono gli errori, poi sviluppiamo i collegamenti previsti con controlli sui record duplicati o incompleti.",
+        "Quando ti serve questo servizio: le richieste arrivano da canali diversi, i recapiti vengono copiati a mano nel CRM e il follow-up dipende dalla memoria di qualcuno. Record duplicati e passaggi mancati rendono difficile capire quale cliente aspetta una risposta o chi deve agire."
+      ],
+      "bullets": [
+        "Mappatura dei flussi di lavoro: una mappa scritta del processo così com'è oggi, dove si perde tempo e quali passaggi conviene automatizzare.",
+        "Sviluppo di automazioni: flussi in n8n, Make o Zapier che spostano i dati tra moduli, casella email, CRM, negozio online e fogli di calcolo.",
+        "Configurazione del CRM: pipeline, campi, fonti dei lead e ruoli utente configurati nel tuo CRM, oppure un CRM su misura quando gli strumenti pronti non bastano.",
+        "Smistamento dei lead e follow-up: le nuove richieste vengono assegnate, etichettate e seguite in automatico, così nessuna resta senza risposta.",
+        "Integrazioni e webhook: collegamenti tra strumenti che non hanno un'integrazione pronta, sviluppati sulle loro API.",
+        "Avvisi e documentazione: avvisi di errore e note in linguaggio semplice su come funziona ogni flusso, così il tuo team non deve tirare a indovinare."
+      ]
+    },
+    {
+      "heading": "Lavori correlati",
+      "paragraphs": ["Alcuni progetti di automazione che abbiamo realizzato."],
+      "bullets": [
+        "Automazione dalla richiesta alla fattura per uno studio creativo: un flusso collegato per acquisizione delle richieste, preventivi, fatturazione e follow-up.",
+        "Nurturing per prenotazione di demo con Zoho CRM e MailerLite: un flusso che collega record del CRM, comunicazioni email e prenotazione delle demo."
+      ]
+    },
+    {
+      "heading": "Adatto al tuo prossimo passo",
+      "paragraphs": ["Parti dalla tua situazione. Definiamo lo scope intorno a quella."],
+      "bullets": [
+        "Startup: il tuo piccolo team passa ore su lavoro amministrativo che dovrebbe fare un software.",
+        "Piccole imprese: i lead arrivano da moduli, telefono ed email, e alcuni non vengono mai ricontattati.",
+        "Negozi online: dati di ordini, magazzino e clienti vengono copiati a mano tra Shopify e altri strumenti.",
+        "Agenzie: ti servono automazioni per i clienti, oppure per i tuoi report e l'onboarding interno."
+      ]
+    },
+    {
+      "heading": "Come si svolge un progetto",
+      "paragraphs": [
+        "Prima di attivare il flusso rivedi record rappresentativi e casi di errore. La consegna indica il responsabile, i requisiti di accesso, gli avvisi e i passaggi per mettere in pausa o correggere il flusso."
+      ],
+      "bullets": [
+        "Seguire i passaggi manuali: seguiamo una richiesta o un'attività reale attraverso i tuoi strumenti attuali. L'analisi individua inserimenti ripetuti, decisioni di approvazione e la persona responsabile a ogni passaggio.",
+        "Concordare record e regole: definiamo trigger, campi obbligatori e fonte di verità per ogni record. Gestione dei duplicati, requisiti di consenso e approvazioni umane sono inclusi dove il flusso li richiede.",
+        "Collegare e testare casi realistici: sviluppiamo i collegamenti al CRM e i passaggi automatici concordati, poi testiamo input validi, mancanti e ripetuti. Gli errori devono avere un percorso visibile verso la persona responsabile.",
+        "Attivare con una guida operativa: il tuo revisore approva i risultati dei test prima dell'attivazione. Spieghiamo il flusso, le dipendenze di accesso e i passaggi di ripristino, con monitoraggio o modifiche continue quotati a parte se servono."
+      ]
+    },
+    {
+      "heading": "Come funzionano i prezzi",
+      "paragraphs": [
+        "Non pubblichiamo un listino prezzi, perché lo scope cambia troppo da un progetto all'altro. Ricevi un preventivo fisso e scritto prima che inizi qualsiasi lavoro."
+      ],
+      "bullets": [
+        "Call gratuita per definire lo scope: parliamo di obiettivi, pubblico e scadenze prima di consigliarti qualcosa o di fare una cifra.",
+        "Preventivo fisso e scritto: la proposta indica scope, prezzo, milestone, round di revisione, valuta e tempistiche. Il lavoro inizia quando la accetti e viene versato l'eventuale acconto concordato.",
+        "Modifiche sempre quotate prima: se chiedi qualcosa fuori dallo scope concordato, lo quotiamo come lavoro aggiuntivo prima di iniziarlo.",
+        "Costi di terze parti indicati: hosting, domini, app, asset stock e strumenti a pagamento sono separati dal nostro compenso, a meno che la proposta non dica che sono inclusi."
+      ]
+    },
+    {
+      "heading": "Cosa incide sul preventivo",
+      "paragraphs": [
+        "Condizioni di pagamento, revisioni e proprietà del lavoro sono descritte nei nostri termini e condizioni."
+      ],
+      "bullets": [
+        "Numero di flussi di lavoro e passaggi in ciascuno",
+        "Quali strumenti vanno collegati e se dispongono di API",
+        "n8n in self-hosting o una piattaforma a pagamento come Make o Zapier",
+        "Configurazione di un nuovo CRM o riordino di quello che hai",
+        "Migrazione dei dati da fogli di calcolo o da un vecchio CRM"
+      ]
+    },
+    {
+      "heading": "Approfondimenti",
+      "paragraphs": ["Guide utili per pianificare le tue automazioni."],
+      "bullets": [
+        "Collegare un modulo di contatto al CRM: pianifica mappatura dei campi, smistamento delle richieste, gestione dei duplicati e controlli di ripristino.",
+        "Pianificare follow-up e smistamento dei lead: collega l'acquisizione delle richieste a un responsabile chiaro e a un'azione successiva.",
+        "Analizzare gli errori delle automazioni: individua gli errori silenziosi e chiarisci chi è responsabile del ripristino."
+      ]
+    },
+    {
+      "heading": "Scopri cosa il tuo team può smettere di fare a mano",
+      "paragraphs": [
+        "Condividi il tuo brief. Concorderemo scope, consegna e un preventivo scritto.",
+        "Un solo team, tutto interno: design, sviluppo web, video e automazioni. Oltre 140 progetti consegnati, con una valutazione dei clienti di 4.9."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quali attività si possono automatizzare?",
+      "a": "Le candidate migliori sono attività ripetitive e basate su regole, che seguono sempre gli stessi passaggi: copiare i lead dei moduli nel CRM, inviare email di follow-up, creare fatture dagli ordini, aggiornare fogli di calcolo o pubblicare avvisi su Slack. Le attività che richiedono ogni volta una valutazione è meglio lasciarle alle persone, con l'automazione che prepara le informazioni di cui hanno bisogno."
+    },
+    {
+      "q": "Meglio n8n, Make o Zapier?",
+      "a": "Zapier è il più semplice per iniziare e ha più integrazioni pronte, ma i costi crescono con il volume. Make gestisce logiche più complesse a un prezzo per attività più basso. n8n si può installare sul proprio server, cosa adatta a volumi elevati e a dati che preferisci tenere in casa. Ti consigliamo la soluzione in base a volume, budget e a chi se ne occuperà nel tempo."
+    },
+    {
+      "q": "Configurate un nuovo CRM o lavorate con quello che abbiamo?",
+      "a": "Entrambe le cose. Configuriamo e colleghiamo il CRM più adatto al tuo processo di vendita e al tuo budget, oppure sviluppiamo un CRM su misura quando gli strumenti pronti costringono il team a soluzioni di ripiego. Se usi già un CRM, riordiniamo pipeline e campi prima di automatizzare qualsiasi cosa, così le automazioni lavorano su dati affidabili."
+    },
+    {
+      "q": "Cosa succede se un'automazione si blocca?",
+      "a": "Le automazioni possono bloccarsi quando uno strumento collegato cambia le sue API o qualcuno rinomina un campo di un modulo. Aggiungiamo avvisi di errore perché i problemi vengano notati subito e documentiamo ogni flusso, così il tuo team vede cosa fa. I difetti del nostro lavoro vengono corretti entro il periodo di assistenza previsto dalla proposta, e la manutenzione continuativa si può quotare a parte."
+    },
+    {
+      "q": "Quanto costa l'automazione dei processi?",
+      "a": "Dipende da quanti flussi ti servono, da quanti strumenti collegano e dal volume con cui girano. I costi delle piattaforme Zapier, Make o dell'hosting di n8n sono separati dal nostro compenso per lo sviluppo. Dopo una call gratuita per definire lo scope ti inviamo un preventivo fisso per lo sviluppo, con i costi di piattaforma previsti, così vedi il totale."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

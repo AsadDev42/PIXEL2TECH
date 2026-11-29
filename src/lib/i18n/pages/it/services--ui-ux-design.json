@@ -1,0 +1,138 @@
+{
+  "path": "/services/ui-ux-design",
+  "nav": "UI/UX design",
+  "title": "Agenzia UI/UX design per startup, app e dashboard",
+  "description": "UI/UX design per startup e piccole imprese: design di web app e dashboard, user flow, wireframe, prototipi e interfacce pronte per gli sviluppatori.",
+  "heading": "UI/UX design per percorsi di prodotto più chiari",
+  "intro": "Mappa l'attività, testa il flusso e progetta le schermate di cui hanno bisogno i tuoi utenti, con prototipi e un passaggio chiaro allo sviluppo. Ideale per una nuova app che deve testare i suoi flussi o per un prodotto che i tuoi utenti trovano difficile da usare.",
+  "sections": [
+    {
+      "heading": "Cosa ottieni dal nostro UI/UX design",
+      "paragraphs": [
+        "Definiamo utenti e attività principali, mappiamo i flussi rilevanti e concordiamo la struttura delle schermate tramite wireframe. Un prototipo Figma cliccabile rende la sequenza verificabile prima di finalizzare il design visivo. Le schermate previste includono poi gli stati vuoti, di caricamento e di errore più importanti, con note che i tuoi sviluppatori possono implementare."
+      ],
+      "bullets": [
+        "User flow: diagrammi di ogni attività che un utente deve completare, con le schermate e le decisioni lungo il percorso.",
+        "Wireframe: layout a basso dettaglio per ogni schermata dei flussi, così puoi concordare struttura e contenuti prima del design visivo.",
+        "Prototipi cliccabili: un prototipo Figma dei flussi principali da navigare e mettere davanti a utenti reali.",
+        "UI per web app e app mobile: schermate finali con il tuo brand per desktop, tablet e smartphone, compresi stati vuoti, di caricamento e di errore.",
+        "Analisi di usabilità: una revisione di un prodotto o prototipo esistente per individuare i problemi di usabilità più comuni, con le correzioni elencate in ordine di priorità.",
+        "Passaggio agli sviluppatori: file Figma annotati con specifiche, asset e note sui componenti, più una call di presentazione con i tuoi sviluppatori."
+      ]
+    },
+    {
+      "heading": "Quando serve la UX",
+      "paragraphs": [
+        "Un'app può contenere tutte le funzionalità previste e rendere comunque confusa un'attività normale. Progettare il percorso dell'utente prima delle schermate finite aiuta a far emergere passaggi mancanti e decisioni difficili prima che inizi lo sviluppo."
+      ]
+    },
+    {
+      "heading": "Parti da un flusso utente chiave",
+      "paragraphs": [
+        "Dicci chi usa il prodotto e l'unica attività che deve poter completare. Possiamo mappare quel flusso, realizzare i wireframe delle sue schermate e costruire un prototipo cliccabile da testare prima di progettare il resto dell'app."
+      ],
+      "bullets": [
+        "Chi sono gli utenti e qual è la loro attività principale",
+        "Prodotto attuale, screenshot o schizzi",
+        "Linee guida del brand e stack tecnologico previsto"
+      ]
+    },
+    {
+      "heading": "Esempio: richiedere un preventivo senza perdere il lavoro fatto",
+      "paragraphs": [
+        "Brief di esempio: un servizio di riparazioni di fantasia vuole che i clienti richiedano un preventivo dallo smartphone. L'esempio serve a spiegare il deliverable: non è un caso studio di un cliente né un risultato misurato.",
+        "La consegna include il percorso ideale, gli stati di errore e recupero e le interazioni annotate, non solo schermate statiche rifinite."
+      ],
+      "bullets": [
+        "Percorso: scegli la riparazione → descrivi il problema → aggiungi i dati di contatto → controlla → invia → vedi il passo successivo.",
+        "Stato di errore: se l'email non è valida, mantieni gli altri campi e mostra un messaggio specifico accanto al campo, collegato a quell'input. Dopo l'invio sposta il focus sul primo errore.",
+        "Stato di recupero: se la connessione si interrompe, spiega che la richiesta non è stata inviata e consenti di riprovare senza reinserire il brief.",
+        "Revisione del prototipo: chiedi a qualcuno di completare la richiesta di preventivo senza istruzioni. Registra dove esita e rivedi il flusso prima dello sviluppo."
+      ]
+    },
+    {
+      "heading": "Per chi è pensato",
+      "paragraphs": [
+        "Parti dalla tua situazione. Definiamo il perimetro del lavoro intorno a quella."
+      ],
+      "bullets": [
+        "Startup: ti serve un MVP progettato e testato come prototipo prima di pagare lo sviluppo.",
+        "Piccole imprese: il tuo team usa uno strumento interno o un portale clienti che le persone evitano perché è confuso.",
+        "E-commerce: hai in programma un'app mobile o un'area account per i clienti e vuoi progettare i flussi prima che uno sviluppatore faccia il preventivo.",
+        "Agenzie: ti servono product designer per l'app o la dashboard di un cliente, che lavorino in Figma seguendo il tuo processo."
+      ]
+    },
+    {
+      "heading": "Come si svolge un progetto",
+      "paragraphs": [
+        "Ricevi i flussi concordati, il prototipo, le schermate Figma annotate e gli asset esportati. Una sessione con gli sviluppatori ripercorre interazioni e stati; lo sviluppo dell'app richiede un proprio perimetro concordato."
+      ],
+      "bullets": [
+        "Mappare le attività essenziali degli utenti: concordiamo chi usa il prodotto, cosa deve completare e quali flussi rientrano nel progetto, comprese eventuali schermate esistenti da rivedere.",
+        "Verificare la struttura con i wireframe: delineiamo schermate, contenuti e decisioni di ogni flusso. Rivedi la struttura prima che lo stile visivo renda le modifiche più impegnative per il team.",
+        "Prototipare e rifinire l'interfaccia: colleghiamo le schermate principali in Figma, rivediamo la sequenza delle attività e rifiniamo la UI concordata, compresi gli stati vuoti, di caricamento e di errore che gli utenti possono incontrare.",
+        "Preparare il passaggio agli sviluppatori: annotiamo le schermate finali, organizziamo gli asset e illustriamo ai tuoi sviluppatori interazioni e note sui componenti, chiarendo il confine tra design e sviluppo."
+      ]
+    },
+    {
+      "heading": "Come funziona il preventivo",
+      "paragraphs": [
+        "Non pubblichiamo un listino prezzi, perché il perimetro cambia troppo da un progetto all'altro. Ricevi un preventivo fisso per iscritto prima che inizi qualsiasi lavoro.",
+        "Termini di pagamento, revisioni e proprietà sono descritti nei nostri termini e condizioni."
+      ],
+      "bullets": [
+        "Call conoscitiva gratuita: parliamo di obiettivi, pubblico e scadenze prima di consigliarti qualcosa o indicare una cifra.",
+        "Preventivo fisso per iscritto: la proposta indica perimetro, prezzo, milestone, giri di revisione, valuta e tempistiche. Il lavoro parte quando la accetti e versi l'eventuale acconto concordato.",
+        "Modifiche quotate prima: se chiedi qualcosa fuori dal perimetro concordato, lo quotiamo come lavoro aggiuntivo prima di iniziare.",
+        "Costi di terzi indicati: hosting, domini, app, risorse stock e strumenti a pagamento sono esclusi dal nostro compenso, salvo diversa indicazione nella proposta."
+      ]
+    },
+    {
+      "heading": "Cosa incide sul preventivo",
+      "bullets": [
+        "Numero di user flow e di schermate diverse",
+        "Una web app, un'app mobile o entrambe",
+        "Un prodotto nuovo oppure il redesign di uno già in uso",
+        "Livello di dettaglio del prototipo e numero di giri di revisione",
+        "Se nel perimetro rientra un design system o una libreria di componenti"
+      ]
+    },
+    {
+      "heading": "Approfondimenti",
+      "bullets": [
+        "Il processo di design di un'app mobile: validazione, ricerca, wireframe, prototipi, UI, test e consegna, passo dopo passo.",
+        "Definire la prima versione di una web app: decidi cosa entra nella versione uno e cosa può aspettare.",
+        "Design system per piccoli team: mantieni coerenti le schermate mentre un piccolo team di prodotto aggiunge funzionalità."
+      ]
+    },
+    {
+      "heading": "Parliamo del tuo progetto di product design",
+      "paragraphs": [
+        "Inviaci il tuo brief. Concordiamo perimetro, consegna e un preventivo scritto. Un solo team, tutto interno: design, sviluppo web, video e automazione."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cosa includono i vostri servizi di UI/UX design?",
+      "a": "Un progetto tipico comprende user flow, wireframe, un prototipo Figma cliccabile, la UI finale per web o mobile e il passaggio agli sviluppatori. Per un prodotto già in uso possiamo iniziare invece con un'analisi di usabilità. Nella call conoscitiva concordiamo i flussi e il numero di schermate, e la proposta elenca ogni deliverable prima che inizi il design."
+    },
+    {
+      "q": "Qual è la differenza tra UI design e UX design?",
+      "a": "Lo UX design decide come funziona il prodotto. Riguarda le attività che gli utenti devono completare, i passaggi di ciascuna e cosa deve contenere ogni schermata. Lo UI design decide l'aspetto di quelle schermate, compresi layout, caratteri, colori e componenti. Facciamo entrambi in un unico progetto, e concordiamo flussi e wireframe prima che inizi il design visivo."
+    },
+    {
+      "q": "La vostra agenzia di product design sviluppa anche l'app?",
+      "a": "Può farlo. Possiamo fermarci a un prototipo testato e ai file di passaggio per i tuoi sviluppatori. Il nostro team sviluppa anche web app e app mobile, quindi lo stesso progetto può proseguire nello sviluppo con un perimetro e un preventivo separati. La proposta indica dove finisce il lavoro di design e cosa includerebbe lo sviluppo, così puoi decidere in seguito."
+    },
+    {
+      "q": "Quanto costa il UI/UX design?",
+      "a": "Non pubblichiamo un listino prezzi, perché un singolo flusso per un MVP e il redesign completo di un'app già funzionante sono lavori molto diversi. Dopo una call conoscitiva gratuita ti inviamo un preventivo fisso per iscritto con flussi, schermate, giri di revisione e tempistiche. Il lavoro parte quando lo accetti e versi l'eventuale acconto concordato."
+    },
+    {
+      "q": "I design e i file Figma diventano nostri?",
+      "a": "Sì. I deliverable finali passano a te una volta saldato il progetto, come indicato nella proposta. Questo include i file Figma, i prototipi e gli asset esportati, e ti consigliamo di conservarli nel tuo workspace Figma. Font, set di icone e immagini stock restano soggetti alle rispettive licenze, che ti vengono trasferite dove la licenza lo consente."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

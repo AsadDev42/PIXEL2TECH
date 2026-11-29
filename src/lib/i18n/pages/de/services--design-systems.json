@@ -1,0 +1,127 @@
+{
+  "path": "/services/design-systems",
+  "nav": "Design Systems",
+  "title": "Design System Agentur für kleine Produktteams",
+  "description": "Design System Agentur für Startups und kleine Produktteams: Figma-Bibliotheken, Design Tokens, Dokumentation und React-Komponenten. Kostenloses Erstgespräch.",
+  "heading": "Design Systems, mit denen Ihr Team arbeiten kann",
+  "intro": "Wir bündeln Komponenten, Tokens und Interaktionsregeln in einer dokumentierten Bibliothek, mit Design- und Code-Leistungen, die im Umfang festgelegt sind.",
+  "sections": [
+    {
+      "heading": "Was Sie bekommen",
+      "paragraphs": [
+        "Ideal für ein Produkt oder eine Website, bei der jeder neue Screen ein wenig anders aussieht als der letzte. Als Design System Agentur erfassen wir zuerst die Oberfläche, die Sie bereits nutzen, erkennen wiederkehrende Muster und legen eine praxisnahe Startbibliothek fest. Benannte Tokens verbinden Entscheidungen zu Farbe, Typografie und Abständen mit den Figma-Komponenten. Wenn vereinbart, folgen passende React-Komponenten Ihrem bestehenden Stack, ergänzt durch Nutzungshinweise und einen Prozess, mit dem Sie künftige Änderungen prüfen."
+      ],
+      "bullets": [
+        "Interface-Audit: Eine Bestandsaufnahme der Buttons, Formulare, Farben und Schriftstile in Ihrem heutigen Produkt, mit markierten Dopplungen und Konflikten.",
+        "Design Tokens: Benannte Werte für Farbe, Schrift, Abstände, Eckenradien und Schatten, eingerichtet in Figma und exportiert für Ihre Codebasis.",
+        "Komponentenbibliothek in Figma: Buttons, Eingabefelder, Karten, Navigation, Modals und die weiteren Komponenten, die Sie nutzen, mit allen nötigen Varianten und Zuständen.",
+        "React-Komponenten im Code: Dieselben Komponenten in React gebaut und über die Tokens gestaltet, bereit zum Import für Ihre Entwickler.",
+        "Dokumentation: Nutzungshinweise zu jeder Komponente, wann sie eingesetzt wird, welche Zustände sie hat und welche Anforderungen an Barrierefreiheit gelten.",
+        "Governance für kleine Teams: Ein einfacher Prozess, um Änderungen vorzuschlagen, zu prüfen und zu veröffentlichen, passend für ein Team ohne eigene Rolle für das Design System."
+      ]
+    },
+    {
+      "heading": "Wann sich ein Design System lohnt",
+      "paragraphs": [
+        "Werden Screens getrennt voneinander gestaltet, summieren sich kleine Unterschiede bei Buttons, Formularen und Abständen. Designer und Entwickler verbringen dann Zeit mit der Frage, welche Version gilt, statt mit gemeinsamen Interface-Bausteinen zu arbeiten."
+      ]
+    },
+    {
+      "heading": "Mit einem Audit des Bestands starten",
+      "paragraphs": [
+        "Teilen Sie Ihre Figma-Dateien oder Links zu Ihrem Live-Produkt und sagen Sie uns, welche Screens Ihr Team am häufigsten baut. Wir können die aktuelle Oberfläche prüfen, die Tokens festlegen und die Kernkomponenten bauen, bevor die Bibliothek wächst."
+      ],
+      "bullets": [
+        "Hilfreich für das Briefing: Figma-Dateien oder Links zu Live-Screens",
+        "Hilfreich für das Briefing: Markenleitfaden und aktuelles CSS oder Theme",
+        "Hilfreich für das Briefing: Ihr Frontend-Stack und wer ihn pflegt"
+      ]
+    },
+    {
+      "heading": "Arbeitsbeispiel: ein Button mit wiederverwendbaren Regeln",
+      "paragraphs": [
+        "Beispiel-Briefing: Ein fiktives Kundenportal braucht eine primäre Aktion, die sich in Figma und im Code gleich verhält. Das Beispiel wurde erstellt, um die Leistung zu erklären. Es ist keine Fallstudie eines Kunden und kein gemessenes Ergebnis.",
+        "Das ist eine kleine Komponentenspezifikation, keine Behauptung, dass ein vollständiges Design System für einen Kunden geliefert wurde."
+      ],
+      "bullets": [
+        "Tokens: Aktionsblau #0066CC; Text Weiß #FFFFFF; Fokusfarbe #101828; Abstandseinheit 8px; Mindesthöhe für Buttons 48px.",
+        "Standard und Fokus: Eine Beschriftung, die mit einem Verb beginnt, erklärt die Aktion. Der Tastaturfokus nutzt eine sichtbare Umrandung mit Versatz, damit er nicht nur über Farbe vermittelt wird.",
+        "Laden und deaktiviert: Beim Laden bleibt die Breite des Buttons erhalten und der Fortschritt wird angesagt. Deaktiviert verhindert das Absenden und zeigt eine Erklärung in der Nähe, wenn der Grund nicht offensichtlich ist.",
+        "Abnahmekriterium: Design-Komponente und Code-Komponente nutzen dieselben Token-Namen und Zustände. Geprüft werden Tastaturbedienung, Kontrast und Größe der Touch-Ziele."
+      ]
+    },
+    {
+      "heading": "Passend für Ihren nächsten Schritt",
+      "paragraphs": ["Wir starten mit Ihrer Situation und stimmen den Umfang darauf ab."],
+      "bullets": [
+        "Startups: Ihr Produkt ist gewachsen, und jeder neue Screen nutzt leicht andere Buttons, Abstände und Farben.",
+        "Kleine Unternehmen: Website, Kundenportal und Marketingseiten wurden von verschiedenen Leuten gebaut und wirken nicht mehr zusammengehörig.",
+        "Onlineshops: Shop, Landingpages und E-Mails brauchen gemeinsame Komponenten, damit eine neue Kampagne nicht mit einer leeren Datei beginnt.",
+        "Agenturen: Sie wollen eine Komponentenbibliothek und Tokens für mehrere Kundenprojekte wiederverwenden oder suchen einen Partner, der eine für einen Kunden baut."
+      ]
+    },
+    {
+      "heading": "So läuft ein Projekt ab",
+      "paragraphs": [
+        "Sie erhalten die vereinbarte Figma-Bibliothek, Tokens, Dokumentation und den vereinbarten Komponenten-Code. In der Abnahme prüfen wir übereinstimmende Zustände, Benennung und Beispiele und klären, wer künftige Updates der Bibliothek verantwortet."
+      ],
+      "bullets": [
+        "Interface-Muster prüfen: Wir sehen uns Live-Screens und Designdateien an und erfassen wiederkehrende Komponenten und widersprüchliche Stile. Gemeinsam wählen wir die Kernmuster, die Ihr Team zuerst standardisieren sollte.",
+        "Tokens und Komponenten definieren: Wir benennen die gemeinsamen visuellen Werte und bauen Figma-Komponenten mit ihren Varianten und Zuständen. Anhand echter Screens prüfen wir, ob die Bibliothek zu Ihrem Produkt passt.",
+        "Design und Umsetzung abgleichen: Gehört Code dazu, bauen wir die vereinbarten React-Komponenten für Ihren Stack und vergleichen ihre Zustände mit Figma. Nutzung und Anforderungen an Barrierefreiheit dokumentieren wir.",
+        "Bibliothek dokumentieren und übergeben: Wir liefern Bibliothek, Tokens und vereinbarten Code mit Anwendungsbeispielen. Dann legen wir fest, wie Ihr Team Änderungen vorschlägt, prüft und veröffentlicht, während sich das Produkt weiterentwickelt."
+      ]
+    },
+    {
+      "heading": "So funktioniert die Preisgestaltung",
+      "paragraphs": [
+        "Wir veröffentlichen keine Preisliste, weil der Umfang von Projekt zu Projekt zu stark schwankt. Sie erhalten ein schriftliches Festpreisangebot, bevor die Arbeit beginnt.",
+        "Zahlungsbedingungen, Korrekturschleifen und Nutzungsrechte regeln unsere Allgemeinen Geschäftsbedingungen."
+      ],
+      "bullets": [
+        "Kostenloses Erstgespräch: Wir sprechen über Ihre Ziele, Ihre Zielgruppe und Ihre Deadline, bevor wir etwas empfehlen oder einen Preis nennen.",
+        "Schriftliches Festpreisangebot: Ihr Angebot enthält Umfang, Preis, Meilensteine, Korrekturschleifen, Währung und Zeitplan. Die Arbeit beginnt, sobald Sie das Angebot annehmen und eine eventuell vereinbarte Anzahlung eingegangen ist.",
+        "Änderungen vorab kalkuliert: Wünschen Sie etwas außerhalb des vereinbarten Umfangs, erhalten Sie dafür zuerst ein Angebot als Zusatzleistung.",
+        "Drittkosten transparent: Hosting, Domains, Apps, Stock-Material und kostenpflichtige Tools sind nicht in unserem Honorar enthalten, außer das Angebot nennt sie ausdrücklich.",
+        "Was Ihr Angebot beeinflusst: Anzahl der Komponenten und der Varianten, die jede braucht; nur Figma oder Figma plus React-Komponenten im Code; Start mit einem bestehenden Produkt oder mit einer neuen Marke; Anzahl der Themes oder Marken, die das System abdeckt; wie viel Dokumentation und Teamschulung Sie brauchen."
+      ]
+    },
+    {
+      "heading": "Weiterführende Artikel",
+      "bullets": [
+        "Design Systems für kleine Teams: Wie ein kleines Team ein einfaches System aufbaut, das das Produkt einheitlich hält.",
+        "Warum Design Systems mit KI-Tools wichtig sind: KI-Tools können Screens erzeugen, und ein gemeinsames System hält sie einheitlich.",
+        "Der Designprozess für mobile Apps: Wo das Design System zwischen Wireframes, UI, Tests und Übergabe seinen Platz hat."
+      ]
+    },
+    {
+      "heading": "Festpreisangebot für Ihr Design System",
+      "paragraphs": [
+        "Senden Sie uns Ihr Briefing. Wir stimmen Umfang und Lieferung ab und schicken Ihnen ein schriftliches Angebot."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was umfasst die Entwicklung eines Design Systems?",
+      "a": "Ein typisches Projekt umfasst ein Audit Ihrer aktuellen Oberfläche, Design Tokens für Farbe, Schrift und Abstände, eine Komponentenbibliothek in Figma und schriftliche Nutzungshinweise. Bei Bedarf programmieren wir dieselben Komponenten auch in React. Welche Komponenten zuerst kommen, legen wir im Erstgespräch fest, denn ein kleines Team braucht selten schon am ersten Tag eine vollständige Bibliothek."
+    },
+    {
+      "q": "Braucht ein kleines Team ein Design System?",
+      "a": "Wenn mehr als eine Person Ihre Screens gestaltet oder baut, spart ein kleines System wiederholte Entscheidungen. Es muss nicht groß sein. Ein Satz Tokens und die Komponenten, die Sie auf jeder Seite nutzen, etwa Buttons, Eingabefelder und Karten, hält neue Screens bereits einheitlich. Dort fangen wir an und ergänzen Komponenten, wenn Ihr Produkt sie braucht."
+    },
+    {
+      "q": "Können Sie die Komponenten in React für unsere Codebasis bauen?",
+      "a": "Ja. Wir bauen React-Komponenten, die über dieselben Tokens gestaltet sind wie die Figma-Bibliothek. So entspricht ein Button in der Designdatei dem Button in der Produktion. Vor dem Start prüfen wir Ihren Stack, Ihren Styling-Ansatz und wie Ihre Entwickler Code ausliefern. Die Komponenten passen wir an dieses Setup an, damit Ihr Team seine gewohnten Tools behält."
+    },
+    {
+      "q": "Was kostet ein Design System?",
+      "a": "Wir veröffentlichen keine Preisliste, denn ein Startpaket aus Tokens und Kernkomponenten ist eine ganz andere Aufgabe als eine vollständige Bibliothek mit programmierten Komponenten und Dokumentation. Nach einem kostenlosen Erstgespräch senden wir ein schriftliches Festpreisangebot mit Komponenten, Leistungen, Korrekturschleifen und Zeitplan. Die Arbeit beginnt, sobald Sie es annehmen."
+    },
+    {
+      "q": "Gehören uns die Dateien und der Code des Design Systems?",
+      "a": "Ja. Die finalen Leistungen gehen nach vollständiger Bezahlung an Sie über, wie in Ihrem Angebot festgelegt. Dazu gehören die Figma-Bibliothek, die Tokens, die Dokumentation und jeder für Ihr Projekt geschriebene Komponenten-Code. Wir behalten nur das Eigentum an unseren eigenen, bereits bestehenden Tools, und Open-Source-Bibliotheken unterliegen weiterhin ihren eigenen Lizenzen."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

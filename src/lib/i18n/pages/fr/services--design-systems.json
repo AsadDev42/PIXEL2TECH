@@ -1,0 +1,136 @@
+{
+  "path": "/services/design-systems",
+  "nav": "Design systems",
+  "title": "Agence design system pour petites équipes produit",
+  "description": "Agence design system pour startups et petites équipes produit : bibliothèques de composants Figma, design tokens, documentation et composants React.",
+  "heading": "Un design system avec lequel votre équipe peut construire",
+  "intro": "Réunissez composants, tokens et règles d'interaction dans une bibliothèque documentée, avec des livrables design et code définis dans le périmètre. Idéal pour un produit ou un site où chaque nouvel écran diffère un peu du précédent.",
+  "sections": [
+    {
+      "heading": "Ce que vous obtenez",
+      "paragraphs": [
+        "Nous faisons l'inventaire de l'interface déjà en place, repérons les motifs récurrents et définissons avec vous une bibliothèque de départ réaliste. Des tokens nommés relient les choix de couleurs, de typographie et d'espacements aux composants Figma. Quand ils sont prévus, les composants React correspondants suivent votre stack existante, avec des notes d'utilisation et un processus pour valider les évolutions futures."
+      ],
+      "bullets": [
+        "Audit d'interface : un inventaire des boutons, formulaires, couleurs et styles typographiques de votre produit actuel, avec les doublons et les incohérences signalés.",
+        "Design tokens : des valeurs nommées pour les couleurs, la typographie, les espacements, les arrondis et les ombres, configurées dans Figma et exportées pour votre code.",
+        "Bibliothèque de composants Figma : boutons, champs, cartes, navigation, fenêtres modales et autres composants que vous utilisez, avec les variantes et les états dont chacun a besoin.",
+        "Composants React codés : les mêmes composants développés en React et stylés à partir des tokens, prêts à être importés par vos développeurs.",
+        "Documentation : des notes d'utilisation pour chaque composant, qui indiquent quand l'utiliser, quels états il possède et ses exigences d'accessibilité.",
+        "Gouvernance pour petites équipes : un processus simple pour proposer, valider et publier des évolutions, adapté à une équipe sans poste dédié au design system."
+      ]
+    },
+    {
+      "heading": "Quand ce service vous aide",
+      "paragraphs": [
+        "Quand les écrans sont conçus séparément, de petites différences de boutons, de formulaires et d'espacements s'accumulent. Designers et développeurs passent alors du temps à choisir quelle version utiliser, au lieu de construire à partir d'un ensemble partagé d'éléments d'interface."
+      ]
+    },
+    {
+      "heading": "Commencer par un audit de l'existant",
+      "paragraphs": [
+        "Partagez vos fichiers Figma ou les liens vers votre produit en ligne, et dites-nous quels écrans votre équipe construit le plus souvent. Nous pouvons auditer l'interface actuelle, valider les tokens et construire les composants de base avant que la bibliothèque ne s'agrandisse."
+      ],
+      "bullets": [
+        "Des fichiers Figma ou des liens vers les écrans en ligne",
+        "La charte de marque et le CSS ou thème actuel",
+        "Votre stack front-end et la personne qui la maintient"
+      ]
+    },
+    {
+      "heading": "Exemple : un bouton avec des règles réutilisables",
+      "paragraphs": [
+        "Brief d'exemple : un portail client fictif a besoin que son action principale se comporte de la même façon dans Figma et dans le code. Cet exemple sert à illustrer le livrable. Ce n'est ni une étude de cas client ni un résultat mesuré.",
+        "Il s'agit d'une petite spécification de composant, pas de la livraison revendiquée d'un design system client complet."
+      ],
+      "bullets": [
+        "Tokens : bleu d'action #0066CC, texte blanc #FFFFFF, encre de focus #101828, unité d'espacement de 8px, hauteur minimale de bouton de 48px.",
+        "État par défaut et focus : un libellé qui commence par un verbe explique l'action. Le focus clavier utilise un contour visible et décalé, pour ne pas reposer uniquement sur la couleur.",
+        "Chargement et désactivé : le chargement conserve la largeur du bouton et annonce la progression. L'état désactivé empêche l'envoi et garde une explication à proximité quand la raison n'est pas évidente.",
+        "Critère d'acceptation : le composant de design et le composant codé utilisent les mêmes noms de tokens et les mêmes états. On vérifie le clavier, le contraste et la taille de la zone tactile."
+      ]
+    },
+    {
+      "heading": "Adapté à votre prochaine étape",
+      "paragraphs": ["Partez de votre situation. Nous définissons le périmètre autour d'elle."],
+      "bullets": [
+        "Startups : votre produit a grandi, et chaque nouvel écran utilise des boutons, des espacements et des couleurs légèrement différents.",
+        "Petites entreprises : votre site, votre portail client et vos pages marketing ont été créés par des personnes différentes et ne se ressemblent plus.",
+        "Boutiques en ligne : votre boutique, vos landing pages et vos e-mails ont besoin de composants partagés, pour qu'une nouvelle campagne ne parte pas d'une page blanche.",
+        "Agences : vous voulez une bibliothèque de composants et des tokens à réutiliser sur vos projets clients, ou un partenaire pour en construire une pour un client."
+      ]
+    },
+    {
+      "heading": "Le déroulement d'un projet",
+      "paragraphs": [
+        "Vous recevez la bibliothèque Figma, les tokens, la documentation et le code des composants prévus au périmètre. La relecture vérifie la correspondance des états, le nommage et les exemples, et précise qui gère les futures mises à jour de la bibliothèque."
+      ],
+      "bullets": [
+        "Auditer les motifs d'interface : nous passons en revue les écrans en ligne et les fichiers de design, en relevant les composants répétés et les styles contradictoires. Ensemble, nous choisissons les motifs de base à standardiser en premier pour votre équipe.",
+        "Définir les tokens et les composants : nous nommons les valeurs visuelles partagées et construisons les composants Figma avec leurs variantes et leurs états, en nous appuyant sur de vrais écrans pour vérifier que la bibliothèque convient à votre produit.",
+        "Aligner le design et le développement : quand le code est inclus, nous développons les composants React convenus pour votre stack et comparons leurs états avec Figma, en documentant l'utilisation et les exigences d'accessibilité.",
+        "Documenter et remettre la bibliothèque : nous fournissons la bibliothèque, les tokens et le code convenu avec des exemples d'utilisation, puis nous fixons avec vous la façon dont votre équipe propose, valide et publie les évolutions au fil du produit."
+      ]
+    },
+    {
+      "heading": "Comment fonctionne le tarif",
+      "paragraphs": [
+        "Nous ne publions pas de grille tarifaire, car le périmètre varie trop d'un projet à l'autre. Vous recevez un devis fixe par écrit avant le début du travail.",
+        "Les conditions de paiement, les révisions et la propriété sont détaillées dans nos conditions générales."
+      ],
+      "bullets": [
+        "Appel de cadrage gratuit : nous parlons de vos objectifs, de votre audience et de votre échéance avant de recommander quoi que ce soit ou d'avancer un chiffre.",
+        "Devis fixe par écrit : votre proposition précise le périmètre, le prix, les étapes, les tours de révision, la devise et le calendrier. Le travail commence une fois la proposition acceptée et l'éventuel acompte convenu réglé.",
+        "Modifications chiffrées d'abord : si vous demandez quelque chose hors du périmètre convenu, nous le chiffrons comme travail supplémentaire avant de commencer.",
+        "Frais tiers indiqués : l'hébergement, les noms de domaine, les applications, les ressources stock et les outils payants s'ajoutent à nos honoraires, sauf si la proposition indique qu'ils sont inclus."
+      ]
+    },
+    {
+      "heading": "Ce qui influe sur votre devis",
+      "bullets": [
+        "Le nombre de composants et les variantes nécessaires pour chacun",
+        "Figma seul, ou Figma avec des composants React codés",
+        "Partir d'un produit existant, ou d'une nouvelle marque",
+        "Le nombre de thèmes ou de marques que le système prend en charge",
+        "Le volume de documentation et de formation d'équipe nécessaire"
+      ]
+    },
+    {
+      "heading": "Pour aller plus loin",
+      "bullets": [
+        "Design systems pour petites équipes : comment une petite équipe construit un système simple qui garde le produit cohérent.",
+        "Pourquoi le design system compte avec les outils d'IA : les outils d'IA peuvent générer des écrans, et un système partagé les garde cohérents.",
+        "Processus de design d'une application mobile : la place du design system entre wireframes, UI, tests et passation."
+      ]
+    },
+    {
+      "heading": "Obtenez un devis fixe pour votre design system",
+      "paragraphs": [
+        "Envoyez-nous votre brief. Nous fixerons ensemble le périmètre, la livraison et un devis écrit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Que comprend la création d'un design system ?",
+      "a": "Un projet type comprend un audit de votre interface actuelle, des design tokens pour les couleurs, la typographie et les espacements, une bibliothèque de composants Figma et des consignes d'utilisation écrites. Si besoin, nous codons aussi les mêmes composants en React. Nous choisissons les composants prioritaires lors de l'appel de cadrage, car une petite équipe a rarement besoin d'une bibliothèque complète dès le premier jour."
+    },
+    {
+      "q": "Une petite équipe a-t-elle besoin d'un design system ?",
+      "a": "Si plus d'une personne conçoit ou développe vos écrans, un petit système évite de reprendre sans cesse les mêmes décisions. Il n'a pas besoin d'être grand. Un ensemble de tokens et les composants utilisés sur chaque page, comme les boutons, les champs et les cartes, suffisent déjà à garder les nouveaux écrans cohérents. Nous commençons par là et ajoutons des composants quand votre produit en a besoin."
+    },
+    {
+      "q": "Pouvez-vous développer les composants en React pour notre code ?",
+      "a": "Oui. Nous développons des composants React stylés à partir des mêmes tokens que la bibliothèque Figma, pour qu'un bouton du fichier de design corresponde au bouton en production. Avant de commencer, nous étudions votre stack, votre approche du style et la façon dont vos développeurs livrent le code. Nous adaptons les composants à cette configuration, pour que votre équipe garde les outils qu'elle utilise déjà."
+    },
+    {
+      "q": "Combien coûte un design system ?",
+      "a": "Nous ne publions pas de grille tarifaire, car un premier ensemble de tokens et de composants de base n'a rien à voir avec une bibliothèque complète avec composants codés et documentation. Après un appel de cadrage gratuit, nous envoyons un devis fixe par écrit avec les composants, les livrables, les tours de révision et le calendrier. Le travail commence une fois le devis accepté."
+    },
+    {
+      "q": "Les fichiers et le code du design system nous appartiennent-ils ?",
+      "a": "Oui. Les livrables finaux vous sont cédés une fois le projet entièrement réglé, comme prévu dans votre proposition. Cela comprend la bibliothèque Figma, les tokens, la documentation et tout code de composant écrit pour votre projet. Nous ne restons propriétaires que de nos outils préexistants, et les bibliothèques open source restent soumises à leurs propres licences."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

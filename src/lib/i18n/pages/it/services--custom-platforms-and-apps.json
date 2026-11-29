@@ -1,0 +1,163 @@
+{
+  "path": "/services/custom-platforms-and-apps",
+  "nav": "App e piattaforme su misura",
+  "title": "Sviluppo app e software su misura per startup e PMI",
+  "description": "Sviluppo di app su misura: web app, prodotti SaaS, portali, dashboard e app mobile per startup e piccole imprese, definiti con te e a prezzo fisso.",
+  "heading": "Sviluppo di app su misura intorno al tuo flusso di lavoro",
+  "intro": "Pixel2Tech è uno studio di prodotto con sede a Lahore che lavora con aziende in tutto il mondo, tra cui USA, Regno Unito, Canada e UE. Progettiamo e sviluppiamo app mobile, prodotti SaaS, portali clienti e dashboard interne intorno al modo in cui lavora un'azienda, partendo dalla versione più piccola che dimostra l'idea.",
+  "sections": [
+    {
+      "heading": "Cosa ottieni",
+      "paragraphs": [
+        "Ideale per un flusso di lavoro aziendale che ha bisogno di una propria interfaccia, di permessi dedicati o di un proprio modello di dati.",
+        "Definiamo lo sviluppo della web app su misura intorno a un percorso utile e alle persone che ne sono responsabili. Schermate, dati, permessi e requisiti di integrazione vengono valutati insieme, poi la prima versione concordata viene sviluppata e testata secondo criteri di accettazione scritti, prima di pensare a funzionalità più ampie."
+      ],
+      "bullets": [
+        "Analisi e definizione del perimetro: ruoli utente, flussi principali e funzionalità indispensabili messi per iscritto prima del design, così la prima versione resta mirata.",
+        "Product design e UX: schermate e flussi progettati e rivisti prima di scrivere codice, così le modifiche costano poco finché sono ancora disegni.",
+        "Sviluppo front-end e back-end: interfaccia, database, account utente e permessi, sviluppati per le funzionalità previste.",
+        "Integrazioni: collegamenti agli strumenti che usi già, come pagamenti, email, un CRM o un software di contabilità.",
+        "Dashboard di amministrazione: viste interne con cui il tuo team gestisce utenti, contenuti, ordini o report.",
+        "Messa online e passaggio di consegne: hosting configurato, documentazione scritta e codice consegnato una volta saldato il progetto."
+      ]
+    },
+    {
+      "heading": "Quando serve un software su misura",
+      "paragraphs": [
+        "La richiesta di un cliente passa da una casella email a un foglio di calcolo e a diverse persone prima che qualcuno ne conosca lo stato. Ti serve un flusso di lavoro condiviso con i permessi giusti, ma una lunga lista dei desideri rende difficile definire la prima versione."
+      ]
+    },
+    {
+      "heading": "Portali, dashboard e app che condividono un unico flusso",
+      "paragraphs": [
+        "Un portale per i tuoi clienti, una dashboard per il tuo team o un'app per chi lavora in movimento. Questi concept di interfaccia mostrano come lo stesso flusso di lavoro possa adattarsi a utenti diversi.",
+        "Portale clienti: i clienti rivedono ogni file in un unico posto. Offri ai clienti una visione chiara di progetti, file e approvazioni, con accesso limitato al lavoro che devono vedere. Progettiamo ruoli, permessi e azione successiva nel percorso fin dall'inizio.",
+        "Sono concept di interfaccia illustrativi con contenuti di esempio, non screenshot di progetti per clienti. La tua interfaccia viene progettata sul tuo brand e sul perimetro concordato."
+      ]
+    },
+    {
+      "heading": "Guarda di persona un esempio di implementazione",
+      "paragraphs": [
+        "Il sito di Pixel2Tech include un'interfaccia di prenotazione delle call e un modulo per il brief di progetto sviluppati su misura. Mostrano come un'attività aziendale mirata diventa un percorso utente con validazione, servizi esterni e stati chiari di conferma o recupero.",
+        "Si tratta dell'implementazione del nostro sito, non di un caso studio con risultati di un'app mobile o di un SaaS per un cliente. Mostra un flusso di prenotazione e raccolta richieste; non si dichiarano crescita di clienti, aumento delle conversioni o uptime di terze parti."
+      ],
+      "bullets": [
+        "Scegli l'orario della call: apri l'interfaccia di prenotazione dalla nostra pagina contatti per provare la scelta di data, fuso orario e fascia oraria. La disponibilità del calendario viene verificata prima di confermare una prenotazione; calendari non disponibili o non collegati non generano una prenotazione riuscita.",
+        "Invia un brief di progetto strutturato: il modulo raccoglie servizio, contesto e dati di contatto, valida la richiesta e ne mostra lo stato di invio. Dimostra un flusso mirato di raccolta richieste, non una galleria di schermate di app.",
+        "Pianifica il passaggio di consegne: il nostro trust center spiega proprietà del codice, accesso agli account e gestione dei dati, aspetti da concordare anche per un'app o un portale commissionato."
+      ]
+    },
+    {
+      "heading": "Parti da un flusso di lavoro completo",
+      "paragraphs": [
+        "Dicci chi userà la piattaforma, quale attività deve completare e quali strumenti o dati sono coinvolti. Possiamo definire il primo percorso utente, i permessi, il prototipo e i criteri di accettazione prima di uno sviluppo più ampio."
+      ],
+      "bullets": [
+        "Ruoli utente e un'attività importante",
+        "Strumenti, dati e passaggi attuali",
+        "Vincoli e un responsabile chiaro delle approvazioni"
+      ]
+    },
+    {
+      "heading": "Esempio: una coda di approvazione per i clienti",
+      "paragraphs": [
+        "Brief di esempio: uno studio ha bisogno che i clienti rivedano una bozza senza vedere i file di altri clienti. L'esempio serve a spiegare il deliverable: non è un caso studio di un cliente né un risultato misurato.",
+        "La prima release viene accettata in base al flusso e ai permessi concordati, non solo a un elenco di schermate."
+      ],
+      "bullets": [
+        "Ruoli: Cliente, rivede il proprio progetto. Editor, carica una nuova versione. Project lead, gestisce gli accessi e segna il lavoro come approvato.",
+        "Flusso: bozza caricata → cliente invitato → feedback inviato → revisione caricata → il cliente approva quella versione.",
+        "Criterio di accettazione: un cliente che apre l'URL di un altro progetto riceve una risposta di accesso negato. L'approvazione registra revisore, versione e orario.",
+        "Consegna: matrice dei ruoli, flusso cliccabile, modello di dati con versioni e un percorso di approvazione funzionante con casi di test."
+      ]
+    },
+    {
+      "heading": "Per chi è pensato",
+      "paragraphs": [
+        "Parti dalla tua situazione. Definiamo il perimetro del lavoro intorno a quella."
+      ],
+      "bullets": [
+        "Startup: ti serve un MVP da testare con gli utenti o da mostrare agli investitori, costruito per poter crescere.",
+        "Piccole imprese: gestisci processi chiave con fogli di calcolo e thread di email e ti serve un unico sistema.",
+        "E-commerce: ti serve uno strumento su misura o un'app Shopify privata per un flusso che nessuna app pubblica gestisce bene.",
+        "Agenzie: ti serve un team di sviluppo per un portale clienti, una dashboard o una web app che la tua agenzia ha venduto."
+      ]
+    },
+    {
+      "heading": "Come si svolge un progetto",
+      "paragraphs": [
+        "L'accettazione segue i percorsi utente e i controlli sui permessi concordati. La proposta definisce consegna del codice, hosting, documentazione e supporto, compresa la responsabilità dei costi di servizio ricorrenti."
+      ],
+      "bullets": [
+        "Definire un primo flusso completo: individuiamo gli utenti, l'evento di partenza e il risultato finale. Le funzionalità necessarie vengono separate dalle idee per dopo, così la prima versione ha un confine chiaro.",
+        "Rivedere schermate, dati e accessi: un prototipo aiuta il tuo team a verificare il percorso prima dello sviluppo. Concordiamo i record, i ruoli utente e i collegamenti esterni necessari perché il percorso funzioni.",
+        "Sviluppare e testare i percorsi concordati: implementiamo interfaccia, logica applicativa e integrazioni previste. Le verifiche coprono le attività normali, i limiti dei permessi e i casi di errore rilevanti, secondo i criteri di accettazione concordati con te.",
+        "Messa online e trasferimento delle conoscenze operative: dopo l'accettazione coordiniamo la messa online e la documentazione concordata. Accesso all'hosting, consegna del codice ed eventuale manutenzione continuativa seguono la proposta e i termini di pagamento."
+      ]
+    },
+    {
+      "heading": "Come funziona il preventivo",
+      "paragraphs": [
+        "Non pubblichiamo un listino prezzi, perché il perimetro cambia troppo da un progetto all'altro. Ricevi un preventivo fisso per iscritto prima che inizi qualsiasi lavoro.",
+        "Termini di pagamento, revisioni e proprietà sono descritti nei nostri termini e condizioni."
+      ],
+      "bullets": [
+        "Call conoscitiva gratuita: parliamo di obiettivi, pubblico e scadenze prima di consigliarti qualcosa o indicare una cifra.",
+        "Preventivo fisso per iscritto: la proposta indica perimetro, prezzo, milestone, giri di revisione, valuta e tempistiche. Il lavoro parte quando la accetti e versi l'eventuale acconto concordato.",
+        "Modifiche quotate prima: se chiedi qualcosa fuori dal perimetro concordato, lo quotiamo come lavoro aggiuntivo prima di iniziare.",
+        "Costi di terzi indicati: hosting, domini, app, risorse stock e strumenti a pagamento sono esclusi dal nostro compenso, salvo diversa indicazione nella proposta."
+      ]
+    },
+    {
+      "heading": "Cosa incide sul preventivo",
+      "bullets": [
+        "Numero di ruoli utente e di flussi principali",
+        "Integrazioni con pagamenti, CRM o altre API",
+        "Solo web app oppure anche app iOS e Android",
+        "Requisiti di reportistica, amministrazione e permessi",
+        "Costi di hosting e di API di terze parti dopo il lancio"
+      ]
+    },
+    {
+      "heading": "Approfondimenti",
+      "bullets": [
+        "Quanto costa sviluppare una web app su misura: fasce di costo in USA, Regno Unito e UE, definizione dell'MVP e costi di gestione.",
+        "Controllare un'app creata con l'AI dopo il lancio: verifica accessi, backup, moduli, visibilità nei motori di ricerca e proprietà prima che i clienti ci facciano affidamento.",
+        "Il processo di UX design per app mobile: ogni fase dalla validazione dell'idea al lancio sull'App Store, con costi e tempistiche."
+      ]
+    },
+    {
+      "heading": "Parliamo della tua idea di app o piattaforma",
+      "paragraphs": [
+        "Inviaci il tuo brief. Concordiamo perimetro, consegna e un preventivo scritto. Un solo team, tutto interno: design, sviluppo web, video e automazione."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quanto costa una web app su misura?",
+      "a": "I fattori che incidono di più sono il numero di ruoli utente, i flussi di cui ogni ruolo ha bisogno, le integrazioni con altri software e la reportistica. Invece di tirare a indovinare, definiamo la prima versione con te in una call gratuita, poi ti inviamo una proposta scritta con prezzo fisso, milestone e tempistiche. Hosting e costi delle API di terze parti sono indicati a parte."
+    },
+    {
+      "q": "Conviene sviluppare un software su misura o usare uno strumento esistente?",
+      "a": "Usa uno strumento esistente se copre gran parte di ciò che ti serve a un prezzo onesto: di solito è più rapido ed economico. Scegli lo sviluppo su misura quando il tuo flusso di lavoro è ciò che ti distingue, quando stai collegando strumenti che non comunicano tra loro o quando i costi per utente crescono più in fretta del tuo team. Ti diciamo noi da che parte stai."
+    },
+    {
+      "q": "Che cos'è un MVP e mi serve davvero?",
+      "a": "Un MVP, o minimum viable product, è la versione più piccola del tuo prodotto che utenti reali possono provare. Ti permette di testare la domanda e capire cosa usano le persone prima di pagare ogni funzionalità. La maggior parte dei nuovi prodotti dovrebbe partire da lì. Ti aiutiamo a decidere quali funzionalità entrano nella prima versione e quali possono aspettare."
+    },
+    {
+      "q": "Il codice sorgente è mio?",
+      "a": "Sì. I deliverable finali, compreso il codice scritto per il tuo progetto, passano a te una volta saldato il progetto, come indicato nella proposta. Manteniamo la proprietà solo dei nostri strumenti e framework preesistenti. Le librerie open source e i servizi a pagamento che usi restano soggetti alle rispettive licenze."
+    },
+    {
+      "q": "Cosa succede dopo il lancio?",
+      "a": "Correggiamo i difetti nel lavoro consegnato quando vengono segnalati entro il periodo di supporto indicato nella proposta. Nuove funzionalità, modifiche fatte da altri dopo la consegna e problemi causati da cambiamenti di piattaforme di terze parti vengono quotati come nuovo lavoro, così puoi continuare a migliorare il prodotto in fasi pianificate."
+    },
+    {
+      "q": "Posso vedere un esempio del vostro software su misura?",
+      "a": "Puoi provare l'interfaccia di prenotazione delle call e il modulo per il brief di progetto su questo sito. Mostrano il nostro flusso di prenotazione e raccolta richieste, non il lancio di un'app mobile o i risultati di crescita di un SaaS per un cliente. Per il tuo progetto concordiamo ruoli utente, dati, integrazioni e test di accettazione prima dello sviluppo, poi rivediamo con te il percorso funzionante."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

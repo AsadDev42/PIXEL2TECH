@@ -1,0 +1,102 @@
+import assert from "node:assert/strict";
+import { after, test } from "node:test";
+import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import path from "node:path";
+import { createServer } from "vite";
+
+const root = fileURLToPath(new URL("../", import.meta.url));
+const server = await createServer({
+  root,
+  configFile: false,
+  server: { middlewareMode: true },
+  resolve: { alias: { "@": path.join(root, "src") } },
+  logLevel: "error",
+});
+after(() => server.close());
+const i18n = await server.ssrLoadModule("/src/lib/i18n/index.ts");
+const seo = await server.ssrLoadModule("/src/lib/i18n/seo.ts");
+const sitemap = await server.ssrLoadModule("/src/lib/sitemap-data.ts");
+const inventory = JSON.parse(
+  await readFile(new URL("../src/lib/i18n/inventory.json", import.meta.url)),
+);
+
+test("locales are valid, unique and only the served markets", () => {
+  const codes = i18n.LOCALES.map((locale) => locale.code);
+  assert.deepEqual(codes, ["en", "es", "de", "fr", "it", "nl", "ja", "zh-HK"]);
+  assert.equal(new Set(i18n.LOCALES.map((locale) => locale.segment)).size, codes.length);
+  for (const locale of i18n.LOCALES) {
+    assert.equal(Intl.getCanonicalLocales(locale.code)[0], locale.code);
+    assert.ok(locale.native && locale.market);
+    if (locale.code !== "en") assert.ok(i18n.localizedUI(locale), `UI strings for ${locale.code}`);
+  }
+});
+
+test("every source page round trips through every locale", () => {
+  for (const entry of inventory.pages)
+    for (const locale of i18n.LOCALES) {
+      const url = i18n.localizedPath(locale, entry.path);
+      const resolved = i18n.splitLocalePath(url);
+      assert.equal(resolved.locale.code, locale.code);
+      assert.equal(resolved.sourcePath, entry.path);
+      if (locale.code === "en") assert.equal(url, entry.path);
+    }
+});
+
+test("published translations are complete, indexable and reciprocal", async () => {
+  assert.ok(i18n.TRANSLATIONS.length > 0);
+  for (const entry of i18n.TRANSLATIONS) {
+    const locale = i18n.LOCALES.find((item) => item.code === entry.locale);
+    assert.ok(
+      inventory.pages.some((page) => page.path === entry.path),
+      entry.path,
+    );
+    const page = await i18n.loadLocalizedPage(locale, entry.path);
+    assert.equal(page.path, entry.path);
+    assert.ok(page.sections.length > 0);
+    const head = seo.localizedHead(locale, entry.path, page);
+    assert.equal(head.meta.find((meta) => meta.name === "robots").content, "index, follow");
+    const canonical = head.links.filter((link) => link.rel === "canonical");
+    assert.equal(canonical.length, 1);
+    assert.equal(
+      canonical[0].href,
+      `https://pixel2tech.com${i18n.localizedPath(locale, entry.path)}`,
+    );
+    const langs = head.links.filter((link) => link.hrefLang).map((link) => link.hrefLang);
+    assert.ok(langs.includes("en") && langs.includes(locale.code) && langs.includes("x-default"));
+    // The English page lists this translation back.
+    assert.ok(
+      i18n.pageAlternates(entry.path).some((alt) => alt.code === locale.code),
+      `${entry.path} lacks ${locale.code}`,
+    );
+  }
+});
+
+test("pages without a translation never get a localized body or hreflang", async () => {
+  const de = i18n.getLocale("de");
+  assert.equal(i18n.hasLocalizedPage(de, "/not-a-real-page"), false);
+  assert.equal(await i18n.loadLocalizedPage(de, "/not-a-real-page"), undefined);
+  assert.deepEqual(i18n.pageAlternates("/not-a-real-page"), []);
+  assert.equal(i18n.getLocale("jp"), undefined);
+  assert.equal(i18n.getLocale("zz"), undefined);
+});
+
+test("sitemaps list every published translation with hreflang", () => {
+  const entries = sitemap.localizedEntries();
+  assert.equal(entries.length, i18n.TRANSLATIONS.length);
+  assert.ok(sitemap.buildSitemapIndex().includes("localized-sitemap.xml"));
+  const xml = sitemap.buildUrlset(entries);
+  assert.ok(xml.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"'));
+  assert.ok(xml.includes('hreflang="x-default"'));
+});
+
+test("manifest.json lists exactly the translation files on disk", async () => {
+  const { readdir } = await import("node:fs/promises");
+  const dir = new URL("../src/lib/i18n/pages/", import.meta.url);
+  const onDisk = [];
+  for (const code of await readdir(dir))
+    for (const file of await readdir(new URL(`${code}/`, dir)))
+      if (file.endsWith(".json")) onDisk.push(`${code}/${file.slice(0, -5)}`);
+  const listed = i18n.TRANSLATIONS.map((t) => `${t.locale}/${i18n.pageKey(t.path)}`);
+  assert.deepEqual(listed.sort(), onDisk.sort(), "run npm run i18n:prepare");
+});

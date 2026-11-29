@@ -1,0 +1,138 @@
+{
+  "path": "/services/design-systems",
+  "nav": "Design system",
+  "title": "Agenzia design system per piccoli team di prodotto",
+  "description": "Agenzia di design system per startup e piccoli team di prodotto: librerie di componenti Figma, design token, documentazione e componenti React. Call gratuita.",
+  "heading": "Design system con cui il tuo team può davvero costruire",
+  "intro": "Riunisci componenti, token e regole di interazione in una libreria documentata, con deliverable di design e codice concordati nel perimetro. Ideale per un prodotto o un sito in cui ogni nuova schermata è un po' diversa dalla precedente.",
+  "sections": [
+    {
+      "heading": "Cosa ottieni dal tuo design system",
+      "paragraphs": [
+        "Facciamo l'inventario dell'interfaccia già in uso, individuiamo i pattern ricorrenti e concordiamo una libreria di partenza concreta. Token con nomi chiari collegano le scelte di colore, tipografia e spaziatura ai componenti Figma. Se previsti, i componenti React corrispondenti seguono il tuo stack attuale, con note d'uso e un processo per rivedere le modifiche future."
+      ],
+      "bullets": [
+        "Audit dell'interfaccia: un inventario di pulsanti, moduli, colori e stili tipografici presenti oggi nel tuo prodotto, con duplicati e conflitti evidenziati.",
+        "Design token: valori con nome per colore, tipografia, spaziatura, raggio degli angoli e ombre, impostati in Figma ed esportati per il tuo codice.",
+        "Libreria di componenti Figma: pulsanti, campi, card, navigazione, modali e gli altri componenti che usi, con le varianti e gli stati necessari a ciascuno.",
+        "Componenti React: gli stessi componenti sviluppati in React e stilizzati a partire dai token, pronti da importare per i tuoi sviluppatori.",
+        "Documentazione: note d'uso per ogni componente che indicano quando usarlo, quali stati ha e quali requisiti di accessibilità rispetta.",
+        "Governance per piccoli team: un processo semplice per proporre, rivedere e pubblicare modifiche, pensato per un team senza una figura dedicata al design system."
+      ]
+    },
+    {
+      "heading": "Quando serve un design system",
+      "paragraphs": [
+        "Quando le schermate vengono progettate separatamente, piccole differenze in pulsanti, moduli e spaziature si accumulano. Designer e sviluppatori finiscono per perdere tempo a decidere quale versione usare invece di costruire con un insieme condiviso di elementi di interfaccia."
+      ]
+    },
+    {
+      "heading": "Parti da un audit di ciò che hai",
+      "paragraphs": [
+        "Condividi i tuoi file Figma o i link al prodotto online e dicci quali schermate il tuo team realizza più spesso. Possiamo analizzare l'interfaccia attuale, concordare i token e sviluppare i componenti principali prima che la libreria cresca."
+      ],
+      "bullets": [
+        "File Figma o link alle schermate online",
+        "Linee guida del brand e CSS o tema attuale",
+        "Il tuo stack front-end e chi lo mantiene"
+      ]
+    },
+    {
+      "heading": "Esempio: un pulsante con regole riutilizzabili",
+      "paragraphs": [
+        "Brief di esempio: un portale clienti di fantasia ha bisogno che l'azione principale si comporti in modo coerente in Figma e nel codice. L'esempio serve a spiegare il deliverable: non è un caso studio di un cliente né un risultato misurato.",
+        "Si tratta della specifica di un piccolo componente, non dell'affermazione che sia stato consegnato un design system completo a un cliente."
+      ],
+      "bullets": [
+        "Token: blu azione #0066CC; testo bianco #FFFFFF; inchiostro focus #101828; unità di spaziatura 8px; altezza minima del pulsante 48px.",
+        "Stato predefinito e focus: un'etichetta che inizia con un verbo spiega l'azione. Il focus da tastiera usa un contorno visibile con uno scostamento, così non è comunicato solo dal colore.",
+        "Caricamento e disattivato: durante il caricamento il pulsante mantiene la larghezza e annuncia l'avanzamento. Da disattivato impedisce l'invio e mostra una spiegazione vicina quando il motivo non è evidente.",
+        "Criterio di accettazione: il componente di design e quello sviluppato usano gli stessi nomi di token e gli stessi stati; si verificano tastiera, contrasto e area di tocco."
+      ]
+    },
+    {
+      "heading": "Per chi è pensato",
+      "paragraphs": [
+        "Parti dalla tua situazione. Definiamo il perimetro del lavoro intorno a quella."
+      ],
+      "bullets": [
+        "Startup: il tuo prodotto è cresciuto e ogni nuova schermata usa pulsanti, spaziature e colori leggermente diversi.",
+        "Piccole imprese: sito, portale clienti e pagine marketing sono stati realizzati da persone diverse e non sembrano più collegati.",
+        "E-commerce: negozio, landing page ed email hanno bisogno di componenti condivisi, così una nuova campagna non parte da un file vuoto.",
+        "Agenzie: vuoi una libreria di componenti e token da riutilizzare nei progetti dei clienti, oppure un partner che ne realizzi una per un cliente."
+      ]
+    },
+    {
+      "heading": "Come si svolge un progetto",
+      "paragraphs": [
+        "Ricevi la libreria Figma, i token, la documentazione e il codice dei componenti concordati. La revisione verifica che stati, nomi ed esempi corrispondano, e chiarisce chi gestirà gli aggiornamenti futuri della libreria."
+      ],
+      "bullets": [
+        "Analizzare i pattern dell'interfaccia: esaminiamo schermate online e file di design, registrando i componenti ricorrenti e gli stili in conflitto. Insieme scegliamo i pattern principali da standardizzare per primi per il tuo team.",
+        "Definire token e componenti: diamo un nome ai valori visivi condivisi e costruiamo i componenti Figma con varianti e stati, usando schermate reali per verificare che la libreria si adatti al tuo prodotto.",
+        "Allineare design e implementazione: quando è incluso il codice, sviluppiamo i componenti React concordati per il tuo stack e ne confrontiamo gli stati con Figma, documentando uso e requisiti di accessibilità.",
+        "Documentare e consegnare la libreria: forniamo libreria, token e codice concordato con esempi d'uso, poi stabiliamo come il tuo team propone, rivede e pubblica le modifiche man mano che il prodotto evolve."
+      ]
+    },
+    {
+      "heading": "Come funziona il preventivo",
+      "paragraphs": [
+        "Non pubblichiamo un listino prezzi, perché il perimetro cambia troppo da un progetto all'altro. Ricevi un preventivo fisso per iscritto prima che inizi qualsiasi lavoro.",
+        "Termini di pagamento, revisioni e proprietà sono descritti nei nostri termini e condizioni."
+      ],
+      "bullets": [
+        "Call conoscitiva gratuita: parliamo di obiettivi, pubblico e scadenze prima di consigliarti qualcosa o indicare una cifra.",
+        "Preventivo fisso per iscritto: la proposta indica perimetro, prezzo, milestone, giri di revisione, valuta e tempistiche. Il lavoro parte quando la accetti e versi l'eventuale acconto concordato.",
+        "Modifiche quotate prima: se chiedi qualcosa fuori dal perimetro concordato, lo quotiamo come lavoro aggiuntivo prima di iniziare.",
+        "Costi di terzi indicati: hosting, domini, app, risorse stock e strumenti a pagamento sono esclusi dal nostro compenso, salvo diversa indicazione nella proposta."
+      ]
+    },
+    {
+      "heading": "Cosa incide sul preventivo",
+      "bullets": [
+        "Numero di componenti e varianti necessarie per ciascuno",
+        "Solo Figma oppure Figma più componenti React",
+        "Partenza da un prodotto esistente oppure da un nuovo brand",
+        "Numero di temi o brand supportati dal sistema",
+        "Quanta documentazione e formazione serve al team"
+      ]
+    },
+    {
+      "heading": "Approfondimenti",
+      "bullets": [
+        "Design system per piccoli team: come un piccolo team costruisce un sistema semplice che mantiene coerente il prodotto.",
+        "Perché i design system contano con gli strumenti di AI: gli strumenti di AI generano schermate, e un sistema condiviso le mantiene coerenti.",
+        "Il processo di design di un'app mobile: dove si colloca il design system tra wireframe, UI, test e consegna."
+      ]
+    },
+    {
+      "heading": "Ricevi un preventivo fisso per il tuo design system",
+      "paragraphs": [
+        "Inviaci il tuo brief. Concordiamo perimetro, consegna e un preventivo scritto. Un solo team, tutto interno: design, sviluppo web, video e automazione."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cosa includono i servizi di design system?",
+      "a": "Un progetto tipico comprende un audit dell'interfaccia attuale, design token per colore, tipografia e spaziatura, una libreria di componenti Figma e linee guida d'uso scritte. Se ti serve, sviluppiamo anche gli stessi componenti in React. Nella call conoscitiva concordiamo quali componenti realizzare per primi, perché un piccolo team raramente ha bisogno di una libreria completa fin dal primo giorno."
+    },
+    {
+      "q": "Un piccolo team ha bisogno di un design system?",
+      "a": "Se più di una persona progetta o sviluppa le tue schermate, un piccolo sistema evita di prendere ogni volta le stesse decisioni. Non deve essere grande. Un insieme di token e i componenti che usi in ogni pagina, come pulsanti, campi e card, bastano già a mantenere coerenti le nuove schermate. Partiamo da lì e aggiungiamo componenti quando il prodotto ne ha bisogno."
+    },
+    {
+      "q": "Potete sviluppare i componenti in React per il nostro codice?",
+      "a": "Sì. Sviluppiamo componenti React stilizzati con gli stessi token della libreria Figma, così il pulsante nel file di design corrisponde a quello in produzione. Prima di iniziare esaminiamo il tuo stack, il tuo approccio agli stili e il modo in cui i tuoi sviluppatori rilasciano il codice. Adattiamo i componenti a questa configurazione, così il tuo team continua a usare gli strumenti che già conosce."
+    },
+    {
+      "q": "Quanto costa un design system?",
+      "a": "Non pubblichiamo un listino prezzi, perché un set iniziale di token e componenti di base è un lavoro molto diverso da una libreria completa con componenti sviluppati e documentazione. Dopo una call conoscitiva gratuita ti inviamo un preventivo fisso per iscritto con componenti, deliverable, giri di revisione e tempistiche. Il lavoro parte quando lo accetti."
+    },
+    {
+      "q": "I file e il codice del design system diventano nostri?",
+      "a": "Sì. I deliverable finali passano a te una volta saldato il progetto, come indicato nella proposta. Questo include la libreria Figma, i token, la documentazione e l'eventuale codice dei componenti scritto per il tuo progetto. Manteniamo la proprietà solo dei nostri strumenti preesistenti, e le librerie open source restano soggette alle rispettive licenze."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

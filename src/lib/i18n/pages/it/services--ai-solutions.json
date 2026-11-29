@@ -1,0 +1,137 @@
+{
+  "path": "/services/ai-solutions",
+  "nav": "Chatbot e agenti AI",
+  "title": "Chatbot AI e agenti vocali per aziende",
+  "description": "Chatbot AI, agenti vocali e sistemi RAG per aziende: rispondono ai clienti e cercano nei tuoi documenti. Preventivo fisso dopo una call gratuita.",
+  "heading": "Chatbot AI e assistenti per le domande di ogni giorno",
+  "intro": "Sviluppiamo chatbot, agenti vocali e assistenti per i documenti intorno ad attività definite, con verifica delle fonti, regole di accesso e passaggio a una persona.",
+  "sections": [
+    {
+      "heading": "A chi è adatto",
+      "paragraphs": [
+        "A un'attività ben definita che può trarre vantaggio da una ricerca nei documenti o da un assistente AI: chatbot, RAG e agenti vocali."
+      ]
+    },
+    {
+      "heading": "Una risposta che puoi verificare",
+      "paragraphs": [
+        "Un esempio di flusso. Strumenti, accessi e controlli di accettazione vengono concordati nel tuo scope."
+      ],
+      "bullets": [
+        "Fai una domanda specifica: un'attività presa dal flusso di lavoro del tuo team.",
+        "Recupera le fonti consentite: i documenti a cui quell'utente ha accesso.",
+        "Rivedi risposta e fonti: verifica l'accuratezza e le risposte di riserva utili."
+      ]
+    },
+    {
+      "heading": "Cosa ottieni con i nostri chatbot AI e agenti vocali",
+      "paragraphs": [
+        "Lo sviluppo di chatbot AI e agenti vocali parte da informazioni approvate e da un insieme definito di attività. Concordiamo a cosa può rispondere l'assistente, cosa deve rifiutare e quando passa la conversazione a una persona, poi testiamo conversazioni rappresentative e le integrazioni previste prima del rilascio.",
+        "Quando ti serve questo servizio: i clienti fanno le stesse domande in chat e al telefono, ma una risposta sbagliata su una policy o una prenotazione può creare più lavoro di quanto ne fa risparmiare. Il tuo team ha bisogno di aiuto con le conversazioni di routine mantenendo il controllo sulle decisioni delicate."
+      ],
+      "bullets": [
+        "Definizione dei casi d'uso: scegliamo le domande e le attività che conviene affidare per prime all'AI e decidiamo a cosa l'assistente non deve mai rispondere da solo.",
+        "Assistenti per sito web e chat: un chatbot sul tuo sito o sui canali di messaggistica che risponde partendo da FAQ, policy e informazioni sui prodotti.",
+        "Agenti vocali: assistenti telefonici che rispondono alle chiamate più comuni, prendono messaggi o raccolgono i dati per le prenotazioni, e passano la chiamata a una persona quando serve.",
+        "Ricerca nei documenti (RAG): un assistente privato che cerca nei tuoi documenti interni e mostra da dove arriva ogni risposta.",
+        "Raccolta lead e passaggio a una persona: conversazioni che raccolgono i recapiti e li inviano al tuo CRM o alla tua casella email, con un percorso chiaro verso una persona.",
+        "Test e limiti di sicurezza: domande di test, risposte di riserva e limiti su ciò che l'assistente dice, revisionati con te prima del lancio."
+      ]
+    },
+    {
+      "heading": "Lavori correlati",
+      "paragraphs": ["Alcuni progetti di assistenti AI che abbiamo realizzato."],
+      "bullets": [
+        "Assistente RAG per documenti di spedizione e logistica: un flusso di acquisizione e recupero dei documenti che risponde alle domande usando i PDF di logistica.",
+        "Assistente AI su WhatsApp per le domande sul menu di un ristorante: un flusso di assistente su WhatsApp per le conversazioni con i clienti di un ristorante.",
+        "Smistamento del feedback dei clienti con l'AI tramite Airtable, Slack e Gmail: un flusso che classifica il feedback in arrivo e lo indirizza per la risposta più adatta."
+      ]
+    },
+    {
+      "heading": "Adatto al tuo prossimo passo",
+      "paragraphs": ["Parti dalla tua situazione. Definiamo lo scope intorno a quella."],
+      "bullets": [
+        "Startup: vuoi una funzionalità di AI nel tuo prodotto o nel flusso di assistenza senza assumere un team di machine learning.",
+        "Piccole imprese: il tuo team risponde ogni giorno alle stesse domande al telefono, via email e in chat.",
+        "Negozi online: i clienti chiedono di taglie, spedizioni e resi prima di acquistare, spesso fuori dall'orario di lavoro.",
+        "Agenzie: vuoi offrire assistenti AI ai tuoi clienti e ti serve un team che li sviluppi."
+      ]
+    },
+    {
+      "heading": "Come si svolge un progetto",
+      "paragraphs": [
+        "Rivedi risposte, comportamento di riserva e passaggi a una persona rispetto agli esempi concordati. La consegna spiega come aggiornare i contenuti, l'accesso ai canali, i costi di utilizzo dei fornitori e chi è responsabile della revisione delle conversazioni."
+      ],
+      "bullets": [
+        "Definire i confini dell'assistente: selezioniamo le domande e le attività da supportare, insieme alle tue policy approvate. Decisioni delicate, richieste non supportate e percorsi di escalation vengono definiti prima di sviluppare l'assistente.",
+        "Preparare conoscenze e collegamenti: organizziamo il materiale di partenza concordato e colleghiamo i canali o gli strumenti aziendali previsti. Permessi di accesso e informazioni richieste ai clienti vengono revisionati con il tuo team.",
+        "Testare risposte e passaggi a una persona: i tuoi revisori provano domande rappresentative, richieste poco chiare e conversazioni fuori scope. Prima dell'approvazione verifichiamo l'uso delle fonti, le risposte di riserva e il percorso verso una persona.",
+        "Rilasciare con responsabilità di revisione: concordiamo come verranno revisionate le modifiche ai contenuti approvati e i problemi nelle conversazioni. Titolarità dei canali, costi dei fornitori ed eventuali miglioramenti continui vengono documentati nello scope concordato."
+      ]
+    },
+    {
+      "heading": "Come funzionano i prezzi",
+      "paragraphs": [
+        "Non pubblichiamo un listino prezzi, perché lo scope cambia troppo da un progetto all'altro. Ricevi un preventivo fisso e scritto prima che inizi qualsiasi lavoro."
+      ],
+      "bullets": [
+        "Call gratuita per definire lo scope: parliamo di obiettivi, pubblico e scadenze prima di consigliarti qualcosa o di fare una cifra.",
+        "Preventivo fisso e scritto: la proposta indica scope, prezzo, milestone, round di revisione, valuta e tempistiche. Il lavoro inizia quando la accetti e viene versato l'eventuale acconto concordato.",
+        "Modifiche sempre quotate prima: se chiedi qualcosa fuori dallo scope concordato, lo quotiamo come lavoro aggiuntivo prima di iniziarlo.",
+        "Costi di terze parti indicati: hosting, domini, app, asset stock e strumenti a pagamento sono separati dal nostro compenso, a meno che la proposta non dica che sono inclusi."
+      ]
+    },
+    {
+      "heading": "Cosa incide sul preventivo",
+      "paragraphs": [
+        "Condizioni di pagamento, revisioni e proprietà del lavoro sono descritte nei nostri termini e condizioni."
+      ],
+      "bullets": [
+        "Chat, voce o entrambi, e su quali canali",
+        "Quanti contenuti l'assistente deve usare per rispondere",
+        "Integrazioni con CRM, calendario o help desk",
+        "Volume di conversazioni e costi di utilizzo del fornitore di AI",
+        "Passaggi di revisione e approvazione per i settori regolamentati"
+      ]
+    },
+    {
+      "heading": "Approfondimenti",
+      "paragraphs": ["Guide utili prima di sviluppare un assistente AI."],
+      "bullets": [
+        "Quanto costa un chatbot AI per una piccola impresa: un confronto tra acquistare e sviluppare, con le voci di costo di un chatbot.",
+        "Receptionist AI per studi legali: come impostare la raccolta delle richieste e cosa comporta la ABA Formal Opinion 512.",
+        "Come automatizzare follow-up e smistamento dei lead: fai in modo che ogni richiesta ricevuta da una piccola impresa abbia una risposta rapida."
+      ]
+    },
+    {
+      "heading": "Scopri dove l'AI può aiutare la tua azienda",
+      "paragraphs": [
+        "Condividi il tuo brief. Concorderemo scope, consegna e un preventivo scritto.",
+        "Un solo team, tutto interno: design, sviluppo web, video e automazioni. Oltre 140 progetti consegnati, con una valutazione dei clienti di 4.9."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cosa può fare un chatbot AI per una piccola impresa?",
+      "a": "Può rispondere alle domande ricorrenti su prezzi, orari, spedizioni, resi o servizi, raccogliere i recapiti dei nuovi lead e passare a una persona le conversazioni complesse o delicate. I risultati migliori arrivano dandogli un compito ristretto e ben definito e buoni contenuti di partenza, non cercando di rispondere a tutto fin dal primo giorno."
+    },
+    {
+      "q": "Cos'è la RAG?",
+      "a": "RAG, o retrieval-augmented generation, significa che l'AI cerca i passaggi pertinenti nei tuoi documenti prima di rispondere, invece di basarsi solo su ciò che il modello ha imparato durante l'addestramento. Così le risposte restano legate alle tue policy e ai dettagli reali dei prodotti, ed è possibile mostrare da dove arriva ogni risposta."
+    },
+    {
+      "q": "Un chatbot AI si inventerà le risposte?",
+      "a": "I modelli di AI possono dare risposte sbagliate con sicurezza, quindi progettiamo per evitarlo: l'assistente risponde partendo dai contenuti che approvi, dice quando non sa e passa a una persona tutto ciò che è fuori dal suo ambito. Lo testiamo con domande reali prima del lancio. Nessun sistema di AI è privo di errori, quindi gli argomenti delicati dovrebbero prevedere sempre una revisione umana."
+    },
+    {
+      "q": "Quanto costa un chatbot AI?",
+      "a": "Il costo dipende dai canali, da quanti contenuti usa l'assistente, dalle integrazioni necessarie e da quante conversazioni gestisce. Il nostro compenso per lo sviluppo viene quotato a prezzo fisso dopo una call gratuita per definire lo scope. I costi di utilizzo del fornitore di AI e della piattaforma sono separati e dipendono dal volume; li stimiamo nella proposta."
+    },
+    {
+      "q": "Cosa succede ai nostri dati?",
+      "a": "Prima di sviluppare ti mostriamo dove vanno i tuoi dati: quale fornitore di AI li elabora, cosa viene conservato e chi può vedere i log delle conversazioni. Limitiamo le fonti dell'assistente ai contenuti che approvi ed evitiamo di inviare dati sensibili dove non servono. In settori regolamentati come quello legale o sanitario, verifica la configurazione con il tuo consulente per la conformità prima del lancio."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

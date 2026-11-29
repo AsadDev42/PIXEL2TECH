@@ -23,6 +23,7 @@ import { VideoSpotlight } from "@/components/video-spotlight";
 import { StoreShowcase } from "@/components/store-showcase";
 import { AutomationShowcase } from "@/components/automation-showcase";
 import { VideoWall } from "@/components/video-wall";
+import { videoSharePath } from "@/lib/video-sharing";
 import { bookCoverAssets, type BookCover } from "@/assets/book-cover-assets";
 import { lazyWithRetry } from "@/lib/lazy-with-retry";
 import { classifyLegacyPath } from "@/lib/legacy-urls";
@@ -642,6 +643,7 @@ function PortfolioDetailPage() {
   const deliverables = copy.deliverables ?? getDeliverables(item);
   const videos = PROJECT_VIDEOS[item.slug] ?? [];
   const wallVideos = item.videos ?? [];
+  const firstVideo = wallVideos[0] ?? item.automation?.videos[0] ?? videos[0];
   const wallCopy = VIDEO_WALL_COPY[item.slug];
   const isNayyer = item.slug === NAYYER_SLUG;
 
@@ -826,6 +828,15 @@ function PortfolioDetailPage() {
                   />
                 </div>
               </div>
+            )}
+            {firstVideo && (
+              <a
+                href={videoSharePath(`/portfolio/${item.slug}`, firstVideo)}
+                aria-label={`Watch ${firstVideo.title}`}
+                className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-primary underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                Watch full video <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
             )}
           </div>
         </section>

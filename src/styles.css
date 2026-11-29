@@ -828,3 +828,130 @@ img[data-icon],
 svg {
   flex-shrink: 0;
 }
+/* Keep contact controls together: globe above WhatsApp, including RTL pages. */
+.floating-contact-controls {
+  position: fixed;
+  z-index: 30;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+.language-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3.5rem;
+  max-width: min(16rem, calc(100vw - 2rem));
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--foreground);
+  box-shadow: 0 4px 24px #0002;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.language-trigger:hover {
+  background: var(--muted);
+}
+.language-trigger:focus-visible,
+.language-dialog a:focus-visible,
+.language-dialog button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+.language-dialog {
+  position: fixed;
+  inset: auto max(1rem, env(safe-area-inset-right))
+    max(8.5rem, calc(env(safe-area-inset-bottom) + 7.5rem)) auto;
+  margin: 0;
+  width: min(23rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 10rem);
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--background);
+  color: var(--foreground);
+  box-shadow: 0 16px 64px #0003;
+}
+.language-dialog::backdrop {
+  background: #0003;
+}
+.language-dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  padding: 0.5rem 1rem;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+.language-dialog-heading h2 {
+  font-weight: 600;
+}
+.language-dialog-heading button {
+  display: grid;
+  place-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.language-options {
+  padding: 0.5rem;
+}
+.language-options a,
+.language-unavailable {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+.language-options a:hover,
+.language-options a[aria-current] {
+  background: var(--muted);
+}
+.language-options a[aria-current] {
+  font-weight: 700;
+}
+.language-status {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+.language-unavailable {
+  color: var(--muted-foreground);
+}
+.localized-site {
+  overflow-wrap: anywhere;
+}
+.localized-site .skip-link:not(:focus) {
+  transform: translateY(-200%);
+}
+.localized-site:dir(rtl) {
+  font-family: Tahoma, "Segoe UI", sans-serif;
+}
+.localized-site:dir(rtl) h1 {
+  letter-spacing: normal;
+  line-height: 1.5;
+}
+@media (min-width: 640px) {
+  .floating-contact-controls {
+    right: max(1.5rem, env(safe-area-inset-right));
+    bottom: max(1.5rem, env(safe-area-inset-bottom));
+  }
+  .language-dialog {
+    right: max(1.5rem, env(safe-area-inset-right));
+  }
+}

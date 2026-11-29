@@ -1,0 +1,139 @@
+{
+  "path": "/services/ui-ux-design",
+  "nav": "Diseño UX/UI",
+  "title": "Diseño UX/UI de apps y productos digitales para startups",
+  "description": "Diseño UX/UI de apps web y dashboards para startups y pymes: flujos de usuario, wireframes, prototipos e interfaz de app lista para el equipo de desarrollo.",
+  "heading": "Diseño UX/UI para recorridos de producto más claros",
+  "intro": "Analiza la tarea, prueba el flujo y diseña las pantallas que necesitan tus usuarios, con prototipos y una entrega clara al equipo de desarrollo. Encaja bien con una app nueva cuyos flujos hay que probar, o con un producto que a tus usuarios les cuesta usar.",
+  "sections": [
+    {
+      "heading": "Lo que podemos preparar",
+      "paragraphs": [
+        "Alcance propuesto, no un proyecto de cliente. Los entregables finales se acuerdan por escrito."
+      ],
+      "bullets": ["Flujos de usuario", "Wireframes", "Prototipos clicables"]
+    },
+    {
+      "heading": "Qué incluye el diseño UX/UI",
+      "paragraphs": [
+        "Definimos los usuarios y las tareas principales, trazamos los flujos relevantes y acordamos la estructura de las pantallas mediante wireframes. Un prototipo clicable en Figma permite revisar la secuencia antes de cerrar el diseño visual. Las pantallas incluidas en el alcance contemplan después los estados vacíos, de carga y de error importantes, con notas que tus desarrolladores pueden implementar.",
+        "Cuándo te ayuda este servicio: una app puede tener todas las funciones previstas y aun así hacer confusa una tarea normal. Diseñar el recorrido del usuario antes de las pantallas finales ayuda a detectar pasos que faltan y decisiones difíciles antes de empezar el desarrollo."
+      ],
+      "bullets": [
+        "Flujos de usuario: diagramas de cada tarea que debe completar un usuario, con las pantallas y decisiones que encuentra por el camino.",
+        "Wireframes: maquetas de bajo detalle de cada pantalla de los flujos, para acordar estructura y contenido antes del diseño visual.",
+        "Prototipos clicables: un prototipo en Figma de los flujos clave que puedes recorrer y poner delante de usuarios reales.",
+        "Interfaz para web y apps móviles: pantallas finales con tu marca para escritorio, tablet y móvil, incluidos los estados vacíos, de carga y de error.",
+        "Revisión de usabilidad: una revisión de un producto o prototipo existente en busca de problemas habituales de usabilidad, con las correcciones ordenadas por prioridad.",
+        "Entrega a desarrollo: archivos de Figma anotados con especificaciones, recursos y notas de componentes, más una llamada de repaso con tus desarrolladores."
+      ]
+    },
+    {
+      "heading": "Empieza con un flujo de usuario clave",
+      "paragraphs": [
+        "Cuéntanos quién usa el producto y la tarea que sí o sí debe poder completar. Podemos trazar ese flujo, hacer los wireframes de sus pantallas y construir un prototipo clicable que puedas probar antes de diseñar el resto de la app."
+      ],
+      "bullets": [
+        "Quiénes son los usuarios y cuál es su tarea principal",
+        "Producto actual, capturas de pantalla o bocetos",
+        "Manual de marca y el stack tecnológico previsto"
+      ]
+    },
+    {
+      "heading": "Ejemplo: pedir presupuesto sin perder lo que has escrito",
+      "paragraphs": [
+        "Briefing de ejemplo: un servicio de reparaciones ficticio quiere que sus clientes pidan presupuesto desde el móvil. Creado para explicar el entregable. No es un caso de cliente ni un resultado medido.",
+        "La entrega incluye el recorrido ideal, los estados de error y de recuperación y las interacciones anotadas, no solo pantallas estáticas pulidas."
+      ],
+      "bullets": [
+        "Recorrido: elegir la reparación, describir el problema, añadir los datos de contacto, revisar, enviar y ver el siguiente paso.",
+        "Estado de error: si el email no es válido, se conservan los demás campos y se muestra un mensaje concreto junto a ese campo. Tras el envío, el foco pasa al primer error.",
+        "Estado de recuperación: si falla la conexión, se explica que la solicitud no se ha enviado y se permite reintentar sin volver a escribir el briefing.",
+        "Revisión del prototipo: se pide a alguien que complete la solicitud de presupuesto sin ayuda. Se anota dónde duda y se ajusta el flujo antes del desarrollo."
+      ]
+    },
+    {
+      "heading": "Encaja con tu siguiente paso",
+      "paragraphs": ["Empieza por tu situación. Acordamos el alcance a partir de ella."],
+      "bullets": [
+        "Startups: necesitas un MVP diseñado y probado como prototipo antes de pagar el desarrollo.",
+        "Pequeñas empresas: tu equipo usa una herramienta interna o un portal de clientes que la gente evita porque resulta confuso.",
+        "Tiendas online: planeas una app móvil o un área de cliente y quieres diseñar los flujos antes de que un desarrollador lo presupueste.",
+        "Agencias: necesitas diseñadores de producto para la app o el dashboard de un cliente, trabajando en Figma con tu proceso."
+      ]
+    },
+    {
+      "heading": "Cómo se desarrolla un proyecto",
+      "paragraphs": [
+        "Recibes los flujos, el prototipo, las pantallas de Figma anotadas y los recursos exportados acordados. Un repaso con los desarrolladores revisa las interacciones y los estados; el desarrollo de la app requiere su propio alcance acordado."
+      ],
+      "bullets": [
+        "Definir las tareas esenciales del usuario: acordamos quién usa el producto, qué necesita completar y qué flujos entran en el proyecto, incluidas las pantallas existentes que haya que revisar.",
+        "Revisar la estructura con wireframes: esbozamos las pantallas, el contenido y las decisiones de cada flujo. Revisas la estructura antes de que el diseño visual haga más costosos los cambios para el equipo.",
+        "Prototipar y afinar la interfaz: conectamos las pantallas clave en Figma, revisamos la secuencia de tareas y afinamos la interfaz acordada, incluidos los estados vacíos, de carga y de error que pueden encontrar los usuarios.",
+        "Preparar la entrega a desarrollo: anotamos las pantallas finales, organizamos los recursos y repasamos con tus desarrolladores las interacciones y las notas de componentes, dejando claro dónde acaba el diseño y empieza el desarrollo."
+      ]
+    },
+    {
+      "heading": "Cómo funciona el precio",
+      "paragraphs": [
+        "No publicamos tarifas, porque el alcance cambia demasiado de un proyecto a otro. Recibes un presupuesto cerrado por escrito antes de empezar cualquier trabajo.",
+        "Las condiciones de pago, las revisiones y la propiedad se recogen en nuestros términos y condiciones."
+      ],
+      "bullets": [
+        "Llamada inicial gratuita: hablamos de tus objetivos, tu audiencia y tu plazo antes de recomendar nada o dar una cifra.",
+        "Presupuesto cerrado por escrito: tu propuesta detalla alcance, precio, hitos, rondas de revisión, moneda y calendario. El trabajo empieza cuando la aceptas y se abona el anticipo acordado, si lo hay.",
+        "Cambios presupuestados antes: si pides algo fuera del alcance acordado, lo presupuestamos como trabajo adicional antes de empezarlo.",
+        "Costes de terceros indicados: hosting, dominios, apps, recursos de stock y herramientas de pago van aparte de nuestros honorarios, salvo que la propuesta diga que están incluidos."
+      ]
+    },
+    {
+      "heading": "Qué influye en tu presupuesto",
+      "bullets": [
+        "Número de flujos de usuario y de pantallas distintas",
+        "Una app web, una app móvil o ambas",
+        "Un producto nuevo o el rediseño de uno que ya está en uso",
+        "Nivel de detalle del prototipo y número de rondas de revisión",
+        "Si el alcance incluye un sistema de diseño o una librería de componentes"
+      ]
+    },
+    {
+      "heading": "Lecturas recomendadas",
+      "bullets": [
+        "Proceso de diseño de apps móviles: validación, investigación, wireframes, prototipos, UI, pruebas y entrega, paso a paso.",
+        "Define la primera versión de una app web: decide qué entra en la versión uno y qué puede esperar.",
+        "Sistemas de diseño para equipos pequeños: mantén coherentes las pantallas mientras un equipo de producto pequeño añade funciones."
+      ]
+    },
+    {
+      "heading": "Cuéntanos tu proyecto de diseño de producto",
+      "paragraphs": [
+        "Comparte tu briefing. Acordamos el alcance, la entrega y un presupuesto por escrito.",
+        "Un solo equipo, todo en casa: diseño, desarrollo web, vídeo y automatización."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué incluyen vuestros servicios de diseño UX/UI?",
+      "a": "Un proyecto típico incluye flujos de usuario, wireframes, un prototipo clicable en Figma, la interfaz final para web o móvil y una entrega a desarrollo. Para un producto que ya está en uso, podemos empezar con una revisión de usabilidad. Acordamos los flujos y el número de pantallas en la llamada inicial, y la propuesta enumera cada entregable antes de empezar el diseño."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el diseño UI y el diseño UX?",
+      "a": "El diseño UX decide cómo funciona el producto. Abarca las tareas que deben completar los usuarios, los pasos de cada una y lo que debe contener cada pantalla. El diseño UI decide cómo se ven esas pantallas, incluidos la maquetación, la tipografía, el color y los componentes. Hacemos las dos cosas en un mismo proyecto y acordamos los flujos y los wireframes antes de empezar el diseño visual."
+    },
+    {
+      "q": "¿Vuestra agencia de diseño de producto también desarrolla la app?",
+      "a": "Puede hacerlo. Podemos parar en un prototipo probado y los archivos de entrega para tus propios desarrolladores. Nuestro equipo también desarrolla apps web y móviles, así que el mismo proyecto puede continuar con el desarrollo bajo un alcance y un presupuesto aparte. La propuesta indica dónde termina el trabajo de diseño y qué incluiría el desarrollo, para que decidas más adelante."
+    },
+    {
+      "q": "¿Cuánto cuesta el diseño UX/UI?",
+      "a": "No publicamos tarifas, porque un solo flujo para un MVP y el rediseño completo de una app en funcionamiento son trabajos muy distintos. Tras una llamada inicial gratuita te enviamos un presupuesto cerrado por escrito con los flujos, las pantallas, las rondas de revisión y el calendario. El trabajo empieza cuando lo aceptas y se abona el anticipo acordado, si lo hay."
+    },
+    {
+      "q": "¿Los diseños y los archivos de Figma son nuestros?",
+      "a": "Sí. Los entregables finales pasan a ser tuyos una vez pagado el proyecto por completo, tal como se indica en tu propuesta. Eso incluye los archivos de Figma, los prototipos y los recursos exportados, y te recomendamos guardarlos en tu propio espacio de trabajo de Figma. Las fuentes, los sets de iconos y las imágenes de stock siguen sujetos a sus propias licencias, que se te transfieren cuando la licencia lo permite."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

@@ -2,6 +2,9 @@
 
 ## Current guides
 
+The [multilingual SEO guide](multilingual-seo.md) records the 20-locale proposal,
+translation coverage, indexing gates, review workflow and verification.
+
 | Guide                                                 | Use it for                                                        |
 | ----------------------------------------------------- | ----------------------------------------------------------------- |
 | [Architecture](architecture.md)                       | Feature ownership, content sources and server boundaries          |

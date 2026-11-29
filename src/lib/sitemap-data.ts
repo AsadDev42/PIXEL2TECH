@@ -6,12 +6,14 @@ import { ALL_ITEMS } from "@/lib/portfolio-data";
 import { WATCH_VIDEOS, type WatchVideo } from "@/lib/watch-videos";
 import { SERVICES, SITE, serviceAnchor } from "@/lib/site-config";
 import { SPECIALIST_PAGES } from "@/lib/specialist-services";
+import { LOCALES, approvedLocalizedPages, localizedPath, pageAlternates } from "@/lib/i18n";
 
 /** Site origin for every <loc>. Single source of truth: SITE.url. */
 export const BASE_URL = SITE.url;
 
 export interface SitemapEntry {
   path: string;
+  sourcePath?: string;
   lastmod?: string;
   changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: string;
@@ -193,6 +195,14 @@ export function portfolioEntries(): SitemapEntry[] {
   ];
 }
 
+export function localizedEntries(): SitemapEntry[] {
+  return approvedLocalizedPages().map((entry) => ({
+    path: localizedPath(LOCALES.find((locale) => locale.code === entry.locale)!, entry.path),
+    sourcePath: entry.path,
+    lastmod: entry.reviewedAt,
+  }));
+}
+
 function absolute(src: string | undefined): string | undefined {
   if (!src) return undefined;
   if (src.startsWith("http://") || src.startsWith("https://")) return src;
@@ -243,6 +253,10 @@ export function buildUrlset(entries: SitemapEntry[], withImages = false): string
   const urls = entries.map((e) =>
     block("url", [
       `    <loc>${escapeXml(`${BASE_URL}${e.path}`)}</loc>`,
+      ...pageAlternates(e.sourcePath ?? e.path).map(
+        (alternate) =>
+          `    <xhtml:link rel="alternate" hreflang="${alternate.code}" href="${escapeXml(`${BASE_URL}${alternate.path}`)}" />`,
+      ),
       e.lastmod ? `    <lastmod>${e.lastmod}</lastmod>` : null,
       e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
       e.priority ? `    <priority>${e.priority}</priority>` : null,
@@ -275,7 +289,7 @@ export function buildUrlset(entries: SitemapEntry[], withImages = false): string
   const videoNamespace = entries.some((entry) => entry.video)
     ? ' xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"'
     : "";
-  const open = `<urlset xmlns="${SITEMAP_NS}"${imageNamespace}${videoNamespace}>`;
+  const open = `<urlset xmlns="${SITEMAP_NS}" xmlns:xhtml="http://www.w3.org/1999/xhtml"${imageNamespace}${videoNamespace}>`;
 
   return [XML_DECLARATION, open, ...urls, `</urlset>`].join("\n");
 }
@@ -291,6 +305,9 @@ export function buildSitemapIndex(): string {
     { path: "/pages-sitemap.xml", lastmod: latestLastmod(pageEntries()) },
     { path: "/blog-sitemap.xml", lastmod: latestLastmod(blogEntries()) },
     { path: "/portfolio-sitemap.xml", lastmod: latestLastmod(portfolioEntries()) },
+    ...(localizedEntries().length
+      ? [{ path: "/localized-sitemap.xml", lastmod: latestLastmod(localizedEntries()) }]
+      : []),
     ...(images.length > 0 ? [{ path: "/images-sitemap.xml", lastmod: latestLastmod(images) }] : []),
   ];
 

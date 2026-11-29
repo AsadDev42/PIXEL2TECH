@@ -44,6 +44,7 @@ const RESERVED_EXACT = new Set([
   "blog-sitemap.xml",
   "portfolio-sitemap.xml",
   "images-sitemap.xml",
+  "localized-sitemap.xml",
   "favicon.ico",
   "favicon.png",
   "manifest.json",

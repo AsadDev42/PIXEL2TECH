@@ -1,0 +1,136 @@
+{
+  "path": "/services/ui-ux-design",
+  "nav": "Design UX/UI",
+  "title": "Agence UX/UI design pour startups et applications",
+  "description": "Agence UX/UI design pour startups et PME : applications web, tableaux de bord, parcours utilisateurs, wireframes, prototypes et passation aux développeurs.",
+  "heading": "Un design UX/UI pour des parcours produit plus clairs",
+  "intro": "Cartographiez la tâche, testez le parcours et concevez les écrans dont vos utilisateurs ont besoin, avec des prototypes et une passation claire au développement. Idéal pour une nouvelle application dont les parcours doivent être testés, ou un produit que vos utilisateurs trouvent difficile à utiliser.",
+  "sections": [
+    {
+      "heading": "Ce que vous obtenez",
+      "paragraphs": [
+        "Notre agence UX/UI design définit les principaux utilisateurs et leurs tâches, cartographie les parcours concernés et valide la structure des écrans avec des wireframes. Un prototype Figma cliquable permet de relire l'enchaînement avant de finaliser le design visuel. Les écrans prévus au périmètre incluent ensuite les états vides, de chargement et d'erreur importants, avec des notes que vos développeurs peuvent mettre en œuvre."
+      ],
+      "bullets": [
+        "Parcours utilisateurs : des schémas de chaque tâche qu'un utilisateur doit accomplir, avec les écrans et les décisions en chemin.",
+        "Wireframes : des maquettes basse fidélité de chaque écran des parcours, pour valider la structure et le contenu avant le design visuel.",
+        "Prototypes cliquables : un prototype Figma des parcours clés, que vous pouvez parcourir et faire tester par de vrais utilisateurs.",
+        "UI d'applications web et mobiles : les écrans finaux à votre image pour ordinateur, tablette et téléphone, y compris les états vides, de chargement et d'erreur.",
+        "Audit d'utilisabilité : l'analyse d'un produit ou d'un prototype existant pour repérer les problèmes d'utilisabilité courants, avec les corrections classées par priorité.",
+        "Passation aux développeurs : des fichiers Figma annotés avec spécifications, ressources et notes sur les composants, plus un appel de présentation avec vos développeurs."
+      ]
+    },
+    {
+      "heading": "Quand ce service vous aide",
+      "paragraphs": [
+        "Une application peut contenir toutes les fonctionnalités prévues et rendre pourtant une tâche ordinaire confuse. Concevoir le parcours utilisateur avant les écrans finaux aide à repérer les étapes manquantes et les décisions difficiles avant le début du développement."
+      ]
+    },
+    {
+      "heading": "Commencer par un parcours utilisateur clé",
+      "paragraphs": [
+        "Dites-nous qui utilise le produit et la tâche qu'il doit absolument pouvoir accomplir. Nous pouvons cartographier ce parcours, réaliser les wireframes de ses écrans et construire un prototype cliquable à tester avant de concevoir le reste de l'application."
+      ],
+      "bullets": [
+        "Qui sont les utilisateurs et quelle est leur tâche principale",
+        "Le produit actuel, des captures d'écran ou des croquis",
+        "La charte de marque et la stack technique prévue"
+      ]
+    },
+    {
+      "heading": "Exemple : demander un devis sans perdre sa saisie",
+      "paragraphs": [
+        "Brief d'exemple : un service de réparation fictif veut que ses clients puissent demander un devis depuis leur téléphone. Cet exemple sert à illustrer le livrable. Ce n'est ni une étude de cas client ni un résultat mesuré.",
+        "La passation comprend le parcours idéal, les états d'erreur et de reprise et les interactions annotées, pas seulement des écrans statiques soignés."
+      ],
+      "bullets": [
+        "Parcours : choisir la réparation, décrire le problème, ajouter ses coordonnées, vérifier, envoyer, puis voir la prochaine étape.",
+        "État d'erreur : si l'e-mail n'est pas valide, conserver les autres champs et afficher un message précis à côté du champ concerné. Placer le focus sur la première erreur après l'envoi.",
+        "État de reprise : si la connexion échoue, expliquer que la demande n'a pas été envoyée et permettre de réessayer sans tout ressaisir.",
+        "Test du prototype : demander à quelqu'un de faire une demande de devis sans aide. Noter où la personne hésite et revoir le parcours avant le développement."
+      ]
+    },
+    {
+      "heading": "Adapté à votre prochaine étape",
+      "paragraphs": ["Partez de votre situation. Nous définissons le périmètre autour d'elle."],
+      "bullets": [
+        "Startups : vous avez besoin d'un MVP conçu et testé sous forme de prototype avant de payer le développement.",
+        "Petites entreprises : votre équipe utilise un outil interne ou un portail client que les gens évitent parce qu'il est confus.",
+        "Boutiques en ligne : vous prévoyez une application mobile ou un espace client et voulez que les parcours soient conçus avant qu'un développeur ne les chiffre.",
+        "Agences : vous avez besoin de product designers pour l'application ou le tableau de bord d'un client, qui travaillent dans Figma selon votre processus."
+      ]
+    },
+    {
+      "heading": "Le déroulement d'un projet",
+      "paragraphs": [
+        "Vous recevez les parcours, le prototype, les écrans Figma annotés et les ressources exportées convenus. Une présentation aux développeurs passe en revue les interactions et les états. Le développement de l'application nécessite son propre périmètre convenu."
+      ],
+      "bullets": [
+        "Cartographier les tâches essentielles : nous fixons qui utilise le produit, ce que ces personnes doivent accomplir et quels parcours entrent dans le projet, y compris les écrans existants à revoir.",
+        "Valider la structure avec des wireframes : nous esquissons les écrans, le contenu et les décisions de chaque parcours. Vous validez la structure avant que le style visuel ne rende les changements plus lourds pour l'équipe.",
+        "Prototyper et affiner l'interface : nous relions les écrans clés dans Figma, vérifions l'enchaînement des tâches et affinons l'UI convenue, y compris les états vides, de chargement et d'erreur que les utilisateurs peuvent rencontrer.",
+        "Préparer la passation aux développeurs : nous annotons les écrans finaux, organisons les ressources et présentons à vos développeurs les interactions et les notes sur les composants, en rendant claire la frontière entre design et développement."
+      ]
+    },
+    {
+      "heading": "Comment fonctionne le tarif",
+      "paragraphs": [
+        "Nous ne publions pas de grille tarifaire, car le périmètre varie trop d'un projet à l'autre. Vous recevez un devis fixe par écrit avant le début du travail.",
+        "Les conditions de paiement, les révisions et la propriété sont détaillées dans nos conditions générales."
+      ],
+      "bullets": [
+        "Appel de cadrage gratuit : nous parlons de vos objectifs, de votre audience et de votre échéance avant de recommander quoi que ce soit ou d'avancer un chiffre.",
+        "Devis fixe par écrit : votre proposition précise le périmètre, le prix, les étapes, les tours de révision, la devise et le calendrier. Le travail commence une fois la proposition acceptée et l'éventuel acompte convenu réglé.",
+        "Modifications chiffrées d'abord : si vous demandez quelque chose hors du périmètre convenu, nous le chiffrons comme travail supplémentaire avant de commencer.",
+        "Frais tiers indiqués : l'hébergement, les noms de domaine, les applications, les ressources stock et les outils payants s'ajoutent à nos honoraires, sauf si la proposition indique qu'ils sont inclus."
+      ]
+    },
+    {
+      "heading": "Ce qui influe sur votre devis",
+      "bullets": [
+        "Le nombre de parcours utilisateurs et d'écrans uniques",
+        "Une application web, une application mobile, ou les deux",
+        "Un nouveau produit, ou la refonte d'un produit déjà utilisé",
+        "Le niveau de détail du prototype et le nombre de tours de relecture",
+        "L'inclusion ou non d'un design system ou d'une bibliothèque de composants"
+      ]
+    },
+    {
+      "heading": "Pour aller plus loin",
+      "bullets": [
+        "Processus de design d'une application mobile : validation, recherche, wireframes, prototypes, UI, tests et passation, étape par étape.",
+        "Cadrer la première version d'une application web : décidez ce qui entre dans la version 1 et ce qui peut attendre.",
+        "Design systems pour petites équipes : gardez des écrans cohérents quand une petite équipe produit ajoute des fonctionnalités."
+      ]
+    },
+    {
+      "heading": "Parlons de votre projet de design produit",
+      "paragraphs": [
+        "Envoyez-nous votre brief. Nous fixerons ensemble le périmètre, la livraison et un devis écrit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Que comprennent vos services de design UX/UI ?",
+      "a": "Un projet type comprend les parcours utilisateurs, les wireframes, un prototype Figma cliquable, l'UI finale pour le web ou le mobile et une passation aux développeurs. Pour un produit déjà utilisé, nous pouvons plutôt commencer par un audit d'utilisabilité. Nous fixons les parcours et le nombre d'écrans lors de l'appel de cadrage, et la proposition liste chaque livrable avant le début du design."
+    },
+    {
+      "q": "Quelle est la différence entre le design UI et le design UX ?",
+      "a": "Le design UX décide du fonctionnement du produit. Il couvre les tâches que les utilisateurs doivent accomplir, les étapes de chacune et ce que chaque écran doit contenir. Le design UI décide de l'apparence de ces écrans : mise en page, typographie, couleurs et composants. Nous faisons les deux dans un même projet, et nous validons les parcours et les wireframes avant de commencer le design visuel."
+    },
+    {
+      "q": "Votre agence de design produit développe-t-elle aussi l'application ?",
+      "a": "C'est possible. Nous pouvons nous arrêter à un prototype testé et aux fichiers de passation pour vos propres développeurs. Notre équipe développe aussi des applications web et mobiles, donc le même projet peut se poursuivre en développement avec un périmètre et un devis distincts. La proposition précise où s'arrête le design et ce que comprendrait le développement, pour que vous puissiez décider plus tard."
+    },
+    {
+      "q": "Combien coûte le design UX/UI ?",
+      "a": "Nous ne publions pas de grille tarifaire, car un seul parcours pour un MVP et la refonte complète d'une application en service sont deux missions très différentes. Après un appel de cadrage gratuit, nous envoyons un devis fixe par écrit avec les parcours, les écrans, les tours de révision et le calendrier. Le travail commence une fois le devis accepté et l'éventuel acompte convenu réglé."
+    },
+    {
+      "q": "Les designs et les fichiers Figma nous appartiennent-ils ?",
+      "a": "Oui. Les livrables finaux vous sont cédés une fois le projet entièrement réglé, comme prévu dans votre proposition. Cela comprend les fichiers Figma, les prototypes et les ressources exportées, et nous vous conseillons de les garder dans votre propre espace Figma. Les polices, jeux d'icônes et images stock restent soumis à leurs propres licences, qui vous sont transférées lorsque la licence le permet."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

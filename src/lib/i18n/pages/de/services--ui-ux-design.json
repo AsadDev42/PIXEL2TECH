@@ -1,0 +1,127 @@
+{
+  "path": "/services/ui-ux-design",
+  "nav": "UI/UX Design",
+  "title": "UI/UX Design Agentur für Startups und Web-Apps",
+  "description": "UI/UX Design Agentur für Startups und kleine Unternehmen: Web-Apps und Dashboards, User Flows, Wireframes, Prototypen und App-UI, bereit für die Entwicklung.",
+  "heading": "UI/UX Design für klarere Produkt-Journeys",
+  "intro": "Bilden Sie die Aufgabe ab, testen Sie den Ablauf und gestalten Sie die Screens, die Ihre Nutzer brauchen, mit Prototypen und einer klaren Übergabe an die Entwicklung.",
+  "sections": [
+    {
+      "heading": "Was Sie bekommen",
+      "paragraphs": [
+        "Ideal für eine neue App, deren Abläufe getestet werden müssen, oder für ein Produkt, das Ihre Nutzer schwer bedienbar finden. Als UI/UX Design Agentur definieren wir die wichtigsten Nutzer und Aufgaben, bilden die relevanten Abläufe ab und stimmen die Struktur der Screens über Wireframes ab. Ein klickbarer Prototyp in Figma macht die Abfolge prüfbar, bevor das visuelle Design final ist. Die vereinbarten Screens enthalten dann auch wichtige leere Zustände, Lade- und Fehlerzustände, mit Hinweisen, die Ihre Entwickler umsetzen können."
+      ],
+      "bullets": [
+        "User Flows: Diagramme jeder Aufgabe, die ein Nutzer erledigen muss, mit den Screens und Entscheidungen auf dem Weg.",
+        "Wireframes: Einfache Layouts für jeden Screen in den Abläufen, damit Sie Struktur und Inhalt vor dem visuellen Design abstimmen.",
+        "Klickbare Prototypen: Ein Figma-Prototyp der wichtigsten Abläufe, den Sie durchklicken und echten Nutzern vorlegen können.",
+        "UI für Web- und Mobile-Apps: Finale Screens in Ihrer Marke für Desktop, Tablet und Smartphone, einschließlich leerer Zustände, Lade- und Fehlerzustände.",
+        "Usability-Review: Eine Prüfung eines bestehenden Produkts oder Prototyps auf typische Usability-Probleme, mit Korrekturen nach Priorität geordnet.",
+        "Übergabe an die Entwicklung: Kommentierte Figma-Dateien mit Spezifikationen, Assets und Hinweisen zu Komponenten, dazu ein Walkthrough-Call mit Ihren Entwicklern."
+      ]
+    },
+    {
+      "heading": "Wann sich UX Design lohnt",
+      "paragraphs": [
+        "Eine App kann alle geplanten Funktionen enthalten und trotzdem eine alltägliche Aufgabe verwirrend machen. Wer die User Journey vor den fertigen Screens gestaltet, findet fehlende Schritte und schwierige Entscheidungen, bevor die Entwicklung beginnt."
+      ]
+    },
+    {
+      "heading": "Mit einem zentralen User Flow starten",
+      "paragraphs": [
+        "Sagen Sie uns, wer das Produkt nutzt und welche eine Aufgabe diese Menschen erledigen können müssen. Wir können diesen Ablauf abbilden, seine Screens als Wireframes anlegen und einen klickbaren Prototyp bauen, den Sie testen können, bevor wir den Rest der App gestalten."
+      ],
+      "bullets": [
+        "Hilfreich für das Briefing: wer die Nutzer sind und was ihre Hauptaufgabe ist",
+        "Hilfreich für das Briefing: aktuelles Produkt, Screenshots oder Skizzen",
+        "Hilfreich für das Briefing: Markenleitfaden und Ihr geplanter Tech-Stack"
+      ]
+    },
+    {
+      "heading": "Arbeitsbeispiel: ein Angebot anfragen, ohne Eingaben zu verlieren",
+      "paragraphs": [
+        "Beispiel-Briefing: Ein fiktiver Reparaturservice möchte, dass Kunden ein Angebot per Smartphone anfragen können. Das Beispiel wurde erstellt, um die Leistung zu erklären. Es ist keine Fallstudie eines Kunden und kein gemessenes Ergebnis.",
+        "Die Übergabe umfasst den Normalablauf, Fehler- und Wiederherstellungszustände und kommentierte Interaktionen, nicht nur polierte statische Screens."
+      ],
+      "bullets": [
+        "Journey: Reparatur wählen → Problem beschreiben → Kontaktdaten ergänzen → prüfen → absenden → nächsten Schritt sehen.",
+        "Fehlerzustand: Ist die E-Mail-Adresse ungültig, bleiben die anderen Felder erhalten, und eine konkrete Meldung erscheint direkt am betroffenen Feld. Nach dem Absenden springt der Fokus zum ersten Fehler.",
+        "Wiederherstellungszustand: Bricht die Verbindung ab, erklärt die Seite, dass die Anfrage nicht gesendet wurde, und erlaubt einen neuen Versuch, ohne die Angaben erneut einzugeben.",
+        "Prüfung am Prototyp: Bitten Sie jemanden, die Angebotsanfrage ohne Anleitung abzuschließen. Notieren Sie, wo die Person zögert, und überarbeiten Sie den Ablauf vor der Entwicklung."
+      ]
+    },
+    {
+      "heading": "Passend für Ihren nächsten Schritt",
+      "paragraphs": ["Wir starten mit Ihrer Situation und stimmen den Umfang darauf ab."],
+      "bullets": [
+        "Startups: Sie brauchen ein MVP, das als Prototyp gestaltet und getestet ist, bevor Sie für die Entwicklung bezahlen.",
+        "Kleine Unternehmen: Ihr Team nutzt ein internes Tool oder ein Kundenportal, das die Leute meiden, weil es verwirrend ist.",
+        "Onlineshops: Sie planen eine mobile App oder einen Kundenbereich und wollen die Abläufe gestaltet haben, bevor ein Entwickler ein Angebot macht.",
+        "Agenturen: Sie brauchen Produktdesigner für eine Kunden-App oder ein Dashboard, die in Figma nach Ihrem Prozess arbeiten."
+      ]
+    },
+    {
+      "heading": "So läuft ein Projekt ab",
+      "paragraphs": [
+        "Sie erhalten die vereinbarten Abläufe, den Prototyp, kommentierte Figma-Screens und exportierte Assets. In einem Walkthrough mit Ihren Entwicklern gehen wir Interaktionen und Zustände durch. Die Entwicklung der App braucht einen eigenen, vereinbarten Umfang."
+      ],
+      "bullets": [
+        "Die wesentlichen Nutzeraufgaben abbilden: Wir legen fest, wer das Produkt nutzt, was diese Menschen erledigen müssen und welche Abläufe zum Projekt gehören, einschließlich bestehender Screens, die geprüft werden sollen.",
+        "Struktur über Wireframes prüfen: Wir skizzieren Screens, Inhalte und Entscheidungen in jedem Ablauf. Sie prüfen die Struktur, bevor das visuelle Styling Änderungen für das Team aufwendiger macht.",
+        "Prototyp bauen und Oberfläche verfeinern: Wir verbinden die wichtigsten Screens in Figma, prüfen die Abfolge der Aufgabe und verfeinern die vereinbarte UI, einschließlich leerer Zustände, Lade- und Fehlerzustände, auf die Nutzer stoßen können.",
+        "Die Übergabe an die Entwicklung vorbereiten: Wir kommentieren die finalen Screens, ordnen die Assets und gehen mit Ihren Entwicklern Interaktionen und Hinweise zu Komponenten durch. So ist klar, wo Design endet und Entwicklung beginnt."
+      ]
+    },
+    {
+      "heading": "So funktioniert die Preisgestaltung",
+      "paragraphs": [
+        "Wir veröffentlichen keine Preisliste, weil der Umfang von Projekt zu Projekt zu stark schwankt. Sie erhalten ein schriftliches Festpreisangebot, bevor die Arbeit beginnt.",
+        "Zahlungsbedingungen, Korrekturschleifen und Nutzungsrechte regeln unsere Allgemeinen Geschäftsbedingungen."
+      ],
+      "bullets": [
+        "Kostenloses Erstgespräch: Wir sprechen über Ihre Ziele, Ihre Zielgruppe und Ihre Deadline, bevor wir etwas empfehlen oder einen Preis nennen.",
+        "Schriftliches Festpreisangebot: Ihr Angebot enthält Umfang, Preis, Meilensteine, Korrekturschleifen, Währung und Zeitplan. Die Arbeit beginnt, sobald Sie das Angebot annehmen und eine eventuell vereinbarte Anzahlung eingegangen ist.",
+        "Änderungen vorab kalkuliert: Wünschen Sie etwas außerhalb des vereinbarten Umfangs, erhalten Sie dafür zuerst ein Angebot als Zusatzleistung.",
+        "Drittkosten transparent: Hosting, Domains, Apps, Stock-Material und kostenpflichtige Tools sind nicht in unserem Honorar enthalten, außer das Angebot nennt sie ausdrücklich.",
+        "Was Ihr Angebot beeinflusst: Anzahl der User Flows und individuellen Screens; eine Web-App, eine mobile App oder beides; ein neues Produkt oder das Redesign eines Produkts, das bereits genutzt wird; Detailgrad des Prototyps und Anzahl der Feedbackrunden; ob ein Design System oder eine Komponentenbibliothek zum Umfang gehört."
+      ]
+    },
+    {
+      "heading": "Weiterführende Artikel",
+      "bullets": [
+        "Der Designprozess für mobile Apps: Validierung, Research, Wireframes, Prototypen, UI, Tests und Übergabe, Schritt für Schritt.",
+        "Den Umfang der ersten Version einer Web-App festlegen: Entscheiden Sie, was in Version eins gehört und was warten kann.",
+        "Design Systems für kleine Teams: Halten Sie Screens einheitlich, während ein kleines Produktteam Funktionen ergänzt."
+      ]
+    },
+    {
+      "heading": "Sprechen wir über Ihr Produktdesign-Projekt",
+      "paragraphs": [
+        "Senden Sie uns Ihr Briefing. Wir stimmen Umfang und Lieferung ab und schicken Ihnen ein schriftliches Angebot."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was umfasst Ihr UI/UX Design?",
+      "a": "Ein typisches Projekt umfasst User Flows, Wireframes, einen klickbaren Figma-Prototyp, die finale UI für Web oder Mobile und die Übergabe an die Entwicklung. Bei einem Produkt, das bereits genutzt wird, können wir stattdessen mit einem Usability-Review beginnen. Abläufe und Anzahl der Screens legen wir im Erstgespräch fest, und das Angebot listet jede Leistung vor Designbeginn auf."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen UI und UX Design?",
+      "a": "UX Design entscheidet, wie das Produkt funktioniert. Es umfasst die Aufgaben, die Nutzer erledigen müssen, die Schritte jeder Aufgabe und was jeder Screen enthalten muss. UI Design entscheidet, wie diese Screens aussehen, einschließlich Layout, Schrift, Farbe und Komponenten. Wir machen beides in einem Projekt und stimmen Abläufe und Wireframes ab, bevor das visuelle Design beginnt."
+    },
+    {
+      "q": "Entwickelt Ihre Agentur auch die App?",
+      "a": "Das ist möglich. Wir können bei einem getesteten Prototyp und den Übergabedateien für Ihre eigenen Entwickler aufhören. Unser Team entwickelt aber auch Web- und Mobile-Apps, sodass dasselbe Projekt mit eigenem Umfang und eigenem Angebot in die Entwicklung übergehen kann. Das Angebot legt fest, wo die Designarbeit endet und was eine Entwicklung umfassen würde, damit Sie später entscheiden können."
+    },
+    {
+      "q": "Was kostet UI/UX Design?",
+      "a": "Wir veröffentlichen keine Preisliste, denn ein einzelner Ablauf für ein MVP und das komplette Redesign einer laufenden App sind sehr unterschiedliche Aufgaben. Nach einem kostenlosen Erstgespräch senden wir ein schriftliches Festpreisangebot mit Abläufen, Screens, Korrekturschleifen und Zeitplan. Die Arbeit beginnt, sobald Sie es annehmen und eine eventuell vereinbarte Anzahlung eingegangen ist."
+    },
+    {
+      "q": "Gehören uns die Designs und Figma-Dateien?",
+      "a": "Ja. Die finalen Leistungen gehen nach vollständiger Bezahlung an Sie über, wie in Ihrem Angebot festgelegt. Dazu gehören die Figma-Dateien, die Prototypen und die exportierten Assets, und wir empfehlen, sie in Ihrem eigenen Figma-Workspace zu führen. Schriften, Icon-Sets und Stockbilder unterliegen ihren eigenen Lizenzen, die auf Sie übergehen, soweit die Lizenz es erlaubt."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

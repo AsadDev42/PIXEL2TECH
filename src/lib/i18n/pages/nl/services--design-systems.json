@@ -1,0 +1,138 @@
+{
+  "path": "/services/design-systems",
+  "nav": "Design systems",
+  "title": "Design system laten maken voor kleine productteams",
+  "description": "Een design system laten maken voor startups en kleine productteams: Figma-componentbibliotheken, design tokens, documentatie en React-componenten.",
+  "heading": "Een design system waarmee je team kan bouwen",
+  "intro": "Breng componenten, tokens en interactieregels samen in een gedocumenteerde bibliotheek, met design- en code-deliverables die in de scope zijn afgesproken. Geschikt voor een product of website waar elk nieuw scherm er net iets anders uitziet dan het vorige.",
+  "sections": [
+    {
+      "heading": "Wat je krijgt als je een design system laat maken",
+      "paragraphs": [
+        "Laat je een design system bij ons maken, dan inventariseren we eerst de interface die je nu gebruikt, brengen we terugkerende patronen in kaart en spreken we een praktische startbibliotheek af. Benoemde tokens koppelen keuzes voor kleur, typografie en witruimte aan Figma-componenten. Als het in de scope zit, volgen bijpassende React-componenten je bestaande stack, met gebruiksnotities en een proces om toekomstige wijzigingen te beoordelen."
+      ],
+      "bullets": [
+        "Interface-audit: Een overzicht van de knoppen, formulieren, kleuren en tekststijlen in je huidige product, met dubbelingen en conflicten gemarkeerd.",
+        "Design tokens: Benoemde waarden voor kleur, typografie, witruimte, afgeronde hoeken en schaduwen, ingericht in Figma en geëxporteerd voor je codebase.",
+        "Figma-componentbibliotheek: Knoppen, invoervelden, kaarten, navigatie, modals en de andere componenten die je gebruikt, met de varianten en statussen die elk component nodig heeft.",
+        "React-componenten in code: Dezelfde componenten gebouwd in React en gestyled op basis van de tokens, klaar om door je developers te worden geïmporteerd.",
+        "Documentatie: Gebruiksnotities per component: wanneer je het gebruikt, welke statussen het heeft en aan welke eisen voor toegankelijkheid het voldoet.",
+        "Beheer voor kleine teams: Een eenvoudig proces om wijzigingen voor te stellen, te beoordelen en uit te brengen, afgestemd op een team zonder aparte design-systemrol."
+      ]
+    },
+    {
+      "heading": "Wanneer deze dienst helpt",
+      "paragraphs": [
+        "Worden schermen los van elkaar ontworpen, dan stapelen kleine verschillen in knoppen, formulieren en witruimte zich op. Designers en developers besteden dan tijd aan kiezen welke versie ze gebruiken, in plaats van te bouwen met een gedeelde set interface-onderdelen."
+      ]
+    },
+    {
+      "heading": "Begin met een audit van wat je hebt",
+      "paragraphs": [
+        "Deel je Figma-bestanden of links naar je live product, en vertel welke schermen je team het vaakst bouwt. We kunnen de huidige interface auditen, de tokens afspreken en de kerncomponenten bouwen voordat de bibliotheek groeit."
+      ],
+      "bullets": [
+        "Handig voor de briefing: Figma-bestanden of links naar live schermen",
+        "Handig voor de briefing: Brandguide en je huidige CSS of thema",
+        "Handig voor de briefing: Je front-end-stack en wie die onderhoudt"
+      ]
+    },
+    {
+      "heading": "Werkvoorbeeld: een knop met herbruikbare regels",
+      "paragraphs": [
+        "Voorbeeldbriefing: een fictief klantportaal wil dat de primaire actie zich in Figma en in code consistent gedraagt. Dit voorbeeld is gemaakt om de deliverable uit te leggen. Het is geen klantcase en geen gemeten resultaat.",
+        "Dit is een kleine componentspecificatie, geen claim dat er een volledig design system voor een klant is opgeleverd."
+      ],
+      "bullets": [
+        "Tokens: Actieblauw #0066CC; tekst wit #FFFFFF; focusinkt #101828; spacing-eenheid 8px; minimale knophoogte 48px.",
+        "Standaard en focus: Een label dat met een werkwoord begint, legt de actie uit. Toetsenbordfocus gebruikt een zichtbare outline met offset, zodat focus niet alleen via kleur wordt aangegeven.",
+        "Laden en uitgeschakeld: Tijdens het laden blijft de breedte van de knop gelijk en wordt de voortgang gemeld. Uitgeschakeld voorkomt verzenden, en er staat een uitleg in de buurt als de reden niet voor de hand ligt.",
+        "Acceptatiecriterium: Het designcomponent en het gecodeerde component gebruiken dezelfde tokennamen en statussen. Controleer het gedrag bij toetsenbordgebruik, contrast en aanraakgebied."
+      ]
+    },
+    {
+      "heading": "Past dit bij jouw volgende stap?",
+      "paragraphs": ["Begin bij je eigen situatie. Daar stemmen we de scope op af."],
+      "bullets": [
+        "Startups: Je product is gegroeid, en elk nieuw scherm gebruikt net andere knoppen, witruimte en kleuren.",
+        "Kleine bedrijven: Je website, klantportaal en marketingpagina’s zijn door verschillende mensen gebouwd en lijken niet meer bij elkaar te horen.",
+        "Webshops: Je winkel, landingspagina’s en e-mails hebben gedeelde componenten nodig, zodat een nieuwe campagne niet met een leeg bestand begint.",
+        "Bureaus: Je wilt een componentbibliotheek en tokens die je bij meerdere klantprojecten hergebruikt, of een partner die er een voor een klant bouwt."
+      ]
+    },
+    {
+      "heading": "Zo verloopt een project",
+      "paragraphs": [
+        "Je ontvangt de afgesproken Figma-bibliotheek, tokens, documentatie en de componentcode uit de scope. In de review controleren we of statussen, naamgeving en voorbeelden overeenkomen, en maken we duidelijk wie toekomstige updates van de bibliotheek beheert."
+      ],
+      "bullets": [
+        "De interfacepatronen auditen: We bekijken live schermen en designbestanden en leggen terugkerende componenten en tegenstrijdige stijlen vast. Samen kiezen we de kernpatronen die je team als eerste wil standaardiseren.",
+        "Tokens en componenten vastleggen: We benoemen de gedeelde visuele waarden en bouwen Figma-componenten met hun varianten en statussen. Met echte schermen controleren we of de bibliotheek bij je product past.",
+        "Design en implementatie op elkaar afstemmen: Hoort code bij de opdracht, dan bouwen we de afgesproken React-componenten voor je stack en vergelijken we hun statussen met Figma. Gebruik en eisen voor toegankelijkheid documenteren we.",
+        "De bibliotheek documenteren en overdragen: We leveren de bibliotheek, tokens en afgesproken code met gebruiksvoorbeelden. Daarna spreken we af hoe je team wijzigingen voorstelt, beoordeelt en uitbrengt terwijl het product zich verder ontwikkelt."
+      ]
+    },
+    {
+      "heading": "Zo werkt de prijs",
+      "paragraphs": [
+        "We publiceren geen prijslijst, omdat de scope per project te sterk verschilt. Je krijgt een vaste, schriftelijke offerte voordat het werk begint."
+      ],
+      "bullets": [
+        "Gratis kennismakingsgesprek: We bespreken je doelen, doelgroep en deadline voordat we iets adviseren of een bedrag noemen.",
+        "Vaste offerte op schrift: Je voorstel beschrijft de scope, de prijs, mijlpalen, revisierondes, valuta en planning. We beginnen zodra je het voorstel accepteert en een eventueel afgesproken aanbetaling is voldaan.",
+        "Wijzigingen eerst geoffreerd: Vraag je iets buiten de afgesproken scope, dan offreren we dat als extra werk voordat we eraan beginnen.",
+        "Kosten van derden apart vermeld: Hosting, domeinen, apps, stockmateriaal en betaalde tools vallen buiten ons tarief, tenzij het voorstel zegt dat ze zijn inbegrepen."
+      ]
+    },
+    {
+      "heading": "Wat je offerte bepaalt",
+      "paragraphs": [
+        "Betalingsvoorwaarden, revisies en eigendom staan in onze algemene voorwaarden."
+      ],
+      "bullets": [
+        "Het aantal componenten en de varianten die elk component nodig heeft",
+        "Alleen Figma, of Figma plus React-componenten in code",
+        "Starten vanuit een bestaand product, of vanuit een nieuw merk",
+        "Het aantal thema’s of merken dat het systeem ondersteunt",
+        "Hoeveel documentatie en teamtraining je nodig hebt"
+      ]
+    },
+    {
+      "heading": "Verder lezen",
+      "bullets": [
+        "Design systems voor kleine teams: Hoe een klein team een eenvoudig systeem bouwt dat het product consistent houdt.",
+        "Waarom design systems belangrijk zijn bij AI-tools: AI-tools kunnen schermen genereren, en een gedeeld systeem houdt ze consistent.",
+        "Het designproces voor mobiele apps: Waar het design system past tussen wireframes, UI, testen en overdracht."
+      ]
+    },
+    {
+      "heading": "Vraag een vaste offerte aan voor je design system",
+      "paragraphs": [
+        "Stuur je briefing. We spreken de scope en de oplevering af en sturen je een schriftelijke offerte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat houdt een design system laten maken in?",
+      "a": "Een typisch project bestaat uit een audit van je huidige interface, design tokens voor kleur, typografie en witruimte, een Figma-componentbibliotheek en uitgeschreven gebruiksrichtlijnen. Als je dat nodig hebt, coderen we dezelfde componenten ook in React. In het kennismakingsgesprek spreken we af welke componenten eerst komen, want een klein team heeft op dag één zelden een volledige bibliotheek nodig."
+    },
+    {
+      "q": "Heeft een klein team een design system nodig?",
+      "a": "Als meer dan één persoon je schermen ontwerpt of bouwt, bespaart een klein systeem steeds terugkerende keuzes. Het hoeft niet groot te zijn. Een set tokens en de componenten die je op elke pagina gebruikt, zoals knoppen, invoervelden en kaarten, houdt nieuwe schermen al consistent. Daar beginnen we, en we voegen componenten toe wanneer je product ze nodig heeft."
+    },
+    {
+      "q": "Kunnen jullie de componenten in React bouwen voor onze codebase?",
+      "a": "Ja. We bouwen React-componenten die zijn gestyled op basis van dezelfde tokens als de Figma-bibliotheek, zodat een knop in het designbestand overeenkomt met de knop in productie. Voordat we beginnen, bekijken we je stack, je aanpak voor styling en hoe je developers code uitrollen. We passen de componenten aan die opzet aan, zodat je team de tools blijft gebruiken die het al kent."
+    },
+    {
+      "q": "Wat kost een design system?",
+      "a": "We publiceren geen prijslijst, omdat een startset tokens en kerncomponenten een heel andere opdracht is dan een volledige bibliotheek met gecodeerde componenten en documentatie. Na een gratis kennismakingsgesprek sturen we een vaste, schriftelijke offerte met de componenten, deliverables, revisierondes en planning. We beginnen zodra je die accepteert."
+    },
+    {
+      "q": "Zijn de bestanden en de code van het design system van ons?",
+      "a": "Ja. De definitieve deliverables gaan naar jou over zodra het project volledig is betaald, zoals vastgelegd in je voorstel. Dat geldt voor de Figma-bibliotheek, de tokens, de documentatie en alle componentcode die voor je project is geschreven. Wij houden alleen het eigendom van onze eigen, al bestaande tools, en opensourcebibliotheken blijven onder hun eigen licenties vallen."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

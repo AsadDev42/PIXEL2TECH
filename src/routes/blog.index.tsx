@@ -24,22 +24,24 @@ export const Route = createFileRoute("/blog/")({
     const title = archive.search.q
       ? `Search articles: ${archive.search.q} | Pixel2Tech`
       : `${archive.search.topic ? `${archive.search.topic} guides | Pixel2Tech` : TITLE}${archive.page > 1 ? ` — Page ${archive.page}` : ""}`;
+    const description =
+      archive.page > 1 ? `Page ${archive.page} of ${archive.pages}. ${DESCRIPTION}` : DESCRIPTION;
     return {
       meta: [
         { title },
         ...(archive.search.q || archive.search.topic
           ? [{ name: "robots", content: "noindex, follow" }]
           : []),
-        { name: "description", content: DESCRIPTION },
+        { name: "description", content: description },
         { property: "og:title", content: title },
-        { property: "og:description", content: DESCRIPTION },
+        { property: "og:description", content: description },
         { property: "og:type", content: "website" },
         { property: "og:url", content: url },
         { property: "og:image", content: OG_IMAGE },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:image", content: OG_IMAGE },
         { name: "twitter:title", content: title },
-        { name: "twitter:description", content: DESCRIPTION },
+        { name: "twitter:description", content: description },
       ],
       links: [{ rel: "canonical", href: url }],
       scripts: [
@@ -51,7 +53,7 @@ export const Route = createFileRoute("/blog/")({
             "@id": `${url}#blog`,
             name: "Pixel2Tech blog",
             url,
-            description: DESCRIPTION,
+            description,
             publisher: { "@id": `${SITE.url}/#organization` },
             blogPost: archive.posts.map((p) => ({
               "@type": "BlogPosting",

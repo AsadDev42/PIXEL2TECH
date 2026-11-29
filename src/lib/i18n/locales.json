@@ -1,0 +1,66 @@
+[
+  {
+    "code": "en",
+    "segment": "en",
+    "name": "English",
+    "native": "English",
+    "dir": "ltr",
+    "market": "Existing international B2B audience; US, UK, Canada and global buyers"
+  },
+  {
+    "code": "es",
+    "segment": "es",
+    "name": "Spanish",
+    "native": "Español",
+    "dir": "ltr",
+    "market": "Spain and Spanish-speaking businesses in the Americas"
+  },
+  {
+    "code": "de",
+    "segment": "de",
+    "name": "German",
+    "native": "Deutsch",
+    "dir": "ltr",
+    "market": "Germany, Austria and German-speaking Switzerland"
+  },
+  {
+    "code": "fr",
+    "segment": "fr",
+    "name": "French",
+    "native": "Français",
+    "dir": "ltr",
+    "market": "France, Belgium, Switzerland and francophone Canada"
+  },
+  {
+    "code": "it",
+    "segment": "it",
+    "name": "Italian",
+    "native": "Italiano",
+    "dir": "ltr",
+    "market": "Italy; an existing Pixel2Tech target market"
+  },
+  {
+    "code": "nl",
+    "segment": "nl",
+    "name": "Dutch",
+    "native": "Nederlands",
+    "dir": "ltr",
+    "market": "Netherlands and Dutch-speaking Belgium"
+  },
+  {
+    "code": "ja",
+    "segment": "ja",
+    "name": "Japanese",
+    "native": "日本語",
+    "dir": "ltr",
+    "market": "Japanese ecommerce and video production buyers"
+  },
+  {
+    "code": "zh-HK",
+    "segment": "zh-hk",
+    "name": "Chinese (Hong Kong)",
+    "native": "繁體中文（香港）",
+    "dir": "ltr",
+    "market": "Hong Kong businesses and ecommerce brands; 影片剪接、網站設計、Shopify 網店"
+  }
+]

@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -22,6 +23,9 @@ import { AnalyticsTracker } from "@/components/analytics-tracker";
 import { CookieConsent } from "@/components/cookie-consent";
 import { ContentProtection } from "@/components/content-protection";
 import { CursorFollower } from "@/components/cursor-follower";
+import { splitLocalePath } from "@/lib/i18n";
+import { alternateLinks } from "@/lib/i18n/seo";
+import inventory from "@/lib/i18n/inventory.json";
 
 import { Toaster } from "@/components/ui/sonner";
 
@@ -124,7 +128,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  head: ({ matches }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -138,6 +142,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:site", content: "@Pixel2tech" },
     ],
     links: [
+      // Exact source URLs only. Filtered/paginated archives have their own
+      // canonical and must not advertise the first page as an equivalent.
+      ...(() => {
+        const leaf = matches[matches.length - 1];
+        const path = (leaf?.pathname ?? "/").replace(/\/$/, "") || "/";
+        return !splitLocalePath(path).prefixed &&
+          inventory.pages.some((entry) => entry.path === path) &&
+          Object.keys(leaf?.search ?? {}).length === 0
+          ? alternateLinks(path)
+          : [];
+      })(),
       {
         rel: "stylesheet",
         href: appCss,
@@ -244,10 +259,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const { locale } = splitLocalePath(pathname);
   return (
     // The inline boot script adds the theme class to <html> before hydration,
     // so attribute differences here are expected.
-    <html lang="en" suppressHydrationWarning>
+    <html lang={locale.code} dir={locale.dir as "ltr" | "rtl"} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
         <HeadContent />

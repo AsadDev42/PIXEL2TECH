@@ -1,0 +1,162 @@
+{
+  "path": "/services/custom-platforms-and-apps",
+  "nav": "Apps en platforms op maat",
+  "title": "App en webapplicatie op maat laten ontwikkelen",
+  "description": "Webapplicaties, SaaS-producten, portalen, dashboards en mobiele apps op maat laten ontwikkelen voor startups en kleine bedrijven, met een vaste prijs.",
+  "heading": "Apps op maat, gebouwd rond jouw werkwijze",
+  "intro": "Pixel2Tech, een productstudio uit Lahore die wereldwijd met bedrijven werkt, waaronder in de VS, het VK, Canada en de EU, ontwerpt en bouwt mobiele apps, SaaS-producten, klantportalen en interne dashboards rond de manier waarop een bedrijf werkt. We beginnen met de kleinste versie die het idee bewijst.",
+  "sections": [
+    {
+      "heading": "Wat je krijgt als je een webapplicatie laat ontwikkelen",
+      "paragraphs": [
+        "Geschikt voor een bedrijfsproces dat een eigen interface, eigen rechten of een eigen datamodel nodig heeft. Laat je een webapplicatie op maat bij ons ontwikkelen, dan bakenen we de opdracht af rond één nuttige gebruikersflow en de mensen die ervoor verantwoordelijk zijn. Schermen, data, rechten en eisen voor koppelingen bekijken we samen. Daarna bouwen we de afgesproken eerste versie en testen die tegen schriftelijke acceptatiecriteria, voordat we naar bredere functies kijken."
+      ],
+      "bullets": [
+        "Discovery en scoping: Gebruikersrollen, belangrijkste processen en onmisbare functies op papier voordat het ontwerp begint, zodat de eerste versie gefocust blijft.",
+        "Product- en UX-design: Schermen en flows ontworpen en beoordeeld voordat er code wordt geschreven, zodat wijzigingen goedkoop zijn zolang het nog tekeningen zijn.",
+        "Front-end en back-end: De interface, database, gebruikersaccounts en rechten, gebouwd voor de functies in je scope.",
+        "Koppelingen: Verbindingen met de tools die je al gebruikt, zoals betalingen, e-mail, een CRM of boekhoudsoftware.",
+        "Beheerdashboards: Interne overzichten waarmee je team gebruikers, content, bestellingen of rapportages beheert.",
+        "Livegang en overdracht: Hosting ingericht, documentatie geschreven en code overgedragen zodra het project volledig is betaald."
+      ]
+    },
+    {
+      "heading": "Wanneer deze dienst helpt",
+      "paragraphs": [
+        "Een klantverzoek gaat langs een inbox, een spreadsheet en meerdere mensen voordat iemand weet wat de status is. Je hebt een gedeeld proces met de juiste rechten nodig, maar een lange verlanglijst met functies maakt het lastig om de eerste versie af te bakenen."
+      ]
+    },
+    {
+      "heading": "Portalen, dashboards en apps die één proces delen",
+      "paragraphs": [
+        "Een portaal voor je klanten, een dashboard voor je team of een app voor mensen die onderweg zijn. Deze interfaceconcepten laten zien hoe hetzelfde proces kan aansluiten op verschillende gebruikers.",
+        "Klantportaal: klanten beoordelen elk bestand op één plek. Geef klanten een helder overzicht van hun projecten, bestanden en goedkeuringen, met alleen toegang tot het werk dat ze mogen zien. Rollen, rechten en de volgende actie ontwerpen we vanaf het begin in de flow.",
+        "Dit zijn illustratieve UI-concepten met voorbeeldcontent, geen screenshots van klantprojecten. Jouw interface ontwerpen we rond je eigen merk en de afgesproken scope."
+      ]
+    },
+    {
+      "heading": "Bekijk zelf een implementatie",
+      "paragraphs": [
+        "De website van Pixel2Tech heeft een eigen interface voor het boeken van gesprekken en een formulier voor projectbriefings. Ze laten zien hoe een gerichte zakelijke taak een gebruikersflow wordt, met validatie, externe diensten en duidelijke bevestigings- of herstelstatussen.",
+        "Dit is de implementatie van onze eigen website, geen case van een mobiele app of SaaS-resultaten voor een klant. Het laat een boekings- en intakeproces zien. We claimen geen klantgroei, hogere conversie of uptime van derden."
+      ],
+      "bullets": [
+        "Kies een tijd voor een gesprek: Open de boekingsinterface via onze contactpagina en doorloop de keuze van datum, tijdzone en tijdslot. De beschikbaarheid in de agenda wordt gecontroleerd voordat een boeking kan worden bevestigd. Een agenda die niet beschikbaar of niet gekoppeld is, levert geen geslaagde boeking op.",
+        "Stuur een gestructureerde projectbriefing: Het projectformulier vraagt naar de dienst, de context en je contactgegevens, valideert de aanvraag en toont de verzendstatus. Het laat een gericht intakeproces zien, geen galerij met appschermen.",
+        "Plan de overdracht: Ons trust center legt uit hoe het zit met eigendom van code, toegang tot accounts en omgang met data. Die afspraken maak je ook voor een app of portaal dat je laat bouwen."
+      ]
+    },
+    {
+      "heading": "Begin met één volledig proces",
+      "paragraphs": [
+        "Vertel wie het platform gaat gebruiken, welke taak die mensen moeten uitvoeren en welke tools of data erbij horen. We kunnen de eerste gebruikersflow, de rechten, een prototype en de acceptatiecriteria vastleggen voordat we breder bouwen."
+      ],
+      "bullets": [
+        "Handig voor de briefing: Gebruikersrollen en één belangrijke taak",
+        "Handig voor de briefing: Huidige tools, data en overdrachtsmomenten",
+        "Handig voor de briefing: Randvoorwaarden en één duidelijke eigenaar voor goedkeuring"
+      ]
+    },
+    {
+      "heading": "Werkvoorbeeld: een goedkeuringswachtrij voor klanten",
+      "paragraphs": [
+        "Voorbeeldbriefing: een studio wil dat klanten een concept beoordelen zonder de bestanden van andere klanten te zien. Dit voorbeeld is gemaakt om de deliverable uit te leggen. Het is geen klantcase en geen gemeten resultaat.",
+        "De eerste release wordt geaccepteerd op basis van het afgesproken proces en de rechten, niet alleen op basis van een lijst met schermen."
+      ],
+      "bullets": [
+        "Rollen: Klant beoordeelt het eigen project. Editor uploadt een nieuwe versie. Projectleider beheert de toegang en markeert werk als goedgekeurd.",
+        "Proces: Concept geüpload → klant uitgenodigd → feedback ingediend → revisie geüpload → klant keurt die versie goed.",
+        "Acceptatiecriterium: Opent een klant de url van een ander project, dan krijgt die de melding dat toegang is geweigerd. Een goedkeuring legt de beoordelaar, de versie en het tijdstip vast.",
+        "Overdracht: Rollenmatrix, klikbare flow, datamodel met versiebeheer en een werkende goedkeuringsflow met testcases."
+      ]
+    },
+    {
+      "heading": "Past dit bij jouw volgende stap?",
+      "paragraphs": ["Begin bij je eigen situatie. Daar stemmen we de scope op af."],
+      "bullets": [
+        "Startups: Je hebt een MVP nodig om met gebruikers te testen of aan investeerders te laten zien, gebouwd om te kunnen groeien.",
+        "Kleine bedrijven: Je belangrijkste processen draaien op spreadsheets en e-mailthreads, en je wilt er één systeem voor.",
+        "Webshops: Je hebt een eigen tool of private Shopify-app nodig voor een proces dat geen openbare app goed oplost.",
+        "Bureaus: Je zoekt een ontwikkelteam voor een klantportaal, dashboard of webapplicatie die je bureau heeft verkocht."
+      ]
+    },
+    {
+      "heading": "Zo verloopt een project",
+      "paragraphs": [
+        "De acceptatie volgt de afgesproken gebruikersflows en controles op rechten. Het voorstel legt vast hoe code, hosting, documentatie en support worden geleverd, inclusief wie de doorlopende kosten van diensten draagt."
+      ],
+      "bullets": [
+        "Een volledig eerste proces bepalen: We brengen de gebruikers, de startgebeurtenis en het eindresultaat in kaart. Noodzakelijke functies scheiden we van latere ideeën, zodat de eerste versie een begrijpelijke grens heeft.",
+        "Schermen, data en toegang beoordelen: Met een prototype controleert je team de flow voordat de ontwikkeling begint. We spreken af welke gegevens, gebruikersrollen en externe koppelingen nodig zijn om die flow te laten werken.",
+        "De afgesproken flows bouwen en testen: We bouwen de interface, de applicatielogica en de koppelingen uit de scope. De reviews gaan over normale taken, grenzen van rechten en relevante foutsituaties, aan de hand van de acceptatiecriteria die we met je hebben afgesproken.",
+        "Live zetten en kennis overdragen: Na acceptatie coördineren we de livegang en de afgesproken documentatie. Toegang tot hosting, overdracht van code en eventueel doorlopend onderhoud regelen we volgens het voorstel en de betalingsvoorwaarden."
+      ]
+    },
+    {
+      "heading": "Zo werkt de prijs",
+      "paragraphs": [
+        "We publiceren geen prijslijst, omdat de scope per project te sterk verschilt. Je krijgt een vaste, schriftelijke offerte voordat het werk begint."
+      ],
+      "bullets": [
+        "Gratis kennismakingsgesprek: We bespreken je doelen, doelgroep en deadline voordat we iets adviseren of een bedrag noemen.",
+        "Vaste offerte op schrift: Je voorstel beschrijft de scope, de prijs, mijlpalen, revisierondes, valuta en planning. We beginnen zodra je het voorstel accepteert en een eventueel afgesproken aanbetaling is voldaan.",
+        "Wijzigingen eerst geoffreerd: Vraag je iets buiten de afgesproken scope, dan offreren we dat als extra werk voordat we eraan beginnen.",
+        "Kosten van derden apart vermeld: Hosting, domeinen, apps, stockmateriaal en betaalde tools vallen buiten ons tarief, tenzij het voorstel zegt dat ze zijn inbegrepen."
+      ]
+    },
+    {
+      "heading": "Wat je offerte bepaalt",
+      "paragraphs": [
+        "Betalingsvoorwaarden, revisies en eigendom staan in onze algemene voorwaarden."
+      ],
+      "bullets": [
+        "Het aantal gebruikersrollen en kernprocessen",
+        "Koppelingen met betalingen, CRM’s of andere API’s",
+        "Alleen een webapplicatie, of ook apps voor iOS en Android",
+        "Eisen voor rapportage, beheer en rechten",
+        "Kosten voor hosting en API’s van derden na de lancering"
+      ]
+    },
+    {
+      "heading": "Verder lezen",
+      "bullets": [
+        "Kosten van een webapplicatie op maat: Kostenbandbreedtes in de VS, het VK en de EU, het afbakenen van een MVP en de doorlopende kosten.",
+        "Een met AI gebouwde app controleren na de lancering: Controleer toegang, back-ups, formulieren, vindbaarheid en eigendom voordat klanten erop vertrouwen.",
+        "Het UX-designproces voor mobiele apps: Elke stap van het valideren van het idee tot de lancering in de App Store, met kosten en doorlooptijden."
+      ]
+    },
+    {
+      "heading": "Bespreek je idee voor een app of platform",
+      "paragraphs": [
+        "Stuur je briefing. We spreken de scope en de oplevering af en sturen je een schriftelijke offerte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat kost een webapplicatie op maat?",
+      "a": "De grootste kostenposten zijn het aantal gebruikersrollen, de processen die elke rol nodig heeft, koppelingen met andere software en rapportages. In plaats van te gokken bakenen we de eerste versie samen met je af in een gratis gesprek. Daarna sturen we een schriftelijk voorstel met een vaste prijs, mijlpalen en een planning. Kosten voor hosting en API’s van derden vermelden we apart."
+    },
+    {
+      "q": "Moeten we maatwerksoftware laten bouwen of een bestaande tool gebruiken?",
+      "a": "Kies een bestaande tool als die het meeste van wat je nodig hebt dekt tegen een redelijke prijs. Dat is meestal sneller en goedkoper. Kies maatwerk als je werkwijze je onderscheidt, als je tools aan elkaar knoopt die niet met elkaar praten, of als de kosten per gebruiker sneller groeien dan je team. We vertellen je eerlijk aan welke kant jij staat."
+    },
+    {
+      "q": "Wat is een MVP, en heb ik er een nodig?",
+      "a": "Een MVP, of minimum viable product, is de kleinste versie van je product die echte gebruikers kunnen proberen. Zo test je de vraag en leer je wat mensen gebruiken voordat je voor elke functie betaalt. De meeste nieuwe producten zouden daar moeten beginnen. We helpen je kiezen welke functies in de eerste versie horen en welke kunnen wachten."
+    },
+    {
+      "q": "Ben ik eigenaar van de broncode?",
+      "a": "Ja. De definitieve deliverables, inclusief de code die voor je project is geschreven, gaan naar jou over zodra het project volledig is betaald, zoals vastgelegd in je voorstel. Wij houden alleen het eigendom van onze eigen, al bestaande tools en frameworks. Opensourcebibliotheken en betaalde diensten die je gebruikt, blijven onder hun eigen licenties vallen."
+    },
+    {
+      "q": "Wat gebeurt er na de lancering?",
+      "a": "We herstellen fouten in het werk dat we hebben geleverd, als ze worden gemeld binnen de supportperiode die in je voorstel staat. Nieuwe functies, wijzigingen die anderen na de overdracht doen en problemen door wijzigingen bij platforms van derden offreren we als nieuw werk. Zo kun je het product in geplande fases blijven verbeteren."
+    },
+    {
+      "q": "Kan ik een voorbeeld van jullie maatwerksoftware bekijken?",
+      "a": "Je kunt de interface voor het boeken van gesprekken en het formulier voor projectbriefings op deze website bekijken. Ze laten ons eigen boekings- en intakeproces zien, geen lancering van een mobiele app of SaaS-groei voor een klant. Voor jouw project spreken we de gebruikersrollen, data, koppelingen en acceptatietests af voordat we bouwen. Daarna lopen we de werkende flow samen met je door."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

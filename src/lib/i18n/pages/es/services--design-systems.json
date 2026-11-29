@@ -1,0 +1,139 @@
+{
+  "path": "/services/design-systems",
+  "nav": "Sistemas de diseño",
+  "title": "Agencia de sistemas de diseño para equipos de producto",
+  "description": "Agencia de sistemas de diseño para startups y equipos pequeños: librerías en Figma, design tokens, documentación y componentes React.",
+  "heading": "Sistemas de diseño con los que tu equipo puede construir",
+  "intro": "Reúne componentes, tokens y reglas de interacción en una librería documentada, con entregables de diseño y de código acordados en el alcance. Encaja bien con un producto o una web en la que cada pantalla nueva se ve un poco distinta de la anterior.",
+  "sections": [
+    {
+      "heading": "Lo que podemos preparar",
+      "paragraphs": [
+        "Alcance propuesto, no un proyecto de cliente. Los entregables finales se acuerdan por escrito."
+      ],
+      "bullets": ["Auditoría de la interfaz", "Design tokens", "Librería de componentes en Figma"]
+    },
+    {
+      "heading": "Qué recibes con tu sistema de diseño",
+      "paragraphs": [
+        "Un sistema de diseño útil parte de lo que ya existe: inventariamos la interfaz que usas hoy, identificamos los patrones repetidos y acordamos una librería inicial práctica. Los tokens con nombre conectan las decisiones de color, tipografía y espaciado con los componentes de Figma. Cuando se incluyen, los componentes React equivalentes siguen tu stack actual, con notas de uso y un proceso para revisar los cambios futuros.",
+        "Cuándo te ayuda este servicio: cuando las pantallas se diseñan por separado, se acumulan pequeñas diferencias en botones, formularios y espaciados. Diseñadores y desarrolladores acaban dedicando tiempo a decidir qué versión usar en lugar de construir con un conjunto compartido de piezas de interfaz."
+      ],
+      "bullets": [
+        "Auditoría de la interfaz: un inventario de los botones, formularios, colores y estilos tipográficos de tu producto actual, con duplicados y conflictos señalados.",
+        "Design tokens: valores con nombre para color, tipografía, espaciado, radio de esquinas y sombras, configurados en Figma y exportados para tu código.",
+        "Librería de componentes en Figma: botones, campos, tarjetas, navegación, ventanas modales y el resto de componentes que usas, con las variantes y estados que necesita cada uno.",
+        "Componentes React programados: los mismos componentes desarrollados en React y con estilos basados en los tokens, listos para que tus desarrolladores los importen.",
+        "Documentación: notas de uso para cada componente que indican cuándo usarlo, qué estados tiene y sus requisitos de accesibilidad.",
+        "Gobernanza para equipos pequeños: un proceso sencillo para proponer, revisar y publicar cambios, pensado para un equipo sin un puesto dedicado a sistemas de diseño."
+      ]
+    },
+    {
+      "heading": "Empieza con una auditoría de lo que ya tienes",
+      "paragraphs": [
+        "Comparte tus archivos de Figma o enlaces a tu producto en producción, y cuéntanos qué pantallas construye tu equipo con más frecuencia. Podemos auditar la interfaz actual, acordar los tokens y construir los componentes básicos antes de que la librería crezca."
+      ],
+      "bullets": [
+        "Archivos de Figma o enlaces a pantallas en producción",
+        "Manual de marca y CSS o tema actual",
+        "Tu stack de front-end y quién lo mantiene"
+      ]
+    },
+    {
+      "heading": "Ejemplo: un botón con reglas reutilizables",
+      "paragraphs": [
+        "Briefing de ejemplo: un portal de clientes ficticio necesita que su acción principal se comporte igual en Figma y en código. Creado para explicar el entregable. No es un caso de cliente ni un resultado medido.",
+        "Es la especificación de un componente pequeño, no una afirmación de que se haya entregado un sistema de diseño completo a un cliente."
+      ],
+      "bullets": [
+        "Tokens: azul de acción #0066CC; texto blanco #FFFFFF; tinta de foco #101828; unidad de espaciado de 8px; altura mínima de botón de 48px.",
+        "Estado por defecto y foco: una etiqueta que empieza por un verbo explica la acción. El foco de teclado usa un contorno visible con separación, para que no se comunique solo con el color.",
+        "Carga y desactivado: en carga, el botón mantiene su ancho y anuncia el progreso. Desactivado, impide el envío y muestra una explicación cercana cuando el motivo no es evidente.",
+        "Criterio de aceptación: el componente de diseño y el programado usan los mismos nombres de tokens y estados; se revisan el teclado, el contraste y el área táctil."
+      ]
+    },
+    {
+      "heading": "Encaja con tu siguiente paso",
+      "paragraphs": ["Empieza por tu situación. Acordamos el alcance a partir de ella."],
+      "bullets": [
+        "Startups: tu producto ha crecido y cada pantalla nueva usa botones, espaciados y colores ligeramente distintos.",
+        "Pequeñas empresas: tu web, tu portal de clientes y tus páginas de marketing los hicieron personas distintas y ya no parecen de la misma familia.",
+        "Tiendas online: tu tienda, tus landing pages y tus emails necesitan componentes compartidos, para que una campaña nueva no empiece desde un archivo en blanco.",
+        "Agencias: quieres una librería de componentes y tokens para reutilizar en proyectos de clientes, o un partner que construya una para un cliente."
+      ]
+    },
+    {
+      "heading": "Cómo se desarrolla un proyecto",
+      "paragraphs": [
+        "Recibes la librería de Figma, los tokens, la documentación y el código de componentes acordados. La revisión comprueba que estados, nombres y ejemplos coinciden, y deja claro quién se encarga de las futuras actualizaciones de la librería."
+      ],
+      "bullets": [
+        "Auditar los patrones de la interfaz: revisamos las pantallas en producción y los archivos de diseño, y registramos los componentes repetidos y los estilos en conflicto. Juntos elegimos los patrones básicos que conviene estandarizar primero para tu equipo.",
+        "Definir tokens y componentes: ponemos nombre a los valores visuales compartidos y construimos los componentes de Figma con sus variantes y estados, usando pantallas reales para comprobar que la librería encaja con tu producto.",
+        "Alinear diseño e implementación: cuando se incluye código, desarrollamos los componentes React acordados para tu stack y comparamos sus estados con Figma, documentando el uso y los requisitos de accesibilidad.",
+        "Documentar y entregar la librería: entregamos la librería, los tokens y el código acordado con ejemplos de uso, y acordamos cómo propondrá, revisará y publicará cambios tu equipo a medida que evolucione el producto."
+      ]
+    },
+    {
+      "heading": "Cómo funciona el precio",
+      "paragraphs": [
+        "No publicamos tarifas, porque el alcance cambia demasiado de un proyecto a otro. Recibes un presupuesto cerrado por escrito antes de empezar cualquier trabajo.",
+        "Las condiciones de pago, las revisiones y la propiedad se recogen en nuestros términos y condiciones."
+      ],
+      "bullets": [
+        "Llamada inicial gratuita: hablamos de tus objetivos, tu audiencia y tu plazo antes de recomendar nada o dar una cifra.",
+        "Presupuesto cerrado por escrito: tu propuesta detalla alcance, precio, hitos, rondas de revisión, moneda y calendario. El trabajo empieza cuando la aceptas y se abona el anticipo acordado, si lo hay.",
+        "Cambios presupuestados antes: si pides algo fuera del alcance acordado, lo presupuestamos como trabajo adicional antes de empezarlo.",
+        "Costes de terceros indicados: hosting, dominios, apps, recursos de stock y herramientas de pago van aparte de nuestros honorarios, salvo que la propuesta diga que están incluidos."
+      ]
+    },
+    {
+      "heading": "Qué influye en tu presupuesto",
+      "bullets": [
+        "Número de componentes y variantes que necesita cada uno",
+        "Solo Figma, o Figma más componentes React programados",
+        "Partir de un producto existente o de una marca nueva",
+        "Número de temas o marcas que admite el sistema",
+        "Cuánta documentación y formación necesita tu equipo"
+      ]
+    },
+    {
+      "heading": "Lecturas recomendadas",
+      "bullets": [
+        "Sistemas de diseño para equipos pequeños: cómo un equipo pequeño crea un sistema sencillo que mantiene la coherencia del producto.",
+        "Por qué importan los sistemas de diseño con herramientas de IA: la IA puede generar pantallas, y un sistema compartido las mantiene coherentes.",
+        "Proceso de diseño de apps móviles: dónde encaja el sistema de diseño entre wireframes, UI, pruebas y entrega."
+      ]
+    },
+    {
+      "heading": "Pide un presupuesto cerrado para tu sistema de diseño",
+      "paragraphs": [
+        "Comparte tu briefing. Acordamos el alcance, la entrega y un presupuesto por escrito.",
+        "Un solo equipo, todo en casa: diseño, desarrollo web, vídeo y automatización."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué incluye un servicio de sistema de diseño?",
+      "a": "Un proyecto típico incluye una auditoría de tu interfaz actual, design tokens de color, tipografía y espaciado, una librería de componentes en Figma y pautas de uso por escrito. Si lo necesitas, también programamos esos componentes en React. En la llamada inicial acordamos qué componentes van primero, porque un equipo pequeño rara vez necesita una librería completa desde el primer día."
+    },
+    {
+      "q": "¿Un equipo pequeño necesita un sistema de diseño?",
+      "a": "Si más de una persona diseña o construye tus pantallas, un sistema pequeño te ahorra decisiones repetidas. No tiene por qué ser grande. Un conjunto de tokens y los componentes que usas en todas las páginas, como botones, campos y tarjetas, ya mantiene coherentes las pantallas nuevas. Empezamos por ahí y añadimos componentes cuando tu producto los necesita."
+    },
+    {
+      "q": "¿Podéis desarrollar los componentes en React para nuestro código?",
+      "a": "Sí. Desarrollamos componentes React con los mismos tokens que la librería de Figma, para que el botón del archivo de diseño coincida con el de producción. Antes de empezar revisamos tu stack, tu forma de aplicar estilos y cómo publican código tus desarrolladores. Adaptamos los componentes a esa configuración, para que tu equipo siga usando las herramientas que ya conoce."
+    },
+    {
+      "q": "¿Cuánto cuesta un sistema de diseño?",
+      "a": "No publicamos tarifas, porque un conjunto inicial de tokens y componentes básicos es un trabajo muy distinto de una librería completa con componentes programados y documentación. Tras una llamada inicial gratuita te enviamos un presupuesto cerrado por escrito con los componentes, los entregables, las rondas de revisión y el calendario. El trabajo empieza cuando lo aceptas."
+    },
+    {
+      "q": "¿Los archivos y el código del sistema de diseño son nuestros?",
+      "a": "Sí. Los entregables finales pasan a ser tuyos una vez pagado el proyecto por completo, tal como se indica en tu propuesta. Eso incluye la librería de Figma, los tokens, la documentación y cualquier código de componentes escrito para tu proyecto. Solo conservamos la propiedad de nuestras herramientas previas, y las librerías de código abierto siguen sujetas a sus propias licencias."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

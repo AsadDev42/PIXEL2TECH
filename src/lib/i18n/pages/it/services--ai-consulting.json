@@ -1,0 +1,126 @@
+{
+  "path": "/services/ai-consulting",
+  "nav": "Consulenza AI",
+  "title": "Consulenza AI per piccole e medie imprese",
+  "description": "Consulenza AI per PMI: individuiamo i casi d'uso, scegliamo gli strumenti, avviamo un pilota e formiamo il team. Preventivo fisso dopo una call gratuita.",
+  "heading": "Consulenza AI prima di investire in uno sviluppo",
+  "intro": "Scegli un'attività utile, valuta i dati e testa un progetto pilota mirato prima di investire in un'adozione più ampia.",
+  "sections": [
+    {
+      "heading": "A chi è adatto",
+      "paragraphs": [
+        "A un'azienda che vuole provare l'AI su un'attività reale prima di acquistare strumenti per tutti: individuazione dei casi d'uso, progetti pilota e formazione del team."
+      ]
+    },
+    {
+      "heading": "Cosa ottieni dalla consulenza AI",
+      "paragraphs": [
+        "Mappiamo un processo selezionato, esaminiamo esempi di input e output e confrontiamo gli strumenti adatti in base all'attività e ai dati che richiede. Un progetto pilota con uno scope definito testa l'approccio proposto su esempi concordati. I risultati alimentano una roadmap per fasi, le responsabilità di revisione e una formazione pratica, invece di un'adozione automatica in tutta l'azienda.",
+        "Quando ti serve questo servizio: comprare strumenti di AI prima di aver scelto un'attività utile può lasciare il team con più abbonamenti e nessun flusso di lavoro chiaro. La consulenza parte dal lavoro che le persone ripetono e dalle decisioni che devono restare sotto il loro controllo."
+      ],
+      "bullets": [
+        "Individuazione dei casi d'uso: interviste con il tuo team per elencare le attività in cui l'AI potrebbe aiutare, ordinate per tempo impiegato, rischio e facilità di test.",
+        "Audit dei flussi di lavoro: una mappa scritta di come funziona oggi un processo, dove le persone copiano, cercano o riscrivono informazioni, e quali passaggi l'AI non dovrebbe toccare.",
+        "Scelta degli strumenti: un confronto tra gli strumenti di AI adatti a ciascun caso d'uso, con modello di prezzo, condizioni sui dati e lavoro di configurazione necessario.",
+        "Sviluppo del pilota: un piccolo pilota funzionante su un caso d'uso, come un assistente per i documenti o un passaggio di stesura delle email, testato su esempi reali.",
+        "Formazione del team: sessioni pratiche sugli strumenti scelti, con prompt, passaggi di revisione e guide scritte che restano al tuo team.",
+        "Roadmap e analisi dei rischi: un piano per fasi per i prossimi casi d'uso, che indica quali dati riceve ogni strumento, chi revisiona i suoi output e cosa misurare."
+      ]
+    },
+    {
+      "heading": "Lavori correlati",
+      "paragraphs": ["Alcuni progetti di AI che abbiamo realizzato."],
+      "bullets": [
+        "Assistente RAG per documenti di spedizione e logistica: un assistente che risponde alle domande del personale a partire dai documenti di spedizione di un'azienda di logistica.",
+        "Ricerca e scoring dei lead con l'AI e avvisi Hot, Warm e Cold: agenti AI che analizzano ogni nuovo lead, gli assegnano un punteggio da 1 a 100 e inviano al team commerciale un avviso Hot, Warm o Cold.",
+        "Smistamento del feedback dei clienti con l'AI tramite Airtable, Slack e Gmail: un flusso che divide il feedback in complimenti, reclami e richieste di funzionalità e avvisa il canale giusto."
+      ]
+    },
+    {
+      "heading": "Adatto al tuo prossimo passo",
+      "paragraphs": ["Parti dalla tua situazione. Definiamo lo scope intorno a quella."],
+      "bullets": [
+        "Startup: il tuo team usa già chat di AI in modo informale e vuoi regole e un piano prima di costruirci sopra.",
+        "Piccole imprese: continui a sentire che l'AI fa risparmiare tempo, ma non sai per quali delle tue attività è adatta.",
+        "Negozi online: vuoi l'aiuto dell'AI per testi di prodotto, risposte all'assistenza o report senza mettere a rischio i dati dei clienti.",
+        "Agenzie: i clienti chiedono al tuo team dell'AI e ti serve un partner per definire lo scope e gestire i pilota con loro."
+      ]
+    },
+    {
+      "heading": "Come si svolge un progetto",
+      "paragraphs": [
+        "Ricevi la roadmap, il pilota e le guide di formazione concordati, compresi i limiti osservati e i passaggi di revisione. I risultati del pilota ti aiutano a decidere se proseguire, rivedere l'approccio o fermarti."
+      ],
+      "bullets": [
+        "Analizzare un processo ripetuto: parliamo con le persone che svolgono il lavoro, mappiamo input e decisioni e individuiamo quali passaggi sono buoni candidati per una prova limitata con l'AI.",
+        "Scegliere strumenti e criteri del pilota: confrontiamo gli strumenti adatti, discutiamo prezzi e condizioni sui dati e concordiamo esempi, controlli sugli output e responsabilità di revisione umana per il pilota proposto.",
+        "Testare il caso d'uso definito: eseguiamo il pilota concordato su esempi rappresentativi, annotiamo errori e limiti pratici e valutiamo se gli output sono utili per l'attività prevista.",
+        "Consegnare risultati e prossimi passi: spieghiamo i risultati, forniamo le guide e la formazione concordate e delineiamo un passo successivo per fasi con responsabili di revisione precisi, senza dare per scontata un'adozione più ampia."
+      ]
+    },
+    {
+      "heading": "Come funzionano i prezzi",
+      "paragraphs": [
+        "Non pubblichiamo un listino prezzi, perché lo scope cambia troppo da un progetto all'altro. Ricevi un preventivo fisso e scritto prima che inizi qualsiasi lavoro."
+      ],
+      "bullets": [
+        "Call gratuita per definire lo scope: parliamo di obiettivi, pubblico e scadenze prima di consigliarti qualcosa o di fare una cifra.",
+        "Preventivo fisso e scritto: la proposta indica scope, prezzo, milestone, round di revisione, valuta e tempistiche. Il lavoro inizia quando la accetti e viene versato l'eventuale acconto concordato.",
+        "Modifiche sempre quotate prima: se chiedi qualcosa fuori dallo scope concordato, lo quotiamo come lavoro aggiuntivo prima di iniziarlo.",
+        "Costi di terze parti indicati: hosting, domini, app, asset stock e strumenti a pagamento sono separati dal nostro compenso, a meno che la proposta non dica che sono inclusi."
+      ]
+    },
+    {
+      "heading": "Cosa incide sul preventivo",
+      "paragraphs": [
+        "Condizioni di pagamento, revisioni e proprietà del lavoro sono descritte nei nostri termini e condizioni."
+      ],
+      "bullets": [
+        "Numero di team e di processi da analizzare",
+        "Solo consulenza oppure anche un pilota funzionante",
+        "Quanti strumenti confrontiamo e testiamo",
+        "Sessioni di formazione e guide scritte",
+        "Quanto sono sensibili i dati e quali passaggi di revisione richiedono"
+      ]
+    },
+    {
+      "heading": "Approfondimenti",
+      "paragraphs": ["Guide utili per capire dove l'AI conviene."],
+      "bullets": [
+        "L'AI vale l'investimento? Dove l'AI rende per un'azienda e dove si sprecano soldi.",
+        "AI e automazione nelle attività aziendali: come l'automazione riduce il lavoro ripetitivo nelle operazioni quotidiane.",
+        "Cosa automatizzare nell'assistenza via chat con l'AI: quali domande dei clienti sono adatte all'AI e quali richiedono una persona."
+      ]
+    },
+    {
+      "heading": "Parliamo di dove l'AI può aiutare il tuo team",
+      "paragraphs": [
+        "Condividi il tuo brief. Concorderemo scope, consegna e un preventivo scritto.",
+        "Un solo team, tutto interno: design, sviluppo web, video e automazioni. Oltre 140 progetti consegnati, con una valutazione dei clienti di 4.9."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cosa include un progetto di consulenza AI?",
+      "a": "Di solito inizia con interviste e l'analisi di uno o due processi. Poi elenchiamo le attività in cui l'AI potrebbe aiutare, confrontiamo gli strumenti per i candidati migliori e avviamo un piccolo pilota su uno di questi. Alla fine hai una roadmap scritta, un'analisi dei rischi e la formazione per chi userà gli strumenti. Lo scope esatto è definito nella proposta."
+    },
+    {
+      "q": "Ci serve una consulenza AI o possiamo semplicemente acquistare uno strumento?",
+      "a": "Se conosci già l'attività e uno strumento è chiaramente adatto, acquista lo strumento. La consulenza è utile quando non sai dove l'AI può inserirsi, quando più team vogliono strumenti diversi o quando sono coinvolti dati dei clienti. In questi casi una breve analisi e un pilota possono costare meno di abbonamenti che nessuno usa. Durante la call ti diciamo in quale caso ti trovi."
+    },
+    {
+      "q": "Quanto costa una consulenza AI?",
+      "a": "Non pubblichiamo un listino prezzi, perché l'analisi di un solo processo e un pilota su più team con formazione sono lavori molto diversi. Dopo una call gratuita per definire lo scope ti inviamo una proposta scritta con prezzo fisso, deliverable, milestone e tempistiche. Gli abbonamenti e i costi di utilizzo degli strumenti di AI sono separati dal nostro compenso, a meno che la proposta non dica che sono inclusi."
+    },
+    {
+      "q": "Cosa succede ai nostri dati durante un pilota?",
+      "a": "Prima di avviare un pilota concordiamo quali dati può usare e quale fornitore di AI li elabora. Dove possibile, testiamo prima con dati di esempio o anonimizzati. Verifichiamo le condizioni di conservazione dei dati e di addestramento di ogni fornitore e ti indichiamo quali attività devono mantenere una persona che approva l'output. Le aziende in settori regolamentati dovrebbero confermare la configurazione con il proprio consulente per la conformità."
+    },
+    {
+      "q": "La roadmap e il pilota sono nostri?",
+      "a": "Sì. La roadmap scritta, le guide e il pilota che sviluppiamo per te passano a te una volta saldato il progetto, come previsto dalla proposta. Strumenti e piattaforme di AI restano soggetti alle rispettive condizioni, e ti consigliamo di tenere quegli abbonamenti sui tuoi account. Noi conserviamo solo i nostri template e strumenti preesistenti."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

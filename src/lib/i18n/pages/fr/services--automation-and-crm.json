@@ -1,0 +1,131 @@
+{
+  "path": "/services/automation-and-crm",
+  "nav": "Automatisation et CRM",
+  "title": "Automatisation des workflows et intégration CRM",
+  "description": "Automatisation des workflows et intégration CRM pour PME : n8n, Make et Zapier pour transférer automatiquement leads, commandes et données.",
+  "heading": "Automatisation et CRM pour connecter votre équipe",
+  "intro": "Connectez vos formulaires, vos outils et vos tâches de suivi pour que l'information arrive à la bonne personne, avec des contrôles contre les échecs et les doublons.",
+  "sections": [
+    {
+      "heading": "Ce que comprend l'automatisation de vos workflows",
+      "paragraphs": [
+        "Idéal pour : une équipe qui passe trop de temps à transférer des informations d'un outil à l'autre. Outils : n8n, Make, Zapier et CRM sur mesure.",
+        "Pour l'automatisation des workflows et la mise en place d'un CRM, nous suivons un processus de son déclencheur jusqu'à son dernier passage de relais. Nous convenons du système qui fait référence pour chaque champ, des étapes où des personnes valident les décisions et de la façon dont les erreurs remontent, puis nous construisons les connexions prévues avec des contrôles contre les fiches en double ou incomplètes.",
+        "Quand ce service est utile : les demandes arrivent par différents canaux, les coordonnées sont recopiées dans un CRM et la relance dépend de la mémoire de quelqu'un. Les doublons et les passages de relais oubliés rendent difficile de savoir quel client attend une réponse ou qui doit agir ensuite."
+      ],
+      "bullets": [
+        "Cartographie des workflows : une cartographie écrite du processus tel qu'il fonctionne aujourd'hui, des endroits où l'on perd du temps et des étapes qui valent la peine d'être automatisées.",
+        "Développement d'automatisations : des workflows dans n8n, Make ou Zapier qui transfèrent les données entre vos formulaires, votre boîte de réception, votre CRM, votre boutique et vos tableurs.",
+        "Mise en place du CRM : pipelines, champs, sources de leads et rôles utilisateurs configurés dans votre CRM, ou un CRM sur mesure lorsque les outils du marché ne conviennent pas.",
+        "Attribution et relance des leads : les nouvelles demandes sont attribuées, étiquetées et relancées automatiquement, pour qu'aucune ne reste sans réponse.",
+        "Intégrations et webhooks : des connexions entre des outils qui n'ont pas d'intégration native, construites sur leurs API.",
+        "Alertes et documentation : des alertes en cas d'erreur et des notes en langage clair sur le fonctionnement de chaque workflow, pour que votre équipe ne reste pas dans le flou."
+      ]
+    },
+    {
+      "heading": "Exemple de workflow : de la demande à la relance",
+      "paragraphs": [
+        "Les outils, les accès et les critères de recette sont définis dans votre périmètre."
+      ],
+      "bullets": [
+        "Étape 1, capter la demande : un formulaire ou une boîte de réception convenus.",
+        "Étape 2, créer la fiche CRM : faire correspondre les champs et vérifier les doublons.",
+        "Étape 3, attribuer l'action suivante : une tâche avec un responsable."
+      ]
+    },
+    {
+      "heading": "Réalisations associées",
+      "paragraphs": ["Une sélection de projets en lien avec ce service."],
+      "bullets": [
+        "Automatisation de la demande à la facture pour un studio créatif : un workflow connecté pour la réception des demandes, les propositions, les étapes de facturation et les relances.",
+        "Nurturing de réservation de démos avec Zoho CRM et MailerLite : un workflow qui relie les fiches CRM, les e-mails et la réservation de démos."
+      ]
+    },
+    {
+      "heading": "Pour qui est ce service",
+      "paragraphs": ["Partez de votre situation. Nous définirons le périmètre autour d'elle."],
+      "bullets": [
+        "Startups : votre petite équipe passe des heures sur des tâches administratives qu'un logiciel devrait gérer.",
+        "PME : les leads arrivent par formulaire, téléphone et e-mail, et certains ne sont jamais relancés.",
+        "Boutiques en ligne : les données de commandes, de stock et de clients sont recopiées à la main entre Shopify et d'autres outils.",
+        "Agences : vous avez besoin d'automatisations pour vos clients, ou pour votre propre reporting et l'onboarding de vos clients."
+      ]
+    },
+    {
+      "heading": "Le déroulement d'un projet",
+      "paragraphs": [
+        "Vérifiez des fiches représentatives et des cas d'échec avant d'activer le workflow. Votre document de transmission précise le responsable, les accès nécessaires, les alertes et les étapes pour mettre en pause ou corriger le workflow."
+      ],
+      "bullets": [
+        "Suivre les passages de relais manuels : nous suivons une vraie demande ou une vraie tâche à travers vos outils actuels. L'analyse identifie les saisies répétées, les décisions de validation et la personne responsable à chaque passage de relais.",
+        "Fixer les fiches et les règles : nous définissons les déclencheurs, les champs obligatoires et la source de référence pour chaque fiche. La gestion des doublons, les exigences de consentement et les validations humaines sont prévues lorsque le workflow en a besoin.",
+        "Connecter et tester des cas réalistes : nous construisons les connexions CRM et les étapes automatisées convenues, puis testons des entrées valides, manquantes et répétées. Chaque échec doit être visible par la personne responsable.",
+        "Activer avec un guide d'utilisation : votre relecteur valide les résultats des tests avant l'activation. Nous expliquons le workflow, les dépendances d'accès et les étapes de reprise, avec un suivi ou des évolutions continues cadrés séparément si nécessaire."
+      ]
+    },
+    {
+      "heading": "Comment fonctionnent nos tarifs",
+      "paragraphs": [
+        "Nous ne publions pas de grille tarifaire, car le périmètre varie trop d'un projet à l'autre. Vous recevez un devis fixe par écrit avant tout début de travail."
+      ],
+      "bullets": [
+        "Appel de cadrage gratuit : nous parlons de vos objectifs, de votre audience et de votre échéance avant de recommander quoi que ce soit ou d'avancer un chiffre.",
+        "Devis fixe par écrit : votre proposition précise le périmètre, le prix, les échéances, les cycles de révision, la devise et le calendrier. Le travail commence dès que vous l'acceptez et que l'acompte convenu est réglé.",
+        "Modifications chiffrées d'abord : si vous demandez quelque chose en dehors du périmètre convenu, nous le chiffrons comme travail supplémentaire avant de le commencer.",
+        "Coûts tiers listés : hébergement, noms de domaine, applications, ressources stock et outils payants sont en dehors de nos honoraires, sauf si la proposition indique qu'ils sont inclus."
+      ]
+    },
+    {
+      "heading": "Ce qui fait varier votre devis",
+      "paragraphs": [
+        "Les conditions de paiement, les révisions et la propriété sont détaillées dans nos conditions générales."
+      ],
+      "bullets": [
+        "Le nombre de workflows et d'étapes dans chacun",
+        "Les outils à connecter, et s'ils disposent d'API",
+        "n8n auto-hébergé ou une plateforme payante comme Make ou Zapier",
+        "La mise en place d'un nouveau CRM ou le nettoyage de celui que vous avez",
+        "La migration de données depuis des tableurs ou un ancien CRM"
+      ]
+    },
+    {
+      "heading": "Pour aller plus loin",
+      "paragraphs": ["Nos guides sur le sujet."],
+      "bullets": [
+        "Connecter un formulaire de contact à votre CRM : prévoir la correspondance des champs, l'attribution des demandes, la gestion des doublons et les contrôles de reprise.",
+        "Organiser le suivi et l'attribution des leads : relier la capture des demandes à un responsable de la réponse et à une action suivante claire.",
+        "Analyser les échecs d'automatisation : repérer les échecs silencieux et clarifier les responsabilités de reprise."
+      ]
+    },
+    {
+      "heading": "Découvrez ce que votre équipe peut arrêter de faire à la main",
+      "paragraphs": [
+        "Partagez votre brief. Nous conviendrons ensemble du périmètre, de la livraison et d'un devis écrit.",
+        "Une seule équipe, entièrement en interne : design, développement web, vidéo et automatisation. Note client de 4,9 et plus de 140 projets livrés."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quels types de tâches peut-on automatiser ?",
+      "a": "Les bonnes candidates sont les tâches répétitives et fondées sur des règles, qui suivent les mêmes étapes à chaque fois : recopier les leads d'un formulaire dans un CRM, envoyer des e-mails de relance, créer des factures à partir des commandes, mettre à jour des tableurs ou publier des alertes dans Slack. Les tâches qui demandent du jugement à chaque fois restent mieux entre les mains des personnes, l'automatisation préparant les informations dont elles ont besoin."
+    },
+    {
+      "q": "Faut-il utiliser n8n, Make ou Zapier ?",
+      "a": "Zapier est le plus simple pour démarrer et offre le plus d'intégrations prêtes à l'emploi, mais les coûts augmentent avec le volume. Make gère une logique plus complexe pour un prix par tâche plus bas. n8n peut être auto-hébergé, ce qui convient aux gros volumes et aux données que vous préférez garder sur votre propre serveur. Nous vous en recommandons un selon le volume, le budget et la personne qui en assurera la maintenance."
+    },
+    {
+      "q": "Mettez-vous en place un nouveau CRM ou travaillez-vous avec celui que nous avons ?",
+      "a": "Les deux. Nous mettons en place et connectons le CRM adapté à votre processus commercial et à votre budget, ou nous développons un CRM sur mesure lorsque les outils du marché obligent votre équipe à multiplier les contournements. Si vous utilisez déjà un CRM, nous nettoyons les pipelines et les champs avant d'automatiser quoi que ce soit, pour que les automatisations reposent sur des données fiables."
+    },
+    {
+      "q": "Que se passe-t-il si une automatisation tombe en panne ?",
+      "a": "Une automatisation peut échouer lorsqu'un outil connecté modifie son API ou que quelqu'un renomme un champ de formulaire. Nous ajoutons des alertes d'erreur pour que les échecs soient repérés rapidement, et documentons chaque workflow pour que votre équipe voie ce qu'il fait. Les défauts de notre travail sont corrigés pendant la période de support prévue dans votre proposition, et la maintenance continue peut être chiffrée séparément."
+    },
+    {
+      "q": "Combien coûte l'automatisation des workflows ?",
+      "a": "Cela dépend du nombre de workflows nécessaires, du nombre d'outils qu'ils connectent et du volume traité. Les frais de plateforme pour Zapier, Make ou l'hébergement de n8n sont distincts de nos frais de développement. Après un appel de cadrage gratuit, nous envoyons un devis fixe pour le développement, avec les coûts de plateforme prévus, pour que vous voyiez le total."
+    }
+  ],
+  "translatedAt": "2026-11-29"
+}

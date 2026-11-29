@@ -4,6 +4,9 @@
   "sideEffects": false,
   "type": "module",
   "scripts": {
+    "i18n:prepare": "node scripts/prepare-i18n.mjs",
+    "test:i18n": "node --test scripts/verify-i18n.mjs",
+    "prebuild": "npm run i18n:prepare",
     "dev": "vite dev",
     "build": "vite build",
     "postbuild": "node scripts/prepare-deploy-media.mjs",
