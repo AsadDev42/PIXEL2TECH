@@ -1,0 +1,231 @@
+{
+  "kind": "article",
+  "path": "/blog/brand-guidelines-multi-country",
+  "nav": "Huisstijlhandboek internationale merken",
+  "title": "Huisstijlhandboek voor internationale merken: Europa en Azië",
+  "description": "Een huisstijlhandboek voor internationale merken die in Europa en Azië verkopen. Wat vast staat, wat markten aanpassen en hoe je typografie en layout plant.",
+  "heading": "Huisstijlhandboek voor internationale merken die in Europa en Azië verkopen",
+  "intro": "Zo schrijf je brand guidelines die werken in verschillende landen en talen, met vaste regels, marktpagina's en layouts die een vertaling overleven.",
+  "disclosure": "Pixel2Tech is een branding- en designstudio in Lahore, Pakistan, die werkt voor klanten in de VS, het VK, Canada en de EU, en biedt het werk aan brand guidelines aan dat hier besproken wordt.",
+  "keyTakeaways": [
+    "Een huisstijlhandboek voor internationale merken heeft twee lagen nodig. Een kernboek met regels die nooit veranderen, en marktpagina's die zeggen wat elk land mag aanpassen.",
+    "Plan layouts voor langere tekst. Het W3C merkt op dat tekst die uit het Engels naar Europese talen wordt vertaald meestal langer wordt, en korte labels groeien het meest.",
+    "Kies lettertypen die elk schrift dekken waarin je verkoopt, en leg regels vast voor Chinese en Japanse tekst, die zowel verticaal als horizontaal kan worden gezet.",
+    "Schrijf een woordenlijst met merktermen, productnamen en zinnen die niet vertaald mogen worden, en wijs één eigenaar aan die nieuwe termen goedkeurt.",
+    "Check de naam en het logo in het merkenregister van elke nieuwe markt, en leg lokale juridische teksten vast in de marktpagina's in plaats van in de kernregels."
+  ],
+  "sections": [
+    {
+      "heading": "Wat moet een huisstijlhandboek voor internationale merken afdekken?",
+      "definition": "Een huisstijlhandboek voor internationale merken is een gedeeld regelboek dat logo, kleuren, typografie, tone of voice en beeld consistent houdt in alle landen, en elke markt vertelt wat ze mag aanpassen voor haar taal en klanten.",
+      "paragraphs": [
+        "Een huisstijlhandboek voor internationale merken behandelt dezelfde basis als elke brand guide, plus drie extra punten. Het zegt welke regels overal vastliggen, welke per markt mogen veranderen en hoe de identiteit werkt in andere talen en schriften. Zonder die drie bedenkt elk landenteam zijn eigen versie van het merk.",
+        "Dit artikel gaat over het aanpassen van één merk voor verschillende landen. Heb je eerst de basis van een brand guide nodig, lees dan onze gids over [brand guidelines voor kleine bedrijven](/blog/brand-guidelines-for-small-business), met logoregels, kleurcodes, lettertypen en templates.",
+        "De voorbeelden hier richten zich op Europa, Hongkong en Japan, omdat die markten Latijnse, Chinese en Japanse tekst mengen. Dezelfde methode werkt voor elke combinatie van landen."
+      ]
+    },
+    {
+      "heading": "Bepaal wat vastligt en wat mag meebewegen",
+      "paragraphs": [
+        "Begin met een eenvoudige tweedeling. Vaste regels beschermen wat klanten herkennen. Flexibele regels laten lokale teams schrijven en ontwerpen voor hun eigen publiek, zonder het hoofdkantoor bij elke post om toestemming te vragen.",
+        "Wees in beide lijsten concreet. Een regel als pas de toon aan waar nodig levert tien verschillende merken op. Een regel als gebruik in Duitse en Japanse klantmails de formele aanspreekvorm geeft een lokaal team iets waar het mee aan de slag kan."
+      ],
+      "table": {
+        "caption": "Vaste en flexibele elementen in een brand guide voor meerdere landen",
+        "headers": ["Element", "Overal vast", "Markten mogen aanpassen"],
+        "rows": [
+          [
+            "Logo",
+            "Symbool, verhoudingen, vrije ruimte en kleuren",
+            "Een goedgekeurde lockup in het lokale schrift waar de naam is getranslitereerd"
+          ],
+          [
+            "Kleur",
+            "Kernpalet met exacte codes",
+            "Accentkleuren voor lokale campagnes uit een goedgekeurde lijst"
+          ],
+          [
+            "Typografie",
+            "Latijnse lettertypen en de typografische schaal",
+            "Passende fonts voor andere schriften, centraal gekozen"
+          ],
+          [
+            "Tone of voice",
+            "Merkwaarden en woorden die het merk nooit gebruikt",
+            "Formaliteit, humor en uitdrukkingen per taal"
+          ],
+          [
+            "Beeld",
+            "Fotostijl, belichting en regels voor compositie",
+            "Modellen, locaties en seizoensgebonden settings"
+          ],
+          [
+            "Juridische en lokale teksten",
+            "Waar juridische tekst in een layout staat",
+            "De tekst zelf, per land gecontroleerd"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hoe werken de naam en het logo in andere schriften?",
+      "paragraphs": [
+        "Verkoop je in Hongkong of Japan, beslis dan vroeg of de merknaam in Latijnse letters blijft of een lokale versie krijgt. In Hongkong zegt artikel 9 van de [Basic Law](https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html) dat Engels naast Chinees als officiële taal mag worden gebruikt, dus veel merken tonen daar beide. Bepaal voor Japan of de naam ook een katakana-versie nodig heeft voor verpakkingen, bewegwijzering of zoeken.",
+        "Voeg je een lokale naam toe, ontwerp die dan als onderdeel van de identiteit en niet als tekst die naast het logo is getypt. Zet de lockup in het lokale schrift met dezelfde zorg als het hoofdlogo, en toon beide versies in het handboek met hun vrije ruimte en minimale grootte.",
+        "Check de lokale naam en de lokale lockup vóór de lancering in het merkenregister van elk land. Een naam die in het Engels helder is, kan botsen met een bestaand merk zodra hij in een ander schrift wordt geschreven."
+      ]
+    },
+    {
+      "heading": "Typografie voor Latijnse, Chinese en Japanse tekst",
+      "paragraphs": [
+        "De meeste merklettertypen zijn ontworpen voor Latijnse letters en een aantal tekens met accenten. Ze bevatten zelden Chinese of Japanse tekens. Je handboek heeft voor elk schrift een passend font nodig, plus fallback-fonts voor systemen waarop het merkfont niet beschikbaar is.",
+        "De keuze van het schrift telt ook. De W3C-publicatie [Requirements for Chinese Text Layout](https://www.w3.org/TR/clreq/) legt uit dat Chinees in traditionele of vereenvoudigde karakters wordt geschreven, en dat gemeenschappen in onder meer Hongkong, Taiwan en het Chinese vasteland hun eigen regionale standaarden volgen. Bevestig welke vorm elke markt verwacht voordat iemand tekst zet.",
+        "De schrijfrichting is de andere vraag. Hetzelfde W3C-document merkt op dat publicaties uit Taiwan en Hongkong verticaal of horizontaal schrift gebruiken, en de W3C-publicatie [Requirements for Japanese Text Layout](https://www.w3.org/TR/jlreq/) zegt dat beide vormen in Japan gangbaar zijn, waarbij horizontaal wordt aanbevolen voor officiële documenten. Bepaal in welke layouts je merk verticale tekst toestaat, bijvoorbeeld op verpakkingen en posters, en laat voorbeelden zien."
+      ],
+      "bullets": [
+        "Noem een Chinees en een Japans font dat goed past naast je Latijnse lettertype.",
+        "Check of de fontlicentie web, print, apps en elke markt waarin je verkoopt dekt.",
+        "Stel per schrift een aparte regelhoogte in, want CJK-tekst heeft vaak meer ruimte tussen de regels nodig.",
+        "Laat zien hoe gemengde tekst eruitziet, zoals een Engelse productnaam in een Japanse zin."
+      ]
+    },
+    {
+      "heading": "Plan layouts voor langere vertaalde tekst",
+      "paragraphs": [
+        "Vertaalde tekst past zelden in het vak dat voor Engels is ontworpen. Het W3C-artikel over [tekstlengte bij vertaling](https://www.w3.org/International/articles/article-text-size) zegt dat Engels en Chinees compact zijn, dus tekst die daaruit wordt vertaald, wordt meestal langer. Het citeert richtlijnen van IBM waarin een tekst van maximaal 10 Engelse tekens in een Europese taal twee tot drie keer zo lang kan worden, terwijl tekst van meer dan 70 tekens ongeveer 1,3 keer zo lang wordt.",
+        "Hetzelfde artikel merkt op dat Duits, Nederlands en Fins lange samengestelde woorden vormen die niet makkelijk afbreken, en dat Chinese en Japanse tekens meer horizontale ruimte kunnen innemen, ook als het er minder zijn. Korte knoppen, tabbladen en teksten op verpakkingen geven de meeste problemen."
+      ],
+      "bullets": [
+        "Ontwerp templates met flexibele tekstvakken, niet met vaste vakken op maat van Engelse tekst.",
+        "Test elk template met de langste taal waarin je verkoopt voordat je het goedkeurt.",
+        "Vermijd tekst die in afbeeldingen is verwerkt, zodat lokale teams kunnen vertalen zonder designer.",
+        "Geef een regel voor wat je schrapt als tekst niet past, zoals eerst de subkop weglaten."
+      ],
+      "callout": {
+        "title": "Uit de studio",
+        "body": "Voordat we een set templates afronden, vullen we elk template met de langste vertaling die de klant heeft, meestal Duits of Frans, en met een Japanse of Chinese versie als de klant in Azië verkoopt. Dat kost een korte ronde aanpassingen, en daarna hoeven lokale teams nooit tekst samen te persen om die passend te krijgen."
+      }
+    },
+    {
+      "heading": "Regels voor tone of voice en tekst per taal",
+      "paragraphs": [
+        "Een tone of voice die in het Engels goed leest, kan in een andere taal te informeel, te opdringerig of te stijf klinken. Beschrijf de tone of voice als waarden met voorbeelden, en laat schrijvers met die taal als moedertaal het niveau van formaliteit per markt bepalen.",
+        "Geef lokale schrijvers een woordenlijst. Zet erin welke merknaam, productnamen, taglines en features in het Engels blijven, en wat de goedgekeurde vertaling is van termen die veranderen. Wijs één persoon aan die nieuwe termen goedkeurt, zodat de woordenlijst niet gaat schuiven.",
+        "Taglines hebben vaak transcreatie nodig: je schrijft een nieuwe regel in dezelfde geest in plaats van woord voor woord te vertalen. Leg de goedgekeurde lokale tagline vast in de marktpagina's met een terugvertaling, zodat het hoofdkantoor weet wat er staat."
+      ]
+    },
+    {
+      "heading": "Kleur en beeld in verschillende markten",
+      "paragraphs": [
+        "Houd het kernpalet vast, want het is een van de meest zichtbare onderdelen van de identiteit en het makkelijkst ontspoort als elke markt eigen tinten kiest. Wat wel mag veranderen, is hoe kleuren worden gecombineerd in lokale campagnes en seizoenswerk.",
+        "Leg voor beeld de fotostijl centraal vast en laat markten mensen, plekken en seizoenen kiezen die er lokaal uitzien. Een zomercampagne die in Spanje is geschoten, past niet bij een Noordse markt in dezelfde maand. Laat een lokale reviewer beelden en symbolen controleren voordat een campagne live gaat, in plaats van te vertrouwen op algemene lijstjes met betekenissen van kleuren."
+      ]
+    },
+    {
+      "heading": "Juridische teksten en lokale regels horen in de marktpagina's",
+      "paragraphs": [
+        "Elk land heeft eigen regels voor etiketten, claims en contactgegevens. Alleen de EU heeft al 24 officiële talen, volgens de [talenpagina van de Europese Unie](https://european-union.europa.eu/principles-countries-history/languages_en). Voor levensmiddelen laat [Verordening (EU) nr. 1169/2011](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169) elke lidstaat de verplichte etiketinformatie in een of meer officiële EU-talen voorschrijven, en andere productregels hebben hun eigen taaleisen.",
+        "Houd deze details buiten de kernregels. Geef in plaats daarvan elke markt een pagina met de talen, verplichte juridische teksten, lokale merkgegevens en de persoon die ze controleert. Het kernboek hoeft dan alleen te laten zien waar juridische tekst in elke layout staat."
+      ]
+    },
+    {
+      "heading": "Zo structureer je het handboek",
+      "paragraphs": [
+        "Eén lange pdf raakt snel verouderd. Een eenvoudige structuur houdt het handboek bruikbaar als je landen toevoegt."
+      ],
+      "bullets": [
+        "Kernboek met de vaste regels voor logo, kleur, typografie, tone of voice en beeld.",
+        "Schriftpagina's voor elk schriftsysteem, met fonts, regelhoogtes en voorbeelden van gemengde tekst.",
+        "Marktpagina's voor elk land, met talen, woordenlijst, juridische teksten en lokale contactpersonen.",
+        "Templates voor social, advertenties, presentaties en verpakkingen, getest met lange vertalingen.",
+        "Een wijzigingslog met data, zodat elke markt weet welke versie actueel is."
+      ]
+    },
+    {
+      "heading": "Het handboek uitrollen naar lokale teams en bureaus",
+      "paragraphs": [
+        "Een handboek werkt alleen als mensen het gebruiken. Neem met elk marktteam in een kort gesprek de kernregels en hun eigen marktpagina door, en neem dat op voor nieuwe medewerkers en externe bureaus.",
+        "Vraag lokale teams om hun eerste stukken ter review te sturen, en stap terug zodra het werk consistent is. Verzamel hun vragen op één plek. Vragen die steeds terugkomen, wijzen meestal op een regel die ontbreekt of onduidelijk is, en het handboek aanpassen gaat sneller dan dezelfde vraag in vijf landen beantwoorden."
+      ],
+      "bullets": [
+        "Deel het handboek en de templates via één link die altijd de actuele versie bevat.",
+        "Geef externe bureaus dezelfde marktpagina die je eigen team gebruikt.",
+        "Herzie het handboek als je een nieuw land betreedt of een taal toevoegt."
+      ]
+    },
+    {
+      "heading": "Waar Pixel2Tech je helpt",
+      "paragraphs": [
+        "Ons [team voor branding en design](/services/branding-and-design) ontwerpt logo's, kleurpaletten, typografie en brand guidelines, plus de templates waarin ze worden toegepast. Voor producten plaatst onze [dienst verpakkingsontwerp](/services/packaging-design) je goedgekeurde tekst in elke taal op de stansvorm van de leverancier. We ontwerpen layouts die geschikt zijn voor vertaling, maar je vertalers en lokale adviseurs leveren en controleren de teksten.",
+        "Ben je het merk zelf nog aan het bouwen, begin dan met het [brand identity proces voor startups](/blog/brand-identity-process-for-startups). Voor regels over tone of voice, zie [hoe je de stem van je merk vindt](/blog/how-to-find-your-brand-voice), of [neem contact met ons op](/contact) om brand guidelines voor je markten te plannen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat moet er in een huisstijlhandboek voor internationale merken staan?",
+      "a": "De gebruikelijke regels voor logo, kleur, typografie, tone of voice en beeld, plus een duidelijke lijst van wat vastligt en wat markten mogen aanpassen. Voeg pagina's toe voor elk schriftsysteem met fonts en layoutregels, een woordenlijst met termen die niet vertaald mogen worden, en per land een pagina met talen, juridische teksten en lokale contactpersonen."
+    },
+    {
+      "q": "Moet een merk in Hongkong of Japan een naam in de lokale taal gebruiken?",
+      "a": "Dat hangt af van het merk en de markt, dus vraag het lokale klanten en adviseurs. De Basic Law van Hongkong staat Engels naast Chinees toe als officiële taal, dus een Latijnse naam kan daar werken, vaak getoond met een Chinese naam. Overweeg voor Japan of een katakana-versie klanten helpt de naam te lezen en te zoeken. Voeg je een lokale naam toe, ontwerp dan een echte lockup en check die in het lokale merkenregister."
+    },
+    {
+      "q": "Hoeveel langer wordt vertaalde tekst?",
+      "a": "Dat verschilt per taal en per lengte. Het W3C citeert richtlijnen van IBM waarin een tekst van maximaal 10 Engelse tekens in een Europese taal twee tot drie keer zo lang kan worden, terwijl tekst van meer dan 70 tekens ongeveer 1,3 keer zo lang wordt. Korte labels en knoppen hebben de meeste extra ruimte nodig, dus test templates met je langste taal."
+    },
+    {
+      "q": "Hebben we andere fonts nodig voor Chinese en Japanse tekst?",
+      "a": "Meestal wel. De meeste Latijnse merklettertypen bevatten geen Chinese of Japanse tekens, dus het handboek moet voor elk schrift een passend font noemen en een fallback voor systemen zonder dat font. Bevestig ook of elke Chinese markt traditionele of vereenvoudigde karakters verwacht, en check of de fontlicenties elke markt en elk medium dekken."
+    },
+    {
+      "q": "Wie is eigenaar van een brand guide voor meerdere landen?",
+      "a": "Wijs één centrale eigenaar aan voor de kernregels en de woordenlijst, en één reviewer per markt voor de lokale pagina's. De centrale eigenaar keurt wijzigingen in vaste regels en nieuwe termen goed. Lokale reviewers controleren vertalingen, juridische teksten en beeld. Houd een gedateerd wijzigingslog bij, zodat elk land met dezelfde versie werkt."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Dienst branding en design", "to": "/services/branding-and-design" },
+    { "label": "Dienst verpakkingsontwerp", "to": "/services/packaging-design" },
+    {
+      "label": "Brand guidelines voor kleine bedrijven",
+      "to": "/blog/brand-guidelines-for-small-business"
+    },
+    { "label": "De stem van je merk vinden", "to": "/blog/how-to-find-your-brand-voice" },
+    {
+      "label": "Brand identity proces voor startups",
+      "to": "/blog/brand-identity-process-for-startups"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "W3C: Text size in translation",
+      "href": "https://www.w3.org/International/articles/article-text-size"
+    },
+    {
+      "label": "W3C: Requirements for Chinese Text Layout",
+      "href": "https://www.w3.org/TR/clreq/"
+    },
+    {
+      "label": "W3C: Requirements for Japanese Text Layout",
+      "href": "https://www.w3.org/TR/jlreq/"
+    },
+    {
+      "label": "Hong Kong Basic Law, Chapter I (artikel 9)",
+      "href": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html"
+    },
+    {
+      "label": "EUR-Lex: Verordening (EU) nr. 1169/2011 betreffende de verstrekking van voedselinformatie aan consumenten",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"
+    },
+    {
+      "label": "Europese Unie: Languages",
+      "href": "https://european-union.europa.eu/principles-countries-history/languages_en"
+    }
+  ],
+  "cta": {
+    "title": "Plan brand guidelines die over grenzen heen werken",
+    "body": "Vertel ons in welke landen en talen je verkoopt. We plannen de kernregels, de schriftpagina's en de templates, en testen ze met je langste vertalingen voordat we ze opleveren."
+  },
+  "translatedAt": "2026-11-29"
+}

@@ -1,0 +1,205 @@
+{
+  "kind": "article",
+  "path": "/blog/multilingual-video-ads-europe",
+  "nav": "Video pubblicitari multilingue",
+  "title": "Video pubblicitari multilingue: sottotitoli o voiceover?",
+  "description": "Come pianificare video pubblicitari multilingue per l'Europa: quando bastano i sottotitoli, quando conviene il voiceover e quando serve un montaggio a parte.",
+  "heading": "Video pubblicitari multilingue per l'Europa: sottotitoli, voiceover o montaggi separati?",
+  "intro": "Quando usare sottotitoli, voiceover o un montaggio separato per ogni mercato europeo, come costruire il master e cosa chiede la legge francese agli annunci.",
+  "disclosure": "Pixel2Tech è uno studio di Lahore, in Pakistan, che lavora con clienti in tutto il mondo, tra cui Stati Uniti, Regno Unito, Canada e UE, e offre i servizi di video editing di cui parla questo articolo.",
+  "keyTakeaways": [
+    "I video pubblicitari multilingue in Europa prevedono tre livelli di impegno, sottotitoli, voiceover e un montaggio separato per mercato, e una stessa campagna può usarli tutti e tre.",
+    "I sottotitoli sono il modo più economico per testare una nuova lingua, il voiceover è adatto agli annunci con voce narrante, e un montaggio separato è adatto ai mercati con un'offerta, un prezzo o un testo legale diversi.",
+    "Costruisci un master senza testo, con dialoghi, musica ed effetti su tracce separate, così ogni nuova lingua diventa un lavoro di export e non un rifacimento.",
+    "Gli annunci multilingue di Meta permettono a un solo annuncio di contenere video e testi diversi per ogni lingua e di mostrare a ogni spettatore la versione corrispondente.",
+    "In Francia, la legge impone il francese nella pubblicità scritta, parlata e audiovisiva, e ogni traduzione deve essere chiara quanto il testo francese."
+  ],
+  "sections": [
+    {
+      "heading": "Come dovresti realizzare video pubblicitari multilingue per l'Europa?",
+      "definition": "I video pubblicitari multilingue sono versioni di uno stesso annuncio adattate per spettatori che parlano lingue diverse, con sottotitoli tradotti, un nuovo voiceover o un montaggio separato per ogni mercato.",
+      "paragraphs": [
+        "Parti da un unico annuncio master, poi scegli l'adattamento più leggero di cui ha bisogno ogni mercato. Usa i sottotitoli per testare una lingua con poca spesa, il voiceover quando l'annuncio si basa sulla voce narrante, e un montaggio separato quando un mercato ha bisogno di un'offerta, un prezzo, un volto o un testo legale diversi. Una campagna che gestisce video pubblicitari multilingue in più mercati europei può usare tutti e tre i metodi insieme.",
+        "In Europa questa decisione è inevitabile. La sola UE ha [24 lingue ufficiali](https://european-union.europa.eu/principles-countries-history/languages_en), e una campagna in pochi paesi può richiedere diverse versioni linguistiche di ogni annuncio. Il costo di quelle versioni dipende molto più da come è stato costruito il master che dalla traduzione in sé.",
+        "Questa guida parla della scelta del metodo di adattamento. Per lo stile e la sincronizzazione dei sottotitoli all'interno di un singolo annuncio, leggi la nostra guida a [sottotitoli e didascalie per gli annunci](/blog/subtitles-captions-ads-watch-time)."
+      ]
+    },
+    {
+      "heading": "Sottotitoli, voiceover o montaggi separati a confronto",
+      "paragraphs": [
+        "Ogni metodo cambia una parte diversa dell'annuncio. La tabella mostra dove si colloca ciascuno e quanto ti costa in tempo di montaggio e di revisione."
+      ],
+      "table": {
+        "caption": "Tre modi per adattare un video pubblicitario a un'altra lingua europea",
+        "headers": ["Metodo", "Ideale per", "Lavoro di montaggio", "Rischio principale"],
+        "rows": [
+          [
+            "Sottotitoli tradotti",
+            "Testare un nuovo mercato, annunci con persona che parla in camera e UGC, feed senza audio",
+            "Nuovo livello di testo e sincronizzazione per ogni lingua",
+            "Traduzioni lunghe che affollano l'inquadratura o scorrono troppo in fretta per essere lette"
+          ],
+          [
+            "Voiceover",
+            "Annunci di prodotto ed esplicativi con voce narrante e poco parlato in camera",
+            "Nuova traccia vocale mixata con la musica e gli effetti originali",
+            "Un testo più lungo delle immagini su cui si appoggia"
+          ],
+          [
+            "Montaggio separato per mercato",
+            "Offerte, prezzi, volti locali o testi legali diversi",
+            "Nuovo montaggio, nuove grafiche, a volte nuovo girato",
+            "Molte versioni da tracciare, approvare e aggiornare"
+          ],
+          [
+            "Solo testo a schermo",
+            "Annunci brevi senza alcun parlato",
+            "Nuovo testo a schermo per ogni lingua",
+            "Testo che non entra nel layout pensato per l'inglese"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Quando bastano i sottotitoli",
+      "paragraphs": [
+        "I sottotitoli funzionano bene quando l'annuncio si capisce già senza audio e la voce di chi parla aggiunge fiducia, come nei video dei founder, nelle testimonianze e negli annunci in stile creator. Sono anche il modo più rapido per capire se un nuovo mercato risponde, prima di spendere per un doppiatore.",
+        "Pianifica la lunghezza. Una frase tradotta è spesso più lunga o più corta di quella inglese, e un sottotitolo che in inglese stava su una riga in un'altra lingua può richiederne due. Chiedi al montatore di fissare una lunghezza massima di riga e di controllare ogni lingua sullo schermo di un telefono. Se una lingua continua a rompere il layout, è il segnale che ha bisogno di un voiceover o di un montaggio dedicato."
+      ],
+      "bullets": [
+        "Imprimi i sottotitoli negli annunci social a pagamento, perché non puoi contare sul fatto che gli spettatori li attivino.",
+        "Tieni i sottotitoli lontani dai pulsanti e dai testi sovrapposti della piattaforma nei posizionamenti verticali.",
+        "Fai approvare il testo dei sottotitoli a una persona madrelingua in un foglio di calcolo prima di inserirlo nel video."
+      ]
+    },
+    {
+      "heading": "Quando conviene pagare un voiceover",
+      "paragraphs": [
+        "Il voiceover ha senso quando l'annuncio è guidato dalla voce narrante e chi parla è fuori campo, come in una demo di prodotto o in un video esplicativo animato. Gli spettatori sentono il messaggio nella loro lingua, e le immagini restano le stesse, quindi un solo montaggio serve ogni mercato.",
+        "Il lavoro di montaggio avviene nel mix audio. Se il master tiene dialoghi, musica ed effetti sonori su tracce separate, una nuova voce si inserisce subito. Se sono stati mixati in un'unica traccia, il montatore potrebbe dover prima ricostruire la colonna sonora. Chiedi gli stem all'inizio del progetto, non quando arriva la prima traduzione.",
+        "Dai al traduttore la durata di ogni battuta. Un voiceover troppo lungo costringe il montatore ad allungare le inquadrature o a tagliare parole, ed entrambe le cose danneggiano l'annuncio. Un testo scritto per stare nelle immagini costa meno di immagini modificate per stare nel testo.",
+        "Scegli le voci pensando all'intera campagna. Se lo stesso annuncio girerà per mesi con nuove versioni ridotte, usa la stessa voce per ogni mercato in tutte le versioni, così il brand suona uguale in ogni posizionamento. Chiedi al doppiatore di registrare qualche battuta in più nella stessa sessione, come call to action alternative e frasi sull'offerta. Quelle registrazioni extra costano poco il giorno stesso e ti evitano una seconda sessione quando l'offerta cambia."
+      ]
+    },
+    {
+      "heading": "Quando ogni mercato ha bisogno del suo montaggio",
+      "paragraphs": [
+        "Alcune differenze non si possono tradurre. Un prezzo diverso, una promessa di consegna diversa, un portavoce locale o un'offerta specifica per il mercato richiedono tutti un nuovo montaggio. Lo stesso vale per gli annunci in cui il testo legale cambia da paese a paese.",
+        "La Francia è un esempio chiaro. L'articolo 2 della [loi n° 94-665 del 4 agosto 1994](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000349929), spesso chiamata legge Toubon, applica l'obbligo della lingua francese a tutta la pubblicità scritta, parlata o audiovisiva. L'articolo 4 dice che, quando si aggiunge una traduzione, la versione francese deve essere leggibile, udibile o comprensibile quanto quella straniera. Quindi un annuncio in inglese con piccoli sottotitoli in francese potrebbe non bastare per la Francia. Chiedi a un avvocato come si applica alla tua campagna. Queste sono informazioni generali, non consulenza legale."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Tieni un semplice foglio delle versioni per ogni campagna, con una riga per mercato e colonne per lingua, metodo, offerta, dicitura legale, nome del file e data di approvazione. Quando cambia un prezzo o un claim, il foglio mostra ogni versione che ha bisogno di un nuovo export, e nessuna versione vecchia resta online per errore."
+      }
+    },
+    {
+      "heading": "Chi scrive e controlla le traduzioni?",
+      "paragraphs": [
+        "Una traduzione parola per parola raramente funziona in un annuncio. Ganci, battute e call to action spesso vanno riscritti perché suonino naturali nella nuova lingua e stiano comunque nelle immagini. I traduttori lo chiamano adattamento o transcreation. In ogni caso, chi scrive la nuova versione dovrebbe conoscere il mercato e il prodotto.",
+        "Dai al traduttore il video, non solo il testo. In un annuncio i tempi contano, e un traduttore che vede i tagli scrive battute che ci stanno dentro. Invia il glossario di prodotto, i claim approvati dal tuo ufficio legale e la lunghezza massima di ogni sottotitolo o battuta del voiceover.",
+        "Poi fai controllare il risultato da una persona madrelingua del tuo team prima che il montatore lo inserisca. Rivedi prima il testo in un foglio di calcolo, con una riga per battuta, l'inglese, la traduzione e il timecode. Correggere una parola lì è veloce. Correggerla dopo l'export significa rifare il render di ogni posizionamento."
+      ],
+      "bullets": [
+        "Per ogni lingua, usa una persona madrelingua che conosce il mercato.",
+        "Condividi il video e i tempi, non solo il testo.",
+        "Tieni claim approvati e nomi dei prodotti in un glossario per ogni lingua.",
+        "Approva il testo prima che entri nel montaggio, e bloccalo una volta approvato."
+      ]
+    },
+    {
+      "heading": "Traduci anche il testo intorno al video",
+      "paragraphs": [
+        "Gli spettatori vedono più del video. Su Meta e sulla maggior parte delle altre piattaforme, l'annuncio ha anche un testo principale, un titolo, una descrizione e un pulsante di call to action. Se il video parla tedesco e il titolo è in inglese, l'annuncio sembra incompleto. La configurazione degli annunci multilingue di Meta ti permette di aggiungere versioni linguistiche di titoli, testo principale e descrizioni oltre all'immagine o al video, quindi pianificali tutti insieme.",
+        "Conta anche la landing page. Un annuncio in francese che porta a una pagina in inglese spreca gran parte del lavoro fatto sul video. Verifica che ogni versione linguistica rimandi a una pagina nella stessa lingua, con la stessa offerta e lo stesso prezzo mostrati nell'annuncio."
+      ]
+    },
+    {
+      "heading": "Costruisci il master in modo che le nuove lingue costino poco",
+      "paragraphs": [
+        "La versione linguistica più economica è quella che hai pianificato prima del primo montaggio. Alcune scelte nel montaggio master decidono se aggiungere lo spagnolo il mese prossimo richiederà un'ora o una settimana."
+      ],
+      "bullets": [
+        "Esporta una versione del master senza testo, senza titoli o sottotitoli impressi, insieme alla versione inglese.",
+        "Tieni il testo a schermo in livelli o template modificabili, con spazio per parole più lunghe.",
+        "Consegna dialoghi, musica ed effetti sonori come stem separati.",
+        "Evita di mettere parole chiave dentro il girato stesso, come su insegne o confezioni, se l'annuncio deve girare in molte lingue.",
+        "Nomina ogni file con il codice di mercato e lingua, per esempio DE-de o FR-fr, più il numero di versione.",
+        "Tieni un glossario di nomi dei prodotti e claim in ogni lingua, approvato dal tuo team."
+      ]
+    },
+    {
+      "heading": "Come testare video pubblicitari multilingue con un budget ridotto",
+      "paragraphs": [
+        "Inizia con due o tre mercati, non con tutti. Lancia prima le versioni sottotitolate, poi passa i mercati vincenti al voiceover o a un montaggio locale quando sai che rispondono.",
+        "Su Meta, la funzione [annunci multilingue](https://developers.facebook.com/docs/marketing-api/multi-language-ads) permette a un solo annuncio di contenere immagini, video e testi diversi per ogni lingua. Meta mostra poi la versione linguistica giusta alle persone giuste, con una versione predefinita per gli spettatori la cui lingua non corrisponde a nessuna delle tue. L'altra strada è un gruppo di inserzioni separato per paese, che ti dà risultati più puliti per mercato ma divide il budget.",
+        "Cambia una cosa alla volta. Se testi una nuova lingua e un nuovo gancio nello stesso annuncio, non puoi sapere quale dei due ha fatto la differenza. Le nostre guide al [test delle creatività pubblicitarie con budget ridotti](/blog/ad-creative-testing-small-budgets) e al [test delle creatività su Meta Ads](/blog/meta-ads-creative-testing-small-budget) spiegano come impostare test equi."
+      ],
+      "subsections": [
+        {
+          "heading": "Dove si colloca Pixel2Tech",
+          "paragraphs": [
+            "Montiamo master pubblicitari con stem puliti e versioni senza testo, poi realizziamo le versioni sottotitolate, doppiate e locali di cui ha bisogno ogni mercato a partire dalle tue traduzioni approvate. Guarda il nostro [servizio di video editing e ads](/services/video-editing-and-ads), la nostra pagina sul [video editing in outsourcing](/outsource-video-editing), oppure [contattaci](/contact) per pianificare una prima campagna."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual è il modo più economico per realizzare video pubblicitari multilingue?",
+      "a": "I sottotitoli tradotti su un master senza testo sono di solito la soluzione più economica, perché immagini e audio restano gli stessi e cambia solo un livello di testo. Sono adatti agli annunci con persona che parla in camera e ai feed senza audio. Usali per testare prima un nuovo mercato, poi passa al voiceover o a un montaggio separato solo nei mercati che rispondono."
+    },
+    {
+      "q": "Per gli annunci europei è meglio il voiceover o i sottotitoli?",
+      "a": "Nessuno dei due è migliore in ogni caso. Il voiceover è adatto agli annunci con voce narrante in cui chi parla è fuori campo, perché gli spettatori sentono il messaggio nella loro lingua. I sottotitoli sono adatti agli annunci in cui la voce di chi parla crea fiducia. Un approccio comune è usare i sottotitoli per i test e il voiceover per i mercati già validati. Decidi annuncio per annuncio, non per campagna."
+    },
+    {
+      "q": "In Francia gli annunci devono essere in francese?",
+      "a": "Lo dice la legge francese. L'articolo 2 della legge Toubon del 1994 applica l'obbligo della lingua francese alla pubblicità scritta, parlata e audiovisiva, e l'articolo 4 dice che, quando si aggiunge una traduzione, il francese deve essere leggibile, udibile o comprensibile quanto la versione straniera. Chiedi a un avvocato francese come si applica alla tua campagna specifica prima del lancio."
+    },
+    {
+      "q": "Un solo annuncio Meta può mostrare lingue diverse a persone diverse?",
+      "a": "Sì. La funzione annunci multilingue di Meta ti permette di aggiungere versioni linguistiche di immagini, video e testi in un unico annuncio. Meta mostra poi a ogni spettatore la versione che corrisponde alla sua lingua, con una versione predefinita per tutti gli altri. L'alternativa è un gruppo di inserzioni separato per paese, che dà risultati più puliti per mercato ma divide il budget."
+    },
+    {
+      "q": "Quali file dovrei chiedere per poter aggiungere lingue in seguito?",
+      "a": "Chiedi un export del master senza testo, il file di progetto modificabile, il testo a schermo in livelli modificabili, e dialoghi, musica ed effetti sonori come stem separati. Aggiungi un glossario di nomi dei prodotti e claim approvati. Con questi file, una nuova lingua diventa un lavoro di export e non il rifacimento dell'intero annuncio."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Servizio di video editing e ads", "to": "/services/video-editing-and-ads" },
+    { "label": "Servizi di video editing in outsourcing", "to": "/outsource-video-editing" },
+    {
+      "label": "Sottotitoli e didascalie per gli annunci",
+      "to": "/blog/subtitles-captions-ads-watch-time"
+    },
+    {
+      "label": "Test delle creatività pubblicitarie con budget ridotti",
+      "to": "/blog/ad-creative-testing-small-budgets"
+    },
+    {
+      "label": "Test delle creatività su Meta Ads",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    { "label": "Prezzi", "to": "/pricing" }
+  ],
+  "sources": [
+    {
+      "label": "Unione europea, Lingue",
+      "href": "https://european-union.europa.eu/principles-countries-history/languages_en"
+    },
+    {
+      "label": "Légifrance, Loi n° 94-665 du 4 août 1994 relative à l'emploi de la langue française",
+      "href": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000349929"
+    },
+    {
+      "label": "Meta for Developers, Multi-language ads",
+      "href": "https://developers.facebook.com/docs/marketing-api/multi-language-ads"
+    }
+  ],
+  "cta": {
+    "title": "Pianifica un unico master pubblicitario per ogni mercato europeo",
+    "body": "Inviaci il girato del tuo annuncio e i mercati che vuoi raggiungere. Costruiremo un master con stem puliti e una versione senza testo, poi ti faremo un preventivo per le versioni sottotitolate, doppiate e locali di cui ha bisogno ogni mercato."
+  },
+  "translatedAt": "2026-11-29"
+}

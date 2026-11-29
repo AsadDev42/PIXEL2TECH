@@ -12,7 +12,13 @@
     "more": "Más servicios",
     "ctaTitle": "¿Tienes un proyecto en mente?",
     "ctaText": "Cuéntanos qué necesitas. Recibirás un presupuesto cerrado por escrito antes de empezar el trabajo.",
-    "englishNote": "El formulario de contacto está en inglés."
+    "englishNote": "El formulario de contacto está en inglés.",
+    "takeaways": "Puntos clave",
+    "sources": "Fuentes",
+    "articles": "Más artículos",
+    "verdict": "Veredicto rápido",
+    "readEnglish": "Leer en inglés",
+    "published": "Publicado"
   },
   "de": {
     "home": "Startseite",
@@ -27,7 +33,13 @@
     "more": "Weitere Leistungen",
     "ctaTitle": "Sprechen wir über Ihr Projekt",
     "ctaText": "Beschreiben Sie, was Sie brauchen. Sie erhalten ein schriftliches Festpreisangebot, bevor die Arbeit beginnt.",
-    "englishNote": "Das Kontaktformular ist auf Englisch."
+    "englishNote": "Das Kontaktformular ist auf Englisch.",
+    "takeaways": "Das Wichtigste in Kürze",
+    "sources": "Quellen",
+    "articles": "Weitere Artikel",
+    "verdict": "Kurzfazit",
+    "readEnglish": "Auf Englisch lesen",
+    "published": "Veröffentlicht"
   },
   "fr": {
     "home": "Accueil",
@@ -42,7 +54,13 @@
     "more": "Autres services",
     "ctaTitle": "Un projet en tête ?",
     "ctaText": "Décrivez votre besoin. Vous recevez un devis ferme par écrit avant le début du travail.",
-    "englishNote": "Le formulaire de contact est en anglais."
+    "englishNote": "Le formulaire de contact est en anglais.",
+    "takeaways": "À retenir",
+    "sources": "Sources",
+    "articles": "Autres articles",
+    "verdict": "Verdict rapide",
+    "readEnglish": "Lire en anglais",
+    "published": "Publié le"
   },
   "it": {
     "home": "Home",
@@ -57,7 +75,13 @@
     "more": "Altri servizi",
     "ctaTitle": "Hai un progetto in mente?",
     "ctaText": "Raccontaci di cosa hai bisogno. Ricevi un preventivo fisso per iscritto prima dell'inizio dei lavori.",
-    "englishNote": "Il modulo di contatto è in inglese."
+    "englishNote": "Il modulo di contatto è in inglese.",
+    "takeaways": "In sintesi",
+    "sources": "Fonti",
+    "articles": "Altri articoli",
+    "verdict": "Verdetto rapido",
+    "readEnglish": "Leggi in inglese",
+    "published": "Pubblicato"
   },
   "nl": {
     "home": "Home",
@@ -72,7 +96,13 @@
     "more": "Meer diensten",
     "ctaTitle": "Een project in gedachten?",
     "ctaText": "Vertel wat je nodig hebt. Je krijgt een vaste offerte op schrift voordat het werk begint.",
-    "englishNote": "Het contactformulier is in het Engels."
+    "englishNote": "Het contactformulier is in het Engels.",
+    "takeaways": "Belangrijkste punten",
+    "sources": "Bronnen",
+    "articles": "Meer artikelen",
+    "verdict": "Kort oordeel",
+    "readEnglish": "Lees in het Engels",
+    "published": "Gepubliceerd"
   },
   "ja": {
     "home": "ホーム",
@@ -87,7 +117,13 @@
     "more": "その他のサービス",
     "ctaTitle": "プロジェクトについてご相談ください",
     "ctaText": "ご要望をお聞かせください。作業を始める前に、確定したお見積もりを書面でお送りします。",
-    "englishNote": "お問い合わせフォームは英語です。"
+    "englishNote": "お問い合わせフォームは英語です。",
+    "takeaways": "この記事のポイント",
+    "sources": "参考資料",
+    "articles": "その他の記事",
+    "verdict": "結論",
+    "readEnglish": "英語で読む",
+    "published": "公開日"
   },
   "zh-HK": {
     "home": "主頁",
@@ -101,7 +137,55 @@
     "faq": "常見問題",
     "more": "更多服務",
     "ctaTitle": "有項目想與我們商討？",
-    "ctaText": "告訴我們您的需要。開始工作前，我們會以書面形式提供固定報價。",
-    "englishNote": "聯絡表格為英文版本。"
+    "ctaText": "告訴我們你的需要。開始工作前，我們會以書面形式提供固定報價。",
+    "englishNote": "聯絡表格為英文版本。",
+    "takeaways": "重點摘要",
+    "sources": "參考資料",
+    "articles": "更多文章",
+    "verdict": "簡短結論",
+    "readEnglish": "閱讀英文版",
+    "published": "發佈日期"
+  },
+  "ru": {
+    "home": "Главная",
+    "services": "Услуги",
+    "portfolio": "Проекты",
+    "blog": "Статьи",
+    "contact": "Обсудить проект",
+    "english": "на английском",
+    "language": "Язык",
+    "close": "Закрыть",
+    "faq": "Частые вопросы",
+    "more": "Другие услуги",
+    "ctaTitle": "Есть проект? Давайте обсудим",
+    "ctaText": "Расскажите, что вам нужно. До начала работы вы получите фиксированную смету в письменном виде.",
+    "englishNote": "Форма обратной связи на английском языке.",
+    "takeaways": "Главное",
+    "sources": "Источники",
+    "articles": "Другие статьи",
+    "verdict": "Краткий вывод",
+    "readEnglish": "Читать на английском",
+    "published": "Опубликовано"
+  },
+  "ar": {
+    "home": "الرئيسية",
+    "services": "الخدمات",
+    "portfolio": "أعمالنا",
+    "blog": "المقالات",
+    "contact": "تحدث معنا عن مشروعك",
+    "english": "بالإنجليزية",
+    "language": "اللغة",
+    "close": "إغلاق",
+    "faq": "الأسئلة الشائعة",
+    "more": "خدمات أخرى",
+    "ctaTitle": "هل لديك مشروع؟",
+    "ctaText": "أخبرنا بما تحتاجه. ستحصل على عرض سعر ثابت ومكتوب قبل بدء العمل.",
+    "englishNote": "نموذج التواصل باللغة الإنجليزية.",
+    "takeaways": "أهم النقاط",
+    "sources": "المصادر",
+    "articles": "مقالات أخرى",
+    "verdict": "الخلاصة",
+    "readEnglish": "اقرأ بالإنجليزية",
+    "published": "نُشر في"
   }
 }

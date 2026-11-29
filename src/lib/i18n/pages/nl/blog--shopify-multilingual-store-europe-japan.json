@@ -1,0 +1,250 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-multilingual-store-europe-japan",
+  "nav": "Meertalige Shopify-webshop",
+  "title": "Meertalige Shopify-webshop voor Europa en Japan: de gids",
+  "description": "Zo run je een meertalige Shopify-webshop voor Europa en Japan. Kies talen, stel URL's en hreflang in, check vertalingen en pas je thema aan voor Japans.",
+  "heading": "Een meertalige Shopify-webshop runnen voor Europa en Japan",
+  "intro": "Zo kies je talen, stel je URL's en hreflang in, laat je vertalingen nakijken en pas je je Shopify-thema aan voor Europese talen en Japanse tekst.",
+  "disclosure": "Pixel2Tech is een studio in Lahore, Pakistan, die werkt voor klanten wereldwijd, waaronder de VS, het VK, Canada en de EU, en biedt de Shopify-ontwikkeldiensten aan die hier genoemd worden.",
+  "keyTakeaways": [
+    "Een meertalige Shopify-webshop beheert elke taal vanuit één admin. Elke gepubliceerde taal krijgt eigen URL's, en Shopify voegt hreflang-tags toe en zet gepubliceerde talen in je sitemap.",
+    "Kies talen op basis van waar je bestellingen en verkeer vandaan komen. Eén taal kan meerdere landen bedienen, dus je hebt zelden een taal per vlag nodig.",
+    "Gebruik automatische vertaling voor een eerste versie en laat daarna vóór de lancering een moedertaalspreker producttitels, maatvoering, checkoutmeldingen, voorwaarden en e-mails nakijken.",
+    "Japans vraagt naast vertaling ook werk aan het thema. Check lettertypen, regelafbreking, naam- en adresvelden en hoe prijzen en datums worden weergegeven.",
+    "Laat shoppers zelf hun taal kiezen met een zichtbare taalkiezer. Google raadt af mensen automatisch door te sturen op basis van de taal die het voor hen gokt."
+  ],
+  "sections": [
+    {
+      "heading": "Hoe run je een meertalige Shopify-webshop?",
+      "definition": "Een meertalige Shopify-webshop publiceert meer dan één taal vanuit één admin, met aparte URL's per taal en vertalingen die worden beheerd in de app Translate & Adapt van Shopify, via een CSV-bestand of met een compatibele vertaalapp.",
+      "paragraphs": [
+        "Je publiceert elke taal in Shopify, koppelt die aan de domeinen of submappen die je markten gebruiken, vertaalt de content en laat een moedertaalspreker die nakijken. Daarna geef je shoppers een duidelijke manier om van taal te wisselen. Voor Japan pas je ook het thema aan, want Japanse tekst, namen en adressen werken anders dan Europese talen.",
+        "Deze gids gaat over talen en vertaling. Invoerrechten, btw en valuta-instellingen zijn een aparte klus, die we behandelen in onze gids over [internationaal verkopen met Shopify](/blog/sell-internationally-on-shopify). Hier richten we ons op wat shoppers lezen, en op hoe een meertalige Shopify-webshop elke taal na de lancering correct houdt."
+      ]
+    },
+    {
+      "heading": "Welke talen heeft een webshop voor Europa en Japan nodig?",
+      "paragraphs": [
+        "Begin bij je data, niet bij een kaart. Bekijk sessies en bestellingen per land in Shopify Analytics en in je advertentieaccounts, en zet de landen op een rij die nu al verkeer sturen. Groepeer ze daarna per taal.",
+        "Eén taal dekt vaak meerdere landen. Duits bedient Duitsland en Oostenrijk, Frans bedient Frankrijk en delen van België en Zwitserland, en Nederlands bedient Nederland en Vlaanderen. Japans bedient één land, maar vraagt van alle talen in dit overzicht de meeste aanpassingen aan het thema.",
+        "Voeg talen toe in de volgorde waarin je ze kunt ondersteunen. Een vertaalde webshop heeft ook klantenservice, retourinformatie en e-mailflows in die taal nodig. Als niemand een Duitse e-mail kan beantwoorden, kan een Duitse webshop sneller problemen opleveren dan verkopen."
+      ],
+      "bullets": [
+        "Rangschik landen op huidige bestellingen en op het advertentiebudget dat je er wilt inzetten.",
+        "Groepeer ze per taal, en noteer waar spelling of termen per land verschillen.",
+        "Check of je klantberichten in elke taal binnen een werkdag kunt beantwoorden.",
+        "Lanceer één of twee talen, meet de resultaten en voeg daarna de volgende toe."
+      ]
+    },
+    {
+      "heading": "Hoe Shopify omgaat met talen, URL's en hreflang",
+      "paragraphs": [
+        "Volgens het helpcentrum van Shopify krijgt elke gepubliceerde taal eigen URL's. Met example.com als primair domein geeft het toevoegen van Frans en Duits je example.com/fr en example.com/de. Je kunt verschillende talen ook op verschillende domeinen zetten via internationale domeinen. Ontbreekt een vertaling, dan toont de webshop je standaardtaal.",
+        "Talen worden aan domeinen gekoppeld, en elke markt gebruikt een domein. Markten die een submap gebruiken, hebben eigen taalinstellingen. Shopify voegt automatisch hreflang-tags toe voor taal-URL's en neemt gepubliceerde talen op in je sitemaps. Na het publiceren van een taal verschijnen de checkout en e-mailmeldingen in de taal van de klant.",
+        "Google raadt aparte URL's per taal aan en raadt af om cookies of browserinstellingen te gebruiken om de taal op één URL te veranderen. De submapopzet van Shopify volgt dat advies al. De keuze die bij jou ligt, is submappen of aparte domeinen."
+      ],
+      "table": {
+        "caption": "Submappen vergeleken met aparte domeinen per taal",
+        "headers": ["Optie", "Voorbeeld", "Geschikt voor", "Let op"],
+        "rows": [
+          [
+            "Submap",
+            "example.com/de, example.com/ja",
+            "De meeste merken, omdat één domein autoriteit opbouwt voor elke taal",
+            "Shoppers zien alleen aan de URL niet welk land je bedient"
+          ],
+          [
+            "Landendomein",
+            "example.de, example.jp",
+            "Merken met een sterke lokale aanwezigheid in een paar landen",
+            "Kosten, beschikbaarheid van het domein, en per land een domein om te onderhouden"
+          ],
+          [
+            "Subdomein",
+            "de.example.com",
+            "Opzetten die per taal aparte hosting of tools nodig hebben",
+            "Gebruikers weten misschien niet of de code een taal of een land betekent"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Machinevertaling of menselijke vertaling?",
+      "paragraphs": [
+        "De app Translate & Adapt van Shopify ondersteunt handmatige vertaling en automatische AI-vertaling. Je kunt vertalingen ook importeren via CSV of een compatibele app van derden gebruiken. Automatische vertaling is een goede manier om snel een volledige eerste versie te krijgen, zeker bij een grote catalogus.",
+        "Publiceer die eerste versie niet zonder controle. Productnamen, maatvoering, materialen en juridische teksten zijn de plekken waar vertaalfouten geld kosten, via retouren, klachten en verloren vertrouwen. Google merkt ook op dat alleen menu's en footer vertalen terwijl de hoofdcontent in één taal blijft een slechte ervaring geeft, dus vertaal hele pagina's."
+      ],
+      "table": {
+        "caption": "Waar je automatische vertaling gebruikt en waar je voor controle betaalt",
+        "headers": [
+          "Content",
+          "Automatische eerste versie",
+          "Controle door moedertaalspreker vóór lancering"
+        ],
+        "rows": [
+          ["Producttitels en -beschrijvingen", "Ja", "Ja, in elk geval voor je bestsellers"],
+          ["Maattabellen en wasvoorschriften", "Ja", "Ja, allemaal"],
+          ["Navigatie, filters en knoppen", "Ja", "Ja, korte labels gaan makkelijk mis"],
+          [
+            "Verzend-, retour- en terugbetalingsbeleid",
+            "Alleen als startpunt",
+            "Ja, bij voorkeur door een jurist"
+          ],
+          ["Bestel- en verzendmails", "Ja", "Ja, check toon en variabelen"],
+          ["Blogartikelen en gidsen", "Ja", "Steekproef, en daarna verbeteren wat lezers melden"]
+        ]
+      },
+      "callout": {
+        "title": "Maak eerst een woordenlijst",
+        "body": "Zet vóór het vertalen je merktermen, productnamen, maatlabels en woorden die je nooit vertaalt op een lijst. Geef dezelfde lijst aan de app, de reviewer en je supportteam. Zo voorkom je dat één product in de webshop en de e-mails drie verschillende namen krijgt."
+      }
+    },
+    {
+      "heading": "Wat verandert er als je Japans toevoegt?",
+      "paragraphs": [
+        "De W3C-publicatie Requirements for Japanese Text Layout legt uit dat Japans kanji, hiragana en katakana mengt, vaak met Latijnse letters en cijfers. Die tekens zijn ontworpen in een vierkant kader en worden zonder extra ruimte ertussen gezet. Regelafbreking volgt eigen regels over welke tekens een regel niet mogen beginnen of beëindigen.",
+        "Dat heeft directe gevolgen voor een Shopify-thema. Een Latijns webfont heeft geen Japanse tekens, dus de browser valt terug op het systeemfont dat hij vindt, en de pagina kan er ongelijk uitzien. Stel een font stack in die een Japans font noemt, zoals Noto Sans JP, en test koppen, productgrids en knoppen met echte Japanse tekst in plaats van opvultekst."
+      ],
+      "bullets": [
+        "Stel op Japanse URL's de paginataal in op Japans, zodat browsers Japanse fonts en regels voor regelafbreking kiezen.",
+        "Vermijd cursieve stijlen voor Japanse tekst, want Japanse fonts hebben vaak geen echte cursief en browsers zetten de tekens dan kunstmatig schuin.",
+        "Check regelhoogte en letterafstand in productkaarten, waar lange Japanse titels anders afbreken.",
+        "Test elke knop en badge, want Japanse labels kunnen korter zijn dan Engelse en verloren ogen in brede knoppen."
+      ],
+      "subsections": [
+        {
+          "heading": "Namen en adressen voor Japanse klanten",
+          "paragraphs": [
+            "De W3C-gids over persoonsnamen merkt op dat Japanse namen de familienaam eerst zetten, en dat Japanners vaak een fonetische versie van hun naam in kana opgeven. De checkout van Shopify regelt zijn eigen formulieren, maar je thema voegt misschien formulieren toe voor accountregistratie, groothandelsaanvragen of cadeauberichten. Label die velden duidelijk en ga er niet van uit dat de familienaam als laatste komt.",
+            "De richtlijnen van Japan Post voor internationale post zeggen dat een adres in het Engels de omgekeerde volgorde van de Japanse volgorde aanhoudt. In het Japans begint een adres bij de grootste eenheid en eindigt het bij de kleinste. Zorg dat eigen formulieren, orderexports en pakbonnen de onderdelen in de juiste volgorde houden."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Details die Europese shoppers opvallen",
+      "paragraphs": [
+        "Europese talen liggen qua layout dichter bij het Engels, maar ze breken thema's nog steeds op kleine punten. Duitse productnamen en knopteksten kunnen langer zijn dan de Engelse versies, waardoor knoppen en productkaarten met een vaste breedte breken. Test in elke taal de langste vertaling, niet het gemiddelde."
+      ],
+      "bullets": [
+        "Bepaal of je Duitse teksten het formele Sie of het informele du gebruiken, en houd dat overal gelijk, ook in e-mails.",
+        "Check hoe prijzen, decimalen en datums in elke taal worden weergegeven, en houd het formaat gelijk tussen thema, checkout en e-mails.",
+        "Geef maten in EU-, UK- en US-formaat waar die verschillen.",
+        "Vertaal tekst in afbeeldingen of vervang die afbeeldingen, want geen enkele app vertaalt tekst in afbeeldingen.",
+        "Vertaal ook alt-teksten, zodat gebruikers van een schermlezer dezelfde informatie in hun taal krijgen."
+      ]
+    },
+    {
+      "heading": "Taalkiezers en automatische redirects",
+      "paragraphs": [
+        "Google raadt af mensen automatisch naar een taalversie te sturen op basis van de taal die het voor hen gokt, omdat gebruikers en zoekmachines dan niet elke versie te zien krijgen. Google raadt links naar de andere taalversies aan, zodat mensen zelf kunnen kiezen.",
+        "Zet een taalkiezer in de header en footer van elke pagina. Toon elke taal in haar eigen naam, zoals Deutsch, Français en 日本語, in plaats van als vlag, want vlaggen staan voor landen en veel talen worden in meer dan één land gesproken. Stel je een taal voor op basis van locatie, gebruik dan een banner die de shopper kan wegklikken, en onthoud de keuze."
+      ]
+    },
+    {
+      "heading": "SEO voor elke taal",
+      "paragraphs": [
+        "Google bepaalt de taal van een pagina op basis van de zichtbare content. Een pagina met vertaalde menu's maar Engelse producttekst scoort niet goed op zoekopdrachten in het Duits of Japans. Vertaal de hele pagina, inclusief metatitels, metabeschrijvingen en alt-teksten van afbeeldingen.",
+        "Doe per taal apart zoekwoordonderzoek. Shoppers in verschillende markten zoeken hetzelfde product met andere woorden, en een letterlijke vertaling van je Engelse zoekwoord is vaak niet de term die mensen typen. Ons stuk over [dubbele collectie-URL's in Shopify](/blog/shopify-duplicate-content-collection-urls) behandelt de canonical-instellingen die voorkomen dat taalversies met elkaar concurreren."
+      ]
+    },
+    {
+      "heading": "Hoe houd je elke taal actueel?",
+      "paragraphs": [
+        "De meeste meertalige webshops zien er op de dag van de lancering goed uit en lopen daarna uit de pas. Een nieuw product gaat alleen in het Engels live, een uitverkoopbanner wordt nooit vertaald, of het retourbeleid verandert in één taal en niet in de andere. Shoppers zien dan een mix van talen op dezelfde pagina.",
+        "Maak vertalen onderdeel van publiceren. Niets nieuws gaat live tot elke gepubliceerde taal een eigen versie heeft, ook als dat een nagekeken automatische versie is. Geef één persoon de taak om elke week nieuwe producten en banners te controleren, en houd een kort logboek bij van wat er in de standaardtaal is veranderd, zodat reviewers weten wat ze moeten bijwerken."
+      ]
+    },
+    {
+      "heading": "Lanceringschecklist voor een nieuwe taal",
+      "paragraphs": ["Loop deze lijst door voordat je elke nieuwe taal publiceert."],
+      "bullets": [
+        "Taal gepubliceerd en voor elke markt gekoppeld aan het juiste domein of de juiste submap.",
+        "Woordenlijst afgesproken en gedeeld met vertalers, reviewers en support.",
+        "Topproducten, maattabellen, voorwaarden en e-mails nagekeken door een moedertaalspreker.",
+        "Thema getest met echte tekst op mobiel en desktop, inclusief de langste labels.",
+        "Japanse pagina's getest met een Japanse font stack, en eigen formulieren gecontroleerd op volgorde van naam en adres.",
+        "Taalkiezer zichtbaar op elke pagina, zonder gedwongen redirects.",
+        "Klantenservice klaar om in de nieuwe taal te antwoorden."
+      ]
+    },
+    {
+      "heading": "Waar Pixel2Tech je helpt",
+      "paragraphs": [
+        "We zetten meertalige Shopify-thema's op en onderhouden ze voor merken die verkopen in Europa, het VK, Japan en de VS. Zie onze pagina [Shopify development agency](/shopify-development-agency) voor themawerk, onze [dienst WordPress en Shopify](/services/wordpress-and-shopify) voor doorlopende ondersteuning, of onze gids over [thema-aanpassing versus een maatwerkthema](/blog/shopify-theme-customization-vs-custom-theme) als je huidige thema geen extra talen aankan. Om een nieuwe taal te plannen, kun je [contact met ons opnemen](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Hoe maak ik een meertalige Shopify-webshop?",
+      "a": "Voeg elke taal toe en publiceer die in de taalinstellingen van Shopify, en koppel hem daarna aan het domein of de submap die elke markt gebruikt. Vertaal content met de app Translate & Adapt, een CSV-import of een compatibele app. Laat een moedertaalspreker belangrijke pagina's nakijken, voeg een zichtbare taalkiezer toe en test het thema vóór de lancering op mobiel met echte vertaalde tekst."
+    },
+    {
+      "q": "Voegt Shopify hreflang-tags toe voor vertaalde pagina's?",
+      "a": "Ja. Volgens het helpcentrum van Shopify worden hreflang-tags automatisch toegevoegd voor taal-URL's en worden gepubliceerde talen opgenomen in je sitemaps. Je moet nog wel controleren of elke taalversie volledig vertaalde content heeft, want Google beoordeelt de taal van een pagina op basis van de zichtbare tekst. Een pagina met alleen vertaalde menu's doet het niet goed in lokale zoekresultaten."
+    },
+    {
+      "q": "Is automatische vertaling goed genoeg voor een Shopify-webshop?",
+      "a": "Goed genoeg voor een eerste versie, niet voor de lancering. Automatische vertaling bespaart tijd bij grote catalogi, maar kan maatvoering, materialen, merktermen en juridische teksten verkeerd vertalen. Laat een moedertaalspreker in elk geval je bestverkopende producten, maattabellen, voorwaarden en e-mails nakijken, en geef elke vertaler dezelfde woordenlijst met merk- en producttermen."
+    },
+    {
+      "q": "Welke thema-aanpassingen heeft een Japanse Shopify-webshop nodig?",
+      "a": "Stel een font stack in met een Japans font, stel de paginataal op Japanse URL's in op Japans en test regelafbreking en regelhoogte met echte tekst. Vermijd cursieve stijlen voor Japanse tekst. Controleer eigen formulieren op de volgorde familienaam eerst en op de adresvolgorde, en zorg dat productkaarten en knoppen er met Japanse labels nog steeds evenwichtig uitzien."
+    },
+    {
+      "q": "Moet mijn Shopify-webshop bezoekers automatisch naar hun taal doorsturen?",
+      "a": "Google raadt automatische redirects op basis van een gegokte taal af, omdat shoppers en zoekmachines dan andere versies niet kunnen bereiken. Gebruik in plaats daarvan een zichtbare taalkiezer op elke pagina. Wil je op basis van locatie een taal voorstellen, toon dan een banner die shoppers kunnen wegklikken, en onthoud hun keuze voor latere bezoeken."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Shopify development agency", "to": "/shopify-development-agency" },
+    { "label": "Dienst WordPress en Shopify", "to": "/services/wordpress-and-shopify" },
+    { "label": "Websiteontwikkeling", "to": "/services/website-development" },
+    {
+      "label": "Internationaal verkopen met Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Dubbele collectie-URL's in Shopify",
+      "to": "/blog/shopify-duplicate-content-collection-urls"
+    },
+    {
+      "label": "Thema-aanpassing versus maatwerkthema",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Localization and translation",
+      "href": "https://help.shopify.com/en/manual/international/languages"
+    },
+    {
+      "label": "Shopify Help Center: Managing your store's languages",
+      "href": "https://help.shopify.com/en/manual/markets/languages/manage-languages"
+    },
+    {
+      "label": "Google Search Central: Managing multi-regional and multilingual sites",
+      "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "label": "W3C: Requirements for Japanese Text Layout",
+      "href": "https://www.w3.org/TR/jlreq/"
+    },
+    {
+      "label": "W3C Internationalization: Personal names around the world",
+      "href": "https://www.w3.org/International/questions/qa-personal-names"
+    },
+    {
+      "label": "Japan Post: How to write the address and name",
+      "href": "https://www.post.japanpost.jp/service/send/oversea/use/label/howto_en.html"
+    }
+  ],
+  "cta": {
+    "title": "Voeg je volgende taal toe zonder je thema te breken",
+    "body": "Vertel ons aan welke markten je verkoopt en welke talen je wilt toevoegen. We bekijken je thema met echte vertaalde tekst, zetten de fixes per taal op een rij en maken een offerte voor de inrichting."
+  },
+  "translatedAt": "2026-11-29"
+}

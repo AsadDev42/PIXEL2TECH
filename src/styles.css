@@ -939,10 +939,14 @@ svg {
 .localized-site .skip-link:not(:focus) {
   transform: translateY(-200%);
 }
-.localized-site:dir(rtl) {
-  font-family: Tahoma, "Segoe UI", sans-serif;
+html[dir="rtl"] body {
+  font-family: "IBM Plex Sans Arabic", Tahoma, "Segoe UI", sans-serif;
 }
-.localized-site:dir(rtl) h1 {
+/* Tracking breaks joined Arabic letters. */
+html[dir="rtl"] body * {
+  letter-spacing: normal !important;
+}
+html[dir="rtl"] h1 {
   letter-spacing: normal;
   line-height: 1.5;
 }

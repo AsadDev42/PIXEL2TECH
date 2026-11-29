@@ -19,7 +19,17 @@ import manifest from "./manifest.json";
 
 export const LOCALES = locales;
 export type Locale = (typeof locales)[number];
-export type LocalizedSection = { heading: string; paragraphs?: string[]; bullets?: string[] };
+export type LocalizedSection = {
+  heading: string;
+  definition?: string;
+  paragraphs?: string[];
+  bullets?: string[];
+  table?: { caption?: string; headers: string[]; rows: string[][] };
+  callout?: { title?: string; body: string };
+  subsections?: { heading: string; paragraphs?: string[]; bullets?: string[] }[];
+  image?: { src: string; alt: string; caption?: string };
+  video?: { type: "youtube"; id: string; title?: string };
+};
 export type LocalizedFaq = { q: string; a: string };
 export type LocalizedPage = {
   path: string;
@@ -31,6 +41,21 @@ export type LocalizedPage = {
   sections: LocalizedSection[];
   faqs?: LocalizedFaq[];
   translatedAt: string;
+  /** Blog articles carry the extra parts of a PostBody. */
+  kind?: "article";
+  disclosure?: string;
+  keyTakeaways?: string[];
+  quickVerdict?: {
+    title: string;
+    body: string;
+    label?: string;
+    winner?: string;
+    url?: string;
+    urlLabel?: string;
+  };
+  internalLinks?: { label: string; to: string }[];
+  sources?: { label: string; href: string }[];
+  cta?: { title?: string; body?: string };
 };
 export type LocalizedUI = (typeof ui)["de"];
 export const ENGLISH_UI = { language: "Language", close: "Close" };
@@ -133,9 +158,15 @@ export function approvedLocalizedPages() {
   }));
 }
 
-/** Other translated pages in the same locale, for internal links. */
+const isArticle = (path: string) => path.startsWith("/blog/");
+
+/** Other translated pages of the same kind (page or article) in the same locale. */
 export function localizedSiblings(locale: Locale, sourcePath: string) {
   return TRANSLATIONS.filter(
-    (entry) => entry.locale === locale.code && entry.path !== sourcePath && entry.path !== "/",
+    (entry) =>
+      entry.locale === locale.code &&
+      entry.path !== sourcePath &&
+      entry.path !== "/" &&
+      isArticle(entry.path) === isArticle(sourcePath),
   );
 }

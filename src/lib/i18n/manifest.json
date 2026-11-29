@@ -1,6 +1,230 @@
 {
+  "ar/about": {
+    "nav": "من نحن",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/for-agencies": {
+    "nav": "للوكالات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/home": {
+    "nav": "الرئيسية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/industries": {
+    "nav": "القطاعات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/industries--beauty-and-ecommerce": {
+    "nav": "التجميل والتجارة الإلكترونية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/industries--food-and-hospitality": {
+    "nav": "الأغذية والضيافة",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/industries--healthcare": {
+    "nav": "الرعاية الصحية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/industries--home-and-local-services": {
+    "nav": "الخدمات المنزلية والمحلية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/industries--professional-services": {
+    "nav": "الخدمات المهنية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/outsource-video-editing": {
+    "nav": "مونتاج فيديو خارجي",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/pricing": {
+    "nav": "الأسعار",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services": {
+    "nav": "الخدمات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--ad-creative-design": {
+    "nav": "تصميم الإعلانات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--ai-consulting": {
+    "nav": "استشارات الذكاء الاصطناعي",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--ai-creative": {
+    "nav": "تصاميم الذكاء الاصطناعي",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--ai-solutions": {
+    "nav": "روبوتات المحادثة الذكية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--automation-and-crm": {
+    "nav": "الأتمتة وCRM",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--branding-and-design": {
+    "nav": "الهوية البصرية والتصميم",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--campaign-strategy": {
+    "nav": "استراتيجية الحملات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--concept-creation": {
+    "nav": "الأفكار الإبداعية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--copywriting": {
+    "nav": "كتابة المحتوى",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--custom-platforms-and-apps": {
+    "nav": "التطبيقات والمنصات المخصصة",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--design-systems": {
+    "nav": "أنظمة التصميم",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--ebook-and-report-design": {
+    "nav": "الكتب الإلكترونية والتقارير",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--email-design": {
+    "nav": "تصميم البريد الإلكتروني",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--illustration-design": {
+    "nav": "الرسومات التوضيحية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--motion-design": {
+    "nav": "موشن جرافيك",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--packaging-design": {
+    "nav": "تصميم العبوات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--presentation-design": {
+    "nav": "تصميم العروض التقديمية",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--print-design": {
+    "nav": "تصميم المطبوعات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--seo-and-search-growth": {
+    "nav": "تحسين محركات البحث SEO",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--social-media-and-email": {
+    "nav": "السوشيال ميديا والبريد",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--social-media-design": {
+    "nav": "تصميم سوشيال ميديا",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--ui-ux-design": {
+    "nav": "تصميم UI/UX",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--video-editing-and-ads": {
+    "nav": "مونتاج الفيديو والإعلانات",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--website-development": {
+    "nav": "تصميم وتطوير المواقع",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/services--wordpress-and-shopify": {
+    "nav": "Shopify وWordPress",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/shopify-development-agency": {
+    "nav": "تطوير متاجر Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/website-redesign-services": {
+    "nav": "إعادة تصميم المواقع",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/wedding-video-editing-services": {
+    "nav": "مونتاج فيديو الزفاف",
+    "translatedAt": "2026-11-29"
+  },
+  "ar/white-label-web-development": {
+    "nav": "تطوير مواقع White Label",
+    "translatedAt": "2026-11-29"
+  },
   "de/about": {
     "nav": "Über uns",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--best-branding-agencies-europe": {
+    "nav": "Branding-Agenturen in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--best-shopify-agencies-europe": {
+    "nav": "Shopify-Agenturen in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--best-video-editing-companies-europe": {
+    "nav": "Videoschnitt-Agenturen in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--best-web-design-agencies-europe": {
+    "nav": "Webdesign-Agenturen in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--brand-guidelines-multi-country": {
+    "nav": "Internationale Brand Guidelines",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--eu-trademark-check-before-logo": {
+    "nav": "EU-Markenrecherche vor dem Logo",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--european-accessibility-act-website-checklist": {
+    "nav": "BFSG-Checkliste für Websites",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--multilingual-video-ads-europe": {
+    "nav": "Mehrsprachige Video-Ads",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--packaging-design-europe-rules": {
+    "nav": "Verpackungsdesign für die EU",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--shopify-european-accessibility-act": {
+    "nav": "BFSG und Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--shopify-gdpr-cookie-consent-eu": {
+    "nav": "Shopify DSGVO-Checkliste",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--shopify-multilingual-store-europe-japan": {
+    "nav": "Mehrsprachiger Shopify-Shop",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--website-redesign-checklist-europe": {
+    "nav": "Website-Relaunch-Checkliste",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--wedding-video-editing-outsourcing-europe": {
+    "nav": "Hochzeitsvideo-Schnitt auslagern",
+    "translatedAt": "2026-11-29"
+  },
+  "de/blog--youtube-video-editing-services-europe": {
+    "nav": "YouTube-Videos schneiden lassen",
     "translatedAt": "2026-11-29"
   },
   "de/for-agencies": {
@@ -167,6 +391,66 @@
     "nav": "Sobre nosotros",
     "translatedAt": "2026-11-29"
   },
+  "es/blog--best-branding-agencies-europe": {
+    "nav": "Agencias de branding en Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--best-shopify-agencies-europe": {
+    "nav": "Agencias Shopify en Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--best-video-editing-companies-europe": {
+    "nav": "Empresas de edición de vídeo en Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--best-web-design-agencies-europe": {
+    "nav": "Agencias de diseño web en Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--brand-guidelines-multi-country": {
+    "nav": "Manual de marca internacional",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--eu-trademark-check-before-logo": {
+    "nav": "Búsqueda de marcas UE antes del logo",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--european-accessibility-act-website-checklist": {
+    "nav": "Checklist web de accesibilidad UE",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--multilingual-video-ads-europe": {
+    "nav": "Anuncios en vídeo multilingües",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--packaging-design-europe-rules": {
+    "nav": "Diseño de packaging para Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--shopify-european-accessibility-act": {
+    "nav": "Ley Europea de Accesibilidad y Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--shopify-gdpr-cookie-consent-eu": {
+    "nav": "RGPD en Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--shopify-multilingual-store-europe-japan": {
+    "nav": "Tienda Shopify multiidioma",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--website-redesign-checklist-europe": {
+    "nav": "Checklist de rediseño web en Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--wedding-video-editing-outsourcing-europe": {
+    "nav": "Externalizar la edición de bodas",
+    "translatedAt": "2026-11-29"
+  },
+  "es/blog--youtube-video-editing-services-europe": {
+    "nav": "Edición de vídeo para YouTube",
+    "translatedAt": "2026-11-29"
+  },
   "es/for-agencies": {
     "nav": "Para agencias",
     "translatedAt": "2026-11-29"
@@ -329,6 +613,66 @@
   },
   "fr/about": {
     "nav": "À propos",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--best-branding-agencies-europe": {
+    "nav": "Agences de branding en Europe",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--best-shopify-agencies-europe": {
+    "nav": "Agences Shopify en Europe",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--best-video-editing-companies-europe": {
+    "nav": "Sociétés de montage vidéo en Europe",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--best-web-design-agencies-europe": {
+    "nav": "Agences web pour PME en Europe",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--brand-guidelines-multi-country": {
+    "nav": "Charte graphique internationale",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--eu-trademark-check-before-logo": {
+    "nav": "Recherche de marque UE avant le logo",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--european-accessibility-act-website-checklist": {
+    "nav": "Checklist EAA pour site web",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--multilingual-video-ads-europe": {
+    "nav": "Publicités vidéo multilingues",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--packaging-design-europe-rules": {
+    "nav": "Design packaging pour l'Europe",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--shopify-european-accessibility-act": {
+    "nav": "Shopify et accessibilité européenne",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--shopify-gdpr-cookie-consent-eu": {
+    "nav": "Checklist RGPD Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--shopify-multilingual-store-europe-japan": {
+    "nav": "Boutique Shopify multilingue",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--website-redesign-checklist-europe": {
+    "nav": "Checklist refonte de site web",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--wedding-video-editing-outsourcing-europe": {
+    "nav": "Externaliser le montage de mariage",
+    "translatedAt": "2026-11-29"
+  },
+  "fr/blog--youtube-video-editing-services-europe": {
+    "nav": "Montage vidéo YouTube en Europe",
     "translatedAt": "2026-11-29"
   },
   "fr/for-agencies": {
@@ -495,6 +839,66 @@
     "nav": "Chi siamo",
     "translatedAt": "2026-11-29"
   },
+  "it/blog--best-branding-agencies-europe": {
+    "nav": "Agenzie di branding in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--best-shopify-agencies-europe": {
+    "nav": "Migliori agenzie Shopify in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--best-video-editing-companies-europe": {
+    "nav": "Aziende di video editing in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--best-web-design-agencies-europe": {
+    "nav": "Agenzie di web design in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--brand-guidelines-multi-country": {
+    "nav": "Brand guidelines internazionali",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--eu-trademark-check-before-logo": {
+    "nav": "Ricerca marchio UE prima del logo",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--european-accessibility-act-website-checklist": {
+    "nav": "Checklist EAA per il sito web",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--multilingual-video-ads-europe": {
+    "nav": "Video pubblicitari multilingue",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--packaging-design-europe-rules": {
+    "nav": "Packaging design per l'Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--shopify-european-accessibility-act": {
+    "nav": "European Accessibility Act e Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--shopify-gdpr-cookie-consent-eu": {
+    "nav": "Checklist GDPR per Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--shopify-multilingual-store-europe-japan": {
+    "nav": "Negozio Shopify multilingua",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--website-redesign-checklist-europe": {
+    "nav": "Checklist restyling sito web in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--wedding-video-editing-outsourcing-europe": {
+    "nav": "Montaggio video matrimoni in outsourcing",
+    "translatedAt": "2026-11-29"
+  },
+  "it/blog--youtube-video-editing-services-europe": {
+    "nav": "Montaggio video per YouTube",
+    "translatedAt": "2026-11-29"
+  },
   "it/for-agencies": {
     "nav": "Per agenzie",
     "translatedAt": "2026-11-29"
@@ -657,6 +1061,18 @@
   },
   "ja/about": {
     "nav": "会社概要",
+    "translatedAt": "2026-11-29"
+  },
+  "ja/blog--best-video-editing-services-japan": {
+    "nav": "海外向け動画編集会社6選",
+    "translatedAt": "2026-11-29"
+  },
+  "ja/blog--japanese-corporate-video-global-audiences": {
+    "nav": "企業動画の海外向け編集",
+    "translatedAt": "2026-11-29"
+  },
+  "ja/blog--shopify-store-japan-launch": {
+    "nav": "Shopify日本出店ガイド",
     "translatedAt": "2026-11-29"
   },
   "ja/for-agencies": {
@@ -823,6 +1239,66 @@
     "nav": "Over ons",
     "translatedAt": "2026-11-29"
   },
+  "nl/blog--best-branding-agencies-europe": {
+    "nav": "Brandingbureaus in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--best-shopify-agencies-europe": {
+    "nav": "Shopify bureaus in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--best-video-editing-companies-europe": {
+    "nav": "Videobewerkingsbedrijven in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--best-web-design-agencies-europe": {
+    "nav": "Webdesignbureaus in Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--brand-guidelines-multi-country": {
+    "nav": "Huisstijlhandboek internationale merken",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--eu-trademark-check-before-logo": {
+    "nav": "EU-merkonderzoek vóór je logo",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--european-accessibility-act-website-checklist": {
+    "nav": "Checklist toegankelijkheidswet website",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--multilingual-video-ads-europe": {
+    "nav": "Meertalige videoadvertenties",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--packaging-design-europe-rules": {
+    "nav": "Verpakkingsontwerp voor Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--shopify-european-accessibility-act": {
+    "nav": "Europese toegankelijkheidswet en Shopify",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--shopify-gdpr-cookie-consent-eu": {
+    "nav": "Shopify AVG-checklist",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--shopify-multilingual-store-europe-japan": {
+    "nav": "Meertalige Shopify-webshop",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--website-redesign-checklist-europe": {
+    "nav": "Checklist website redesign Europa",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--wedding-video-editing-outsourcing-europe": {
+    "nav": "Trouwvideo montage uitbesteden",
+    "translatedAt": "2026-11-29"
+  },
+  "nl/blog--youtube-video-editing-services-europe": {
+    "nav": "YouTube video's laten bewerken",
+    "translatedAt": "2026-11-29"
+  },
   "nl/for-agencies": {
     "nav": "Voor bureaus",
     "translatedAt": "2026-11-29"
@@ -983,8 +1459,192 @@
     "nav": "White label development",
     "translatedAt": "2026-11-29"
   },
+  "ru/about": {
+    "nav": "О нас",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/for-agencies": {
+    "nav": "Агентствам",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/home": {
+    "nav": "Главная",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/industries": {
+    "nav": "Отрасли",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/industries--beauty-and-ecommerce": {
+    "nav": "Бьюти и e-commerce",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/industries--food-and-hospitality": {
+    "nav": "Еда и гостеприимство",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/industries--healthcare": {
+    "nav": "Медицина",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/industries--home-and-local-services": {
+    "nav": "Бытовые и местные услуги",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/industries--professional-services": {
+    "nav": "Профессиональные услуги",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/outsource-video-editing": {
+    "nav": "Аутсорс видеомонтажа",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/pricing": {
+    "nav": "Цены",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services": {
+    "nav": "Услуги",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--ad-creative-design": {
+    "nav": "Рекламные креативы",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--ai-consulting": {
+    "nav": "ИИ-консалтинг",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--ai-creative": {
+    "nav": "ИИ-креативы",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--ai-solutions": {
+    "nav": "ИИ чат-боты и агенты",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--automation-and-crm": {
+    "nav": "Автоматизация и CRM",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--branding-and-design": {
+    "nav": "Брендинг и дизайн",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--campaign-strategy": {
+    "nav": "Стратегия кампаний",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--concept-creation": {
+    "nav": "Креативные концепции",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--copywriting": {
+    "nav": "Копирайтинг",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--custom-platforms-and-apps": {
+    "nav": "Приложения на заказ",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--design-systems": {
+    "nav": "Дизайн-системы",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--ebook-and-report-design": {
+    "nav": "Электронные книги и отчеты",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--email-design": {
+    "nav": "Дизайн email-рассылок",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--illustration-design": {
+    "nav": "Иллюстрации",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--motion-design": {
+    "nav": "Моушн-дизайн",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--packaging-design": {
+    "nav": "Дизайн упаковки",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--presentation-design": {
+    "nav": "Дизайн презентаций",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--print-design": {
+    "nav": "Дизайн полиграфии",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--seo-and-search-growth": {
+    "nav": "SEO продвижение",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--social-media-and-email": {
+    "nav": "SMM и email-маркетинг",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--social-media-design": {
+    "nav": "Дизайн для соцсетей",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--ui-ux-design": {
+    "nav": "UI/UX дизайн",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--video-editing-and-ads": {
+    "nav": "Видеомонтаж и реклама",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--website-development": {
+    "nav": "Разработка сайтов",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/services--wordpress-and-shopify": {
+    "nav": "Shopify и WordPress",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/shopify-development-agency": {
+    "nav": "Shopify агентство",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/website-redesign-services": {
+    "nav": "Редизайн сайта",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/wedding-video-editing-services": {
+    "nav": "Свадебный видеомонтаж",
+    "translatedAt": "2026-11-29"
+  },
+  "ru/white-label-web-development": {
+    "nav": "White label разработка",
+    "translatedAt": "2026-11-29"
+  },
   "zh-HK/about": {
     "nav": "關於我們",
+    "translatedAt": "2026-11-29"
+  },
+  "zh-HK/blog--best-shopify-agencies-hong-kong": {
+    "nav": "香港 Shopify 網店設計公司",
+    "translatedAt": "2026-11-29"
+  },
+  "zh-HK/blog--bilingual-website-hong-kong": {
+    "nav": "香港中英雙語網站設計",
+    "translatedAt": "2026-11-29"
+  },
+  "zh-HK/blog--brand-identity-hong-kong-startups": {
+    "nav": "香港初創品牌設計",
+    "translatedAt": "2026-11-29"
+  },
+  "zh-HK/blog--shopify-hong-kong-payments-shipping": {
+    "nav": "Shopify 香港付款與運送",
+    "translatedAt": "2026-11-29"
+  },
+  "zh-HK/blog--video-editing-hong-kong-businesses": {
+    "nav": "香港影片剪接與中英字幕",
     "translatedAt": "2026-11-29"
   },
   "zh-HK/for-agencies": {

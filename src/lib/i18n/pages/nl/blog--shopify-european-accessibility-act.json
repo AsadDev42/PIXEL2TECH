@@ -1,0 +1,250 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-european-accessibility-act",
+  "nav": "Europese toegankelijkheidswet en Shopify",
+  "title": "Europese toegankelijkheidswet en Shopify: wat je moet fixen",
+  "description": "Europese toegankelijkheidswet en Shopify: wie eronder valt, de vrijstelling voor micro-ondernemingen, wat Shopify regelt en wat je in je webshop moet fixen.",
+  "heading": "Europese toegankelijkheidswet en Shopify: wat webshopeigenaren moeten aanpassen",
+  "intro": "Voor wie de Europese toegankelijkheidswet geldt, wie als micro-onderneming is vrijgesteld, wat Shopify al regelt en wat je in je thema, apps en content zelf moet oplossen.",
+  "disclosure": "Dit artikel is algemene informatie voor webshopeigenaren en geen juridisch advies. Pixel2Tech is een studio in Lahore, Pakistan, die werkt voor klanten wereldwijd, waaronder de VS, het VK, Canada en de EU, en biedt de Shopify-ontwikkeldiensten aan die hier genoemd worden.",
+  "keyTakeaways": [
+    "De European Accessibility Act geldt sinds 28 juni 2025 voor e-commercediensten die aan consumenten in de EU worden aangeboden. Dat geldt ook voor Shopify-winkels die vanuit het VK, de VS of waar dan ook worden gerund.",
+    "Een micro-onderneming is vrijgesteld voor haar diensten. De richtlijn omschrijft die als minder dan 10 medewerkers en een jaaromzet of balanstotaal van maximaal EUR 2 miljoen.",
+    "Shopify zegt dat het werkt aan naleving van de wet voor zijn eigen e-commercediensten en test de checkout tegen WCAG 2.2 A en AA. Je themacode, apps en content blijven jouw verantwoordelijkheid.",
+    "Naast een toegankelijke webshop vraagt de wet om schriftelijke informatie over hoe je dienst aan de eisen voldoet, opgenomen in je algemene voorwaarden of een gelijkwaardig document.",
+    "Pak het in deze volgorde aan. Eerst templates, dan productcontent, dan apps, dan de pagina met toegankelijkheidsinformatie, en test opnieuw na elke wijziging aan thema of app."
+  ],
+  "sections": [
+    {
+      "heading": "Geldt de Europese toegankelijkheidswet voor jouw Shopify-winkel?",
+      "definition": "De European Accessibility Act (Richtlijn (EU) 2019/882), in het Nederlands de Europese toegankelijkheidswet, is een EU-wet met gedeelde toegankelijkheidseisen voor bepaalde producten en diensten, waaronder e-commercediensten die aan consumenten in de EU worden verkocht.",
+      "paragraphs": [
+        "Ja, als je webshop aan consumenten in de EU verkoopt en je bedrijf groter is dan een micro-onderneming. Sinds 28 juni 2025 moeten e-commercediensten voor EU-consumenten voldoen aan de toegankelijkheidseisen van de wet. Heel kleine bedrijven zijn vrijgesteld voor hun diensten.",
+        "Je vestigingsplaats haalt je er niet buiten. De richtlijn omschrijft een dienstverlener als iedereen die een dienst op de EU-markt levert of aan consumenten in de EU aanbiedt. Een Shopify-winkel in Manchester of Chicago die naar Duitsland en Frankrijk verzendt, biedt een dienst aan EU-consumenten aan.",
+        "De richtlijn omschrijft e-commercediensten als diensten die op afstand worden geleverd, via websites en mobiele diensten, op individueel verzoek van een consument, met het oog op het sluiten van een consumentenovereenkomst. Een gewone webshop past in die omschrijving. Deze gids over de Europese toegankelijkheidswet en Shopify laat zien wie is vrijgesteld, wat Shopify al regelt en wat je in je eigen thema, apps en content moet aanpassen."
+      ]
+    },
+    {
+      "heading": "Wie is vrijgesteld, en wie moet wel in actie komen?",
+      "paragraphs": [
+        "De vrijstelling waar webshopeigenaren het vaakst naar vragen, is die voor micro-ondernemingen. Artikel 4, lid 5, van de richtlijn stelt micro-ondernemingen die diensten leveren vrij van de toegankelijkheidseisen en de bijbehorende verplichtingen.",
+        "De richtlijn omschrijft een micro-onderneming als een bedrijf met minder dan 10 personen in dienst en een jaaromzet van maximaal EUR 2 miljoen, of een jaarlijks balanstotaal van maximaal EUR 2 miljoen. Beide delen tellen. Een merk met twee mensen en EUR 3 miljoen omzet kan nog steeds in aanmerking komen als het balanstotaal maximaal EUR 2 miljoen is, en een bedrijf met 12 medewerkers komt helemaal niet in aanmerking.",
+        "De wet is geschreven rond consumenten. De richtlijn omschrijft een consument als iemand die koopt voor doeleinden buiten zijn handel, bedrijf, ambacht of beroep. Verkoopt je webshop alleen aan zakelijke kopers, dan ligt jouw situatie anders, maar de meeste winkels die zich B2B noemen, krijgen ook bestellingen van consumenten. Verkoop je aan allebei, vraag dan een jurist om advies."
+      ],
+      "table": {
+        "caption": "Hoe de Europese toegankelijkheidswet uitpakt voor gangbare Shopify-situaties",
+        "headers": ["Jouw situatie", "Waarschijnlijke positie", "Wat je doet"],
+        "rows": [
+          [
+            "Webshop in de EU die aan EU-consumenten verkoopt, 10 of meer medewerkers",
+            "Valt eronder",
+            "Laat de webshop auditen en verbeteren, en publiceer daarna toegankelijkheidsinformatie"
+          ],
+          [
+            "Webshop in het VK of de VS die naar EU-consumenten verzendt",
+            "Valt eronder als dienst die aan EU-consumenten wordt aangeboden",
+            "Hetzelfde als hierboven, voor de winkel die je EU-klanten gebruiken"
+          ],
+          [
+            "Minder dan 10 medewerkers en een omzet of balanstotaal van maximaal EUR 2 miljoen",
+            "Vrijgesteld voor diensten",
+            "Aanpassen is vrijwillig, maar helpt je verkoop en je positie als je groeit"
+          ],
+          [
+            "Webshop die alleen groothandel aan zakelijke klanten doet",
+            "De wet is geschreven rond consumenten",
+            "Vraag juridisch advies als consumenten ook kunnen bestellen"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Houd rekening met groei",
+        "body": "De vrijstelling hangt af van je personeelsbestand en financiën op dat moment. Een merk dat de tiende medewerker aanneemt of over de financiële grenzen gaat, kan alsnog onder de wet vallen. Toegankelijkheidsverbeteringen zijn goedkoper als ze in een themabouw of redesign worden meegenomen dan wanneer je ze onder tijdsdruk moet toevoegen."
+      }
+    },
+    {
+      "heading": "Welke data tellen: 2025, 2030 en de vijfjaarsregel",
+      "paragraphs": [
+        "Artikel 31 verplichtte EU-landen om hun nationale wetten uiterlijk 28 juni 2022 vast te stellen en ze vanaf 28 juni 2025 toe te passen. Elk land handhaaft de wet via een eigen wet. In Duitsland is dat bijvoorbeeld het Barrierefreiheitsstärkungsgesetz (BFSG), en de richtlijnen van de Duitse overheid noemen webshops expliciet bij de diensten die eronder vallen.",
+        "Artikel 32 bevat een overgangsperiode die eindigt op 28 juni 2030. Tijdens die periode mogen dienstverleners producten blijven gebruiken die ze vóór 28 juni 2025 rechtmatig gebruikten om vergelijkbare diensten te leveren. Dienstencontracten die vóór die datum zijn gesloten, mogen ongewijzigd doorlopen tot ze aflopen, maar niet langer dan vijf jaar na die datum.",
+        "Lees de overgangsregeling strikt. De richtlijn omschrijft een product als goederen die via een productieproces zijn gemaakt, dus 2030 is geen algemeen uitstel voor je webwinkel. Wil je erop vertrouwen, vraag dan eerst advies over jouw situatie."
+      ]
+    },
+    {
+      "heading": "Wat vraagt de wet van een webshop?",
+      "paragraphs": [
+        "Bijlage I van de richtlijn vraagt dienstverleners om websites en mobiele apps toegankelijk te maken door ze waarneembaar, bedienbaar, begrijpelijk en robuust te maken. Dat zijn de vier principes van de Web Content Accessibility Guidelines (WCAG). Bijlage I bevat ook extra punten voor e-commercediensten."
+      ],
+      "bullets": [
+        "Geef de toegankelijkheidsinformatie over de producten die je verkoopt, als de verantwoordelijke marktdeelnemer die aanlevert.",
+        "Maak identificatie-, beveiligings- en betaalfuncties waarneembaar, bedienbaar, begrijpelijk en robuust.",
+        "Maak identificatiemethoden, elektronische handtekeningen en betaaldiensten op dezelfde manier toegankelijk.",
+        "Zorg dat tekst leesbaar is voor mensen met een visuele beperking.",
+        "Publiceer informatie over hoe je dienst aan de eisen voldoet, zoals beschreven in de volgende secties."
+      ],
+      "subsections": [
+        {
+          "heading": "Tegen welke technische norm moet je testen?",
+          "paragraphs": [
+            "Diensten die voldoen aan een geharmoniseerde norm die in het Publicatieblad van de EU is opgenomen, worden geacht te voldoen aan de eisen die die norm dekt. Voor websites is dat EN 301 549. Versie 3.2.1 uit 2021, gebaseerd op WCAG 2.1, is de versie die per november 2026 geldt.",
+            "De Ierse National Disability Authority meldde dat EN 301 549 V4.1.1 op 2 september 2026 is gepubliceerd. Die versie verhoogt de basis voor het web naar WCAG 2.2 niveau AA en koppelt de clausules aan de wet. Volgens de Authority werd opname in het Publicatieblad verwacht op 16 december 2026, en zij adviseerde organisaties om nu al op WCAG 2.2 AA te plannen. Dat is ook het doel dat wij voor Shopify-werk hanteren."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wat Shopify regelt en wat bij jou blijft",
+      "paragraphs": [
+        "In de [toegankelijkheidsverklaring](https://www.shopify.com/accessibility) van Shopify staat dat het werkt aan naleving van toegankelijkheidsnormen, ook voor zijn eigen e-commercediensten die onder de European Accessibility Act vallen. Shopify gebruikt WCAG 2.2 als leidraad en vermeldt dat de checkout is getest tegen WCAG 2.2 A en AA.",
+        "Dezelfde verklaring stelt dat merchants volledige controle hebben over hun themacode. De [helppagina van Shopify over toegankelijkheid in thema's](https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility) voegt eraan toe dat het volgen van de richtlijnen alleen geen volledig toegankelijke webshop garandeert. Een nette checkout helpt een klant niet die je winkelwagenlade niet met een toetsenbord kan openen."
+      ],
+      "table": {
+        "caption": "Wie elk onderdeel van een Shopify-winkel beheert",
+        "headers": ["Onderdeel", "Wie het beheert", "Jouw actie"],
+        "rows": [
+          [
+            "Checkout",
+            "Shopify, plus je branding en eventuele checkout-extensies",
+            "Houd merkkleuren leesbaar en test je eigen extensies"
+          ],
+          [
+            "Themetemplates en secties",
+            "Jij en je developer",
+            "Controleer koppen, focus, contrast, toetsenbordgebruik en formulieren"
+          ],
+          [
+            "Apps en app-embeds",
+            "De appontwikkelaars die je kiest",
+            "Test elke app met een toetsenbord en een schermlezer"
+          ],
+          [
+            "Productafbeeldingen, video, maattabellen, pdf's",
+            "Jij",
+            "Alt-tekst, ondertiteling en tekstversies van content die alleen uit beeld bestaat"
+          ],
+          [
+            "Pagina met toegankelijkheidsinformatie",
+            "Jij",
+            "Schrijf hem, link ernaar vanuit de footer en houd hem actueel"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Checklist Europese toegankelijkheidswet voor Shopify, in volgorde van aanpak",
+      "paragraphs": [
+        "Pak eerst de gedeelde templates aan, want één fix daar herstelt elke pagina die ze gebruikt. Onze [Shopify-toegankelijkheidschecklist](/blog/shopify-ada-compliance-checklist) behandelt elke WCAG-check in detail. De lijst hieronder is de volgorde die wij voor EU-webshops aanhouden."
+      ],
+      "bullets": [
+        "Thema-basis. Eén H1 per pagina, koppen in de juiste volgorde, zichtbare focus op elke link en knop, een skiplink, en bodytekst met een contrastverhouding van minstens 4,5 op 1, wat de helppagina van Shopify ook aanraadt.",
+        "Navigatie. Menu's, megamenu's, zoeken en de land- en taalkiezers werken allemaal met Tab, Enter, spatie en Escape.",
+        "Productpagina's. Variantkiezers en kleurstalen hebben tekstlabels, kortingsprijzen worden als tekst voorgelezen en afbeeldingen hebben alt-tekst die het product beschrijft.",
+        "Winkelwagenlade en pop-ups. De focus gaat naar de lade als die opent, blijft daar tot hij sluit en keert terug naar de knop die hem opende.",
+        "Apps. Reviewwidgets, chat, upsells en e-mailpop-ups zijn met een toetsenbord te bereiken en te sluiten. Verwijder apps die je niet meer gebruikt, samen met de code die ze achterlaten.",
+        "Account, inloggen en betalen. Inlogformulieren hebben labels en duidelijke foutmeldingen, en niets in de flow leunt alleen op een puzzel of geheugentest.",
+        "Content. Maattabellen en ingrediëntenlijsten bestaan als tekst, productvideo's hebben ondertiteling en pdf's hebben een toegankelijke versie.",
+        "Talen. Controleer elke gepubliceerde taal, want vertaalde knopteksten en alt-teksten kunnen ontbreken, ook als de Engelse winkel in orde is."
+      ]
+    },
+    {
+      "heading": "Zo schrijf je de toegankelijkheidsinformatie die de wet vraagt",
+      "paragraphs": [
+        "Artikel 13 en bijlage V vragen dienstverleners uit te leggen hoe de dienst aan de toegankelijkheidseisen voldoet. De informatie hoort in je algemene voorwaarden of een gelijkwaardig document, moet openbaar zijn in schriftelijke en mondelinge vorm, ook in formaten die mensen met een beperking kunnen gebruiken, en moet beschikbaar blijven zolang de dienst draait.",
+        "Bijlage V somt op wat er waar relevant in moet staan. Dat is een algemene beschrijving van de dienst in toegankelijke formaten, de uitleg die nodig is om te begrijpen hoe de dienst werkt, en een beschrijving van hoe aan de relevante eisen wordt voldaan.",
+        "Voor de meeste Shopify-winkels werkt een aparte toegankelijkheidspagina goed, gelinkt vanuit de footer en genoemd in je voorwaarden. Houd het feitelijk en beloof geen volledige naleving die je niet hebt getest."
+      ],
+      "bullets": [
+        "De norm waartegen je test, bijvoorbeeld WCAG 2.2 niveau AA.",
+        "Hoe de winkel werkt voor gebruikers van een toetsenbord of schermlezer, in gewone taal.",
+        "Bekende tekortkomingen, met een datum voor elke fix.",
+        "Een contactmogelijkheid voor toegankelijkheidsproblemen die niet van één kanaal afhangt.",
+        "De datum van je laatste controle, en een versie in elke taal die je winkel publiceert."
+      ]
+    },
+    {
+      "heading": "Kun je een beroep doen op de uitzondering voor onevenredige last?",
+      "paragraphs": [
+        "Artikel 14 zegt dat de eisen alleen gelden als ze de dienst niet fundamenteel veranderen en geen onevenredige last opleggen. Wil je daarop vertrouwen, dan moet je jouw situatie toetsen aan de criteria in bijlage VI, die beoordeling vastleggen, de resultaten bewaren tot vijf jaar nadat je de dienst voor het laatst hebt geleverd, en op verzoek een kopie aan de autoriteiten geven.",
+        "Dienstverleners die zich op de uitzondering beroepen, moeten de beoordeling vernieuwen als de dienst verandert, als een autoriteit daarom vraagt en minstens elke vijf jaar. Andere bedrijven dan micro-ondernemingen moeten ook de autoriteiten inlichten in elk land waar ze de dienst leveren. Je kunt er geen beroep op doen als je externe financiering ontvangt om de toegankelijkheid te verbeteren.",
+        "Voor een gemiddelde webshop is de uitzondering een smal vangnet. De meeste fixes zijn template- en contentwerk dat in normaal themaonderhoud past. Plan dus om de winkel te verbeteren en bewaar de uitzondering voor echte randgevallen die je jurist heeft bekeken."
+      ]
+    },
+    {
+      "heading": "Waar Pixel2Tech je helpt",
+      "paragraphs": [
+        "We auditen en verbeteren Shopify-thema's voor merken die verkopen in de EU, het VK en de VS. Op onze pagina [Shopify development agency](/shopify-development-agency) lees je hoe we themawerk aanpakken, en onze [website redesign services](/website-redesign-services) zijn er voor winkels die een nieuw thema nodig hebben waarin toegankelijkheid vanaf het begin is meegenomen. Verkoopt je winkel ook in meerdere talen of valuta's, dan behandelt onze gids over [internationaal verkopen met Shopify](/blog/sell-internationally-on-shopify) de inrichting per markt. Voor een offerte voor een audit kun je [contact met ons opnemen](/contact) met de URL van je webshop."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Geldt de European Accessibility Act voor een Shopify-winkel in het VK of de VS?",
+      "a": "Dat kan. De richtlijn geldt voor elke aanbieder die een dienst aan consumenten in de EU aanbiedt, dus een winkel in het VK of de VS die aan EU-consumenten verkoopt en naar hen verzendt, valt eronder, tenzij het een micro-onderneming is. De eigen toegankelijkheidsregels van het VK vallen onder aparte wetgeving. Komen de meeste EU-bestellingen via één winkel binnen, begin je audit dan daar."
+    },
+    {
+      "q": "Is er een Shopify-app die mijn winkel laat voldoen aan de Europese toegankelijkheidswet?",
+      "a": "Geen enkele app kan dat in zijn eentje. De eisen gaan over je themacode, app-embeds, productcontent, checkout-extensies en de toegankelijkheidsinformatie die je publiceert. Een scan-app kan je helpen problemen te vinden, en sommige fixes vragen een developer. Wees voorzichtig met tools die directe naleving beloven en toets hun claims aan een handmatige test met toetsenbord en schermlezer."
+    },
+    {
+      "q": "Wat telt als micro-onderneming onder de European Accessibility Act?",
+      "a": "De richtlijn omschrijft een micro-onderneming als een bedrijf met minder dan 10 medewerkers en een jaaromzet van maximaal EUR 2 miljoen, of een jaarlijks balanstotaal van maximaal EUR 2 miljoen. Micro-ondernemingen die diensten leveren, zijn voor die diensten vrijgesteld van de toegankelijkheidseisen. De toets gaat over je bedrijf zoals het nu is, dus controleer hem opnieuw als je groeit."
+    },
+    {
+      "q": "Aan welke WCAG-versie moet een Shopify-winkel voldoen voor de EU?",
+      "a": "De geldende geharmoniseerde norm, EN 301 549 V3.2.1, is gebaseerd op WCAG 2.1. Versie 4.1.1, gepubliceerd in september 2026, gaat naar WCAG 2.2 niveau AA, en de Ierse National Disability Authority verwachtte opname in het Publicatieblad in december 2026. Bouwen volgens WCAG 2.2 AA dekt beide versies, en het is wat Shopify voor zijn checkout gebruikt."
+    },
+    {
+      "q": "Waar publiceert een Shopify-winkel zijn toegankelijkheidsinformatie?",
+      "a": "De richtlijn vraagt om die informatie in je algemene voorwaarden of een gelijkwaardig document, in schriftelijke en mondelinge vorm en in toegankelijke formaten. Veel winkels maken een aparte toegankelijkheidspagina, linken ernaar vanuit de footer en verwijzen ernaar in de voorwaarden. Vermeld de norm waartegen je test, bekende tekortkomingen, een contactmogelijkheid en de datum van je laatste controle."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Shopify development agency", "to": "/shopify-development-agency" },
+    { "label": "Website redesign services", "to": "/website-redesign-services" },
+    { "label": "Websiteontwikkeling", "to": "/services/website-development" },
+    {
+      "label": "Shopify-toegankelijkheidschecklist",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Internationaal verkopen met Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Achtergebleven Shopify-appcode verwijderen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Richtlijn (EU) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+    },
+    {
+      "label": "Europese Commissie: European Accessibility Act",
+      "href": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en"
+    },
+    {
+      "label": "National Disability Authority (Ierland): EN 301 549 V4.1.1 published",
+      "href": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "label": "Bundesregierung: Wissen zum Barrierefreiheitsstärkungsgesetz",
+      "href": "https://www.bundesregierung.de/breg-de/aktuelles/barrierefreiheitsstaerkungsgesetz-2353790"
+    },
+    {
+      "label": "Shopify: Accessibility statement",
+      "href": "https://www.shopify.com/accessibility"
+    },
+    {
+      "label": "Shopify Help Center: Accessibility in themes",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility"
+    }
+  ],
+  "cta": {
+    "title": "Maak je Shopify-winkel klaar voor EU-klanten",
+    "body": "Stuur ons de URL van je webshop en de markten waarin je verkoopt. We testen je belangrijkste templates met toetsenbord en schermlezer, zetten de fixes op volgorde van prioriteit en maken een offerte voor het themawerk."
+  },
+  "translatedAt": "2026-11-29"
+}

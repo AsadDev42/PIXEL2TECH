@@ -23,7 +23,7 @@ const inventory = JSON.parse(
 
 test("locales are valid, unique and only the served markets", () => {
   const codes = i18n.LOCALES.map((locale) => locale.code);
-  assert.deepEqual(codes, ["en", "es", "de", "fr", "it", "nl", "ja", "zh-HK"]);
+  assert.deepEqual(codes, ["en", "es", "de", "fr", "it", "nl", "ja", "zh-HK", "ru", "ar"]);
   assert.equal(new Set(i18n.LOCALES.map((locale) => locale.segment)).size, codes.length);
   for (const locale of i18n.LOCALES) {
     assert.equal(Intl.getCanonicalLocales(locale.code)[0], locale.code);

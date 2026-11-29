@@ -1,0 +1,259 @@
+{
+  "kind": "article",
+  "path": "/blog/european-accessibility-act-website-checklist",
+  "nav": "BFSG-Checkliste für Websites",
+  "title": "BFSG-Checkliste: Barrierefreie Website für KMU",
+  "description": "BFSG-Checkliste für kleine Unternehmen: Prüfen Sie Anwendungsbereich und Kleinstunternehmen-Test, dann Seiten, Formulare, Zahlung und Erklärung.",
+  "heading": "BFSG-Checkliste: European Accessibility Act und Ihre Website als kleines Unternehmen",
+  "intro": "Prüfen Sie, ob das EU-Barrierefreiheitsgesetz Ihre Website erfasst, machen Sie den Kleinstunternehmen-Test und beheben Sie dann Seiten, Formulare, Zahlungen und Ihre Seite zur Barrierefreiheit.",
+  "disclosure": "Dieser Artikel ist eine allgemeine Information und keine Rechtsberatung. Pixel2Tech ist ein Studio in Lahore, Pakistan, das weltweit mit Kunden arbeitet, darunter in den USA, Großbritannien, Kanada und der EU, und die hier erwähnten Website-Leistungen anbietet.",
+  "keyTakeaways": [
+    "Der European Accessibility Act erfasst bestimmte Dienstleistungen, die an Verbraucher in der EU verkauft werden. Für die meisten kleinen Unternehmen zählt davon der E-Commerce, also jede Website, auf der ein Verbraucher online einen Vertrag schließen kann.",
+    "Kleinstunternehmen, die Dienstleistungen erbringen, sind ausgenommen. Die Richtlinie definiert sie als Unternehmen mit weniger als 10 Beschäftigten und einem Jahresumsatz oder einer Jahresbilanzsumme von höchstens 2 Mio. EUR.",
+    "Testen Sie nach WCAG 2.2 Level AA. Die harmonisierte Norm EN 301 549 wechselt auf diesen Standard, und wer nach 2.2 baut, deckt auch die ältere Basis 2.1 ab.",
+    "Formulare, Login und Zahlungsschritte verursachen auf kleinen Websites die meisten Fehler, und der Act nennt Identifizierungs-, Sicherheits- und Zahlungsfunktionen ausdrücklich.",
+    "Veröffentlichen Sie Barrierefreiheitsinformationen in Ihren AGB oder auf einer gleichwertigen Seite und richten Sie eine Routine ein, damit die Website nach jeder Inhalts- oder Designänderung barrierefrei bleibt."
+  ],
+  "sections": [
+    {
+      "heading": "Gilt der European Accessibility Act (BFSG) für Ihre Website?",
+      "definition": "Der European Accessibility Act (Richtlinie (EU) 2019/882) legt EU-weite Barrierefreiheitsanforderungen für bestimmte Produkte und Dienstleistungen fest. Für Dienstleistungen an Verbraucher gilt er seit dem 28. Juni 2025.",
+      "paragraphs": [
+        "Er gilt, wenn Ihre Website eine im Act genannte Dienstleistung wie E-Commerce für Verbraucher in der EU erbringt und Ihr Unternehmen kein Kleinstunternehmen ist. In Deutschland setzt das Barrierefreiheitsstärkungsgesetz (BFSG) den Act um. Ein Onlineshop, eine Buchungsseite mit Bezahlung oder eine Anmeldung für ein kostenpflichtiges Abo zählen in der Regel dazu. Eine reine Informationswebsite ist für sich genommen keine genannte Dienstleistung.",
+        "Die genannten Dienstleistungen sind elektronische Kommunikation, Zugang zu audiovisuellen Mediendiensten, einige Personenbeförderungsdienste, Bankdienstleistungen für Verbraucher, E-Books und E-Commerce. Die Richtlinie definiert E-Commerce-Dienste als Dienstleistungen, die im Fernabsatz über Websites und mobile Apps auf Anfrage eines Verbrauchers erbracht werden, um einen Verbrauchervertrag abzuschließen.",
+        "Diese BFSG-Checkliste beantwortet die Website-Fragen, die sich kleine Unternehmen zum European Accessibility Act stellen, egal auf welcher Plattform die Website läuft. Wenn Ihre Website auf Shopify läuft, beschreibt die Seite unserer [Shopify-Agentur](/shopify-development-agency) die shopspezifische Theme-Arbeit."
+      ]
+    },
+    {
+      "heading": "Prüfen Sie, ob Ihre Website erfasst ist",
+      "paragraphs": [
+        "Beginnen Sie mit dem, was Besucher auf der Website tun können, nicht mit der Plattform oder der Größe der Website. Die Frage ist, ob ein Verbraucher online einen Vertrag mit Ihnen schließen kann.",
+        "Ihr Firmensitz entscheidet das nicht. Die Richtlinie erfasst jeden Anbieter, der Verbrauchern in der EU eine Dienstleistung anbietet. Ein Unternehmen aus Großbritannien oder den USA, das online an Verbraucher in der EU verkauft, ist also in derselben Lage wie ein Unternehmen aus der EU."
+      ],
+      "table": {
+        "caption": "Wie der Act voraussichtlich auf typische Websites kleiner Unternehmen anwendbar ist",
+        "headers": ["Art der Website", "Wahrscheinliche Einordnung", "Nächster Schritt"],
+        "rows": [
+          [
+            "Onlineshop, der an Verbraucher in der EU verkauft",
+            "Erfasst als E-Commerce-Dienst",
+            "Die ganze Checkliste durcharbeiten"
+          ],
+          [
+            "Buchungsseite, auf der Verbraucher buchen und bezahlen",
+            "Wahrscheinlich erfasst, weil online ein Verbrauchervertrag geschlossen wird",
+            "Mit einem Anwalt bestätigen, dann die Checkliste durcharbeiten"
+          ],
+          [
+            "Unternehmenswebsite mit Kontaktformular",
+            "Für sich genommen keine genannte Dienstleistung",
+            "Barrierefreiheit hilft trotzdem jedem Besucher, nutzen Sie die Checkliste als gute Praxis"
+          ],
+          [
+            "Reine B2B-Website ohne Verkauf an Verbraucher",
+            "Der Act ist auf Verbraucher ausgerichtet",
+            "Lassen Sie sich beraten, wenn Verbraucher kaufen können"
+          ],
+          [
+            "Öffentliche Stelle",
+            "Erfasst von der separaten Web Accessibility Directive",
+            "Folgen Sie Ihren nationalen Regeln für den öffentlichen Sektor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Machen Sie den Kleinstunternehmen-Test",
+      "paragraphs": [
+        "Artikel 4 Absatz 5 nimmt Kleinstunternehmen, die Dienstleistungen erbringen, von den Barrierefreiheitsanforderungen und den damit verbundenen Pflichten aus. Die Richtlinie definiert ein Kleinstunternehmen als Unternehmen, das weniger als 10 Personen beschäftigt und einen Jahresumsatz von höchstens 2 Mio. EUR oder eine Jahresbilanzsumme von höchstens 2 Mio. EUR hat.",
+        "Lesen Sie den Test genau. Die Grenze bei den Beschäftigten gilt immer, und nur eine der beiden finanziellen Grenzen muss eingehalten werden. Ein Unternehmen mit neun Personen und 2,5 Mio. EUR Umsatz fällt trotzdem darunter, wenn seine Bilanzsumme höchstens 2 Mio. EUR beträgt.",
+        "Das deutsche Gesetz zeigt, wie Länder das beschreiben. Die Informationen der Bundesregierung zum Barrierefreiheitsstärkungsgesetz sagen, dass Barrierefreiheit für die Dienstleistungen solcher Unternehmen freiwillig ist. Wenn Sie nahe an den Grenzen liegen, planen Sie so, als würden Sie sie überschreiten. Korrekturen während eines Redesigns kosten weniger als Korrekturen unter Druck."
+      ]
+    },
+    {
+      "heading": "Wählen Sie den Standard, nach dem Sie testen",
+      "paragraphs": [
+        "Der Act formuliert seine Anforderungen allgemein. Anhang I verlangt Websites und mobile Apps, die wahrnehmbar, bedienbar, verständlich und robust sind. Die Details kommen aus der harmonisierten Norm EN 301 549. Bei Dienstleistungen, die einer im Amtsblatt genannten Version entsprechen, wird vermutet, dass sie die davon abgedeckten Anforderungen erfüllen.",
+        "Die im November 2026 geltende Version ist V3.2.1, die auf WCAG 2.1 basiert. Die irische National Disability Authority meldete, dass V4.1.1 am 2. September 2026 veröffentlicht wurde, die Basis für Websites auf WCAG 2.2 Level AA anhebt und voraussichtlich am 16. Dezember 2026 im Amtsblatt genannt wird. WCAG 2.2 wurde am 5. Oktober 2023 eine W3C-Empfehlung.",
+        "Unser Rat ist einfach: Testen Sie nach WCAG 2.2 Level AA. Damit decken Sie die alte und die neue Basis ab und machen die Arbeit nur einmal."
+      ]
+    },
+    {
+      "heading": "Arbeiten Sie die BFSG-Checkliste für Ihre Website durch",
+      "paragraphs": [
+        "Gruppieren Sie die Prüfungen nach den vier Prinzipien, die der Act nennt. Jeder Punkt unten entspricht einem WCAG-Erfolgskriterium. Testen Sie die Startseite, eine Seite pro Template, jedes Formular und den gesamten Kauf- oder Buchungsablauf.",
+        "Einen ersten Durchgang schaffen Sie an einem Nachmittag selbst. Lassen Sie einen kostenlosen automatischen Scanner über jedes Template laufen. Legen Sie dann die Maus weg und bewegen Sie sich mit Tab, Umschalt und Tab, Enter, Leertaste und Escape durch die Website. Zoomen Sie den Browser danach auf 200 Prozent und wiederholen Sie den Kauf- oder Buchungsablauf auf einem Smartphone. Notieren Sie jede Stelle, an der Sie nicht weiterkommen, mit der Seitenadresse und der gedrückten Taste. Diese Liste braucht ein Entwickler, um die Korrekturen anzubieten, und sie zeigt Probleme, die ein automatischer Scan nicht sieht."
+      ],
+      "subsections": [
+        {
+          "heading": "Wahrnehmbar",
+          "paragraphs": [
+            "Menschen müssen die Inhalte in irgendeiner Form sehen oder hören können, unabhängig von ihrem Seh- oder Hörvermögen."
+          ],
+          "bullets": [
+            "Jedes aussagekräftige Bild hat einen Alt-Text, und dekorative Bilder sind so markiert, dass Screenreader sie überspringen.",
+            "Text hat ein Kontrastverhältnis von mindestens 4,5 zu 1, bei großem Text 3 zu 1.",
+            "Aufgezeichnete Videos mit Ton haben Untertitel.",
+            "Text lässt sich auf 200 Prozent vergrößern, ohne dass Inhalte abgeschnitten werden.",
+            "Seiten brechen bei schmaler Breite ohne seitliches Scrollen um.",
+            "Farbe ist nie der einzige Weg, eine Information zu zeigen, zum Beispiel bei Fehlermeldungen oder beim Lagerstatus."
+          ]
+        },
+        {
+          "heading": "Bedienbar",
+          "paragraphs": [
+            "Alles muss ohne Maus funktionieren, und nichts darf sich so bewegen oder blinken, dass Menschen es nicht stoppen können."
+          ],
+          "bullets": [
+            "Jeder Link, Button, jedes Menü und Formular funktioniert allein mit der Tastatur.",
+            "Der Tastaturfokus ist immer sichtbar und wird nie ganz von einem fixierten Header oder Cookie-Banner verdeckt.",
+            "Der Fokus kann jede Komponente wieder verlassen, auch Popups und eingebettete Widgets.",
+            "Slider und bewegte Inhalte, die länger als fünf Sekunden laufen, lassen sich pausieren.",
+            "Alles, was Ziehen nutzt, funktioniert auch mit einem einzelnen Klick oder Tippen.",
+            "Klick- und Tippflächen sind mindestens 24 mal 24 CSS-Pixel groß oder haben genug Abstand um sich herum."
+          ]
+        },
+        {
+          "heading": "Verständlich",
+          "paragraphs": [
+            "Besucher müssen den Inhalten folgen und Formulare ausfüllen können, ohne zu raten."
+          ],
+          "bullets": [
+            "Die Seite gibt ihre Sprache an, und jede Sprachversion gibt ihre eigene an.",
+            "Jedes Formularfeld hat ein sichtbares Label und klare Anweisungen.",
+            "Fehler werden im Text neben dem Feld beschrieben, mit einem Hinweis zur Behebung.",
+            "Hilfelinks wie Kontaktdaten oder Chat stehen auf jeder Seite an derselben Stelle.",
+            "Niemand muss dieselben Angaben in einem Ablauf zweimal eingeben."
+          ]
+        },
+        {
+          "heading": "Robust",
+          "paragraphs": [
+            "Der Code muss mit Browsern und assistiven Technologien funktionieren, heute und wenn sie sich ändern."
+          ],
+          "bullets": [
+            "Seiten nutzen echte Überschriften, Listen, Buttons und Links statt gestalteter Boxen.",
+            "Eigene Widgets wie Tabs, Akkordeons und Datumsauswahlen geben Screenreadern Name, Rolle und Zustand weiter.",
+            "Sie prüfen wichtige Seiten stichprobenartig mit einem Screenreader, etwa NVDA unter Windows oder VoiceOver auf Mac oder iPhone."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prüfen Sie Login, Sicherheit und Zahlung",
+      "paragraphs": [
+        "Anhang I enthält zusätzliche Punkte für E-Commerce-Dienste. Identifizierungs-, Sicherheits- und Zahlungsfunktionen müssen wahrnehmbar, bedienbar, verständlich und robust sein, ebenso Identifizierungsmethoden, elektronische Signaturen und Zahlungsdienste. Hier scheitern viele kleine Websites, weil diese Schritte oft von Drittanbietern stammen.",
+        "WCAG 2.2 ergänzt eine passende Regel. Ein Login-Schritt sollte nicht davon abhängen, dass man sich etwas merkt, etwas löst oder abschreibt, außer es gibt eine Alternative, zum Beispiel dass Passwortmanager das Feld ausfüllen dürfen."
+      ],
+      "bullets": [
+        "Erlauben Sie Einfügen und Autofill in Login- und Passwortfeldern.",
+        "Geben Sie jedem CAPTCHA eine barrierefreie Alternative oder ersetzen Sie es durch eine Prüfung ohne Rätsel.",
+        "Warnen Sie Menschen, bevor eine Sitzung abläuft, und lassen Sie sie verlängern.",
+        "Testen Sie die Seiten Ihres Zahlungsanbieters mit der Tastatur, auch ein eventuelles Popup zur Kartenprüfung.",
+        "Fordern Sie von Ihren Anbietern für Buchung, Zahlung und Formulare deren Konformitätsberichte zur Barrierefreiheit an und bewahren Sie die Antworten auf."
+      ]
+    },
+    {
+      "heading": "Veröffentlichen Sie Ihre Barrierefreiheitsinformationen",
+      "paragraphs": [
+        "Artikel 13 und Anhang V verlangen von Dienstleistungserbringern zu erklären, wie ihr Dienst die Barrierefreiheitsanforderungen erfüllt. Die Informationen gehören in Ihre Allgemeinen Geschäftsbedingungen oder ein gleichwertiges Dokument. Sie müssen schriftlich und mündlich öffentlich zugänglich sein, auch in Formaten, die Menschen mit Behinderungen nutzen können, und so lange verfügbar bleiben, wie der Dienst angeboten wird.",
+        "Anhang V verlangt eine allgemeine Beschreibung des Dienstes in barrierefreien Formaten, die Erklärungen, die zum Verständnis seiner Funktionsweise nötig sind, und eine Beschreibung, wie die relevanten Anforderungen erfüllt werden. Eine klare Seite zur Barrierefreiheit, die im Footer verlinkt und in Ihren AGB genannt wird, ist der einfachste Weg dorthin."
+      ],
+      "bullets": [
+        "Der Standard, nach dem Sie testen, zum Beispiel WCAG 2.2 Level AA.",
+        "Wie der Dienst für Nutzer von Tastatur, Screenreader und Bildschirmlupe funktioniert.",
+        "Bekannte Lücken und ein Datum für die Behebung jeder einzelnen.",
+        "Ein Kontaktweg für Probleme mit der Barrierefreiheit, mit mindestens zwei Kanälen.",
+        "Das Datum der letzten Prüfung, in jeder Sprache, in der die Website veröffentlicht ist."
+      ]
+    },
+    {
+      "heading": "Halten Sie die Website nach dem Launch barrierefrei",
+      "paragraphs": [
+        "Artikel 13 verlangt von Dienstleistungserbringern außerdem Verfahren, die den Dienst bei Änderungen konform halten, und Korrekturmaßnahmen, wenn er es nicht ist. Ist ein Dienst nicht konform, muss der Anbieter die zuständigen Behörden in jedem Land informieren, in dem er angeboten wird, mit Angaben zum Problem und zur Behebung.",
+        "Die meisten Probleme kommen durch alltägliche Änderungen zurück. Ein neues Banner ohne Alt-Text, ein Update des Formular-Plugins oder ein neues Chat-Widget kann die Arbeit von Monaten an einem Tag zunichtemachen."
+      ],
+      "bullets": [
+        "Nehmen Sie eine Barrierefreiheitsprüfung in Ihre Veröffentlichungsroutine auf, mit Alt-Texten, Überschriften, Linktexten und Untertiteln.",
+        "Testen Sie Templates nach jedem Theme-, Plugin- oder App-Update erneut mit der Tastatur.",
+        "Lassen Sie monatlich einen automatischen Scan laufen und machen Sie mindestens einmal im Jahr eine manuelle Prüfung.",
+        "Weisen Sie alle, die die Website bearbeiten, in die Grundlagen ein, und halten Sie einen kurzen schriftlichen Leitfaden bereit.",
+        "Planen Sie Barrierefreiheit in Ihr nächstes Redesign ein, statt sie hinterher zu beheben."
+      ]
+    },
+    {
+      "heading": "Wie Pixel2Tech Sie unterstützt",
+      "paragraphs": [
+        "Wir bauen und beheben Websites für kleine Unternehmen, die in die EU, nach Großbritannien und in die USA verkaufen. Unsere [Website-Entwicklung](/services/website-development) umfasst Neubauten nach WCAG 2.2 AA, und auf der Seite zu unseren [Website-Redesign-Leistungen](/website-redesign-services) erklären wir, wie wir ältere Websites mit eingebauter Barrierefreiheit neu aufbauen. Hintergrund zur US-Seite finden Sie in unserem Leitfaden zur [ADA-Konformität von Websites für kleine Unternehmen](/blog/ada-website-compliance-small-business), und für die Budgetplanung eines Neubaus unseren [Leitfaden zu den Kosten eines Website-Redesigns](/blog/website-redesign-cost-small-business). Für ein Angebot zu einem Audit [kontaktieren Sie uns](/contact) mit Ihrer URL."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Gilt der European Accessibility Act für eine Website, die nur informiert?",
+      "a": "Eine Website, die nur Ihr Unternehmen beschreibt und ein Kontaktformular hat, ist keine der Dienstleistungen, die der Act nennt. Relevant wird der Act, sobald Verbraucher auf der Website einen Vertrag schließen können, zum Beispiel durch Kaufen, Buchen und Bezahlen oder ein Abo. Viele Unternehmen folgen der Checkliste trotzdem, weil barrierefreie Seiten für jeden Besucher besser funktionieren und spätere Nacharbeit sparen."
+    },
+    {
+      "q": "Was muss eine Website nach dem European Accessibility Act erfüllen?",
+      "a": "Sie braucht Seiten und Funktionen, die wahrnehmbar, bedienbar, verständlich und robust sind. In der Praxis heißt das, WCAG Level AA zu erfüllen. E-Commerce-Websites müssen außerdem Login, Sicherheit und Zahlungsschritte barrierefrei gestalten. Sie müssen Informationen darüber veröffentlichen, wie der Dienst die Anforderungen erfüllt, in Ihren AGB oder einem gleichwertigen Dokument, und die Website bei Änderungen konform halten."
+    },
+    {
+      "q": "Sind kleine Unternehmen vom European Accessibility Act ausgenommen?",
+      "a": "Nur Kleinstunternehmen, und nur für Dienstleistungen. Die Richtlinie definiert ein Kleinstunternehmen als Unternehmen mit weniger als 10 Beschäftigten und einem Jahresumsatz von höchstens 2 Mio. EUR oder einer Bilanzsumme von höchstens 2 Mio. EUR. Ein Unternehmen mit 10 oder mehr Beschäftigten ist unabhängig vom Umsatz kein Kleinstunternehmen. Prüfen Sie also beide Teile des Tests."
+    },
+    {
+      "q": "Gilt der European Accessibility Act für Unternehmen aus Großbritannien und den USA?",
+      "a": "Ja, wenn sie Verbrauchern in der EU eine genannte Dienstleistung anbieten. Die Richtlinie definiert einen Dienstleistungserbringer als jeden, der eine Dienstleistung auf dem EU-Markt erbringt oder sie Verbrauchern in der EU anbietet. Ein britischer oder US-amerikanischer Onlineshop, der an Verbraucher in der EU verkauft, ist daher erfasst, außer er ist ein Kleinstunternehmen. Verkäufe in Großbritannien an britische Kunden fallen stattdessen unter britisches Recht."
+    },
+    {
+      "q": "Reicht ein Accessibility-Overlay, um den European Accessibility Act zu erfüllen?",
+      "a": "Kein Overlay kann den zugrunde liegenden Code, die Inhalte und Tools von Drittanbietern allein beheben. Die Anforderungen betreffen, wie Ihre Seiten gebaut sind, wie sich Formulare und Zahlungen verhalten und welche Informationen Sie veröffentlichen. Ein automatischer Scanner hilft beim Finden von Problemen, aber Sie brauchen weiterhin manuelle Tests mit Tastatur und Screenreader und echte Korrekturen in Templates und Inhalten."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Website-Entwicklung", "to": "/services/website-development" },
+    { "label": "Website-Redesign", "to": "/website-redesign-services" },
+    { "label": "Shopify-Agentur", "to": "/shopify-development-agency" },
+    {
+      "label": "ADA-Konformität für kleine Unternehmen",
+      "to": "/blog/ada-website-compliance-small-business"
+    },
+    {
+      "label": "Kosten eines Website-Redesigns",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    { "label": "Checkliste zum Website-Eigentum", "to": "/blog/website-ownership-checklist" },
+    { "label": "Kontakt", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Richtlinie (EU) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+    },
+    {
+      "label": "Europäische Kommission: European Accessibility Act",
+      "href": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en"
+    },
+    {
+      "label": "National Disability Authority (Ireland): EN 301 549 V4.1.1 published",
+      "href": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "label": "Bundesregierung: Wissen zum Barrierefreiheitsstärkungsgesetz",
+      "href": "https://www.bundesregierung.de/breg-de/aktuelles/barrierefreiheitsstaerkungsgesetz-2353790"
+    },
+    {
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2",
+      "href": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "label": "W3C WAI: What's new in WCAG 2.2",
+      "href": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/"
+    }
+  ],
+  "cta": {
+    "title": "Finden Sie heraus, was Ihre Website braucht, bevor Sie sie beheben",
+    "body": "Senden Sie uns Ihre Website-Adresse und sagen Sie uns, was Besucher dort kaufen oder buchen können. Wir testen die wichtigsten Templates und Formulare nach WCAG 2.2 AA, listen die Korrekturen in der richtigen Reihenfolge auf und erstellen ein Angebot."
+  },
+  "translatedAt": "2026-11-29"
+}

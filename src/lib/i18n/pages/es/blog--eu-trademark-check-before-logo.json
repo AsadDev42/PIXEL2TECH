@@ -1,0 +1,226 @@
+{
+  "kind": "article",
+  "path": "/blog/eu-trademark-check-before-logo",
+  "nav": "Búsqueda de marcas UE antes del logo",
+  "title": "Búsqueda de marcas en la UE antes de cerrar tu logo",
+  "description": "Haz una búsqueda de marcas en la UE antes de cerrar tu logo. Usa TMview y TMclass, revisa nombre e imagen y descubre qué hacer si aparece una marca similar.",
+  "heading": "Búsqueda de marcas en la UE antes de cerrar tu logo: comprobaciones que toda startup debería hacer",
+  "intro": "Cómo hacer gratis una búsqueda de marcas en la UE sobre tu nombre y tu logo con TMview y TMclass, y qué hacer si aparece una marca similar.",
+  "disclosure": "Pixel2Tech es un estudio de branding y diseño de Lahore (Pakistán) que trabaja con clientes de Estados Unidos, Reino Unido, Canadá y la UE. Diseñamos logos, pero no somos abogados, así que toma esta guía como información general y no como asesoramiento jurídico.",
+  "keyTakeaways": [
+    "Haz una búsqueda de marcas en la UE sobre el nombre y sobre el logo antes de aprobar el diseño final, porque cambiar un logo después del lanzamiento cuesta mucho más que cambiar un boceto.",
+    "TMview es gratuito y cubre las solicitudes y registros de marcas de todas las oficinas nacionales de la UE, la EUIPO y muchas oficinas de fuera de la UE.",
+    "Haz primero la lista de tus productos y servicios con TMclass, porque una marca similar solo es un riesgo real cuando cubre productos o servicios similares.",
+    "Busca el logo como imagen además del nombre como palabras. TMview tiene búsqueda por imagen, y las marcas figurativas están entre los tipos que más registra la EUIPO.",
+    "Si encuentras una coincidencia cercana, la EUIPO plantea cuatro opciones: negociar, presentar la solicitud y asumir el riesgo de oposición, impugnar la marca anterior o cambiar tu marca."
+  ],
+  "sections": [
+    {
+      "heading": "¿Qué es una búsqueda de marcas en la UE y cuándo debes hacerla?",
+      "definition": "Una búsqueda de marcas en la UE es una consulta de los registros oficiales de marcas para encontrar marcas iguales o similares a tu nombre o tu logo que cubran productos o servicios similares en los países donde piensas vender.",
+      "paragraphs": [
+        "Haz una búsqueda de marcas en la UE sobre el nombre de tu empresa y tu logo antes de cerrar el diseño. La herramienta gratuita TMview te permite buscar en un solo lugar marcas de la EUIPO y de todas las oficinas nacionales de la UE. Si encuentras una marca similar para productos similares, puedes cambiar de rumbo mientras el logo todavía es un boceto.",
+        "La propia EUIPO aconseja a los solicitantes comprobar antes la disponibilidad. Su [página de búsqueda de marcas](https://www.euipo.europa.eu/en/trade-marks/before-applying/availability) dice que las impugnaciones más frecuentes a las solicitudes proceden de otras marcas registradas, y que puedes ahorrar tiempo y dinero si buscas antes de solicitar.",
+        "Una búsqueda no elimina todo el riesgo. La EUIPO también señala que algunas impugnaciones pueden venir de otros derechos, como marcas notoriamente conocidas que no están registradas. Aun así, una búsqueda es la forma más barata de detectar los problemas evidentes, y una startup puede hacer la primera ronda por su cuenta en una tarde."
+      ]
+    },
+    {
+      "heading": "Por qué la fase del logo es el momento adecuado",
+      "paragraphs": [
+        "La mayoría de los fundadores piensan en las marcas cuando el logo ya está terminado. Para entonces el nombre está en la web, en las pruebas del packaging y en el pitch deck. Si aparece un conflicto en ese momento, pagas el rediseño y todo lo que has impreso.",
+        "En la fase de boceto, un conflicto es solo una nota de diseño. Tu diseñador puede alejarse de un símbolo parecido, cambiar una letra o quitar una palabra. Por eso recomendamos buscar dos veces: una cuando se elige el nombre y otra cuando hay dos o tres propuestas de logo sobre la mesa.",
+        "También hay un motivo de calendario. La EUIPO dice que la protección empieza cuando se asigna una fecha de presentación y que las marcas se protegen por orden de llegada. Cada semana entre tu búsqueda y tu solicitud es una semana en la que otra persona puede presentarla antes."
+      ]
+    },
+    {
+      "heading": "Decide primero dónde vas a vender",
+      "paragraphs": [
+        "Una marca solo te protege en los territorios donde está registrada. La página de la EUIPO sobre [dónde registrar](https://www.euipo.europa.eu/en/trade-marks/before-applying/where-to-register) describe tres vías que conviven. Puedes presentar una solicitud nacional, presentar una marca de la UE para toda la UE o usar el sistema internacional de la OMPI cuando ya tengas una solicitud nacional o regional.",
+        "La marca de la UE es un derecho de todo o nada. La obtienes para todos los Estados miembros de la UE o para ninguno. Si una solicitud fracasa por un problema en una parte de la UE, la EUIPO dice que puedes transformarla en solicitudes nacionales en los países donde no hay problema y conservar tu fecha de prioridad original.",
+        "Ten en cuenta Reino Unido si vendes allí. GOV.UK dice que una [marca de Reino Unido](https://www.gov.uk/how-to-register-a-trade-mark) protege tu marca en Reino Unido y en la Isla de Man, así que un lanzamiento en Reino Unido necesita su propia búsqueda y su propia solicitud."
+      ],
+      "table": {
+        "caption": "Vías de registro para una startup que vende en Europa",
+        "headers": ["Vía", "Dónde te protege", "Cuándo encaja"],
+        "rows": [
+          [
+            "Oficina nacional",
+            "Un país de la UE, por ejemplo Alemania o Irlanda",
+            "Vendes solo en un país y no piensas expandirte pronto"
+          ],
+          [
+            "Oficina de Propiedad Intelectual del Benelux",
+            "Bélgica, Países Bajos y Luxemburgo a la vez",
+            "Tu mercado es la región del Benelux"
+          ],
+          [
+            "Marca de la UE en la EUIPO",
+            "Todos los Estados miembros de la UE con una sola solicitud",
+            "Vendes, o piensas vender, en varios países de la UE"
+          ],
+          [
+            "Sistema internacional de la OMPI",
+            "Países que forman parte del Protocolo de Madrid",
+            "Ya tienes una solicitud de base y quieres añadir países como Japón"
+          ],
+          [
+            "Oficina de Propiedad Intelectual de Reino Unido",
+            "Reino Unido y la Isla de Man",
+            "Vendes en Reino Unido además de en la UE"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Haz la lista de tus productos y servicios en TMclass",
+      "paragraphs": [
+        "Una marca protege productos y servicios concretos, no una palabra en general. Dos empresas pueden usar nombres parecidos si venden cosas sin relación. Por eso el siguiente paso es una lista clara de lo que vendes.",
+        "La página de la EUIPO sobre [productos y servicios](https://www.euipo.europa.eu/en/trade-marks/before-applying/goods-and-services) recomienda la herramienta TMclass, que ofrece términos predefinidos ya aceptados por la EUIPO y las oficinas nacionales de la UE. También aconseja incluir los productos y servicios que podrías ofrecer en el futuro, sin escribir una lista innecesariamente larga.",
+        "TMview agrupa los productos y servicios en las 45 clases de la Clasificación de Niza. Apunta los números de clase de tu lista. Los usarás en el siguiente paso para acotar la búsqueda."
+      ],
+      "bullets": [
+        "Escribe una palabra clave sencilla en TMclass, como cosmética o desarrollo de software.",
+        "Elige los términos que describen tu negocio y descarta los duplicados que significan lo mismo.",
+        "Prueba sinónimos si no encuentras un término, por ejemplo alquiler en lugar de arrendamiento.",
+        "Anota el número de clase junto a cada término que conserves."
+      ]
+    },
+    {
+      "heading": "Busca el nombre en TMview",
+      "paragraphs": [
+        "[TMview](https://www.tmdn.org/tmview/) es gratuito y busca solicitudes y registros de marcas de todas las oficinas nacionales de la UE, la EUIPO y muchas oficinas de fuera de la UE. Si eliges la Unión Europea como territorio, TMview incluye todas las oficinas nacionales y regionales de la UE, la EUIPO y las solicitudes de la OMPI que designan a la UE o a sus Estados miembros.",
+        "No te quedes en la coincidencia exacta. TMview permite buscar marcas que contienen tu palabra, que empiezan por ella o que terminan con ella, y ofrece una búsqueda aproximada para grafías parecidas. Haz todas estas búsquedas. Una marca que suena como la tuya o se diferencia en una letra puede seguir siendo un problema.",
+        "Añade tus clases de Niza para filtrar los resultados. TMview indica que la clase no se puede usar sola, así que combínala con el nombre. Después lee los productos y servicios de cada resultado cercano, no solo el número de clase, porque una misma clase puede incluir productos sin relación entre sí."
+      ],
+      "bullets": [
+        "Busca el nombre exacto, después las faltas de ortografía habituales y el plural.",
+        "Busca el nombre sin palabras genéricas como studio, labs o shop.",
+        "Busca cómo suena el nombre en los idiomas principales de tus mercados.",
+        "Guarda una captura o una exportación de cada búsqueda con la fecha, para tu asesor."
+      ],
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Cuando un cliente nos trae un nombre, le pedimos las capturas de la búsqueda antes de empezar los conceptos. Al cliente le lleva una hora, y nos evita dibujar tres semanas de trabajo en torno a una palabra que habrá que cambiar."
+      }
+    },
+    {
+      "heading": "Busca el logo como imagen",
+      "paragraphs": [
+        "La página de la EUIPO sobre [tipos de marcas](https://www.euipo.europa.eu/en/trade-marks/before-applying/types-of-trade-marks) dice que los dos tipos más comunes son las marcas denominativas y las figurativas. Una marca figurativa usa letras estilizadas, elementos gráficos o color, solos o combinados con palabras. Eso significa que el símbolo de un logo puede entrar en conflicto con otro símbolo aunque los nombres sean distintos.",
+        "TMview tiene una búsqueda por imagen. Puedes subir un archivo JPG, PNG, GIF o TIFF, y la herramienta muestra las oficinas que la admiten, entre ellas la EUIPO y muchas oficinas nacionales de la UE. Sube cada propuesta de logo por separado, tanto el símbolo solo como el logotipo completo.",
+        "Revisa los resultados en busca de formas y composiciones parecidas a las tuyas. Una búsqueda por imagen no detecta todas las marcas similares, así que prueba también una búsqueda de texto con palabras que describan tu símbolo, como hoja, corona o zorro."
+      ]
+    },
+    {
+      "heading": "Comprueba que la marca se puede registrar",
+      "paragraphs": [
+        "Que la búsqueda salga limpia no significa que la EUIPO vaya a aceptar la marca. Su guía dice que una marca debe tener carácter distintivo y no limitarse a describir lo que vendes. Un nombre como Fresh Bakery para pan no supera esa prueba, por muy limpia que salga la búsqueda.",
+        "Los logos se enfrentan a la misma prueba. Un dibujo simple de una taza de café para una cafetería está cerca de ser una descripción. Un símbolo distintivo o un nombre inventado es más fácil de proteger y más fácil de recordar para los clientes."
+      ]
+    },
+    {
+      "heading": "¿Y si tu búsqueda de marcas en la UE encuentra una marca similar?",
+      "paragraphs": [
+        "Un resultado cercano es habitual y no siempre es definitivo. La EUIPO plantea cuatro opciones. Puedes contactar con el titular e intentar acordar la coexistencia, presentar la solicitud igualmente y asumir el riesgo de oposición, impugnar la marca anterior si tienes buenos motivos o adaptar tu diseño.",
+        "El riesgo de oposición es real. La página de la EUIPO sobre [oposición](https://www.euipo.europa.eu/en/trade-marks/after-applying/opposition) dice que una oposición debe presentarse en los 3 meses siguientes a la publicación de la solicitud, que al oponente le cuesta una tasa de 320 € y que 1 de cada 5 solicitudes de marca de la UE recibe oposición.",
+        "Para una startup, cambiar el diseño suele ser la más barata de las cuatro opciones. Ese es el principal motivo para buscar mientras el logo todavía es un conjunto de propuestas y no un archivo terminado."
+      ]
+    },
+    {
+      "heading": "¿Quién debe presentar la solicitud y a nombre de quién?",
+      "paragraphs": [
+        "Presenta la solicitud a nombre de la empresa que va a usar la marca, no a nombre de un fundador ni del diseñador. La [página de titularidad](https://www.euipo.europa.eu/en/trade-marks/before-applying/ownership) de la EUIPO pide a una empresa solicitante su nombre completo, forma jurídica, país de registro y dirección.",
+        "Si tu empresa no tiene sede en el Espacio Económico Europeo, la EUIPO dice que debes nombrar un representante para todos los procedimientos ante la Oficina, salvo para presentar la solicitud. Ten en cuenta ese coste si tu startup está registrada en Estados Unidos, Hong Kong o Japón.",
+        "Asegúrate de que eres titular del diseño del logo además de la marca. En Reino Unido, la guía de la Oficina de Propiedad Intelectual sobre la [titularidad de obras protegidas por derechos de autor](https://www.gov.uk/guidance/ownership-of-copyright-works) dice que la persona que crea una obra por encargo es su primer titular salvo que acordéis otra cosa por escrito. Pide a tu diseñador una cesión firmada. Las tarifas y los costes de registro se tratan en nuestra guía sobre el [coste de diseñar un logo](/blog/logo-design-cost)."
+      ],
+      "bullets": [
+        "Búsquedas del nombre y del logo, guardadas con fecha.",
+        "Una lista de productos y servicios con los números de clase de Niza.",
+        "Los archivos finales del logo y una cesión de derechos de autor firmada por el diseñador.",
+        "Los datos jurídicos de la empresa, más un representante si estás fuera del EEE."
+      ]
+    },
+    {
+      "heading": "Cómo te ayuda Pixel2Tech",
+      "paragraphs": [
+        "Diseñamos logos e identidades para empresas de Estados Unidos, Reino Unido, Canadá y la UE. Con nuestro [servicio de branding y diseño](/services/branding-and-design) podemos compartir pronto las propuestas de logo como archivos de imagen que puedes pasar por TMview, y ajustar una propuesta si tu búsqueda o tu asesor detectan una marca cercana. No damos asesoramiento jurídico ni registramos marcas.",
+        "Si todavía estás eligiendo nombre, lee primero [cómo poner nombre a una empresa de servicios](/blog/how-to-name-service-business-memorable). Para el plan completo del proyecto, consulta nuestro [proceso de identidad de marca para startups](/blog/brand-identity-process-for-startups), o [contacta con nosotros](/contact) para hablar de tu logo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es gratuita una búsqueda de marcas en la UE?",
+      "a": "Sí. TMview es gratuito y cubre las solicitudes y registros de marcas de la EUIPO, de todas las oficinas nacionales de la UE y de muchas oficinas de fuera de la UE. TMclass, que te ayuda a hacer la lista de productos y servicios, también es gratuito. Solo pagas si contratas a un abogado o a una empresa de búsquedas para un informe más profundo, o cuando presentas una solicitud."
+    },
+    {
+      "q": "¿Una marca de la UE cubre Reino Unido?",
+      "a": "No. Una marca de la UE cubre los Estados miembros de la Unión Europea. GOV.UK dice que una marca de Reino Unido protege tu marca en Reino Unido y en la Isla de Man, así que una startup que vende en ambos mercados necesita buscar en el registro británico y presentar una solicitud británica aparte."
+    },
+    {
+      "q": "¿Puedo buscar un logo y no solo un nombre?",
+      "a": "Sí. TMview tiene una búsqueda por imagen que acepta archivos JPG, PNG, GIF y TIFF, y la admiten muchas oficinas, entre ellas la EUIPO. Sube el símbolo solo y el logo completo. Busca también palabras que describan el símbolo, porque una búsqueda por imagen puede pasar por alto marcas que se parecen en otro estilo."
+    },
+    {
+      "q": "¿Qué pasa si alguien se opone a mi solicitud de marca de la UE?",
+      "a": "La EUIPO dice que una oposición debe presentarse en los 3 meses siguientes a la publicación de tu solicitud, y que el oponente paga una tasa de 320 €. Después el caso pasa por un examen de admisibilidad, un periodo de reflexión y un intercambio de alegaciones antes de que la EUIPO decida. Puedes recurrir una decisión con la que no estés de acuerdo."
+    },
+    {
+      "q": "¿Cuándo debe hacer una startup su primera comprobación de marca?",
+      "a": "Haz una primera comprobación cuando tengas una lista corta de nombres, antes de empezar cualquier trabajo de diseño. Haz una segunda cuando tengas dos o tres propuestas de logo, y antes de aprobar el logo final. Presentar la solicitud poco después es importante porque la EUIPO protege las marcas por orden de llegada desde la fecha de presentación."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Servicio de branding y diseño", "to": "/services/branding-and-design" },
+    { "label": "Coste de diseñar un logo", "to": "/blog/logo-design-cost" },
+    {
+      "label": "Cómo poner nombre a una empresa de servicios",
+      "to": "/blog/how-to-name-service-business-memorable"
+    },
+    {
+      "label": "Proceso de identidad de marca para startups",
+      "to": "/blog/brand-identity-process-for-startups"
+    },
+    { "label": "Contacto", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUIPO: Trade mark search (availability)",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/availability"
+    },
+    {
+      "label": "EUIPO: Where to register",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/where-to-register"
+    },
+    {
+      "label": "EUIPO: Goods and services",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/goods-and-services"
+    },
+    {
+      "label": "EUIPO: Types of trade marks",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/types-of-trade-marks"
+    },
+    {
+      "label": "EUIPO: Opposition",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/after-applying/opposition"
+    },
+    {
+      "label": "EUIPO: Ownership",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/ownership"
+    },
+    { "label": "TMview (TMDN)", "href": "https://www.tmdn.org/tmview/" },
+    {
+      "label": "GOV.UK: Register a trade mark",
+      "href": "https://www.gov.uk/how-to-register-a-trade-mark"
+    },
+    {
+      "label": "UK Intellectual Property Office: Ownership of copyright works",
+      "href": "https://www.gov.uk/guidance/ownership-of-copyright-works"
+    }
+  ],
+  "cta": {
+    "title": "Diseña un logo que puedas buscar y proteger",
+    "body": "Cuéntanos tu nombre, tus mercados y lo que vendes. Compartiremos las propuestas de logo con tiempo para que las compruebes en TMview, y los archivos finales pasan a ser tuyos cuando el proyecto esté pagado por completo."
+  },
+  "translatedAt": "2026-11-29"
+}

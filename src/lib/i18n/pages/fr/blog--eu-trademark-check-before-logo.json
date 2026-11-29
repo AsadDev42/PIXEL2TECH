@@ -1,0 +1,226 @@
+{
+  "kind": "article",
+  "path": "/blog/eu-trademark-check-before-logo",
+  "nav": "Recherche de marque UE avant le logo",
+  "title": "Recherche d'antériorité de marque UE avant votre logo",
+  "description": "Recherche d'antériorité de marque dans l'UE avant de valider votre logo : TMview, TMclass, nom et image, et que faire face à une marque similaire.",
+  "heading": "Recherche d'antériorité de marque dans l'UE avant de valider un logo : les vérifications à faire pour une startup",
+  "intro": "Comment faire une recherche de marque gratuite dans l'UE sur votre nom et votre logo avec TMview et TMclass, et que faire si une marque similaire apparaît.",
+  "disclosure": "Pixel2Tech est un studio de branding et de design basé à Lahore, au Pakistan, qui travaille avec des clients aux États-Unis, au Royaume-Uni, au Canada et dans l'UE. Nous créons des logos mais nous ne sommes pas avocats : considérez ce guide comme une information générale et non comme un conseil juridique.",
+  "keyTakeaways": [
+    "Faites une recherche d'antériorité de marque dans l'UE sur le nom et sur le logo avant de valider le design final, car changer un logo après le lancement coûte bien plus cher que modifier un croquis.",
+    "TMview est gratuit et couvre les demandes et enregistrements de marques de tous les offices nationaux de l'UE, de l'EUIPO et de nombreux offices hors de l'UE.",
+    "Listez d'abord vos produits et services avec TMclass, car une marque similaire ne devient un vrai risque que si elle couvre des produits ou services similaires.",
+    "Recherchez le logo sous forme d'image en plus du nom sous forme de mots. TMview propose une recherche par image, et les marques figuratives font partie des types les plus souvent enregistrés par l'EUIPO.",
+    "Si vous trouvez une marque proche, l'EUIPO liste quatre options : négocier, déposer en acceptant le risque d'opposition, contester la marque antérieure ou modifier votre marque."
+  ],
+  "sections": [
+    {
+      "heading": "Qu'est-ce qu'une recherche de marque dans l'UE et quand la faire ?",
+      "definition": "Une recherche de marque dans l'UE, ou recherche d'antériorité, consiste à vérifier dans les registres officiels s'il existe des marques identiques ou similaires à votre nom ou à votre logo, couvrant des produits ou services similaires dans les pays où vous comptez exercer.",
+      "paragraphs": [
+        "Faites une recherche d'antériorité de marque dans l'UE sur le nom de votre entreprise et sur votre logo avant de finaliser le design. L'outil gratuit TMview vous permet de rechercher en un seul endroit les marques de l'EUIPO et de chaque office national de l'UE. Si vous trouvez une marque similaire pour des produits similaires, vous pouvez changer de cap tant que le logo n'est qu'un croquis.",
+        "L'EUIPO conseille lui-même aux déposants de vérifier d'abord la disponibilité. Sa [page sur la recherche de marques](https://www.euipo.europa.eu/en/trade-marks/before-applying/availability) indique que les contestations les plus fréquentes contre les demandes viennent d'autres marques enregistrées, et que vous pouvez gagner du temps et de l'argent en faisant une recherche avant de déposer.",
+        "Une recherche n'élimine pas tous les risques. L'EUIPO précise aussi que certaines contestations peuvent venir d'autres droits, comme des marques notoires non enregistrées. La recherche reste le moyen le moins coûteux de repérer les problèmes évidents, et une startup peut faire le premier tour elle-même en un après-midi."
+      ]
+    },
+    {
+      "heading": "Pourquoi l'étape du logo est le bon moment",
+      "paragraphs": [
+        "La plupart des fondateurs pensent aux marques une fois le logo terminé. À ce stade, le nom figure déjà sur le site web, les épreuves d'emballage et le pitch deck. Si un conflit apparaît alors, vous payez la refonte et tout ce que vous avez imprimé.",
+        "Au stade du croquis, un conflit n'est qu'une remarque de design. Votre designer peut s'éloigner d'un symbole similaire, modifier une forme de lettre ou supprimer un mot. C'est pourquoi nous conseillons de faire la recherche deux fois : une fois quand le nom est choisi, et une fois quand deux ou trois pistes de logo sont sur la table.",
+        "Il y a aussi une question de calendrier. L'EUIPO indique que la protection commence lorsqu'une date de dépôt légale est attribuée et que les marques sont protégées selon le principe du premier arrivé, premier servi. Chaque semaine entre votre recherche et votre dépôt est une semaine pendant laquelle quelqu'un d'autre peut déposer avant vous."
+      ]
+    },
+    {
+      "heading": "Décidez d'abord où vous allez exercer",
+      "paragraphs": [
+        "Une marque ne vous protège que dans les territoires où elle est enregistrée. La page de l'EUIPO sur [où enregistrer une marque](https://www.euipo.europa.eu/en/trade-marks/before-applying/where-to-register) décrit trois voies qui coexistent. Vous pouvez déposer au niveau national, déposer une marque de l'Union européenne pour toute l'UE, ou utiliser le système international de l'OMPI (WIPO) une fois que vous disposez d'un dépôt national ou régional.",
+        "La marque de l'Union européenne est un droit en tout ou rien. Vous l'obtenez pour tous les États membres de l'UE ou pour aucun. Si une demande échoue à cause d'un problème dans une partie de l'UE, l'EUIPO indique que vous pouvez la transformer en demandes nationales dans les pays où le problème n'existe pas, tout en conservant votre date de priorité initiale.",
+        "Pensez au Royaume-Uni si vous y vendez. GOV.UK indique qu'une [marque britannique](https://www.gov.uk/how-to-register-a-trade-mark) protège votre marque au Royaume-Uni et sur l'île de Man, donc un lancement au Royaume-Uni nécessite sa propre recherche et son propre dépôt."
+      ],
+      "table": {
+        "caption": "Les voies de dépôt pour une startup qui vend en Europe",
+        "headers": ["Voie", "Où elle vous protège", "Quand elle convient"],
+        "rows": [
+          [
+            "Office national",
+            "Un seul pays de l'UE, par exemple l'Allemagne ou l'Irlande",
+            "Vous exercez dans un seul pays et ne prévoyez pas de vous développer prochainement"
+          ],
+          [
+            "Office Benelux de la Propriété intellectuelle",
+            "La Belgique, les Pays-Bas et le Luxembourg ensemble",
+            "Votre marché est la région Benelux"
+          ],
+          [
+            "Marque de l'Union européenne auprès de l'EUIPO",
+            "Tous les États membres de l'UE avec une seule demande",
+            "Vous vendez, ou prévoyez de vendre, dans plusieurs pays de l'UE"
+          ],
+          [
+            "Système international de l'OMPI (WIPO)",
+            "Les pays parties au Protocole de Madrid",
+            "Vous avez déjà un dépôt de base et souhaitez ajouter des pays comme le Japon"
+          ],
+          [
+            "UK Intellectual Property Office",
+            "Le Royaume-Uni et l'île de Man",
+            "Vous vendez au Royaume-Uni en plus de l'UE"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Listez vos produits et services dans TMclass",
+      "paragraphs": [
+        "Une marque protège des produits et services précis, pas un mot en général. Deux entreprises peuvent utiliser des noms similaires si elles vendent des choses sans rapport. C'est pourquoi l'étape suivante consiste à établir une liste claire de ce que vous vendez.",
+        "La page de l'EUIPO sur les [produits et services](https://www.euipo.europa.eu/en/trade-marks/before-applying/goods-and-services) recommande l'outil TMclass, qui propose des termes prédéfinis déjà acceptés par l'EUIPO et les offices nationaux de l'UE. Elle suggère aussi d'inclure les produits et services que vous pourriez proposer à l'avenir, sans rédiger une liste inutilement longue.",
+        "TMview regroupe les produits et services dans les 45 classes de la classification de Nice. Notez les numéros de classe de votre liste. Vous les utiliserez à l'étape suivante pour affiner la recherche."
+      ],
+      "bullets": [
+        "Saisissez un mot-clé simple dans TMclass, comme soins de la peau ou développement de logiciels.",
+        "Choisissez les termes qui décrivent votre activité et écartez les doublons qui signifient la même chose.",
+        "Essayez des synonymes si vous ne trouvez pas un terme, par exemple location au lieu de louage.",
+        "Notez le numéro de classe à côté de chaque terme retenu."
+      ]
+    },
+    {
+      "heading": "Recherchez le nom dans TMview",
+      "paragraphs": [
+        "[TMview](https://www.tmdn.org/tmview/) est gratuit et recherche les demandes et enregistrements de marques de tous les offices nationaux de l'UE, de l'EUIPO et de nombreux offices hors de l'UE. Si vous sélectionnez l'Union européenne comme territoire, TMview inclut chaque office national et régional de l'UE, l'EUIPO et les dépôts OMPI qui désignent l'UE ou ses États membres.",
+        "Ne vous arrêtez pas à une correspondance exacte. TMview vous permet de rechercher les marques qui contiennent votre mot, commencent par lui ou se terminent par lui, et propose une recherche approximative pour les orthographes proches. Lancez chacune de ces recherches. Une marque qui se prononce comme la vôtre ou qui diffère d'une seule lettre peut quand même poser problème.",
+        "Ajoutez vos classes de Nice pour filtrer les résultats. TMview précise que la classe ne peut pas être utilisée seule, donc combinez-la avec le nom. Lisez ensuite les produits et services de chaque résultat proche, pas seulement le numéro de classe, car une même classe peut regrouper des produits sans rapport."
+      ],
+      "bullets": [
+        "Recherchez le nom exact, puis les fautes d'orthographe courantes et le pluriel.",
+        "Recherchez le nom sans les mots génériques comme studio, labs ou shop.",
+        "Recherchez la façon dont le nom se prononce dans les principales langues de vos marchés.",
+        "Enregistrez une capture d'écran ou un export de chaque recherche avec la date, pour votre conseil."
+      ],
+      "callout": {
+        "title": "L'avis du studio",
+        "body": "Quand un client nous apporte un nom, nous lui demandons les captures d'écran de ses recherches avant de commencer les concepts. Cela lui prend une heure, et cela nous évite de construire trois semaines de travail autour d'un mot qui devra changer."
+      }
+    },
+    {
+      "heading": "Recherchez le logo sous forme d'image",
+      "paragraphs": [
+        "La page de l'EUIPO sur les [types de marques](https://www.euipo.europa.eu/en/trade-marks/before-applying/types-of-trade-marks) indique que les deux types les plus courants sont les marques verbales et les marques figuratives. Une marque figurative utilise des lettres stylisées, des éléments graphiques ou de la couleur, seuls ou combinés à des mots. Cela signifie qu'un symbole de logo peut entrer en conflit avec un autre symbole même lorsque les noms sont différents.",
+        "TMview propose une recherche par image. Vous pouvez téléverser un fichier JPG, PNG, GIF ou TIFF, et l'outil liste les offices qui prennent en charge cette fonction, dont l'EUIPO et de nombreux offices nationaux de l'UE. Téléversez chaque piste de logo séparément, le symbole seul et le logo complet.",
+        "Parcourez les résultats à la recherche de formes et de compositions proches des vôtres. Une recherche par image ne détecte pas toutes les marques similaires, donc essayez aussi une recherche textuelle avec des mots qui décrivent votre symbole, comme feuille, couronne ou renard."
+      ]
+    },
+    {
+      "heading": "Vérifiez que la marque peut tout simplement être enregistrée",
+      "paragraphs": [
+        "Un résultat de recherche vierge ne signifie pas que l'EUIPO acceptera la marque. Ses recommandations précisent qu'une marque doit être distinctive et ne doit pas se contenter de décrire ce que vous vendez. Un nom comme Fresh Bakery pour du pain échoue à ce test, aussi propre que soit la recherche.",
+        "Les logos sont soumis au même test. Une simple image de tasse de café pour un café est proche d'une description. Un symbole distinctif ou un nom inventé est plus facile à protéger et plus facile à retenir pour les clients."
+      ]
+    },
+    {
+      "heading": "Que faire si votre recherche de marque dans l'UE trouve une marque similaire ?",
+      "paragraphs": [
+        "Un résultat proche est fréquent et n'est pas toujours rédhibitoire. L'EUIPO liste quatre options. Vous pouvez contacter le titulaire et tenter de convenir d'une coexistence, déposer malgré tout en acceptant le risque d'opposition, contester la marque antérieure si vous avez de bons arguments, ou adapter votre design.",
+        "Le risque d'opposition est réel. La page de l'EUIPO sur l'[opposition](https://www.euipo.europa.eu/en/trade-marks/after-applying/opposition) indique qu'une opposition doit être formée dans les 3 mois suivant la publication de la demande, qu'elle coûte à l'opposant une taxe de 320 € et qu'une demande de marque de l'Union européenne sur 5 fait l'objet d'une opposition.",
+        "Pour une startup, modifier le design est souvent la moins coûteuse des quatre options. C'est la principale raison de faire la recherche tant que le logo n'est encore qu'un ensemble de pistes et pas un fichier finalisé."
+      ]
+    },
+    {
+      "heading": "Qui doit déposer, et au nom de qui ?",
+      "paragraphs": [
+        "Déposez au nom de la société qui utilisera la marque, pas au nom d'un fondateur ou du designer. La [page de l'EUIPO sur la titularité](https://www.euipo.europa.eu/en/trade-marks/before-applying/ownership) demande à une société déposante sa dénomination complète, sa forme juridique, son pays d'immatriculation et son adresse.",
+        "Si votre société n'est pas établie dans l'Espace économique européen, l'EUIPO indique que vous devez désigner un représentant pour toutes les procédures devant l'Office, sauf pour le dépôt de la demande. Prévoyez ce coût si votre startup est immatriculée aux États-Unis, à Hong Kong ou au Japon.",
+        "Assurez-vous de détenir les droits sur le logo lui-même en plus de la marque. Au Royaume-Uni, les recommandations de l'Intellectual Property Office sur la [titularité des œuvres protégées par le droit d'auteur](https://www.gov.uk/guidance/ownership-of-copyright-works) indiquent que la personne qui crée une œuvre commandée en est le premier titulaire, sauf accord écrit contraire. Demandez à votre designer une cession signée. Les honoraires et les frais de dépôt sont abordés dans notre guide sur le [coût de création d'un logo](/blog/logo-design-cost)."
+      ],
+      "bullets": [
+        "Les recherches sur le nom et sur le logo, enregistrées avec leur date.",
+        "Une liste de produits et services avec les numéros de classe de Nice.",
+        "Les fichiers finaux du logo et une cession de droits d'auteur signée par le designer.",
+        "Les informations juridiques de la société, plus un représentant si vous êtes hors de l'EEE."
+      ]
+    },
+    {
+      "heading": "Le rôle de Pixel2Tech",
+      "paragraphs": [
+        "Nous créons des logos et des identités pour des entreprises aux États-Unis, au Royaume-Uni, au Canada et dans l'UE. Avec notre [service de branding et de design](/services/branding-and-design), nous pouvons partager les premières pistes de logo sous forme de fichiers image que vous pouvez passer dans TMview, et ajuster une piste si votre recherche ou votre conseil signale une marque proche. Nous ne donnons pas de conseil juridique et ne déposons pas de marques.",
+        "Si vous cherchez encore un nom, lisez d'abord [comment nommer une entreprise de services](/blog/how-to-name-service-business-memorable). Pour le plan de projet complet, consultez notre [processus d'identité de marque pour les startups](/blog/brand-identity-process-for-startups), ou [contactez-nous](/contact) pour parler de votre logo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Une recherche de marque dans l'UE est-elle gratuite ?",
+      "a": "Oui. TMview est gratuit et couvre les demandes et enregistrements de marques de l'EUIPO, de tous les offices nationaux de l'UE et de nombreux offices hors de l'UE. TMclass, qui vous aide à lister vos produits et services, est aussi gratuit. Vous ne payez que si vous faites appel à un avocat ou à un cabinet de recherche pour un rapport plus approfondi, ou lorsque vous déposez une demande."
+    },
+    {
+      "q": "Une marque de l'Union européenne couvre-t-elle le Royaume-Uni ?",
+      "a": "Non. Une marque de l'Union européenne couvre les États membres de l'Union européenne. GOV.UK indique qu'une marque britannique protège votre marque au Royaume-Uni et sur l'île de Man, donc une startup qui vend sur les deux marchés doit consulter le registre britannique et déposer une demande britannique distincte."
+    },
+    {
+      "q": "Puis-je rechercher un logo, et pas seulement un nom ?",
+      "a": "Oui. TMview propose une recherche par image qui accepte les fichiers JPG, PNG, GIF et TIFF, et de nombreux offices la prennent en charge, dont l'EUIPO. Téléversez le symbole seul et le logo complet. Recherchez aussi des mots qui décrivent le symbole, car une recherche par image peut manquer des marques qui se ressemblent dans un style différent."
+    },
+    {
+      "q": "Que se passe-t-il si quelqu'un s'oppose à ma demande de marque de l'Union européenne ?",
+      "a": "L'EUIPO indique qu'une opposition doit être formée dans les 3 mois suivant la publication de votre demande, et que l'opposant paie une taxe de 320 €. L'affaire passe ensuite par un contrôle de recevabilité, une période de réflexion et un échange d'arguments avant que l'EUIPO ne statue. Vous pouvez faire appel d'une décision que vous contestez."
+    },
+    {
+      "q": "Quand une startup doit-elle faire sa première vérification de marque ?",
+      "a": "Faites une première vérification quand vous présélectionnez des noms, avant tout travail de design. Faites une deuxième vérification quand vous avez deux ou trois pistes de logo, et avant de valider le logo final. Déposer rapidement ensuite est important, car l'EUIPO protège les marques selon le principe du premier arrivé, premier servi à partir de la date de dépôt."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Service de branding et de design", "to": "/services/branding-and-design" },
+    { "label": "Coût de création d'un logo", "to": "/blog/logo-design-cost" },
+    {
+      "label": "Comment nommer une entreprise de services",
+      "to": "/blog/how-to-name-service-business-memorable"
+    },
+    {
+      "label": "Processus d'identité de marque pour les startups",
+      "to": "/blog/brand-identity-process-for-startups"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUIPO : Trade mark search (availability)",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/availability"
+    },
+    {
+      "label": "EUIPO : Where to register",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/where-to-register"
+    },
+    {
+      "label": "EUIPO : Goods and services",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/goods-and-services"
+    },
+    {
+      "label": "EUIPO : Types of trade marks",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/types-of-trade-marks"
+    },
+    {
+      "label": "EUIPO : Opposition",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/after-applying/opposition"
+    },
+    {
+      "label": "EUIPO : Ownership",
+      "href": "https://www.euipo.europa.eu/en/trade-marks/before-applying/ownership"
+    },
+    { "label": "TMview (TMDN)", "href": "https://www.tmdn.org/tmview/" },
+    {
+      "label": "GOV.UK : Register a trade mark",
+      "href": "https://www.gov.uk/how-to-register-a-trade-mark"
+    },
+    {
+      "label": "UK Intellectual Property Office : Ownership of copyright works",
+      "href": "https://www.gov.uk/guidance/ownership-of-copyright-works"
+    }
+  ],
+  "cta": {
+    "title": "Créez un logo que vous pouvez rechercher et protéger",
+    "body": "Indiquez-nous votre nom, vos marchés et ce que vous vendez. Nous partagerons des pistes de logo assez tôt pour que vous puissiez les vérifier dans TMview, et les fichiers finaux vous sont transférés une fois le projet entièrement payé."
+  },
+  "translatedAt": "2026-11-29"
+}

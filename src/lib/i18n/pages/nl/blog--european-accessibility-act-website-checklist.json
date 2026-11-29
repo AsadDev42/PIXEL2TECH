@@ -1,0 +1,262 @@
+{
+  "kind": "article",
+  "path": "/blog/european-accessibility-act-website-checklist",
+  "nav": "Checklist toegankelijkheidswet website",
+  "title": "Europese toegankelijkheidswet: website checklist voor mkb",
+  "description": "Checklist Europese toegankelijkheidswet voor je website: check of je eronder valt en de micro-ondernemingstoets, verbeter pagina's, formulieren en betalingen.",
+  "heading": "Checklist Europese toegankelijkheidswet voor de website van je mkb-bedrijf",
+  "intro": "Check of de Europese toegankelijkheidswet voor je site geldt, doe de toets voor micro-ondernemingen en verbeter daarna pagina's, formulieren, betalingen en je toegankelijkheidspagina.",
+  "disclosure": "Dit artikel is algemene informatie en geen juridisch advies. Pixel2Tech is een studio in Lahore, Pakistan, die werkt voor klanten wereldwijd, waaronder de VS, het VK, Canada en de EU, en biedt de websitediensten aan die hier genoemd worden.",
+  "keyTakeaways": [
+    "De European Accessibility Act geldt voor genoemde diensten die aan EU-consumenten worden verkocht. Voor de meeste kleine bedrijven gaat het om e-commerce: elke site waar een consument online een overeenkomst kan sluiten.",
+    "Micro-ondernemingen die diensten leveren, zijn vrijgesteld. De richtlijn omschrijft die als minder dan 10 medewerkers en een jaaromzet of balanstotaal van maximaal EUR 2 miljoen.",
+    "Test tegen WCAG 2.2 niveau AA. De geharmoniseerde norm EN 301 549 gaat daarnaartoe, en wie volgens 2.2 bouwt, dekt ook de oudere basis van 2.1.",
+    "Formulieren, inlog- en betaalstappen zorgen op kleine sites voor de meeste fouten, en de wet noemt identificatie-, beveiligings- en betaalfuncties expliciet.",
+    "Publiceer toegankelijkheidsinformatie in je voorwaarden of op een gelijkwaardige pagina, en zorg voor een vaste routine zodat de site toegankelijk blijft na elke wijziging in content of design."
+  ],
+  "sections": [
+    {
+      "heading": "Geldt de Europese toegankelijkheidswet voor jouw website?",
+      "definition": "De European Accessibility Act (Richtlijn (EU) 2019/882), de Europese toegankelijkheidswet, stelt EU-brede toegankelijkheidseisen aan specifieke producten en diensten en geldt sinds 28 juni 2025 voor diensten aan consumenten.",
+      "paragraphs": [
+        "De wet geldt als je website een dienst levert die de wet noemt, zoals e-commerce, aan consumenten in de EU, en je bedrijf geen micro-onderneming is. Een webshop, een boekingssite waar mensen betalen of een aanmelding voor een betaald abonnement telt meestal mee. Een site met alleen informatie is op zichzelf geen genoemde dienst.",
+        "De genoemde diensten zijn elektronische communicatie, toegang tot audiovisuele mediadiensten, bepaalde diensten voor personenvervoer, bankdiensten voor consumenten, e-books en e-commerce. De richtlijn omschrijft e-commercediensten als diensten die op afstand via websites en mobiele apps worden geleverd, op verzoek van een consument, met het oog op het sluiten van een consumentenovereenkomst.",
+        "Deze checklist Europese toegankelijkheidswet voor je website is bedoeld voor elke vraag waar een kleine ondernemer mee zit, op welk platform de site ook draait. Draait je site op Shopify, dan behandelt onze pagina [Shopify development agency](/shopify-development-agency) het themawerk specifiek voor webshops."
+      ]
+    },
+    {
+      "heading": "Check of je site eronder valt",
+      "paragraphs": [
+        "Begin bij wat bezoekers op de site kunnen doen, niet bij het platform of de omvang van de site. De vraag is of een consument online een overeenkomst met je kan sluiten.",
+        "Waar je gevestigd bent, beslist het niet. De richtlijn geldt voor elke aanbieder die een dienst aan consumenten in de EU aanbiedt, dus een bedrijf in het VK of de VS dat online aan EU-consumenten verkoopt, zit in dezelfde positie als een bedrijf in de EU."
+      ],
+      "table": {
+        "caption": "Hoe de wet waarschijnlijk uitpakt voor gangbare websites van kleine bedrijven",
+        "headers": ["Type website", "Waarschijnlijke positie", "Volgende stap"],
+        "rows": [
+          [
+            "Webshop die aan EU-consumenten verkoopt",
+            "Valt eronder als e-commercedienst",
+            "Loop de volledige checklist door"
+          ],
+          [
+            "Boekingssite waar consumenten boeken en betalen",
+            "Valt er waarschijnlijk onder, omdat online een consumentenovereenkomst wordt gesloten",
+            "Laat het bevestigen door een jurist en loop daarna de checklist door"
+          ],
+          [
+            "Brochuresite met een contactformulier",
+            "Op zichzelf geen genoemde dienst",
+            "Toegankelijkheid helpt elke bezoeker, dus gebruik de checklist als goede praktijk"
+          ],
+          [
+            "Site alleen voor zakelijke klanten, zonder verkoop aan consumenten",
+            "De wet is geschreven rond consumenten",
+            "Vraag advies als consumenten ook kunnen kopen"
+          ],
+          [
+            "Overheidsinstantie",
+            "Valt onder de aparte Richtlijn webtoegankelijkheid",
+            "Volg de nationale regels voor de publieke sector"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Doe de toets voor micro-ondernemingen",
+      "paragraphs": [
+        "Artikel 4, lid 5, stelt micro-ondernemingen die diensten leveren vrij van de toegankelijkheidseisen en de bijbehorende verplichtingen. De richtlijn omschrijft een micro-onderneming als een bedrijf met minder dan 10 personen in dienst en een jaaromzet van maximaal EUR 2 miljoen, of een jaarlijks balanstotaal van maximaal EUR 2 miljoen.",
+        "Lees de toets goed. De grens voor personeel geldt altijd, en je hoeft maar aan één van de twee financiële grenzen te voldoen. Een bedrijf met negen mensen en EUR 2,5 miljoen omzet komt nog steeds in aanmerking als het balanstotaal maximaal EUR 2 miljoen is.",
+        "De Duitse wet laat zien hoe landen dit omschrijven. De richtlijnen van de Duitse federale overheid over het Barrierefreiheitsstärkungsgesetz zeggen dat toegankelijkheid voor de diensten van zulke bedrijven vrijwillig is. Zit je dicht bij de grenzen, plan dan alsof je eroverheen gaat, want verbeteren tijdens een redesign kost minder dan verbeteren onder druk."
+      ]
+    },
+    {
+      "heading": "Kies de norm waartegen je test",
+      "paragraphs": [
+        "De wet formuleert haar eisen in algemene termen. Bijlage I vraagt om websites en mobiele apps die waarneembaar, bedienbaar, begrijpelijk en robuust zijn. De details komen uit de geharmoniseerde norm EN 301 549, en diensten die voldoen aan een opgenomen versie worden geacht te voldoen aan de eisen die die norm dekt.",
+        "De versie die per november 2026 geldt, is V3.2.1, gebaseerd op WCAG 2.1. De Ierse National Disability Authority meldde dat V4.1.1 op 2 september 2026 is gepubliceerd, de basis voor het web verhoogt naar WCAG 2.2 niveau AA en naar verwachting op 16 december 2026 in het Publicatieblad zou worden opgenomen. WCAG 2.2 werd op 5 oktober 2023 een W3C-aanbeveling.",
+        "Ons advies is simpel. Test tegen WCAG 2.2 niveau AA. Dat dekt de oude en de nieuwe basis, dus je doet het werk maar één keer."
+      ]
+    },
+    {
+      "heading": "Loop de checklist Europese toegankelijkheidswet voor je website door",
+      "paragraphs": [
+        "Groepeer de checks volgens de vier principes die de wet noemt. Elk punt hieronder hoort bij een WCAG-succescriterium. Test de homepage, één pagina van elk template, elk formulier en het volledige aankoop- of boekingspad.",
+        "Een eerste ronde doe je zelf in een middag. Haal elk template door een gratis automatische scanner, leg dan de muis weg en ga door de site met Tab, Shift en Tab, Enter, spatie en Escape. Zoom de browser daarna in tot 200 procent en doorloop het aankoop- of boekingspad nog eens op een telefoon. Schrijf elke plek op waar je vastloopt, met het paginaadres en de toets die je indrukte. Met die lijst kan een developer de fixes inschatten, en hij laat de problemen zien die een automatische scan niet ziet."
+      ],
+      "subsections": [
+        {
+          "heading": "Waarneembaar",
+          "paragraphs": [
+            "Mensen moeten de content op een of andere manier kunnen zien of horen, hoe hun zicht of gehoor ook is."
+          ],
+          "bullets": [
+            "Elke betekenisvolle afbeelding heeft alt-tekst, en decoratieve afbeeldingen zijn zo gemarkeerd dat schermlezers ze overslaan.",
+            "Tekst heeft een contrastverhouding van minstens 4,5 op 1, of 3 op 1 voor grote tekst.",
+            "Vooraf opgenomen video met geluid heeft ondertiteling.",
+            "Tekst kan tot 200 procent worden vergroot zonder dat content wordt afgekapt.",
+            "Pagina's passen zich aan een smalle breedte aan zonder zijwaarts scrollen.",
+            "Kleur is nooit de enige manier waarop informatie wordt getoond, bijvoorbeeld bij foutmeldingen of voorraadstatus."
+          ]
+        },
+        {
+          "heading": "Bedienbaar",
+          "paragraphs": [
+            "Alles moet zonder muis werken, en niets mag bewegen of knipperen op een manier die mensen niet kunnen stoppen."
+          ],
+          "bullets": [
+            "Elke link, knop, menu en elk formulier werkt met alleen een toetsenbord.",
+            "De toetsenbordfocus is altijd zichtbaar en valt nooit volledig weg achter een sticky header of cookiebanner.",
+            "De focus kan een component altijd weer verlaten, ook bij pop-ups en ingesloten widgets.",
+            "Sliders en bewegende content die langer dan vijf seconden lopen, kun je pauzeren.",
+            "Alles wat met slepen werkt, werkt ook met één klik of tik.",
+            "Klik- en tikdoelen zijn minstens 24 bij 24 CSS-pixels, of hebben genoeg ruimte eromheen."
+          ]
+        },
+        {
+          "heading": "Begrijpelijk",
+          "paragraphs": [
+            "Bezoekers moeten de content kunnen volgen en formulieren kunnen invullen zonder te gokken."
+          ],
+          "bullets": [
+            "De pagina geeft haar taal aan, en elke taalversie geeft haar eigen taal aan.",
+            "Elk formulierveld heeft een zichtbaar label en duidelijke instructies.",
+            "Fouten worden in tekst naast het veld beschreven, met een tip hoe je ze oplost.",
+            "Hulplinks, zoals contactgegevens of chat, staan op elke pagina op dezelfde plek.",
+            "Mensen hoeven binnen één proces niet twee keer dezelfde gegevens in te typen."
+          ]
+        },
+        {
+          "heading": "Robuust",
+          "paragraphs": [
+            "De code moet werken met browsers en hulptechnologie, nu en als die veranderen."
+          ],
+          "bullets": [
+            "Pagina's gebruiken echte koppen, lijsten, knoppen en links in plaats van opgemaakte vakken.",
+            "Eigen widgets zoals tabs, accordeons en datumkiezers geven een naam, rol en status door aan schermlezers.",
+            "Je controleert belangrijke pagina's steekproefsgewijs met een schermlezer, zoals NVDA op Windows of VoiceOver op een Mac of iPhone."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Controleer inloggen, beveiliging en betalen",
+      "paragraphs": [
+        "Bijlage I bevat extra punten voor e-commercediensten. Identificatie-, beveiligings- en betaalfuncties moeten waarneembaar, bedienbaar, begrijpelijk en robuust zijn, en dat geldt ook voor identificatiemethoden, elektronische handtekeningen en betaaldiensten. Hier gaan veel kleine sites de mist in, omdat deze stappen vaak van derden komen.",
+        "WCAG 2.2 voegt een bijpassende regel toe. Een inlogstap mag niet afhangen van iets onthouden, oplossen of overtypen, tenzij er een alternatief is, zoals wachtwoordmanagers het veld laten invullen."
+      ],
+      "bullets": [
+        "Sta plakken en automatisch invullen toe in inlog- en wachtwoordvelden.",
+        "Geef elke CAPTCHA een toegankelijk alternatief, of vervang hem door een controle zonder puzzel.",
+        "Waarschuw mensen voordat een sessie verloopt en laat ze die verlengen.",
+        "Test de schermen van je betaalprovider met een toetsenbord, inclusief een eventuele pop-up voor kaartverificatie.",
+        "Vraag je leveranciers van boekings-, betaal- en formuliertools om hun toegankelijkheidsrapporten (conformance reports) en bewaar de antwoorden."
+      ]
+    },
+    {
+      "heading": "Publiceer je toegankelijkheidsinformatie",
+      "paragraphs": [
+        "Artikel 13 en bijlage V vragen dienstverleners uit te leggen hoe hun dienst aan de toegankelijkheidseisen voldoet. De informatie hoort in je algemene voorwaarden of een gelijkwaardig document. Ze moet openbaar zijn in schriftelijke en mondelinge vorm, ook in formaten die mensen met een beperking kunnen gebruiken, en beschikbaar blijven zolang de dienst draait.",
+        "Bijlage V vraagt om een algemene beschrijving van de dienst in toegankelijke formaten, de uitleg die nodig is om te begrijpen hoe de dienst werkt, en een beschrijving van hoe aan de relevante eisen wordt voldaan. Een duidelijke toegankelijkheidspagina, gelinkt vanuit de footer en genoemd in je voorwaarden, is de eenvoudigste manier om dit te doen."
+      ],
+      "bullets": [
+        "De norm waartegen je test, bijvoorbeeld WCAG 2.2 niveau AA.",
+        "Hoe de dienst werkt voor gebruikers van een toetsenbord, schermlezer of vergrootsoftware.",
+        "Bekende tekortkomingen en een datum om elk ervan te verhelpen.",
+        "Een contactmogelijkheid voor toegankelijkheidsproblemen, met minstens twee kanalen.",
+        "De datum van de laatste controle, in elke taal die de site publiceert."
+      ]
+    },
+    {
+      "heading": "Houd de site toegankelijk na de lancering",
+      "paragraphs": [
+        "Artikel 13 vraagt dienstverleners ook om procedures die de dienst conform houden als die verandert, en om corrigerende maatregelen te nemen als dat niet zo is. Voldoet een dienst niet, dan moet de aanbieder de bevoegde autoriteiten inlichten in elk land waar de dienst wordt aangeboden, met details over het probleem en de oplossing.",
+        "De meeste problemen sluipen terug via dagelijkse aanpassingen. Een nieuwe banner zonder alt-tekst, een update van een formulierplugin of een nieuwe chatwidget kan maanden werk op één dag ongedaan maken."
+      ],
+      "bullets": [
+        "Neem een toegankelijkheidscheck op in je publicatieroutine, voor alt-tekst, koppen, linkteksten en ondertiteling.",
+        "Test templates opnieuw met een toetsenbord na elke update van thema, plugin of app.",
+        "Draai elke maand een automatische scan en minstens één keer per jaar een handmatige controle.",
+        "Leg iedereen die de site bewerkt de basis uit en houd een korte schriftelijke handleiding bij.",
+        "Neem toegankelijkheid mee in je volgende redesign in plaats van het achteraf te repareren."
+      ]
+    },
+    {
+      "heading": "Waar Pixel2Tech je helpt",
+      "paragraphs": [
+        "We bouwen en verbeteren websites voor kleine bedrijven die verkopen in de EU, het VK en de VS. Onze dienst [websiteontwikkeling](/services/website-development) omvat nieuwe sites volgens WCAG 2.2 AA, en op onze pagina [website redesign services](/website-redesign-services) lees je hoe we oudere sites opnieuw bouwen met toegankelijkheid erin. Voor achtergrond over de Amerikaanse kant, zie onze gids over [ADA-compliance voor websites van kleine bedrijven](/blog/ada-website-compliance-small-business), en voor het budget van een nieuwe site onze [gids over de kosten van een website redesign](/blog/website-redesign-cost-small-business). Voor een offerte voor een audit kun je [contact met ons opnemen](/contact) met je URL."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Geldt de Europese toegankelijkheidswet voor een website die alleen informatie geeft?",
+      "a": "Een site die alleen je bedrijf beschrijft en een contactformulier heeft, is niet een van de diensten die de wet noemt. De wet wordt relevant zodra consumenten op de site een overeenkomst kunnen sluiten, bijvoorbeeld door te kopen, te boeken en te betalen, of een abonnement af te sluiten. Veel bedrijven volgen de checklist toch, omdat toegankelijke pagina's beter werken voor elke bezoeker en later herstelwerk besparen."
+    },
+    {
+      "q": "Waar moet een website onder de Europese toegankelijkheidswet aan voldoen?",
+      "a": "Pagina's en functies moeten waarneembaar, bedienbaar, begrijpelijk en robuust zijn, wat in de praktijk betekent dat je aan WCAG niveau AA voldoet. E-commercesites moeten ook inlog-, beveiligings- en betaalstappen toegankelijk maken. Je moet informatie publiceren over hoe de dienst aan de eisen voldoet, in je algemene voorwaarden of een gelijkwaardig document, en de site conform houden als die verandert."
+    },
+    {
+      "q": "Zijn kleine bedrijven vrijgesteld van de Europese toegankelijkheidswet?",
+      "a": "Alleen micro-ondernemingen, en alleen voor diensten. De richtlijn omschrijft een micro-onderneming als een bedrijf met minder dan 10 medewerkers en een jaaromzet van maximaal EUR 2 miljoen, of een balanstotaal van maximaal EUR 2 miljoen. Een bedrijf met 10 of meer medewerkers is geen micro-onderneming, wat de omzet ook is, dus controleer beide delen van de toets."
+    },
+    {
+      "q": "Geldt de Europese toegankelijkheidswet voor bedrijven in het VK en de VS?",
+      "a": "Ja, als ze een genoemde dienst aanbieden aan consumenten in de EU. De richtlijn omschrijft een dienstverlener als iedereen die een dienst op de EU-markt levert of aan consumenten in de EU aanbiedt. Een webshop in het VK of de VS die aan EU-consumenten verkoopt, valt er dus onder, tenzij het een micro-onderneming is. Verkoop in het VK aan Britse klanten valt in plaats daarvan onder Brits recht."
+    },
+    {
+      "q": "Is een toegankelijkheidsoverlay genoeg om aan de Europese toegankelijkheidswet te voldoen?",
+      "a": "Geen enkele overlay kan de onderliggende code, content en tools van derden in zijn eentje repareren. De eisen gaan over hoe je pagina's zijn gebouwd, hoe formulieren en betalingen werken en welke informatie je publiceert. Een automatische scanner is handig om problemen te vinden, maar je hebt nog steeds handmatige tests met toetsenbord en schermlezer nodig, en echte fixes in je templates en content."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Websiteontwikkeling", "to": "/services/website-development" },
+    { "label": "Website redesign services", "to": "/website-redesign-services" },
+    { "label": "Shopify development agency", "to": "/shopify-development-agency" },
+    {
+      "label": "ADA-compliance voor websites van kleine bedrijven",
+      "to": "/blog/ada-website-compliance-small-business"
+    },
+    {
+      "label": "Kosten van een website redesign",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Checklist voor eigendom van je website",
+      "to": "/blog/website-ownership-checklist"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Richtlijn (EU) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+    },
+    {
+      "label": "Europese Commissie: European Accessibility Act",
+      "href": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en"
+    },
+    {
+      "label": "National Disability Authority (Ierland): EN 301 549 V4.1.1 published",
+      "href": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "label": "Bundesregierung: Wissen zum Barrierefreiheitsstärkungsgesetz",
+      "href": "https://www.bundesregierung.de/breg-de/aktuelles/barrierefreiheitsstaerkungsgesetz-2353790"
+    },
+    {
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2",
+      "href": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "label": "W3C WAI: What's new in WCAG 2.2",
+      "href": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/"
+    }
+  ],
+  "cta": {
+    "title": "Weet wat je site nodig heeft voordat je gaat verbeteren",
+    "body": "Stuur ons je websiteadres en vertel wat bezoekers erop kunnen kopen of boeken. We testen de belangrijkste templates en formulieren tegen WCAG 2.2 AA, zetten de fixes op volgorde en maken een offerte voor het werk."
+  },
+  "translatedAt": "2026-11-29"
+}

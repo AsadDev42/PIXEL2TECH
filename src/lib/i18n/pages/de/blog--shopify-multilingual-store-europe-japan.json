@@ -1,0 +1,254 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-multilingual-store-europe-japan",
+  "nav": "Mehrsprachiger Shopify-Shop",
+  "title": "Mehrsprachiger Shopify-Shop für Europa und Japan",
+  "description": "So führen Sie einen mehrsprachigen Shopify-Shop für Europa und Japan: Sprachen wählen, URLs und hreflang einrichten, Übersetzungen prüfen, Theme anpassen.",
+  "heading": "Einen mehrsprachigen Shopify-Shop für Europa und Japan betreiben",
+  "intro": "So wählen Sie Sprachen, richten URLs und hreflang ein, prüfen Übersetzungen und passen Ihr Shopify-Theme für europäische Sprachen und japanischen Text an.",
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das weltweit mit Kunden arbeitet, darunter in den USA, Großbritannien, Kanada und der EU, und die hier erwähnten Shopify-Entwicklungsleistungen anbietet.",
+  "keyTakeaways": [
+    "Ein mehrsprachiger Shopify-Shop steuert jede Sprache aus einem Admin. Jede veröffentlichte Sprache bekommt eigene URLs, und Shopify ergänzt hreflang-Tags und führt veröffentlichte Sprachen in Ihrer Sitemap auf.",
+    "Wählen Sie Sprachen danach, woher Ihre Bestellungen und Ihr Traffic kommen. Eine Sprache kann mehrere Länder bedienen, Sie brauchen also selten eine pro Flagge.",
+    "Nutzen Sie die automatische Übersetzung für einen ersten Entwurf und lassen Sie dann Produkttitel, Größenangaben, Checkout-Hinweise, Richtlinien und E-Mails vor dem Launch von einem Muttersprachler prüfen.",
+    "Japanisch braucht neben der Übersetzung auch Theme-Arbeit. Prüfen Sie Schriften, Zeilenumbruch, Namens- und Adressfelder und die Darstellung von Preisen und Datumsangaben.",
+    "Lassen Sie Käufer ihre Sprache über einen sichtbaren Sprachumschalter wählen. Google rät davon ab, Menschen automatisch anhand der vermuteten Sprache weiterzuleiten."
+  ],
+  "sections": [
+    {
+      "heading": "Wie betreiben Sie einen mehrsprachigen Shopify-Shop?",
+      "definition": "Ein mehrsprachiger Shopify-Shop veröffentlicht mehr als eine Sprache aus einem einzigen Admin, mit eigenen URLs für jede Sprache und Übersetzungen, die in Shopifys App Translate & Adapt, über eine CSV-Datei oder eine kompatible Übersetzungs-App verwaltet werden.",
+      "paragraphs": [
+        "Sie veröffentlichen jede Sprache in Shopify, weisen sie den Domains oder Unterordnern zu, die Ihre Märkte nutzen, übersetzen die Inhalte und lassen sie von einem Muttersprachler prüfen. Dann geben Sie Käufern einen klaren Weg, die Sprache zu wechseln. Für Japan passen Sie zusätzlich das Theme an, denn japanischer Text, Namen und Adressen funktionieren anders als in europäischen Sprachen.",
+        "In diesem Leitfaden geht es um Sprachen und Übersetzung. Zölle, Mehrwertsteuer und Währungseinstellungen sind eine eigene Aufgabe, die unser Leitfaden zum [internationalen Verkauf mit Shopify](/blog/sell-internationally-on-shopify) behandelt. Hier konzentrieren wir uns darauf, was Käufer lesen, und darauf, wie ein mehrsprachiger Shopify-Shop jede Sprache auch nach dem Launch korrekt hält."
+      ]
+    },
+    {
+      "heading": "Welche Sprachen braucht ein Shop für Europa und Japan?",
+      "paragraphs": [
+        "Beginnen Sie mit Ihren Daten, nicht mit einer Landkarte. Sehen Sie sich Sitzungen und Bestellungen nach Land in Shopify Analytics und in Ihren Werbekonten an und listen Sie die Länder auf, die bereits Traffic bringen. Gruppieren Sie sie dann nach Sprache.",
+        "Eine Sprache deckt oft mehrere Länder ab. Deutsch bedient Deutschland und Österreich, Französisch bedient Frankreich und Teile Belgiens und der Schweiz, und Niederländisch bedient die Niederlande und Flandern. Japanisch bedient ein Land, braucht aber von allen Sprachen auf dieser Liste die meisten Theme-Änderungen.",
+        "Fügen Sie Sprachen in der Reihenfolge hinzu, in der Sie sie betreuen können. Ein übersetzter Shop braucht auch Kundenservice, Informationen zu Rücksendungen und E-Mail-Abläufe in dieser Sprache. Wenn niemand eine deutsche E-Mail beantworten kann, schafft ein deutscher Shop schneller Probleme als Umsatz."
+      ],
+      "bullets": [
+        "Ordnen Sie Länder nach aktuellen Bestellungen und nach dem Werbebudget, das Sie dafür einplanen.",
+        "Gruppieren Sie sie nach Sprachen und notieren Sie, wo sich Schreibweisen oder Begriffe je nach Land unterscheiden.",
+        "Prüfen Sie, ob Sie Kundennachrichten in jeder Sprache innerhalb eines Arbeitstages beantworten können.",
+        "Starten Sie mit einer oder zwei Sprachen, messen Sie und fügen Sie dann die nächste hinzu."
+      ]
+    },
+    {
+      "heading": "Wie Shopify Sprachen, URLs und hreflang handhabt",
+      "paragraphs": [
+        "Laut Hilfe-Center von Shopify bekommt jede veröffentlichte Sprache eigene URLs. Mit example.com als primärer Domain ergeben Französisch und Deutsch die Adressen example.com/fr und example.com/de. Über internationale Domains können Sie verschiedene Sprachen auch auf verschiedene Domains legen. Fehlt eine Übersetzung, zeigt der Shop Ihre Standardsprache.",
+        "Sprachen werden Domains zugewiesen, und jeder Markt nutzt eine Domain. Märkte mit einem Unterordner haben eigene Spracheinstellungen. Shopify ergänzt hreflang-Tags für Sprach-URLs automatisch und nimmt veröffentlichte Sprachen in Ihre Sitemaps auf. Nachdem Sie eine Sprache veröffentlicht haben, erscheinen Checkout und E-Mail-Benachrichtigungen in der Sprache des Kunden.",
+        "Google empfiehlt eigene URLs für jede Sprache und rät davon ab, die Sprache auf einer URL per Cookies oder Browsereinstellungen zu wechseln. Shopifys Setup mit Unterordnern folgt diesem Rat bereits. Ihnen bleibt die Wahl zwischen Unterordnern und eigenen Domains."
+      ],
+      "table": {
+        "caption": "Unterordner im Vergleich zu eigenen Domains für jede Sprache",
+        "headers": ["Option", "Beispiel", "Gut für", "Worauf Sie achten sollten"],
+        "rows": [
+          [
+            "Unterordner",
+            "example.com/de, example.com/ja",
+            "Die meisten Marken, weil eine Domain Autorität für jede Sprache aufbaut",
+            "Käufer erkennen allein an der URL nicht, welches Land Sie bedienen"
+          ],
+          [
+            "Länderdomain",
+            "example.de, example.jp",
+            "Marken mit starker lokaler Präsenz in wenigen Ländern",
+            "Kosten, Verfügbarkeit der Domain und eine Domain pro Land, die gepflegt werden muss"
+          ],
+          [
+            "Subdomain",
+            "de.example.com",
+            "Setups, die pro Sprache eigenes Hosting oder eigene Tools brauchen",
+            "Nutzer wissen eventuell nicht, ob der Code eine Sprache oder ein Land meint"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Maschinelle oder menschliche Übersetzung?",
+      "paragraphs": [
+        "Shopifys App Translate & Adapt unterstützt manuelle Übersetzung und automatische KI-Übersetzung. Sie können Übersetzungen auch per CSV importieren oder eine kompatible Drittanbieter-App nutzen. Die automatische Übersetzung ist ein guter Weg, schnell einen vollständigen ersten Entwurf zu bekommen, besonders bei einem großen Katalog.",
+        "Veröffentlichen Sie den Entwurf nicht ungeprüft. Produktnamen, Größenangaben, Materialien und rechtliche Formulierungen sind die Stellen, an denen Übersetzungsfehler Geld kosten, durch Rücksendungen, Beschwerden und verlorenes Vertrauen. Google weist außerdem darauf hin, dass es eine schlechte Erfahrung ist, nur Menüs und Footer zu übersetzen, während der Hauptinhalt in einer Sprache bleibt. Übersetzen Sie also ganze Seiten."
+      ],
+      "table": {
+        "caption": "Wo sich automatische Übersetzung lohnt und wo Sie für eine Prüfung zahlen sollten",
+        "headers": [
+          "Inhalt",
+          "Automatischer erster Entwurf",
+          "Prüfung durch Muttersprachler vor dem Launch"
+        ],
+        "rows": [
+          ["Produkttitel und Beschreibungen", "Ja", "Ja, zumindest für Ihre Bestseller"],
+          ["Größentabellen und Pflegehinweise", "Ja", "Ja, jede einzelne"],
+          [
+            "Navigation, Filter und Buttons",
+            "Ja",
+            "Ja, kurze Labels sind leicht falsch zu übersetzen"
+          ],
+          [
+            "Richtlinien zu Versand, Rücksendung und Erstattung",
+            "Nur als Ausgangspunkt",
+            "Ja, idealerweise durch einen Anwalt"
+          ],
+          ["Bestell- und Versand-E-Mails", "Ja", "Ja, Tonalität und Variablen prüfen"],
+          ["Blogbeiträge und Ratgeber", "Ja", "Stichproben, dann beheben, was Leser melden"]
+        ]
+      },
+      "callout": {
+        "title": "Erstellen Sie zuerst ein Glossar",
+        "body": "Bevor jemand übersetzt, listen Sie Ihre Markenbegriffe, Produktnamen, Größenbezeichnungen und Wörter auf, die Sie nie übersetzen. Geben Sie dieselbe Liste an die App, den Prüfer und Ihr Support-Team. So heißt ein Produkt nicht dreimal unterschiedlich in Shop und E-Mails."
+      }
+    },
+    {
+      "heading": "Was ändert sich, wenn Sie Japanisch hinzufügen?",
+      "paragraphs": [
+        "Die W3C-Anforderungen Requirements for Japanese Text Layout erklären, dass Japanisch Kanji, Hiragana und Katakana mischt, oft zusammen mit lateinischen Buchstaben und Zahlen. Diese Zeichen sind in einem quadratischen Rahmen gestaltet und werden kompress gesetzt, ohne zusätzlichen Abstand dazwischen. Der Zeilenumbruch folgt eigenen Regeln dazu, welche Zeichen eine Zeile nicht beginnen oder beenden dürfen.",
+        "Das wirkt sich direkt auf ein Shopify-Theme aus. Eine lateinische Webschrift hat keine japanischen Zeichen, also greift der Browser auf irgendeine Systemschrift zurück, und die Seite kann uneinheitlich aussehen. Legen Sie einen Font-Stack fest, der eine japanische Schrift wie Noto Sans JP nennt, und testen Sie Überschriften, Produktraster und Buttons mit echtem japanischem Text statt mit Platzhaltern."
+      ],
+      "bullets": [
+        "Setzen Sie auf japanischen URLs die Seitensprache auf Japanisch, damit Browser japanische Schriften und Umbruchregeln wählen.",
+        "Vermeiden Sie kursive Stile für japanischen Text, denn japanische Schriften haben oft keine echte Kursive, und Browser neigen die Zeichen künstlich.",
+        "Prüfen Sie Zeilenhöhe und Zeichenabstand in Produktkarten, wo lange japanische Titel anders umbrechen.",
+        "Testen Sie jeden Button und jedes Badge, denn japanische Labels können kürzer als englische sein und in breiten Buttons verloren wirken."
+      ],
+      "subsections": [
+        {
+          "heading": "Namen und Adressen für japanische Kunden",
+          "paragraphs": [
+            "Der W3C-Leitfaden zu Personennamen weist darauf hin, dass bei japanischen Namen der Familienname zuerst steht und dass Japaner häufig eine phonetische Version ihres Namens in Kana angeben. Der Checkout von Shopify verwaltet seine eigenen Formulare, aber Ihr Theme fügt vielleicht Formulare für Kontoregistrierung, Großhandelsanfragen oder Geschenknachrichten hinzu. Beschriften Sie diese Felder klar und gehen Sie nicht davon aus, dass der Familienname zuletzt kommt.",
+            "Laut den Hinweisen von Japan Post für internationale Sendungen folgt eine auf Englisch geschriebene Adresse der umgekehrten japanischen Reihenfolge. Auf Japanisch beginnt eine Adresse mit der größten Einheit und endet mit der kleinsten. Sorgen Sie dafür, dass eigene Formulare, Bestellexporte und Lieferscheine die Teile in der richtigen Reihenfolge halten."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Details, die europäischen Käufern auffallen",
+      "paragraphs": [
+        "Europäische Sprachen sind im Layout näher am Englischen, bringen Themes aber trotzdem im Kleinen aus dem Tritt. Deutsche Produktnamen und Button-Texte können länger sein als die englischen Versionen und sprengen dann Buttons und Produktkarten mit fester Breite. Testen Sie die längste Übersetzung in jeder Sprache, nicht den Durchschnitt."
+      ],
+      "bullets": [
+        "Entscheiden Sie, ob Ihre deutschen Texte das formelle Sie oder das informelle du verwenden, und bleiben Sie überall dabei, auch in E-Mails.",
+        "Prüfen Sie, wie Preise, Dezimalstellen und Datumsangaben in jeder Sprache dargestellt werden, und halten Sie das Format zwischen Theme, Checkout und E-Mails einheitlich.",
+        "Geben Sie Größen in EU-, UK- und US-Formaten an, wo sie sich unterscheiden.",
+        "Übersetzen Sie Text in Bildern oder ersetzen Sie diese Bilder, denn keine App übersetzt Text in Bildern.",
+        "Übersetzen Sie auch Alt-Texte, damit Screenreader-Nutzer dieselben Informationen in ihrer Sprache erhalten."
+      ]
+    },
+    {
+      "heading": "Sprachumschalter und automatische Weiterleitungen",
+      "paragraphs": [
+        "Google rät davon ab, Menschen automatisch auf eine Sprachversion zu schicken, die auf ihrer vermuteten Sprache beruht, weil Nutzer und Suchmaschinen dann womöglich nicht jede Version sehen. Google empfiehlt Links zu den anderen Sprachversionen, damit Menschen selbst wählen können.",
+        "Platzieren Sie einen Sprachumschalter auf jeder Seite im Header und im Footer. Zeigen Sie jede Sprache mit ihrem eigenen Namen, etwa Deutsch, Français und 日本語, statt mit einer Flagge, denn Flaggen stehen für Länder, und viele Sprachen werden in mehr als einem Land gesprochen. Wenn Sie anhand des Standorts eine Sprache vorschlagen, nutzen Sie ein Banner, das der Käufer schließen kann, und merken Sie sich seine Wahl."
+      ]
+    },
+    {
+      "heading": "SEO für jede Sprache",
+      "paragraphs": [
+        "Google ermittelt die Sprache einer Seite aus ihrem sichtbaren Inhalt. Eine Seite mit übersetzten Menüs, aber englischen Produkttexten rankt bei Suchen auf Deutsch oder Japanisch nicht gut. Übersetzen Sie die ganze Seite, einschließlich Meta-Titeln, Meta-Beschreibungen und Alt-Texten von Bildern.",
+        "Machen Sie für jede Sprache eine eigene Keyword-Recherche. Käufer in verschiedenen Märkten suchen dasselbe Produkt mit unterschiedlichen Wörtern, und eine direkte Übersetzung Ihres englischen Keywords ist oft nicht der Begriff, den Menschen eintippen. Unser Beitrag zu [doppelten Collection-URLs in Shopify](/blog/shopify-duplicate-content-collection-urls) behandelt die Canonical-Einstellungen, die verhindern, dass Sprachversionen miteinander konkurrieren."
+      ]
+    },
+    {
+      "heading": "Wie halten Sie jede Sprache aktuell?",
+      "paragraphs": [
+        "Die meisten mehrsprachigen Shops sehen am Launch-Tag gut aus und driften danach auseinander. Ein neues Produkt geht nur auf Englisch live, ein Sale-Banner wird nie übersetzt, oder eine Rückgaberichtlinie ändert sich in einer Sprache und in den anderen nicht. Käufer sehen dann auf derselben Seite einen Sprachmix.",
+        "Machen Sie die Übersetzung zum Teil der Veröffentlichung. Nichts Neues geht live, bevor jede veröffentlichte Sprache ihre Version hat, auch wenn diese Version ein geprüfter automatischer Entwurf ist. Geben Sie einer Person die Aufgabe, jede Woche neue Produkte und Banner zu prüfen, und führen Sie ein kurzes Protokoll darüber, was sich in der Standardsprache geändert hat, damit die Prüfer wissen, was sie aktualisieren müssen."
+      ]
+    },
+    {
+      "heading": "Launch-Checkliste für eine neue Sprache",
+      "paragraphs": ["Gehen Sie diese Liste durch, bevor Sie jede neue Sprache veröffentlichen."],
+      "bullets": [
+        "Sprache veröffentlicht und für jeden Markt der richtigen Domain oder dem richtigen Unterordner zugewiesen.",
+        "Glossar abgestimmt und mit Übersetzern, Prüfern und Support geteilt.",
+        "Top-Produkte, Größentabellen, Richtlinien und E-Mails von einem Muttersprachler geprüft.",
+        "Theme mit echtem Text auf Mobilgerät und Desktop getestet, einschließlich der längsten Labels.",
+        "Japanische Seiten mit einem japanischen Font-Stack getestet und eigene Formulare auf die Reihenfolge von Namen und Adresse geprüft.",
+        "Sprachumschalter auf jeder Seite sichtbar, ohne erzwungene Weiterleitungen.",
+        "Kundenservice bereit, in der neuen Sprache zu antworten."
+      ]
+    },
+    {
+      "heading": "Wie Pixel2Tech Sie unterstützt",
+      "paragraphs": [
+        "Wir richten mehrsprachige Shopify-Themes für Marken ein, die nach Europa, Großbritannien, Japan und in die USA verkaufen, und pflegen sie. Für Theme-Arbeit sehen Sie sich die Seite unserer [Shopify-Agentur](/shopify-development-agency) an, für laufenden Support unseren [WordPress- und Shopify-Service](/services/wordpress-and-shopify), oder lesen Sie unseren Leitfaden zu [Theme-Anpassung oder individuellem Theme](/blog/shopify-theme-customization-vs-custom-theme), wenn Ihr aktuelles Theme keine weiteren Sprachen verkraftet. Um eine neue Sprache zu planen, [kontaktieren Sie uns](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wie mache ich meinen Shopify-Shop mehrsprachig?",
+      "a": "Fügen Sie jede Sprache in den Spracheinstellungen von Shopify hinzu, veröffentlichen Sie sie und weisen Sie sie dann der Domain oder dem Unterordner zu, den jeder Markt nutzt. Übersetzen Sie Inhalte mit der App Translate & Adapt, per CSV-Import oder mit einer kompatiblen App. Lassen Sie wichtige Seiten von einem Muttersprachler prüfen, ergänzen Sie einen sichtbaren Sprachumschalter und testen Sie das Theme vor dem Launch auf dem Smartphone mit echtem übersetztem Text."
+    },
+    {
+      "q": "Fügt Shopify hreflang-Tags für übersetzte Seiten hinzu?",
+      "a": "Ja. Laut Hilfe-Center von Shopify werden hreflang-Tags für Sprach-URLs automatisch hinzugefügt, und veröffentlichte Sprachen sind in Ihren Sitemaps enthalten. Sie müssen trotzdem prüfen, ob jede Sprachversion vollständig übersetzte Inhalte hat, denn Google beurteilt die Sprache einer Seite anhand ihres sichtbaren Texts. Eine Seite mit nur übersetzten Menüs schneidet in der lokalen Suche nicht gut ab."
+    },
+    {
+      "q": "Reicht automatische Übersetzung für einen Shopify-Shop?",
+      "a": "Für einen ersten Entwurf ja, für den Launch nicht. Automatische Übersetzung spart bei großen Katalogen Zeit, kann aber Größenangaben, Materialien, Markenbegriffe und rechtliche Formulierungen falsch wiedergeben. Lassen Sie mindestens Ihre Bestseller, Größentabellen, Richtlinien und E-Mails von einem Muttersprachler prüfen und geben Sie jedem Übersetzer dasselbe Glossar mit Marken- und Produktbegriffen."
+    },
+    {
+      "q": "Welche Theme-Änderungen braucht ein japanischer Shopify-Shop?",
+      "a": "Legen Sie einen Font-Stack mit einer japanischen Schrift fest, setzen Sie auf japanischen URLs die Seitensprache auf Japanisch und testen Sie Zeilenumbruch und Zeilenhöhe mit echtem Text. Vermeiden Sie kursive Stile für japanischen Text. Prüfen Sie eigene Formulare auf die Reihenfolge mit dem Familiennamen zuerst und auf die Adressreihenfolge, und achten Sie darauf, dass Produktkarten und Buttons mit japanischen Labels ausgewogen aussehen."
+    },
+    {
+      "q": "Sollte mein Shopify-Shop Besucher automatisch auf ihre Sprache weiterleiten?",
+      "a": "Google rät von automatischen Weiterleitungen auf Basis einer vermuteten Sprache ab, weil Käufer und Suchmaschinen dann womöglich andere Versionen nicht erreichen. Nutzen Sie stattdessen auf jeder Seite einen sichtbaren Sprachumschalter. Wenn Sie anhand des Standorts eine Sprache vorschlagen möchten, zeigen Sie ein Banner, das Käufer schließen können, und merken Sie sich ihre Wahl für spätere Besuche."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Shopify-Agentur", "to": "/shopify-development-agency" },
+    { "label": "WordPress- und Shopify-Service", "to": "/services/wordpress-and-shopify" },
+    { "label": "Website-Entwicklung", "to": "/services/website-development" },
+    {
+      "label": "International verkaufen mit Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Doppelte Collection-URLs in Shopify",
+      "to": "/blog/shopify-duplicate-content-collection-urls"
+    },
+    {
+      "label": "Theme-Anpassung oder individuelles Theme",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    { "label": "Kontakt", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Localization and translation",
+      "href": "https://help.shopify.com/en/manual/international/languages"
+    },
+    {
+      "label": "Shopify Help Center: Managing your store's languages",
+      "href": "https://help.shopify.com/en/manual/markets/languages/manage-languages"
+    },
+    {
+      "label": "Google Search Central: Managing multi-regional and multilingual sites",
+      "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "label": "W3C: Requirements for Japanese Text Layout",
+      "href": "https://www.w3.org/TR/jlreq/"
+    },
+    {
+      "label": "W3C Internationalization: Personal names around the world",
+      "href": "https://www.w3.org/International/questions/qa-personal-names"
+    },
+    {
+      "label": "Japan Post: How to write the address and name",
+      "href": "https://www.post.japanpost.jp/service/send/oversea/use/label/howto_en.html"
+    }
+  ],
+  "cta": {
+    "title": "Fügen Sie Ihre nächste Sprache hinzu, ohne das Theme zu zerlegen",
+    "body": "Sagen Sie uns, in welche Märkte Sie verkaufen und welche Sprachen Sie hinzufügen möchten. Wir prüfen Ihr Theme mit echtem übersetztem Text, listen die Korrekturen für jede Sprache auf und erstellen ein Angebot für die Einrichtung."
+  },
+  "translatedAt": "2026-11-29"
+}

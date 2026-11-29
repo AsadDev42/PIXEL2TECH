@@ -1,0 +1,263 @@
+{
+  "kind": "article",
+  "path": "/blog/website-redesign-checklist-europe",
+  "nav": "Checklist website redesign Europa",
+  "title": "Checklist website redesign Europa: AVG, cookies, SEO",
+  "description": "Checklist website redesign voor Europese bedrijven. Bouw cookietoestemming opnieuw, werk je privacyverklaring bij, stel snelheidsdoelen en bescherm je SEO.",
+  "heading": "Checklist website redesign voor Europese bedrijven: AVG, cookies, snelheid en SEO",
+  "intro": "Bouw cookietoestemming opnieuw, werk privacyverklaringen bij, stel doelen voor Core Web Vitals en breng redirects in kaart voordat een Europese website redesign live gaat.",
+  "disclosure": "Pixel2Tech is een studio in Lahore, Pakistan, die werkt voor klanten wereldwijd, waaronder de VS, het VK, Canada en de EU, en biedt de website redesign services aan die hier besproken worden. Dit artikel is algemene informatie en geen juridisch advies.",
+  "keyTakeaways": [
+    "Een checklist website redesign voor Europa heeft vier onderdelen die een designbriefing vaak mist. Dat zijn toestemming, privacyverklaringen, snelheidsdoelen en het redirectplan.",
+    "Bouw de cookiebanner opnieuw samen met het nieuwe design. Vooraf aangevinkte vakjes tellen niet als toestemming, en EU-toezichthouders hebben banners zonder weigeroptie en met sturende knopkleuren aangekaart.",
+    "Zet elk nieuw formulier, script en elke nieuwe tool die de redesign toevoegt op een lijst, en werk daarna vóór de lancering de privacyverklaring en de verwerkersovereenkomsten bij.",
+    "Neem doelen voor Core Web Vitals op in de briefing. Google beoordeelt een LCP van 2,5 seconden of minder, een INP van 200 milliseconden of minder en een CLS van 0,1 of minder als goed.",
+    "Koppel elke oude URL aan een nieuwe met permanente redirects, houd ze minstens een jaar aan en stel hreflang-links in als de site meer dan één taal heeft."
+  ],
+  "sections": [
+    {
+      "heading": "Wat hoort er in Europa op een checklist website redesign?",
+      "definition": "Een checklist website redesign voor een Europees bedrijf bevat de juridische, technische en zoekgerelateerde checks die moeten slagen voordat de nieuwe site live gaat, zodat het nieuwe design toestemming, privacy, snelheid of rankings niet breekt.",
+      "paragraphs": [
+        "Een checklist website redesign voor Europa moet naast het design zelf vier dingen afdekken. Bouw de cookietoestemming opnieuw zodat die met de nieuwe pagina's werkt, werk de privacyverklaring bij voor elke nieuwe tool, leg snelheidsdoelen vast in de briefing en plan redirects zodat je posities in Google behouden blijven.",
+        "De meeste redesignbriefings gaan over layout, kleuren en pagina's. De problemen die later geld kosten, zitten eronder. Een nieuwe chatwidget plaatst cookies voordat iemand akkoord gaat. Een nieuw formulier stuurt gegevens naar een tool die niemand in de privacyverklaring heeft gezet. Een zwaardere homepage laadt traag op telefoons. Oude URL's werken niet meer en het verkeer verdwijnt mee.",
+        "Deze gids is voor de planningsfase. Ben je nog met het budget bezig, lees dan onze [gids over de kosten van een website redesign](/blog/website-redesign-cost-small-business). Staat de nieuwe site al live en is het verkeer gedaald, dan kun je beter beginnen met onze [checklist voor herstel na verkeersverlies](/blog/website-traffic-drop-after-redesign)."
+      ]
+    },
+    {
+      "heading": "Begin met een audit van wat de oude site verzamelt",
+      "paragraphs": [
+        "Voordat iemand een designbestand opent, maak je een lijst van wat de huidige site met persoonsgegevens doet. Je kunt de nieuwe privacyverklaring niet schrijven en toestemming niet inrichten zolang je dit niet weet. De lijst laat ook zien wat de nieuwe site moet behouden.",
+        "Open de site in een privévenster en kijk wat er laadt voordat je ergens op klikt. Loop daarna elk formulier en elke ingesloten tool na. Schrijf op waar de gegevens naartoe gaan en wie die dienst beheert."
+      ],
+      "bullets": [
+        "Elk formulier, welke velden het vraagt en waar de inzendingen naartoe gaan.",
+        "Elke cookie en elk trackingscript, en of het vóór of na toestemming laadt.",
+        "Ingesloten tools zoals chat, kaarten, videospelers, boekingswidgets en reviewbadges.",
+        "Analytics en advertentiepixels, en wie toegang heeft tot de accounts.",
+        "Aanmeldingen voor de nieuwsbrief en het e-mailplatform erachter.",
+        "Waar de site wordt gehost en welke externe diensten hij aanroept."
+      ]
+    },
+    {
+      "heading": "Bouw cookietoestemming opnieuw met het nieuwe design",
+      "paragraphs": [
+        "Cookieregels in de EU komen uit de ePrivacyrichtlijn. [Artikel 5, lid 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219) staat het opslaan of uitlezen van informatie op het apparaat van een bezoeker alleen toe met toestemming, na duidelijke informatie. De uitzondering geldt voor wat strikt noodzakelijk is om een dienst te leveren waar de bezoeker om vroeg. Elk land neemt dit op in een eigen wet, dus controleer de nationale regels in de landen waar je verkoopt.",
+        "In de zaak Planet49 oordeelde het [Hof van Justitie van de EU](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) dat een vooraf aangevinkt vakje dat de gebruiker moet uitvinken geen geldige toestemming voor cookies is. In 2023 publiceerde het Europees Comité voor gegevensbescherming (EDPB) een [rapport van de cookie banner taskforce](https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf). De meeste toezichthouders in die groep waren het erover eens dat een banner met een accepteerknop maar zonder weigeroptie op welke laag dan ook de regels schendt. Het rapport noemt ook weigerlinks die in tekst verstopt zitten en knopkleuren die mensen naar accepteren sturen.",
+        "Dit is designwerk, dus het hoort bij de redesign. Een banner die na de lancering wordt toegevoegd, botst meestal met de nieuwe layout en plaatst cookies te vroeg."
+      ],
+      "bullets": [
+        "Geef accepteren en weigeren op de eerste laag hetzelfde visuele gewicht.",
+        "Laat elke optionele categorie standaard uitgevinkt.",
+        "Blokkeer analytics, advertentiepixels en embeds tot de bezoeker akkoord gaat, en test dit in een privévenster.",
+        "Zet een link in de footer waarmee de toestemmingsinstellingen opnieuw opengaan. Volgens [artikel 7, lid 3, AVG](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) moet het intrekken van toestemming even makkelijk zijn als het geven ervan.",
+        "Noem alleen echt noodzakelijke cookies noodzakelijk. Het EDPB-rapport kaart ook verkeerd ingedeelde noodzakelijke cookies aan."
+      ]
+    },
+    {
+      "heading": "Werk de privacyverklaring en verwerkersovereenkomsten bij",
+      "paragraphs": [
+        "Een redesign voegt vaak tools toe. Een nieuw boekingssysteem, een nieuwe formulierbouwer of een nieuw e-mailplatform verandert elk wat de privacyverklaring moet vermelden. [Artikel 13 AVG](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) somt op wat je mensen moet vertellen als je hun gegevens verzamelt. Dat is onder meer wie je bent, waarom je de gegevens verwerkt en op welke rechtsgrond, wie ze ontvangt en of ze de EU verlaten.",
+        "Artikel 28 voegt een tweede taak toe. Als een externe dienst persoonsgegevens voor jou verwerkt, moet dat werk in een overeenkomst zijn vastgelegd, en je mag alleen verwerkers inzetten die voldoende garanties bieden. De meeste grote tools bieden een standaard verwerkersovereenkomst. Zoek die op, accepteer hem en bewaar een kopie bij je lanceringsdossier."
+      ],
+      "subsections": [
+        {
+          "heading": "Pagina's per land om te controleren",
+          "paragraphs": [
+            "Sommige landen stellen eigen eisen aan pagina's. Een zakelijke site die op Duitsland is gericht, heeft een pagina met aanbiedersgegevens nodig, vaak Impressum genoemd, op grond van [§ 5 van de Duitse Digitale-Dienste-Gesetz (DDG)](https://www.gesetze-im-internet.de/ddg/__5.html). Verkoop je in meerdere landen, vraag je jurist dan welke lokale pagina's je nieuwe footer nodig heeft en neem de links vanaf het begin op in het design."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plan toegankelijkheid zolang het design nog openligt",
+      "paragraphs": [
+        "De European Accessibility Act geldt onder meer voor e-commercediensten. Volgens [artikel 31 van Richtlijn 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882) passen EU-landen de regels toe vanaf 28 juni 2025. Micro-ondernemingen die diensten leveren, zijn vrijgesteld. De richtlijn omschrijft een micro-onderneming als een bedrijf met minder dan 10 medewerkers en een jaaromzet of balanstotaal van maximaal 2 miljoen euro.",
+        "Ook als je bent vrijgesteld, is een redesign het goedkoopste moment om kleurcontrast, toetsenbordgebruik, formulierlabels en de volgorde van koppen goed te krijgen. Later repareren betekent templates openbreken waar je net voor hebt betaald. Vraag je designer om het contrast in de designbestanden te controleren en je developer om de toetsenbordnavigatie vóór de lancering te testen."
+      ]
+    },
+    {
+      "heading": "Leg snelheidsdoelen vast in de briefing",
+      "paragraphs": [
+        "Snelheid is makkelijker te beschermen dan te repareren. Grote herovideo's, veel lettertypen en meerdere trackingtools maken een pagina allemaal trager, en los lijkt elk ervan klein. Zet meetbare doelen in de briefing, zodat designer en developer naar dezelfde cijfers toewerken.",
+        "De [Core Web Vitals](https://web.dev/articles/vitals) van Google geven je die cijfers. Een pagina telt als goed als de Largest Contentful Paint 2,5 seconden of minder is, de Interaction to Next Paint 200 milliseconden of minder en de Cumulative Layout Shift 0,1 of minder. Google meet dit op het 75e percentiel van de paginaladingen, apart voor mobiel en desktop."
+      ],
+      "bullets": [
+        "Leg de huidige scores van je belangrijkste paginatypen vast voordat de redesign begint.",
+        "Spreek af dat nieuwe pagina's die scores op mobiel minstens evenaren.",
+        "Beperk het aantal lettertypebestanden en comprimeer elke afbeelding.",
+        "Laad chat-, video- en kaartembeds pas als ze nodig zijn, wat ook helpt bij toestemming.",
+        "Test de stagingsite op een middenklasse telefoon, niet alleen op een snelle laptop op kantoor."
+      ]
+    },
+    {
+      "heading": "Bescherm je posities in Google vóór de lancering",
+      "paragraphs": [
+        "Zoekverkeer hangt aan URL's. Als de redesign paginaadressen verandert, moet Google de nieuwe leren kennen. De gids van Google over [sitemigraties met URL-wijzigingen](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) raadt permanente redirects aan de serverkant aan, zoals 301 of 308, een overzicht dat elke oude URL aan de nieuwe tegenhanger koppelt, en redirects zo lang mogelijk aanhouden, in het algemeen minstens een jaar. Dien in Search Console een sitemap met de nieuwe URL's in.",
+        "Europese sites draaien vaak in meer dan één taal. Geldt dat voor jouw site, stel dan hreflang-links in. De [gids van Google over gelokaliseerde versies](https://developers.google.com/search/docs/specialty/international/localized-versions) zegt dat elke taalversie zichzelf en alle andere versies moet vermelden. Pagina's die niet naar elkaar verwijzen, krijgen hun tags genegeerd. Gebruik codes zoals en-GB of de-DE, niet UK, want dat accepteert Google niet als regiocode.",
+        "Houd paginatitels, koppen en teksten die al goed scoren, tenzij je een reden hebt om ze te veranderen. Een redesign is een goed moment om zwakke pagina's te verbeteren, maar als je je beste pagina's herschrijft op hetzelfde moment dat je ze verplaatst, kun je moeilijk zien wat een eventuele daling veroorzaakt."
+      ],
+      "bullets": [
+        "Exporteer vóór de redesign de lijst met pagina's die zoekverkeer en links binnenhalen.",
+        "Houd dezelfde URL aan waar de pagina nog bestaat, en redirect alleen de URL's die veranderen.",
+        "Laat elke redirect naar de best passende pagina wijzen, niet naar de homepage.",
+        "Verwijder elke noindex-tag of wachtwoordbeveiliging die van de stagingsite is overgebleven.",
+        "Controleer Search Console de eerste dagen na de lancering op crawlfouten."
+      ]
+    },
+    {
+      "heading": "De checklist vóór de lancering in één tabel",
+      "paragraphs": [
+        "Gebruik deze tabel in je laatste reviewoverleg vóór de lancering. Geef elke regel een eigenaar en vink hem af op de stagingsite, en daarna opnieuw op de live site binnen een uur na de lancering."
+      ],
+      "table": {
+        "caption": "Checklist website redesign voor Europese bedrijven",
+        "headers": ["Onderdeel", "Check vóór de lancering", "Gebruikelijke eigenaar"],
+        "rows": [
+          [
+            "Cookietoestemming",
+            "Weigeren is even zichtbaar als accepteren, niets optioneels laadt vóór toestemming, een footerlink opent de instellingen opnieuw",
+            "Developer, samen met de designer"
+          ],
+          [
+            "Privacyverklaring",
+            "Vermeldt elke nieuwe tool, elk doel, elke rechtsgrond, elke ontvanger en elke doorgifte buiten de EU",
+            "Ondernemer, met juridisch advies"
+          ],
+          [
+            "Verwerkersovereenkomsten",
+            "Verwerkersovereenkomst geregeld voor elke nieuwe tool die persoonsgegevens verwerkt",
+            "Ondernemer"
+          ],
+          [
+            "Pagina's per land",
+            "Verplichte lokale pagina's, zoals een Duits Impressum, zijn vanaf elke pagina gelinkt",
+            "Ondernemer, met juridisch advies"
+          ],
+          [
+            "Toegankelijkheid",
+            "Contrast, toetsenbordgebruik, formulierlabels en volgorde van koppen getest",
+            "Designer en developer"
+          ],
+          [
+            "Snelheid",
+            "Belangrijkste paginatypen halen op mobiel de afgesproken doelen voor Core Web Vitals",
+            "Developer"
+          ],
+          [
+            "Redirects",
+            "Elke oude URL geeft een permanente redirect naar de best passende nieuwe pagina",
+            "Developer of SEO-verantwoordelijke"
+          ],
+          [
+            "Talen",
+            "hreflang-links op elke taalversie, met geldige codes en wederzijdse verwijzingen",
+            "Developer of SEO-verantwoordelijke"
+          ],
+          [
+            "Search Console",
+            "Nieuwe sitemap ingediend, stagingblokkades van de live site verwijderd",
+            "SEO-verantwoordelijke"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wie is eigenaar van welk deel van de checklist?",
+      "paragraphs": [
+        "Aan een redesign werken meerdere mensen, en checklistpunten vallen tussen hen in. De designer denkt dat de developer de toestemming regelt. De developer denkt dat de klant de privacyverklaring heeft geschreven. Wijs per regel in de tabel hierboven één eigenaar aan en leg dat vast in het projectplan.",
+        "Houd de accounts ook op je eigen naam. Je domein, hosting, analytics, Search Console en toestemmingstool horen bij je bedrijf, met het bureau als toegevoegde gebruiker. Onze [checklist voor eigendom van je website](/blog/website-ownership-checklist) zet op een rij wat je vóór de laatste betaling controleert."
+      ],
+      "callout": {
+        "title": "Een praktische tip",
+        "body": "Exporteer de volledige URL-lijst van de oude site en de cookiescan voordat je iets uitzet. Als de oude server weg is, kun je het redirectoverzicht niet meer opbouwen en niet meer aantonen wat de oude site laadde. Bewaar beide bestanden op dag één in de projectmap."
+      }
+    },
+    {
+      "heading": "Waar Pixel2Tech je helpt",
+      "paragraphs": [
+        "Onze [website redesign services](/website-redesign-services) omvatten design, bouw en lancering, inclusief een overzicht van oude naar nieuwe URL's met redirects die bij de lancering worden gecontroleerd. Voor een nieuwe site in plaats van een redesign, zie onze [dienst websiteontwikkeling](/services/website-development). Op onze [prijzenpagina](/pricing) lees je hoe we offertes maken, en je kunt [contact met ons opnemen](/contact) met je huidige site en de landen waarin je verkoopt.",
+        "We zijn geen advocatenkantoor. Werk voor je privacyverklaring en eventuele landspecifieke pagina's samen met een jurist die de markten kent waarin je verkoopt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat hoort er op een checklist website redesign voor een Europees bedrijf?",
+      "a": "Voeg vier onderdelen toe aan de gebruikelijke designchecks. Bouw de cookietoestemming opnieuw zodat niets optioneels laadt voordat de bezoeker akkoord gaat. Werk de privacyverklaring en verwerkersovereenkomsten bij voor elke nieuwe tool. Leg doelen voor Core Web Vitals vast in de briefing. Koppel oude URL's aan nieuwe met permanente redirects en voeg hreflang-links toe als de site meer dan één taal heeft."
+    },
+    {
+      "q": "Heb ik een nieuwe cookiebanner nodig als ik mijn website vernieuw?",
+      "a": "Meestal wel. Een redesign verandert welke scripts en embeds laden, dus de oude banner blokkeert misschien niet meer de juiste dingen. Het nieuwe design heeft ook een banner nodig waarin weigeren even makkelijk te vinden is als accepteren. Test de nieuwe site in een privévenster en controleer of analytics en advertentiepixels op toestemming wachten."
+    },
+    {
+      "q": "Geldt de European Accessibility Act voor mijn website redesign?",
+      "a": "Sinds 28 juni 2025 geldt de wet voor bepaalde producten en diensten, waaronder e-commerce. Micro-ondernemingen die diensten leveren, dus met minder dan 10 medewerkers en maximaal 2 miljoen euro omzet of balanstotaal, zijn vrijgesteld. Ook als je bent vrijgesteld, is een redesign het goedkoopste moment om contrast, toetsenbordgebruik en formulierlabels te verbeteren."
+    },
+    {
+      "q": "Hoe lang moet ik redirects aanhouden na een redesign?",
+      "a": "Google raadt aan redirects zo lang mogelijk aan te houden, in het algemeen minstens een jaar. Gebruik permanente redirects aan de serverkant, zoals 301 of 308. Koppel elke oude URL aan de best passende nieuwe pagina in plaats van alles naar de homepage te sturen, en dien na de lancering een sitemap met de nieuwe URL's in bij Search Console."
+    },
+    {
+      "q": "Wie is verantwoordelijk voor AVG-naleving tijdens een redesign?",
+      "a": "Het bedrijf dat de website runt, blijft verantwoordelijk voor de privacyverklaring en voor hoe het met persoonsgegevens omgaat. Je bureau bouwt de toestemmingsinrichting en de formulieren, maar jij bepaalt welke tools gegevens verzamelen en waarom. Spreek in het projectplan af wie eigenaar is van elke compliancetaak, en vraag juridisch advies over de tekst van de privacyverklaring."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Website redesign services", "to": "/website-redesign-services" },
+    { "label": "Dienst websiteontwikkeling", "to": "/services/website-development" },
+    {
+      "label": "Kosten van een website redesign",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Verkeersverlies na een redesign",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Checklist voor eigendom van je website",
+      "to": "/blog/website-ownership-checklist"
+    },
+    { "label": "Prijzen", "to": "/pricing" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Richtlijn 2002/58/EG (ePrivacy), geconsolideerde tekst",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219"
+    },
+    {
+      "label": "EUR-Lex: Verordening (EU) 2016/679 (AVG)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "Hof van Justitie van de EU: Persbericht 125/19, Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    },
+    {
+      "label": "EDPB: Report of the work undertaken by the Cookie Banner Taskforce",
+      "href": "https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf"
+    },
+    {
+      "label": "EUR-Lex: Richtlijn (EU) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    { "label": "web.dev: Web Vitals", "href": "https://web.dev/articles/vitals" },
+    {
+      "label": "Google Search Central: Site moves with URL changes",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "Google Search Central: Localized versions of your pages",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Gesetze im Internet: § 5 DDG",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+  ],
+  "cta": {
+    "title": "Plan een redesign die de lanceringschecks doorstaat",
+    "body": "Stuur ons je huidige site en de landen waarin je verkoopt. We bekijken je toestemmingsinrichting, snelheid en URL's, en sturen daarna een schriftelijke offerte voor de redesign en het redirectplan."
+  },
+  "translatedAt": "2026-11-29"
+}

@@ -1,0 +1,255 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-multilingual-store-europe-japan",
+  "nav": "Negozio Shopify multilingua",
+  "title": "Negozio Shopify multilingua per Europa e Giappone: guida",
+  "description": "Come gestire un negozio Shopify multilingua per Europa e Giappone: lingue, URL e hreflang, revisione delle traduzioni e tema adattato al giapponese.",
+  "heading": "Gestire un negozio Shopify multilingua per l'Europa e il Giappone",
+  "intro": "Come scegliere le lingue, impostare URL e hreflang, rivedere le traduzioni e adattare il tuo tema Shopify alle lingue europee e al testo giapponese.",
+  "disclosure": "Pixel2Tech è uno studio con sede a Lahore, in Pakistan, che lavora con clienti in tutto il mondo, tra cui Stati Uniti, Regno Unito, Canada e UE, e offre i servizi di sviluppo Shopify citati qui.",
+  "keyTakeaways": [
+    "Un negozio Shopify multilingua gestisce tutte le lingue da un solo pannello di amministrazione. Ogni lingua pubblicata ha i propri URL, e Shopify aggiunge i tag hreflang ed elenca le lingue pubblicate nella sitemap.",
+    "Scegli le lingue in base alla provenienza di ordini e traffico. Una lingua può servire più paesi, quindi raramente ti serve una lingua per ogni bandiera.",
+    "Usa la traduzione automatica per una prima bozza, poi fai rivedere da un madrelingua titoli dei prodotti, taglie, avvisi del checkout, policy ed email prima del lancio.",
+    "Il giapponese richiede interventi sul tema oltre alla traduzione. Controlla font, andate a capo, campi per nome e indirizzo e come vengono mostrati prezzi e date.",
+    "Lascia che siano gli acquirenti a scegliere la lingua con un selettore visibile. Google sconsiglia di reindirizzare automaticamente le persone in base alla lingua che presume per loro."
+  ],
+  "sections": [
+    {
+      "heading": "Come si gestisce un negozio Shopify multilingua?",
+      "definition": "Un negozio Shopify multilingua pubblica più di una lingua da un solo pannello di amministrazione, con URL separati per ogni lingua e traduzioni gestite nell'app Translate & Adapt di Shopify, in un file CSV o in un'app di traduzione compatibile.",
+      "paragraphs": [
+        "Pubblichi ogni lingua in Shopify, la assegni ai domini o alle sottocartelle usati dai tuoi mercati, traduci i contenuti e li fai rivedere da un madrelingua. Poi offri agli acquirenti un modo chiaro per cambiare lingua. Per il Giappone devi anche adattare il tema, perché testo, nomi e indirizzi giapponesi funzionano in modo diverso rispetto alle lingue europee.",
+        "Questa guida parla di lingue e traduzione. Dazi, IVA e impostazioni delle valute sono un lavoro a parte, trattato nella nostra guida su [come vendere all'estero con Shopify](/blog/sell-internationally-on-shopify). Qui ci concentriamo su ciò che leggono gli acquirenti e su come un negozio Shopify multilingua mantiene ogni lingua corretta dopo il lancio."
+      ]
+    },
+    {
+      "heading": "Di quali lingue ha bisogno un negozio per l'Europa e il Giappone?",
+      "paragraphs": [
+        "Parti dai tuoi dati, non da una mappa. Guarda sessioni e ordini per paese in Shopify Analytics e nei tuoi account pubblicitari, ed elenca i paesi che già portano traffico. Poi raggruppali per lingua.",
+        "Spesso una lingua copre più paesi. Il tedesco serve Germania e Austria, il francese serve la Francia e parte di Belgio e Svizzera, e l'olandese serve i Paesi Bassi e le Fiandre. Il giapponese serve un solo paese, ma è la lingua di questo elenco che richiede più modifiche al tema.",
+        "Aggiungi le lingue nell'ordine in cui puoi supportarle. Un negozio tradotto ha bisogno anche di assistenza clienti, informazioni sui resi e flussi email in quella lingua. Se nessuno può rispondere a un'email in tedesco, un negozio in tedesco può creare problemi più in fretta di quanto crei vendite."
+      ],
+      "bullets": [
+        "Classifica i paesi in base agli ordini attuali e alla spesa pubblicitaria che prevedi di destinarvi.",
+        "Raggruppali per lingua, e annota dove l'ortografia o i termini cambiano da paese a paese.",
+        "Verifica di poter rispondere ai messaggi dei clienti in ogni lingua entro una giornata lavorativa.",
+        "Lancia una o due lingue, misura i risultati, poi aggiungi la successiva."
+      ]
+    },
+    {
+      "heading": "Come Shopify gestisce lingue, URL e hreflang",
+      "paragraphs": [
+        "Il centro assistenza di Shopify spiega che ogni lingua pubblicata ha i propri URL. Con example.com come dominio principale, aggiungendo francese e tedesco ottieni example.com/fr ed example.com/de. Puoi anche mettere lingue diverse su domini diversi tramite i domini internazionali. Dove manca una traduzione, il negozio mostra la lingua predefinita.",
+        "Le lingue vengono assegnate ai domini, e ogni mercato usa un dominio. I mercati che usano una sottocartella hanno impostazioni di lingua proprie. Shopify aggiunge automaticamente i tag hreflang per gli URL delle lingue e include le lingue pubblicate nelle sitemap. Dopo aver pubblicato una lingua, checkout e notifiche email compaiono nella lingua del cliente.",
+        "Google consiglia URL separati per ogni lingua e sconsiglia di usare cookie o impostazioni del browser per cambiare la lingua sullo stesso URL. La configurazione a sottocartelle di Shopify segue già questo consiglio. La scelta che resta a te è tra sottocartelle e domini separati."
+      ],
+      "table": {
+        "caption": "Sottocartelle a confronto con domini separati per ogni lingua",
+        "headers": ["Opzione", "Esempio", "Adatta per", "Attenzione a"],
+        "rows": [
+          [
+            "Sottocartella",
+            "example.com/de, example.com/ja",
+            "La maggior parte dei brand, perché un solo dominio costruisce autorevolezza per tutte le lingue",
+            "Gli acquirenti non capiscono dal solo URL quale paese servi"
+          ],
+          [
+            "Dominio nazionale",
+            "example.de, example.jp",
+            "Brand con una forte presenza locale in pochi paesi",
+            "Costo, disponibilità del dominio e un dominio per paese da gestire"
+          ],
+          [
+            "Sottodominio",
+            "de.example.com",
+            "Configurazioni che richiedono hosting o strumenti separati per ogni lingua",
+            "Gli utenti potrebbero non capire se il codice indica una lingua o un paese"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Traduzione automatica o traduzione umana?",
+      "paragraphs": [
+        "L'app Translate & Adapt di Shopify supporta la traduzione manuale e la traduzione automatica con l'AI. Puoi anche importare traduzioni tramite CSV o usare un'app di terze parti compatibile. La traduzione automatica è un buon modo per ottenere rapidamente una prima bozza completa, soprattutto per un catalogo ampio.",
+        "Non pubblicare la bozza senza revisione. Nomi dei prodotti, taglie, materiali e testi legali sono i punti in cui gli errori di traduzione costano denaro, con resi, reclami e perdita di fiducia. Google osserva anche che tradurre solo menu e footer lasciando i contenuti principali in una sola lingua crea un'esperienza scadente, quindi traduci le pagine intere."
+      ],
+      "table": {
+        "caption": "Dove usare la traduzione automatica e dove pagare una revisione",
+        "headers": [
+          "Contenuto",
+          "Prima bozza automatica",
+          "Revisione madrelingua prima del lancio"
+        ],
+        "rows": [
+          ["Titoli e descrizioni dei prodotti", "Sì", "Sì, almeno per i prodotti più venduti"],
+          ["Guide alle taglie e istruzioni di manutenzione", "Sì", "Sì, tutte"],
+          [
+            "Navigazione, filtri e pulsanti",
+            "Sì",
+            "Sì, le etichette brevi sono facili da sbagliare"
+          ],
+          [
+            "Policy su spedizioni, resi e rimborsi",
+            "Solo come punto di partenza",
+            "Sì, idealmente da parte di un avvocato"
+          ],
+          ["Email di ordine e spedizione", "Sì", "Sì, controlla tono e variabili"],
+          [
+            "Articoli del blog e guide",
+            "Sì",
+            "Controllo a campione, poi correggi ciò che segnalano i lettori"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Prepara prima un glossario",
+        "body": "Prima che qualcuno traduca, elenca i termini del brand, i nomi dei prodotti, le etichette delle taglie e le parole da non tradurre mai. Dai lo stesso elenco all'app, al revisore e al team di assistenza. Così eviti che un prodotto venga chiamato in tre modi diversi tra negozio ed email."
+      }
+    },
+    {
+      "heading": "Cosa cambia quando aggiungi il giapponese?",
+      "paragraphs": [
+        "I Requirements for Japanese Text Layout del W3C spiegano che il giapponese mescola kanji, hiragana e katakana, spesso con lettere latine e numeri. Questi caratteri sono disegnati in un riquadro quadrato e composti senza spazi aggiuntivi tra loro. Le andate a capo seguono regole proprie su quali caratteri non possono iniziare o chiudere una riga.",
+        "Questo ha effetti diretti su un tema Shopify. Un web font latino non contiene caratteri giapponesi, quindi il browser ripiega sul primo font di sistema che trova, e la pagina può apparire disomogenea. Imposta uno stack di font che indichi un font giapponese, come Noto Sans JP, e testa titoli, griglie dei prodotti e pulsanti con veri testi in giapponese invece che con testo segnaposto."
+      ],
+      "bullets": [
+        "Imposta la lingua della pagina su giapponese negli URL giapponesi, così i browser scelgono font e regole di andata a capo giapponesi.",
+        "Evita gli stili corsivi per il testo giapponese, perché i font giapponesi spesso non hanno un vero corsivo e i browser inclinano i glifi in modo artificiale.",
+        "Controlla interlinea e spaziatura tra le lettere nelle schede prodotto, dove i titoli giapponesi lunghi vanno a capo in modo diverso.",
+        "Testa ogni pulsante e badge, perché le etichette giapponesi possono essere più corte di quelle inglesi e sembrare sperdute nei pulsanti larghi."
+      ],
+      "subsections": [
+        {
+          "heading": "Nomi e indirizzi per i clienti giapponesi",
+          "paragraphs": [
+            "La guida del W3C sui nomi di persona osserva che nei nomi giapponesi il cognome viene prima, e che i giapponesi spesso forniscono una versione fonetica del proprio nome in kana. Il checkout di Shopify gestisce i propri moduli, ma il tuo tema può aggiungere moduli per la registrazione dell'account, le richieste all'ingrosso o i messaggi regalo. Etichetta chiaramente quei campi e non dare per scontato che il cognome venga per ultimo.",
+            "Le indicazioni di Japan Post per la posta internazionale spiegano che un indirizzo scritto in inglese segue l'ordine inverso rispetto a quello giapponese. In giapponese, un indirizzo inizia dall'unità più grande e finisce con la più piccola. Assicurati che moduli personalizzati, esportazioni degli ordini e documenti di trasporto mantengano le parti nell'ordine corretto."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "I dettagli che notano gli acquirenti europei",
+      "paragraphs": [
+        "Le lingue europee sono più vicine all'inglese nel layout, ma rompono comunque i temi in piccoli modi. I nomi dei prodotti e le etichette dei pulsanti in tedesco possono essere più lunghi delle versioni inglesi, e questo rompe pulsanti e schede prodotto a larghezza fissa. Testa la traduzione più lunga in ogni lingua, non quella media."
+      ],
+      "bullets": [
+        "Decidi se i tuoi testi in tedesco usano il Sie formale o il du informale, e mantieni la stessa scelta ovunque, email comprese.",
+        "Controlla come vengono mostrati prezzi, decimali e date in ogni lingua, e mantieni lo stesso formato tra tema, checkout ed email.",
+        "Indica le taglie nei formati UE, britannico e statunitense quando sono diversi.",
+        "Traduci il testo nelle immagini o sostituisci quelle immagini, perché nessuna app traduce il testo contenuto nelle immagini.",
+        "Traduci anche il testo alternativo, così chi usa uno screen reader riceve le stesse informazioni nella propria lingua."
+      ]
+    },
+    {
+      "heading": "Selettori di lingua e reindirizzamenti automatici",
+      "paragraphs": [
+        "Google sconsiglia di mandare automaticamente le persone a una versione linguistica in base alla lingua che presume per loro, perché questo può impedire a utenti e motori di ricerca di vedere tutte le versioni. Consiglia invece link alle altre versioni linguistiche, così le persone possono scegliere.",
+        "Metti un selettore di lingua nell'intestazione e nel footer di ogni pagina. Mostra ogni lingua con il suo nome, come Deutsch, Français e 日本語, invece che con una bandiera, perché le bandiere rappresentano paesi e molte lingue si parlano in più di un paese. Se suggerisci una lingua in base alla posizione, usa un banner che l'acquirente può chiudere, e ricorda la sua scelta."
+      ]
+    },
+    {
+      "heading": "SEO per ogni lingua",
+      "paragraphs": [
+        "Google determina la lingua di una pagina dai suoi contenuti visibili. Una pagina con i menu tradotti ma i testi dei prodotti in inglese non si posizionerà bene nelle ricerche in tedesco o in giapponese. Traduci la pagina intera, compresi meta title, meta description e testo alternativo delle immagini.",
+        "Fai una ricerca delle parole chiave separata per ogni lingua. Gli acquirenti di mercati diversi cercano lo stesso prodotto con parole diverse, e la traduzione diretta della tua parola chiave inglese spesso non è il termine che le persone digitano. La nostra nota sugli [URL duplicati delle collezioni Shopify](/blog/shopify-duplicate-content-collection-urls) tratta le impostazioni canonical che evitano che le versioni linguistiche si facciano concorrenza."
+      ]
+    },
+    {
+      "heading": "Come mantenere aggiornata ogni lingua?",
+      "paragraphs": [
+        "La maggior parte dei negozi multilingua è perfetta il giorno del lancio e poi si disallinea. Un nuovo prodotto va online solo in inglese, un banner dei saldi non viene mai tradotto, oppure una policy sui resi cambia in una lingua e non nelle altre. Gli acquirenti vedono così un miscuglio di lingue sulla stessa pagina.",
+        "Rendi la traduzione parte della pubblicazione. Nulla di nuovo va online finché ogni lingua pubblicata non ha la sua versione, anche se si tratta di una bozza automatica rivista. Affida a una persona il compito di controllare ogni settimana nuovi prodotti e banner, e tieni un breve registro di ciò che è cambiato nella lingua predefinita, così i revisori sanno cosa aggiornare."
+      ]
+    },
+    {
+      "heading": "Checklist di lancio per una nuova lingua",
+      "paragraphs": ["Ripercorri questo elenco prima di pubblicare ogni nuova lingua."],
+      "bullets": [
+        "Lingua pubblicata e assegnata al dominio o alla sottocartella corretti per ogni mercato.",
+        "Glossario concordato e condiviso con traduttori, revisori e assistenza.",
+        "Prodotti principali, guide alle taglie, policy ed email rivisti da un madrelingua.",
+        "Tema testato con testi reali su mobile e desktop, comprese le etichette più lunghe.",
+        "Pagine giapponesi testate con uno stack di font giapponesi, e moduli personalizzati controllati per l'ordine di nome e indirizzo.",
+        "Selettore di lingua visibile su ogni pagina, senza reindirizzamenti forzati.",
+        "Assistenza clienti pronta a rispondere nella nuova lingua."
+      ]
+    },
+    {
+      "heading": "Il ruolo di Pixel2Tech",
+      "paragraphs": [
+        "Configuriamo e manteniamo temi Shopify multilingua per brand che vendono in Europa, nel Regno Unito, in Giappone e negli Stati Uniti. Consulta la pagina della nostra [agenzia di sviluppo Shopify](/shopify-development-agency) per il lavoro sui temi, il nostro [servizio WordPress e Shopify](/services/wordpress-and-shopify) per l'assistenza continuativa, oppure la nostra guida su [personalizzazione del tema o tema su misura](/blog/shopify-theme-customization-vs-custom-theme) se il tuo tema attuale non riesce a gestire più lingue. Per pianificare una nuova lingua, [contattaci](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Come creo un negozio Shopify multilingua?",
+      "a": "Aggiungi e pubblica ogni lingua nelle impostazioni delle lingue di Shopify, poi assegnala al dominio o alla sottocartella che usa ogni mercato. Traduci i contenuti con l'app Translate & Adapt, un'importazione CSV o un'app compatibile. Fai rivedere le pagine principali da un madrelingua, aggiungi un selettore di lingua visibile e testa il tema con veri testi tradotti su mobile prima del lancio."
+    },
+    {
+      "q": "Shopify aggiunge i tag hreflang alle pagine tradotte?",
+      "a": "Sì. Il centro assistenza di Shopify spiega che i tag hreflang vengono aggiunti automaticamente per gli URL delle lingue e che le lingue pubblicate sono incluse nelle sitemap. Devi comunque verificare che ogni versione linguistica abbia contenuti completamente tradotti, perché Google valuta la lingua di una pagina dal testo visibile. Una pagina con i soli menu tradotti non andrà bene nella ricerca locale."
+    },
+    {
+      "q": "La traduzione automatica è sufficiente per un negozio Shopify?",
+      "a": "È sufficiente per una prima bozza, non per il lancio. La traduzione automatica fa risparmiare tempo sui cataloghi ampi, ma può sbagliare taglie, materiali, termini del brand e testi legali. Fai rivedere da un madrelingua almeno i prodotti più venduti, le guide alle taglie, le policy e le email, e dai a ogni traduttore lo stesso glossario dei termini del brand e dei prodotti."
+    },
+    {
+      "q": "Quali modifiche al tema servono per un negozio Shopify in giapponese?",
+      "a": "Imposta uno stack di font che includa un font giapponese, imposta la lingua della pagina su giapponese negli URL giapponesi e testa andate a capo e interlinea con testi reali. Evita gli stili corsivi per il testo giapponese. Controlla nei moduli personalizzati l'ordine con il cognome prima e l'ordine dell'indirizzo, e assicurati che schede prodotto e pulsanti restino equilibrati con le etichette giapponesi."
+    },
+    {
+      "q": "Il mio negozio Shopify dovrebbe reindirizzare automaticamente i visitatori alla loro lingua?",
+      "a": "Google sconsiglia i reindirizzamenti automatici basati su una lingua presunta, perché possono impedire ad acquirenti e motori di ricerca di raggiungere le altre versioni. Usa invece un selettore di lingua visibile su ogni pagina. Se vuoi suggerire una lingua in base alla posizione, mostra un banner che gli acquirenti possono chiudere, e ricorda la loro scelta per le visite successive."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Agenzia di sviluppo Shopify", "to": "/shopify-development-agency" },
+    { "label": "Servizio WordPress e Shopify", "to": "/services/wordpress-and-shopify" },
+    { "label": "Sviluppo di siti web", "to": "/services/website-development" },
+    { "label": "Vendere all'estero con Shopify", "to": "/blog/sell-internationally-on-shopify" },
+    {
+      "label": "URL duplicati delle collezioni Shopify",
+      "to": "/blog/shopify-duplicate-content-collection-urls"
+    },
+    {
+      "label": "Personalizzazione del tema o tema su misura",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    { "label": "Contatti", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Localization and translation",
+      "href": "https://help.shopify.com/en/manual/international/languages"
+    },
+    {
+      "label": "Shopify Help Center: Managing your store's languages",
+      "href": "https://help.shopify.com/en/manual/markets/languages/manage-languages"
+    },
+    {
+      "label": "Google Search Central: Managing multi-regional and multilingual sites",
+      "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "label": "W3C: Requirements for Japanese Text Layout",
+      "href": "https://www.w3.org/TR/jlreq/"
+    },
+    {
+      "label": "W3C Internationalization: Personal names around the world",
+      "href": "https://www.w3.org/International/questions/qa-personal-names"
+    },
+    {
+      "label": "Japan Post: How to write the address and name",
+      "href": "https://www.post.japanpost.jp/service/send/oversea/use/label/howto_en.html"
+    }
+  ],
+  "cta": {
+    "title": "Aggiungi la tua prossima lingua senza rompere il tema",
+    "body": "Dicci in quali mercati vendi e quali lingue vuoi aggiungere. Esamineremo il tuo tema con veri testi tradotti, elencheremo le correzioni per ogni lingua e ti invieremo un preventivo per la configurazione."
+  },
+  "translatedAt": "2026-11-29"
+}

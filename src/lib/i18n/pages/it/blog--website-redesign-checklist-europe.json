@@ -1,0 +1,263 @@
+{
+  "kind": "article",
+  "path": "/blog/website-redesign-checklist-europe",
+  "nav": "Checklist restyling sito web in Europa",
+  "title": "Checklist restyling sito web in Europa: GDPR, cookie, SEO",
+  "description": "Checklist per il restyling del sito web in Europa: rifai il consenso cookie, aggiorna l'informativa privacy, fissa obiettivi di velocità e tutela la SEO.",
+  "heading": "Checklist per il restyling del sito web delle aziende europee: GDPR, cookie, velocità e SEO",
+  "intro": "Rifai il consenso ai cookie, aggiorna l'informativa privacy, fissa gli obiettivi Core Web Vitals e mappa i redirect prima che il restyling di un sito europeo vada online.",
+  "disclosure": "Pixel2Tech è uno studio con sede a Lahore, in Pakistan, che lavora con clienti in tutto il mondo, tra cui Stati Uniti, Regno Unito, Canada e UE, e offre i servizi di restyling di siti web di cui si parla qui. Questo articolo offre informazioni generali e non costituisce consulenza legale.",
+  "keyTakeaways": [
+    "Una checklist per il restyling di un sito web in Europa ha quattro parti che un brief di design spesso dimentica: consenso, informative privacy, obiettivi di velocità e piano dei redirect.",
+    "Rifai il banner dei cookie insieme al nuovo design. Le caselle preselezionate non valgono come consenso, e le autorità europee hanno segnalato banner senza opzione di rifiuto e con colori dei pulsanti che spingono ad accettare.",
+    "Elenca ogni nuovo modulo, script e strumento aggiunto dal restyling, poi aggiorna l'informativa privacy e i contratti con i responsabili del trattamento prima del lancio.",
+    "Scrivi gli obiettivi Core Web Vitals nel brief. Google considera buoni un LCP di 2,5 secondi o meno, un INP di 200 millisecondi o meno e un CLS di 0,1 o meno.",
+    "Associa ogni vecchio URL a uno nuovo con redirect permanenti, mantienili per almeno un anno e imposta i link hreflang se il sito ha più di una lingua."
+  ],
+  "sections": [
+    {
+      "heading": "Cosa deve includere una checklist per il restyling del sito web in Europa?",
+      "definition": "Una checklist per il restyling del sito web di un'azienda europea elenca i controlli legali, tecnici e di ricerca da superare prima che il nuovo sito vada online, perché il nuovo design non comprometta consenso, privacy, velocità o posizionamento.",
+      "paragraphs": [
+        "Una checklist per il restyling del sito web in Europa deve coprire quattro aspetti oltre al design. Rifai il consenso ai cookie perché funzioni con le nuove pagine, aggiorna l'informativa privacy per ogni nuovo strumento, fissa obiettivi di velocità nel brief e pianifica i redirect perché il posizionamento nei motori di ricerca si conservi.",
+        "La maggior parte dei brief per un restyling parla di layout, colori e pagine. I problemi che costano denaro in seguito stanno sotto. Un nuovo widget di chat imposta cookie prima che qualcuno dia il consenso. Un nuovo modulo invia dati a uno strumento che nessuno ha indicato nell'informativa privacy. Una home page più pesante si carica lentamente sugli smartphone. I vecchi URL smettono di funzionare e il traffico se ne va con loro.",
+        "Questa guida è pensata per la fase di pianificazione. Se stai ancora definendo il budget, leggi la nostra [guida ai costi di un restyling](/blog/website-redesign-cost-small-business). Se il nuovo sito è già online e il traffico è calato, la nostra [checklist per recuperare il traffico perso](/blog/website-traffic-drop-after-redesign) è il punto di partenza migliore."
+      ]
+    },
+    {
+      "heading": "Inizia con una verifica dei dati raccolti dal vecchio sito",
+      "paragraphs": [
+        "Prima che qualcuno apra un file di design, elenca cosa fa il sito attuale con i dati personali. Non puoi scrivere la nuova informativa privacy o configurare il consenso finché non lo sai. L'elenco mostra anche cosa deve mantenere il nuovo sito.",
+        "Apri il sito in una finestra di navigazione privata e controlla cosa si carica prima di cliccare qualsiasi cosa. Poi esamina ogni modulo e ogni strumento incorporato. Annota dove vanno i dati e chi gestisce quel servizio."
+      ],
+      "bullets": [
+        "Ogni modulo, quali campi chiede e dove vengono inviate le risposte.",
+        "Ogni cookie e script di tracciamento, e se si carica prima o dopo il consenso.",
+        "Strumenti incorporati come chat, mappe, lettori video, widget di prenotazione e badge delle recensioni.",
+        "Analytics e pixel pubblicitari, e chi ha accesso agli account.",
+        "Iscrizioni alla newsletter e la piattaforma email che le gestisce.",
+        "Dove è ospitato il sito e quali servizi esterni richiama."
+      ]
+    },
+    {
+      "heading": "Rifai il consenso ai cookie insieme al nuovo design",
+      "paragraphs": [
+        "Le regole sui cookie nell'UE derivano dalla Direttiva ePrivacy. L'[articolo 5, paragrafo 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219) consente di archiviare informazioni sul dispositivo di un visitatore, o di leggerle, solo con il consenso e dopo un'informazione chiara. L'eccezione riguarda ciò che è strettamente necessario per fornire un servizio richiesto dal visitatore. Ogni paese recepisce queste regole nella propria legge, quindi controlla le norme nazionali dei paesi in cui vendi.",
+        "Nel caso Planet49, la [Corte di giustizia dell'UE](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) ha stabilito che una casella preselezionata che l'utente deve deselezionare non costituisce un consenso valido per i cookie. Nel 2023 il Comitato europeo per la protezione dei dati ha pubblicato un [rapporto della task force sui banner dei cookie](https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf). La maggior parte delle autorità del gruppo ha concordato che un banner con un pulsante per accettare ma senza un'opzione di rifiuto a nessun livello viola le regole. Il rapporto cita anche i link di rifiuto nascosti nel testo e i colori dei pulsanti che spingono le persone ad accettare.",
+        "Questo è lavoro di design, quindi fa parte del restyling. Un banner aggiunto dopo il lancio di solito stona con il nuovo layout e imposta i cookie troppo presto."
+      ],
+      "bullets": [
+        "Dai ad accetta e rifiuta lo stesso peso visivo nel primo livello.",
+        "Lascia deselezionata per impostazione predefinita ogni categoria facoltativa.",
+        "Blocca analytics, pixel pubblicitari e contenuti incorporati finché il visitatore non dà il consenso, e verificalo in una finestra privata.",
+        "Aggiungi nel footer un link che riapre le impostazioni del consenso. Secondo l'[articolo 7, paragrafo 3, del GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679), revocare il consenso deve essere facile quanto darlo.",
+        "Classifica come essenziali solo i cookie davvero essenziali. Il rapporto dell'EDPB segnala anche i cookie classificati erroneamente come essenziali."
+      ]
+    },
+    {
+      "heading": "Aggiorna l'informativa privacy e i contratti con i responsabili del trattamento",
+      "paragraphs": [
+        "Un restyling spesso aggiunge strumenti. Un nuovo sistema di prenotazione, un nuovo form builder o una nuova piattaforma email cambiano ciascuno ciò che l'informativa privacy deve dire. L'[articolo 13 del GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) elenca cosa devi comunicare alle persone quando raccogli i loro dati. Questo include chi sei, perché tratti i dati e su quale base giuridica, chi li riceve e se escono dall'UE.",
+        "L'articolo 28 aggiunge un secondo compito. Quando un servizio esterno tratta dati personali per tuo conto, quell'attività deve essere coperta da un contratto, e puoi usare solo responsabili del trattamento che offrono garanzie sufficienti. La maggior parte dei grandi strumenti offre un accordo standard sul trattamento dei dati. Trovalo, accettalo e conservane una copia con i file del lancio."
+      ],
+      "subsections": [
+        {
+          "heading": "Pagine nazionali da controllare",
+          "paragraphs": [
+            "Alcuni paesi aggiungono requisiti propri per le pagine. Un sito aziendale rivolto alla Germania ha bisogno di una pagina di identificazione del fornitore, spesso chiamata Impressum, ai sensi del [§ 5 DDG, la legge tedesca sui servizi digitali](https://www.gesetze-im-internet.de/ddg/__5.html). Se vendi in più paesi, chiedi al tuo avvocato quali pagine locali servono nel nuovo footer e inserisci i link nel design fin dall'inizio."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pianifica l'accessibilità mentre il design è ancora aperto",
+      "paragraphs": [
+        "Il European Accessibility Act copre, tra gli altri prodotti e servizi, i servizi di commercio elettronico. Secondo l'[articolo 31 della Direttiva 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882), i paesi dell'UE applicano le sue regole dal 28 giugno 2025. Le microimprese che forniscono servizi sono esenti. La direttiva definisce microimpresa un'impresa con meno di 10 dipendenti e un fatturato annuo o un totale di bilancio non superiore a 2 milioni di euro.",
+        "Anche se sei esente, il restyling è il momento più economico per sistemare contrasto dei colori, uso da tastiera, etichette dei moduli e ordine dei titoli. Correggerli dopo significa riaprire template appena pagati. Chiedi al designer di controllare il contrasto nei file di design e allo sviluppatore di testare la navigazione da tastiera prima del lancio."
+      ]
+    },
+    {
+      "heading": "Fissa obiettivi di velocità nel brief",
+      "paragraphs": [
+        "La velocità è più facile da proteggere che da recuperare. Grandi video nell'hero, molti font e diversi strumenti di tracciamento rallentano una pagina, e ciascuno da solo sembra poca cosa. Inserisci obiettivi misurabili nel brief, così designer e sviluppatore lavorano verso gli stessi numeri.",
+        "I [Core Web Vitals](https://web.dev/articles/vitals) di Google ti danno quei numeri. Una pagina è considerata buona quando il Largest Contentful Paint è di 2,5 secondi o meno, l'Interaction to Next Paint è di 200 millisecondi o meno e il Cumulative Layout Shift è di 0,1 o meno. Google misura questi valori al 75° percentile dei caricamenti di pagina, separatamente per mobile e desktop."
+      ],
+      "bullets": [
+        "Registra i punteggi attuali dei tuoi principali tipi di pagina prima che inizi il restyling.",
+        "Concorda che le nuove pagine debbano eguagliare o superare quei punteggi su mobile.",
+        "Limita il numero di file di font e comprimi ogni immagine.",
+        "Carica chat, video e mappe incorporate solo quando servono, il che aiuta anche con il consenso.",
+        "Testa il sito di staging su uno smartphone di fascia media, non solo su un portatile veloce in ufficio."
+      ]
+    },
+    {
+      "heading": "Proteggi il posizionamento prima del lancio",
+      "paragraphs": [
+        "Il traffico organico è legato agli URL. Quando il restyling cambia gli indirizzi delle pagine, Google deve imparare quelli nuovi. La sua guida ai [trasferimenti di siti con modifiche degli URL](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) raccomanda redirect permanenti lato server come 301 o 308, una mappa che abbini ogni vecchio URL alla sua nuova corrispondenza e il mantenimento dei redirect il più a lungo possibile, in genere almeno un anno. Invia in Search Console una sitemap con i nuovi URL.",
+        "I siti europei spesso sono in più lingue. Se è il caso del tuo, imposta i link hreflang. La [guida di Google alle versioni localizzate](https://developers.google.com/search/docs/specialty/international/localized-versions) indica che ogni versione linguistica deve elencare se stessa e tutte le altre. Le pagine che non si rimandano a vicenda vedono i loro tag ignorati. Usa codici come en-GB o de-DE, non UK, che Google non accetta come codice di regione.",
+        "Mantieni i titoli delle pagine, le intestazioni e i testi che già si posizionano, a meno che tu non abbia un motivo per cambiarli. Il restyling è un buon momento per migliorare le pagine deboli, ma riscrivere le pagine migliori nello stesso momento in cui le sposti rende difficile capire cosa ha causato un eventuale calo."
+      ],
+      "bullets": [
+        "Esporta l'elenco delle pagine che portano traffico organico e link prima che inizi il restyling.",
+        "Mantieni lo stesso URL ovunque la pagina esista ancora, e reindirizza solo quelli che cambiano.",
+        "Punta ogni redirect alla pagina più simile, non alla home page.",
+        "Rimuovi qualsiasi tag noindex o protezione con password rimasta dal sito di staging.",
+        "Controlla gli errori di scansione in Search Console nei primi giorni dopo il lancio."
+      ]
+    },
+    {
+      "heading": "La checklist pre-lancio in una tabella",
+      "paragraphs": [
+        "Usa questa tabella nell'ultima riunione di revisione prima del lancio. Assegna un responsabile a ogni riga e spuntala sul sito di staging, poi di nuovo sul sito online entro un'ora dal lancio."
+      ],
+      "table": {
+        "caption": "Checklist per il restyling del sito web delle aziende europee",
+        "headers": ["Area", "Controllo prima del lancio", "Responsabile abituale"],
+        "rows": [
+          [
+            "Consenso ai cookie",
+            "Rifiuta è visibile quanto accetta, nulla di facoltativo si carica prima del consenso, il link nel footer riapre le impostazioni",
+            "Sviluppatore, con il designer"
+          ],
+          [
+            "Informativa privacy",
+            "Elenca ogni nuovo strumento, finalità, base giuridica, destinatario ed eventuale trasferimento fuori dall'UE",
+            "Titolare dell'azienda, con consulenza legale"
+          ],
+          [
+            "Contratti con i responsabili del trattamento",
+            "Accordo sul trattamento dei dati in essere per ogni nuovo strumento che gestisce dati personali",
+            "Titolare dell'azienda"
+          ],
+          [
+            "Pagine nazionali",
+            "Le pagine locali obbligatorie, come un Impressum tedesco, sono collegate da ogni pagina",
+            "Titolare dell'azienda, con consulenza legale"
+          ],
+          [
+            "Accessibilità",
+            "Contrasto, uso da tastiera, etichette dei moduli e ordine dei titoli testati",
+            "Designer e sviluppatore"
+          ],
+          [
+            "Velocità",
+            "I principali tipi di pagina rispettano su mobile gli obiettivi Core Web Vitals concordati",
+            "Sviluppatore"
+          ],
+          [
+            "Redirect",
+            "Ogni vecchio URL restituisce un redirect permanente verso la nuova pagina più simile",
+            "Sviluppatore o responsabile SEO"
+          ],
+          [
+            "Lingue",
+            "Link hreflang su ogni versione linguistica, con codici validi e link di ritorno",
+            "Sviluppatore o responsabile SEO"
+          ],
+          [
+            "Search Console",
+            "Nuova sitemap inviata, blocchi dello staging rimossi dal sito online",
+            "Responsabile SEO"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Chi deve occuparsi di ogni parte della checklist?",
+      "paragraphs": [
+        "In un restyling lavorano diverse persone, e le voci della checklist finiscono nei vuoti tra l'una e l'altra. Il designer pensa che il consenso lo gestisca lo sviluppatore. Lo sviluppatore pensa che l'informativa privacy l'abbia scritta il cliente. Indica un responsabile per ogni riga della tabella qui sopra e concordalo nel piano di progetto.",
+        "Tieni anche gli account a nome tuo. Dominio, hosting, analytics, Search Console e strumento di consenso devono appartenere alla tua azienda, con l'agenzia aggiunta come utente. La nostra [checklist sulla proprietà del sito web](/blog/website-ownership-checklist) elenca cosa controllare prima del pagamento finale."
+      ],
+      "callout": {
+        "title": "Un consiglio pratico",
+        "body": "Esporta l'elenco completo degli URL del vecchio sito e la scansione dei suoi cookie prima di spegnere qualsiasi cosa. Una volta dismesso il vecchio server, non puoi ricostruire la mappa dei redirect né dimostrare cosa caricava il vecchio sito. Salva entrambi i file nella cartella del progetto fin dal primo giorno."
+      }
+    },
+    {
+      "heading": "Il ruolo di Pixel2Tech",
+      "paragraphs": [
+        "I nostri [servizi di restyling di siti web](/website-redesign-services) coprono design, sviluppo e lancio, compresa una mappa dei vecchi URL verso quelli nuovi con i redirect controllati al lancio. Per un sito nuovo invece di un restyling, consulta il nostro [servizio di sviluppo di siti web](/services/website-development). La nostra [pagina dei prezzi](/pricing) spiega come prepariamo i preventivi, e puoi [contattarci](/contact) indicando il tuo sito attuale e i paesi in cui vendi.",
+        "Non siamo uno studio legale. Per l'informativa privacy e le eventuali pagine specifiche per paese, lavora con un avvocato che conosce i mercati in cui vendi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cosa va inserito in una checklist per il restyling del sito web di un'azienda europea?",
+      "a": "Aggiungi quattro aree ai soliti controlli di design. Rifai il consenso ai cookie perché nulla di facoltativo si carichi prima che il visitatore dia il consenso. Aggiorna l'informativa privacy e i contratti con i responsabili del trattamento per ogni nuovo strumento. Fissa gli obiettivi Core Web Vitals nel brief. Associa i vecchi URL a quelli nuovi con redirect permanenti e aggiungi i link hreflang se il sito ha più di una lingua."
+    },
+    {
+      "q": "Mi serve un nuovo banner dei cookie quando rifaccio il sito web?",
+      "a": "Di solito sì. Un restyling cambia quali script e contenuti incorporati si caricano, quindi il vecchio banner potrebbe non bloccare più gli elementi giusti. Il nuovo design ha anche bisogno di un banner in cui rifiutare sia facile da trovare quanto accettare. Testa il nuovo sito in una finestra privata e verifica che analytics e pixel pubblicitari aspettino il consenso."
+    },
+    {
+      "q": "Il European Accessibility Act si applica al restyling del mio sito web?",
+      "a": "Dal 28 giugno 2025 si applica a determinati prodotti e servizi, tra cui il commercio elettronico. Le microimprese che forniscono servizi, cioè con meno di 10 dipendenti e non più di 2 milioni di euro di fatturato o di totale di bilancio, sono esenti. Anche se sei esente, il restyling è il momento più economico per sistemare contrasto, uso da tastiera ed etichette dei moduli."
+    },
+    {
+      "q": "Per quanto tempo devo mantenere i redirect dopo un restyling?",
+      "a": "Google raccomanda di mantenere i redirect il più a lungo possibile, in genere almeno un anno. Usa redirect permanenti lato server come 301 o 308. Associa ogni vecchio URL alla nuova pagina più simile invece di mandare tutto alla home page, e dopo il lancio invia in Search Console una sitemap con i nuovi URL."
+    },
+    {
+      "q": "Chi è responsabile della conformità al GDPR durante un restyling?",
+      "a": "L'azienda che gestisce il sito resta responsabile della propria informativa privacy e di come tratta i dati personali. La tua agenzia realizza la configurazione del consenso e i moduli, ma sei tu a decidere quali strumenti raccolgono dati e perché. Concorda nel piano di progetto il responsabile di ogni attività di conformità e chiedi una consulenza legale sul testo dell'informativa privacy."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Servizi di restyling di siti web", "to": "/website-redesign-services" },
+    { "label": "Servizio di sviluppo di siti web", "to": "/services/website-development" },
+    {
+      "label": "Guida ai costi di un restyling",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Calo del traffico dopo un restyling",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Checklist sulla proprietà del sito web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    { "label": "Prezzi", "to": "/pricing" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Direttiva 2002/58/CE (ePrivacy), testo consolidato",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219"
+    },
+    {
+      "label": "EUR-Lex: Regolamento (UE) 2016/679 (GDPR)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "Corte di giustizia dell'UE: Comunicato stampa 125/19, Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    },
+    {
+      "label": "EDPB: Report of the work undertaken by the Cookie Banner Taskforce",
+      "href": "https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf"
+    },
+    {
+      "label": "EUR-Lex: Direttiva (UE) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    { "label": "web.dev: Web Vitals", "href": "https://web.dev/articles/vitals" },
+    {
+      "label": "Google Search Central: Site moves with URL changes",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "Google Search Central: Localized versions of your pages",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Gesetze im Internet: § 5 DDG",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+  ],
+  "cta": {
+    "title": "Pianifica un restyling che superi i controlli di lancio",
+    "body": "Inviaci il tuo sito attuale e i paesi in cui vendi. Esamineremo la configurazione del consenso, la velocità e gli URL, poi ti invieremo un preventivo scritto per il restyling e il piano dei redirect."
+  },
+  "translatedAt": "2026-11-29"
+}

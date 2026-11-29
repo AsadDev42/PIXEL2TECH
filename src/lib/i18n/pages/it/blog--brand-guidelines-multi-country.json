@@ -1,0 +1,234 @@
+{
+  "kind": "article",
+  "path": "/blog/brand-guidelines-multi-country",
+  "nav": "Brand guidelines internazionali",
+  "title": "Brand guidelines per brand internazionali in Europa e Asia",
+  "description": "Brand guidelines per brand internazionali in Europa e Asia: cosa resta fisso, cosa adattano i mercati e come pensare caratteri e layout per la traduzione.",
+  "heading": "Brand guidelines per brand internazionali che vendono in Europa e in Asia",
+  "intro": "Come scrivere brand guidelines che funzionino in più paesi e lingue, con regole fisse, pagine per ogni mercato e layout che reggono la traduzione.",
+  "disclosure": "Pixel2Tech è uno studio di branding e design con sede a Lahore, in Pakistan, che lavora con clienti negli Stati Uniti, nel Regno Unito, in Canada e nell'UE, e offre il lavoro sulle brand guidelines di cui si parla qui.",
+  "keyTakeaways": [
+    "Le brand guidelines per brand internazionali hanno bisogno di due livelli: un manuale centrale con regole che non cambiano mai e pagine per ogni mercato che dicono cosa può adattare ciascun paese.",
+    "Progetta i layout per testi più lunghi. Il W3C osserva che il testo tradotto dall'inglese nelle lingue europee di solito si allunga, e le etichette brevi si allungano più di tutte.",
+    "Scegli caratteri che coprano tutti i sistemi di scrittura dei paesi in cui vendi, e stabilisci regole per il testo cinese e giapponese, che può essere composto in verticale oltre che in orizzontale.",
+    "Scrivi un glossario dei termini del brand, dei nomi dei prodotti e delle frasi da non tradurre, e indica un solo responsabile che approva i nuovi termini.",
+    "Verifica il nome e il logo nel registro dei marchi di ogni nuovo mercato, e annota le diciture legali locali nelle pagine dei mercati invece che nelle regole centrali."
+  ],
+  "sections": [
+    {
+      "heading": "Cosa devono coprire le brand guidelines per brand internazionali?",
+      "definition": "Le brand guidelines per brand internazionali sono un manuale di regole condiviso che mantiene coerenti logo, colori, caratteri, tono di voce e immagini in tutti i paesi, indicando a ciascun mercato cosa può adattare per la propria lingua e i propri clienti.",
+      "paragraphs": [
+        "Le brand guidelines per brand internazionali coprono le stesse basi di qualsiasi manuale del brand, più tre elementi in più. Indicano quali regole sono fisse ovunque, quali possono cambiare da mercato a mercato e come funziona l'identità in altre lingue e sistemi di scrittura. Senza questi tre elementi, ogni team locale inventa la propria versione del brand.",
+        "Questo articolo parla di come adattare un solo brand in più paesi. Se prima ti servono le basi di un manuale del brand, leggi la nostra guida alle [brand guidelines per le piccole imprese](/blog/brand-guidelines-for-small-business), che tratta regole del logo, codici colore, font e template.",
+        "Gli esempi si concentrano su Europa, Hong Kong e Giappone, perché questi mercati mescolano testo latino, cinese e giapponese. Lo stesso metodo funziona per qualsiasi gruppo di paesi."
+      ]
+    },
+    {
+      "heading": "Decidi cosa resta fisso e cosa può cambiare",
+      "paragraphs": [
+        "Parti da una divisione semplice. Le regole fisse proteggono ciò che i clienti riconoscono. Le regole flessibili permettono ai team locali di scrivere e progettare per il proprio pubblico senza chiedere alla sede centrale il permesso per ogni post.",
+        "Sii preciso in entrambi gli elenchi. Una regola come adatta il tono dove serve apre la strada a dieci brand diversi. Una regola come usa la forma di cortesia nelle email ai clienti in tedesco e in giapponese dà a un team locale qualcosa su cui agire."
+      ],
+      "table": {
+        "caption": "Elementi fissi e flessibili in un manuale del brand per più paesi",
+        "headers": ["Elemento", "Fisso ovunque", "Adattabile dai mercati"],
+        "rows": [
+          [
+            "Logo",
+            "Simbolo, proporzioni, area di rispetto e colori",
+            "Una composizione approvata nel sistema di scrittura locale quando il nome viene traslitterato"
+          ],
+          [
+            "Colore",
+            "Palette principale con codici esatti",
+            "Colori di accento per le campagne locali da un elenco approvato"
+          ],
+          [
+            "Tipografia",
+            "Caratteri latini e scala tipografica",
+            "Font coordinati per gli altri sistemi di scrittura, scelti a livello centrale"
+          ],
+          [
+            "Tono di voce",
+            "Valori del brand e parole che il brand non usa mai",
+            "Formalità, umorismo e modi di dire per ogni lingua"
+          ],
+          [
+            "Immagini",
+            "Stile fotografico, luce e regole di composizione",
+            "Modelli, luoghi e ambientazioni stagionali"
+          ],
+          [
+            "Diciture legali e locali",
+            "Dove si trova il testo legale nel layout",
+            "Il testo vero e proprio, verificato per ogni paese"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Come devono funzionare nome e logo in altri sistemi di scrittura?",
+      "paragraphs": [
+        "Se vendi a Hong Kong o in Giappone, decidi presto se il nome del brand resta in lettere latine o avrà una versione locale. A Hong Kong, l'articolo 9 della [Legge fondamentale](https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html) stabilisce che l'inglese può essere usato come lingua ufficiale oltre al cinese, per questo molti brand mostrano entrambe le versioni. Per il Giappone, decidi se il nome ha bisogno anche di una versione in katakana per packaging, insegne o ricerca.",
+        "Se aggiungi un nome locale, progettalo come parte dell'identità, non come testo digitato accanto al logo. Componi la versione nel sistema di scrittura locale con la stessa cura del logo principale, e mostra entrambe le versioni nel manuale con la loro area di rispetto e la dimensione minima.",
+        "Verifica il nome locale e la composizione locale nel registro dei marchi di ogni paese prima del lancio. Un nome chiaro in inglese può entrare in conflitto con un marchio esistente una volta scritto in un altro sistema di scrittura."
+      ]
+    },
+    {
+      "heading": "Tipografia per testo latino, cinese e giapponese",
+      "paragraphs": [
+        "La maggior parte dei caratteri dei brand è progettata per le lettere latine e alcuni caratteri accentati. Raramente include caratteri cinesi o giapponesi. Il tuo manuale ha bisogno di un font coordinato per ogni sistema di scrittura, più font di riserva per i sistemi in cui il font del brand non è disponibile.",
+        "Conta anche la scelta della scrittura. I [Requirements for Chinese Text Layout](https://www.w3.org/TR/clreq/) del W3C spiegano che il cinese si scrive in caratteri tradizionali o semplificati, e che le comunità di luoghi come Hong Kong, Taiwan e la Cina continentale seguono propri standard regionali. Conferma quale forma si aspetta ogni mercato prima che qualcuno componga i testi.",
+        "L'altra questione è la direzione del testo. Lo stesso documento del W3C osserva che le pubblicazioni di Taiwan e Hong Kong usano la scrittura verticale o orizzontale, e i [Requirements for Japanese Text Layout](https://www.w3.org/TR/jlreq/) del W3C affermano che in Giappone sono comuni entrambe le modalità, con l'orizzontale consigliata per i documenti ufficiali. Decidi in quali layout il tuo brand ammette il testo verticale, per esempio packaging e poster, e mostra degli esempi."
+      ],
+      "bullets": [
+        "Indica un font cinese e uno giapponese che stiano bene accanto al tuo carattere latino.",
+        "Verifica che la licenza del font copra web, stampa, app e tutti i mercati in cui vendi.",
+        "Imposta interlinee separate per ogni sistema di scrittura, perché il testo CJK spesso ha bisogno di più spazio tra le righe.",
+        "Mostra come appare il testo misto, per esempio il nome inglese di un prodotto dentro una frase in giapponese."
+      ]
+    },
+    {
+      "heading": "Progetta i layout per testi tradotti più lunghi",
+      "paragraphs": [
+        "Il testo tradotto raramente entra nel riquadro pensato per l'inglese. L'articolo del W3C sulla [dimensione del testo nella traduzione](https://www.w3.org/International/articles/article-text-size) spiega che inglese e cinese sono lingue compatte, quindi il testo tradotto da queste lingue di solito si allunga. Cita le indicazioni di IBM secondo cui una stringa fino a 10 caratteri in inglese può diventare due o tre volte più lunga in una lingua europea, mentre un testo oltre i 70 caratteri diventa circa 1,3 volte più lungo.",
+        "Lo stesso articolo osserva che tedesco, olandese e finlandese formano lunghe parole composte che non vanno a capo facilmente, e che i caratteri cinesi e giapponesi possono occupare più spazio orizzontale anche quando sono di meno. Pulsanti brevi, schede e richiami sul packaging sono quelli che creano più problemi."
+      ],
+      "bullets": [
+        "Progetta template con riquadri di testo flessibili, non fissi e dimensionati per il testo inglese.",
+        "Testa ogni template con la lingua più lunga tra quelle in cui vendi prima di approvarlo.",
+        "Evita il testo incorporato nelle immagini, così i team locali possono tradurlo senza un designer.",
+        "Stabilisci una regola su cosa tagliare quando il testo non ci sta, per esempio eliminando prima il sottotitolo."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Prima di approvare un set di template, riempiamo ciascuno con la traduzione più lunga che ha il cliente, di solito tedesco o francese, e con una versione in giapponese o cinese se vende in Asia. Serve un breve giro di correzioni, e i team locali poi non devono mai comprimere il testo per farlo entrare."
+      }
+    },
+    {
+      "heading": "Regole per tono di voce e testi in ogni lingua",
+      "paragraphs": [
+        "Un tono di voce che funziona bene in inglese può suonare troppo informale, troppo insistente o troppo rigido in un'altra lingua. Descrivi il tono come valori con esempi, poi lascia che siano autori madrelingua a stabilire il livello di formalità per ogni mercato.",
+        "Dai ai copywriter locali un glossario. Elenca il nome del brand, i nomi dei prodotti, i claim e le funzionalità che restano in inglese, e la traduzione approvata per i termini che cambiano. Indica una persona che approva i nuovi termini, così il glossario non perde coerenza.",
+        "I claim spesso richiedono un adattamento creativo, cioè scrivere una nuova frase con lo stesso spirito invece di tradurre parola per parola. Registra il claim locale approvato nelle pagine dei mercati con una retrotraduzione, così la sede centrale sa cosa dice."
+      ]
+    },
+    {
+      "heading": "Colori e immagini nei diversi mercati",
+      "paragraphs": [
+        "Mantieni fissa la palette principale, perché è una delle parti più visibili dell'identità e quella che si perde più facilmente quando ogni mercato sceglie le proprie tonalità. Ciò che può cambiare è come i colori vengono combinati nelle campagne locali e nei lavori stagionali.",
+        "Per le immagini, definisci lo stile fotografico a livello centrale e lascia che i mercati scelgano persone, luoghi e stagioni che sembrino locali. Una campagna estiva scattata in Spagna non è adatta a un mercato nordico nello stesso mese. Chiedi a un revisore locale di controllare immagini e simboli prima che una campagna parta, invece di affidarti a elenchi generici sui significati dei colori."
+      ]
+    },
+    {
+      "heading": "Diciture legali e regole locali vanno nelle pagine dei mercati",
+      "paragraphs": [
+        "Ogni paese ha regole proprie per etichette, asserzioni e dati di contatto. Solo l'UE ha 24 lingue ufficiali secondo la [pagina dell'Unione europea sulle lingue](https://european-union.europa.eu/principles-countries-history/languages_en). Per gli alimenti, il [Regolamento (UE) n. 1169/2011](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169) permette a ogni Stato membro di imporre le informazioni obbligatorie in etichetta in una o più lingue ufficiali dell'UE, e altre regole sui prodotti hanno requisiti linguistici propri.",
+        "Tieni questi dettagli fuori dalle regole centrali. Dai invece a ogni mercato una pagina che elenchi le lingue, le diciture legali obbligatorie, i dati locali sul marchio e la persona che li verifica. Il manuale centrale deve così mostrare solo dove si trova il testo legale in ogni layout."
+      ]
+    },
+    {
+      "heading": "Come strutturare il file delle linee guida",
+      "paragraphs": [
+        "Un unico lungo PDF diventa obsoleto in fretta. Una struttura semplice mantiene il manuale utilizzabile man mano che aggiungi paesi."
+      ],
+      "bullets": [
+        "Manuale centrale con le regole fisse per logo, colore, caratteri, tono di voce e immagini.",
+        "Pagine per ogni sistema di scrittura, con font, interlinee ed esempi di testo misto.",
+        "Pagine per ogni paese, con lingue, glossario, diciture legali e contatti locali.",
+        "Template per social, annunci, presentazioni e packaging, testati con traduzioni lunghe.",
+        "Un registro delle modifiche con le date, così ogni mercato sa quale versione è quella attuale."
+      ]
+    },
+    {
+      "heading": "Distribuire il manuale ai team locali e alle agenzie",
+      "paragraphs": [
+        "Un manuale funziona solo se le persone lo usano. Illustra a ogni team locale le regole centrali e la sua pagina di mercato in una breve call, e registrala per i nuovi arrivati e per le agenzie esterne.",
+        "Chiedi ai team locali di inviare i primi lavori per una revisione, poi fai un passo indietro quando il lavoro è coerente. Raccogli le loro domande in un unico posto. Le domande ripetute di solito indicano una regola che manca o non è chiara, e correggere il manuale è più veloce che rispondere alla stessa domanda in cinque paesi."
+      ],
+      "bullets": [
+        "Condividi manuale e template da un unico link che contenga sempre la versione attuale.",
+        "Dai alle agenzie esterne la stessa pagina di mercato che usa il tuo team.",
+        "Rivedi il manuale quando entri in un nuovo paese o aggiungi una lingua."
+      ]
+    },
+    {
+      "heading": "Il ruolo di Pixel2Tech",
+      "paragraphs": [
+        "Il nostro [team di branding e design](/services/branding-and-design) progetta loghi, palette di colori, tipografia e brand guidelines, oltre ai template che le applicano. Per i prodotti, il nostro [servizio di packaging design](/services/packaging-design) posiziona il testo approvato in ogni lingua sulla fustella del fornitore. Progettiamo layout pensati per la traduzione, ma sono i tuoi traduttori e consulenti locali a fornire e verificare i testi.",
+        "Se stai ancora costruendo il brand, parti dal [processo di brand identity per startup](/blog/brand-identity-process-for-startups). Per le regole sul tono di voce, leggi [come trovare il tono di voce del tuo brand](/blog/how-to-find-your-brand-voice), oppure [contattaci](/contact) per pianificare le linee guida per i tuoi mercati."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cosa devono includere le brand guidelines per brand internazionali?",
+      "a": "Devono includere le solite regole su logo, colore, caratteri, tono di voce e immagini, più un elenco chiaro di ciò che resta fisso e di ciò che i mercati possono adattare. Aggiungi pagine per ogni sistema di scrittura con font e regole di layout, un glossario dei termini da non tradurre e una pagina per ogni paese con lingue, diciture legali e contatti locali."
+    },
+    {
+      "q": "Un brand dovrebbe usare un nome in lingua locale a Hong Kong o in Giappone?",
+      "a": "Dipende dal brand e dal mercato, quindi chiedi a clienti e consulenti locali. La Legge fondamentale di Hong Kong ammette l'inglese come lingua ufficiale accanto al cinese, quindi lì un nome latino può funzionare, spesso affiancato da un nome cinese. Per il Giappone, valuta se una versione in katakana aiuta i clienti a leggere e cercare il nome. Se aggiungi un nome locale, progetta una composizione vera e propria e verificala nel registro dei marchi locale."
+    },
+    {
+      "q": "Quanto si allunga il testo tradotto?",
+      "a": "Dipende dalla lingua e dalla lunghezza. Il W3C cita le indicazioni di IBM secondo cui una stringa fino a 10 caratteri in inglese può diventare due o tre volte più lunga in una lingua europea, mentre un testo oltre i 70 caratteri diventa circa 1,3 volte più lungo. Etichette brevi e pulsanti hanno bisogno di più spazio extra, quindi testa i template con la tua lingua più lunga."
+    },
+    {
+      "q": "Servono font diversi per il testo cinese e giapponese?",
+      "a": "Di solito sì. La maggior parte dei caratteri latini dei brand non include caratteri cinesi o giapponesi, quindi il manuale deve indicare un font coordinato per ogni sistema di scrittura e un font di riserva per i sistemi che non lo hanno. Conferma anche se ogni mercato cinese si aspetta caratteri tradizionali o semplificati, e verifica che le licenze dei font coprano tutti i mercati e i mezzi."
+    },
+    {
+      "q": "Chi deve essere responsabile di un manuale del brand per più paesi?",
+      "a": "Indica un responsabile centrale per le regole fisse e il glossario, e un revisore in ogni mercato per le pagine locali. Il responsabile centrale approva le modifiche alle regole fisse e i nuovi termini del glossario. I revisori locali verificano traduzioni, diciture legali e immagini. Tieni un registro delle modifiche con le date, così ogni paese lavora sulla stessa versione."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Servizio di branding e design", "to": "/services/branding-and-design" },
+    { "label": "Servizio di packaging design", "to": "/services/packaging-design" },
+    {
+      "label": "Brand guidelines per le piccole imprese",
+      "to": "/blog/brand-guidelines-for-small-business"
+    },
+    {
+      "label": "Come trovare il tono di voce del tuo brand",
+      "to": "/blog/how-to-find-your-brand-voice"
+    },
+    {
+      "label": "Processo di brand identity per startup",
+      "to": "/blog/brand-identity-process-for-startups"
+    },
+    { "label": "Contatti", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "W3C: Text size in translation",
+      "href": "https://www.w3.org/International/articles/article-text-size"
+    },
+    {
+      "label": "W3C: Requirements for Chinese Text Layout",
+      "href": "https://www.w3.org/TR/clreq/"
+    },
+    {
+      "label": "W3C: Requirements for Japanese Text Layout",
+      "href": "https://www.w3.org/TR/jlreq/"
+    },
+    {
+      "label": "Hong Kong Basic Law, Chapter I (Article 9)",
+      "href": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html"
+    },
+    {
+      "label": "EUR-Lex: Regolamento (UE) n. 1169/2011 relativo alla fornitura di informazioni sugli alimenti ai consumatori",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"
+    },
+    {
+      "label": "Unione europea: Lingue",
+      "href": "https://european-union.europa.eu/principles-countries-history/languages_en"
+    }
+  ],
+  "cta": {
+    "title": "Pianifica brand guidelines che funzionano ovunque",
+    "body": "Dicci in quali paesi e lingue vendi. Pianificheremo le regole centrali, le pagine per i sistemi di scrittura e i template, e li testeremo con le tue traduzioni più lunghe prima della consegna."
+  },
+  "translatedAt": "2026-11-29"
+}

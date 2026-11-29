@@ -1,0 +1,260 @@
+{
+  "kind": "article",
+  "path": "/blog/website-redesign-checklist-europe",
+  "nav": "Website-Relaunch-Checkliste",
+  "title": "Website-Relaunch-Checkliste: DSGVO, Cookies, Speed, SEO",
+  "description": "Website-Relaunch-Checkliste für Unternehmen in Europa: Cookie-Consent neu bauen, Datenschutzerklärung anpassen, Speed-Ziele setzen und SEO absichern.",
+  "heading": "Website-Relaunch-Checkliste für Unternehmen in Europa: DSGVO, Cookies, Ladezeit und SEO",
+  "intro": "Bauen Sie den Cookie-Consent neu, aktualisieren Sie Datenschutzhinweise, setzen Sie Core-Web-Vitals-Ziele und planen Sie Weiterleitungen, bevor Ihr Website-Relaunch in Europa live geht.",
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das weltweit mit Kunden arbeitet, darunter in den USA, Großbritannien, Kanada und der EU, und die hier besprochenen Website-Redesign-Leistungen anbietet. Dieser Artikel ist eine allgemeine Information und keine Rechtsberatung.",
+  "keyTakeaways": [
+    "Eine Website-Relaunch-Checkliste für Europa hat vier Teile, die ein Design-Briefing oft übersieht: Einwilligung, Datenschutzhinweise, Ziele für die Ladezeit und den Weiterleitungsplan.",
+    "Bauen Sie das Cookie-Banner mit dem neuen Design neu. Vorangekreuzte Kästchen gelten nicht als Einwilligung, und EU-Aufsichtsbehörden haben Banner ohne Ablehnen-Option und mit drängenden Buttonfarben beanstandet.",
+    "Listen Sie jedes neue Formular, jedes Skript und jedes Tool auf, das der Relaunch hinzufügt. Aktualisieren Sie dann vor dem Launch die Datenschutzerklärung und die Auftragsverarbeitungsverträge.",
+    "Schreiben Sie Core-Web-Vitals-Ziele ins Briefing. Google bewertet einen LCP von 2,5 Sekunden oder weniger, einen INP von 200 Millisekunden oder weniger und einen CLS von 0,1 oder weniger als gut.",
+    "Ordnen Sie jeder alten URL eine neue mit permanenter Weiterleitung zu, behalten Sie die Weiterleitungen mindestens ein Jahr und setzen Sie hreflang-Links, wenn die Website mehr als eine Sprache hat."
+  ],
+  "sections": [
+    {
+      "heading": "Was sollte eine Website-Relaunch-Checkliste in Europa abdecken?",
+      "definition": "Eine Website-Relaunch-Checkliste für ein Unternehmen in Europa listet die rechtlichen, technischen und SEO-Prüfungen auf, die bestanden sein müssen, bevor die neue Website live geht. So bricht das neue Design weder Einwilligung, Datenschutz, Ladezeit noch Rankings.",
+      "paragraphs": [
+        "Eine Website-Relaunch-Checkliste für Europa sollte über das Design hinaus vier Dinge abdecken. Bauen Sie den Cookie-Consent so neu, dass er mit den neuen Seiten funktioniert, aktualisieren Sie die Datenschutzerklärung für jedes neue Tool, setzen Sie Ziele für die Ladezeit im Briefing und planen Sie Weiterleitungen, damit die Rankings erhalten bleiben.",
+        "Die meisten Briefings für einen Relaunch drehen sich um Layout, Farben und Seiten. Die Probleme, die später Geld kosten, liegen darunter. Ein neues Chat-Widget setzt Cookies, bevor jemand zustimmt. Ein neues Formular schickt Daten an ein Tool, das in der Datenschutzerklärung niemand aufgeführt hat. Eine schwerere Startseite lädt auf Smartphones langsam. Alte URLs funktionieren nicht mehr, und der Traffic geht mit ihnen verloren.",
+        "Dieser Leitfaden ist für die Planungsphase gedacht. Wenn Sie noch am Budget arbeiten, lesen Sie unseren [Leitfaden zu den Kosten eines Website-Redesigns](/blog/website-redesign-cost-small-business). Wenn die neue Website schon live ist und der Traffic gesunken ist, ist unsere [Checkliste gegen Traffic-Verlust](/blog/website-traffic-drop-after-redesign) der bessere Startpunkt."
+      ]
+    },
+    {
+      "heading": "Beginnen Sie mit einer Bestandsaufnahme, welche Daten die alte Website erfasst",
+      "paragraphs": [
+        "Bevor jemand eine Designdatei öffnet, listen Sie auf, was die aktuelle Website mit personenbezogenen Daten macht. Ohne dieses Wissen können Sie weder die neue Datenschutzerklärung schreiben noch die Einwilligung einrichten. Die Liste zeigt auch, was der Neubau beibehalten muss.",
+        "Öffnen Sie die Website in einem privaten Browserfenster und prüfen Sie, was lädt, bevor Sie irgendetwas anklicken. Gehen Sie dann jedes Formular und jedes eingebettete Tool durch. Notieren Sie, wohin die Daten gehen und wer den jeweiligen Dienst betreibt."
+      ],
+      "bullets": [
+        "Jedes Formular, welche Felder es abfragt und wohin die Einträge geschickt werden.",
+        "Jedes Cookie und jedes Tracking-Skript und ob es vor oder nach der Einwilligung lädt.",
+        "Eingebettete Tools wie Chat, Karten, Videoplayer, Buchungs-Widgets und Bewertungsbadges.",
+        "Analytics und Werbepixel und wer Zugriff auf die Konten hat.",
+        "Newsletter-Anmeldungen und die E-Mail-Plattform dahinter.",
+        "Wo die Website gehostet wird und welche externen Dienste sie aufruft."
+      ]
+    },
+    {
+      "heading": "Bauen Sie den Cookie-Consent mit dem neuen Design neu",
+      "paragraphs": [
+        "Die Cookie-Regeln in der EU stammen aus der ePrivacy-Richtlinie. [Artikel 5 Absatz 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219) erlaubt das Speichern oder Auslesen von Informationen auf dem Gerät eines Besuchers nur mit Einwilligung und nach klarer Information. Die Ausnahme gilt für das, was unbedingt nötig ist, um einen vom Besucher gewünschten Dienst bereitzustellen. Jedes Land übernimmt das in sein eigenes Recht, prüfen Sie also die nationalen Regeln dort, wo Sie verkaufen.",
+        "Im Fall Planet49 entschied der [Gerichtshof der EU](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf), dass ein vorangekreuztes Kästchen, das der Nutzer abwählen muss, keine wirksame Einwilligung für Cookies ist. 2023 veröffentlichte der Europäische Datenschutzausschuss einen [Bericht der Cookie Banner Taskforce](https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf). Die meisten Behörden in dieser Gruppe waren sich einig, dass ein Banner mit Akzeptieren-Button, aber ohne Ablehnen-Option auf irgendeiner Ebene gegen die Regeln verstößt. Der Bericht nennt auch im Text versteckte Ablehnen-Links und Buttonfarben, die Menschen zum Akzeptieren drängen.",
+        "Das ist Designarbeit und gehört deshalb in den Relaunch. Ein Banner, das nach dem Launch angeflanscht wird, passt meist nicht zum neuen Layout und setzt Cookies zu früh."
+      ],
+      "bullets": [
+        "Geben Sie Akzeptieren und Ablehnen auf der ersten Ebene das gleiche visuelle Gewicht.",
+        "Lassen Sie jede optionale Kategorie standardmäßig unangekreuzt.",
+        "Blockieren Sie Analytics, Werbepixel und Embeds, bis der Besucher zustimmt, und testen Sie das in einem privaten Fenster.",
+        "Fügen Sie im Footer einen Link hinzu, der die Einwilligungseinstellungen wieder öffnet. Nach [Artikel 7 Absatz 3 DSGVO](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) muss der Widerruf der Einwilligung so einfach sein wie ihre Erteilung.",
+        "Kennzeichnen Sie nur wirklich notwendige Cookies als notwendig. Der EDSA-Bericht beanstandet auch falsch als notwendig eingestufte Cookies."
+      ]
+    },
+    {
+      "heading": "Aktualisieren Sie Datenschutzerklärung und Auftragsverarbeitungsverträge",
+      "paragraphs": [
+        "Ein Relaunch bringt oft neue Tools. Ein neues Buchungssystem, ein neuer Formularbaukasten oder eine neue E-Mail-Plattform ändert jeweils, was in der Datenschutzerklärung stehen muss. [Artikel 13 DSGVO](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) listet auf, was Sie Menschen mitteilen müssen, wenn Sie ihre Daten erheben. Dazu gehören, wer Sie sind, warum und auf welcher Rechtsgrundlage Sie die Daten verarbeiten, wer sie erhält und ob sie die EU verlassen.",
+        "Artikel 28 fügt eine zweite Aufgabe hinzu. Wenn ein externer Dienst personenbezogene Daten für Sie verarbeitet, muss diese Arbeit durch einen Vertrag abgedeckt sein, und Sie dürfen nur Auftragsverarbeiter einsetzen, die hinreichende Garantien bieten. Die meisten großen Tools bieten einen Standardvertrag zur Auftragsverarbeitung an. Suchen Sie ihn, akzeptieren Sie ihn und legen Sie eine Kopie zu Ihren Launch-Unterlagen."
+      ],
+      "subsections": [
+        {
+          "heading": "Länderspezifische Seiten, die Sie prüfen sollten",
+          "paragraphs": [
+            "Manche Länder haben eigene Pflichtseiten. Eine geschäftliche Website, die sich an Deutschland richtet, braucht eine Anbieterkennzeichnung, meist Impressum genannt, nach [§ 5 Digitale-Dienste-Gesetz (DDG)](https://www.gesetze-im-internet.de/ddg/__5.html). Wenn Sie in mehreren Ländern verkaufen, fragen Sie Ihren Anwalt, welche lokalen Seiten Ihr neuer Footer braucht, und planen Sie die Links von Anfang an ins Design ein."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Planen Sie Barrierefreiheit ein, solange das Design offen ist",
+      "paragraphs": [
+        "Der European Accessibility Act erfasst neben anderen Produkten und Dienstleistungen auch E-Commerce-Dienste. Nach [Artikel 31 der Richtlinie 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882) wenden die EU-Staaten seine Regeln ab dem 28. Juni 2025 an. Kleinstunternehmen, die Dienstleistungen erbringen, sind ausgenommen. Die Richtlinie definiert ein Kleinstunternehmen als Unternehmen mit weniger als 10 Beschäftigten und einem Jahresumsatz oder einer Jahresbilanzsumme von höchstens 2 Millionen Euro.",
+        "Auch wenn Sie ausgenommen sind, ist ein Relaunch der günstigste Zeitpunkt, um Farbkontrast, Tastaturbedienung, Formularlabels und Überschriftenreihenfolge richtig umzusetzen. Spätere Korrekturen bedeuten, dass Sie Templates wieder öffnen müssen, die Sie gerade bezahlt haben. Bitten Sie Ihren Designer, den Kontrast in den Designdateien zu prüfen, und Ihren Entwickler, die Tastaturnavigation vor dem Launch zu testen."
+      ]
+    },
+    {
+      "heading": "Setzen Sie Ziele für die Ladezeit im Briefing",
+      "paragraphs": [
+        "Eine gute Ladezeit lässt sich leichter schützen als reparieren. Große Hero-Videos, viele Schriften und mehrere Tracking-Tools bremsen eine Seite, und jedes einzelne wirkt für sich klein. Schreiben Sie messbare Ziele ins Briefing, damit Designer und Entwickler auf dieselben Zahlen hinarbeiten.",
+        "Googles [Core Web Vitals](https://web.dev/articles/vitals) liefern diese Zahlen. Eine Seite gilt als gut, wenn der Largest Contentful Paint 2,5 Sekunden oder weniger, der Interaction to Next Paint 200 Millisekunden oder weniger und der Cumulative Layout Shift 0,1 oder weniger beträgt. Google misst diese Werte am 75. Perzentil der Seitenaufrufe, getrennt für Mobilgeräte und Desktop."
+      ],
+      "bullets": [
+        "Halten Sie die aktuellen Werte Ihrer wichtigsten Seitentypen fest, bevor der Relaunch beginnt.",
+        "Vereinbaren Sie, dass neue Seiten diese Werte auf Mobilgeräten erreichen oder übertreffen müssen.",
+        "Begrenzen Sie die Zahl der Schriftdateien und komprimieren Sie jedes Bild.",
+        "Laden Sie Chat-, Video- und Karten-Embeds erst, wenn sie gebraucht werden. Das hilft auch bei der Einwilligung.",
+        "Testen Sie die Staging-Website auf einem Smartphone der Mittelklasse, nicht nur auf einem schnellen Büro-Laptop."
+      ]
+    },
+    {
+      "heading": "Sichern Sie die Rankings vor dem Launch",
+      "paragraphs": [
+        "Suchtraffic hängt an URLs. Wenn der Relaunch Seitenadressen ändert, muss Google die neuen erst lernen. Googles Leitfaden zu [Website-Umzügen mit URL-Änderungen](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) empfiehlt serverseitige permanente Weiterleitungen wie 301 oder 308, eine Zuordnung, die jede alte URL ihrer neuen Entsprechung zuweist, und die Weiterleitungen so lange wie möglich beizubehalten, in der Regel mindestens ein Jahr. Reichen Sie in der Search Console eine Sitemap mit den neuen URLs ein.",
+        "Europäische Websites laufen oft in mehr als einer Sprache. Wenn das bei Ihnen so ist, richten Sie hreflang-Links ein. Googles [Leitfaden zu lokalisierten Versionen](https://developers.google.com/search/docs/specialty/international/localized-versions) sagt, dass jede Sprachversion sich selbst und alle anderen aufführen muss. Bei Seiten, die nicht aufeinander verweisen, werden die Tags ignoriert. Verwenden Sie Codes wie en-GB oder de-DE, nicht UK, denn Google akzeptiert UK nicht als Regionscode.",
+        "Behalten Sie Seitentitel, Überschriften und Texte bei, die bereits ranken, außer Sie haben einen Grund, sie zu ändern. Ein Relaunch ist ein guter Zeitpunkt, schwache Seiten zu verbessern. Wenn Sie aber Ihre besten Seiten im selben Moment umschreiben und verschieben, lässt sich kaum erkennen, was einen Einbruch verursacht hat."
+      ],
+      "bullets": [
+        "Exportieren Sie die Liste der Seiten, die Suchtraffic und Links bringen, bevor der Relaunch beginnt.",
+        "Behalten Sie dieselbe URL überall dort, wo die Seite weiter existiert, und leiten Sie nur die geänderten weiter.",
+        "Lassen Sie jede Weiterleitung auf die am besten passende Seite zeigen, nicht auf die Startseite.",
+        "Entfernen Sie noindex-Tags oder Passwortschutz, die von der Staging-Website übrig geblieben sind.",
+        "Prüfen Sie in den ersten Tagen nach dem Launch die Search Console auf Crawling-Fehler."
+      ]
+    },
+    {
+      "heading": "Die Checkliste vor dem Launch in einer Tabelle",
+      "paragraphs": [
+        "Nutzen Sie diese Tabelle in Ihrem letzten Abstimmungstermin vor dem Launch. Geben Sie jeder Zeile einen Verantwortlichen und haken Sie sie auf der Staging-Website ab, dann noch einmal auf der Live-Website innerhalb einer Stunde nach dem Launch."
+      ],
+      "table": {
+        "caption": "Website-Relaunch-Checkliste für Unternehmen in Europa",
+        "headers": ["Bereich", "Prüfung vor dem Launch", "Üblicherweise verantwortlich"],
+        "rows": [
+          [
+            "Cookie-Consent",
+            "Ablehnen ist so sichtbar wie Akzeptieren, nichts Optionales lädt vor der Einwilligung, ein Footer-Link öffnet die Einstellungen wieder",
+            "Entwickler, mit dem Designer"
+          ],
+          [
+            "Datenschutzerklärung",
+            "Nennt jedes neue Tool, jeden Zweck, jede Rechtsgrundlage, jeden Empfänger und jede Übermittlung außerhalb der EU",
+            "Inhaber, mit Rechtsberatung"
+          ],
+          [
+            "Auftragsverarbeitungsverträge",
+            "Vertrag zur Auftragsverarbeitung für jedes neue Tool, das personenbezogene Daten verarbeitet",
+            "Inhaber"
+          ],
+          [
+            "Länderspezifische Seiten",
+            "Erforderliche lokale Seiten wie ein deutsches Impressum sind von jeder Seite aus verlinkt",
+            "Inhaber, mit Rechtsberatung"
+          ],
+          [
+            "Barrierefreiheit",
+            "Kontrast, Tastaturbedienung, Formularlabels und Überschriftenreihenfolge getestet",
+            "Designer und Entwickler"
+          ],
+          [
+            "Ladezeit",
+            "Die wichtigsten Seitentypen erreichen die vereinbarten Core-Web-Vitals-Ziele auf Mobilgeräten",
+            "Entwickler"
+          ],
+          [
+            "Weiterleitungen",
+            "Jede alte URL leitet permanent auf die am besten passende neue Seite weiter",
+            "Entwickler oder SEO-Verantwortlicher"
+          ],
+          [
+            "Sprachen",
+            "hreflang-Links auf jeder Sprachversion, mit gültigen Codes und Rückverweisen",
+            "Entwickler oder SEO-Verantwortlicher"
+          ],
+          [
+            "Search Console",
+            "Neue Sitemap eingereicht, Staging-Sperren von der Live-Website entfernt",
+            "SEO-Verantwortlicher"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wer sollte für welchen Teil der Checkliste verantwortlich sein?",
+      "paragraphs": [
+        "An einem Relaunch arbeiten mehrere Personen, und Punkte der Checkliste fallen zwischen ihnen durch. Der Designer denkt, der Entwickler kümmert sich um den Consent. Der Entwickler denkt, der Kunde hat die Datenschutzerklärung geschrieben. Benennen Sie für jede Zeile der Tabelle oben einen Verantwortlichen und halten Sie das im Projektplan fest.",
+        "Führen Sie auch die Konten auf Ihren eigenen Namen. Domain, Hosting, Analytics, Search Console und Consent-Tool sollten Ihrem Unternehmen gehören, und die Agentur wird als Nutzer hinzugefügt. Unsere [Checkliste zum Website-Eigentum](/blog/website-ownership-checklist) zeigt, was Sie vor der Schlusszahlung prüfen sollten."
+      ],
+      "callout": {
+        "title": "Ein praktischer Tipp",
+        "body": "Exportieren Sie die vollständige URL-Liste und den Cookie-Scan der alten Website, bevor Sie irgendetwas abschalten. Sobald der alte Server weg ist, können Sie weder die Weiterleitungstabelle neu erstellen noch belegen, was die alte Website geladen hat. Speichern Sie beide Dateien am ersten Tag im Projektordner."
+      }
+    },
+    {
+      "heading": "Wie Pixel2Tech Sie unterstützt",
+      "paragraphs": [
+        "Unsere [Website-Redesign-Leistungen](/website-redesign-services) umfassen Design, Umsetzung und Launch, einschließlich einer Zuordnung alter zu neuen URLs mit beim Launch geprüften Weiterleitungen. Für einen Neubau statt eines Relaunchs sehen Sie sich unsere [Website-Entwicklung](/services/website-development) an. Auf unserer [Preisseite](/pricing) erklären wir, wie wir Angebote erstellen, und Sie können uns mit Ihrer aktuellen Website und den Ländern, in denen Sie verkaufen, [kontaktieren](/contact).",
+        "Wir sind keine Anwaltskanzlei. Arbeiten Sie für Ihre Datenschutzerklärung und alle länderspezifischen Seiten mit einem Anwalt zusammen, der Ihre Märkte kennt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was gehört auf eine Website-Relaunch-Checkliste für ein Unternehmen in Europa?",
+      "a": "Ergänzen Sie die üblichen Designprüfungen um vier Bereiche. Bauen Sie den Cookie-Consent so neu, dass nichts Optionales lädt, bevor der Besucher zustimmt. Aktualisieren Sie Datenschutzerklärung und Auftragsverarbeitungsverträge für jedes neue Tool. Setzen Sie Core-Web-Vitals-Ziele im Briefing. Ordnen Sie alte URLs mit permanenten Weiterleitungen neuen zu und ergänzen Sie hreflang-Links, wenn die Website mehr als eine Sprache hat."
+    },
+    {
+      "q": "Brauche ich bei einem Website-Relaunch ein neues Cookie-Banner?",
+      "a": "In der Regel ja. Ein Relaunch ändert, welche Skripte und Embeds laden, sodass das alte Banner womöglich nicht mehr die richtigen Dinge blockiert. Das neue Design braucht außerdem ein Banner, bei dem Ablehnen so leicht zu finden ist wie Akzeptieren. Testen Sie die neue Website in einem privaten Fenster und prüfen Sie, ob Analytics und Werbepixel auf die Einwilligung warten."
+    },
+    {
+      "q": "Gilt der European Accessibility Act für meinen Website-Relaunch?",
+      "a": "Seit dem 28. Juni 2025 gilt er für bestimmte Produkte und Dienstleistungen, darunter E-Commerce. Kleinstunternehmen, die Dienstleistungen erbringen, also weniger als 10 Beschäftigte und höchstens 2 Millionen Euro Umsatz oder Bilanzsumme haben, sind ausgenommen. Auch wenn Sie ausgenommen sind, ist ein Relaunch der günstigste Moment, um Kontrast, Tastaturbedienung und Formularlabels zu beheben."
+    },
+    {
+      "q": "Wie lange sollte ich Weiterleitungen nach einem Relaunch behalten?",
+      "a": "Google empfiehlt, Weiterleitungen so lange wie möglich zu behalten, in der Regel mindestens ein Jahr. Verwenden Sie serverseitige permanente Weiterleitungen wie 301 oder 308. Ordnen Sie jede alte URL der am besten passenden neuen Seite zu, statt alles auf die Startseite zu schicken, und reichen Sie nach dem Launch eine Sitemap mit den neuen URLs in der Search Console ein."
+    },
+    {
+      "q": "Wer ist bei einem Relaunch für die DSGVO-Konformität verantwortlich?",
+      "a": "Das Unternehmen, das die Website betreibt, bleibt für seine Datenschutzerklärung und den Umgang mit personenbezogenen Daten verantwortlich. Ihre Agentur baut das Consent-Setup und die Formulare, aber Sie entscheiden, welche Tools Daten erheben und warum. Legen Sie im Projektplan fest, wer für welche Compliance-Aufgabe verantwortlich ist, und lassen Sie die Formulierung der Datenschutzerklärung rechtlich beraten."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Website-Redesign", "to": "/website-redesign-services" },
+    { "label": "Website-Entwicklung", "to": "/services/website-development" },
+    {
+      "label": "Kosten eines Website-Redesigns",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Traffic-Verlust nach einem Relaunch",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    { "label": "Checkliste zum Website-Eigentum", "to": "/blog/website-ownership-checklist" },
+    { "label": "Preise", "to": "/pricing" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Richtlinie 2002/58/EG (ePrivacy), konsolidierte Fassung",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219"
+    },
+    {
+      "label": "EUR-Lex: Verordnung (EU) 2016/679 (DSGVO)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "Gerichtshof der EU: Pressemitteilung 125/19, Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    },
+    {
+      "label": "EDPB: Report of the work undertaken by the Cookie Banner Taskforce",
+      "href": "https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf"
+    },
+    {
+      "label": "EUR-Lex: Richtlinie (EU) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    { "label": "web.dev: Web Vitals", "href": "https://web.dev/articles/vitals" },
+    {
+      "label": "Google Search Central: Site moves with URL changes",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "Google Search Central: Localized versions of your pages",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Gesetze im Internet: § 5 DDG",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+  ],
+  "cta": {
+    "title": "Planen Sie einen Relaunch, der die Launch-Prüfungen besteht",
+    "body": "Senden Sie uns Ihre aktuelle Website und die Länder, in denen Sie verkaufen. Wir sehen uns Ihr Consent-Setup, die Ladezeit und Ihre URLs an und schicken Ihnen dann ein schriftliches Angebot für den Relaunch und den Weiterleitungsplan."
+  },
+  "translatedAt": "2026-11-29"
+}

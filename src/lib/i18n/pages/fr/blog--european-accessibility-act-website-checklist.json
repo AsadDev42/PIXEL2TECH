@@ -1,0 +1,262 @@
+{
+  "kind": "article",
+  "path": "/blog/european-accessibility-act-website-checklist",
+  "nav": "Checklist EAA pour site web",
+  "title": "Loi européenne sur l'accessibilité : checklist site web PME",
+  "description": "Checklist loi européenne sur l'accessibilité (EAA) pour le site web des PME : champ d'application, test microentreprise, formulaires, paiement.",
+  "heading": "Loi européenne sur l'accessibilité (EAA) : la checklist site web pour les petites entreprises",
+  "intro": "Vérifiez si la loi européenne sur l'accessibilité couvre votre site, appliquez le test de la microentreprise, puis corrigez vos pages, formulaires, paiements et votre page d'accessibilité.",
+  "disclosure": "Cet article est une information générale, pas un conseil juridique. Pixel2Tech est un studio basé à Lahore, au Pakistan, qui travaille avec des clients du monde entier, notamment aux États-Unis, au Royaume-Uni, au Canada et dans l'UE, et propose les services web cités ici.",
+  "keyTakeaways": [
+    "La loi européenne sur l'accessibilité couvre une liste de services vendus aux consommateurs de l'UE. Pour la plupart des petites entreprises, celui qui compte est le commerce électronique, c'est-à-dire tout site sur lequel un consommateur peut conclure un contrat en ligne.",
+    "Les microentreprises qui fournissent des services sont exemptées. La directive en définit une comme une entreprise de moins de 10 salariés dont le chiffre d'affaires annuel ou le total du bilan annuel ne dépasse pas 2 millions d'euros.",
+    "Testez selon les WCAG 2.2 niveau AA. La norme harmonisée EN 301 549 passe à cette version, et viser la 2.2 couvre aussi l'ancienne référence 2.1.",
+    "Les formulaires, la connexion et les étapes de paiement causent le plus d'échecs sur les petits sites, et la loi cite directement les fonctions d'identification, de sécurité et de paiement.",
+    "Publiez les informations sur l'accessibilité dans vos conditions générales ou une page équivalente, et mettez en place une routine pour que le site reste accessible après chaque modification de contenu ou de design."
+  ],
+  "sections": [
+    {
+      "heading": "La loi européenne sur l'accessibilité s'applique-t-elle à votre site web ?",
+      "definition": "L'European Accessibility Act (directive (UE) 2019/882), ou loi européenne sur l'accessibilité, fixe des exigences d'accessibilité valables dans toute l'UE pour certains produits et services. Elle s'applique aux services fournis aux consommateurs depuis le 28 juin 2025.",
+      "paragraphs": [
+        "Elle s'applique si votre site web fournit un service listé par la loi, comme le commerce électronique, à des consommateurs de l'UE, et que votre entreprise n'est pas une microentreprise. Une boutique, un site de réservation où l'on paie ou une inscription à un abonnement payant entrent généralement dans le champ. Un site purement informatif n'est pas un service listé en tant que tel.",
+        "Les services listés sont les communications électroniques, l'accès aux médias audiovisuels, certains services de transport de voyageurs, les services bancaires aux consommateurs, les livres numériques et le commerce électronique. La directive définit les services de commerce électronique comme des services fournis à distance, par des sites web et des applications mobiles, à la demande d'un consommateur, en vue de conclure un contrat de consommation.",
+        "Cette checklist répond aux questions qu'un dirigeant de petite entreprise se pose sur la loi européenne sur l'accessibilité (EAA) et son site web, quelle que soit la plateforme utilisée. Si votre site fonctionne sous Shopify, notre page [agence de développement Shopify](/shopify-development-agency) présente le travail sur les thèmes propre aux boutiques."
+      ]
+    },
+    {
+      "heading": "Vérifiez si votre site entre dans le champ",
+      "paragraphs": [
+        "Partez de ce que les visiteurs peuvent faire sur le site, pas de la plateforme ni de la taille du site. La question est de savoir si un consommateur peut conclure un contrat avec vous en ligne.",
+        "Votre lieu d'implantation ne règle pas la question. La directive couvre tout prestataire qui propose un service à des consommateurs de l'UE, donc une entreprise britannique ou américaine qui vend en ligne à des consommateurs de l'UE est dans la même situation qu'une entreprise européenne."
+      ],
+      "table": {
+        "caption": "Comment la loi s'applique probablement aux sites web courants des petites entreprises",
+        "headers": ["Type de site", "Position probable", "Étape suivante"],
+        "rows": [
+          [
+            "Boutique en ligne qui vend à des consommateurs de l'UE",
+            "Concerné en tant que service de commerce électronique",
+            "Suivre toute la checklist"
+          ],
+          [
+            "Site de réservation où les consommateurs réservent et paient",
+            "Probablement concerné, car un contrat de consommation est conclu en ligne",
+            "Confirmer avec un avocat, puis suivre la checklist"
+          ],
+          [
+            "Site vitrine avec formulaire de contact",
+            "Pas un service listé en tant que tel",
+            "L'accessibilité profite quand même à chaque visiteur, donc utilisez la checklist comme bonne pratique"
+          ],
+          [
+            "Site réservé aux professionnels, sans vente aux particuliers",
+            "La loi est pensée pour les consommateurs",
+            "Demander conseil si des particuliers peuvent acheter"
+          ],
+          [
+            "Organisme du secteur public",
+            "Couvert par la directive distincte relative à l'accessibilité des sites internet",
+            "Suivre les règles nationales applicables au secteur public"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Appliquez le test de la microentreprise",
+      "paragraphs": [
+        "L'article 4, paragraphe 5, exempte les microentreprises qui fournissent des services des exigences d'accessibilité et des obligations qui y sont liées. La directive définit une microentreprise comme une entreprise qui emploie moins de 10 personnes et dont le chiffre d'affaires annuel ne dépasse pas 2 millions d'euros, ou dont le total du bilan annuel ne dépasse pas 2 millions d'euros.",
+        "Lisez ce test attentivement. Le seuil d'effectif s'applique toujours, et un seul des deux seuils financiers doit être respecté. Une entreprise de neuf personnes qui réalise 2,5 millions d'euros de chiffre d'affaires reste éligible si son bilan ne dépasse pas 2 millions d'euros.",
+        "La loi allemande montre comment les pays présentent ce point. Les explications du gouvernement fédéral sur le Barrierefreiheitsstärkungsgesetz indiquent que l'accessibilité est facultative pour les services de ces entreprises. Si vous êtes proche des seuils, organisez-vous comme si vous alliez les dépasser, car corriger pendant une refonte coûte moins cher que corriger dans l'urgence."
+      ]
+    },
+    {
+      "heading": "Choisissez la norme de référence pour vos tests",
+      "paragraphs": [
+        "La loi formule ses exigences en termes généraux. L'annexe I demande des sites web et des applications mobiles perceptibles, utilisables, compréhensibles et robustes. Le détail vient de la norme harmonisée EN 301 549, et les services conformes à une version citée sont présumés respecter les exigences qu'elle couvre.",
+        "La version en vigueur en novembre 2026 est la V3.2.1, fondée sur les WCAG 2.1. La National Disability Authority irlandaise a indiqué que la V4.1.1 a été publiée le 2 septembre 2026, qu'elle porte la référence web aux WCAG 2.2 niveau AA et que sa citation au Journal officiel était attendue le 16 décembre 2026. Les WCAG 2.2 sont devenues une recommandation du W3C le 5 octobre 2023.",
+        "Notre conseil est simple : testez selon les WCAG 2.2 niveau AA. Cette version couvre l'ancienne référence et la nouvelle, vous ne faites donc le travail qu'une seule fois."
+      ]
+    },
+    {
+      "heading": "Suivez la checklist site web de la loi européenne sur l'accessibilité",
+      "paragraphs": [
+        "Regroupez les vérifications selon les quatre principes cités par la loi. Chaque point ci-dessous correspond à un critère de succès des WCAG. Testez la page d'accueil, une page de chaque template, chaque formulaire et tout le parcours d'achat ou de réservation.",
+        "Vous pouvez faire un premier passage vous-même en un après-midi. Lancez un outil d'analyse automatique gratuit sur chaque template, puis rangez la souris et parcourez le site avec Tab, Maj et Tab, Entrée, Espace et Échap. Zoomez ensuite le navigateur à 200 % et refaites le parcours d'achat ou de réservation sur un téléphone. Notez chaque endroit où vous êtes bloqué, avec l'adresse de la page et la touche utilisée. Cette liste est ce dont un développeur a besoin pour chiffrer les corrections, et elle révèle les problèmes qu'une analyse automatique ne voit pas."
+      ],
+      "subsections": [
+        {
+          "heading": "Perceptible",
+          "paragraphs": [
+            "Les visiteurs doivent pouvoir voir ou entendre le contenu sous une forme ou une autre, quelle que soit leur vue ou leur audition."
+          ],
+          "bullets": [
+            "Chaque image porteuse de sens a un texte alternatif, et les images décoratives sont marquées pour que les lecteurs d'écran les ignorent.",
+            "Le texte a un rapport de contraste d'au moins 4,5 pour 1, ou 3 pour 1 pour le texte de grande taille.",
+            "Les vidéos préenregistrées avec du son sont sous-titrées.",
+            "Le texte peut être agrandi à 200 % sans que le contenu soit tronqué.",
+            "Les pages se réorganisent sur une largeur étroite sans défilement horizontal.",
+            "La couleur n'est jamais le seul moyen de transmettre une information, par exemple dans les messages d'erreur ou l'état des stocks."
+          ]
+        },
+        {
+          "heading": "Utilisable",
+          "paragraphs": [
+            "Tout doit fonctionner sans souris, et rien ne doit bouger ou clignoter d'une manière que les visiteurs ne peuvent pas arrêter."
+          ],
+          "bullets": [
+            "Chaque lien, bouton, menu et formulaire fonctionne uniquement au clavier.",
+            "Le focus clavier est toujours visible et n'est jamais entièrement masqué par un en-tête fixe ou un bandeau cookies.",
+            "Le focus peut toujours sortir d'un composant, y compris des pop-ups et des widgets intégrés.",
+            "Les carrousels et contenus animés qui durent plus de cinq secondes peuvent être mis en pause.",
+            "Tout ce qui utilise le glisser-déposer fonctionne aussi avec un simple clic ou une simple pression.",
+            "Les zones de clic et de pression mesurent au moins 24 sur 24 pixels CSS, ou disposent d'assez d'espace autour d'elles."
+          ]
+        },
+        {
+          "heading": "Compréhensible",
+          "paragraphs": [
+            "Les visiteurs doivent pouvoir suivre le contenu et remplir les formulaires sans deviner."
+          ],
+          "bullets": [
+            "La page déclare sa langue, et chaque version linguistique déclare la sienne.",
+            "Chaque champ de formulaire a un libellé visible et des instructions claires.",
+            "Les erreurs sont décrites en texte à côté du champ, avec une indication pour les corriger.",
+            "Les liens d'aide, comme les coordonnées ou le chat, apparaissent au même endroit sur chaque page.",
+            "On ne demande pas aux visiteurs de saisir deux fois la même information dans un même processus."
+          ]
+        },
+        {
+          "heading": "Robuste",
+          "paragraphs": [
+            "Le code doit fonctionner avec les navigateurs et les technologies d'assistance actuels, et à mesure qu'ils évoluent."
+          ],
+          "bullets": [
+            "Les pages utilisent de vrais titres, listes, boutons et liens plutôt que des blocs mis en forme.",
+            "Les widgets personnalisés comme les onglets, les accordéons et les sélecteurs de date exposent un nom, un rôle et un état aux lecteurs d'écran.",
+            "Vous contrôlez ponctuellement les pages clés avec un lecteur d'écran, comme NVDA sous Windows ou VoiceOver sur Mac ou iPhone."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Vérifiez la connexion, la sécurité et le paiement",
+      "paragraphs": [
+        "L'annexe I ajoute des points pour les services de commerce électronique. Les fonctions d'identification, de sécurité et de paiement doivent être perceptibles, utilisables, compréhensibles et robustes, tout comme les méthodes d'identification, les signatures électroniques et les services de paiement. C'est là que beaucoup de petits sites échouent, car ces étapes sont souvent fournies par des tiers.",
+        "Les WCAG 2.2 ajoutent une règle correspondante. Une étape de connexion ne doit pas dépendre de la mémorisation, de la résolution ou de la recopie d'un élément sans alternative, par exemple en laissant les gestionnaires de mots de passe remplir le champ."
+      ],
+      "bullets": [
+        "Autorisez le collage et le remplissage automatique dans les champs d'identifiant et de mot de passe.",
+        "Donnez à tout CAPTCHA une alternative accessible, ou remplacez-le par une vérification sans énigme.",
+        "Prévenez les visiteurs avant l'expiration d'une session et laissez-les la prolonger.",
+        "Testez au clavier les écrans de votre prestataire de paiement, y compris la fenêtre de vérification de la carte.",
+        "Demandez à vos fournisseurs de réservation, de paiement et de formulaires leurs rapports de conformité en matière d'accessibilité, et conservez leurs réponses."
+      ]
+    },
+    {
+      "heading": "Publiez vos informations sur l'accessibilité",
+      "paragraphs": [
+        "L'article 13 et l'annexe V demandent aux prestataires de services d'expliquer comment leur service respecte les exigences d'accessibilité. Ces informations figurent dans vos conditions générales ou dans un document équivalent. Elles doivent être publiques sous forme écrite et orale, y compris dans des formats utilisables par les personnes handicapées, et rester disponibles tant que le service est proposé.",
+        "L'annexe V demande une description générale du service dans des formats accessibles, les explications nécessaires pour comprendre son fonctionnement et une description de la manière dont les exigences applicables sont respectées. Une page d'accessibilité claire, liée depuis le pied de page et citée dans vos conditions générales, est la façon la plus simple d'y répondre."
+      ],
+      "bullets": [
+        "La norme utilisée pour vos tests, par exemple les WCAG 2.2 niveau AA.",
+        "Le fonctionnement du service pour les utilisateurs du clavier, des lecteurs d'écran et des loupes d'écran.",
+        "Les lacunes connues et une date de correction pour chacune.",
+        "Un moyen de signaler les problèmes d'accessibilité, avec au moins deux canaux.",
+        "La date du dernier contrôle, dans chaque langue publiée par le site."
+      ]
+    },
+    {
+      "heading": "Gardez le site accessible après le lancement",
+      "paragraphs": [
+        "L'article 13 demande aussi aux prestataires de services de disposer de procédures qui maintiennent la conformité du service au fil de ses évolutions, et de prendre des mesures correctives lorsqu'il n'est pas conforme. Si un service n'est pas conforme, le prestataire doit en informer les autorités compétentes de chaque pays où il est proposé, en précisant le problème et la correction.",
+        "La plupart des problèmes reviennent avec les modifications du quotidien. Une nouvelle bannière sans texte alternatif, la mise à jour d'une extension de formulaire ou un nouveau widget de chat peuvent défaire des mois de travail en une journée."
+      ],
+      "bullets": [
+        "Ajoutez un contrôle d'accessibilité à votre routine de publication, couvrant les textes alternatifs, les titres, les intitulés de liens et les sous-titres.",
+        "Testez à nouveau les templates au clavier après chaque mise à jour de thème, d'extension ou d'application.",
+        "Lancez une analyse automatique chaque mois et un contrôle manuel au moins une fois par an.",
+        "Formez aux bases toute personne qui modifie le site, et tenez à jour un court guide écrit.",
+        "Intégrez l'accessibilité à votre prochaine refonte plutôt que de la corriger après coup."
+      ]
+    },
+    {
+      "heading": "Le rôle de Pixel2Tech",
+      "paragraphs": [
+        "Nous créons et corrigeons des sites web pour des petites entreprises qui vendent dans l'UE, au Royaume-Uni et aux États-Unis. Notre service de [développement de site web](/services/website-development) couvre les nouveaux sites conformes aux WCAG 2.2 AA, et notre page [services de refonte de site web](/website-redesign-services) explique comment nous reconstruisons des sites anciens en intégrant l'accessibilité. Pour le contexte américain, consultez notre guide sur la [conformité ADA des sites web de petites entreprises](/blog/ada-website-compliance-small-business), et pour budgéter une refonte, notre [guide du coût d'une refonte de site web](/blog/website-redesign-cost-small-business). Pour un devis d'audit, [contactez-nous](/contact) avec l'URL de votre site."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "La loi européenne sur l'accessibilité s'applique-t-elle à un site purement informatif ?",
+      "a": "Un site qui présente seulement votre entreprise et propose un formulaire de contact ne fait pas partie des services listés par la loi. La loi entre en jeu dès que des consommateurs peuvent conclure un contrat sur le site, par exemple en achetant, en réservant et en payant, ou en s'abonnant. Beaucoup d'entreprises suivent quand même la checklist, car des pages accessibles fonctionnent mieux pour chaque visiteur et évitent de refaire le travail plus tard."
+    },
+    {
+      "q": "Que doit comporter un site web soumis à la loi européenne sur l'accessibilité ?",
+      "a": "Il lui faut des pages et des fonctions perceptibles, utilisables, compréhensibles et robustes, ce qui revient en pratique à respecter les WCAG niveau AA. Les sites de commerce électronique doivent aussi rendre accessibles la connexion, la sécurité et les étapes de paiement. Vous devez publier des informations expliquant comment le service respecte les exigences, dans vos conditions générales ou un document équivalent, et maintenir la conformité du site au fil de ses évolutions."
+    },
+    {
+      "q": "Les petites entreprises sont-elles exemptées de la loi européenne sur l'accessibilité ?",
+      "a": "Seulement les microentreprises, et seulement pour les services. La directive définit une microentreprise comme une entreprise de moins de 10 salariés dont le chiffre d'affaires annuel ne dépasse pas 2 millions d'euros, ou dont le total du bilan ne dépasse pas 2 millions d'euros. Une entreprise de 10 salariés ou plus n'est pas une microentreprise, quel que soit son chiffre d'affaires, donc vérifiez les deux parties du test."
+    },
+    {
+      "q": "La loi européenne sur l'accessibilité s'applique-t-elle aux entreprises britanniques et américaines ?",
+      "a": "Oui, lorsqu'elles proposent un service listé à des consommateurs de l'UE. La directive définit un prestataire de services comme toute personne qui fournit un service sur le marché de l'UE ou le propose à des consommateurs de l'UE. Une boutique en ligne britannique ou américaine qui vend à des consommateurs de l'UE est donc couverte, sauf s'il s'agit d'une microentreprise. Les ventes britanniques à des clients britanniques relèvent du droit du Royaume-Uni."
+    },
+    {
+      "q": "Un overlay d'accessibilité suffit-il pour respecter la loi européenne sur l'accessibilité ?",
+      "a": "Aucun overlay ne peut corriger à lui seul le code, les contenus et les outils tiers sous-jacents. Les exigences portent sur la construction de vos pages, le comportement des formulaires et des paiements, et les informations que vous publiez. Un outil d'analyse automatique est utile pour repérer les problèmes, mais vous avez toujours besoin de tests manuels au clavier et avec un lecteur d'écran, et de vraies corrections dans vos templates et vos contenus."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Développement de site web", "to": "/services/website-development" },
+    { "label": "Services de refonte de site web", "to": "/website-redesign-services" },
+    { "label": "Agence de développement Shopify", "to": "/shopify-development-agency" },
+    {
+      "label": "Conformité ADA des sites web de petites entreprises",
+      "to": "/blog/ada-website-compliance-small-business"
+    },
+    {
+      "label": "Coût d'une refonte de site web",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Checklist de propriété de votre site web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex : directive (UE) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+    },
+    {
+      "label": "Commission européenne : European Accessibility Act",
+      "href": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en"
+    },
+    {
+      "label": "National Disability Authority (Irlande) : EN 301 549 V4.1.1 published",
+      "href": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "label": "Bundesregierung: Wissen zum Barrierefreiheitsstärkungsgesetz",
+      "href": "https://www.bundesregierung.de/breg-de/aktuelles/barrierefreiheitsstaerkungsgesetz-2353790"
+    },
+    {
+      "label": "W3C : Web Content Accessibility Guidelines (WCAG) 2.2",
+      "href": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "label": "W3C WAI : What's new in WCAG 2.2",
+      "href": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/"
+    }
+  ],
+  "cta": {
+    "title": "Sachez ce dont votre site a besoin avant de le corriger",
+    "body": "Envoyez-nous l'adresse de votre site web et dites-nous ce que les visiteurs peuvent y acheter ou réserver. Nous testerons les templates et formulaires clés selon les WCAG 2.2 AA, nous listerons les corrections dans l'ordre et nous chiffrerons le travail."
+  },
+  "translatedAt": "2026-11-29"
+}

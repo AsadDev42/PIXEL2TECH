@@ -1,0 +1,261 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-gdpr-cookie-consent-eu",
+  "nav": "Shopify DSGVO-Checkliste",
+  "title": "Shopify DSGVO-Checkliste: Cookie-Banner und Kundendaten",
+  "description": "Shopify DSGVO-Checkliste für EU- und UK-Shops: Cookie-Banner einrichten, Einwilligung aus Apps synchronisieren, Datenanfragen in einem Monat beantworten.",
+  "heading": "Shopify DSGVO-Checkliste für EU-Shops: Cookies, Einwilligung und Kundendaten",
+  "intro": "Richten Sie die Cookie-Einwilligung in Shopify für Besucher aus der EU und Großbritannien ein, synchronisieren Sie Banner-Apps, beantworten Sie Datenanfragen binnen eines Monats und erfahren Sie, was sich 2026 im britischen Recht geändert hat.",
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das mit Kunden weltweit arbeitet, unter anderem in den USA, Großbritannien, Kanada und der EU. Wir bauen und betreuen Shopify-Shops. Diese Checkliste ist eine allgemeine Information und keine Rechtsberatung. Lassen Sie Ihr Setup deshalb von einem Datenschutzanwalt prüfen.",
+  "keyTakeaways": [
+    "Nach dem Data Processing Addendum von Shopify sind Sie der Verantwortliche und Shopify der Auftragsverarbeiter für die personenbezogenen Daten Ihrer Kunden.",
+    "Das Cookie-Banner von Shopify schaltet sich für Besucher aus Großbritannien und dem EWR automatisch ein, wenn diese Märkte aktiv sind, aber erst, nachdem Sie eine Datenschutzerklärung veröffentlicht haben.",
+    "Verwaltet eine Cookie-Banner-App die Einwilligung, muss sie dieselben Regionen wie Shopify nutzen und die Auswahl über die Customer Privacy API synchronisieren. Sonst können Daten vor der Einwilligung verarbeitet werden.",
+    "Der Europäische Datenschutzausschuss sagt, dass vorangekreuzte Kästchen, Scrollen und Cookie-Walls keine wirksame Einwilligung ergeben und dass der Widerruf so einfach sein muss wie die Erteilung.",
+    "Beantworten Sie Auskunfts- und Löschanfragen innerhalb eines Monats. Shopify bietet Werkzeuge für beides, aber Sie müssen jedes andere Unternehmen informieren, mit dem Sie die Daten geteilt haben."
+  ],
+  "sections": [
+    {
+      "heading": "Was gehört zur DSGVO-Konformität bei Shopify?",
+      "definition": "Die DSGVO ist das Datenschutzgesetz der EU. Sie regelt, wie Sie personenbezogene Daten von Menschen in der EU erheben, nutzen und löschen, auch die der Besucher und Kunden Ihres Shops.",
+      "paragraphs": [
+        "DSGVO-Konformität bei Shopify bedeutet: Sie als Verantwortlicher schaffen eine rechtmäßige Grundlage, um Kundendaten zu erheben und zu nutzen, und Shopify als Ihr Auftragsverarbeiter gibt Ihnen die Werkzeuge dafür. In der Praxis veröffentlichen Sie eine Datenschutzerklärung, betreiben ein Cookie-Banner, das nicht notwendige Cookies zurückhält, bis Besucher zustimmen, sorgen dafür, dass jede App diese Wahl respektiert, und beantworten Auskunfts- und Löschanfragen fristgerecht. Die automatischen Einstellungen von Shopify decken einen Teil davon ab, aber nicht alles.",
+        "Diese Shopify DSGVO-Checkliste geht jeden Schritt im Shopify-Admin durch. Sie richtet sich an Shops, die in die EU und nach Großbritannien verkaufen, und zeigt, wo die britischen Regeln inzwischen abweichen."
+      ]
+    },
+    {
+      "heading": "Wer ist verantwortlich, Sie oder Shopify?",
+      "paragraphs": [
+        "Das Data Processing Addendum von Shopify, also der Vertrag zur Auftragsverarbeitung, sagt, dass Sie als Verantwortlicher und Shopify als Auftragsverarbeiter für die personenbezogenen Daten Ihrer Kunden handeln. Für einige zusätzliche Dienste, die Shopify Enhanced Services nennt, wird Shopify selbst zum Verantwortlichen. Lesen Sie diesen Teil der Bedingungen deshalb für die Funktionen, die Sie nutzen.",
+        "Das Addendum hat einen Anhang für die DSGVO, die UK GDPR und das Schweizer Recht. Er erlaubt Shopify den Einsatz von Unterauftragsverarbeitern unter ähnlichen Vertragsbedingungen und deckt Übermittlungen aus Europa mit den Standardvertragsklauseln von 2021 und weiteren Garantien ab.",
+        "Apps sind eine eigene Sache. Jede App, die Sie installieren, hat eigene Bedingungen und verarbeitet Kundendaten möglicherweise auf eigene Weise. Prüfen Sie die Bedingungen zur Datenverarbeitung und die Datenschutzerklärung jeder App, und listen Sie die Apps, die mit personenbezogenen Daten arbeiten, in Ihrer eigenen Datenschutzerklärung auf."
+      ]
+    },
+    {
+      "heading": "Welche Kundendaten erhebt Ihr Shop?",
+      "paragraphs": [
+        "Bevor Sie das Banner anfassen, schreiben Sie eine kurze Liste aller Stellen, an denen Ihr Shop personenbezogene Daten erhebt oder weitergibt. Sie können weder die richtige Einwilligung einholen noch eine Löschanfrage vollständig beantworten, wenn Sie nicht wissen, wohin die Daten gehen.",
+        "Führen Sie die Liste in einem geteilten Dokument und aktualisieren Sie sie, sobald Sie eine App, ein Pixel oder einen neuen Markt hinzufügen. Sie wird zur Grundlage Ihrer Datenschutzerklärung und zur Liste der Unternehmen, die Sie kontaktieren, wenn ein Kunde die Löschung verlangt."
+      ],
+      "bullets": [
+        "Checkout und Kundenkonten, die Namen, Adressen, E-Mail-Adressen und Bestellhistorie enthalten.",
+        "Apps für E-Mail- und SMS-Marketing, und wie jede davon die Einwilligung in Werbung einholt.",
+        "Analyse- und Werbepixel, etwa für Suche, Social Media und Affiliate-Netzwerke.",
+        "Apps für Bewertungen, Treueprogramme, Abos und Support, die Kundendaten speichern.",
+        "Versand-, Fulfillment- und Buchhaltungstools, die Bestelldaten erhalten."
+      ]
+    },
+    {
+      "heading": "Wie funktioniert das Cookie-Banner von Shopify?",
+      "paragraphs": [
+        "Die Datenschutzeinstellungen von Shopify finden Sie unter Einstellungen im Bereich Kundendatenschutz (im englischen Admin: Settings, Customer privacy). Bei neuen Shops sind die automatischen Datenschutzeinstellungen von Anfang an aktiviert. Sie aktualisieren außerdem Ihre Datenschutzerklärung, wenn sich bestimmte Shop-Einstellungen ändern, und Shopify protokolliert diese Änderungen im Aktivitätsprotokoll des Shops.",
+        "Shopify konfiguriert sein Cookie-Banner automatisch für Besucher aus Großbritannien und dem EWR, wenn diese Märkte aktiv sind. Das sind Opt-in-Regionen, in denen Sie vor der Erhebung nicht notwendiger Daten auf die Einwilligung warten. Außerhalb davon ist das Banner standardmäßig aus, Sie können es aber überall einschalten."
+      ],
+      "bullets": [
+        "Veröffentlichen Sie zuerst eine Datenschutzerklärung. Ohne sie lässt Shopify Sie das Cookie-Banner nicht nutzen.",
+        "Schalten Sie die automatischen Einstellungen nur aus, wenn Sie das Banner von Hand bearbeiten möchten.",
+        "Besucher können ihre Wahl später über einen Link zu den Cookie-Einstellungen im Footer oder in Ihren Richtlinien ändern.",
+        "Das Banner von Shopify deckt die eigenen Werkzeuge von Shopify ab. Cookies oder Pixel, die Sie von Hand eingebaut haben, brauchen eventuell eine eigene Blockierlogik.",
+        "Shopify sagt, dass die automatischen Datenschutzeinstellungen keine Rechtsberatung ersetzen. Prüfen Sie das Ergebnis deshalb."
+      ]
+    },
+    {
+      "heading": "Was gilt als wirksame Cookie-Einwilligung?",
+      "paragraphs": [
+        "In der EU stammen die Regeln zur Cookie-Einwilligung aus der ePrivacy-Richtlinie, und der Europäische Datenschutzausschuss (EDSA, englisch EDPB) sagt, dass die Einwilligung nach dieser Richtlinie dem Standard der DSGVO folgt. Die Leitlinien 05/2020 des EDSA zur Einwilligung legen fest, was dieser Standard für ein Cookie-Banner bedeutet.",
+        "Die Customer Privacy API von Shopify teilt die Einwilligung in Präferenzen, Analyse und Marketing auf. Ein Besucher sollte jeden Zweck einzeln annehmen oder ablehnen können, nicht nur alle auf einmal. Der Verkauf von Daten wird separat als Opt-out behandelt, den laut Shopify der Kunde selbst anstoßen sollte, statt ihn sofort in einem Banner zu sehen."
+      ],
+      "table": {
+        "caption": "Einwilligungsregeln aus den Leitlinien des EDSA und was sie für ein Shop-Banner bedeuten",
+        "headers": ["Position des EDSA", "Was das für Ihr Banner bedeutet"],
+        "rows": [
+          [
+            "Vorangekreuzte Opt-in-Kästchen sind unwirksam",
+            "Lassen Sie jede optionale Kategorie standardmäßig leer"
+          ],
+          [
+            "Scrollen oder Wischen ist keine eindeutige bestätigende Handlung",
+            "Werten Sie das Stöbern im Shop nicht als Zustimmung"
+          ],
+          [
+            "Der Zugang darf nicht davon abhängen, Cookies zu akzeptieren, die sogenannte Cookie-Wall",
+            "Lassen Sie Besucher einkaufen, auch wenn sie optionale Cookies ablehnen"
+          ],
+          [
+            "Menschen sollten Zwecke einzeln wählen können, nicht als Paket",
+            "Bieten Sie getrennte Auswahlmöglichkeiten für Analyse und Marketing"
+          ],
+          [
+            "Der Widerruf muss so einfach sein wie die Erteilung",
+            "Halten Sie auf jeder Seite einen sichtbaren Link zu den Cookie-Einstellungen bereit"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Was, wenn Sie eine Cookie-Banner-App nutzen?",
+      "paragraphs": [
+        "Viele Shops nutzen statt des Shopify-eigenen Banners eine Consent-App. Das funktioniert, aber nur, wenn App und Shopify übereinstimmen, wer eingewilligt hat. Shopify nennt für dieses Setup zwei Regeln."
+      ],
+      "bullets": [
+        "Nutzen Sie in den Kundendatenschutz-Einstellungen und in der App dieselben Einwilligungsregionen. Shopify warnt: Passen die Regionen nicht zusammen, können nicht notwendige Daten verarbeitet werden, bevor ein Besucher eingewilligt hat.",
+        "Stellen Sie sicher, dass die App die Einwilligung über die Customer Privacy API an Shopify synchronisiert. Tut sie das nicht, feuern Ihre Pixel möglicherweise nicht einmal dann, wenn ein Kunde zugestimmt hat.",
+        "Fragen Sie den Entwickler der App, wo das Banner gerendert wird und wie es Skripte vor der Einwilligung blockiert.",
+        "Lesen oder ändern Sie die Cookies von Shopify nicht in Ihrem eigenen Code. Laut Shopify bricht das bei neuen Versionen, und die API ist der unterstützte Weg."
+      ],
+      "callout": {
+        "title": "Testen Sie wie ein Besucher",
+        "body": "Öffnen Sie den Shop in einem privaten Fenster mit europäischem Standort, lehnen Sie alle optionalen Cookies ab und prüfen Sie in den Entwicklertools Ihres Browsers, welche Cookies und Netzwerkanfragen erscheinen. Akzeptieren Sie dann nur die Analyse und prüfen Sie erneut. Machen Sie das nach jeder neuen App-Installation, denn Apps sind die übliche Quelle für Tags, die zu früh feuern."
+      }
+    },
+    {
+      "heading": "Was hat sich 2026 für Shops in Großbritannien geändert?",
+      "paragraphs": [
+        "Großbritannien hat seine Cookie-Regeln am 5. Februar 2026 geändert, als der Data (Use and Access) Act 2025 einen neuen Schedule A1 in die Privacy and Electronic Communications Regulations (PECR) eingefügt hat. Schedule A1 ergänzt Ausnahmen von der Einwilligungspflicht.",
+        "Zwei davon sind für Shops wichtig. Cookies, die nur dazu dienen, Statistiken zur Verbesserung Ihrer Website zu erheben, und Cookies, die nur dazu dienen, Aussehen oder Funktion der Website an die Präferenzen eines Besuchers anzupassen, brauchen in Großbritannien keine Einwilligung mehr. In beiden Fällen muss der Besucher klare und vollständige Informationen zum Zweck und eine einfache, kostenlose Möglichkeit zum Widerspruch erhalten, und er darf nicht widersprochen haben.",
+        "Diese Ausnahmen gelten nur im britischen Recht. Für Besucher aus der EU gilt weiterhin die ePrivacy-Richtlinie, deshalb fragen die meisten EU-Shops weiterhin nach einer Einwilligung für Analyse-Cookies. Wenn Sie in beide Märkte verkaufen, ist das einfachste sichere Setup ein einziges Consent-Banner nach EU-Standard. Holen Sie Rat ein, bevor Sie es für britische Besucher lockern."
+      ]
+    },
+    {
+      "heading": "Wie bearbeiten Sie Auskunfts- und Löschanfragen in Shopify?",
+      "paragraphs": [
+        "Kunden können eine Kopie ihrer Daten verlangen oder Sie bitten, sie zu löschen. Die Europäische Kommission sagt, dass Sie unverzüglich und grundsätzlich innerhalb eines Monats antworten müssen, und der EDSA sagt, dass sich die Frist bei komplexen Anfragen um zwei weitere Monate verlängern lässt, wenn Sie die Person innerhalb des ersten Monats informieren. Anfragen müssen kostenlos bearbeitet werden, sofern sie nicht offenkundig unbegründet oder exzessiv sind."
+      ],
+      "subsections": [
+        {
+          "heading": "Auskunftsanfragen",
+          "paragraphs": [
+            "Öffnen Sie den Kunden unter Kunden und wählen Sie dann Weitere Aktionen und Kundendaten anfordern (More actions, Request customer data). Shopify erstellt eine Kopie der Daten, die es zu den Besuchen dieses Kunden in Ihrem Shop verarbeitet, und schickt sie per E-Mail an den Shop-Inhaber. Eventuell müssen Sie zuerst die Identität der Person bestätigen, und Sie entscheiden auf Grundlage des Gesetzes und Ihrer Richtlinien, was Sie schicken."
+          ]
+        },
+        {
+          "heading": "Löschanfragen",
+          "paragraphs": [
+            "Wählen Sie im Kundenprofil Weitere Aktionen und Personenbezogene Daten löschen (More actions, Erase personal data). Shopify entfernt persönliche Angaben wie Name und Adresse, während Bestelldaten wie was wann verkauft wurde in Ihrem Admin bleiben. Die Anfrage kann auch installierte Apps und Kanäle erreichen, und Sie haben 5 Tage Zeit, sie zu stornieren."
+          ],
+          "bullets": [
+            "Kontaktieren Sie jedes andere Unternehmen, mit dem Sie die Daten des Kunden geteilt haben, denn laut Shopify ist das Ihre Aufgabe.",
+            "Die Löschung stoppt verbleibende Zahlungen für Vorbestellungen und kündigt Abos dieses Kunden.",
+            "Daten aus Shop und Shop Pay sind nicht abgedeckt. Diese Kunden nutzen die Shop-App oder das Datenschutzportal von Shopify."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ihre Shopify DSGVO-Checkliste für EU-Shops",
+      "paragraphs": [
+        "Gehen Sie diese Liste einmal zum Launch durch und erneut nach jeder Änderung an Apps, Tracking oder Märkten. Unser Leitfaden zur [Reparatur des Trackings, nachdem Shopify die zusätzlichen Skripte entfernt hat](/blog/shopify-additional-scripts-removed-tracking-fix) behandelt die Einrichtung von Pixeln, und unser Leitfaden zum [Entfernen von übrig gebliebenem App-Code](/blog/remove-leftover-shopify-app-code) hilft, Skripte zu beseitigen, die alte Apps hinterlassen haben."
+      ],
+      "bullets": [
+        "Lesen Sie das Data Processing Addendum von Shopify und notieren Sie, welche Enhanced Services Sie nutzen.",
+        "Veröffentlichen Sie eine Datenschutzerklärung und prüfen Sie dann, was die automatische Version auslässt, etwa jede App, die personenbezogene Daten verarbeitet.",
+        "Prüfen Sie, dass das Cookie-Banner für Besucher aus Großbritannien und dem EWR erscheint und optionale Kategorien leer starten.",
+        "Stellen Sie sicher, dass Besucher nach dem Ablehnen von Cookies einkaufen und ihre Wahl über den Footer ändern können.",
+        "Gleichen Sie die Einwilligungsregionen zwischen Shopify und jeder Banner-App ab und bestätigen Sie, dass die App über die Customer Privacy API synchronisiert.",
+        "Testen Sie nach jeder neuen App-Installation als europäischer Besucher.",
+        "Halten Sie fest, wer Auskunfts- und Löschanfragen bearbeitet und wie Sie die Frist von einem Monat einhalten.",
+        "Listen Sie die Unternehmen auf, mit denen Sie Kundendaten teilen, damit Löschanfragen alle erreichen.",
+        "Prüfen Sie britische Besucher separat, wenn Sie sich auf die neuen Ausnahmen von 2026 stützen wollen."
+      ],
+      "subsections": [
+        {
+          "heading": "Wo Pixel2Tech passt",
+          "paragraphs": [
+            "Wir richten Consent-Banner, Pixel und App-Integrationen in Shopify-Shops ein und testen sie so, wie ein europäischer Besucher sie erlebt. Sehen Sie sich unsere Seite [Shopify-Agentur](/shopify-development-agency) und unseren [Shopify- und WordPress-Service](/services/wordpress-and-shopify) an, oder [kontaktieren Sie uns](/contact) für eine Prüfung von Einwilligung und Tracking."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Ist Shopify von Haus aus DSGVO-konform?",
+      "a": "Shopify gibt Ihnen Werkzeuge, aber die Konformität hängt davon ab, wie Sie Ihren Shop einrichten. Nach dem Data Processing Addendum sind Sie der Verantwortliche und Shopify der Auftragsverarbeiter. Sie brauchen trotzdem eine veröffentlichte Datenschutzerklärung, ein funktionierendes Cookie-Banner, Apps, die die Einwilligung respektieren, und einen Prozess für Datenanfragen. Shopify selbst sagt, dass die automatischen Datenschutzeinstellungen keine Rechtsberatung ersetzen."
+    },
+    {
+      "q": "Hat Shopify ein eingebautes Cookie-Banner?",
+      "a": "Ja. Es befindet sich unter Einstellungen im Bereich Kundendatenschutz, und Shopify schaltet es für Besucher aus Großbritannien und dem EWR automatisch ein, wenn diese Märkte aktiv sind. Sie müssen eine Datenschutzerklärung veröffentlichen, bevor Sie es nutzen können. Das Banner deckt die eigenen Werkzeuge von Shopify ab. Cookies oder Pixel, die Sie von Hand ergänzt haben, müssen eventuell separat blockiert werden, bis der Besucher einwilligt."
+    },
+    {
+      "q": "Kann ich in Shopify eine Cookie-Consent-App eines Drittanbieters nutzen?",
+      "a": "Ja, aber richten Sie sie sorgfältig ein. Nutzen Sie in der App und in den Kundendatenschutz-Einstellungen von Shopify dieselben Einwilligungsregionen und stellen Sie sicher, dass die App die Auswahl über die Customer Privacy API an Shopify synchronisiert. Shopify warnt, dass abweichende Regionen dazu führen können, dass Daten vor der Einwilligung verarbeitet werden, und dass eine nicht synchronisierte Einwilligung Ihre Pixel nach der Zustimmung der Besucher blockieren kann."
+    },
+    {
+      "q": "Wie schnell muss ich die Datenanfrage eines Kunden beantworten?",
+      "a": "Die Europäische Kommission sagt, dass Sie unverzüglich und grundsätzlich innerhalb eines Monats nach Eingang der Anfrage antworten müssen. Der EDSA sagt, dass Sie die Frist bei komplexen Anfragen um zwei weitere Monate verlängern können, sofern Sie die Person innerhalb des ersten Monats informieren. Anfragen sind kostenlos, sofern sie nicht offenkundig unbegründet oder exzessiv sind. Dokumentieren Sie jede Anfrage und Antwort."
+    },
+    {
+      "q": "Müssen Besucher aus Großbritannien noch Analyse-Cookies akzeptieren?",
+      "a": "Seit dem 5. Februar 2026 nicht immer. Großbritannien hat Ausnahmen für Cookies eingeführt, die nur Statistiken zur Verbesserung einer Website erheben oder Aussehen und Funktion einer Website anpassen, sofern Besucher klare Informationen und eine einfache, kostenlose Möglichkeit zum Widerspruch erhalten. Für Besucher aus der EU gelten diese Ausnahmen nicht. Die meisten Shops behalten deshalb ein einziges Banner nach EU-Standard."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify-Agentur",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "Shopify- und WordPress-Service",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Tracking reparieren, nachdem Shopify die zusätzlichen Skripte entfernt hat",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Übrig gebliebenen Shopify-App-Code entfernen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "International verkaufen mit Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Kontakt",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Privacy settings",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/customer-privacy-settings/privacy-settings"
+    },
+    {
+      "label": "Shopify Help Center: Processing customer data requests",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/processing-customer-data-requests"
+    },
+    {
+      "label": "Shopify-Entwicklerdokumentation: Customer Privacy API",
+      "href": "https://shopify.dev/docs/api/customer-privacy"
+    },
+    {
+      "label": "Shopify Data Processing Addendum",
+      "href": "https://www.shopify.com/legal/dpa"
+    },
+    {
+      "label": "EDPB: Guidelines 05/2020 on consent under Regulation 2016/679",
+      "href": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"
+    },
+    {
+      "label": "EDPB-Leitfaden für KMU: Respect individuals' rights",
+      "href": "https://www.edpb.europa.eu/sme/be-compliant/respect-individuals-rights_en"
+    },
+    {
+      "label": "Europäische Kommission: Dealing with requests from individuals",
+      "href": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals_en"
+    },
+    {
+      "label": "legislation.gov.uk: PECR regulation 6",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/6"
+    },
+    {
+      "label": "legislation.gov.uk: PECR Schedule A1",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1"
+    }
+  ],
+  "cta": {
+    "title": "Testen Sie Ihr Consent-Setup wie ein Besucher aus der EU",
+    "body": "Schicken Sie uns die URL Ihres Shops. Wir testen Ihr Cookie-Banner und Ihre Pixel als Besucher aus der EU und aus Großbritannien, listen die Tags auf, die vor der Einwilligung feuern, und zeigen Ihnen, wie Sie das beheben."
+  },
+  "translatedAt": "2026-11-29"
+}

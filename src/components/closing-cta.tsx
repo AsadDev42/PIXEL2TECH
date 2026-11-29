@@ -4,6 +4,7 @@ import { ArrowRight, Star, TrendingUp } from "lucide-react";
 import { BookCallButton } from "@/components/book-call-button";
 import { STATS } from "@/lib/site-config";
 import { TEAM } from "@/lib/team";
+import { useChromeText } from "@/lib/i18n/chrome";
 
 /**
  * Closing call to action used at the end of About, Services and each service
@@ -25,6 +26,7 @@ export function ClosingCta({
   /** Analytics source for the booking button. */
   source: string;
 }) {
+  const t = useChromeText();
   return (
     <div className="closing-cta overflow-hidden rounded-[2rem] bg-[#0A0D1F] text-white">
       <div className="closing-cta-layout grid items-center gap-10 p-8 sm:p-12 lg:grid-cols-[1.4fr_1fr] lg:gap-16 lg:p-16">
@@ -46,14 +48,14 @@ export function ClosingCta({
               to="/contact"
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/25 px-6 text-sm font-medium text-white transition hover:border-white/50 hover:bg-white/10"
             >
-              Send a project brief
+              {t("Send a project brief")}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </div>
 
         <div className="closing-cta-proof rounded-3xl border border-white/10 p-6 sm:p-8">
-          <ul className="flex -space-x-3" aria-label="The Pixel2Tech team">
+          <ul className="flex -space-x-3" aria-label={t("The Pixel2Tech team")}>
             {TEAM.map((m) => (
               <li key={m.name}>
                 <MediaImage
@@ -69,9 +71,9 @@ export function ClosingCta({
               </li>
             ))}
           </ul>
-          <p className="mt-5 text-lg font-medium">One team, all in-house</p>
+          <p className="mt-5 text-lg font-medium">{t("One team, all in-house")}</p>
           <p className="mt-1 text-sm text-white/65">
-            Design, web development, video and automation.
+            {t("Design, web development, video and automation.")}
           </p>
           <div className="mt-6 grid grid-cols-2 gap-3">
             <Link
@@ -80,12 +82,12 @@ export function ClosingCta({
             >
               <Star className="h-5 w-5 fill-yellow-400 text-yellow-400" aria-hidden="true" />
               <p className="mt-2 text-xl font-semibold">{STATS.rating}</p>
-              <p className="text-xs text-white/60">Client rating</p>
+              <p className="text-xs text-white/60">{t("Client rating")}</p>
             </Link>
             <div className="closing-cta-fact rounded-2xl bg-white/5 p-4">
               <TrendingUp className="h-5 w-5 text-[#4DA3FF]" aria-hidden="true" />
               <p className="mt-2 text-xl font-semibold">{STATS.projects}</p>
-              <p className="text-xs text-white/60">Projects shipped</p>
+              <p className="text-xs text-white/60">{t("Projects shipped")}</p>
             </div>
           </div>
         </div>

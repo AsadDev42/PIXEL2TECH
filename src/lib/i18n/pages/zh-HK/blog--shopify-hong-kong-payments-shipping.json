@@ -1,0 +1,236 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-hong-kong-payments-shipping",
+  "nav": "Shopify 香港付款與運送",
+  "title": "Shopify 香港指南：付款、運送與海外銷售",
+  "description": "Shopify 香港開店指南：以港元戶口設定 Shopify Payments、選擇付款方式、以本地物流運送，並向海外買家銷售。",
+  "heading": "Shopify 香港指南：付款、運送與海外銷售",
+  "intro": "香港品牌如何設定 Shopify Payments、接受支付寶和微信支付、以本地物流公司運送，以及在海外銷售時處理關稅。",
+  "disclosure": "Pixel2Tech 是位於巴基斯坦拉合爾（Lahore）的工作室，服務全球客戶，包括美國、英國、加拿大及歐盟。我們建置和營運 Shopify 網店，因此並非中立的一方。下文的 Shopify 功能於 2026 年 11 月在 Shopify 官方說明頁面查核。",
+  "keyTakeaways": [
+    "香港特別行政區的企業可使用 Shopify Payments 進行網上銷售，款項以港元撥入香港銀行戶口。",
+    "使用 Shopify Payments 的香港網店可接受 Visa、Mastercard、American Express、銀聯、Apple Pay、Google Pay、Shop Pay、支付寶（Alipay）和微信支付（WeChat Pay）。",
+    "香港的 Shopify Payments 不適用於實體店銷售，因此 Shopify POS 需要配合另一家收款服務商的外置刷卡機。",
+    "Shopify App Store 列出適用於香港的運送應用程式，可連接順豐速運、智能櫃、自取點及即時送貨服務。",
+    "如要在結帳時向海外買家收取關稅，每件產品都需要 HS 編碼和原產地，而 Managed Markets 並不向香港企業提供。"
+  ],
+  "sections": [
+    {
+      "heading": "本地品牌如何設定 Shopify 香港網店？",
+      "definition": "Shopify Payments 是 Shopify 自家的收款服務。香港企業可用它在結帳時收取信用卡、電子錢包及部分本地付款，並以港元收款。",
+      "paragraphs": [
+        "Shopify 香港網店的一般設定，是以 Shopify Payments 處理結帳、以港元銀行戶口收款，並以運送應用程式連接本地物流公司。香港的 Shopify Payments 接受包括銀聯在內的主要信用卡品牌，以及 Apple Pay、Google Pay、Shop Pay、支付寶和微信支付。至於海外銷售，關鍵在於 Markets、貨幣設定，以及你如何為每個國家處理關稅。",
+        "本指南按設定的先後次序逐一講解。內容涵蓋 Shopify 目前為香港提供的官方說明，並指出哪些地方需要用到應用程式或外部服務供應商。"
+      ]
+    },
+    {
+      "heading": "你的企業可以在香港使用 Shopify Payments 嗎？",
+      "paragraphs": [
+        "Shopify 把香港特別行政區列為 Shopify Payments 的支援地區之一。你在設定時要選擇業務類型，而這個選擇決定 Shopify 會要求你提供哪些資料。",
+        "如果你沒有商業登記號碼（BRN），便要以個人身份登記，而 Shopify 表示個人登記者必須居於香港。獨資經營、合夥經營、有限公司或非牟利機構的東主毋須居於香港，但業務必須在香港登記，並有香港營業地址。Shopify 會以香港商業登記資料核對你的資料，所以請完全按照登記名稱輸入，包括英文字母大小寫和標點符號。"
+      ],
+      "bullets": [
+        "一個香港銀行的港元往來戶口，戶口名稱須與業務或個人名稱相同。",
+        "不可使用儲蓄戶口、多貨幣戶口或匯款服務，Shopify 不支援以這些戶口收款。",
+        "銀行編號、分行編號和戶口號碼須分欄輸入，不可合併成一串號碼。",
+        "戶口代表人的個人身份證明號碼，例如香港身份證號碼，即使以商業登記號碼登記亦須提供。",
+        "以英文或中文填寫業務名稱，寫法須與文件上的相同。"
+      ],
+      "callout": {
+        "title": "只限網上銷售",
+        "body": "Shopify 表示，香港的 Shopify Payments 只供網上銷售使用。如你也在期間限定店或實體店以 Shopify POS 銷售，便要為這些面對面交易準備外置刷卡機和第三方收款服務商。"
+      }
+    },
+    {
+      "heading": "香港及海外買家可以用哪些付款方式？",
+      "paragraphs": [
+        "啟用 Shopify Payments 後，信用卡付款便會開啟。本地付款方式則要在管理後台的「付款」部分自行開啟，而 Shopify 會按顧客所在地，而非網店所在地，決定顯示哪些付款方式。",
+        "最後這條規則對海外銷售的品牌很重要。支付寶和微信支付列明適用於任何國家的顧客，所以香港以外的買家仍然會看到這兩個選項。"
+      ],
+      "table": {
+        "caption": "香港特別行政區 Shopify Payments 的付款方式（按 Shopify 於 2026 年 11 月所列）",
+        "headers": ["付款方式", "適用顧客", "備註"],
+        "rows": [
+          [
+            "Visa、Mastercard、American Express、銀聯",
+            "所有顧客",
+            "啟用 Shopify Payments 後自動開啟"
+          ],
+          ["Apple Pay、Google Pay、Shop Pay", "所有顧客", "快速結帳按鈕"],
+          ["支付寶（Alipay）", "任何國家的顧客", "在「設定」>「付款」中啟用"],
+          ["微信支付（WeChat Pay）", "任何國家的顧客", "在「設定」>「付款」中啟用"],
+          ["iDEAL | Wero", "荷蘭的顧客", "須先以 Shopify Payments 處理至少 100 張訂單"],
+          ["USD Coin（USDC）", "以加密貨幣付款的顧客", "以獨立選項提供"]
+        ]
+      },
+      "bullets": [
+        "轉數快（FPS）、PayMe 和八達通都不在 Shopify 為香港所列的 Shopify Payments 付款方式之內。如你的買家要求使用這些方式，請查看管理後台顯示的第三方服務供應商。",
+        "Shopify 會按「設定」>「一般」中的網店地址篩選第三方服務供應商，所以請先設定地址，再搜尋供應商。",
+        "只展示已開啟付款方式的標誌。我們的 [Shopify 付款閘道](/blog/shopify-payment-gateways-us-uk-eu) 指南說明付款閘道與收費如何配合。"
+      ]
+    },
+    {
+      "heading": "香港網店如何收款？",
+      "paragraphs": [
+        "所有方案的香港網店都以港元收款，港元撥款不收取多貨幣撥款費用。使用 Advanced 方案或 Shopify Plus 的網店，亦可在香港銀行加設其他貨幣的收款戶口，包括美元、歐元、英鎊、日圓、澳元、加元、紐西蘭元及新加坡元。",
+        "這些額外貨幣須支付多貨幣撥款費用。如果你的成本以港元計算，保留港元作為預設收款貨幣是最簡單的選擇。如果你以美元向供應商付款，請比較撥款費用與銀行的兌換收費。"
+      ]
+    },
+    {
+      "heading": "應該用 Shopify Payments 還是第三方服務供應商？",
+      "paragraphs": [
+        "對大部分香港網店來說，Shopify Payments 是較簡單的選擇。訂單、收款、退款和拒付都在同一個管理後台處理，支付寶和微信支付等電子錢包亦在同一畫面開啟。",
+        "如果你的買家期望使用 Shopify Payments 沒有列出的付款方式，或你的業務不符合資格，第三方服務供應商便較合理。Shopify 指示香港商戶參閱 Shopify Payments 服務條款中的禁止業務類型清單，所以在圍繞它建置結帳流程之前，請先檢查你的業務類別。",
+        "有些服務供應商根本不是透過供應商選擇器設定的。Shopify 表示，部分供應商（包括地區性付款方式）要在「其他付款方式」部分加入。把信用卡付款轉到其他供應商之前，請向 Shopify 和該供應商了解全部收費，因為供應商的費率只是成本的一部分。"
+      ]
+    },
+    {
+      "heading": "如何從香港運送訂單？",
+      "paragraphs": [
+        "Shopify App Store 設有香港特別行政區的應用程式合集，其中幾個負責處理送貨。你在管理後台設定運送區域和運費，然後用應用程式建立運單、提供自取點，並把追蹤資料發送給顧客。"
+      ],
+      "bullets": [
+        "ShipAny 列出的物流公司包括順豐速運、JDL、Yamato、KEX、J&T、DHL 和 FedEx，提供運單、追蹤及上門收件服務。",
+        "HK Pickup 在結帳時加入順豐自取點、EF 智能櫃和門市自取。",
+        "Lalamove 提供即時本地送貨，適合香港境內的即日訂單。",
+        "Shopify 自家的本地自取和本地送貨設定，適用於由你親自交收的訂單。"
+      ],
+      "subsections": [
+        {
+          "heading": "結帳時如實說明送貨安排",
+          "paragraphs": [
+            "在結帳頁面列明物流公司和送貨選項，並讓運送政策與應用程式實際提供的服務保持一致。如你運送到海外，請在顧客付款前說明由誰支付進口關稅，而不是等到包裹滯留海關才說。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "向海外買家銷售時有甚麼不同？",
+      "paragraphs": [
+        "大部分香港品牌同時向香港以外的買家銷售。Shopify Markets 讓你把國家分組，為每組設定價格和貨幣，並決定如何處理關稅。",
+        "如你想在結帳時顯示關稅和進口稅，Shopify 表示每張國際訂單都需要協調制度（HS）編碼，而每件產品都需要原產國家或地區。如你自行列印運單，你的物流公司亦必須支援完稅後交貨（DDP）運單，而且網店不能使用 Shopify Fulfillment Network。Shopify 會就由它計算關稅的訂單收取額外交易費，請在管理後台查看現行費率。",
+        "Shopify 的 Managed Markets 服務只開放給位於美國、加拿大和英國的企業。香港企業需要自行設定關稅，或使用應用程式處理。",
+        "每個目的地都有自己的進口規則。關於歐盟增值稅、英國進口規則和美國最低免稅額（de minimis）的變動，請參閱我們的 [如何在 Shopify 銷售到海外](/blog/sell-internationally-on-shopify) 指南。"
+      ],
+      "subsections": [
+        {
+          "heading": "規劃海外買家的退貨安排",
+          "paragraphs": [
+            "上線前先決定海外買家可否退貨、由誰支付退貨郵費，以及是否退還他們已付的關稅。把規則寫進退款政策，並在產品頁面和結帳頁面加上連結。這樣，倫敦或東京的買家在向香港下單前便知道會發生甚麼，一旦出現爭議，你也有清晰的答案。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "你的產品在香港是否需要特別處理？",
+      "paragraphs": [
+        "香港海關就四類應課稅品徵收稅款，分別是酒類、煙草、若干碳氫油類及甲醇。如你的產品目錄包括其中任何一類，請在上架前細閱海關的規定，因為這些產品須繳稅，並受一般產品沒有的規則約束。",
+        "跨境銷售亦會增加爭議風險。我們的 [減少 Shopify 拒付及欺詐](/blog/reduce-shopify-chargebacks-and-fraud) 指南，介紹在遠距離運送時有用的訂單檢查方法。"
+      ]
+    },
+    {
+      "heading": "Shopify 香港網店上線清單",
+      "paragraphs": ["移除網店密碼之前，請逐項完成以下清單。每一項都來自上文的步驟。"],
+      "bullets": [
+        "選擇正確的業務類型，並檢查資料與商業登記紀錄一致。",
+        "連接香港銀行的港元往來戶口，銀行編號、分行編號和戶口號碼分欄填寫。",
+        "啟用 Shopify Payments，如你的買家會用支付寶和微信支付，便一併開啟。",
+        "如以 Shopify POS 進行面對面銷售，請另外準備刷卡機和收款服務商。",
+        "安裝運送應用程式，為每個區域設定運費，並與物流公司測試一張運單。",
+        "向海外銷售前，為每件產品加入 HS 編碼和原產地。",
+        "為每個國家組別設定 Markets，並決定由誰支付關稅。",
+        "為每種已開啟的付款方式各下一張測試訂單，然後進行退款。",
+        "發布退款、運送和私隱政策，並在網店頁尾加上連結。",
+        "為海外買家訂立退貨規則，包括由誰支付退貨郵費和關稅。",
+        "上架前，檢查你的產品是否屬於四類應課稅品。"
+      ],
+      "subsections": [
+        {
+          "heading": "Pixel2Tech 可以怎樣幫忙",
+          "paragraphs": [
+            "我們為跨境銷售的品牌設定和建置 Shopify 網店，包括付款、運送應用程式和 Markets。請參閱我們的 [Shopify 開發公司](/shopify-development-agency) 頁面和 [WordPress 及 Shopify 服務](/services/wordpress-and-shopify)，或附上網店網址 [聯絡我們](/contact)。"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Shopify 香港網店可以使用 Shopify Payments 嗎？",
+      "a": "可以。Shopify 把香港特別行政區列為 Shopify Payments 的支援地區。你需要一個香港銀行的港元往來戶口，並須按商業登記紀錄上的寫法輸入業務資料。如你以個人身份登記而沒有商業登記號碼，Shopify 要求你必須居於香港。"
+    },
+    {
+      "q": "香港 Shopify 網店可以接受支付寶和微信支付嗎？",
+      "a": "可以，透過 Shopify Payments 接受。兩者都列為香港網店的本地付款方式，而 Shopify 會向任何國家的顧客顯示。你可在管理後台的「付款」部分開啟。上線前請以真實訂單和退款逐一測試，了解顧客看到的付款和退款流程。"
+    },
+    {
+      "q": "在香港可以用 Shopify Payments 進行面對面銷售嗎？",
+      "a": "不可以。Shopify 表示香港的 Shopify Payments 只適用於網上銷售。如你以 Shopify POS 進行面對面銷售，便需要配合第三方收款服務商的外置刷卡機。請在期間限定店或實體店開業前預先安排，因為刷卡機和收款服務商需要時間另行設定和測試。"
+    },
+    {
+      "q": "Shopify 香港網店支援順豐速運嗎？",
+      "a": "透過應用程式支援。Shopify App Store 的香港合集包括 ShipAny（其物流公司名單包括順豐速運）和 HK Pickup（在結帳時加入順豐自取點和 EF 智能櫃）等應用程式。請查看每個應用程式的頁面了解現行功能和收費，並在上線前以真實訂單測試一張運單。"
+    },
+    {
+      "q": "香港品牌可以使用 Shopify Managed Markets 嗎？",
+      "a": "目前不可以。Shopify 的要求頁面表示，企業必須位於美國、加拿大或英國才能使用 Managed Markets。香港品牌仍可透過 Markets 向海外銷售並在結帳時收取關稅，但須自行設定 HS 編碼、原產地，以及可處理 DDP 的物流公司。"
+    }
+  ],
+  "internalLinks": [
+    { "label": "Shopify 開發公司", "to": "/shopify-development-agency" },
+    { "label": "WordPress 及 Shopify 服務", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "如何在 Shopify 銷售到海外",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    { "label": "Shopify 付款閘道", "to": "/blog/shopify-payment-gateways-us-uk-eu" },
+    {
+      "label": "減少 Shopify 拒付及欺詐",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    { "label": "聯絡我們", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify 說明中心：Supported countries for Shopify Payments",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries"
+    },
+    {
+      "label": "Shopify 說明中心：Customer payment methods with Shopify Payments in Hong Kong SAR",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payment-methods"
+    },
+    {
+      "label": "Shopify 說明中心：Requirements for Shopify Payments in Hong Kong SAR",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/requirements"
+    },
+    {
+      "label": "Shopify 說明中心：Payouts with Shopify Payments in Hong Kong SAR",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payouts"
+    },
+    {
+      "label": "Shopify 說明中心：Configuring third-party payment providers",
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers"
+    },
+    {
+      "label": "Shopify App Store：Useful apps for Hong Kong SAR",
+      "href": "https://apps.shopify.com/collections/apps-for-hong-kong"
+    },
+    {
+      "label": "Shopify 說明中心：Charging duties and import taxes",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Shopify 說明中心：Managed Markets requirements",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/requirements-and-considerations"
+    },
+    {
+      "label": "香港海關：應課稅品",
+      "href": "https://www.customs.gov.hk/en/service-enforcement-information/trade-facilitation/dutiable-commodities/index.html"
+    }
+  ],
+  "cta": {
+    "title": "讓你的香港網店準備好銷售到海外",
+    "body": "把你的網店網址和想銷售的國家發給我們。我們會檢查你的付款方式、運送設定和 Markets 設定，並告訴你上線前需要修正甚麼。"
+  },
+  "translatedAt": "2026-11-29"
+}

@@ -1,0 +1,263 @@
+{
+  "kind": "article",
+  "path": "/blog/website-redesign-checklist-europe",
+  "nav": "Checklist refonte de site web",
+  "title": "Checklist refonte de site web en Europe : RGPD, cookies, SEO",
+  "description": "Checklist refonte de site web pour les entreprises européennes : consentement cookies, politique de confidentialité, vitesse et SEO avant le lancement.",
+  "heading": "Checklist refonte de site web pour les entreprises européennes : RGPD, cookies, vitesse et SEO",
+  "intro": "Refaites le consentement cookies, mettez à jour vos mentions d'information, fixez des objectifs Core Web Vitals et planifiez vos redirections avant la mise en ligne d'une refonte de site web en Europe.",
+  "disclosure": "Pixel2Tech est un studio basé à Lahore, au Pakistan, qui travaille avec des clients du monde entier, notamment aux États-Unis, au Royaume-Uni, au Canada et dans l'UE, et propose les services de refonte de site web évoqués ici. Cet article est une information générale, pas un conseil juridique.",
+  "keyTakeaways": [
+    "Une checklist de refonte de site web pour l'Europe comporte quatre volets qu'un brief de design oublie souvent : le consentement, les mentions d'information sur la vie privée, les objectifs de vitesse et le plan de redirection.",
+    "Refaites le bandeau cookies avec le nouveau design. Les cases précochées ne valent pas consentement, et les autorités européennes ont épinglé les bandeaux sans option de refus et les couleurs de boutons qui poussent à accepter.",
+    "Listez chaque nouveau formulaire, script et outil ajouté par la refonte, puis mettez à jour la politique de confidentialité et les contrats de sous-traitance avant la mise en ligne.",
+    "Inscrivez des objectifs Core Web Vitals dans le brief. Google considère comme bons un LCP de 2,5 secondes ou moins, un INP de 200 millisecondes ou moins et un CLS de 0,1 ou moins.",
+    "Faites correspondre chaque ancienne URL à une nouvelle avec des redirections permanentes, conservez-les au moins un an et configurez des liens hreflang si le site existe en plusieurs langues."
+  ],
+  "sections": [
+    {
+      "heading": "Que doit couvrir une checklist de refonte de site web en Europe ?",
+      "definition": "Une checklist de refonte de site web pour une entreprise européenne liste les vérifications juridiques, techniques et SEO qui doivent être validées avant la mise en ligne du nouveau site, pour que le nouveau design ne casse ni le consentement, ni la confidentialité, ni la vitesse, ni le référencement.",
+      "paragraphs": [
+        "Une checklist de refonte de site web pour l'Europe doit couvrir quatre points en plus du design lui-même. Refaites le consentement cookies pour qu'il fonctionne avec les nouvelles pages, mettez à jour la politique de confidentialité pour chaque nouvel outil, fixez des objectifs de vitesse dans le brief et planifiez les redirections pour conserver votre référencement.",
+        "La plupart des briefs de refonte parlent de mise en page, de couleurs et de pages. Les problèmes qui coûtent cher plus tard se cachent en dessous. Un nouveau widget de chat dépose des cookies avant que quiconque ait donné son accord. Un nouveau formulaire envoie des données à un outil que personne n'a mentionné dans la politique de confidentialité. Une page d'accueil plus lourde se charge lentement sur mobile. Les anciennes URL ne fonctionnent plus et le trafic disparaît avec elles.",
+        "Ce guide s'adresse à la phase de planification. Si vous travaillez encore sur le budget, lisez notre [guide du coût d'une refonte de site web](/blog/website-redesign-cost-small-business). Si le nouveau site est déjà en ligne et que le trafic a chuté, notre [checklist de récupération après une baisse de trafic](/blog/website-traffic-drop-after-redesign) est le meilleur point de départ."
+      ]
+    },
+    {
+      "heading": "Commencez par un audit de ce que l'ancien site collecte",
+      "paragraphs": [
+        "Avant que quiconque ouvre un fichier de design, listez ce que le site actuel fait des données personnelles. Vous ne pouvez pas rédiger la nouvelle politique de confidentialité ni configurer le consentement sans le savoir. Cette liste montre aussi ce que le nouveau site doit conserver.",
+        "Ouvrez le site dans une fenêtre de navigation privée et regardez ce qui se charge avant tout clic. Passez ensuite en revue chaque formulaire et chaque outil intégré. Notez où vont les données et qui gère le service concerné."
+      ],
+      "bullets": [
+        "Chaque formulaire, les champs qu'il demande et la destination des saisies.",
+        "Chaque cookie et script de suivi, et s'il se charge avant ou après le consentement.",
+        "Les outils intégrés comme le chat, les cartes, les lecteurs vidéo, les widgets de réservation et les badges d'avis.",
+        "Les outils d'analyse et les pixels publicitaires, et qui a accès aux comptes.",
+        "Les inscriptions à la newsletter et la plateforme e-mail qui les gère.",
+        "L'hébergement du site et les services externes qu'il appelle."
+      ]
+    },
+    {
+      "heading": "Refaites le consentement cookies avec le nouveau design",
+      "paragraphs": [
+        "Les règles sur les cookies dans l'UE viennent de la directive ePrivacy. Son [article 5, paragraphe 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219), n'autorise le stockage d'informations sur l'appareil d'un visiteur, ou l'accès à ces informations, qu'avec son consentement, après une information claire. L'exception couvre ce qui est strictement nécessaire pour fournir un service demandé par le visiteur. Chaque pays transpose cette règle dans sa propre loi, donc vérifiez les règles nationales des pays où vous vendez.",
+        "Dans l'affaire Planet49, la [Cour de justice de l'Union européenne](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) a jugé qu'une case précochée que l'utilisateur doit décocher ne constitue pas un consentement valable aux cookies. En 2023, le Comité européen de la protection des données (EDPB) a publié un [rapport de sa task force sur les bandeaux cookies](https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf). La plupart des autorités de ce groupe ont estimé qu'un bandeau avec un bouton d'acceptation mais sans option de refus à aucun niveau enfreint les règles. Le rapport cite aussi les liens de refus cachés dans le texte et les couleurs de boutons qui poussent à accepter.",
+        "C'est un travail de design, il a donc sa place dans la refonte. Un bandeau ajouté après la mise en ligne jure souvent avec la nouvelle mise en page et dépose des cookies trop tôt."
+      ],
+      "bullets": [
+        "Donnez le même poids visuel aux boutons accepter et refuser dès le premier niveau.",
+        "Laissez chaque catégorie facultative décochée par défaut.",
+        "Bloquez les outils d'analyse, les pixels publicitaires et les contenus intégrés jusqu'à l'accord du visiteur, et testez-le dans une fenêtre privée.",
+        "Ajoutez dans le pied de page un lien qui rouvre les paramètres de consentement. Selon l'[article 7, paragraphe 3, du RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679), retirer son consentement doit être aussi simple que le donner.",
+        "Ne qualifiez d'essentiels que les cookies réellement essentiels. Le rapport de l'EDPB épingle aussi les cookies classés à tort comme essentiels."
+      ]
+    },
+    {
+      "heading": "Mettez à jour la politique de confidentialité et les contrats de sous-traitance",
+      "paragraphs": [
+        "Une refonte ajoute souvent des outils. Un nouveau système de réservation, un nouveau créateur de formulaires ou une nouvelle plateforme e-mail modifient chacun ce que la politique de confidentialité doit indiquer. L'[article 13 du RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) liste les informations à fournir aux personnes lorsque vous collectez leurs données : qui vous êtes, pourquoi vous traitez les données et sur quelle base légale, qui les reçoit et si elles quittent l'UE.",
+        "L'article 28 ajoute une deuxième tâche. Lorsqu'un service externe traite des données personnelles pour votre compte, ce travail doit être encadré par un contrat, et vous ne pouvez faire appel qu'à des sous-traitants qui présentent des garanties suffisantes. La plupart des grands outils proposent un accord de traitement des données standard. Trouvez-le, acceptez-le et conservez-en une copie avec vos documents de mise en ligne."
+      ],
+      "subsections": [
+        {
+          "heading": "Les pages propres à chaque pays",
+          "paragraphs": [
+            "Certains pays ajoutent leurs propres exigences de pages. Un site professionnel destiné à l'Allemagne doit comporter une page d'identification du prestataire, souvent appelée Impressum, en vertu de l'[article 5 de la loi allemande sur les services numériques (§ 5 DDG)](https://www.gesetze-im-internet.de/ddg/__5.html). Si vous vendez dans plusieurs pays, demandez à votre avocat quelles pages locales votre nouveau pied de page doit contenir, et intégrez les liens au design dès le départ."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pensez à l'accessibilité tant que le design est ouvert",
+      "paragraphs": [
+        "La loi européenne sur l'accessibilité (European Accessibility Act) couvre notamment les services de commerce électronique, parmi d'autres produits et services. En vertu de l'[article 31 de la directive 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882), les pays de l'UE appliquent ses règles depuis le 28 juin 2025. Les microentreprises qui fournissent des services sont exemptées. La directive définit une microentreprise comme une entreprise de moins de 10 salariés dont le chiffre d'affaires annuel ou le bilan ne dépasse pas 2 millions d'euros.",
+        "Même si vous êtes exempté, une refonte est le moment le moins coûteux pour régler les contrastes de couleurs, l'usage au clavier, les libellés de formulaires et l'ordre des titres. Les corriger plus tard oblige à rouvrir des templates que vous venez de payer. Demandez à votre designer de vérifier les contrastes dans les fichiers de design et à votre développeur de tester la navigation au clavier avant la mise en ligne."
+      ]
+    },
+    {
+      "heading": "Fixez des objectifs de vitesse dans le brief",
+      "paragraphs": [
+        "La vitesse est plus facile à préserver qu'à corriger. Les grandes vidéos d'en-tête, les nombreuses polices et les multiples outils de suivi ralentissent tous une page, et chacun paraît anodin pris séparément. Inscrivez des objectifs mesurables dans le brief pour que le designer et le développeur visent les mêmes chiffres.",
+        "Les [Core Web Vitals](https://web.dev/articles/vitals) de Google vous donnent ces chiffres. Une page est considérée comme bonne lorsque le Largest Contentful Paint est de 2,5 secondes ou moins, l'Interaction to Next Paint de 200 millisecondes ou moins et le Cumulative Layout Shift de 0,1 ou moins. Google mesure ces valeurs au 75e centile des chargements de page, séparément sur mobile et sur ordinateur."
+      ],
+      "bullets": [
+        "Relevez les scores actuels de vos principaux types de pages avant le début de la refonte.",
+        "Convenez que les nouvelles pages doivent égaler ou dépasser ces scores sur mobile.",
+        "Limitez le nombre de fichiers de polices et compressez chaque image.",
+        "Ne chargez les intégrations de chat, de vidéo et de carte que lorsqu'elles sont nécessaires, ce qui aide aussi pour le consentement.",
+        "Testez le site de préproduction sur un téléphone de milieu de gamme, pas seulement sur un ordinateur portable rapide du bureau."
+      ]
+    },
+    {
+      "heading": "Protégez votre référencement avant la mise en ligne",
+      "paragraphs": [
+        "Le trafic issu de la recherche est lié aux URL. Lorsque la refonte change les adresses des pages, Google doit apprendre les nouvelles. Son guide sur les [déplacements de site avec changement d'URL](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) recommande des redirections permanentes côté serveur, comme les 301 ou 308, un tableau de correspondance qui associe chaque ancienne URL à sa nouvelle équivalente, et de conserver les redirections aussi longtemps que possible, en général au moins un an. Soumettez un sitemap avec les nouvelles URL dans la Search Console.",
+        "Les sites européens existent souvent en plusieurs langues. Si c'est votre cas, configurez des liens hreflang. Le [guide de Google sur les versions localisées](https://developers.google.com/search/docs/specialty/international/localized-versions) indique que chaque version linguistique doit se référencer elle-même ainsi que toutes les autres. Les balises des pages qui ne pointent pas les unes vers les autres sont ignorées. Utilisez des codes comme en-GB ou de-DE, pas UK, que Google n'accepte pas comme code de région.",
+        "Conservez les titres de page, les intertitres et les textes qui sont déjà bien positionnés, sauf si vous avez une raison de les changer. Une refonte est un bon moment pour améliorer les pages faibles, mais réécrire vos meilleures pages au moment même où vous les déplacez rend difficile l'identification de la cause d'une éventuelle baisse."
+      ],
+      "bullets": [
+        "Exportez la liste des pages qui génèrent du trafic de recherche et des liens avant le début de la refonte.",
+        "Gardez la même URL chaque fois que la page existe encore, et ne redirigez que celles qui changent.",
+        "Faites pointer chaque redirection vers la page la plus proche, pas vers la page d'accueil.",
+        "Supprimez toute balise noindex ou protection par mot de passe héritée du site de préproduction.",
+        "Vérifiez les erreurs d'exploration dans la Search Console les premiers jours après la mise en ligne."
+      ]
+    },
+    {
+      "heading": "La checklist avant mise en ligne en un tableau",
+      "paragraphs": [
+        "Utilisez ce tableau lors de votre dernière réunion de validation avant la mise en ligne. Attribuez un responsable à chaque ligne et cochez-la sur le site de préproduction, puis à nouveau sur le site en ligne dans l'heure qui suit le lancement."
+      ],
+      "table": {
+        "caption": "Checklist de refonte de site web pour les entreprises européennes",
+        "headers": ["Domaine", "À vérifier avant la mise en ligne", "Responsable habituel"],
+        "rows": [
+          [
+            "Consentement cookies",
+            "Le refus est aussi visible que l'acceptation, rien de facultatif ne se charge avant le consentement, un lien en pied de page rouvre les paramètres",
+            "Développeur, avec le designer"
+          ],
+          [
+            "Politique de confidentialité",
+            "Mentionne chaque nouvel outil, finalité, base légale, destinataire et tout transfert hors de l'UE",
+            "Dirigeant, avec un conseil juridique"
+          ],
+          [
+            "Contrats de sous-traitance",
+            "Accord de traitement des données en place pour chaque nouvel outil qui traite des données personnelles",
+            "Dirigeant"
+          ],
+          [
+            "Pages propres à chaque pays",
+            "Les pages locales obligatoires, comme un Impressum allemand, sont liées depuis chaque page",
+            "Dirigeant, avec un conseil juridique"
+          ],
+          [
+            "Accessibilité",
+            "Contrastes, usage au clavier, libellés de formulaires et ordre des titres testés",
+            "Designer et développeur"
+          ],
+          [
+            "Vitesse",
+            "Les principaux types de pages atteignent les objectifs Core Web Vitals convenus sur mobile",
+            "Développeur"
+          ],
+          [
+            "Redirections",
+            "Chaque ancienne URL renvoie une redirection permanente vers la nouvelle page la plus proche",
+            "Développeur ou responsable SEO"
+          ],
+          [
+            "Langues",
+            "Liens hreflang sur chaque version linguistique, avec des codes valides et des liens de retour",
+            "Développeur ou responsable SEO"
+          ],
+          [
+            "Search Console",
+            "Nouveau sitemap soumis, blocages de préproduction retirés du site en ligne",
+            "Responsable SEO"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qui doit être responsable de chaque partie de la checklist ?",
+      "paragraphs": [
+        "Une refonte mobilise plusieurs personnes, et des points de la checklist passent entre les mailles du filet. Le designer pense que le développeur gère le consentement. Le développeur pense que le client a rédigé la politique de confidentialité. Nommez un responsable par ligne du tableau ci-dessus et validez-le dans le plan de projet.",
+        "Gardez aussi les comptes à votre nom. Votre nom de domaine, votre hébergement, vos outils d'analyse, votre Search Console et votre outil de consentement doivent appartenir à votre entreprise, l'agence étant ajoutée comme utilisateur. Notre [checklist de propriété de votre site web](/blog/website-ownership-checklist) liste ce qu'il faut vérifier avant le paiement final."
+      ],
+      "callout": {
+        "title": "Un conseil pratique",
+        "body": "Exportez la liste complète des URL de l'ancien site et son analyse des cookies avant de couper quoi que ce soit. Une fois l'ancien serveur supprimé, vous ne pouvez plus reconstituer le tableau de redirections ni prouver ce que l'ancien site chargeait. Enregistrez les deux fichiers dans le dossier du projet dès le premier jour."
+      }
+    },
+    {
+      "heading": "Le rôle de Pixel2Tech",
+      "paragraphs": [
+        "Nos [services de refonte de site web](/website-redesign-services) couvrent le design, le développement et la mise en ligne, y compris un tableau de correspondance des anciennes URL vers les nouvelles avec des redirections vérifiées au lancement. Pour un nouveau site plutôt qu'une refonte, consultez notre [service de développement de site web](/services/website-development). Notre [page tarifs](/pricing) explique comment nous établissons nos devis, et vous pouvez [nous contacter](/contact) avec votre site actuel et les pays où vous vendez.",
+        "Nous ne sommes pas un cabinet d'avocats. Pour votre politique de confidentialité et les pages propres à chaque pays, travaillez avec un avocat qui connaît les marchés sur lesquels vous vendez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Que doit contenir la checklist de refonte de site web d'une entreprise européenne ?",
+      "a": "Ajoutez quatre domaines aux vérifications de design habituelles. Refaites le consentement cookies pour que rien de facultatif ne se charge avant l'accord du visiteur. Mettez à jour la politique de confidentialité et les contrats de sous-traitance pour chaque nouvel outil. Fixez des objectifs Core Web Vitals dans le brief. Faites correspondre les anciennes URL aux nouvelles avec des redirections permanentes, et ajoutez des liens hreflang si le site existe en plusieurs langues."
+    },
+    {
+      "q": "Faut-il un nouveau bandeau cookies lors de la refonte de mon site web ?",
+      "a": "En général, oui. Une refonte change les scripts et les intégrations qui se chargent, donc l'ancien bandeau risque de ne plus bloquer les bons éléments. Le nouveau design a aussi besoin d'un bandeau où le refus est aussi facile à trouver que l'acceptation. Testez le nouveau site dans une fenêtre privée et vérifiez que les outils d'analyse et les pixels publicitaires attendent le consentement."
+    },
+    {
+      "q": "La loi européenne sur l'accessibilité s'applique-t-elle à la refonte de mon site web ?",
+      "a": "Depuis le 28 juin 2025, elle s'applique à certains produits et services, dont le commerce électronique. Les microentreprises qui fournissent des services, c'est-à-dire celles de moins de 10 salariés dont le chiffre d'affaires ou le bilan ne dépasse pas 2 millions d'euros, sont exemptées. Même si vous êtes exempté, une refonte est le moment le moins coûteux pour corriger les contrastes, l'usage au clavier et les libellés de formulaires."
+    },
+    {
+      "q": "Combien de temps faut-il conserver les redirections après une refonte ?",
+      "a": "Google recommande de conserver les redirections aussi longtemps que possible, en général au moins un an. Utilisez des redirections permanentes côté serveur, comme les 301 ou 308. Faites correspondre chaque ancienne URL à la nouvelle page la plus proche plutôt que de tout renvoyer vers la page d'accueil, et soumettez un sitemap avec les nouvelles URL dans la Search Console après la mise en ligne."
+    },
+    {
+      "q": "Qui est responsable de la conformité au RGPD pendant une refonte ?",
+      "a": "L'entreprise qui exploite le site web reste responsable de sa politique de confidentialité et de la manière dont elle traite les données personnelles. Votre agence met en place le consentement et les formulaires, mais c'est vous qui décidez quels outils collectent des données et pourquoi. Désignez le responsable de chaque tâche de conformité dans le plan de projet, et faites relire la politique de confidentialité par un juriste."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Services de refonte de site web", "to": "/website-redesign-services" },
+    { "label": "Service de développement de site web", "to": "/services/website-development" },
+    {
+      "label": "Guide du coût d'une refonte de site web",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Baisse de trafic après une refonte",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Checklist de propriété de votre site web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    { "label": "Tarifs", "to": "/pricing" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex : directive 2002/58/CE (ePrivacy), version consolidée",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219"
+    },
+    {
+      "label": "EUR-Lex : règlement (UE) 2016/679 (RGPD)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "Cour de justice de l'Union européenne : communiqué de presse 125/19, Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    },
+    {
+      "label": "EDPB : Report of the work undertaken by the Cookie Banner Taskforce",
+      "href": "https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf"
+    },
+    {
+      "label": "EUR-Lex : directive (UE) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    { "label": "web.dev : Web Vitals", "href": "https://web.dev/articles/vitals" },
+    {
+      "label": "Google Search Central : déplacements de site avec changement d'URL",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "Google Search Central : versions localisées de vos pages",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Gesetze im Internet: § 5 DDG",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+  ],
+  "cta": {
+    "title": "Planifiez une refonte qui passe les contrôles de mise en ligne",
+    "body": "Envoyez-nous votre site actuel et les pays où vous vendez. Nous examinerons votre configuration du consentement, votre vitesse et vos URL, puis nous vous enverrons un devis écrit pour la refonte et le plan de redirection."
+  },
+  "translatedAt": "2026-11-29"
+}

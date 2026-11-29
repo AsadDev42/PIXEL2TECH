@@ -1,0 +1,250 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-european-accessibility-act",
+  "nav": "Ley Europea de Accesibilidad y Shopify",
+  "title": "Ley Europea de Accesibilidad en Shopify: qué corregir",
+  "description": "Guía de la Ley Europea de Accesibilidad en Shopify: a quién se aplica, la exención para microempresas, qué cubre Shopify y qué debe corregir tu tienda.",
+  "heading": "Ley Europea de Accesibilidad en Shopify: qué deben corregir los dueños de tiendas",
+  "intro": "A quién afecta la ley europea de accesibilidad, quién está exento como microempresa, qué resuelve ya Shopify y qué deben corregir tu tema, tus apps y tu contenido.",
+  "disclosure": "Este artículo es información general para dueños de tiendas, no asesoramiento jurídico. Pixel2Tech es un estudio de Lahore (Pakistán) que trabaja con clientes de todo el mundo, incluidos Estados Unidos, Reino Unido, Canadá y la UE, y ofrece los servicios de desarrollo Shopify que se mencionan aquí.",
+  "keyTakeaways": [
+    "La Ley Europea de Accesibilidad (European Accessibility Act) se aplica desde el 28 de junio de 2025 a los servicios de comercio electrónico ofrecidos a consumidores de la UE, y eso incluye tiendas Shopify gestionadas desde Reino Unido, Estados Unidos o cualquier otro lugar.",
+    "Una microempresa está exenta en cuanto a sus servicios. La Directiva la define como una empresa con menos de 10 empleados y un volumen de negocio anual o un balance general anual de 2 millones de EUR o menos.",
+    "Shopify afirma que trabaja para cumplir la ley en sus propios servicios de comercio electrónico y que prueba el checkout con WCAG 2.2 A y AA. El código de tu tema, tus apps y tu contenido siguen siendo responsabilidad tuya.",
+    "Además de una tienda accesible, la ley exige información escrita sobre cómo tu servicio cumple los requisitos, incluida en tus condiciones generales o en un documento equivalente.",
+    "Corrige en este orden: primero las plantillas, luego el contenido de producto, después las apps y por último la página de información sobre accesibilidad. Vuelve a probar tras cada cambio de tema o de app."
+  ],
+  "sections": [
+    {
+      "heading": "¿Se aplica la Ley Europea de Accesibilidad a tu tienda Shopify?",
+      "definition": "La Ley Europea de Accesibilidad (Directiva (UE) 2019/882, conocida como European Accessibility Act) es una norma de la UE que fija requisitos comunes de accesibilidad para determinados productos y servicios, entre ellos los servicios de comercio electrónico vendidos a consumidores de la UE.",
+      "paragraphs": [
+        "Sí, si tu tienda vende a consumidores de la UE y tu empresa es más grande que una microempresa. Desde el 28 de junio de 2025, los servicios de comercio electrónico ofrecidos a consumidores de la UE tienen que cumplir los requisitos de accesibilidad de la ley. Las empresas muy pequeñas están exentas en cuanto a sus servicios.",
+        "Estar fuera de la UE no te deja fuera de su ámbito. La Directiva define al prestador de servicios como cualquiera que presta un servicio en el mercado de la UE o lo ofrece a consumidores de la UE. Una tienda Shopify en Manchester o Chicago que envía a Alemania y Francia está ofreciendo un servicio a consumidores de la UE.",
+        "La Directiva define además los servicios de comercio electrónico como servicios prestados a distancia, a través de sitios web y servicios móviles, a petición individual de un consumidor, con vistas a celebrar un contrato con él. Una tienda online normal encaja en esa descripción. Esta guía de la Ley Europea de Accesibilidad en Shopify explica quién está exento, qué resuelve ya Shopify y qué tienes que cambiar en tu propio tema, tus apps y tu contenido."
+      ]
+    },
+    {
+      "heading": "¿Quién está exento y quién tiene que actuar?",
+      "paragraphs": [
+        "La exención por la que más preguntan los dueños de tiendas es la de las microempresas. El artículo 4, apartado 5, de la Directiva exime a las microempresas que prestan servicios de los requisitos de accesibilidad y de las obligaciones vinculadas a ellos.",
+        "La Directiva define la microempresa como una empresa que emplea a menos de 10 personas y cuyo volumen de negocio anual es de 2 millones de EUR o menos, o cuyo balance general anual es de 2 millones de EUR o menos. Las dos partes cuentan. Una marca de dos personas con 3 millones de EUR en ventas puede seguir cumpliendo el requisito si su balance es de 2 millones de EUR o menos, y una empresa con 12 empleados no lo cumple en ningún caso.",
+        "La ley está pensada para consumidores. La Directiva define al consumidor como una persona que compra con fines ajenos a su actividad comercial, empresarial, artesanal o profesional. Si tu tienda vende solo a compradores profesionales, tu situación es distinta, pero la mayoría de las tiendas que se consideran B2B también reciben algunos pedidos de consumidores. Consulta a un abogado si vendes a ambos."
+      ],
+      "table": {
+        "caption": "Cómo se aplica la Ley Europea de Accesibilidad a configuraciones habituales de Shopify",
+        "headers": ["Tu situación", "Posición probable", "Qué hacer"],
+        "rows": [
+          [
+            "Tienda con sede en la UE que vende a consumidores de la UE, con 10 o más empleados",
+            "Dentro del ámbito",
+            "Audita y corrige la tienda, y después publica la información sobre accesibilidad"
+          ],
+          [
+            "Tienda de Reino Unido o Estados Unidos que envía a consumidores de la UE",
+            "Dentro del ámbito, como servicio ofrecido a consumidores de la UE",
+            "Lo mismo que arriba, en la tienda que usan tus clientes de la UE"
+          ],
+          [
+            "Menos de 10 empleados y volumen de negocio o balance de 2 millones de EUR o menos",
+            "Exenta en cuanto a servicios",
+            "Corregir es voluntario, pero ayuda a vender y mejora tu posición si creces"
+          ],
+          [
+            "Tienda mayorista solo para profesionales",
+            "La ley está pensada para consumidores",
+            "Pide asesoramiento jurídico si algún consumidor puede hacer pedidos"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Planifica el crecimiento",
+        "body": "La exención depende de tu plantilla y tus cifras en cada momento. Una marca que contrata a su décima persona o supera los límites financieros puede pasar a estar dentro del ámbito. Las mejoras de accesibilidad salen más baratas cuando se incluyen en la construcción de un tema o en un rediseño que cuando se añaden con prisas por un plazo."
+      }
+    },
+    {
+      "heading": "Las fechas clave: 2025, 2030 y la regla de los cinco años",
+      "paragraphs": [
+        "El artículo 31 obligaba a los países de la UE a adoptar sus leyes nacionales antes del 28 de junio de 2022 y a aplicarlas a partir del 28 de junio de 2025. Cada país aplica la ley a través de su propia normativa. En Alemania, por ejemplo, es la Barrierefreiheitsstärkungsgesetz (BFSG), y la guía del Gobierno alemán cita las tiendas online entre los servicios que cubre.",
+        "El artículo 32 fija un periodo transitorio que termina el 28 de junio de 2030. Durante ese periodo, los prestadores de servicios pueden seguir usando los productos que ya usaban legalmente para prestar servicios similares antes del 28 de junio de 2025. Los contratos de servicios acordados antes de esa fecha pueden seguir sin cambios hasta que venzan, pero no más de cinco años a partir de esa fecha.",
+        "Interpreta el periodo transitorio de forma estricta. La Directiva define un producto como un bien obtenido mediante un proceso de fabricación, así que la fecha de 2030 no es una prórroga general para tu tienda online. Si piensas acogerte a ella, pide antes asesoramiento sobre tu caso."
+      ]
+    },
+    {
+      "heading": "¿Qué le pide la ley a una tienda online?",
+      "paragraphs": [
+        "El anexo I de la Directiva pide a los prestadores de servicios que hagan accesibles sus sitios web y apps móviles haciéndolos perceptibles, operables, comprensibles y robustos. Esos son los cuatro principios de las Pautas de Accesibilidad para el Contenido Web (WCAG). El anexo I incluye además puntos específicos para los servicios de comercio electrónico."
+      ],
+      "bullets": [
+        "Facilitar la información sobre accesibilidad de los productos que vendes, cuando el operador económico responsable la proporcione.",
+        "Hacer que las funciones de identificación, seguridad y pago sean perceptibles, operables, comprensibles y robustas.",
+        "Hacer accesibles del mismo modo los métodos de identificación, las firmas electrónicas y los servicios de pago.",
+        "Permitir que las personas con discapacidad visual puedan leer el texto.",
+        "Publicar información sobre cómo tu servicio cumple los requisitos, como se explica en las siguientes secciones."
+      ],
+      "subsections": [
+        {
+          "heading": "¿Con qué norma técnica debes hacer las pruebas?",
+          "paragraphs": [
+            "Se presume que los servicios que cumplen una norma armonizada citada en el Diario Oficial de la UE cumplen los requisitos que esa norma cubre. Para sitios web, esa norma es la EN 301 549. La versión 3.2.1 de 2021, basada en WCAG 2.1, es la vigente en noviembre de 2026.",
+            "La National Disability Authority de Irlanda informó de que la EN 301 549 V4.1.1 se publicó el 2 de septiembre de 2026. Esta versión eleva la referencia web a WCAG 2.2 nivel AA y vincula sus cláusulas con la ley. La Authority indicó que se esperaba su cita en el Diario Oficial el 16 de diciembre de 2026 y recomendó a las organizaciones planificar ya para WCAG 2.2 AA. Ese es el objetivo que usamos en nuestros proyectos Shopify."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Qué cubre Shopify y qué queda en tus manos",
+      "paragraphs": [
+        "La [declaración de accesibilidad](https://www.shopify.com/accessibility) de Shopify dice que trabaja para cumplir las normas de accesibilidad, también en sus propios servicios de comercio electrónico sujetos a la Ley Europea de Accesibilidad. Usa WCAG 2.2 como principio rector e indica que su checkout se ha probado con WCAG 2.2 A y AA.",
+        "La misma declaración señala que los comerciantes tienen control total sobre el código de su tema. La [página de ayuda de Shopify sobre accesibilidad en temas](https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility) añade que seguir solo sus pautas no garantiza una tienda totalmente accesible. Un checkout impecable no sirve de nada a un cliente que no puede abrir el carrito lateral con el teclado."
+      ],
+      "table": {
+        "caption": "Quién controla cada parte de una tienda Shopify",
+        "headers": ["Área", "Quién la controla", "Tu acción"],
+        "rows": [
+          [
+            "Checkout",
+            "Shopify, más tu imagen de marca y las extensiones de checkout que uses",
+            "Mantén legibles los colores de marca y prueba tus propias extensiones"
+          ],
+          [
+            "Plantillas y secciones del tema",
+            "Tú y tu desarrollador",
+            "Revisa encabezados, foco, contraste, uso con teclado y formularios"
+          ],
+          [
+            "Apps e incrustaciones de apps",
+            "Los desarrolladores de apps que elijas",
+            "Prueba cada app con teclado y con lector de pantalla"
+          ],
+          [
+            "Imágenes de producto, vídeo, guías de tallas, PDF",
+            "Tú",
+            "Texto alternativo, subtítulos y versiones en texto del contenido que solo existe como imagen"
+          ],
+          [
+            "Página de información sobre accesibilidad",
+            "Tú",
+            "Redáctala, enlázala desde el pie de página y mantenla actualizada"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Checklist de la Ley Europea de Accesibilidad para Shopify, por orden de corrección",
+      "paragraphs": [
+        "Corrige primero las plantillas compartidas, porque un solo cambio ahí arregla todas las páginas que las usan. Nuestro [checklist de accesibilidad para Shopify](/blog/shopify-ada-compliance-checklist) repasa en detalle cada comprobación WCAG. La lista siguiente es el orden en que trabajamos con tiendas que venden en la UE."
+      ],
+      "bullets": [
+        "Base del tema. Un H1 por página, encabezados en orden, foco visible en cada enlace y botón, un enlace para saltar al contenido y texto con una relación de contraste de al menos 4,5 a 1, que también recomienda la página de ayuda de Shopify.",
+        "Navegación. Los menús, los megamenús, la búsqueda y los selectores de país e idioma funcionan con Tab, Intro, Espacio y Escape.",
+        "Páginas de producto. Los selectores de variante y las muestras de color tienen etiquetas de texto, los precios rebajados se anuncian como texto y las imágenes tienen un texto alternativo que describe el producto.",
+        "Carrito lateral y ventanas emergentes. El foco entra en el carrito al abrirse, se queda ahí hasta que se cierra y vuelve al botón que lo abrió.",
+        "Apps. Los widgets de reseñas, el chat, las ventas adicionales y las ventanas emergentes de email se pueden alcanzar y cerrar con el teclado. Elimina las apps que ya no usas, junto con el código que dejan.",
+        "Cuenta, inicio de sesión y pago. Los formularios de acceso tienen etiquetas y errores claros, y nada en el proceso depende solo de un puzle o de una prueba de memoria.",
+        "Contenido. Las guías de tallas y las listas de ingredientes existen como texto, los vídeos de producto tienen subtítulos y los PDF tienen una versión accesible.",
+        "Idiomas. Revisa cada idioma publicado, porque los textos de botones y los textos alternativos traducidos pueden faltar aunque la tienda en inglés esté bien."
+      ]
+    },
+    {
+      "heading": "Cómo redactar la información sobre accesibilidad que pide la ley",
+      "paragraphs": [
+        "El artículo 13 y el anexo V piden a los prestadores de servicios que expliquen cómo el servicio cumple los requisitos de accesibilidad. La información va en tus condiciones generales o en un documento equivalente, debe ser pública por escrito y de forma oral, incluidos formatos que puedan usar las personas con discapacidad, y debe seguir disponible mientras el servicio esté activo.",
+        "El anexo V enumera lo que debe incluir cuando proceda: una descripción general del servicio en formatos accesibles, las explicaciones necesarias para entender cómo funciona el servicio y una descripción de cómo se cumplen los requisitos pertinentes.",
+        "En la mayoría de las tiendas Shopify funciona bien una página de accesibilidad propia, enlazada desde el pie de página y mencionada en tus condiciones. Cíñete a los hechos y no prometas un cumplimiento total que no has probado."
+      ],
+      "bullets": [
+        "La norma con la que haces las pruebas, por ejemplo WCAG 2.2 nivel AA.",
+        "Cómo funciona la tienda para quienes usan teclado y lector de pantalla, en palabras sencillas.",
+        "Las carencias conocidas, con una fecha para cada corrección.",
+        "Una vía de contacto para problemas de accesibilidad que no dependa de un único canal.",
+        "La fecha de tu última revisión y una versión en cada idioma que publica tu tienda."
+      ]
+    },
+    {
+      "heading": "¿Puedes acogerte a la excepción por carga desproporcionada?",
+      "paragraphs": [
+        "El artículo 14 dice que los requisitos solo se aplican cuando no cambian de forma fundamental el servicio ni imponen una carga desproporcionada. Para acogerte a ella, debes evaluar tu caso con los criterios del anexo VI, documentar esa evaluación, conservar los resultados durante cinco años desde la última vez que prestaste el servicio y entregar una copia a las autoridades si la piden.",
+        "Los prestadores de servicios que se acogen a la excepción por carga desproporcionada deben renovar la evaluación cuando cambia el servicio, cuando lo pide una autoridad y, como mínimo, cada cinco años. Las empresas que no son microempresas también deben notificarlo a las autoridades de cada país donde prestan el servicio. No puedes acogerte a ella si recibes financiación externa para mejorar la accesibilidad.",
+        "Para una tienda típica, la excepción es un último recurso muy limitado. La mayoría de las correcciones son trabajo de plantillas y contenido que cabe en el mantenimiento normal del tema, así que planifica corregir la tienda y reserva la excepción para casos límite reales que haya revisado tu abogado."
+      ]
+    },
+    {
+      "heading": "Cómo te ayuda Pixel2Tech",
+      "paragraphs": [
+        "Auditamos y corregimos temas de Shopify para marcas que venden en la UE, Reino Unido y Estados Unidos. Nuestra página de [agencia de desarrollo Shopify](/shopify-development-agency) explica cómo trabajamos los temas, y nuestros [servicios de rediseño web](/website-redesign-services) cubren las tiendas que necesitan un tema nuevo construido con la accesibilidad desde el principio. Si tu tienda también vende en varios idiomas o monedas, nuestra guía para [vender a nivel internacional con Shopify](/blog/sell-internationally-on-shopify) cubre la configuración de mercados. Para pedir presupuesto de una auditoría, [contacta con nosotros](/contact) con la URL de tu tienda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se aplica la Ley Europea de Accesibilidad a una tienda Shopify de Reino Unido o Estados Unidos?",
+      "a": "Puede aplicarse. La Directiva cubre a cualquier prestador que ofrezca un servicio a consumidores de la UE, así que una tienda de Reino Unido o Estados Unidos que vende y envía a consumidores de la UE entra en su ámbito, salvo que sea una microempresa. Las normas de accesibilidad propias de Reino Unido dependen de otra legislación. Si la mayoría de tus pedidos de la UE llegan por una tienda concreta, empieza la auditoría por ella."
+    },
+    {
+      "q": "¿Existe alguna app de Shopify que haga que mi tienda cumpla la Ley Europea de Accesibilidad?",
+      "a": "Ninguna app puede conseguirlo por sí sola. Los requisitos abarcan el código de tu tema, las incrustaciones de apps, el contenido de producto, las extensiones de checkout y la información sobre accesibilidad que publicas. Una app de análisis puede ayudarte a encontrar problemas, y algunas correcciones necesitan un desarrollador. Desconfía de cualquier herramienta que prometa un cumplimiento instantáneo y contrasta lo que dice con una prueba manual con teclado y lector de pantalla."
+    },
+    {
+      "q": "¿Qué se considera una microempresa según la Ley Europea de Accesibilidad?",
+      "a": "La Directiva define la microempresa como una empresa con menos de 10 empleados y un volumen de negocio anual de 2 millones de EUR o menos, o un balance general anual de 2 millones de EUR o menos. Las microempresas que prestan servicios están exentas de los requisitos de accesibilidad para esos servicios. La prueba se aplica a tu empresa tal como es hoy, así que vuelve a comprobarla a medida que creces."
+    },
+    {
+      "q": "¿Qué versión de WCAG debe cumplir una tienda Shopify para la UE?",
+      "a": "La norma armonizada vigente, la EN 301 549 V3.2.1, se basa en WCAG 2.1. La versión 4.1.1, publicada en septiembre de 2026, pasa a WCAG 2.2 nivel AA, y la National Disability Authority de Irlanda esperaba su cita en el Diario Oficial en diciembre de 2026. Trabajar con WCAG 2.2 AA cubre ambas versiones, y es lo que usa Shopify para su checkout."
+    },
+    {
+      "q": "¿Dónde debe publicar una tienda Shopify su información sobre accesibilidad?",
+      "a": "La Directiva la pide en tus condiciones generales o en un documento equivalente, por escrito y de forma oral, y en formatos accesibles. Muchas tiendas añaden una página de accesibilidad propia, la enlazan desde el pie de página y la mencionan en las condiciones. Incluye la norma con la que haces las pruebas, las carencias conocidas, una vía de contacto y la fecha de tu última revisión."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Agencia de desarrollo Shopify", "to": "/shopify-development-agency" },
+    { "label": "Servicios de rediseño web", "to": "/website-redesign-services" },
+    { "label": "Desarrollo web", "to": "/services/website-development" },
+    {
+      "label": "Checklist de accesibilidad para Shopify",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Vender a nivel internacional con Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Eliminar el código que dejan las apps de Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "Contacto", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Directiva (UE) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+    },
+    {
+      "label": "Comisión Europea: European Accessibility Act",
+      "href": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en"
+    },
+    {
+      "label": "National Disability Authority (Irlanda): EN 301 549 V4.1.1 published",
+      "href": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "label": "Bundesregierung: Wissen zum Barrierefreiheitsstärkungsgesetz",
+      "href": "https://www.bundesregierung.de/breg-de/aktuelles/barrierefreiheitsstaerkungsgesetz-2353790"
+    },
+    {
+      "label": "Shopify: Accessibility statement",
+      "href": "https://www.shopify.com/accessibility"
+    },
+    {
+      "label": "Shopify Help Center: Accessibility in themes",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility"
+    }
+  ],
+  "cta": {
+    "title": "Prepara tu tienda Shopify para clientes de la UE",
+    "body": "Envíanos la URL de tu tienda y los mercados en los que vendes. Haremos una revisión con teclado y lector de pantalla de tus plantillas clave, enumeraremos las correcciones por orden de prioridad y te daremos presupuesto del trabajo en el tema."
+  },
+  "translatedAt": "2026-11-29"
+}

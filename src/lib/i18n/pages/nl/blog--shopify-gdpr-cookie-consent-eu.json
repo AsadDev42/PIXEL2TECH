@@ -1,0 +1,249 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-gdpr-cookie-consent-eu",
+  "nav": "Shopify AVG-checklist",
+  "title": "Shopify AVG-checklist: cookies, toestemming en klantdata",
+  "description": "Shopify AVG-checklist voor webshops in de EU en het VK: cookiebanner, toestemming uit apps synchroniseren, verzoeken binnen een maand en je DPA-voorwaarden.",
+  "heading": "Shopify AVG-checklist voor EU-webshops: cookies, toestemming en klantgegevens",
+  "intro": "Stel cookietoestemming in Shopify in voor bezoekers uit de EU en het VK, synchroniseer bannerapps, beantwoord gegevensverzoeken binnen een maand en zie wat er in 2026 in de Britse wet veranderde.",
+  "disclosure": "Pixel2Tech is een studio in Lahore, Pakistan, die met klanten over de hele wereld werkt, waaronder de VS, het VK, Canada en de EU. We bouwen en onderhouden Shopify-webshops. Deze checklist is algemene informatie, geen juridisch advies. Laat je inrichting dus controleren door een privacyjurist.",
+  "keyTakeaways": [
+    "Onder het Data Processing Addendum van Shopify ben jij de verwerkingsverantwoordelijke en is Shopify de verwerker van de persoonsgegevens van je klanten.",
+    "De cookiebanner van Shopify gaat automatisch aan voor bezoekers uit het VK en de EER als dat actieve markten zijn, maar pas nadat je een privacyverklaring hebt gepubliceerd.",
+    "Regelt een cookiebanner-app de toestemming? Dan moet die dezelfde regio's gebruiken als Shopify en keuzes synchroniseren via de Customer Privacy API, anders kunnen gegevens worden verwerkt voordat er toestemming is.",
+    "De EDPB zegt dat vooraf aangevinkte vakjes, scrollen en cookiewalls geen geldige toestemming opleveren, en dat toestemming intrekken net zo makkelijk moet zijn als toestemming geven.",
+    "Beantwoord inzage- en verwijderverzoeken binnen een maand. Shopify heeft tools voor allebei, maar jij moet elk ander bedrijf inlichten waarmee je de gegevens hebt gedeeld."
+  ],
+  "sections": [
+    {
+      "heading": "Wat houdt Shopify AVG-compliance in?",
+      "definition": "De AVG (Algemene verordening gegevensbescherming, in het Engels GDPR) is de Europese wet voor gegevensbescherming. Die bepaalt hoe je persoonsgegevens verzamelt, gebruikt en verwijdert van mensen in de EU, waaronder de bezoekers en klanten van je webshop.",
+      "paragraphs": [
+        "Shopify AVG-compliance betekent dat jij, als verwerkingsverantwoordelijke, een rechtmatige manier inricht om klantgegevens te verzamelen en te gebruiken, en dat Shopify, als jouw verwerker, je de tools geeft om dat te doen. In de praktijk publiceer je een privacyverklaring, gebruik je een cookiebanner die niet-noodzakelijke cookies tegenhoudt tot bezoekers akkoord gaan, zorg je dat elke app die keuze respecteert, en beantwoord je inzage- en verwijderverzoeken op tijd. De automatische instellingen van Shopify dekken een deel hiervan, maar niet alles.",
+        "Deze checklist loopt elke stap in de Shopify-admin door. Hij is geschreven voor webshops die aan de EU en het VK verkopen, en geeft aan waar de Britse regels nu afwijken."
+      ]
+    },
+    {
+      "heading": "Wie is verantwoordelijk, jij of Shopify?",
+      "paragraphs": [
+        "Het Data Processing Addendum van Shopify zegt dat jij optreedt als verwerkingsverantwoordelijke en Shopify als verwerker van de persoonsgegevens van je klanten. Voor sommige extra diensten, die Shopify Enhanced Services noemt, wordt Shopify zelf verwerkingsverantwoordelijke. Lees dat deel van de voorwaarden dus voor de functies die je gebruikt.",
+        "Het addendum heeft een bijlage voor de AVG, de UK GDPR en de Zwitserse wet. Die staat Shopify toe subverwerkers in te zetten onder vergelijkbare contractvoorwaarden, en regelt doorgifte buiten Europa met de Standard Contractual Clauses uit 2021 en andere waarborgen.",
+        "Apps staan los daarvan. Elke app die je installeert, heeft eigen voorwaarden en kan klantgegevens op een eigen manier verwerken. Controleer de verwerkersvoorwaarden en de privacyverklaring van elke app, en noem de apps die persoonsgegevens raken in je eigen privacyverklaring."
+      ]
+    },
+    {
+      "heading": "Welke klantgegevens verzamelt je webshop?",
+      "paragraphs": [
+        "Maak een korte lijst van elke plek waar je webshop persoonsgegevens verzamelt of doorstuurt voordat je aan de banner begint. Je kunt niet om de juiste toestemming vragen, of een verwijderverzoek volledig afhandelen, als je niet weet waar de gegevens naartoe gaan.",
+        "Bewaar de lijst in een gedeeld document en werk hem bij als je een app, een pixel of een nieuwe markt toevoegt. Hij wordt de basis voor je privacyverklaring en voor de bedrijven die je benadert als een klant vraagt om verwijdering."
+      ],
+      "bullets": [
+        "De checkout en klantaccounts, met namen, adressen, e-mailadressen en bestelgeschiedenis.",
+        "Apps voor e-mail- en sms-marketing, en hoe elke app toestemming voor marketing verzamelt.",
+        "Analyse- en advertentiepixels, zoals die voor zoekmachines, social media en affiliate-netwerken.",
+        "Apps voor reviews, loyaliteit, abonnementen en klantenservice die klantgegevens opslaan.",
+        "Tools voor verzending, fulfilment en boekhouding die bestelgegevens ontvangen."
+      ]
+    },
+    {
+      "heading": "Hoe werkt de Shopify-cookiebanner?",
+      "paragraphs": [
+        "De privacyinstellingen van Shopify vind je onder Instellingen en dan Privacy van klanten (Settings, then Customer privacy). Nieuwe webshops beginnen met automatische privacyinstellingen ingeschakeld. Automatische instellingen werken ook je privacyverklaring bij als bepaalde winkelinstellingen veranderen, en Shopify legt die wijzigingen vast in het activiteitenlogboek van de winkel.",
+        "Shopify stelt de cookiebanner automatisch in voor bezoekers uit het VK en de EER als dat actieve markten zijn. Dat zijn opt-inregio's, waar je op toestemming wacht voordat je niet-noodzakelijke gegevens verzamelt. Daarbuiten staat de banner standaard uit, maar je kunt hem overal aanzetten."
+      ],
+      "bullets": [
+        "Publiceer eerst een privacyverklaring. Zonder privacyverklaring laat Shopify je de cookiebanner niet gebruiken.",
+        "Zet automatische instellingen alleen uit als je de banner met de hand wilt aanpassen.",
+        "Bezoekers kunnen hun keuze later wijzigen via een link Cookievoorkeuren (Cookie preferences) in de footer of in je beleidspagina's.",
+        "De banner van Shopify dekt de eigen tools van Shopify. Cookies of pixels die je met de hand hebt geïnstalleerd, hebben misschien eigen blokkeerlogica nodig.",
+        "Shopify zegt dat automatische privacyinstellingen geen vervanging zijn voor juridisch advies. Controleer het resultaat dus."
+      ]
+    },
+    {
+      "heading": "Wat telt als geldige cookietoestemming?",
+      "paragraphs": [
+        "In de EU komen de regels voor cookietoestemming uit de ePrivacyrichtlijn, en het Europees Comité voor gegevensbescherming (EDPB) zegt dat toestemming onder die richtlijn de AVG-norm volgt. De Guidelines 05/2020 on consent van de EDPB leggen uit wat die norm betekent voor een cookiebanner.",
+        "De Customer Privacy API van Shopify deelt toestemming in in voorkeuren, analyse en marketing. Een bezoeker moet elk doel kunnen accepteren of weigeren, niet alleen alles tegelijk. De verkoop van gegevens wordt apart behandeld als opt-out, waarvan Shopify zegt dat de klant die zelf moet starten in plaats van hem direct in een banner te zien."
+      ],
+      "table": {
+        "caption": "Toestemmingsregels uit de EDPB-richtlijnen en hoe ze gelden voor een webshopbanner",
+        "headers": ["Standpunt van de EDPB", "Wat het betekent voor je banner"],
+        "rows": [
+          [
+            "Vooraf aangevinkte opt-invakjes zijn ongeldig",
+            "Laat elke optionele categorie standaard uitgevinkt"
+          ],
+          [
+            "Scrollen of swipen is geen duidelijke actieve handeling",
+            "Behandel het browsen in de webshop niet als akkoord"
+          ],
+          [
+            "Toegang mag niet afhangen van het accepteren van cookies, de zogenaamde cookiewall",
+            "Laat bezoekers winkelen als ze optionele cookies weigeren"
+          ],
+          [
+            "Mensen moeten doelen apart kiezen, niet als bundel",
+            "Bied aparte keuzes voor analyse en marketing"
+          ],
+          [
+            "Toestemming intrekken moet net zo makkelijk zijn als toestemming geven",
+            "Houd op elke pagina een zichtbare link Cookievoorkeuren"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "En als je een cookiebanner-app gebruikt?",
+      "paragraphs": [
+        "Veel webshops gebruiken een toestemmingsapp in plaats van de eigen banner van Shopify. Dat werkt, maar alleen als de app en Shopify het eens zijn over wie toestemming heeft gegeven. Shopify geeft twee regels voor deze opzet."
+      ],
+      "bullets": [
+        "Gebruik dezelfde toestemmingsregio's in de instellingen voor Privacy van klanten en in de app. Shopify waarschuwt dat als de regio's niet overeenkomen, niet-noodzakelijke gegevens kunnen worden verwerkt voordat een bezoeker toestemming geeft.",
+        "Zorg dat de app toestemming via de Customer Privacy API naar Shopify synchroniseert. Doet de app dat niet, dan vuren je pixels misschien niet, zelfs nadat een klant akkoord is gegaan.",
+        "Vraag de ontwikkelaar van de app waar de banner wordt weergegeven en hoe de app scripts blokkeert voordat er toestemming is.",
+        "Lees of wijzig de cookies van Shopify niet in je eigen code. Shopify zegt dat dat breekt als er nieuwe versies uitkomen, en de API is de ondersteunde route."
+      ],
+      "callout": {
+        "title": "Test het als een bezoeker",
+        "body": "Open de webshop in een privévenster met een Europese locatie, weiger alle optionele cookies en controleer in de ontwikkelaarstools van je browser welke cookies en netwerkverzoeken verschijnen. Accepteer daarna alleen analyse en controleer opnieuw. Doe dit na elke nieuwe app-installatie, want apps zijn de gebruikelijke bron van tags die te vroeg vuren."
+      }
+    },
+    {
+      "heading": "Wat veranderde er in 2026 voor Britse webshops?",
+      "paragraphs": [
+        "Het VK veranderde zijn cookieregels op 5 februari 2026, toen de Data (Use and Access) Act 2025 een nieuwe Schedule A1 toevoegde aan de Privacy and Electronic Communications Regulations. Schedule A1 voegt uitzonderingen toe op de toestemmingsregel.",
+        "Twee daarvan zijn belangrijk voor webshops. Cookies die alleen worden gebruikt om statistieken te verzamelen om je site te verbeteren, en cookies die alleen worden gebruikt om het uiterlijk of de werking van de site aan te passen aan de voorkeuren van een bezoeker, hebben in het VK geen toestemming meer nodig. In beide gevallen moet de bezoeker duidelijke en volledige informatie over het doel krijgen en een eenvoudige, gratis manier om bezwaar te maken, en mag de bezoeker geen bezwaar hebben gemaakt.",
+        "Deze uitzonderingen zijn alleen Brits recht. Voor EU-bezoekers geldt nog steeds de ePrivacyrichtlijn, dus de meeste EU-webshops blijven om toestemming voor analyse vragen. Verkoop je aan allebei? Dan is de eenvoudigste veilige opzet één toestemmingsbanner die aan de EU-norm voldoet. Vraag advies voordat je die voor Britse bezoekers versoepelt."
+      ]
+    },
+    {
+      "heading": "Hoe handel je inzage- en verwijderverzoeken af in Shopify?",
+      "paragraphs": [
+        "Klanten kunnen om een kopie van hun gegevens vragen of je vragen ze te verwijderen. De Europese Commissie zegt dat je zonder onnodige vertraging moet antwoorden, in principe binnen een maand, en de EDPB zegt dat complexe verzoeken met nog twee maanden kunnen worden verlengd als je de persoon binnen de eerste maand inlicht. Verzoeken moeten kosteloos worden afgehandeld, tenzij ze duidelijk ongegrond of buitensporig zijn."
+      ],
+      "subsections": [
+        {
+          "heading": "Inzageverzoeken",
+          "paragraphs": [
+            "Open de klant onder Klanten en kies Meer acties en daarna Klantgegevens aanvragen (More actions, Request customer data). Shopify maakt een kopie van de gegevens die het verwerkt over de bezoeken van die klant aan je webshop en mailt die naar de eigenaar van de winkel. Misschien moet je eerst de identiteit van de persoon bevestigen, en jij bepaalt wat je stuurt op basis van de wet en je beleid."
+          ]
+        },
+        {
+          "heading": "Verwijderverzoeken",
+          "paragraphs": [
+            "Kies Meer acties en daarna Persoonsgegevens wissen (More actions, Erase personal data) op het klantprofiel. Shopify verwijdert persoonlijke gegevens zoals naam en adres, terwijl bestelfeiten zoals wat er is verkocht en wanneer in je admin blijven staan. Het verzoek kan ook geïnstalleerde apps en kanalen bereiken, en je hebt 5 dagen om het te annuleren."
+          ],
+          "bullets": [
+            "Neem contact op met elk ander bedrijf waarmee je de gegevens van de klant hebt gedeeld, want Shopify zegt dat dat jouw taak is.",
+            "Verwijdering stopt resterende betalingen voor pre-orders en annuleert abonnementen voor die klant.",
+            "Gegevens uit Shop en Shop Pay vallen er niet onder. Die klanten gebruiken de Shop-app of het privacyportaal van Shopify."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Je Shopify AVG-checklist voor EU-webshops",
+      "paragraphs": [
+        "Loop deze lijst één keer door bij de lancering en opnieuw na elke wijziging in apps, tracking of markten. Onze gids over [tracking herstellen nadat Shopify additional scripts verwijderde](/blog/shopify-additional-scripts-removed-tracking-fix) behandelt het instellen van pixels, en onze gids over [achtergebleven app-code verwijderen](/blog/remove-leftover-shopify-app-code) helpt je scripts op te ruimen die oude apps hebben achtergelaten."
+      ],
+      "bullets": [
+        "Lees het Data Processing Addendum van Shopify en noteer welke Enhanced Services je gebruikt.",
+        "Publiceer een privacyverklaring en controleer daarna wat de automatische versie weglaat, zoals elke app die persoonsgegevens verwerkt.",
+        "Controleer of de cookiebanner verschijnt voor bezoekers uit het VK en de EER en of optionele categorieën uitgevinkt beginnen.",
+        "Zorg dat bezoekers kunnen winkelen nadat ze cookies hebben geweigerd en hun keuze vanuit de footer kunnen wijzigen.",
+        "Stem de toestemmingsregio's tussen Shopify en een eventuele banner-app op elkaar af, en bevestig dat de app synchroniseert via de Customer Privacy API.",
+        "Test als Europese bezoeker na elke nieuwe app-installatie.",
+        "Leg vast wie inzage- en verwijderverzoeken afhandelt en hoe je de termijn van een maand haalt.",
+        "Maak een lijst van de bedrijven waarmee je klantgegevens deelt, zodat verwijderverzoeken ze allemaal bereiken.",
+        "Bekijk Britse bezoekers apart als je wilt steunen op de nieuwe uitzonderingen uit 2026."
+      ],
+      "subsections": [
+        {
+          "heading": "Waar Pixel2Tech past",
+          "paragraphs": [
+            "We richten toestemmingsbanners, pixels en app-integraties in op Shopify-webshops en testen ze zoals een Europese bezoeker dat zou doen. Bekijk onze pagina over ons [Shopify ontwikkelbureau](/shopify-development-agency), onze [dienst WordPress en Shopify](/services/wordpress-and-shopify), of [neem contact op](/contact) voor een review van je toestemming en tracking."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Shopify direct AVG-compliant?",
+      "a": "Shopify geeft je tools, maar compliance hangt af van hoe je je webshop inricht. Onder het Data Processing Addendum ben jij de verwerkingsverantwoordelijke en is Shopify de verwerker. Je hebt nog steeds een gepubliceerde privacyverklaring nodig, een werkende cookiebanner, apps die toestemming respecteren en een proces voor gegevensverzoeken. Shopify zegt zelf dat automatische privacyinstellingen geen vervanging zijn voor juridisch advies."
+    },
+    {
+      "q": "Heeft Shopify een ingebouwde cookiebanner?",
+      "a": "Ja. Die vind je onder Instellingen en dan Privacy van klanten, en Shopify zet hem automatisch aan voor bezoekers uit het VK en de EER als dat actieve markten zijn. Je moet een privacyverklaring publiceren voordat je hem kunt gebruiken. De banner dekt de eigen tools van Shopify, dus cookies of pixels die je met de hand hebt toegevoegd, moeten misschien apart worden geblokkeerd tot de bezoeker toestemming geeft."
+    },
+    {
+      "q": "Kan ik een cookietoestemmingsapp van een derde partij gebruiken op Shopify?",
+      "a": "Ja, maar richt die zorgvuldig in. Gebruik dezelfde toestemmingsregio's in de app en in de instellingen voor Privacy van klanten van Shopify, en zorg dat de app keuzes via de Customer Privacy API naar Shopify synchroniseert. Shopify waarschuwt dat niet-overeenkomende regio's ertoe kunnen leiden dat gegevens worden verwerkt voordat er toestemming is, en dat niet-gesynchroniseerde toestemming kan voorkomen dat je pixels vuren nadat bezoekers akkoord gaan."
+    },
+    {
+      "q": "Hoe snel moet ik het gegevensverzoek van een klant beantwoorden?",
+      "a": "De Europese Commissie zegt dat je zonder onnodige vertraging moet antwoorden, in principe binnen een maand na ontvangst van het verzoek. De EDPB zegt dat je dit bij complexe verzoeken met nog twee maanden kunt verlengen, zolang je de persoon binnen de eerste maand inlicht. Verzoeken zijn kosteloos, tenzij ze duidelijk ongegrond of buitensporig zijn. Houd van elk verzoek en elk antwoord een overzicht bij."
+    },
+    {
+      "q": "Moeten Britse bezoekers nog steeds analysecookies accepteren?",
+      "a": "Niet altijd, sinds 5 februari 2026. Het VK heeft uitzonderingen toegevoegd voor cookies die alleen worden gebruikt voor statistieken om een site te verbeteren en voor het aanpassen van het uiterlijk of de werking van een site, zolang bezoekers duidelijke informatie krijgen en een eenvoudige, gratis manier om bezwaar te maken. EU-bezoekers vallen niet onder deze uitzonderingen, dus de meeste webshops houden één banner die aan de EU-norm voldoet."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Shopify ontwikkelbureau", "to": "/shopify-development-agency" },
+    { "label": "Dienst WordPress en Shopify", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Tracking herstellen nadat Shopify additional scripts verwijderde",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Achtergebleven Shopify-app-code verwijderen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Internationaal verkopen op Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Privacy settings",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/customer-privacy-settings/privacy-settings"
+    },
+    {
+      "label": "Shopify Help Center: Processing customer data requests",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/processing-customer-data-requests"
+    },
+    {
+      "label": "Shopify-ontwikkelaarsdocumentatie: Customer Privacy API",
+      "href": "https://shopify.dev/docs/api/customer-privacy"
+    },
+    { "label": "Shopify Data Processing Addendum", "href": "https://www.shopify.com/legal/dpa" },
+    {
+      "label": "EDPB: Guidelines 05/2020 on consent under Regulation 2016/679",
+      "href": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"
+    },
+    {
+      "label": "EDPB-gids voor het mkb: Respect individuals' rights",
+      "href": "https://www.edpb.europa.eu/sme/be-compliant/respect-individuals-rights_en"
+    },
+    {
+      "label": "Europese Commissie: Dealing with requests from individuals",
+      "href": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals_en"
+    },
+    {
+      "label": "legislation.gov.uk: PECR regulation 6",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/6"
+    },
+    {
+      "label": "legislation.gov.uk: PECR Schedule A1",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1"
+    }
+  ],
+  "cta": {
+    "title": "Test je toestemmingsinrichting zoals een EU-bezoeker dat zou doen",
+    "body": "Stuur ons de URL van je webshop. We testen je cookiebanner en pixels als bezoeker uit de EU en uit het VK, noemen de tags die vuren voordat er toestemming is en laten zien hoe je ze oplost."
+  },
+  "translatedAt": "2026-11-29"
+}

@@ -1,0 +1,247 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-european-accessibility-act",
+  "nav": "BFSG und Shopify",
+  "title": "BFSG und Shopify: Was Shop-Betreiber jetzt beheben müssen",
+  "description": "BFSG und Shopify: Wer unter den European Accessibility Act fällt, wer als Kleinstunternehmen ausgenommen ist und was Ihr Shopify-Shop beheben muss.",
+  "heading": "BFSG und Shopify: Was Shop-Betreiber nach dem European Accessibility Act beheben müssen",
+  "intro": "Für wen das EU-Barrierefreiheitsgesetz gilt, wer als Kleinstunternehmen ausgenommen ist, was Shopify bereits abdeckt und was Ihr Theme, Ihre Apps und Ihre Inhalte selbst beheben müssen.",
+  "disclosure": "Dieser Artikel ist eine allgemeine Information für Shop-Betreiber und keine Rechtsberatung. Pixel2Tech ist ein Studio in Lahore, Pakistan, das weltweit mit Kunden arbeitet, darunter in den USA, Großbritannien, Kanada und der EU, und die hier erwähnten Shopify-Entwicklungsleistungen anbietet.",
+  "keyTakeaways": [
+    "Der European Accessibility Act gilt seit dem 28. Juni 2025 für E-Commerce-Dienste, die Verbrauchern in der EU angeboten werden. Das schließt Shopify-Shops ein, die aus Großbritannien, den USA oder von anderswo betrieben werden.",
+    "Kleinstunternehmen sind für ihre Dienstleistungen ausgenommen. Die Richtlinie definiert sie als Unternehmen mit weniger als 10 Beschäftigten und einem Jahresumsatz oder einer Jahresbilanzsumme von höchstens 2 Mio. EUR.",
+    "Shopify erklärt, dass es daran arbeitet, den Act für seine eigenen E-Commerce-Dienste zu erfüllen, und den Checkout nach WCAG 2.2 A und AA testet. Theme-Code, Apps und Inhalte bleiben aber Ihre Aufgabe.",
+    "Neben einem barrierefreien Shop verlangt der Act schriftliche Informationen darüber, wie Ihr Dienst die Anforderungen erfüllt. Diese gehören in Ihre AGB oder ein gleichwertiges Dokument.",
+    "Beheben Sie in dieser Reihenfolge: zuerst die Templates, dann die Produktinhalte, dann die Apps, dann die Seite mit den Barrierefreiheitsinformationen. Testen Sie nach jeder Theme- oder App-Änderung erneut."
+  ],
+  "sections": [
+    {
+      "heading": "Gilt der European Accessibility Act (BFSG) für Ihren Shopify-Shop?",
+      "definition": "Der European Accessibility Act (Richtlinie (EU) 2019/882) ist ein EU-Gesetz, das gemeinsame Barrierefreiheitsanforderungen für bestimmte Produkte und Dienstleistungen festlegt, darunter E-Commerce-Dienste für Verbraucher in der EU.",
+      "paragraphs": [
+        "Ja, wenn Ihr Shop an Verbraucher in der EU verkauft und Ihr Unternehmen größer als ein Kleinstunternehmen ist. Seit dem 28. Juni 2025 müssen E-Commerce-Dienste für Verbraucher in der EU die Barrierefreiheitsanforderungen des Acts erfüllen. In Deutschland setzt das Barrierefreiheitsstärkungsgesetz (BFSG) diese Regeln um. Sehr kleine Unternehmen sind für ihre Dienstleistungen ausgenommen.",
+        "Der Standort Ihres Unternehmens nimmt Sie nicht aus dem Anwendungsbereich. Die Richtlinie definiert einen Dienstleistungserbringer als jeden, der eine Dienstleistung auf dem EU-Markt erbringt oder sie Verbrauchern in der EU anbietet. Ein Shopify-Shop in Manchester oder Chicago, der nach Deutschland und Frankreich liefert, bietet Verbrauchern in der EU eine Dienstleistung an.",
+        "Die Richtlinie definiert E-Commerce-Dienste außerdem als Dienstleistungen, die im Fernabsatz über Websites und mobile Dienste auf individuelle Anfrage eines Verbrauchers erbracht werden, um einen Verbrauchervertrag abzuschließen. Ein normaler Onlineshop passt genau auf diese Beschreibung. Dieser Leitfaden zu BFSG und Shopify zeigt, wer ausgenommen ist, was Shopify bereits abdeckt und was Sie in Ihrem eigenen Theme, Ihren Apps und Ihren Inhalten ändern müssen."
+      ]
+    },
+    {
+      "heading": "Wer ist ausgenommen, und wer muss trotzdem handeln?",
+      "paragraphs": [
+        "Die Ausnahme, nach der Shop-Betreiber am häufigsten fragen, gilt für Kleinstunternehmen. Artikel 4 Absatz 5 der Richtlinie nimmt Kleinstunternehmen, die Dienstleistungen erbringen, von den Barrierefreiheitsanforderungen und den damit verbundenen Pflichten aus.",
+        "Die Richtlinie definiert ein Kleinstunternehmen als Unternehmen, das weniger als 10 Personen beschäftigt und einen Jahresumsatz von höchstens 2 Mio. EUR oder eine Jahresbilanzsumme von höchstens 2 Mio. EUR hat. Beide Teile zählen. Eine Marke mit zwei Personen und 3 Mio. EUR Umsatz kann trotzdem darunter fallen, wenn ihre Bilanzsumme höchstens 2 Mio. EUR beträgt. Ein Unternehmen mit 12 Beschäftigten fällt dagegen nie darunter.",
+        "Der Act ist auf Verbraucher ausgerichtet. Die Richtlinie definiert einen Verbraucher als Person, die zu Zwecken außerhalb ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit kauft. Verkauft Ihr Shop nur an gewerbliche Käufer, ist Ihre Lage anders. Die meisten Shops, die sich als B2B bezeichnen, nehmen aber auch Bestellungen von Verbrauchern an. Fragen Sie einen Anwalt, wenn Sie an beide verkaufen."
+      ],
+      "table": {
+        "caption": "Wie der European Accessibility Act auf typische Shopify-Setups anwendbar ist",
+        "headers": ["Ihre Situation", "Wahrscheinliche Einordnung", "Was zu tun ist"],
+        "rows": [
+          [
+            "Shop mit Sitz in der EU, der an Verbraucher in der EU verkauft, 10 oder mehr Beschäftigte",
+            "Im Anwendungsbereich",
+            "Shop prüfen und beheben, dann Barrierefreiheitsinformationen veröffentlichen"
+          ],
+          [
+            "Shop aus Großbritannien oder den USA, der an Verbraucher in der EU liefert",
+            "Im Anwendungsbereich als Dienstleistung für Verbraucher in der EU",
+            "Wie oben, für den Shop, den Ihre EU-Kunden nutzen"
+          ],
+          [
+            "Weniger als 10 Beschäftigte und Umsatz oder Bilanzsumme von höchstens 2 Mio. EUR",
+            "Für Dienstleistungen ausgenommen",
+            "Beheben ist freiwillig, hilft aber beim Umsatz und Ihrer Position, wenn Sie wachsen"
+          ],
+          [
+            "Reiner B2B-Großhandelsshop",
+            "Der Act ist auf Verbraucher ausgerichtet",
+            "Holen Sie Rechtsrat ein, wenn Verbraucher bestellen können"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Planen Sie Wachstum ein",
+        "body": "Die Ausnahme hängt von Ihrer aktuellen Beschäftigtenzahl und Ihren aktuellen Finanzen ab. Eine Marke, die die zehnte Person einstellt oder die finanziellen Grenzen überschreitet, kann in den Anwendungsbereich fallen. Barrierefreiheit ist günstiger, wenn sie in einen Theme-Aufbau oder ein Redesign einfließt, als wenn sie unter Termindruck nachgerüstet wird."
+      }
+    },
+    {
+      "heading": "Welche Fristen zählen: 2025, 2030 und die Fünfjahresregel",
+      "paragraphs": [
+        "Artikel 31 verpflichtete die EU-Staaten, ihre nationalen Gesetze bis zum 28. Juni 2022 zu erlassen und ab dem 28. Juni 2025 anzuwenden. Jedes Land setzt den Act über sein eigenes Gesetz durch. In Deutschland ist das zum Beispiel das Barrierefreiheitsstärkungsgesetz (BFSG), und die Informationen der Bundesregierung nennen Onlineshops ausdrücklich unter den erfassten Dienstleistungen.",
+        "Artikel 32 legt eine Übergangsfrist fest, die am 28. Juni 2030 endet. Während dieser Frist dürfen Dienstleistungserbringer Produkte weiter verwenden, die sie vor dem 28. Juni 2025 rechtmäßig zur Erbringung ähnlicher Dienstleistungen genutzt haben. Dienstleistungsverträge, die vor diesem Datum geschlossen wurden, dürfen unverändert bis zu ihrem Ablauf weiterlaufen, aber nicht länger als fünf Jahre ab diesem Datum.",
+        "Legen Sie die Übergangsregel eng aus. Die Richtlinie definiert ein Produkt als Ware, die in einem Herstellungsprozess entsteht. Das Datum 2030 ist also keine allgemeine Verlängerung für Ihren Onlineshop. Wenn Sie sich darauf stützen wollen, lassen Sie Ihre Situation vorher beraten."
+      ]
+    },
+    {
+      "heading": "Was verlangt der Act von einem Onlineshop?",
+      "paragraphs": [
+        "Anhang I der Richtlinie verlangt von Dienstleistungserbringern, Websites und mobile Apps barrierefrei zu gestalten, also wahrnehmbar, bedienbar, verständlich und robust. Das sind die vier Prinzipien der Web Content Accessibility Guidelines (WCAG). Anhang I enthält zusätzlich eigene Punkte für E-Commerce-Dienste."
+      ],
+      "bullets": [
+        "Stellen Sie die Barrierefreiheitsinformationen zu den Produkten bereit, die Sie verkaufen, wenn der verantwortliche Wirtschaftsakteur sie liefert.",
+        "Gestalten Sie Identifizierungs-, Sicherheits- und Zahlungsfunktionen wahrnehmbar, bedienbar, verständlich und robust.",
+        "Gestalten Sie Identifizierungsmethoden, elektronische Signaturen und Zahlungsdienste auf die gleiche Weise barrierefrei.",
+        "Ermöglichen Sie, dass Texte von sehbehinderten Menschen gelesen werden können.",
+        "Veröffentlichen Sie Informationen darüber, wie Ihr Dienst die Anforderungen erfüllt. Das beschreiben die nächsten Abschnitte."
+      ],
+      "subsections": [
+        {
+          "heading": "Nach welchem technischen Standard sollten Sie testen?",
+          "paragraphs": [
+            "Bei Dienstleistungen, die einer im EU-Amtsblatt genannten harmonisierten Norm entsprechen, wird vermutet, dass sie die davon abgedeckten Anforderungen erfüllen. Für Websites ist das die EN 301 549. Version 3.2.1 aus dem Jahr 2021, die auf WCAG 2.1 basiert, ist die Version, die im November 2026 gilt.",
+            "Die irische National Disability Authority meldete, dass die EN 301 549 V4.1.1 am 2. September 2026 veröffentlicht wurde. Sie hebt die Basis für Websites auf WCAG 2.2 Level AA an und ordnet ihre Abschnitte dem Act zu. Laut der Behörde wurde die Nennung im Amtsblatt für den 16. Dezember 2026 erwartet, und sie riet Organisationen, schon jetzt mit WCAG 2.2 AA zu planen. Das ist auch das Ziel, mit dem wir bei Shopify-Projekten arbeiten."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was Shopify abdeckt und was bei Ihnen bleibt",
+      "paragraphs": [
+        "Shopifys [Erklärung zur Barrierefreiheit](https://www.shopify.com/accessibility) sagt, dass das Unternehmen daran arbeitet, Barrierefreiheitsstandards zu erfüllen, auch für seine eigenen E-Commerce-Dienste, die unter den European Accessibility Act fallen. Shopify nutzt WCAG 2.2 als Leitlinie und gibt an, dass sein Checkout nach WCAG 2.2 A und AA getestet ist.",
+        "Dieselbe Erklärung weist darauf hin, dass Händler die volle Kontrolle über ihren Theme-Code haben. Shopifys [Hilfeseite zur Barrierefreiheit von Themes](https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility) ergänzt, dass die Einhaltung der Leitlinien allein noch keinen vollständig barrierefreien Shop garantiert. Ein sauberer Checkout hilft keinem Kunden, der Ihren Warenkorb nicht mit der Tastatur öffnen kann."
+      ],
+      "table": {
+        "caption": "Wer welchen Teil eines Shopify-Shops kontrolliert",
+        "headers": ["Bereich", "Wer ihn kontrolliert", "Ihre Aufgabe"],
+        "rows": [
+          [
+            "Checkout",
+            "Shopify, plus Ihr Branding und eventuelle Checkout-Erweiterungen",
+            "Markenfarben gut lesbar halten und eigene Erweiterungen testen"
+          ],
+          [
+            "Theme-Templates und Sections",
+            "Sie und Ihr Entwickler",
+            "Überschriften, Fokus, Kontrast, Tastaturbedienung und Formulare prüfen"
+          ],
+          [
+            "Apps und App-Embeds",
+            "Die App-Entwickler, die Sie wählen",
+            "Jede App mit Tastatur und Screenreader testen"
+          ],
+          [
+            "Produktbilder, Videos, Größentabellen, PDFs",
+            "Sie",
+            "Alt-Texte, Untertitel und Textversionen von reinen Bildinhalten"
+          ],
+          [
+            "Seite mit Barrierefreiheitsinformationen",
+            "Sie",
+            "Schreiben, im Footer verlinken und aktuell halten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "BFSG-Checkliste für Shopify, in der Reihenfolge der Behebung",
+      "paragraphs": [
+        "Beheben Sie zuerst die gemeinsamen Templates, denn eine Korrektur dort repariert jede Seite, die sie nutzt. Unsere [Shopify-Checkliste zur Barrierefreiheit](/blog/shopify-ada-compliance-checklist) geht jede WCAG-Prüfung im Detail durch. Die Liste unten zeigt die Reihenfolge, in der wir bei Shops für den EU-Markt arbeiten."
+      ],
+      "bullets": [
+        "Theme-Grundlagen. Eine H1 pro Seite, Überschriften in der richtigen Reihenfolge, sichtbarer Fokus auf jedem Link und Button, ein Skip-Link und Fließtext mit einem Kontrastverhältnis von mindestens 4,5 zu 1, das auch Shopifys Hilfeseite empfiehlt.",
+        "Navigation. Menüs, Mega-Menüs, Suche sowie Länder- und Sprachauswahl funktionieren mit Tab, Enter, Leertaste und Escape.",
+        "Produktseiten. Variantenauswahl und Farbfelder haben Textlabels, Sonderpreise werden als Text angesagt, und Bilder haben Alt-Texte, die das Produkt beschreiben.",
+        "Warenkorb-Drawer und Popups. Der Fokus springt beim Öffnen in den Drawer, bleibt dort bis zum Schließen und kehrt dann zu dem Button zurück, der ihn geöffnet hat.",
+        "Apps. Bewertungs-Widgets, Chat, Upsells und E-Mail-Popups lassen sich mit der Tastatur erreichen und schließen. Entfernen Sie Apps, die Sie nicht mehr nutzen, samt ihrem zurückgebliebenen Code.",
+        "Konto, Login und Zahlung. Anmeldeformulare haben Labels und klare Fehlermeldungen, und nichts im Ablauf beruht allein auf einem Rätsel oder Gedächtnistest.",
+        "Inhalte. Größentabellen und Zutatenlisten gibt es als Text, Produktvideos haben Untertitel, und PDFs haben eine barrierefreie Version.",
+        "Sprachen. Prüfen Sie jede veröffentlichte Sprache, denn übersetzte Button-Texte und Alt-Texte können fehlen, auch wenn der englische Shop in Ordnung ist."
+      ]
+    },
+    {
+      "heading": "So schreiben Sie die Barrierefreiheitsinformationen, die der Act verlangt",
+      "paragraphs": [
+        "Artikel 13 und Anhang V verlangen von Dienstleistungserbringern zu erklären, wie der Dienst die Barrierefreiheitsanforderungen erfüllt. Die Informationen gehören in Ihre Allgemeinen Geschäftsbedingungen oder ein gleichwertiges Dokument. Sie müssen schriftlich und mündlich öffentlich zugänglich sein, auch in Formaten, die Menschen mit Behinderungen nutzen können, und so lange verfügbar bleiben, wie der Dienst angeboten wird.",
+        "Anhang V nennt, was sie gegebenenfalls enthalten sollen: eine allgemeine Beschreibung des Dienstes in barrierefreien Formaten, die Erklärungen, die zum Verständnis der Funktionsweise des Dienstes nötig sind, und eine Beschreibung, wie die relevanten Anforderungen erfüllt werden.",
+        "Für die meisten Shopify-Shops funktioniert eine eigene Seite zur Barrierefreiheit gut, die im Footer verlinkt und in Ihren AGB erwähnt wird. Bleiben Sie sachlich und versprechen Sie keine vollständige Konformität, die Sie nicht getestet haben."
+      ],
+      "bullets": [
+        "Der Standard, nach dem Sie testen, zum Beispiel WCAG 2.2 Level AA.",
+        "Wie der Shop für Tastatur- und Screenreader-Nutzer funktioniert, in einfachen Worten.",
+        "Bekannte Lücken, mit einem Datum für jede Behebung.",
+        "Ein Kontaktweg für Probleme mit der Barrierefreiheit, der nicht von einem einzigen Kanal abhängt.",
+        "Das Datum Ihrer letzten Prüfung und eine Version in jeder Sprache, in der Ihr Shop veröffentlicht ist."
+      ]
+    },
+    {
+      "heading": "Können Sie sich auf die Ausnahme der unverhältnismäßigen Belastung berufen?",
+      "paragraphs": [
+        "Artikel 14 sagt, dass die Anforderungen nur gelten, soweit sie den Dienst nicht grundlegend verändern und keine unverhältnismäßige Belastung verursachen. Um sich darauf zu berufen, müssen Sie Ihren Fall anhand der Kriterien in Anhang VI beurteilen, diese Beurteilung dokumentieren, die Ergebnisse fünf Jahre nach der letzten Erbringung des Dienstes aufbewahren und den Behörden auf Anfrage eine Kopie geben.",
+        "Dienstleistungserbringer, die sich auf diese Ausnahme stützen, müssen die Beurteilung erneuern, wenn sich der Dienst ändert, wenn eine Behörde danach fragt, und mindestens alle fünf Jahre. Unternehmen, die keine Kleinstunternehmen sind, müssen außerdem die Behörden in jedem Land informieren, in dem sie den Dienst erbringen. Erhalten Sie externe Fördermittel zur Verbesserung der Barrierefreiheit, können Sie sich nicht darauf berufen.",
+        "Für einen typischen Shop ist diese Ausnahme nur eine enge Notlösung. Die meisten Korrekturen sind Template- und Inhaltsarbeit, die in die normale Theme-Pflege passt. Planen Sie also, den Shop zu beheben, und heben Sie sich die Ausnahme für echte Sonderfälle auf, die Ihr Anwalt geprüft hat."
+      ]
+    },
+    {
+      "heading": "Wie Pixel2Tech Sie unterstützt",
+      "paragraphs": [
+        "Wir prüfen und beheben Shopify-Themes für Marken, die in die EU, nach Großbritannien und in die USA verkaufen. Auf der Seite unserer [Shopify-Agentur](/shopify-development-agency) erklären wir, wie wir Theme-Arbeit umsetzen, und unsere [Website-Redesign-Leistungen](/website-redesign-services) decken Shops ab, die ein neues Theme brauchen, das von Anfang an barrierefrei gebaut wird. Wenn Ihr Shop auch in mehreren Sprachen oder Währungen verkauft, behandelt unser Leitfaden zum [internationalen Verkauf mit Shopify](/blog/sell-internationally-on-shopify) die Einrichtung der Märkte. Für ein Angebot zu einem Audit [kontaktieren Sie uns](/contact) mit der URL Ihres Shops."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Gilt der European Accessibility Act für einen Shopify-Shop aus Großbritannien oder den USA?",
+      "a": "Das kann sein. Die Richtlinie erfasst jeden Anbieter, der Verbrauchern in der EU eine Dienstleistung anbietet. Ein Shop aus Großbritannien oder den USA, der an Verbraucher in der EU verkauft und liefert, fällt also darunter, sofern er kein Kleinstunternehmen ist. Die britischen Regeln zur Barrierefreiheit stehen in einem eigenen Gesetz. Wenn die meisten Ihrer EU-Bestellungen über einen Shop kommen, beginnen Sie Ihr Audit dort."
+    },
+    {
+      "q": "Gibt es eine Shopify-App, die meinen Shop BFSG-konform macht?",
+      "a": "Keine App schafft das allein. Die Anforderungen betreffen Ihren Theme-Code, App-Embeds, Produktinhalte, Checkout-Erweiterungen und die Barrierefreiheitsinformationen, die Sie veröffentlichen. Eine Scan-App hilft Ihnen, Probleme zu finden, und manche Korrekturen brauchen einen Entwickler. Seien Sie vorsichtig bei Tools, die sofortige Konformität versprechen, und prüfen Sie deren Aussagen mit einem manuellen Test per Tastatur und Screenreader."
+    },
+    {
+      "q": "Was gilt nach dem European Accessibility Act als Kleinstunternehmen?",
+      "a": "Die Richtlinie definiert ein Kleinstunternehmen als Unternehmen mit weniger als 10 Beschäftigten und einem Jahresumsatz von höchstens 2 Mio. EUR oder einer Jahresbilanzsumme von höchstens 2 Mio. EUR. Kleinstunternehmen, die Dienstleistungen erbringen, sind für diese Dienstleistungen von den Barrierefreiheitsanforderungen ausgenommen. Der Test bezieht sich auf Ihr Unternehmen, wie es heute ist. Prüfen Sie ihn also erneut, wenn Sie wachsen."
+    },
+    {
+      "q": "Welche WCAG-Version sollte ein Shopify-Shop für die EU erfüllen?",
+      "a": "Die geltende harmonisierte Norm EN 301 549 V3.2.1 basiert auf WCAG 2.1. Version 4.1.1, veröffentlicht im September 2026, wechselt zu WCAG 2.2 Level AA, und die irische National Disability Authority erwartete ihre Nennung im Amtsblatt im Dezember 2026. Wer nach WCAG 2.2 AA baut, deckt beide Versionen ab, und Shopify nutzt diesen Standard auch für seinen Checkout."
+    },
+    {
+      "q": "Wo sollte ein Shopify-Shop seine Barrierefreiheitsinformationen veröffentlichen?",
+      "a": "Die Richtlinie verlangt sie in Ihren Allgemeinen Geschäftsbedingungen oder einem gleichwertigen Dokument, schriftlich und mündlich sowie in barrierefreien Formaten. Viele Shops richten eine eigene Seite zur Barrierefreiheit ein, verlinken sie im Footer und verweisen in den AGB darauf. Nennen Sie den Standard, nach dem Sie testen, bekannte Lücken, einen Kontaktweg und das Datum Ihrer letzten Prüfung."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Shopify-Agentur", "to": "/shopify-development-agency" },
+    { "label": "Website-Redesign", "to": "/website-redesign-services" },
+    { "label": "Website-Entwicklung", "to": "/services/website-development" },
+    {
+      "label": "Shopify-Checkliste zur Barrierefreiheit",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "International verkaufen mit Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    { "label": "Alten Shopify-App-Code entfernen", "to": "/blog/remove-leftover-shopify-app-code" },
+    { "label": "Kontakt", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Richtlinie (EU) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng"
+    },
+    {
+      "label": "Europäische Kommission: European Accessibility Act",
+      "href": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en"
+    },
+    {
+      "label": "National Disability Authority (Ireland): EN 301 549 V4.1.1 published",
+      "href": "https://nda.ie/news/en301549-published"
+    },
+    {
+      "label": "Bundesregierung: Wissen zum Barrierefreiheitsstärkungsgesetz",
+      "href": "https://www.bundesregierung.de/breg-de/aktuelles/barrierefreiheitsstaerkungsgesetz-2353790"
+    },
+    {
+      "label": "Shopify: Accessibility statement",
+      "href": "https://www.shopify.com/accessibility"
+    },
+    {
+      "label": "Shopify Help Center: Accessibility in themes",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility"
+    }
+  ],
+  "cta": {
+    "title": "Machen Sie Ihren Shopify-Shop fit für Kunden in der EU",
+    "body": "Senden Sie uns die URL Ihres Shops und die Märkte, in die Sie verkaufen. Wir testen Ihre wichtigsten Templates mit Tastatur und Screenreader, listen die Korrekturen nach Priorität auf und erstellen ein Angebot für die Theme-Arbeit."
+  },
+  "translatedAt": "2026-11-29"
+}

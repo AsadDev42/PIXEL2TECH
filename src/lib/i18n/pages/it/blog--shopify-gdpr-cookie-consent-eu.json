@@ -1,0 +1,246 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-gdpr-cookie-consent-eu",
+  "nav": "Checklist GDPR per Shopify",
+  "title": "Checklist GDPR per Shopify: cookie, consenso e dati clienti",
+  "description": "Checklist GDPR per store Shopify in UE e Regno Unito: configura il banner cookie, sincronizza il consenso delle app, gestisci le richieste entro un mese.",
+  "heading": "Checklist GDPR per Shopify per store nell'UE: cookie, consenso e dati dei clienti",
+  "intro": "Configura il consenso ai cookie su Shopify per visitatori UE e britannici, sincronizza le app di banner, rispondi alle richieste sui dati entro un mese e scopri cosa è cambiato nella legge britannica nel 2026.",
+  "disclosure": "Pixel2Tech è uno studio di Lahore, in Pakistan, che lavora con clienti in tutto il mondo, tra cui Stati Uniti, Regno Unito, Canada e UE. Sviluppiamo e manteniamo store Shopify. Questa checklist contiene informazioni generali, non consulenza legale, quindi fai verificare la tua configurazione da un avvocato esperto di privacy.",
+  "keyTakeaways": [
+    "Secondo il Data Processing Addendum di Shopify, tu sei il titolare del trattamento e Shopify è il responsabile del trattamento per i dati personali dei tuoi clienti.",
+    "Il banner cookie di Shopify si attiva automaticamente per i visitatori del Regno Unito e del SEE quando questi sono mercati attivi, ma solo dopo che hai pubblicato un'informativa privacy.",
+    "Se un'app di banner cookie gestisce il consenso, deve usare le stesse regioni di Shopify e sincronizzare le scelte tramite la Customer Privacy API, altrimenti i dati possono essere trattati prima del consenso.",
+    "L'EDPB dice che caselle preselezionate, scorrimento della pagina e cookie wall non danno un consenso valido, e che revocare il consenso deve essere facile quanto darlo.",
+    "Rispondi alle richieste di accesso e di cancellazione entro un mese. Shopify ha strumenti per entrambe, ma devi avvisare tu ogni altra azienda con cui hai condiviso i dati."
+  ],
+  "sections": [
+    {
+      "heading": "Cosa comporta la conformità GDPR su Shopify?",
+      "definition": "Il GDPR è la legge dell'UE sulla protezione dei dati. Stabilisce come raccogli, usi e cancelli i dati personali delle persone nell'UE, compresi i visitatori e i clienti del tuo store.",
+      "paragraphs": [
+        "La conformità GDPR su Shopify significa che tu, come titolare del trattamento, imposti un modo lecito per raccogliere e usare i dati dei clienti, e Shopify, come tuo responsabile del trattamento, ti dà gli strumenti per farlo. In pratica pubblichi un'informativa privacy, usi un banner cookie che blocca i cookie non essenziali finché i visitatori non accettano, ti assicuri che ogni app rispetti quella scelta e rispondi in tempo alle richieste di accesso e di cancellazione. Le impostazioni automatiche di Shopify coprono una parte di questo lavoro, ma non tutto.",
+        "Questa checklist per il GDPR su Shopify ti guida passo per passo nell'admin di Shopify. È scritta per store che vendono nell'UE e nel Regno Unito, e indica dove oggi le regole britanniche sono diverse."
+      ]
+    },
+    {
+      "heading": "Chi è responsabile, tu o Shopify?",
+      "paragraphs": [
+        "Il Data Processing Addendum di Shopify dice che tu agisci come titolare del trattamento e Shopify come responsabile del trattamento per i dati personali dei tuoi clienti. Shopify diventa titolare per alcuni servizi aggiuntivi che chiama Enhanced Services, quindi leggi quella parte dei termini per le funzioni che usi.",
+        "L'addendum ha un'appendice per il GDPR, lo UK GDPR e la legge svizzera. Consente a Shopify di usare sub-responsabili con termini contrattuali simili, e copre i trasferimenti fuori dall'Europa con le clausole contrattuali tipo del 2021 e altre garanzie.",
+        "Le app sono un discorso a parte. Ogni app che installi ha i propri termini e può trattare i dati dei clienti a modo suo. Controlla i termini sul trattamento dei dati e l'informativa privacy di ogni app, ed elenca nella tua informativa privacy le app che toccano dati personali."
+      ]
+    },
+    {
+      "heading": "Quali dati dei clienti raccoglie il tuo store?",
+      "paragraphs": [
+        "Prima di toccare il banner, scrivi un breve elenco di tutti i punti in cui il tuo store raccoglie o invia dati personali. Non puoi chiedere il consenso giusto, né rispondere in modo completo a una richiesta di cancellazione, se non sai dove vanno i dati.",
+        "Tieni l'elenco in un documento condiviso e aggiornalo ogni volta che aggiungi un'app, un pixel o un nuovo mercato. Diventa la base per la tua informativa privacy e per le aziende da contattare quando un cliente chiede la cancellazione."
+      ],
+      "bullets": [
+        "Checkout e account cliente, che contengono nomi, indirizzi, email e storico ordini.",
+        "App di email e SMS marketing, e come ciascuna raccoglie il consenso al marketing.",
+        "Pixel di analisi e pubblicità, come quelli per motori di ricerca, social e reti di affiliazione.",
+        "App di recensioni, fedeltà, abbonamenti e assistenza che memorizzano i dati dei clienti.",
+        "Strumenti di spedizione, evasione degli ordini e contabilità che ricevono i dati degli ordini."
+      ]
+    },
+    {
+      "heading": "Come funziona il banner cookie di Shopify?",
+      "paragraphs": [
+        "Le impostazioni privacy di Shopify si trovano in Impostazioni, poi Privacy dei clienti. I nuovi store partono con le impostazioni privacy automatiche attive. Le impostazioni automatiche aggiornano anche la tua informativa privacy quando cambiano alcune impostazioni dello store, e Shopify registra queste modifiche nel registro attività dello store.",
+        "Shopify configura automaticamente il suo banner cookie per i visitatori del Regno Unito e del SEE quando questi sono mercati attivi. Sono regioni opt-in, in cui aspetti il consenso prima di raccogliere dati non essenziali. Al di fuori di queste il banner è disattivato per impostazione predefinita, ma puoi attivarlo ovunque."
+      ],
+      "bullets": [
+        "Pubblica prima un'informativa privacy. Shopify non ti permette di usare il banner cookie senza.",
+        "Disattiva le impostazioni automatiche solo se vuoi modificare il banner a mano.",
+        "I visitatori possono cambiare la loro scelta in seguito tramite un link alle preferenze cookie nel footer o nelle tue policy.",
+        "Il banner di Shopify copre gli strumenti di Shopify. Cookie o pixel che hai installato a mano possono richiedere una propria logica di blocco.",
+        "Shopify dice che le impostazioni privacy automatiche non sostituiscono una consulenza legale, quindi verifica il risultato."
+      ]
+    },
+    {
+      "heading": "Cosa conta come consenso valido ai cookie?",
+      "paragraphs": [
+        "Nell'UE, le regole sul consenso ai cookie derivano dalla direttiva ePrivacy, e il Comitato europeo per la protezione dei dati (EDPB) dice che il consenso previsto da quella direttiva segue lo standard del GDPR. Le Linee guida 05/2020 dell'EDPB sul consenso spiegano cosa significa quello standard per un banner cookie.",
+        "La Customer Privacy API di Shopify divide il consenso in preferenze, analisi e marketing. Un visitatore dovrebbe poter accettare o rifiutare ogni finalità, non solo tutte insieme. La vendita dei dati è gestita a parte come opt-out, che secondo Shopify dovrebbe essere avviato dal cliente invece di comparire subito in un banner."
+      ],
+      "table": {
+        "caption": "Regole sul consenso delle linee guida EDPB e come si applicano al banner di uno store",
+        "headers": ["Posizione dell'EDPB", "Cosa significa per il tuo banner"],
+        "rows": [
+          [
+            "Le caselle di opt-in preselezionate non sono valide",
+            "Lascia deselezionata per impostazione predefinita ogni categoria facoltativa"
+          ],
+          [
+            "Scorrere o fare swipe non è un'azione positiva inequivocabile",
+            "Non considerare la navigazione nello store come un'accettazione"
+          ],
+          [
+            "L'accesso non deve dipendere dall'accettazione dei cookie, il cosiddetto cookie wall",
+            "Lascia acquistare i visitatori che rifiutano i cookie facoltativi"
+          ],
+          [
+            "Le persone dovrebbero scegliere le finalità separatamente, non in blocco",
+            "Offri scelte separate per analisi e marketing"
+          ],
+          [
+            "Revocare il consenso deve essere facile quanto darlo",
+            "Tieni un link visibile alle preferenze cookie su ogni pagina"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "E se usi un'app di banner cookie?",
+      "paragraphs": [
+        "Molti store usano un'app di consenso invece del banner di Shopify. Funziona, ma solo se l'app e Shopify concordano su chi ha dato il consenso. Shopify indica due regole per questa configurazione."
+      ],
+      "bullets": [
+        "Usa le stesse regioni di consenso nelle impostazioni Privacy dei clienti e nell'app. Shopify avverte che, se le regioni non coincidono, i dati non essenziali possono essere trattati prima che il visitatore dia il consenso.",
+        "Assicurati che l'app sincronizzi il consenso con Shopify tramite la Customer Privacy API. Altrimenti i tuoi pixel potrebbero non attivarsi nemmeno dopo che un cliente ha accettato.",
+        "Chiedi allo sviluppatore dell'app dove viene visualizzato il banner e come blocca gli script prima del consenso.",
+        "Non leggere né modificare i cookie di Shopify nel tuo codice. Shopify dice che questo smette di funzionare quando escono nuove versioni, e che l'API è la via supportata."
+      ],
+      "callout": {
+        "title": "Testalo come un visitatore",
+        "body": "Apri lo store in una finestra privata con una posizione europea, rifiuta tutti i cookie facoltativi e controlla negli strumenti per sviluppatori del browser quali cookie e richieste di rete compaiono. Poi accetta solo l'analisi e controlla di nuovo. Fallo dopo ogni installazione di una nuova app, perché le app sono la fonte abituale dei tag che si attivano troppo presto."
+      }
+    },
+    {
+      "heading": "Cosa è cambiato per gli store britannici nel 2026?",
+      "paragraphs": [
+        "Il Regno Unito ha cambiato le sue regole sui cookie il 5 febbraio 2026, quando il Data (Use and Access) Act 2025 ha introdotto un nuovo Schedule A1 nelle Privacy and Electronic Communications Regulations. Lo Schedule A1 aggiunge eccezioni alla regola del consenso.",
+        "Due di queste contano per gli store. I cookie usati solo per raccogliere statistiche per migliorare il sito, e i cookie usati solo per adattare l'aspetto o il funzionamento del sito alle preferenze di un visitatore, nel Regno Unito non richiedono più il consenso. In entrambi i casi il visitatore deve ricevere informazioni chiare e complete sulla finalità e un modo semplice e gratuito per opporsi, e non deve essersi opposto.",
+        "Queste eccezioni valgono solo per la legge britannica. I visitatori UE restano coperti dalla direttiva ePrivacy, quindi la maggior parte degli store UE continua a chiedere il consenso per l'analisi. Se vendi in entrambi, la configurazione sicura più semplice è tenere un unico banner di consenso conforme allo standard UE, e chiedere una consulenza prima di allentarlo per i visitatori britannici."
+      ]
+    },
+    {
+      "heading": "Come gestisci le richieste di accesso e di cancellazione su Shopify?",
+      "paragraphs": [
+        "I clienti possono chiedere una copia dei loro dati o chiederti di cancellarli. La Commissione europea dice che devi rispondere senza ingiustificato ritardo e, in linea di principio, entro un mese, e l'EDPB dice che per le richieste complesse il termine può essere prorogato di altri due mesi se informi la persona entro il primo mese. Le richieste vanno gestite gratuitamente, a meno che non siano manifestamente infondate o eccessive."
+      ],
+      "subsections": [
+        {
+          "heading": "Richieste di accesso ai dati",
+          "paragraphs": [
+            "Apri il cliente in Clienti, poi scegli Altre azioni e Richiedi dati cliente. Shopify prepara una copia dei dati che tratta sulle visite di quel cliente al tuo store e la invia via email al proprietario dello store. Potrebbe essere necessario verificare prima l'identità della persona, e decidi tu cosa inviare in base alla legge e alle tue policy."
+          ]
+        },
+        {
+          "heading": "Richieste di cancellazione",
+          "paragraphs": [
+            "Scegli Altre azioni e Cancella dati personali nel profilo del cliente. Shopify rimuove i dati personali come nome e indirizzo, mentre i dati degli ordini, come cosa è stato venduto e quando, restano nel tuo admin. La richiesta può raggiungere anche le app e i canali installati, e hai 5 giorni per annullarla."
+          ],
+          "bullets": [
+            "Contatta ogni altra azienda con cui hai condiviso i dati del cliente, perché Shopify dice che è compito tuo.",
+            "La cancellazione blocca i pagamenti residui sui preordini e annulla gli abbonamenti di quel cliente.",
+            "I dati di Shop e Shop Pay non sono coperti. Quei clienti usano l'app Shop o il portale privacy di Shopify."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "La tua checklist GDPR per Shopify per store nell'UE",
+      "paragraphs": [
+        "Segui questo elenco una volta al lancio e di nuovo dopo ogni modifica ad app, tracciamento o mercati. La nostra guida su [come sistemare il tracciamento dopo che Shopify ha rimosso gli script aggiuntivi](/blog/shopify-additional-scripts-removed-tracking-fix) copre la configurazione dei pixel, e la nostra guida su [come rimuovere il codice residuo delle app](/blog/remove-leftover-shopify-app-code) ti aiuta a eliminare gli script lasciati dalle vecchie app."
+      ],
+      "bullets": [
+        "Leggi il Data Processing Addendum di Shopify e annota quali Enhanced Services usi.",
+        "Pubblica un'informativa privacy, poi controlla cosa lascia fuori la versione automatica, come ogni app che tratta dati personali.",
+        "Verifica che il banner cookie compaia ai visitatori del Regno Unito e del SEE e che le categorie facoltative partano deselezionate.",
+        "Assicurati che i visitatori possano acquistare dopo aver rifiutato i cookie e possano cambiare la loro scelta dal footer.",
+        "Fai coincidere le regioni di consenso tra Shopify e l'eventuale app di banner, e verifica che l'app sincronizzi tramite la Customer Privacy API.",
+        "Fai un test come visitatore europeo dopo ogni installazione di una nuova app.",
+        "Scrivi chi gestisce le richieste di accesso e di cancellazione e come rispetti la scadenza di un mese.",
+        "Elenca le aziende con cui condividi i dati dei clienti, così le richieste di cancellazione arrivano a tutte.",
+        "Valuta separatamente i visitatori britannici se intendi basarti sulle nuove eccezioni del 2026."
+      ],
+      "subsections": [
+        {
+          "heading": "Dove si colloca Pixel2Tech",
+          "paragraphs": [
+            "Configuriamo banner di consenso, pixel e integrazioni di app sugli store Shopify e li testiamo come farebbe un visitatore europeo. Guarda la nostra pagina [agenzia di sviluppo Shopify](/shopify-development-agency), il nostro [servizio WordPress e Shopify](/services/wordpress-and-shopify), oppure [contattaci](/contact) per una verifica di consenso e tracciamento."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Shopify è conforme al GDPR così com'è?",
+      "a": "Shopify ti dà gli strumenti, ma la conformità dipende da come configuri il tuo store. Secondo il suo Data Processing Addendum tu sei il titolare e Shopify è il responsabile del trattamento. Ti servono comunque un'informativa privacy pubblicata, un banner cookie funzionante, app che rispettano il consenso e una procedura per le richieste sui dati. Shopify stessa dice che le impostazioni privacy automatiche non sostituiscono una consulenza legale."
+    },
+    {
+      "q": "Shopify ha un banner cookie integrato?",
+      "a": "Sì. Si trova in Impostazioni, poi Privacy dei clienti, e Shopify lo attiva automaticamente per i visitatori del Regno Unito e del SEE quando questi sono mercati attivi. Devi pubblicare un'informativa privacy prima di poterlo usare. Il banner copre gli strumenti di Shopify, quindi cookie o pixel che hai aggiunto a mano possono richiedere un blocco separato finché il visitatore non dà il consenso."
+    },
+    {
+      "q": "Posso usare un'app di consenso ai cookie di terze parti su Shopify?",
+      "a": "Sì, ma configurala con attenzione. Usa le stesse regioni di consenso nell'app e nelle impostazioni Privacy dei clienti di Shopify, e assicurati che l'app sincronizzi le scelte con Shopify tramite la Customer Privacy API. Shopify avverte che regioni non coincidenti possono portare al trattamento dei dati prima del consenso, e che un consenso non sincronizzato può impedire ai tuoi pixel di attivarsi dopo che i visitatori hanno accettato."
+    },
+    {
+      "q": "Entro quanto devo rispondere alla richiesta di un cliente sui suoi dati?",
+      "a": "La Commissione europea dice che devi rispondere senza ingiustificato ritardo e, in linea di principio, entro un mese dal ricevimento della richiesta. L'EDPB dice che puoi prorogare il termine di altri due mesi per le richieste complesse, purché informi la persona entro il primo mese. Le richieste sono gratuite, a meno che non siano manifestamente infondate o eccessive. Tieni traccia di ogni richiesta e risposta."
+    },
+    {
+      "q": "I visitatori britannici devono ancora accettare i cookie di analisi?",
+      "a": "Non sempre, dal 5 febbraio 2026. Il Regno Unito ha aggiunto eccezioni per i cookie usati solo per statistiche finalizzate a migliorare un sito e per adattare l'aspetto o il funzionamento di un sito, purché i visitatori ricevano informazioni chiare e un modo semplice e gratuito per opporsi. I visitatori UE non rientrano in queste eccezioni, quindi la maggior parte degli store tiene un unico banner conforme allo standard UE."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Agenzia di sviluppo Shopify", "to": "/shopify-development-agency" },
+    { "label": "Servizio WordPress e Shopify", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Sistemare il tracciamento dopo la rimozione degli script aggiuntivi di Shopify",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Rimuovere il codice residuo delle app Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "Vendere all'estero con Shopify", "to": "/blog/sell-internationally-on-shopify" },
+    { "label": "Contatti", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Privacy settings",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/customer-privacy-settings/privacy-settings"
+    },
+    {
+      "label": "Shopify Help Center: Processing customer data requests",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/processing-customer-data-requests"
+    },
+    {
+      "label": "Documentazione per sviluppatori Shopify: Customer Privacy API",
+      "href": "https://shopify.dev/docs/api/customer-privacy"
+    },
+    { "label": "Shopify Data Processing Addendum", "href": "https://www.shopify.com/legal/dpa" },
+    {
+      "label": "EDPB: Guidelines 05/2020 on consent under Regulation 2016/679",
+      "href": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"
+    },
+    {
+      "label": "EDPB SME guide: Respect individuals' rights",
+      "href": "https://www.edpb.europa.eu/sme/be-compliant/respect-individuals-rights_en"
+    },
+    {
+      "label": "Commissione europea: Dealing with requests from individuals",
+      "href": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals_en"
+    },
+    {
+      "label": "legislation.gov.uk: PECR regulation 6",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/6"
+    },
+    {
+      "label": "legislation.gov.uk: PECR Schedule A1",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1"
+    }
+  ],
+  "cta": {
+    "title": "Testa la tua configurazione del consenso come farebbe un visitatore UE",
+    "body": "Inviaci l'URL del tuo store. Testeremo il banner cookie e i pixel come un visitatore UE e come uno britannico, elencheremo i tag che si attivano prima del consenso e ti mostreremo come correggerli."
+  },
+  "translatedAt": "2026-11-29"
+}

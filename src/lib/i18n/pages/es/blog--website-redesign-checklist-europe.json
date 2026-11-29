@@ -1,0 +1,260 @@
+{
+  "kind": "article",
+  "path": "/blog/website-redesign-checklist-europe",
+  "nav": "Checklist de rediseño web en Europa",
+  "title": "Checklist de rediseño web en Europa: RGPD, cookies y SEO",
+  "description": "Checklist de rediseño web para empresas europeas: rehaz el banner de cookies, actualiza la política de privacidad, fija metas de velocidad y protege el SEO.",
+  "heading": "Checklist de rediseño web para empresas europeas: RGPD, cookies, velocidad y SEO",
+  "intro": "Rehaz el consentimiento de cookies, actualiza los avisos de privacidad, fija objetivos de Core Web Vitals y planifica las redirecciones antes de lanzar el rediseño de una web europea.",
+  "disclosure": "Pixel2Tech es un estudio de Lahore (Pakistán) que trabaja con clientes de todo el mundo, incluidos Estados Unidos, Reino Unido, Canadá y la UE, y ofrece los servicios de rediseño web que se tratan aquí. Este artículo es información general, no asesoramiento jurídico.",
+  "keyTakeaways": [
+    "Un checklist de rediseño web para Europa tiene cuatro partes que un briefing de diseño suele olvidar: el consentimiento, los avisos de privacidad, los objetivos de velocidad y el plan de redirecciones.",
+    "Rehaz el banner de cookies con el nuevo diseño. Las casillas premarcadas no cuentan como consentimiento, y los reguladores de la UE han señalado banners sin opción de rechazar y con colores de botón que empujan a aceptar.",
+    "Haz una lista de cada formulario, script y herramienta nueva que añade el rediseño, y actualiza la política de privacidad y los contratos con encargados del tratamiento antes del lanzamiento.",
+    "Incluye objetivos de Core Web Vitals en el briefing. Google considera bueno un LCP de 2,5 segundos o menos, un INP de 200 milisegundos o menos y un CLS de 0,1 o menos.",
+    "Asigna cada URL antigua a una nueva con redirecciones permanentes, mantenlas al menos un año y configura enlaces hreflang si la web tiene más de un idioma."
+  ],
+  "sections": [
+    {
+      "heading": "¿Qué debe incluir un checklist de rediseño web en Europa?",
+      "definition": "Un checklist de rediseño web para una empresa europea enumera las comprobaciones legales, técnicas y de búsqueda que deben superarse antes de que la nueva web se publique, para que el nuevo diseño no rompa el consentimiento, la privacidad, la velocidad ni el posicionamiento.",
+      "paragraphs": [
+        "Un checklist de rediseño web para Europa debe cubrir cuatro cosas además del propio diseño. Rehaz el consentimiento de cookies para que funcione con las nuevas páginas, actualiza la política de privacidad con cada herramienta nueva, fija objetivos de velocidad en el briefing y planifica las redirecciones para conservar el posicionamiento.",
+        "La mayoría de los briefings de rediseño hablan de maquetación, colores y páginas. Los problemas que luego cuestan dinero están debajo. Un widget de chat nuevo instala cookies antes de que nadie acepte. Un formulario nuevo envía datos a una herramienta que nadie incluyó en la política de privacidad. Una página de inicio más pesada carga despacio en móviles. Las URL antiguas dejan de funcionar y el tráfico se va con ellas.",
+        "Esta guía es para la fase de planificación. Si todavía estás calculando el presupuesto, lee nuestra [guía del coste de rediseñar una web](/blog/website-redesign-cost-small-business). Si la nueva web ya está publicada y el tráfico ha caído, nuestro [checklist para recuperar el tráfico perdido](/blog/website-traffic-drop-after-redesign) es mejor punto de partida."
+      ]
+    },
+    {
+      "heading": "Empieza con una auditoría de los datos que recoge la web antigua",
+      "paragraphs": [
+        "Antes de que nadie abra un archivo de diseño, haz una lista de lo que la web actual hace con los datos personales. No puedes redactar la nueva política de privacidad ni configurar el consentimiento hasta saberlo. La lista también muestra lo que la nueva web tiene que conservar.",
+        "Abre la web en una ventana privada del navegador y comprueba qué se carga antes de hacer clic en nada. Después revisa cada formulario y cada herramienta incrustada. Anota adónde van los datos y quién gestiona ese servicio."
+      ],
+      "bullets": [
+        "Cada formulario, qué campos pide y adónde se envían las respuestas.",
+        "Cada cookie y script de seguimiento, y si se carga antes o después del consentimiento.",
+        "Herramientas incrustadas como chat, mapas, reproductores de vídeo, widgets de reservas y sellos de reseñas.",
+        "Analítica y píxeles publicitarios, y quién tiene acceso a las cuentas.",
+        "Altas en la newsletter y la plataforma de email que hay detrás.",
+        "Dónde está alojada la web y a qué servicios externos llama."
+      ]
+    },
+    {
+      "heading": "Rehaz el consentimiento de cookies con el nuevo diseño",
+      "paragraphs": [
+        "Las normas sobre cookies en la UE proceden de la Directiva sobre la privacidad y las comunicaciones electrónicas (ePrivacy). Su [artículo 5, apartado 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219), solo permite almacenar o leer información en el dispositivo de un visitante con su consentimiento, tras darle información clara. La excepción cubre lo estrictamente necesario para prestar un servicio que el visitante ha pedido. Cada país lo incorpora a su propia ley, así que comprueba las normas nacionales de los países donde vendes.",
+        "En el caso Planet49, el [Tribunal de Justicia de la UE](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) resolvió que una casilla premarcada que el usuario debe desmarcar no es un consentimiento válido para las cookies. En 2023, el Comité Europeo de Protección de Datos publicó un [informe de su grupo de trabajo sobre banners de cookies](https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf). La mayoría de las autoridades de ese grupo coincidieron en que un banner con botón de aceptar pero sin opción de rechazar en ninguna capa incumple las normas. El informe también señala los enlaces de rechazo escondidos en el texto y los colores de botón que empujan a aceptar.",
+        "Esto es trabajo de diseño, así que forma parte del rediseño. Un banner añadido después del lanzamiento suele chocar con la nueva maquetación e instalar cookies demasiado pronto."
+      ],
+      "bullets": [
+        "Da a aceptar y rechazar el mismo peso visual en la primera capa.",
+        "Deja sin marcar por defecto todas las categorías opcionales.",
+        "Bloquea la analítica, los píxeles publicitarios y los contenidos incrustados hasta que el visitante acepte, y pruébalo en una ventana privada.",
+        "Añade un enlace en el pie de página que vuelva a abrir la configuración de consentimiento. Según el [artículo 7, apartado 3, del RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679), retirar el consentimiento debe ser tan fácil como darlo.",
+        "Marca como esenciales solo las cookies que de verdad lo son. El informe del CEPD también señala las cookies clasificadas por error como esenciales."
+      ]
+    },
+    {
+      "heading": "Actualiza la política de privacidad y los contratos con encargados del tratamiento",
+      "paragraphs": [
+        "Un rediseño suele añadir herramientas. Un nuevo sistema de reservas, un nuevo creador de formularios o una nueva plataforma de email cambian lo que debe decir la política de privacidad. El [artículo 13 del RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) enumera lo que debes comunicar a las personas cuando recoges sus datos. Eso incluye quién eres, para qué tratas los datos y con qué base jurídica, quién los recibe y si salen de la UE.",
+        "El artículo 28 añade una segunda tarea. Cuando un servicio externo trata datos personales por cuenta tuya, ese trabajo debe estar cubierto por un contrato, y solo puedes usar encargados que ofrezcan garantías suficientes. La mayoría de las grandes herramientas ofrecen un acuerdo estándar de encargo del tratamiento. Búscalo, acéptalo y guarda una copia con los archivos del lanzamiento."
+      ],
+      "subsections": [
+        {
+          "heading": "Páginas por país que debes revisar",
+          "paragraphs": [
+            "Algunos países añaden sus propios requisitos de páginas. Una web de empresa dirigida a Alemania necesita una página de identificación del prestador, conocida como Impressum, según el [§ 5 de la ley alemana de servicios digitales (DDG)](https://www.gesetze-im-internet.de/ddg/__5.html). Si vendes en varios países, pregunta a tu abogado qué páginas locales necesita tu nuevo pie de página e incluye los enlaces en el diseño desde el principio."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Planifica la accesibilidad mientras el diseño está abierto",
+      "paragraphs": [
+        "La Ley Europea de Accesibilidad cubre, entre otros productos y servicios, los servicios de comercio electrónico. Según el [artículo 31 de la Directiva 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882), los países de la UE aplican sus normas desde el 28 de junio de 2025. Las microempresas que prestan servicios están exentas. La directiva define la microempresa como una empresa con menos de 10 empleados y un volumen de negocio o balance anual de no más de 2 millones de euros.",
+        "Aunque estés exento, un rediseño es el momento más barato para acertar con el contraste de color, el uso con teclado, las etiquetas de los formularios y el orden de los encabezados. Corregirlos después significa volver a abrir plantillas que acabas de pagar. Pide a tu diseñador que compruebe el contraste en los archivos de diseño y a tu desarrollador que pruebe la navegación con teclado antes del lanzamiento."
+      ]
+    },
+    {
+      "heading": "Fija objetivos de velocidad en el briefing",
+      "paragraphs": [
+        "La velocidad es más fácil de proteger que de recuperar. Los vídeos grandes en la cabecera, muchas fuentes y varias herramientas de seguimiento ralentizan una página, y cada una parece poca cosa por separado. Incluye objetivos medibles en el briefing para que el diseñador y el desarrollador trabajen con las mismas cifras.",
+        "Las [Core Web Vitals](https://web.dev/articles/vitals) de Google te dan esas cifras. Una página se considera buena cuando el Largest Contentful Paint es de 2,5 segundos o menos, el Interaction to Next Paint es de 200 milisegundos o menos y el Cumulative Layout Shift es de 0,1 o menos. Google las mide en el percentil 75 de las cargas de página, por separado en móvil y en escritorio."
+      ],
+      "bullets": [
+        "Registra las puntuaciones actuales de tus tipos de página principales antes de empezar el rediseño.",
+        "Acuerda que las nuevas páginas deben igualar o mejorar esas puntuaciones en móvil.",
+        "Limita el número de archivos de fuentes y comprime todas las imágenes.",
+        "Carga el chat, los vídeos y los mapas incrustados solo cuando hagan falta, lo que también ayuda con el consentimiento.",
+        "Prueba la web de staging en un móvil de gama media, no solo en un portátil rápido de oficina."
+      ]
+    },
+    {
+      "heading": "Protege el posicionamiento antes del lanzamiento",
+      "paragraphs": [
+        "El tráfico de búsqueda va ligado a las URL. Cuando el rediseño cambia las direcciones de las páginas, Google tiene que aprender las nuevas. Su guía sobre [traslados de sitios con cambios de URL](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) recomienda redirecciones permanentes del lado del servidor, como 301 o 308, un mapa que empareje cada URL antigua con su equivalente nueva y mantener las redirecciones el mayor tiempo posible, en general al menos un año. Envía en Search Console un sitemap con las nuevas URL.",
+        "Las webs europeas suelen funcionar en más de un idioma. Si es tu caso, configura enlaces hreflang. La [guía de Google sobre versiones localizadas](https://developers.google.com/search/docs/specialty/international/localized-versions) dice que cada versión de idioma debe incluirse a sí misma y a todas las demás. Si las páginas no se enlazan entre sí, sus etiquetas se ignoran. Usa códigos como en-GB o de-DE, no UK, que Google no acepta como código de región.",
+        "Conserva los títulos de página, los encabezados y los textos que ya posicionan, salvo que tengas un motivo para cambiarlos. Un rediseño es buen momento para mejorar las páginas flojas, pero reescribir tus mejores páginas a la vez que las trasladas hace difícil saber qué causó una posible caída."
+      ],
+      "bullets": [
+        "Exporta la lista de páginas que atraen tráfico de búsqueda y enlaces antes de empezar el rediseño.",
+        "Mantén la misma URL siempre que la página siga existiendo, y redirige solo las que cambian.",
+        "Dirige cada redirección a la página nueva más parecida, no a la página de inicio.",
+        "Elimina cualquier etiqueta noindex o protección con contraseña que quede de la web de staging.",
+        "Revisa en Search Console los errores de rastreo en los primeros días tras el lanzamiento."
+      ]
+    },
+    {
+      "heading": "El checklist previo al lanzamiento en una tabla",
+      "paragraphs": [
+        "Usa esta tabla en tu última reunión de revisión antes del lanzamiento. Asigna un responsable a cada fila y márcala en la web de staging, y después otra vez en la web publicada durante la primera hora tras el lanzamiento."
+      ],
+      "table": {
+        "caption": "Checklist de rediseño web para empresas europeas",
+        "headers": ["Área", "Comprobación antes del lanzamiento", "Responsable habitual"],
+        "rows": [
+          [
+            "Consentimiento de cookies",
+            "Rechazar es tan visible como aceptar, nada opcional se carga antes del consentimiento y un enlace en el pie de página vuelve a abrir la configuración",
+            "Desarrollador, con el diseñador"
+          ],
+          [
+            "Política de privacidad",
+            "Incluye cada herramienta nueva, finalidad, base jurídica, destinatario y cualquier transferencia fuera de la UE",
+            "Dueño del negocio, con asesoramiento jurídico"
+          ],
+          [
+            "Contratos con encargados",
+            "Acuerdo de encargo del tratamiento firmado con cada herramienta nueva que maneja datos personales",
+            "Dueño del negocio"
+          ],
+          [
+            "Páginas por país",
+            "Las páginas locales obligatorias, como un Impressum alemán, están enlazadas desde todas las páginas",
+            "Dueño del negocio, con asesoramiento jurídico"
+          ],
+          [
+            "Accesibilidad",
+            "Contraste, uso con teclado, etiquetas de formularios y orden de encabezados probados",
+            "Diseñador y desarrollador"
+          ],
+          [
+            "Velocidad",
+            "Los tipos de página principales cumplen en móvil los objetivos de Core Web Vitals acordados",
+            "Desarrollador"
+          ],
+          [
+            "Redirecciones",
+            "Cada URL antigua devuelve una redirección permanente a su página nueva más parecida",
+            "Desarrollador o responsable de SEO"
+          ],
+          [
+            "Idiomas",
+            "Enlaces hreflang en cada versión de idioma, con códigos válidos y enlaces de vuelta",
+            "Desarrollador o responsable de SEO"
+          ],
+          [
+            "Search Console",
+            "Nuevo sitemap enviado y bloqueos de staging eliminados de la web publicada",
+            "Responsable de SEO"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Quién debe encargarse de cada parte del checklist?",
+      "paragraphs": [
+        "En un rediseño trabajan varias personas, y los puntos del checklist se pierden entre ellas. El diseñador cree que el desarrollador se ocupa del consentimiento. El desarrollador cree que el cliente redactó la política de privacidad. Asigna un responsable a cada fila de la tabla anterior y acuérdalo en el plan del proyecto.",
+        "Mantén también las cuentas a tu nombre. Tu dominio, el alojamiento, la analítica, Search Console y la herramienta de consentimiento deben pertenecer a tu empresa, con la agencia añadida como usuario. Nuestro [checklist de propiedad de tu web](/blog/website-ownership-checklist) enumera lo que debes comprobar antes del pago final."
+      ],
+      "callout": {
+        "title": "Un consejo práctico",
+        "body": "Exporta la lista completa de URL de la web antigua y su análisis de cookies antes de apagar nada. Cuando el servidor antiguo desaparezca, ya no podrás reconstruir el mapa de redirecciones ni demostrar qué cargaba la web antigua. Guarda ambos archivos en la carpeta del proyecto el primer día."
+      }
+    },
+    {
+      "heading": "Cómo te ayuda Pixel2Tech",
+      "paragraphs": [
+        "Nuestros [servicios de rediseño web](/website-redesign-services) cubren el diseño, el desarrollo y el lanzamiento, incluido un mapa de URL antiguas a nuevas con las redirecciones comprobadas en el lanzamiento. Para una web nueva en lugar de un rediseño, consulta nuestro [servicio de desarrollo web](/services/website-development). Nuestra [página de precios](/pricing) explica cómo presupuestamos, y puedes [contactar con nosotros](/contact) con tu web actual y los países donde vendes.",
+        "No somos un despacho de abogados. Para tu política de privacidad y cualquier página específica de un país, trabaja con un abogado que conozca los mercados donde vendes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué incluye un checklist de rediseño web para una empresa europea?",
+      "a": "Añade cuatro áreas a las comprobaciones de diseño habituales. Rehaz el consentimiento de cookies para que nada opcional se cargue antes de que el visitante acepte. Actualiza la política de privacidad y los contratos con encargados para cada herramienta nueva. Fija objetivos de Core Web Vitals en el briefing. Asigna las URL antiguas a las nuevas con redirecciones permanentes y añade enlaces hreflang si la web tiene más de un idioma."
+    },
+    {
+      "q": "¿Necesito un banner de cookies nuevo al rediseñar mi web?",
+      "a": "Normalmente sí. Un rediseño cambia qué scripts y contenidos incrustados se cargan, así que el banner antiguo puede dejar de bloquear lo que debe. El nuevo diseño también necesita un banner donde rechazar sea tan fácil de encontrar como aceptar. Prueba la nueva web en una ventana privada y comprueba que la analítica y los píxeles publicitarios esperan al consentimiento."
+    },
+    {
+      "q": "¿Se aplica la Ley Europea de Accesibilidad al rediseño de mi web?",
+      "a": "Desde el 28 de junio de 2025 se aplica a determinados productos y servicios, entre ellos el comercio electrónico. Las microempresas que prestan servicios, es decir, con menos de 10 empleados y no más de 2 millones de euros de volumen de negocio o balance, están exentas. Aunque estés exento, un rediseño es el momento más barato para corregir el contraste, el uso con teclado y las etiquetas de los formularios."
+    },
+    {
+      "q": "¿Cuánto tiempo debo mantener las redirecciones tras un rediseño?",
+      "a": "Google recomienda mantener las redirecciones el mayor tiempo posible, en general al menos un año. Usa redirecciones permanentes del lado del servidor, como 301 o 308. Asigna cada URL antigua a su página nueva más parecida en lugar de enviarlo todo a la página de inicio, y envía en Search Console un sitemap con las nuevas URL tras el lanzamiento."
+    },
+    {
+      "q": "¿Quién es responsable del cumplimiento del RGPD durante un rediseño?",
+      "a": "La empresa que gestiona la web sigue siendo responsable de su política de privacidad y de cómo trata los datos personales. Tu agencia configura el consentimiento y los formularios, pero tú decides qué herramientas recogen datos y para qué. Acuerda en el plan del proyecto quién se encarga de cada tarea de cumplimiento y pide asesoramiento jurídico sobre la redacción de la política de privacidad."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Servicios de rediseño web", "to": "/website-redesign-services" },
+    { "label": "Servicio de desarrollo web", "to": "/services/website-development" },
+    {
+      "label": "Guía del coste de rediseñar una web",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Caída de tráfico tras un rediseño",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    { "label": "Checklist de propiedad de tu web", "to": "/blog/website-ownership-checklist" },
+    { "label": "Precios", "to": "/pricing" }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex: Directiva 2002/58/CE (ePrivacy), texto consolidado",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219"
+    },
+    {
+      "label": "EUR-Lex: Reglamento (UE) 2016/679 (RGPD)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "Tribunal de Justicia de la UE: comunicado de prensa 125/19, Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    },
+    {
+      "label": "EDPB: Report of the work undertaken by the Cookie Banner Taskforce",
+      "href": "https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf"
+    },
+    {
+      "label": "EUR-Lex: Directiva (UE) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    { "label": "web.dev: Web Vitals", "href": "https://web.dev/articles/vitals" },
+    {
+      "label": "Google Search Central: Site moves with URL changes",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "Google Search Central: Localized versions of your pages",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Gesetze im Internet: § 5 DDG",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+  ],
+  "cta": {
+    "title": "Planifica un rediseño que supere las comprobaciones del lanzamiento",
+    "body": "Envíanos tu web actual y los países donde vendes. Revisaremos tu configuración de consentimiento, la velocidad y las URL, y te enviaremos un presupuesto por escrito del rediseño y del plan de redirecciones."
+  },
+  "translatedAt": "2026-11-29"
+}
