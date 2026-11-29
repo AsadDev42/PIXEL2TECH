@@ -35,6 +35,23 @@ for (const [slug, count] of [
   }
 }
 
+// Stream copies served from jsDelivr (cdn.localFiles) are not deployed either.
+for (const slug of manifest.cdn.localFiles ?? []) {
+  for (const name of manifest.localFiles[slug] ?? []) {
+    await fs.rm(path.join(root, ".output/public/portfolio", slug, "stream", `${name}.mp4`), {
+      force: true,
+    });
+  }
+}
+
+// Project videos in src/lib/project-videos.ts are served from jsDelivr too.
+const projectVideos = await fs.readFile(path.join(root, "src/lib/project-videos.ts"), "utf8");
+for (const [, asset] of projectVideos.matchAll(/from "@\/assets\/([^"]+\.mp4\.asset\.json)"/g)) {
+  const { url } = JSON.parse(await fs.readFile(path.join(root, "src/assets", asset), "utf8"));
+  if (!/^\/media\/[\w-]+\/[\w.-]+\.mp4$/.test(url)) throw new Error(`Unexpected video URL: ${url}`);
+  await fs.rm(path.join(root, ".output/public", url), { force: true });
+}
+
 async function size(dir) {
   let total = 0;
   for (const entry of await fs.readdir(dir, { withFileTypes: true })) {

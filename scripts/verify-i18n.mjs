@@ -109,6 +109,11 @@ test("manifest.json lists exactly the translation files on disk", async () => {
   for (const code of await readdir(dir))
     for (const file of await readdir(new URL(`${code}/`, dir)))
       if (file.endsWith(".json")) onDisk.push(`${code}/${file.slice(0, -5)}`);
+  // String-table pages (strings/pages/<code>/<key>.json) are listed too.
+  const tables = new URL("../src/lib/i18n/strings/pages/", import.meta.url);
+  for (const code of await readdir(tables).catch(() => []))
+    for (const file of await readdir(new URL(`${code}/`, tables)))
+      if (file.endsWith(".json")) onDisk.push(`${code}/${file.slice(0, -5)}`);
   const listed = i18n.TRANSLATIONS.map((t) => `${t.locale}/${i18n.pageKey(t.path)}`);
   assert.deepEqual(listed.sort(), onDisk.sort(), "run npm run i18n:prepare");
 });

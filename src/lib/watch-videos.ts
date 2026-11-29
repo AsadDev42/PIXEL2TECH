@@ -11,10 +11,11 @@ const SECONDS: Record<string, number> = DURATIONS;
 
 /**
  * The repo path a video was measured at. Videos served from jsDelivr or a
- * GitHub release keep their source copy at /portfolio/<slug>/<n>.mp4.
+ * GitHub release keep their source copy at /portfolio/<slug>/<n>.mp4 or
+ * /media/<id>/<name>.mp4.
  */
 function measuredPath(src: string): string {
-  const cdn = /\/public(\/portfolio\/[a-z0-9-]+\/\d+\.mp4)$/.exec(src);
+  const cdn = /\/public(\/(?:portfolio\/[a-z0-9-]+\/\d+|media\/[\w-]+\/[\w.-]+)\.mp4)$/.exec(src);
   if (cdn) return cdn[1]!;
   const release = /\/releases\/download\/[^/]+\/([a-z0-9-]+)-(\d+)\.mp4$/.exec(src);
   if (release) return `/portfolio/${release[1]}/${release[2]}.mp4`;

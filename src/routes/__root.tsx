@@ -269,7 +269,8 @@ function RootShell({ children }: { children: ReactNode }) {
   // language comes from the public URL.
   const publicHref = useRouterState({ select: (state) => state.location.publicHref });
   const { locale } = splitLocalePath(new URL(publicHref, "https://pixel2tech.com").pathname);
-  const dict = locale.code === "en" ? null : use(loadStrings(locale.code));
+  const pagePath = useRouterState({ select: (state) => state.location.pathname });
+  const dict = locale.code === "en" ? null : use(loadStrings(locale.code, pagePath));
   return (
     // The inline boot script adds the theme class to <html> before hydration,
     // so attribute differences here are expected.

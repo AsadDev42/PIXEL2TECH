@@ -2,9 +2,10 @@
 
 ## What is live
 
-English stays on its existing, unprefixed URLs. Nine languages have full
-translations of the 41 commercial pages (home, about, services, pricing, for
-agencies, industries, the five landing pages and every `/services/*` page):
+English stays on its existing, unprefixed URLs. Nine languages translate every
+page of the site except the blog archive: home, about, services, pricing, the
+landing and `/services/*` pages, team pages, contact, help and trust pages,
+the legal pages, every portfolio case study and every `/watch/*` video page.
 
 | Language                   | Code    | URL prefix | Market                            |
 | -------------------------- | ------- | ---------- | --------------------------------- |
@@ -18,8 +19,13 @@ agencies, industries, the five landing pages and every `/services/*` page):
 | Russian                    | `ru`    | `/ru`      | Russian speakers in Europe        |
 | Arabic (right to left)     | `ar`    | `/ar`      | The Arab world                    |
 
-That is 369 localized pages, plus 83 translated blog articles (Europe posts in de, fr, nl, it, es; Hong Kong posts in zh-HK; Japan posts in ja). Other blog posts, portfolio projects, video pages and legal pages stay English
-only: a language prefix on them redirects (301) to the English URL.
+Blog: 83 translated articles (Europe posts in de, fr, nl, it, es; Hong Kong
+posts in zh-HK; Japan posts in ja). Other blog posts stay English only. A
+language prefix on a page with no translation redirects (301) to English.
+
+A page is published in a language only when every string, its title and its
+description are translated, so a visitor never sees a half-English page.
+`docs/i18n-coverage.json` and the `npm run i18n:prepare` log show the counts.
 
 The language set follows the owner's target markets (Europe, Hong Kong, Japan).
 Languages for markets the site does not serve were deliberately left out: thin or
@@ -36,13 +42,21 @@ Every language shows the exact English page. Only the words change.
   301-redirects a prefixed URL to English when that page has no translation.
 - **Text.** A Babel plugin (`config/i18n-jsx-plugin.cjs`) wraps every JSX text,
   every string child and the `alt`/`title`/`aria-label`/`placeholder` of HTML
-  elements in `__t`/`__tx` (`src/lib/i18n/runtime.ts`). On a translated URL these
+  elements in `__t`/`__tx`/`__ta` (`src/lib/i18n/runtime.ts`). On a translated URL these
   look the string up in `src/lib/i18n/strings/<code>.json`; English and any
   string without a translation pass through unchanged.
 - **String tables.** Translators write `strings/parts/<code>-<batch>.json`
   (English string -> translation). `npm run i18n:prepare` (also run before every
-  build) merges them with the header/footer dictionary `chrome.json` into
-  `strings/<code>.json`. Each table loads once per visitor of that language.
+  build) merges them:
+  - batches without a `P` prefix plus the header/footer dictionary `chrome.json`
+    become the shared table `strings/<code>.json` (loaded on every page);
+  - `P` batches hold strings used by one page only. With
+    `src/lib/i18n/page-keys.json` (each page's title, description and visible
+    strings) they become `strings/pages/<code>/<page-key>.json`, loaded only
+    on that page. These pages are added to `manifest.json`.
+- **Text outside components.** JSX built at module level (an FAQ answer kept in
+  a constant) is translated when it renders, and strings inside arrays (text
+  split around links) are translated too (`src/lib/i18n/runtime.ts`).
 - **New or changed English copy.** Run the dev server, then extract the visible
   strings of the changed pages and add the new keys to a parts file for every
   language. `node scripts/collect-i18n-literals.mjs <out.json>` lists every static

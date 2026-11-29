@@ -147,24 +147,62 @@ export async function prepareI18n() {
     const partsDir = path.join(stringsDir, "parts");
     const parts = await readdir(partsDir).catch(() => []);
     const chrome = JSON.parse(await readFile(path.join(directory, "chrome.json"), "utf8"));
+    // Core table (every page): batches without a P prefix plus the header/footer
+    // dictionary. Page tables (strings/pages/<code>/<key>.json): the strings a
+    // single remaining page needs (page-keys.json), from the P batches. A page
+    // is published only when all its strings, its title and its description
+    // are translated, so a visitor never sees a half-English page.
+    const pageKeys = JSON.parse(await readFile(path.join(directory, "page-keys.json"), "utf8"));
+    const pageEntries = {};
+    const sortKeys = (object) =>
+      Object.fromEntries(Object.entries(object).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
+    const { mkdir, rm } = await import("node:fs/promises");
+    await rm(path.join(stringsDir, "pages"), { recursive: true, force: true });
     for (const locale of i18n.LOCALES.filter((item) => item.code !== "en")) {
-      const table = {};
+      const core = {};
+      const extra = {};
       for (const file of parts.filter((name) => name.startsWith(`${locale.code}-`)).sort()) {
+        const batch = file.slice(locale.code.length + 1, -5);
         const part = JSON.parse(await readFile(path.join(partsDir, file), "utf8"));
+        const target = /^P\d/.test(batch) ? extra : core;
         for (const [english, text] of Object.entries(part))
-          if (typeof text === "string" && text.trim()) table[english.trim()] = text;
+          if (typeof text === "string" && text.trim()) target[english.trim()] = text;
       }
       // The reviewed header/footer dictionary wins over batch copies of it.
       for (const [english, byLocale] of Object.entries(chrome))
-        if (byLocale[locale.code]) table[english] = byLocale[locale.code];
-      const sorted = Object.fromEntries(
-        Object.entries(table).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)),
-      );
+        if (byLocale[locale.code]) core[english] = byLocale[locale.code];
       await writeFile(
         path.join(stringsDir, `${locale.code}.json`),
-        JSON.stringify(sorted, null, 2) + "\n",
+        JSON.stringify(sortKeys(core), null, 2) + "\n",
       );
+      const lookup = (english) => core[english] ?? extra[english];
+      await mkdir(path.join(stringsDir, "pages", locale.code), { recursive: true });
+      for (const [sourcePath, page] of Object.entries(pageKeys)) {
+        const title = lookup(page.title);
+        const description = lookup(page.description);
+        if (!title || !description || !page.keys.every((key) => lookup(key))) continue;
+        const table = {};
+        for (const key of [page.title, page.description, ...page.keys])
+          if (!core[key]) table[key] = extra[key];
+        await writeFile(
+          path.join(stringsDir, "pages", locale.code, `${i18n.pageKey(sourcePath)}.json`),
+          JSON.stringify(sortKeys(table)) + "\n",
+        );
+        pageEntries[`${locale.code}/${i18n.pageKey(sourcePath)}`] = {
+          nav: title,
+          translatedAt: "2026-11-29",
+          title,
+          description,
+        };
+      }
     }
+    // Add the string-table pages to the manifest written above.
+    const manifestFile = path.join(directory, "manifest.json");
+    const manifest = JSON.parse(await readFile(manifestFile, "utf8"));
+    await writeFile(
+      manifestFile,
+      JSON.stringify(sortKeys({ ...manifest, ...pageEntries }), null, 2) + "\n",
+    );
     await writeFile(
       path.join(root, "docs/i18n-coverage.json"),
       JSON.stringify(
@@ -174,7 +212,7 @@ export async function prepareI18n() {
       ) + "\n",
     );
     console.log(
-      `i18n: ${pages.length} English URLs, ${coverage.length + 1} locales, ${translated.length} published translations.`,
+      `i18n: ${pages.length} English URLs, ${coverage.length + 1} locales, ${translated.length} translated documents, ${Object.keys(pageEntries).length} string-table pages.`,
     );
     return { pages, coverage, source };
   } finally {

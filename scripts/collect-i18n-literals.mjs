@@ -29,7 +29,10 @@ const found = new Set();
 const collector = () => ({
   visitor: {
     CallExpression(p) {
-      if (p.node.callee.type === "Identifier" && p.node.callee.name === "__t") {
+      if (
+        p.node.callee.type === "Identifier" &&
+        (p.node.callee.name === "__t" || p.node.callee.name === "__ta")
+      ) {
         const arg = p.node.arguments[0];
         if (arg?.type === "StringLiteral") found.add(arg.value.replace(/\s+/g, " ").trim());
       }

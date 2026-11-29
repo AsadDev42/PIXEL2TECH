@@ -5,7 +5,7 @@
  *
  * - JSX text            ->  {__t("text")}
  * - {expression} child  ->  {__tx(expression)}  (strings translated, the rest passed through)
- * - alt/title/aria-label/placeholder strings on elements -> translated
+ * - alt/title/aria-label/placeholder strings on elements -> {__ta(...)} (always a string)
  */
 const ATTRS = new Set(["alt", "title", "aria-label", "placeholder"]);
 const SKIP_PARENTS = new Set(["script", "style", "code", "pre"]);
@@ -43,7 +43,7 @@ module.exports = function i18nJsx({ types: t }) {
     node &&
     node.type === "CallExpression" &&
     node.callee.type === "Identifier" &&
-    (node.callee.name === "__t" || node.callee.name === "__tx");
+    ["__t", "__tx", "__ta"].includes(node.callee.name);
 
   return {
     name: "i18n-jsx",
@@ -57,6 +57,7 @@ module.exports = function i18nJsx({ types: t }) {
               [
                 t.importSpecifier(t.identifier("__t"), t.identifier("__t")),
                 t.importSpecifier(t.identifier("__tx"), t.identifier("__tx")),
+                t.importSpecifier(t.identifier("__ta"), t.identifier("__ta")),
               ],
               t.stringLiteral("@/lib/i18n/runtime"),
             ),
@@ -95,7 +96,8 @@ module.exports = function i18nJsx({ types: t }) {
           return;
         if (path.parent.type === "JSXElement" && SKIP_PARENTS.has(parentName(path))) return;
         state.i18nUsed = true;
-        path.node.expression = t.callExpression(t.identifier("__tx"), [expr]);
+        const fn = path.parent.type === "JSXAttribute" ? "__ta" : "__tx";
+        path.node.expression = t.callExpression(t.identifier(fn), [expr]);
       },
       JSXAttribute(path, state) {
         const name = path.node.name.name;
@@ -105,7 +107,7 @@ module.exports = function i18nJsx({ types: t }) {
         if (!value || value.type !== "StringLiteral" || !/\p{L}/u.test(value.value)) return;
         state.i18nUsed = true;
         path.node.value = t.jsxExpressionContainer(
-          t.callExpression(t.identifier("__t"), [t.stringLiteral(value.value)]),
+          t.callExpression(t.identifier("__ta"), [t.stringLiteral(value.value)]),
         );
       },
     },

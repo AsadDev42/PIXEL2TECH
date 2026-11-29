@@ -110,7 +110,9 @@ function numberedVideos(
     counts[o] += 1;
     return {
       src: localFiles[slug]?.[n - 1]
-        ? `/portfolio/${slug}/stream/${localFiles[slug][n - 1]}.mp4`
+        ? videoHost.cdn.localFiles.includes(slug)
+          ? `${videoHost.cdn.baseUrl}/${slug}/stream/${localFiles[slug][n - 1]}.mp4`
+          : `/portfolio/${slug}/stream/${localFiles[slug][n - 1]}.mp4`
         : Object.hasOwn(videoHost.collections, slug)
           ? `${videoHost.baseUrl}/${slug}-${n}.mp4`
           : Object.hasOwn(videoHost.cdn.collections, slug)

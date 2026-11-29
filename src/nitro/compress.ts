@@ -75,7 +75,13 @@ async function withHtmlCaching(req: Request, res: Response): Promise<Response> {
     "SHA-1",
     new TextEncoder().encode(html.replace(RENDER_STAMP, "u:0")),
   );
-  const tag = `W/"${[...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("")}"`;
+  // Keep a validator the app already set; otherwise derive one from the HTML.
+  const upstream = res.headers.get("etag");
+  const tag = upstream
+    ? upstream.startsWith("W/")
+      ? upstream
+      : `W/${upstream}`
+    : `W/"${[...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("")}"`;
   headers.set("etag", tag);
   addVary(headers);
   const match = req.headers.get("if-none-match");

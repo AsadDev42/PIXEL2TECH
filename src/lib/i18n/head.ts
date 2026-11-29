@@ -30,14 +30,20 @@ export async function localizeHead(head: unknown, ctx: unknown): Promise<unknown
   const result = head as NonNullable<Head>;
   const path = (match?.pathname ?? "/").replace(/\/$/, "") || "/";
   const doc = localizedMeta(locale, path);
-  const dict = await loadStrings(code);
+  const dict = await loadStrings(code, path);
   const tr = (text?: string) => (text ? (dict[text.trim()] ?? text) : text);
+  // Route titles end in "| Pixel2Tech"; the tables hold the part before it.
+  const trTitle = (text: string) => {
+    const match = /^(.*?)(\s*\|\s*Pixel2Tech)?$/.exec(text);
+    const core = match?.[1] ?? text;
+    return `${tr(core) ?? core}${match?.[2] ?? ""}`;
+  };
   const url = `${SITE.url}${localizedPath(locale, path)}`;
 
   return {
     ...result,
     meta: result.meta?.map((tag) => {
-      if (tag.title) return { title: doc ? `${doc.title} | Pixel2Tech` : tr(tag.title) };
+      if (tag.title) return { title: doc ? `${doc.title} | Pixel2Tech` : trTitle(tag.title) };
       const key = tag.name ?? tag.property;
       if (key === "description" || key === "og:description" || key === "twitter:description")
         return { ...tag, content: doc?.description ?? tr(tag.content) };
