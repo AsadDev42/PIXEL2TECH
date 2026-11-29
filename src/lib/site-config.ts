@@ -39,6 +39,13 @@ export const SITE = {
     "Singapore",
     "Malaysia",
     "Peru",
+    // European and Asian markets the owner targets from November 2026.
+    "Germany",
+    "Netherlands",
+    "France",
+    "Ireland",
+    "Hong Kong",
+    "Japan",
   ],
   /** The four markets named in page copy. */
   primaryMarkets: ["United States", "United Kingdom", "Canada", "European Union"],

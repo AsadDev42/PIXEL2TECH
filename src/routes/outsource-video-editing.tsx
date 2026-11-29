@@ -49,7 +49,7 @@ export const Route = createFileRoute("/outsource-video-editing")({
   head: () => {
     const head = businessHead(
       PATH,
-      "Outsource Video Editing for Agencies & Creators",
+      "Outsource Video Editing Services for Agencies",
       "Outsource video editing for YouTube, podcasts, reels and wedding films. Send your footage, agree the brief and get a fixed quote from Pixel2Tech.",
     );
     return { ...head, scripts: [...head.scripts, faqJsonLd(FAQS)] };
