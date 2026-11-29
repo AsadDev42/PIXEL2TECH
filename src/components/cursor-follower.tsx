@@ -16,6 +16,7 @@ export function CursorFollower() {
   const ripplesRef = useRef<HTMLDivElement>(null);
   const [enabled, setEnabled] = useState(false);
   const showRef = useRef<(() => void) | null>(null);
+  const raiseRef = useRef<(() => void) | null>(null);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
 
   // Route changes can swallow the pointer events that keep the cursor visible
@@ -23,6 +24,12 @@ export function CursorFollower() {
   useEffect(() => {
     showRef.current?.();
   }, [pathname]);
+
+  // The cursor layers only exist after `enabled` renders them; put them in
+  // the top layer as soon as they do.
+  useEffect(() => {
+    if (enabled) raiseRef.current?.();
+  }, [enabled]);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -159,6 +166,43 @@ export function CursorFollower() {
       if (document.visibilityState === "visible") showRef.current?.();
     };
 
+    // Modal dialogs and popovers render in the browser's top layer, above any
+    // z-index, which hid the cursor under them. The cursor layers are manual
+    // popovers, so they live in the top layer too; whenever something else
+    // opens there, re-show them so they sit on top of it again.
+    const layers = () =>
+      [ripplesRef.current, rootRef.current].filter(
+        (el): el is HTMLDivElement => !!el && typeof el.showPopover === "function",
+      );
+    const raise = () => {
+      for (const el of layers()) {
+        try {
+          if (el.matches(":popover-open")) el.hidePopover();
+          el.showPopover();
+        } catch {
+          // Unsupported or detached: the z-index fallback still applies.
+        }
+      }
+    };
+    raiseRef.current = raise;
+    raise();
+    const topLayerWatch = new MutationObserver((records) => {
+      if (records.some((r) => r.target instanceof HTMLDialogElement && r.target.open)) raise();
+    });
+    topLayerWatch.observe(document.body, {
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["open"],
+    });
+    const onToggle = (e: Event) => {
+      const t = e.target;
+      if (t instanceof HTMLElement && !layers().includes(t as HTMLDivElement)) {
+        if ((e as ToggleEvent).newState === "open") requestAnimationFrame(raise);
+      }
+    };
+    document.addEventListener("toggle", onToggle, true);
+    document.addEventListener("fullscreenchange", raise);
+
     start();
     window.addEventListener("pageshow", onReturn);
     document.addEventListener("visibilitychange", onReturn);
@@ -172,6 +216,10 @@ export function CursorFollower() {
     return () => {
       if (raf) cancelAnimationFrame(raf);
       running = false;
+      raiseRef.current = null;
+      topLayerWatch.disconnect();
+      document.removeEventListener("toggle", onToggle, true);
+      document.removeEventListener("fullscreenchange", raise);
       root.classList.remove("p2t-cursor");
       window.removeEventListener("pageshow", onReturn);
       document.removeEventListener("visibilitychange", onReturn);
@@ -196,9 +244,16 @@ export function CursorFollower() {
           html.p2t-cursor textarea,
           html.p2t-cursor [contenteditable],
           html.p2t-cursor iframe{cursor:auto !important}
+          html.p2t-cursor ::backdrop{cursor:none !important}
         }
+        /* Both layers are manual popovers (top layer); undo the UA popover box. */
+        .p2t-cursor-root, .p2t-cursor-ripples{
+          margin: 0; padding: 0; border: 0; background: none;
+          overflow: visible; color: inherit;
+        }
+        .p2t-cursor-root::backdrop, .p2t-cursor-ripples::backdrop{ display: none; }
         .p2t-cursor-root{
-          position: fixed; left: 0; top: 0; z-index: 10000;
+          position: fixed; inset: 0 auto auto 0; z-index: 10000;
           width: 0; height: 0;
           pointer-events: none;
           opacity: 0;
@@ -226,7 +281,10 @@ export function CursorFollower() {
           transition: opacity .18s ease, transform .25s cubic-bezier(.34,1.56,.64,1);
         }
         .p2t-cursor-root[data-media="1"] .p2t-cursor-tag{ opacity: 1; transform: none; }
-        .p2t-cursor-ripples{ position: fixed; inset: 0; z-index: 9999; pointer-events: none; }
+        .p2t-cursor-ripples{
+          position: fixed; inset: 0; width: 100vw; height: 100vh;
+          z-index: 9999; pointer-events: none;
+        }
         .p2t-cursor-ripple{
           position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px;
           border-radius: 999px; border: 2px solid #1E90FF;
@@ -237,10 +295,11 @@ export function CursorFollower() {
           to{ transform: scale(1.4); opacity: 0; }
         }
       `}</style>
-      <div ref={ripplesRef} aria-hidden className="p2t-cursor-ripples" />
+      <div ref={ripplesRef} aria-hidden popover="manual" className="p2t-cursor-ripples" />
       <div
         ref={rootRef}
         aria-hidden
+        popover="manual"
         data-hover="0"
         data-media="0"
         data-down="0"
