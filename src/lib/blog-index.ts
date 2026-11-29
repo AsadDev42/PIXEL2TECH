@@ -41,6 +41,7 @@ const POSTS = [
     img: "/blog/covers/best-video-editing-companies-europe.jpg",
     imgAlt: "Video editing timeline and color wheels on a laptop screen in a dark room",
     related: [
+      "subtitles-captions-ads-watch-time",
       "how-to-outsource-video-editing",
       "how-to-brief-a-video-editor-first-cut",
       "video-editing-handover-checklist",
@@ -58,6 +59,7 @@ const POSTS = [
     img: "/blog/covers/best-branding-agencies-europe.jpg",
     imgAlt: "A fan deck of colorful paper swatches arranged in a spectrum",
     related: [
+      "how-to-name-service-business-memorable",
       "brand-identity-process-for-startups",
       "brand-guidelines-for-small-business",
       "logo-design-cost",
@@ -75,6 +77,7 @@ const POSTS = [
     img: "/blog/covers/wedding-video-editing-outsourcing-europe.jpg",
     imgAlt: "Photographer filming a couple in a narrow Venetian alleyway",
     related: [
+      "subtitles-captions-ads-watch-time",
       "how-to-outsource-video-editing",
       "video-editing-handover-checklist",
       "choose-music-service-video-copyright",
@@ -92,6 +95,7 @@ const POSTS = [
     img: "/blog/covers/video-editing-agency-vs-freelancer.jpg",
     imgAlt: "Editor wearing headphones cutting a video on a computer in a dark room",
     related: [
+      "subtitles-captions-ads-watch-time",
       "how-to-outsource-video-editing",
       "how-to-brief-a-video-editor-first-cut",
       "video-editing-handover-checklist",
@@ -126,6 +130,7 @@ const POSTS = [
     img: "/blog/covers/website-redesign-checklist-europe.jpg",
     imgAlt: "Hand-drawn website wireframe on paper with an orange pen on a desk",
     related: [
+      "selling-dubai-qatar-website-gulf-buyers",
       "website-traffic-drop-after-redesign",
       "website-redesign-cost-small-business",
       "website-ownership-checklist",
@@ -241,6 +246,7 @@ const POSTS = [
     img: "/blog/covers/web-design-agency-vs-freelancer.jpg",
     imgAlt: "A man and a woman working on a laptop at a cafe table",
     related: [
+      "selling-dubai-qatar-website-gulf-buyers",
       "compare-website-development-quotes",
       "website-brief-accurate-developer-quotes",
       "how-to-outsource-web-development",
@@ -258,6 +264,7 @@ const POSTS = [
     img: "/blog/covers/branding-agency-vs-freelancer.jpg",
     imgAlt: "Four colleagues gathered around a laptop at a table in a bright studio",
     related: [
+      "how-to-name-service-business-memorable",
       "brand-identity-process-for-startups",
       "brief-brand-designer-first-concepts",
       "logo-design-cost",
@@ -275,6 +282,7 @@ const POSTS = [
     img: "/blog/covers/best-web-design-agencies-europe.jpg",
     imgAlt: "Tablet on a wooden desk showing a website with image cards",
     related: [
+      "selling-dubai-qatar-website-gulf-buyers",
       "website-redesign-cost-small-business",
       "website-traffic-drop-after-redesign",
       "web-design-and-seo-company",
@@ -343,6 +351,7 @@ const POSTS = [
     img: "/blog/covers/bilingual-website-hong-kong.jpg",
     imgAlt: "Hong Kong skyline across Victoria Harbour in golden hour light",
     related: [
+      "selling-new-jersey-website",
       "website-project-brief-for-service-business",
       "website-development-cost",
       "homepage-above-the-fold-service-website",
@@ -360,6 +369,7 @@ const POSTS = [
     img: "/blog/covers/website-design-german-market.jpg",
     imgAlt: "Brick buildings beside a river under a white sky",
     related: [
+      "selling-new-jersey-website",
       "selling-spain-italy-website",
       "website-project-brief-for-service-business",
       "website-redesign-cost-small-business",
@@ -377,6 +387,7 @@ const POSTS = [
     img: "/blog/covers/brand-guidelines-multi-country.jpg",
     imgAlt: "Colour swatch book beside logo sketches on a tablet",
     related: [
+      "how-to-name-service-business-memorable",
       "brand-guidelines-for-small-business",
       "how-to-find-your-brand-voice",
       "brand-identity-process-for-startups",
@@ -428,6 +439,7 @@ const POSTS = [
     img: "/blog/covers/website-design-japanese-customers.jpg",
     imgAlt: "Narrow street in Tokyo seen from stone stairs under cherry blossoms",
     related: [
+      "selling-new-jersey-website",
       "website-project-brief-for-service-business",
       "homepage-above-the-fold-service-website",
       "contact-pages-that-convert",
@@ -513,6 +525,7 @@ const POSTS = [
     img: "/blog/covers/european-accessibility-act-website-checklist.jpg",
     imgAlt: "Person using a braille writer",
     related: [
+      "web-design-and-seo-company",
       "ada-website-compliance-small-business",
       "shopify-european-accessibility-act",
       "shopify-ada-compliance-checklist",
@@ -683,6 +696,7 @@ const POSTS = [
     img: "/blog/covers/whatsapp-business-api-uk-setup.jpg",
     imgAlt: "A business owner replying to customer messages on a smartphone",
     related: [
+      "automate-handover-sales-to-delivery",
       "whatsapp-business-api-setup-guide",
       "automate-lead-follow-up",
       "ai-chat-support-automate-vs-keep-human",
@@ -700,6 +714,7 @@ const POSTS = [
     img: "/blog/covers/short-form-video-ads-best-practices.jpg",
     imgAlt: "A smartphone on a tripod filming a vertical video ad",
     related: [
+      "ad-creative-testing-small-budgets",
       "short-form-video-hooks-first-three-seconds",
       "subtitles-captions-ads-watch-time",
       "video-deliverables-aspect-ratio-brief",
@@ -784,6 +799,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/website-brief-accurate-developer-quotes.jpg?v=20261121-cover",
     imgAlt: "A developer reading a website project brief on a laptop in a dark office",
+    related: ["web-design-and-seo-company"],
   },
   {
     slug: "seo-voice-search-answer-questions",
@@ -808,6 +824,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/ai-email-summaries-client-threads-next-steps.jpg?v=20261121-cover",
     imgAlt: "A long client email thread with summaries on a laptop in a dark office",
+    related: ["ai-lead-qualification-before-first-call"],
   },
   {
     slug: "automating-invoice-reminders-get-paid-faster",
@@ -820,6 +837,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/automating-invoice-reminders-get-paid-faster.jpg?v=20261121-cover",
     imgAlt: "Invoices and payment reminders on a laptop on a tidy desk in a dark office",
+    related: ["automate-handover-sales-to-delivery"],
   },
   {
     slug: "wordpress-image-optimisation-speed-pages",
@@ -832,6 +850,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-image-optimisation-speed-pages.jpg?v=20261121-cover",
     imgAlt: "A WordPress dashboard with an optimised image library on a laptop in a dark office",
+    related: ["wordpress-monthly-maintenance-tasks"],
   },
   {
     slug: "service-website-footer-trust-visitors",
@@ -844,6 +863,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/service-website-footer-trust-visitors.jpg?v=20261121-cover",
     imgAlt: "A service website footer with contact details on a laptop in a dark office",
+    related: ["web-design-and-seo-company"],
   },
   {
     slug: "choose-music-service-video-copyright",
@@ -868,6 +888,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/segment-email-list-right-message-right-customer.jpg?v=20261121-cover",
     imgAlt: "An email inbox with organised folders on a laptop on a dark desk",
+    related: ["monthly-email-newsletter-service-businesses"],
   },
   {
     slug: "client-reporting-dashboard-prove-work-monthly",
@@ -880,6 +901,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/client-reporting-dashboard-prove-work-monthly.jpg?v=20261121-cover",
     imgAlt: "A client reporting dashboard with charts on a laptop in a dark office",
+    related: ["customer-portal-customers-actually-use"],
   },
   {
     slug: "brief-brand-designer-first-concepts",
@@ -904,6 +926,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-backup-routine-business-owners-weekly.jpg?v=20261121-cover",
     imgAlt: "A WordPress dashboard on a laptop with a security shield",
+    related: ["wordpress-monthly-maintenance-tasks"],
   },
   {
     slug: "earn-backlinks-service-business-without-buying",
@@ -929,6 +952,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/train-ai-assistant-business-faqs.jpg?v=20261121-cover",
     imgAlt: "An AI chatbot answering customer questions on a laptop",
+    related: ["ai-lead-qualification-before-first-call"],
   },
   {
     slug: "automating-review-requests-happy-customers",
@@ -942,6 +966,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/automating-review-requests-happy-customers.jpg?v=20261121-cover",
     imgAlt: "A happy customer leaving a five star review on a phone",
+    related: ["automate-handover-sales-to-delivery"],
   },
   {
     slug: "homepage-above-the-fold-service-website",
@@ -978,6 +1003,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/referral-email-happy-customers-forward.jpg?v=20261121-cover",
     imgAlt: "A happy customer forwarding an email on a phone",
+    related: ["monthly-email-newsletter-service-businesses"],
   },
   {
     slug: "rebuild-custom-tool-vs-patch-again",
@@ -990,6 +1016,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/rebuild-custom-tool-vs-patch-again.jpg?v=20261121-cover",
     imgAlt: "A developer reviewing a custom tool dashboard",
+    related: ["customer-portal-customers-actually-use"],
   },
   {
     slug: "wordpress-staging-sites-test-changes-safely",
@@ -1002,6 +1029,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-staging-sites-test-changes-safely.jpg?v=20261121-cover",
     imgAlt: "A developer testing website changes on a staging copy",
+    related: ["wordpress-monthly-maintenance-tasks"],
   },
   {
     slug: "present-logo-concepts-clients-approve-faster",
@@ -1062,6 +1090,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/ai-image-tools-service-business-marketing.jpg?v=20261113-reference",
     imgAlt: "Branded cover with a person using a laptop touchpad",
+    related: ["ai-lead-qualification-before-first-call"],
   },
   {
     slug: "shared-inbox-routine-customer-messages",
@@ -1098,6 +1127,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/email-subject-lines-get-opened-service-businesses.jpg?v=20261113-reference",
     imgAlt: "Branded cover with a person pointing at a laptop screen",
+    related: ["monthly-email-newsletter-service-businesses"],
   },
   {
     slug: "internal-knowledge-base-stop-repeat-questions",
@@ -1110,6 +1140,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/internal-knowledge-base-stop-repeat-questions.jpg?v=20261113-reference",
     imgAlt: "Branded cover with colleagues working together on laptops",
+    related: ["customer-portal-customers-actually-use"],
   },
   {
     slug: "choose-wordpress-theme-not-slow-site",
@@ -1122,6 +1153,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/choose-wordpress-theme-not-slow-site.jpg?v=20261113-reference",
     imgAlt: "Branded cover with a laptop displaying code on a white desk",
+    related: ["speed-up-slow-wordpress-site-checklist"],
   },
   {
     slug: "portfolio-pieces-win-clients-show-leave-out",
@@ -1218,6 +1250,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/how-to-scope-custom-web-app-first-version.jpg?v=3",
     imgAlt: "A hand sketching web app screen wireframes on paper",
+    related: ["internal-tools-team-actually-use"],
   },
   {
     slug: "wordpress-security-basics-business-owners",
@@ -1230,6 +1263,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-security-basics-business-owners.jpg?v=3",
     imgAlt: "A padlock resting on a laptop keyboard",
+    related: ["speed-up-slow-wordpress-site-checklist"],
   },
 
   {
@@ -1303,6 +1337,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/speed-up-slow-wordpress-site-checklist.jpg?v=3",
     imgAlt: "A laptop showing a website loading with a stopwatch beside it",
+    related: ["wordpress-plugin-updates-safe-routine"],
   },
   {
     slug: "how-to-name-service-business-memorable",
@@ -1485,6 +1520,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/custom-quote-calculator-service-websites.jpg?v=3",
     imgAlt: "A small business owner reviewing a price quote on a laptop",
+    related: ["internal-tools-team-actually-use"],
   },
   {
     slug: "selling-peru-website-latin-american-buyers",
@@ -1563,6 +1599,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-plugin-updates-safe-routine.jpg?v=3",
     imgAlt: "WordPress PHP code on a dark screen",
+    related: ["speed-up-slow-wordpress-site-checklist"],
   },
   {
     slug: "brand-photography-brief-consistent-channels",
@@ -1625,6 +1662,7 @@ const POSTS = [
     img: "/blog/covers/customer-portal-customers-actually-use.jpg?v=3",
     imgAlt: "Analytics dashboard on a laptop screen",
     related: [
+      "internal-tools-team-actually-use",
       "custom-booking-platform-vs-off-the-shelf-software",
       "custom-web-app-development-cost",
     ],
@@ -1757,6 +1795,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-monthly-maintenance-tasks.jpg?v=3",
     imgAlt: "The WordPress plugin installation screen",
+    related: ["wordpress-plugin-updates-safe-routine"],
   },
   {
     slug: "email-list-growth-without-discounts-service-businesses",
@@ -2303,10 +2342,10 @@ const POSTS = [
     img: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=70",
     imgAlt: "Team collaborating on product strategy and business goals",
     related: [
+      "future-of-digital-products-startup-systems",
       "digital-product-is-more-than-software",
       "why-businesses-need-better-systems",
       "20-common-technology-mistakes-businesses-make-2026",
-      "why-modern-brands-need-an-ai-ops-layer",
     ],
   },
   {
@@ -2322,10 +2361,10 @@ const POSTS = [
     img: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1600&q=70",
     imgAlt: "Modern workspace with digital devices representing product strategy",
     related: [
+      "future-of-digital-products-startup-systems",
       "why-businesses-need-better-systems",
       "20-common-technology-mistakes-businesses-make-2026",
       "why-modern-brands-need-an-ai-ops-layer",
-      "is-ai-worth-the-investment",
     ],
   },
   {
@@ -2341,10 +2380,10 @@ const POSTS = [
     img: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=70",
     imgAlt: "Team collaborating on a complex technology strategy in a modern office",
     related: [
+      "future-of-digital-products-startup-systems",
       "why-businesses-need-better-systems",
       "ai-meeting-assistants-business-guide",
       "biggest-seo-mistakes-businesses-make-2026",
-      "why-modern-brands-need-an-ai-ops-layer",
     ],
   },
   {
@@ -2360,10 +2399,10 @@ const POSTS = [
     img: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=70",
     imgAlt: "Complex electronic circuit board representing connected business systems",
     related: [
+      "digital-product-is-more-than-software",
       "ai-meeting-assistants-business-guide",
       "biggest-seo-mistakes-businesses-make-2026",
       "why-digital-marketing-agencies-lose-clients",
-      "why-modern-brands-need-an-ai-ops-layer",
     ],
   },
   {
@@ -2572,6 +2611,7 @@ const POSTS = [
     time: "9:00 am",
     author: "Pixel2Tech Team",
     img: stock("1559526324-4b87b5e36e44"),
+    related: ["digital-product-is-more-than-software"],
   },
   {
     slug: "kling-o1-guide",
@@ -2594,6 +2634,7 @@ const POSTS = [
     time: "9:00 am",
     author: "Pixel2Tech Editorial Team",
     img: stock("1542744173-8e7e53415bb0"),
+    related: ["digital-product-is-more-than-software"],
   },
   {
     slug: "bots-outnumber-humans-online-2026-website-security",
@@ -3060,6 +3101,7 @@ const POSTS = [
     img: "/blog/covers/ugc-ads-for-shopify-brands.jpg?v=2",
     imgAlt: "Creator filming a product demo on a smartphone mounted on a small tripod",
     related: [
+      "ad-creative-testing-small-budgets",
       "meta-ads-creative-testing-small-budget",
       "beauty-brand-ad-creative",
       "shopify-product-video-guide",
@@ -3077,6 +3119,7 @@ const POSTS = [
     img: "/blog/covers/beauty-brand-ad-creative.jpg?v=2",
     imgAlt: "Close-up of a brow product being applied, framed for a vertical social ad",
     related: [
+      "ad-creative-testing-small-budgets",
       "meta-ads-creative-testing-small-budget",
       "ugc-ads-for-shopify-brands",
       "shopify-product-video-guide",
