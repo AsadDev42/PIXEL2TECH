@@ -11,10 +11,10 @@ export const SITE = {
   shortDescription:
     "Pixel2Tech is a creative and web studio based in Lahore, Pakistan, working with businesses worldwide, including the United States, United Kingdom, Canada and Europe. We design brands, build websites and apps, produce video and automate busywork.",
   email: "sales@pixel2tech.com",
-  phoneDisplay: "+92 317 7475233",
-  phoneE164: "+923177475233",
+  phoneDisplay: "+92 317 7475212",
+  phoneE164: "+923177475212",
   whatsappUrl:
-    "https://api.whatsapp.com/send/?phone=923177475233&text&type=phone_number&app_absent=0",
+    "https://api.whatsapp.com/send/?phone=923177475212&text&type=phone_number&app_absent=0",
   location: "Lahore, Pakistan",
   locationLine:
     "Based in Lahore, Pakistan, working with clients worldwide, including the US, UK, Canada and EU",
