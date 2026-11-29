@@ -37,15 +37,14 @@ export function LanguageSwitcher() {
       <button
         ref={button}
         type="button"
-        className="language-trigger"
+        className="inline-flex h-11 shrink-0 items-center justify-center gap-1 rounded-full border border-border px-3 text-xs font-semibold uppercase text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         aria-label={`${ui.language}: ${locale.native}`}
+        title={locale.native}
         aria-haspopup="dialog"
         onClick={() => dialog.current?.showModal()}
       >
-        <Globe size={20} aria-hidden="true" />
-        <span lang={locale.code} dir={locale.dir}>
-          {locale.native}
-        </span>
+        <Globe className="h-4 w-4" aria-hidden="true" />
+        <span aria-hidden="true">{locale.segment.split("-")[0]}</span>
       </button>
       <dialog
         ref={dialog}

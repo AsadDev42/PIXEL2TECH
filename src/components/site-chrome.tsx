@@ -887,6 +887,7 @@ export function SiteNav() {
           </nav>
 
           <div className="flex shrink-0 items-center justify-end gap-2 sm:gap-3">
+            <LanguageSwitcher />
             <ThemeToggle />
             <button
               type="button"
@@ -1420,7 +1421,6 @@ function WhatsAppButton() {
 export function FloatingContactControls() {
   return (
     <div className="floating-contact-controls" dir="ltr">
-      <LanguageSwitcher />
       <WhatsAppButton />
     </div>
   );

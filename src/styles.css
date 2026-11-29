@@ -839,27 +839,6 @@ svg {
   align-items: flex-end;
   gap: 0.5rem;
 }
-.language-trigger {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  min-height: 3.5rem;
-  max-width: min(16rem, calc(100vw - 2rem));
-  padding: 0.75rem 1rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--background);
-  color: var(--foreground);
-  box-shadow: 0 4px 24px #0002;
-  cursor: pointer;
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-.language-trigger:hover {
-  background: var(--muted);
-}
-.language-trigger:focus-visible,
 .language-dialog a:focus-visible,
 .language-dialog button:focus-visible {
   outline: 2px solid var(--primary);
@@ -867,11 +846,11 @@ svg {
 }
 .language-dialog {
   position: fixed;
-  inset: auto max(1rem, env(safe-area-inset-right))
-    max(8.5rem, calc(env(safe-area-inset-bottom) + 7.5rem)) auto;
+  /* Opens under the header button it belongs to. */
+  inset: 4.5rem max(1rem, env(safe-area-inset-right)) auto auto;
   margin: 0;
   width: min(23rem, calc(100vw - 2rem));
-  max-height: calc(100dvh - 10rem);
+  max-height: calc(100dvh - 6rem);
   padding: 0;
   overflow: auto;
   overscroll-behavior: contain;
@@ -958,4 +937,8 @@ html[dir="rtl"] h1 {
   .language-dialog {
     right: max(1.5rem, env(safe-area-inset-right));
   }
+}
+/* Right-to-left pages put the header buttons on the left, so the list opens there. */
+html[dir="rtl"] .language-dialog {
+  inset: 4.5rem auto auto max(1rem, env(safe-area-inset-left));
 }
