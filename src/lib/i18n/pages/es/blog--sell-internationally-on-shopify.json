@@ -1,0 +1,245 @@
+{
+  "kind": "article",
+  "path": "/blog/sell-internationally-on-shopify",
+  "nav": "Vender internacionalmente con Shopify",
+  "title": "Vender internacionalmente con Shopify: aranceles e IVA",
+  "description": "Cómo vender internacionalmente con Shopify: Markets, precios locales, DDP o DDU, IOSS hasta 150 EUR, IVA británico hasta 135 GBP y de minimis en EE. UU.",
+  "heading": "Cómo vender internacionalmente con Shopify: Markets, aranceles e IVA",
+  "intro": "Configuración de Shopify Markets, precios locales, DDP frente a DDU, IOSS de la UE hasta 150 EUR, IVA del Reino Unido hasta 135 GBP y el fin del de minimis en EE. UU., con una checklist de lanzamiento.",
+  "keyTakeaways": [
+    "Vender internacionalmente con Shopify significa tener una sola tienda con Shopify Markets: un mercado por región con sus propios precios, moneda, idioma y configuración de aranceles, respaldado por los registros fiscales correctos.",
+    "El checkout en moneda local necesita Shopify Payments o Adyen. Los precios por mercado y los ajustes porcentuales funcionan en todos los planes.",
+    "Envía con DDP siempre que puedas. Shopify puede cobrar los aranceles en el checkout si tus productos tienen códigos HS y tu transportista admite etiquetas DDP; Managed Markets traspasa todo el trabajo a Global-e como merchant of record.",
+    "Los pedidos a la UE de 150 EUR o menos pueden usar el IOSS, y desde el 1 de julio de 2026 se les aplica un arancel aduanero de 3 EUR por artículo. En los pedidos al Reino Unido de 135 GBP o menos, el vendedor debe registrarse en el IVA británico y cobrarlo en el checkout.",
+    "A septiembre de 2026, EE. UU. no tiene de minimis libre de aranceles: la CBP lo suspendió para todos los países desde el 29 de agosto de 2025, así que cualquier paquete que entre en EE. UU. puede pagar aranceles."
+  ],
+  "sections": [
+    {
+      "heading": "¿Cómo se vende internacionalmente con Shopify?",
+      "definition": "Gestionas una sola tienda con Shopify Markets, creas un mercado por región (por ejemplo Reino Unido, UE y EE. UU.), fijas precios y monedas locales, decides quién paga los aranceles (DDP o DDU), te registras en los impuestos que exige cada destino (IOSS en la UE, IVA en el Reino Unido, aranceles en EE. UU.) y traduces las páginas que los compradores leen antes de pagar.",
+      "paragraphs": [
+        "Esta guía es para marcas de EE. UU. que abren Reino Unido y la UE, y para marcas británicas o europeas que quieren vender internacionalmente con Shopify en Estados Unidos. La configuración de Shopify es la misma en las dos direcciones. Las normas fiscales no lo son, y tres de ellas cambiaron entre 2025 y 2026. Resuelve primero los impuestos y los aranceles, porque son los que deciden tus precios."
+      ]
+    },
+    {
+      "heading": "¿Cómo se configura Shopify Markets para Reino Unido, la UE y EE. UU.?",
+      "paragraphs": [
+        "Shopify Markets está en Configuración > Mercados. Cada mercado es un grupo de países que comparten moneda, lista de precios, idioma y dominio. Una primera configuración sensata tiene tres: tu país, un mercado que comparta tu idioma y la UE como un solo mercado que más adelante divides por países."
+      ],
+      "bullets": [
+        "Crea el mercado y añade sus países (para una marca de EE. UU.: primero Reino Unido, después la UE).",
+        "Fija la moneda del mercado y elige entre conversión automática y precios fijos por producto.",
+        "Asigna un dominio o una subcarpeta, por ejemplo example.com/en-gb o example.com/de.",
+        "Publica los idiomas que necesita ese mercado y revisa cada página traducida antes del lanzamiento.",
+        "Activa el cobro de aranceles e impuestos de importación en los países a los que enviarás con DDP.",
+        "Añade códigos HS y país de origen a cada producto que vayas a enviar al extranjero.",
+        "Crea tarifas de envío para el mercado en lugar de copiar las nacionales."
+      ]
+    },
+    {
+      "heading": "Monedas y precios locales: qué necesita Shopify Payments",
+      "paragraphs": [
+        "La página de Shopify sobre [vender en monedas locales](https://help.shopify.com/en/manual/international/pricing/limitations) deja claro el límite clave: solo Shopify Payments o Adyen pueden cobrar a los clientes en su moneda local. Los pedidos con otros proveedores externos se procesan en la moneda predeterminada de tu tienda.",
+        "[Shopify Payments está disponible](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) para empresas de EE. UU., Reino Unido y la mayoría de los países de la UE, así que para las marcas a las que se dirige esta guía suele ser la vía más sencilla. La misma página de Shopify indica que los precios de producto por mercado y los ajustes porcentuales de precio están disponibles en todos los planes, incluso sin Shopify Payments.",
+        "Convierte los precios y después redondéalos a mano. Un comprador británico lee 42,00 GBP como un precio y 41,37 GBP como una conversión. Incluye los costes que solo existen en el extranjero: conversión de moneda, embalaje, devoluciones más caras y cualquier arancel que asumas tú.",
+        "Revisa los precios de cada mercado cada trimestre. Para saber qué métodos de pago activar en cada mercado, consulta nuestra guía de [pasarelas de pago de Shopify en EE. UU., Reino Unido y la UE](/blog/shopify-payment-gateways-us-uk-eu)."
+      ]
+    },
+    {
+      "heading": "¿Quién paga los aranceles: DDP o DDU?",
+      "definition": "Con DDP (delivered duty paid, entregado con derechos pagados), tú cobras los aranceles y los impuestos de importación en el checkout y el cliente no paga nada en la entrega. Con DDU o DAP, el cliente los paga cuando llega el paquete.",
+      "paragraphs": [
+        "La [guía de Shopify sobre aranceles e impuestos de importación](https://help.shopify.com/en/manual/international/duties-and-import-taxes) advierte de que la vía DAP puede suponer cargos adicionales para el cliente. Una factura inesperada en la puerta es el origen de los paquetes rechazados, así que DDP suele compensar el esfuerzo de configuración en los pedidos de consumidores.",
+        "Para [cobrar los aranceles en el checkout](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties), Shopify exige códigos HS en tus productos, un transportista que admita etiquetas DDP si compras las etiquetas a través de Shopify, y no usar Shopify Fulfillment Network. Las comisiones de gestión aduanera del transportista no están incluidas en los aranceles que calcula Shopify, así que añádelas a tus tarifas de envío.",
+        "La alternativa es [Managed Markets](https://help.shopify.com/en/manual/international/managed-markets/overview), donde Global-e actúa como merchant of record. Global-e se registra a efectos fiscales en los países en los que vendes y liquida los aranceles y los impuestos por ti. Está disponible para empresas del territorio continental de EE. UU. y para algunas tiendas de Canadá y Reino Unido."
+      ],
+      "table": {
+        "caption": "Formas de gestionar los aranceles en Shopify (comisiones según el centro de ayuda de Shopify, septiembre de 2026)",
+        "headers": ["Opción", "Quién gestiona el registro fiscal", "Comisión de Shopify", "Ideal para"],
+        "rows": [
+          [
+            "Envío DDU/DAP",
+            "El cliente paga en la puerta; tú sigues necesitando IVA británico o IOSS donde se exija",
+            "Ninguna",
+            "Probar la demanda con pocos pedidos; compradores B2B que gestionan sus propias importaciones"
+          ],
+          [
+            "Cobro de aranceles en el checkout",
+            "Tú (IVA británico, IOSS, papel de importador en EE. UU. a través de tu transportista)",
+            "0,85 % del pedido con Shopify Payments, 1,5 % con otros proveedores (Shopify indica una tarifa reducida temporal del 0,5 %)",
+            "Marcas con gestor fiscal y transportista preparados para DDP"
+          ],
+          [
+            "Managed Markets (Global-e)",
+            "Global-e como merchant of record",
+            "3,5 % en Basic, Grow y Advanced; 3,25 % en Plus; más conversión de moneda y procesamiento de pagos",
+            "Marcas de EE. UU. y marcas británicas elegibles que quieren un solo partner para impuestos, aranceles y pagos locales"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "IVA en la UE e IOSS: el límite de 150 EUR",
+      "paragraphs": [
+        "La UE aplica IVA a todos los paquetes importados, sea cual sea su valor. Para envíos de 150 EUR o menos, la [ventanilla única de importación (IOSS)](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en) te permite cobrar el IVA local del comprador en el checkout y declararlo en una sola declaración IOSS, así que el paquete pasa la aduana sin que el cliente pague nada más. El IOSS es voluntario, y quedan excluidos los productos sujetos a impuestos especiales.",
+        "La mayoría de los vendedores establecidos fuera de la UE, incluidas las marcas de EE. UU., deben designar un intermediario establecido en la UE para registrarse. La página de registro de la Comisión pone a Noruega como ejemplo de excepción, gracias a un acuerdo de recuperación del IVA con la UE. Los vendedores británicos deben confirmar su situación con un asesor.",
+        "Sin IOSS, el IVA se cobra en la importación y normalmente el transportista se lo cobra al cliente antes de la entrega. Por encima de 150 EUR, el IOSS no se aplica en absoluto, y rigen las normas habituales de IVA de importación y aranceles aduaneros.",
+        "Hay un cambio más que importa en 2026. La [guía de la Comisión sobre el arancel fijo temporal](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en) indica que desde el 1 de julio de 2026 se aplica un arancel aduanero de 3 EUR por artículo (no por paquete) a los envíos de comercio electrónico de 150 EUR o menos, con cualquier régimen de IVA, hasta el 1 de julio de 2028, cuando pasan a aplicarse los aranceles aduaneros normales. Un pedido de tres artículos lleva ahora 9 EUR de arancel antes del IVA, así que ten esto en cuenta al poner precio a los packs."
+      ]
+    },
+    {
+      "heading": "IVA británico en las importaciones: la regla de las 135 GBP",
+      "paragraphs": [
+        "Para productos enviados desde fuera del Reino Unido directamente a consumidores británicos en envíos de 135 GBP o menos, la [guía de GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk) indica que el vendedor debe cobrar y declarar el IVA en el punto de venta. Eso significa registrarse en el IVA británico, sea cual sea tu volumen de ventas. Las ventas a través de marketplaces siguen normas distintas, y quedan excluidos los regalos y los productos sujetos a impuestos especiales.",
+        "Por encima de 135 GBP, se aplican en la frontera las normas habituales de IVA de importación y aduanas. La exención de aranceles por debajo de 135 GBP también va a desaparecer. El [documento de política del Gobierno sobre importaciones de bajo valor](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk), actualizado el 13 de julio de 2026, indica que el cambio entrará en vigor como muy tarde en octubre de 2028, en una fecha que fijará la normativa. Cuenta con pagar aranceles en todos los paquetes al Reino Unido en un plazo de dos años."
+      ],
+      "table": {
+        "caption": "Normas de importación de bajo valor en los tres mercados principales, a septiembre de 2026",
+        "headers": ["Mercado", "Umbral", "IVA o impuesto sobre las ventas", "Arancel aduanero"],
+        "rows": [
+          [
+            "Unión Europea",
+            "150 EUR",
+            "IVA en todas las importaciones; en el checkout mediante IOSS para 150 EUR o menos, si no en la importación",
+            "3 EUR por artículo en envíos de 150 EUR o menos del 1 de julio de 2026 al 1 de julio de 2028; arancel normal por encima de 150 EUR"
+          ],
+          [
+            "Reino Unido",
+            "135 GBP",
+            "El vendedor se registra y cobra el IVA británico en el checkout para 135 GBP o menos; IVA de importación por encima",
+            "La exención para 135 GBP o menos sigue vigente; se eliminará como muy tarde en octubre de 2028"
+          ],
+          [
+            "Estados Unidos",
+            "800 USD (suspendido)",
+            "No hay IVA federal; las normas estatales del impuesto sobre las ventas se aplican a los vendedores con nexo en un estado",
+            "De minimis libre de aranceles suspendido para todos los países desde el 29 de agosto de 2025; los aranceles se aplican a cualquier valor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El de minimis de EE. UU. en 2026: lo que deben saber las marcas británicas y europeas",
+      "paragraphs": [
+        "Los paquetes de 800 USD o menos entraban antes en EE. UU. libres de aranceles. La CBP anunció que la [suspensión para todos los países entró en vigor el 29 de agosto de 2025](https://www.cbp.gov/newsroom/national-media-release/cbp-ready-enforce-end-de-minimis-loophole-securing-borders-and), antes de una derogación legal definitiva prevista para el 1 de julio de 2027.",
+        "Las [preguntas frecuentes de la CBP sobre comercio electrónico](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs), actualizadas por última vez el 2 de septiembre de 2026, indican que la suspensión cubre los productos valorados en 800 USD o menos que llegan por cualquier vía, incluida la red postal internacional. Todos los aranceles, impuestos y tasas aplicables se deben según la clasificación, el país de origen y el valor. El 24 de julio de 2026 entró en vigor un nuevo proceso de declaración informal para el correo postal.",
+        "Para una marca británica o europea, cualquier pedido a EE. UU. puede llevar ahora aranceles, y es tu transportista o tu agente de aduanas quien gestiona la declaración. Los tipos arancelarios de las importaciones en EE. UU. han cambiado varias veces desde 2025, así que pide a tu transportista el tipo vigente para tus cinco códigos HS principales antes de fijar los precios para EE. UU., y vuelve a comprobarlos antes de cada temporada alta.",
+        "El impuesto sobre las ventas de EE. UU. va aparte: no hay IVA federal, pero cada estado fija sus propias normas, y los vendedores a distancia pueden deber impuestos en un estado cuando sus ventas allí superan su umbral. Consulta pronto a un asesor fiscal de EE. UU."
+      ]
+    },
+    {
+      "heading": "Traducción, dominios y confianza local",
+      "paragraphs": [
+        "La [configuración de idiomas de Shopify](https://help.shopify.com/en/manual/international/languages) te permite publicar hasta 20 idiomas en los planes Basic, Grow y Advanced, y hasta 30 en Shopify Plus. Los idiomas se asignan por mercado mediante subcarpetas (example.com/de) o subdominios (de.example.com), y Shopify añade etiquetas hreflang e incluye los idiomas publicados en tu sitemap.",
+        "Trata la traducción automática como un borrador. Pide a un hablante nativo que revise los títulos de producto, las guías de tallas, los avisos del checkout y tu política de devoluciones.",
+        "Las páginas en inglés británico y estadounidense que solo se diferencian en la moneda necesitan hreflang y canonicals correctos; consulta nuestra nota sobre [URL de colecciones duplicadas en Shopify](/blog/shopify-duplicate-content-collection-urls)."
+      ],
+      "bullets": [
+        "Tallas en pulgadas y en centímetros, con las equivalencias de tallas de Reino Unido, la UE y EE. UU. cuando sean distintas.",
+        "Plazos de entrega por país en la página de producto, no solo en el checkout.",
+        "Una frase clara sobre los aranceles: «Aranceles e impuestos incluidos» (DDP) o «Es posible que pagues cargos de importación en la entrega» (DDU)."
+      ]
+    },
+    {
+      "heading": "Envíos y devoluciones internacionales",
+      "paragraphs": [
+        "La elección del transportista depende de tu decisión sobre los aranceles. La guía de aranceles de Shopify indica qué transportistas admiten etiquetas DDP compradas a través de Shopify, entre ellos DHL Express y DHL eCommerce. Si usas tu propia cuenta con un transportista o un operador logístico (3PL), confirma por escrito que envía con DDP a cada destino.",
+        "Las devoluciones son donde desaparecen los márgenes internacionales. Decide antes del lanzamiento entre devoluciones gratuitas, una dirección local de devoluciones a través de tu transportista o tu 3PL, crédito en tienda o un reembolso sin devolución por debajo de un valor fijado, y haz que todas las páginas digan lo mismo.",
+        "Los patrones de fraude también cambian cuando empiezas a enviar al extranjero. Nuestra guía para [reducir los contracargos y el fraude en Shopify](/blog/reduce-shopify-chargebacks-and-fraud) recoge las comprobaciones que conviene añadir antes de abrir nuevos países."
+      ]
+    },
+    {
+      "heading": "Checklist de lanzamiento para tu primer mercado internacional",
+      "paragraphs": [
+        "Abre un mercado, pasa pedidos reales por él y después añade el siguiente."
+      ],
+      "bullets": [
+        "Mercado creado con sus países, moneda, dominio o subcarpeta e idioma.",
+        "Precios fijados y redondeados por mercado, con los costes exclusivos del extranjero incluidos.",
+        "Shopify Payments (o Adyen) activo para que los compradores paguen en su propia moneda.",
+        "Códigos HS y país de origen en cada producto que vayas a enviar al extranjero.",
+        "DDP o DDU decidido por mercado, con la frase sobre aranceles en la página de producto, el carrito y las páginas de confirmación.",
+        "Registros fiscales listos: IVA británico para pedidos de 135 GBP o menos, IOSS (con intermediario si hace falta) para pedidos a la UE de 150 EUR o menos, y un plan para los aranceles de EE. UU.",
+        "Transportista confirmado para DDP a cada destino, con plazos de tránsito por escrito.",
+        "Traducciones revisadas por un hablante nativo; hreflang comprobado en el código fuente de la página.",
+        "Política de devoluciones internacionales publicada y una devolución de prueba completada.",
+        "Cinco pedidos de prueba hechos de principio a fin: pago, etiqueta, email de seguimiento, entrega y reembolso."
+      ],
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Antes de activar un mercado para un cliente, hacemos pedidos de prueba desde dentro de ese mercado con una VPN y una tarjeta real, y después leemos el checkout como lo haría un cliente: la moneda en cada línea, el texto sobre aranceles, el plazo de entrega y el email de confirmación del pedido. Buscamos detalles como un símbolo de dólar escrito a mano en un fragmento del tema o una tarifa de envío copiada del mercado nacional. También pedimos al gestor fiscal del cliente que confirme por escrito la configuración del IVA británico, del IOSS y de los aranceles de EE. UU. antes del lanzamiento. Esto es un consejo de proceso, no asesoramiento fiscal."
+      }
+    },
+    {
+      "heading": "Cuando una sola tienda no basta",
+      "paragraphs": [
+        "Una sola tienda con Markets cubre a la mayoría de las marcas. Una segunda tienda tiene sentido cuando una región necesita otra entidad jurídica, otro proveedor de pagos u otro catálogo. Para necesidades complejas en varias regiones, un [desarrollo de Shopify headless](/blog/headless-shopify-commerce-guide) es otra vía, aunque rara vez es el primer paso.",
+        "Si también vendes al por mayor en el extranjero, la misma tienda puede atender a compradores profesionales con precios distintos; consulta nuestra guía de [Shopify B2B sin Shopify Plus](/blog/shopify-b2b-without-shopify-plus). El [equipo de WordPress y Shopify](/services/wordpress-and-shopify) de Pixel2Tech configura mercados, precios, traducciones y páginas de producto para marcas que se expanden por EE. UU., Reino Unido y la UE."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Necesito una tienda Shopify distinta para cada país?",
+      "a": "Normalmente no. Shopify Markets permite que una sola tienda venda a muchos países con precios, monedas, idiomas y dominios distintos por mercado. Una segunda tienda tiene sentido cuando una región necesita otra entidad jurídica, otro proveedor de pagos o un catálogo muy diferente. Empieza con una tienda y divídela solo cuando gestionar los mercados juntos te dé más trabajo del que te ahorra."
+    },
+    {
+      "q": "¿Tengo que registrarme en el IVA británico para vender a clientes del Reino Unido?",
+      "a": "Si vendes productos desde fuera del Reino Unido directamente a consumidores británicos en envíos de 135 GBP o menos, la guía de GOV.UK indica que debes cobrar y declarar el IVA británico en el punto de venta, lo que significa registrarte en el IVA británico. Las ventas a través de marketplaces siguen otras normas. Por encima de 135 GBP, el IVA de importación y los aranceles se gestionan en la frontera."
+    },
+    {
+      "q": "¿Qué es el IOSS y lo necesitan los vendedores de EE. UU.?",
+      "a": "El IOSS es la ventanilla única de importación de la UE. Permite a los vendedores cobrar el IVA de la UE en el checkout en los envíos importados de 150 EUR o menos, así que los clientes no pagan nada en la entrega. Es voluntario, pero sin él el IVA se cobra en la importación, normalmente al cliente. La mayoría de los vendedores establecidos fuera de la UE, incluidas las marcas de EE. UU., necesitan un intermediario establecido en la UE para registrarse."
+    },
+    {
+      "q": "¿Sigue habiendo un límite de 800 USD libre de aranceles para los paquetes a EE. UU.?",
+      "a": "No, a septiembre de 2026. La CBP suspendió el tratamiento de minimis libre de aranceles para los envíos de todos los países con efecto desde el 29 de agosto de 2025, para productos valorados en 800 USD o menos por cualquier vía, incluido el correo postal. Hay una derogación legal definitiva prevista para el 1 de julio de 2027. Los aranceles dependen ahora de la clasificación, el país de origen y el valor de cada producto."
+    },
+    {
+      "q": "¿Debo enviar con DDP o con DDU a los clientes internacionales?",
+      "a": "En los pedidos de consumidores, DDP suele ser la mejor opción. El cliente paga los aranceles y los impuestos en el checkout y nada en la entrega, lo que reduce los paquetes rechazados y las consultas de soporte. DDU es más barato de configurar y puede servir para probar la demanda o para compradores profesionales que gestionan sus propias importaciones, pero indícalo con claridad en la página de producto, el carrito y la confirmación del pedido."
+    },
+    {
+      "q": "¿Puede Shopify cobrar a los clientes en euros o en libras?",
+      "a": "Sí, si usas Shopify Payments o Adyen. Shopify solo admite el checkout en moneda local con esos dos proveedores; los demás proveedores de pago procesan los pedidos en la moneda predeterminada de tu tienda. Los precios por mercado y los ajustes porcentuales de precio están disponibles en todos los planes, así que puedes fijar precios para la UE y el Reino Unido incluso antes de activar el checkout en moneda local."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Servicios de WordPress y Shopify", "to": "/services/wordpress-and-shopify" },
+    { "label": "Pasarelas de pago de Shopify en EE. UU., Reino Unido y la UE", "to": "/blog/shopify-payment-gateways-us-uk-eu" },
+    { "label": "Reducir los contracargos y el fraude en Shopify", "to": "/blog/reduce-shopify-chargebacks-and-fraud" },
+    { "label": "Shopify B2B sin Shopify Plus", "to": "/blog/shopify-b2b-without-shopify-plus" },
+    { "label": "Guía de Shopify headless", "to": "/blog/headless-shopify-commerce-guide" }
+  ],
+  "sources": [
+    {
+      "label": "Centro de ayuda de Shopify: Collecting international duties and import taxes at checkout",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Centro de ayuda de Shopify: Overview of Managed Markets",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/overview"
+    },
+    {
+      "label": "Comisión Europea: Guidance on the temporary flat duty on low-value imports",
+      "href": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+      "label": "Comisión Europea, VAT One Stop Shop: Registering for the import scheme (IOSS)",
+      "href": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en"
+    },
+    {
+      "label": "GOV.UK: VAT and overseas goods sold directly to customers in the UK",
+      "href": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+    },
+    {
+      "label": "U.S. Customs and Border Protection: E-commerce FAQs",
+      "href": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+    }
+  ],
+  "cta": {
+    "title": "¿Vas a abrir tu primer mercado en el extranjero?",
+    "body": "Cuéntanos a qué país quieres vender y qué vendes. Configuraremos en Shopify el mercado, los precios locales, las traducciones y los aranceles, y te señalaremos los registros fiscales que debes confirmar con tu gestor antes del lanzamiento."
+  },
+  "translatedAt": "2026-11-30"
+}

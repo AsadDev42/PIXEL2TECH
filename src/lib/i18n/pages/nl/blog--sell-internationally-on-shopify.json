@@ -1,0 +1,251 @@
+{
+  "kind": "article",
+  "path": "/blog/sell-internationally-on-shopify",
+  "nav": "Internationaal verkopen met Shopify",
+  "title": "Internationaal verkopen met Shopify: markten, invoer en btw",
+  "description": "Internationaal verkopen met Shopify: Markets voor VK, EU, VS, lokale prijzen, DDP of DDU, EU-IOSS tot EUR 150, Britse btw tot GBP 135 en de minimis in de VS.",
+  "heading": "Zo ga je internationaal verkopen met Shopify: markten, invoerrechten en btw",
+  "intro": "Shopify Markets inrichten, lokale prijzen, DDP of DDU, EU-IOSS bij EUR 150, Britse btw bij GBP 135 en het einde van de de-minimisregel in de VS, met een checklist voor de lancering.",
+  "keyTakeaways": [
+    "Internationaal verkopen met Shopify betekent één winkel met Shopify Markets: een markt per regio met eigen prijzen, valuta, taal en instellingen voor invoerrechten, ondersteund door de juiste belastingregistraties.",
+    "Afrekenen in lokale valuta vraagt om Shopify Payments of Adyen. Prijzen per markt en procentuele prijsaanpassingen werken op elk abonnement.",
+    "Verstuur DDP waar het kan. Shopify kan invoerrechten innen bij het afrekenen als je producten HS-codes hebben en je vervoerder DDP-labels ondersteunt. Met Managed Markets geef je het hele werk aan Global-e als merchant of record.",
+    "EU-bestellingen van EUR 150 of minder kunnen IOSS gebruiken, en vanaf 1 juli 2026 geldt daarvoor een douanerecht van EUR 3 per artikel. Voor Britse bestellingen van GBP 135 of minder moet de verkoper zich registreren voor Britse btw en die bij het afrekenen rekenen.",
+    "Per september 2026 kent de VS geen vrijstelling van invoerrechten onder de de-minimisgrens meer: CBP heeft die vanaf 29 augustus 2025 voor alle landen opgeschort, dus op elk pakket naar de VS kunnen invoerrechten verschuldigd zijn."
+  ],
+  "sections": [
+    {
+      "heading": "Hoe ga je internationaal verkopen met Shopify?",
+      "definition": "Je runt één winkel met Shopify Markets, maakt een markt per regio (bijvoorbeeld VK, EU, VS), stelt lokale prijzen en valuta in, bepaalt wie de invoerrechten betaalt (DDP of DDU), registreert je voor de belastingen die elke bestemming vereist (EU-IOSS, Britse btw, invoerrechten in de VS) en vertaalt de pagina's die kopers lezen voordat ze betalen.",
+      "paragraphs": [
+        "Deze gids over internationaal verkopen met Shopify is voor Amerikaanse merken die het VK en de EU openen, en voor Britse of Europese merken die in de VS verkopen. De inrichting van Shopify is in beide richtingen hetzelfde. De belastingregels niet, en drie daarvan zijn tussen 2025 en 2026 veranderd. Regel eerst belastingen en invoerrechten, want die bepalen je prijzen."
+      ]
+    },
+    {
+      "heading": "Hoe richt je Shopify Markets in voor het VK, de EU en de VS?",
+      "paragraphs": [
+        "Shopify Markets vind je onder Instellingen > Markten. Elke markt is een groep landen die een valuta, prijslijst, taal en domein delen. Een verstandige eerste opzet heeft er drie: je thuismarkt, één markt die je taal deelt, en de EU als één markt die je later per land opsplitst."
+      ],
+      "bullets": [
+        "Maak de markt aan en voeg de landen toe (voor een Amerikaans merk: eerst het Verenigd Koninkrijk, daarna de EU).",
+        "Stel de valuta van de markt in en kies tussen automatische omrekening en vaste prijzen per product.",
+        "Wijs een domein of submap toe, bijvoorbeeld example.com/en-gb of example.com/de.",
+        "Publiceer de talen die de markt nodig heeft en controleer elke vertaalde pagina vóór de lancering.",
+        "Zet het innen van invoerrechten en importbelastingen aan voor de landen waar je DDP verstuurt.",
+        "Voeg HS-codes en land van herkomst toe aan elk product dat je naar het buitenland verstuurt.",
+        "Maak verzendtarieven voor de markt aan in plaats van de binnenlandse te kopiëren."
+      ]
+    },
+    {
+      "heading": "Valuta en lokale prijzen: wat Shopify Payments vereist",
+      "paragraphs": [
+        "Shopify's pagina over [verkopen in lokale valuta](https://help.shopify.com/en/manual/international/pricing/limitations) is duidelijk over de belangrijkste beperking: alleen Shopify Payments of Adyen kan klanten in hun lokale valuta laten betalen. Bestellingen via andere externe aanbieders worden verwerkt in de standaardvaluta van je winkel.",
+        "[Shopify Payments is beschikbaar](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) voor bedrijven in de VS, het VK en de meeste EU-landen. Voor de merken waarvoor deze gids is geschreven, is het dus meestal de eenvoudigste route. Dezelfde Shopify-pagina vermeldt dat productprijzen per markt en procentuele prijsaanpassingen op alle abonnementen beschikbaar zijn, ook zonder Shopify Payments.",
+        "Reken prijzen om en rond ze daarna met de hand af. Een Britse shopper leest GBP 42,00 als een prijs en GBP 41,37 als een omrekening. Reken kosten mee die alleen in het buitenland bestaan: valutaomrekening, verpakking, duurdere retouren en invoerrechten die je zelf draagt.",
+        "Controleer de prijzen per markt elk kwartaal. Welke betaalmethoden je per markt aanzet, lees je in onze gids over [Shopify-betaalproviders in de VS, het VK en de EU](/blog/shopify-payment-gateways-us-uk-eu)."
+      ]
+    },
+    {
+      "heading": "Wie betaalt de invoerrechten: DDP of DDU?",
+      "definition": "Bij DDP (delivered duty paid) int je invoerrechten en importbelastingen bij het afrekenen en betaalt de klant niets bij levering. Bij DDU of DAP betaalt de klant ze als het pakket aankomt.",
+      "paragraphs": [
+        "Shopify's [gids over invoerrechten en importbelastingen](https://help.shopify.com/en/manual/international/duties-and-import-taxes) waarschuwt dat de DAP-route kan leiden tot extra kosten voor de klant. Een onverwachte rekening aan de deur is precies waarom pakketten worden geweigerd, dus DDP is bij consumentenbestellingen meestal de moeite van het inrichten waard.",
+        "Om [invoerrechten te innen bij het afrekenen](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties) vereist Shopify HS-codes op je producten, een vervoerder die DDP-labels ondersteunt als je labels via Shopify koopt, en geen gebruik van het Shopify Fulfillment Network. Inklaringskosten van de vervoerder zitten niet in de invoerrechten die Shopify berekent, dus tel ze op bij je verzendtarieven.",
+        "Het alternatief is [Managed Markets](https://help.shopify.com/en/manual/international/managed-markets/overview), waarbij Global-e optreedt als merchant of record. Global-e registreert zich voor belastingen in de landen waar je verkoopt en draagt invoerrechten en belastingen voor je af. Het is beschikbaar voor bedrijven in het vasteland van de VS en voor bepaalde winkels in Canada en het VK."
+      ],
+      "table": {
+        "caption": "Manieren om invoerrechten af te handelen in Shopify (kosten volgens het helpcentrum van Shopify, september 2026)",
+        "headers": ["Optie", "Wie regelt de belastingregistratie", "Kosten van Shopify", "Geschikt voor"],
+        "rows": [
+          [
+            "Verzenden als DDU/DAP",
+            "De klant betaalt aan de deur; je hebt waar nodig nog steeds Britse btw of IOSS nodig",
+            "Geen",
+            "De vraag testen met een paar bestellingen; zakelijke kopers die hun eigen import regelen"
+          ],
+          [
+            "Invoerrechten innen bij het afrekenen",
+            "Jijzelf (Britse btw, IOSS, rol als importeur in de VS via je vervoerder)",
+            "0,85% van de bestelling met Shopify Payments, 1,5% met andere aanbieders (Shopify vermeldt een tijdelijk verlaagd tarief van 0,5%)",
+            "Merken met een accountant en een vervoerder die zijn ingericht op DDP"
+          ],
+          [
+            "Managed Markets (Global-e)",
+            "Global-e als merchant of record",
+            "3,5% op Basic, Grow en Advanced; 3,25% op Plus; plus valutaomrekening en betaalverwerking",
+            "Amerikaanse en in aanmerking komende Britse merken die één partner willen voor belastingen, invoerrechten en lokale betalingen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "EU-btw en IOSS: de grens van EUR 150",
+      "paragraphs": [
+        "De EU heft btw op elk geïmporteerd pakket, wat de waarde ook is. Voor zendingen van EUR 150 of minder kun je met de [Import One-Stop Shop (IOSS)](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en) de lokale btw van de koper bij het afrekenen rekenen en die via één IOSS-aangifte afdragen. Het pakket wordt dan ingeklaard zonder dat de klant iets extra betaalt. IOSS is vrijwillig, en accijnsgoederen zijn uitgesloten.",
+        "De meeste verkopers buiten de EU, waaronder Amerikaanse merken, moeten een in de EU gevestigde tussenpersoon aanstellen om zich te registreren. De registratiepagina van de Europese Commissie noemt Noorwegen als voorbeeld van een uitzondering, op basis van een overeenkomst met de EU over de invordering van btw. Britse verkopers kunnen hun situatie het best met een adviseur bevestigen.",
+        "Zonder IOSS wordt de btw bij import geïnd, en meestal haalt de vervoerder die vóór de levering bij de klant op. Boven EUR 150 geldt IOSS helemaal niet, en gelden de normale regels voor invoer-btw en douanerechten.",
+        "Nog een wijziging is belangrijk voor 2026. De [richtlijn van de Commissie over het tijdelijke vaste douanerecht](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en) zegt dat vanaf 1 juli 2026 een douanerecht van EUR 3 per artikel (niet per pakket) geldt voor e-commercezendingen van EUR 150 of minder, ongeacht de btw-regeling, tot 1 juli 2028, wanneer de normale douanerechten gaan gelden. Een bestelling met drie artikelen heeft nu EUR 9 aan douanerechten vóór btw, dus houd daar rekening mee bij de prijzen van bundels."
+      ]
+    },
+    {
+      "heading": "Britse btw op import: de regel van GBP 135",
+      "paragraphs": [
+        "Voor goederen die van buiten het VK rechtstreeks naar Britse consumenten worden verstuurd in zendingen van GBP 135 of minder, zegt de [richtlijn op GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk) dat de verkoper de btw op het moment van verkoop moet rekenen en afdragen. Dat betekent dat je je registreert voor Britse btw, ongeacht je omzet. Verkopen via online marktplaatsen volgen aparte regels, en cadeaus en accijnsgoederen zijn uitgesloten.",
+        "Boven GBP 135 gelden aan de grens de normale regels voor invoer-btw en douane. De vrijstelling van douanerechten onder GBP 135 verdwijnt ook. Het [beleidsdocument van de Britse overheid over import met een lage waarde](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk), bijgewerkt op 13 juli 2026, zegt dat de wijziging uiterlijk in oktober 2028 ingaat, op een datum die bij regelgeving wordt vastgesteld. Reken erop dat er binnen twee jaar op elk Brits pakket douanerechten verschuldigd zijn."
+      ],
+      "table": {
+        "caption": "Regels voor import met een lage waarde in de drie belangrijkste markten, per september 2026",
+        "headers": ["Markt", "Drempel", "Btw of sales tax", "Douanerechten"],
+        "rows": [
+          [
+            "Europese Unie",
+            "EUR 150",
+            "Btw op elke import; bij het afrekenen via IOSS voor EUR 150 of minder, anders bij import",
+            "EUR 3 per artikel op zendingen van EUR 150 of minder van 1 juli 2026 tot 1 juli 2028; normale douanerechten boven EUR 150"
+          ],
+          [
+            "Verenigd Koninkrijk",
+            "GBP 135",
+            "De verkoper registreert zich en rekent Britse btw bij het afrekenen voor GBP 135 of minder; daarboven invoer-btw",
+            "Vrijstelling voor GBP 135 of minder geldt nog, en verdwijnt uiterlijk in oktober 2028"
+          ],
+          [
+            "Verenigde Staten",
+            "USD 800 (opgeschort)",
+            "Geen federale btw; de sales-taxregels van een staat gelden voor verkopers met nexus in die staat",
+            "Vrijstelling onder de de-minimisgrens voor alle landen opgeschort sinds 29 augustus 2025; invoerrechten gelden bij elke waarde"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "De minimis in de VS in 2026: wat Britse en Europese merken moeten weten",
+      "paragraphs": [
+        "Pakketten met een waarde van USD 800 of minder kwamen vroeger zonder invoerrechten de VS binnen. CBP maakte bekend dat de [opschorting voor alle landen op 29 augustus 2025 inging](https://www.cbp.gov/newsroom/national-media-release/cbp-ready-enforce-end-de-minimis-loophole-securing-borders-and), vooruitlopend op een permanente wettelijke intrekking die gepland staat voor 1 juli 2027.",
+        "De [e-commerce-FAQ van CBP](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs), voor het laatst bijgewerkt op 2 september 2026, zegt dat de opschorting geldt voor goederen met een waarde van USD 800 of minder die op elke manier binnenkomen, ook via het internationale postnetwerk. Alle toepasselijke invoerrechten, belastingen en kosten zijn verschuldigd op basis van classificatie, land van herkomst en waarde. Op 24 juli 2026 ging een nieuwe informele aangifteprocedure voor post in.",
+        "Voor een Brits of Europees merk kan nu op elke Amerikaanse bestelling een invoerrecht zitten, waarbij je vervoerder of douane-expediteur de aangifte regelt. De tarieven voor import in de VS zijn sinds 2025 meerdere keren veranderd. Vraag je vervoerder dus om het actuele tarief voor je vijf belangrijkste HS-codes voordat je Amerikaanse prijzen vaststelt, en controleer ze opnieuw vóór elk piekseizoen.",
+        "Amerikaanse sales tax staat daar los van: er is geen federale btw, maar staten bepalen hun eigen regels, en verkopers op afstand kunnen belasting verschuldigd zijn in een staat zodra hun omzet daar de drempel overschrijdt. Schakel vroeg een Amerikaanse belastingadviseur in."
+      ]
+    },
+    {
+      "heading": "Vertaling, domeinen en lokaal vertrouwen",
+      "paragraphs": [
+        "Met de [taalinstellingen van Shopify](https://help.shopify.com/en/manual/international/languages) kun je tot 20 talen publiceren op de abonnementen Basic, Grow en Advanced, en tot 30 op Shopify Plus. Talen worden per markt toegewezen via submappen (example.com/de) of subdomeinen (de.example.com), en Shopify voegt hreflang-tags toe en neemt gepubliceerde talen op in je sitemap.",
+        "Behandel automatische vertaling als een concept. Laat een moedertaalspreker producttitels, maatadvies, meldingen in de checkout en je retourbeleid nakijken.",
+        "Britse en Amerikaanse Engelstalige pagina's die alleen in valuta verschillen, hebben correcte hreflang en canonicals nodig. Zie onze notitie over [dubbele collectie-URL's in Shopify](/blog/shopify-duplicate-content-collection-urls)."
+      ],
+      "bullets": [
+        "Maten in zowel inches als centimeters, met omrekening naar Britse, Europese en Amerikaanse maten waar die verschillen.",
+        "Levertijden per land op de productpagina, niet alleen in de checkout.",
+        "Een duidelijke regel over invoerrechten: 'Invoerrechten en belastingen inbegrepen' (DDP) of 'Je betaalt mogelijk importkosten bij levering' (DDU)."
+      ]
+    },
+    {
+      "heading": "Verzending en retouren over de grens",
+      "paragraphs": [
+        "Je keuze voor een vervoerder volgt uit je beslissing over invoerrechten. De gids van Shopify over invoerrechten noemt welke vervoerders DDP-labels ondersteunen die je via Shopify koopt, waaronder DHL Express en DHL eCommerce. Gebruik je je eigen vervoerdersaccount of een fulfilmentpartner (3PL), laat dan schriftelijk bevestigen dat die naar elke bestemming DDP verstuurt.",
+        "Bij retouren verdwijnen internationale marges. Kies vóór de lancering tussen gratis retouren, een lokaal retouradres via je vervoerder of 3PL, tegoed in de winkel, of een terugbetaling zonder retour onder een vast bedrag, en zorg dat elke pagina hetzelfde zegt.",
+        "Ook fraudepatronen veranderen zodra je naar het buitenland verstuurt. Onze gids over [minder chargebacks en fraude in Shopify](/blog/reduce-shopify-chargebacks-and-fraud) behandelt de controles die de moeite waard zijn voordat je nieuwe landen opent."
+      ]
+    },
+    {
+      "heading": "Checklist voor de lancering van je eerste internationale markt",
+      "paragraphs": [
+        "Open één markt, laat er echte bestellingen doorheen lopen en voeg dan de volgende toe."
+      ],
+      "bullets": [
+        "Markt aangemaakt met landen, valuta, domein of submap en taal.",
+        "Prijzen per markt ingesteld en afgerond, met kosten die alleen in het buitenland bestaan erin verwerkt.",
+        "Shopify Payments (of Adyen) actief, zodat kopers in hun eigen valuta betalen.",
+        "HS-codes en land van herkomst op elk product dat je naar het buitenland verstuurt.",
+        "DDP of DDU per markt gekozen, met de regel over invoerrechten op product-, winkelwagen- en bevestigingspagina's.",
+        "Belastingregistraties geregeld: Britse btw voor bestellingen van GBP 135 of minder, IOSS (met een tussenpersoon als dat nodig is) voor EU-bestellingen van EUR 150 of minder, en een plan voor invoerrechten in de VS.",
+        "Vervoerder bevestigd voor DDP naar elke bestemming, met schriftelijke transittijden.",
+        "Vertalingen nagekeken door een moedertaalspreker; hreflang gecontroleerd in de broncode van de pagina.",
+        "Internationaal retourbeleid gepubliceerd en een testretour afgerond.",
+        "Vijf testbestellingen van begin tot eind geplaatst: betaling, label, e-mail met trackinginformatie, levering en terugbetaling."
+      ],
+      "callout": {
+        "title": "Uit de studio",
+        "body": "Voordat we een markt voor een klant aanzetten, plaatsen we testbestellingen vanuit die markt met een VPN en een echte betaalkaart. Daarna lezen we de checkout zoals een klant dat zou doen: de valuta op elke regel, de tekst over invoerrechten, de levertijd en de e-mail met de orderbevestiging. We zoeken naar kleine dingen, zoals een vast dollarteken in een themasnippet of een verzendtarief dat uit de thuismarkt is gekopieerd. We vragen ook de accountant van de klant om de inrichting van Britse btw, IOSS en Amerikaanse invoerrechten vóór de lancering schriftelijk te bevestigen. Dit is procesadvies, geen belastingadvies."
+      }
+    },
+    {
+      "heading": "Wanneer één winkel niet genoeg is",
+      "paragraphs": [
+        "Eén winkel met Markets volstaat voor de meeste merken. Een tweede winkel is zinvol als een regio een andere rechtspersoon, betaalprovider of catalogus nodig heeft. Voor complexe behoeften in meerdere regio's is een [headless Shopify-build](/blog/headless-shopify-commerce-guide) een andere route, al is dat zelden de eerste stap.",
+        "Verkoop je ook groothandel in het buitenland? Dan kan dezelfde winkel zakelijke kopers bedienen met aparte prijzen. Zie onze gids over [Shopify B2B zonder Shopify Plus](/blog/shopify-b2b-without-shopify-plus). Het [WordPress- en Shopify-team](/services/wordpress-and-shopify) van Pixel2Tech richt markten, prijzen, vertalingen en productpagina's in voor merken die uitbreiden in de VS, het VK en de EU."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Heb ik voor elk land een aparte Shopify-winkel nodig?",
+      "a": "Meestal niet. Met Shopify Markets kan één winkel aan veel landen verkopen, met aparte prijzen, valuta, talen en domeinen per markt. Een tweede winkel is zinvol als een regio een andere rechtspersoon, een andere betaalprovider of een heel andere catalogus nodig heeft. Begin met één winkel en splits alleen als het samen beheren van markten meer werk kost dan het oplevert."
+    },
+    {
+      "q": "Moet ik me registreren voor Britse btw om aan Britse klanten te verkopen?",
+      "a": "Als je goederen van buiten het VK rechtstreeks aan Britse consumenten verkoopt in zendingen van GBP 135 of minder, zegt de richtlijn op GOV.UK dat je de Britse btw op het moment van verkoop moet rekenen en afdragen. Dat betekent dat je je registreert voor Britse btw. Verkopen via online marktplaatsen volgen andere regels. Boven GBP 135 worden invoer-btw en douanerechten in plaats daarvan aan de grens afgehandeld."
+    },
+    {
+      "q": "Wat is IOSS en hebben Amerikaanse verkopers het nodig?",
+      "a": "IOSS is de Import One-Stop Shop van de EU. Daarmee kunnen verkopers bij het afrekenen EU-btw rekenen op geïmporteerde zendingen van EUR 150 of minder, zodat klanten niets betalen bij levering. Het is vrijwillig, maar zonder IOSS wordt de btw bij import geïnd, meestal bij de klant. De meeste verkopers buiten de EU, waaronder Amerikaanse merken, hebben een in de EU gevestigde tussenpersoon nodig om zich te registreren."
+    },
+    {
+      "q": "Geldt er nog een vrijstelling van invoerrechten tot USD 800 voor pakketten naar de VS?",
+      "a": "Nee, niet per september 2026. CBP heeft de vrijstelling onder de de-minimisgrens met ingang van 29 augustus 2025 opgeschort voor zendingen uit alle landen, voor goederen met een waarde van USD 800 of minder die op elke manier binnenkomen, ook per post. Een permanente wettelijke intrekking staat gepland voor 1 juli 2027. Invoerrechten hangen nu af van de classificatie, het land van herkomst en de waarde van elk product."
+    },
+    {
+      "q": "Kan ik internationale klanten beter DDP of DDU beleveren?",
+      "a": "Voor consumentenbestellingen is DDP meestal de betere keuze. De klant betaalt invoerrechten en belastingen bij het afrekenen en niets bij levering, wat zorgt voor minder geweigerde pakketten en supporttickets. DDU is goedkoper om in te richten en kan werken om de vraag te testen of voor zakelijke kopers die hun eigen import regelen, maar vermeld het dan duidelijk op de productpagina, in de winkelwagen en in de orderbevestiging."
+    },
+    {
+      "q": "Kan Shopify klanten laten betalen in euro's of ponden?",
+      "a": "Ja, als je Shopify Payments of Adyen gebruikt. Shopify ondersteunt afrekenen in lokale valuta alleen via die twee aanbieders; andere betaalproviders verwerken bestellingen in de standaardvaluta van je winkel. Prijzen per markt en procentuele prijsaanpassingen zijn op alle abonnementen beschikbaar, dus je kunt al prijzen voor de EU en het VK instellen voordat afrekenen in lokale valuta aanstaat."
+    }
+  ],
+  "internalLinks": [
+    { "label": "WordPress- en Shopify-diensten", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Shopify-betaalproviders in de VS, het VK en de EU",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Minder chargebacks en fraude in Shopify",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    { "label": "Shopify B2B zonder Shopify Plus", "to": "/blog/shopify-b2b-without-shopify-plus" },
+    { "label": "Gids voor headless Shopify", "to": "/blog/headless-shopify-commerce-guide" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Collecting international duties and import taxes at checkout",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Shopify Help Center: Overview of Managed Markets",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/overview"
+    },
+    {
+      "label": "Europese Commissie: Guidance on the temporary flat duty on low-value imports",
+      "href": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+      "label": "European Commission VAT One Stop Shop: Registering for the import scheme (IOSS)",
+      "href": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en"
+    },
+    {
+      "label": "GOV.UK: VAT and overseas goods sold directly to customers in the UK",
+      "href": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+    },
+    {
+      "label": "U.S. Customs and Border Protection: E-commerce FAQs",
+      "href": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+    }
+  ],
+  "cta": {
+    "title": "Open je je eerste markt in het buitenland?",
+    "body": "Vertel ons naar welk land je wilt verkopen en wat je verkoopt. We richten de markt, lokale prijzen, vertalingen en instellingen voor invoerrechten in Shopify in, en geven aan welke belastingregistraties je vóór de lancering met je accountant moet bevestigen."
+  },
+  "translatedAt": "2026-11-30"
+}

@@ -19,9 +19,17 @@ the legal pages, every portfolio case study and every `/watch/*` video page.
 | Russian                    | `ru`    | `/ru`      | Russian speakers in Europe        |
 | Arabic (right to left)     | `ar`    | `/ar`      | The Arab world                    |
 
-Blog: 83 translated articles (Europe posts in de, fr, nl, it, es; Hong Kong
-posts in zh-HK; Japan posts in ja). Other blog posts stay English only. A
-language prefix on a page with no translation redirects (301) to English.
+Blog: 25 translated articles per language (225 in all), picked per market
+rather than translating every post: cost guides, outsourcing, white-label
+and Shopify posts everywhere, plus each market's own posts (Europe posts in
+de, fr, nl, it, es and ru; Japan posts in ja; Hong Kong posts in zh-HK;
+Dubai/Qatar posts in ar). Other blog posts stay English only. A language
+prefix on a page with no translation redirects (301) to English.
+
+Deploy size: the build must stay under Prisma Compute's 256 MB. Each blog
+translation adds roughly 0.1 MB to the build (client chunk, server chunk and
+their .br/.gz copies), so translating every post into every language would
+not fit without moving the article bodies out of the bundle.
 
 A page is published in a language only when every string, its title and its
 description are translated, so a visitor never sees a half-English page.

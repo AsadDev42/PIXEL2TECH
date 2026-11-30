@@ -1,0 +1,301 @@
+{
+  "kind": "article",
+  "path": "/blog/white-label-shopify-development-for-agencies",
+  "nav": "Sviluppo Shopify white label",
+  "title": "Sviluppo Shopify white label: guida per agenzie",
+  "description": "Sviluppo Shopify white label per agenzie: modelli di prezzo, accesso al negozio, passaggio di consegne, contratti e come mettere alla prova un partner.",
+  "heading": "Sviluppo Shopify white label: una guida per agenzie",
+  "intro": "Come le agenzie gestiscono lo sviluppo Shopify white label: modelli di prezzo, accesso come collaboratore e proprietà, passaggio di consegne e QA, contratti e come mettere alla prova un partner.",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo con sede a Lahore, in Pakistan, che lavora con agenzie negli Stati Uniti, nel Regno Unito e in Europa, e offre sviluppo Shopify e creatività in white label.",
+  "keyTakeaways": [
+    "Sviluppo Shopify white label significa che un partner specializzato sviluppa temi, sezioni, app o migrazioni che la tua agenzia consegna con il proprio nome. Tu mantieni il cliente, il prezzo e la responsabilità della qualità.",
+    "Ha senso quando la domanda di lavori Shopify è irregolare, quando ti manca una competenza specifica come lo sviluppo di app, o quando assumere internamente costerebbe più del margine che ti resterebbe.",
+    "Il negozio Shopify e la licenza del tema devono essere del cliente. I partner ricevono un accesso come collaboratori con permessi limitati, idealmente tramite l'organizzazione Partner della tua agenzia.",
+    "Metti per iscritto NDA, patto di non sollecitazione, cessione della proprietà intellettuale e SLA, e ricorda che l'accordo partner di Shopify lascia il partner responsabile del lavoro che subappalta.",
+    "Metti alla prova ogni partner con un'attività pilota a pagamento e una scheda di valutazione prima di affidargli il lancio di un cliente."
+  ],
+  "sections": [
+    {
+      "heading": "Cos'è un servizio di sviluppo Shopify white label?",
+      "definition": "Lo sviluppo Shopify white label è il caso in cui uno studio specializzato sviluppa temi, sezioni, app o migrazioni Shopify per un'agenzia, e l'agenzia consegna il lavoro ai propri clienti con il proprio nome. L'agenzia mantiene il rapporto con il cliente, fissa il prezzo e risponde della qualità; il partner lavora dietro le quinte.",
+      "paragraphs": [
+        "La maggior parte dei risultati in prima pagina su questo tema sono elenchi di fornitori che mettono la propria azienda al primo posto. Questa guida non è volutamente un elenco. Spiega come gestire lo sviluppo Shopify white label nella pratica: definizione dello scope, accessi, passaggio di consegne, contratti e come mettere alla prova un partner prima di affidargli un lancio.",
+        "Il lavoro white label rientra di solito in cinque categorie: sviluppo di temi a partire dai design dell'agenzia, sezioni e template su misura su temi premium, app e integrazioni su misura, migrazioni di piattaforma e manutenzione mensile. Ognuna ha un profilo di rischio diverso, per questo molte agenzie fanno partire un nuovo partner con sezioni o manutenzione prima di affidargli uno sviluppo completo.",
+        "Se stai cercando un partner, la nostra pagina sullo [sviluppo web white label](/white-label-web-development) spiega come lavoriamo con le agenzie, e la nostra pagina [agenzia di sviluppo Shopify](/shopify-development-agency) descrive lo sviluppo dei negozi."
+      ]
+    },
+    {
+      "heading": "Quando conviene il white label a un'agenzia?",
+      "paragraphs": [
+        "Il motivo più comune è una domanda irregolare. Un'agenzia vende tre progetti Shopify in un trimestre e nessuno in quello dopo, e uno sviluppatore a tempo pieno è o sovraccarico o fermo. Un partner trasforma quel costo fisso in un costo variabile.",
+        "Il secondo motivo sono le competenze. Un'agenzia di branding o di performance marketing può gestire bene design e campagne ma non Liquid, la GraphQL Admin API o le migrazioni di dati. Invece di rifiutare il lavoro, aggiunge un partner per lo sviluppo."
+      ],
+      "bullets": [
+        "Funziona quando Shopify è una linea di servizio che vendi, ma non ciò che ti distingue.",
+        "Funziona quando hai qualcuno internamente che può rivedere il design e fare il QA del risultato.",
+        "Funziona quando i tuoi clienti apprezzano la tua strategia e il tuo design, e lo sviluppo è un mezzo per arrivare al risultato.",
+        "Pensaci bene se non puoi verificare tu stesso il lavoro del partner.",
+        "Pensaci bene se i tuoi prezzi non lasciano spazio al compenso del partner più la tua gestione del progetto.",
+        "Pensaci bene se il contratto del cliente vieta il subappalto senza consenso."
+      ]
+    },
+    {
+      "heading": "Modelli di collaborazione e di prezzo",
+      "definition": "Le agenzie acquistano di solito il lavoro Shopify white label a progetto, come retainer mensile di ore o come sviluppatore dedicato, e ogni modello distribuisce il rischio in modo diverso.",
+      "paragraphs": [
+        "Il prezzo a progetto è il più facile da rivendere, perché puoi applicare un ricarico a una cifra fissa. Dipende però da uno scope preciso, quindi il tuo brief diventa il contratto. I retainer sono adatti ad agenzie con manutenzione costante e piccole modifiche su molti negozi dei clienti. Uno sviluppatore dedicato è adatto ad agenzie con volumi sufficienti a tenere occupata una persona e un responsabile che possa organizzarne la giornata.",
+        "Conta anche il tuo tempo quando fissi il prezzo. Solo come esempio illustrativo: se un partner chiede 4.000 $ per uno sviluppo e il tuo project manager dedica 20 ore a brief, revisioni e call con il cliente, quelle ore escono dal margine che aggiungi sopra. La nostra analisi delle [tariffe degli sviluppatori Shopify](/blog/shopify-developer-rates) spiega come fornitori diversi prezzano lo stesso lavoro.",
+        "Concordate come si gestiscono le modifiche di scope prima del primo progetto. Il partner deve segnalare per iscritto tutto ciò che esce dal brief prima di farlo, con una stima. Sei tu a decidere se assorbire il costo, addebitarlo al cliente o rifiutare. Un partner che fa lavoro extra senza dirlo e lo fattura dopo ti costringe a spiegare una fattura a sorpresa al tuo cliente."
+      ],
+      "table": {
+        "caption": "Modelli di collaborazione Shopify white label",
+        "headers": ["Modello", "Ideale per", "Rischio principale", "Da concordare per iscritto"],
+        "rows": [
+          [
+            "A progetto, scope fisso",
+            "Sviluppo di temi, migrazioni, funzionalità singole",
+            "Le lacune nello scope diventano richieste di modifica",
+            "Scope, criteri di accettazione, giri di revisione"
+          ],
+          [
+            "Retainer mensile",
+            "Manutenzione e piccole modifiche su molti negozi",
+            "Ore non usate, priorità poco chiare",
+            "Ore, tempi di risposta, regole per le ore non usate"
+          ],
+          [
+            "Sviluppatore dedicato",
+            "Agenzie con un volume Shopify costante",
+            "Il tuo team deve gestirne il carico di lavoro",
+            "Orari di lavoro, sovrapposizione, sostituzione se lascia"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Di chi devono essere negozio, tema e codice?",
+      "paragraphs": [
+        "Il negozio Shopify deve essere del cliente, che paga l'abbonamento e detiene l'eventuale licenza del tema. La [pagina di Shopify sulle licenze dei temi](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes) dice che un acquisto dal Theme Store è concesso in licenza solo al negozio per cui è stato acquistato, quindi acquista i temi premium sul negozio del cliente, non sul negozio di sviluppo del partner.",
+        "L'accesso passa dagli account collaboratore. Lo [Shopify Help Center](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) spiega che i collaboratori sono Shopify Partner a cui il proprietario del negozio dà accesso, che il proprietario può richiedere un codice di richiesta a 4 cifre e impostare i permessi, e che l'accesso scade dopo 90 giorni senza login. La proprietà del negozio non può essere trasferita a un collaboratore. Dal lato del partner, la [pagina di aiuto di Shopify sulle collaborazioni](https://help.shopify.com/en/partners/dashboard/managing-stores/request-access) conferma che il negozio compare solo dopo l'approvazione del merchant, e che è il merchant a decidere a quali aree il partner può accedere.",
+        "L'accesso come collaboratore richiede un account Shopify Partner, quindi un'agenzia che rivende lavoro Shopify dovrebbe far parte essa stessa dello [Shopify Partner Program](https://www.shopify.com/partners) invece di affidarsi all'account del partner. Per il lavoro white label, la configurazione più pulita è spesso aggiungere gli sviluppatori del partner come utenti nell'organizzazione Partner della tua agenzia. La [guida di Shopify sull'accesso alla Partner Dashboard](https://help.shopify.com/en/partners/dashboard/account-access) spiega come aggiungere utenti e assegnare ruoli con i permessi necessari. Le richieste di collaborazione partono così dalla tua agenzia, e puoi rimuovere l'accesso di uno sviluppatore senza coinvolgere il cliente."
+      ],
+      "bullets": [
+        "Il cliente è proprietario del negozio, della fatturazione e della licenza del tema.",
+        "L'agenzia gestisce il rapporto di collaborazione tramite la propria organizzazione Partner.",
+        "Gli sviluppatori del partner ricevono solo i permessi necessari per ogni attività.",
+        "Il codice sta in un repository di proprietà dell'agenzia o del cliente, con il partner aggiunto come collaboratore.",
+        "L'hosting delle app e le credenziali API stanno in account controllati dall'agenzia o dal cliente."
+      ]
+    },
+    {
+      "heading": "Passaggio di consegne: dal brief al tema online",
+      "paragraphs": [
+        "La maggior parte degli attriti nel white label nasce dai passaggi di consegne, non dal codice. Il partner non può leggere nel pensiero del tuo cliente, quindi tutto ciò che il cliente ti ha detto deve arrivare al partner per iscritto.",
+        "Un brief utilizzabile indica l'URL e il piano del negozio, il tema e la versione, il link a Figma, quali elementi il team del cliente deve poter modificare, le app coinvolte, la scadenza e i criteri di accettazione. Aggiungi tutto ciò su cui il cliente è sensibile, come un lancio passato andato male o un concorrente a cui non vuole somigliare.",
+        "Gli strumenti di Shopify supportano un processo pulito. Secondo la [documentazione di Shopify CLI](https://shopify.dev/docs/storefronts/themes/tools/cli), i temi di sviluppo sono nascosti, non contano nel limite di temi del negozio e vengono eliminati dopo sette giorni di inattività, mentre il lavoro che richiede un'anteprima duratura può essere caricato su un tema non pubblicato. La CLI funziona anche con l'integrazione GitHub di Shopify, che aggiunge il controllo di versione al lavoro sui temi."
+      ],
+      "table": {
+        "caption": "Chi fa cosa in un progetto Shopify white label",
+        "headers": ["Fase", "Agenzia", "Partner"],
+        "rows": [
+          [
+            "Analisi e scope",
+            "Conduce i workshop con il cliente, scrive il brief",
+            "Rivede il brief, fa domande, stima"
+          ],
+          [
+            "Design",
+            "Consegna file Figma con stati e viste mobile",
+            "Segnala ciò che non funzionerà in Shopify"
+          ],
+          [
+            "Sviluppo",
+            "Risponde alle domande entro un tempo concordato",
+            "Sviluppa su temi di sviluppo e temi non pubblicati"
+          ],
+          [
+            "QA",
+            "Verifica rispetto al brief e agli standard del brand",
+            "Testa prima dispositivi, accessibilità e velocità"
+          ],
+          [
+            "Revisione del cliente",
+            "Presenta il tema di anteprima e raccoglie i feedback",
+            "Esegue le revisioni concordate"
+          ],
+          [
+            "Lancio",
+            "Decide la messa online e gestisce la comunicazione con il cliente",
+            "Pubblica e monitora insieme all'agenzia"
+          ]
+        ]
+      },
+      "bullets": [
+        "Checklist di QA prima che qualcosa arrivi al tuo cliente: mobile e desktop su dispositivi reali.",
+        "Navigazione da tastiera, stati di focus e contrasto dei colori.",
+        "Titoli di prodotto lunghi, immagini mancanti, stati di esaurito e in saldo.",
+        "Controllo nell'editor del tema: il team del cliente può modificare ogni nuova sezione?",
+        "Controllo della velocità della pagina prodotto prima e dopo nuove app o sezioni.",
+        "Nessun branding, credito o commento del partner nel codice che il cliente potrebbe vedere."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Quando lavoriamo in white label, chiediamo all'agenzia una scheda del brand di una pagina oltre al file Figma: il tono del cliente per i microtesti, le parole che non usa mai e chi approva. Concordiamo anche un unico canale per le domande, di solito un thread condiviso seguito dal project manager dell'agenzia, così al cliente non arriva nulla che l'agenzia non abbia visto prima."
+      }
+    },
+    {
+      "heading": "Contratti: NDA, non sollecitazione, cessione della proprietà intellettuale e SLA",
+      "paragraphs": [
+        "Sistema i documenti prima del primo progetto, non durante. Questa non è una consulenza legale; fai rivedere i modelli dal tuo legale. I punti qui sotto sono quelli che le agenzie dimenticano più spesso.",
+        "Verifica anche i tuoi obblighi verso Shopify. Lo [Shopify Partner Program Agreement](https://www.shopify.com/partners/terms), aggiornato l'ultima volta il 27 febbraio 2026, dice che un partner può accedere ai negozi dei merchant solo per il lavoro che il merchant ha autorizzato, con strumenti consentiti, e che un partner resta responsabile dei propri obblighi anche quando li subappalta. Se il Partner di riferimento è la tua agenzia, il negozio del cliente è una tua responsabilità, chiunque scriva il codice."
+      ],
+      "bullets": [
+        "NDA che copra nomi dei clienti, dati del negozio, design e prezzi.",
+        "Non sollecitazione: il partner non propone servizi ai tuoi clienti né accetta lavoro direttamente da loro per un periodo concordato.",
+        "Cessione della proprietà intellettuale: codice e design passano all'agenzia o al cliente al momento del pagamento.",
+        "SLA: tempi di risposta per domande, correzioni di bug e problemi urgenti in produzione.",
+        "Gestione dei dati: come vengono conservati ed eliminati i dati dei clienti visti durante il lavoro. Se il negozio ha clienti nel Regno Unito o nell'UE, la guida dell'ICO britannico su [quando serve un contratto con il responsabile del trattamento](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/) dice che un responsabile che si avvale di un sub-responsabile deve ottenere l'autorizzazione scritta del titolare e trasferire per contratto gli stessi obblighi di protezione dei dati.",
+        "Subappalto: il partner non può passare il tuo lavoro a terzi senza consenso.",
+        "Condizioni di uscita: cosa viene consegnato, e quando, se una delle parti chiude il rapporto."
+      ]
+    },
+    {
+      "heading": "Come scegliere e mettere alla prova un'agenzia Shopify white label",
+      "paragraphs": [
+        "Non mettere alla prova un nuovo partner sul lancio di un cliente. Paga prima un'attività reale ma circoscritta, come una sezione su misura da uno dei tuoi design o un breve elenco di bug su un negozio di staging, e valuta il risultato.",
+        "Osserva le domande che fanno prima di iniziare con la stessa attenzione con cui guardi il codice. Un partner che chiede di impostazioni modificabili, comportamento su mobile e casi limite prima di fare un preventivo ti sta mostrando come lavorerà sul progetto grande.",
+        "Dopo il pilota, fai una breve call di revisione e chiedi al partner cosa cambierebbe del tuo brief. La risposta ti dice se ti contraddirà quando qualcosa non è chiaro, che è proprio ciò che ti serve quando una scadenza del cliente è vicina. Se il primo risultato è stato altalenante, fai una seconda attività, un po' più grande, prima di uno sviluppo completo."
+      ],
+      "table": {
+        "caption": "Scheda di valutazione dell'attività pilota",
+        "headers": ["Criterio", "Come si presenta un buon risultato"],
+        "rows": [
+          ["Domande sul brief", "Domande specifiche prima di iniziare; ipotesi messe per iscritto"],
+          ["Precisione della stima", "Consegna vicina alla stima, con avviso tempestivo delle modifiche"],
+          [
+            "Qualità del codice",
+            "Nuovi file di sezione con preset; nessuna modifica ai file principali del tema senza note"
+          ],
+          ["Modificabilità", "Il tuo team può cambiare contenuti e impostazioni nell'editor del tema"],
+          ["QA", "Testato su mobile, con contenuti lunghi e immagini mancanti"],
+          ["Comunicazione", "Aggiornamenti scritti chiari; risposte alle domande entro la finestra concordata"],
+          ["Documentazione", "Brevi note su cosa è cambiato e come usarlo"]
+        ]
+      }
+    },
+    {
+      "heading": "Comunicazione e ritmi tra fusi orari",
+      "paragraphs": [
+        "Se il tuo partner è offshore, i fusi orari danno forma alla giornata di lavoro. Noi siamo in Pakistan, quindi ecco come appare dagli uffici negli Stati Uniti, nel Regno Unito e in Europa. Il Pakistan Standard Time è UTC+5 senza ora legale, quindi la differenza con il tuo ufficio cambia quando cambia il tuo orologio. Il Pakistan è 9 ore avanti rispetto a New York durante l'ora legale statunitense e 10 ore avanti in inverno, e 4 ore avanti rispetto a Londra durante l'ora legale britannica e 5 ore in inverno.",
+        "Questa differenza può lavorare a tuo favore. Un brief inviato a fine giornata a New York può tornare come tema di anteprima la mattina dopo, mentre i team di Londra, Berlino e Parigi condividono con noi gran parte della mattina o della giornata lavorativa per le revisioni dal vivo. Funziona solo con brief scritti e una breve finestra di sovrapposizione per le call. Per saperne di più su contratti e pagamenti con team offshore, leggi la nostra guida su come [esternalizzare lo sviluppo web](/blog/how-to-outsource-web-development)."
+      ],
+      "bullets": [
+        "Un aggiornamento scritto del partner a fine giornata: fatto, in corso, bloccato.",
+        "Una fascia fissa di sovrapposizione per le call dal vivo, breve.",
+        "Una bacheca delle attività condivisa che entrambe le parti aggiornano, non messaggi sparsi in chat.",
+        "Un referente per le escalation su ciascun lato nei giorni di lancio.",
+        "Lanci programmati quando entrambi i team sono online, mai a fine giornata del partner."
+      ],
+      "table": {
+        "caption": "Differenza di orario dal Pakistan (PKT, UTC+5)",
+        "headers": ["Sede dell'agenzia", "Ora legale", "Ora solare", "Esempio di sovrapposizione"],
+        "rows": [
+          [
+            "New York",
+            "PKT è 9 ore avanti",
+            "PKT è 10 ore avanti",
+            "Le 9 a New York sono le 18 in Pakistan d'estate"
+          ],
+          [
+            "Los Angeles",
+            "PKT è 12 ore avanti",
+            "PKT è 13 ore avanti",
+            "Le call di primo mattino a Los Angeles cadono nella sera del Pakistan"
+          ],
+          [
+            "Londra",
+            "PKT è 4 ore avanti",
+            "PKT è 5 ore avanti",
+            "Gran parte della mattina britannica coincide con il pomeriggio del Pakistan"
+          ],
+          [
+            "Berlino o Parigi",
+            "PKT è 3 ore avanti",
+            "PKT è 4 ore avanti",
+            "Gran parte della giornata lavorativa coincide"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Il ruolo di Pixel2Tech",
+      "paragraphs": [
+        "Siamo uno studio di Lahore che sviluppa temi, sezioni e integrazioni Shopify per agenzie con il loro nome, e abbiamo prodotto creatività per Swishtag, un'agenzia Shopify Plus. Se ciò che ti manca è il design o la creatività pubblicitaria e non il codice, la nostra guida alle [creatività white label per agenzie](/blog/white-label-creative-for-agencies) tratta quella parte della collaborazione.",
+        "Se vuoi avviare un'attività pilota, la nostra pagina [servizi WordPress e Shopify](/services/wordpress-and-shopify) spiega come lavoriamo. La scheda di valutazione qui sopra è quella che ci aspettiamo tu usi con noi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cos'è lo sviluppo Shopify white label?",
+      "a": "È un accordo in cui uno studio specializzato sviluppa lavori Shopify, come temi, sezioni su misura, app o migrazioni, per un'agenzia, e l'agenzia li consegna ai clienti con il proprio nome. L'agenzia mantiene il rapporto con il cliente, i prezzi e la responsabilità della qualità, mentre il partner si occupa dello sviluppo dietro le quinte con un NDA e un patto di non sollecitazione."
+    },
+    {
+      "q": "I nostri clienti sapranno che esternalizziamo?",
+      "a": "Solo se glielo dici o se la tua configurazione lo rivela. Se aggiungi gli sviluppatori del partner come utenti nell'organizzazione Partner della tua agenzia, le richieste di collaborazione partono dalla tua agenzia. Detto questo, controlla nei contratti dei clienti le clausole sul subappalto, e non ingannare un cliente che lo chiede direttamente. Molte agenzie dicono semplicemente di lavorare con un team di sviluppo specializzato."
+    },
+    {
+      "q": "Come si prezza il lavoro Shopify white label?",
+      "a": "Le agenzie di solito acquistano a progetto per sviluppi e migrazioni, con un retainer mensile per la manutenzione di più negozi, o con uno sviluppatore dedicato quando il volume è costante. Quando rivendi, aggiungi al compenso del partner il prezzo della tua gestione del progetto, del QA e della comunicazione con il cliente. Quelle ore sono costi reali, e sono il motivo per cui i clienti scelgono un'agenzia."
+    },
+    {
+      "q": "Di chi devono essere il negozio Shopify e il codice del tema?",
+      "a": "Il negozio deve essere del cliente, che paga l'abbonamento e detiene la licenza del tema, perché Shopify concede in licenza un acquisto dal Theme Store solo al negozio per cui è stato acquistato. Il codice deve stare in un repository di proprietà dell'agenzia o del cliente, con il partner aggiunto come collaboratore, e la proprietà intellettuale deve passare al momento del pagamento secondo il tuo contratto."
+    },
+    {
+      "q": "Come proteggiamo i rapporti con i clienti quando usiamo un partner?",
+      "a": "Usa una clausola scritta di non sollecitazione e un NDA, fai passare tutta la comunicazione con il cliente dalla tua agenzia e tieni l'accesso al negozio sotto la tua organizzazione Partner, così puoi rimuoverlo in qualsiasi momento. Rivedi il lavoro prima che lo veda il cliente, e assicurati che nessun branding o commento del partner compaia nel codice, nelle anteprime o nelle email."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Partner per lo sviluppo Shopify white label", "to": "/white-label-web-development" },
+    { "label": "Servizi di sviluppo Shopify e portfolio", "to": "/shopify-development-agency" },
+    { "label": "Tariffe degli sviluppatori Shopify", "to": "/blog/shopify-developer-rates" },
+    { "label": "Migrazione da WooCommerce a Shopify", "to": "/blog/woocommerce-to-shopify-migration" },
+    { "label": "Creatività white label per agenzie", "to": "/blog/white-label-creative-for-agencies" },
+    {
+      "label": "Esternalizzare lo sviluppo web in Pakistan",
+      "to": "/blog/how-to-outsource-web-development"
+    },
+    { "label": "Servizi WordPress e Shopify", "to": "/services/wordpress-and-shopify" }
+  ],
+  "sources": [
+    { "label": "Shopify Partner Program", "href": "https://www.shopify.com/partners" },
+    { "label": "Shopify Partner Program Agreement", "href": "https://www.shopify.com/partners/terms" },
+    {
+      "label": "Shopify Help Center: account collaboratore",
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts"
+    },
+    {
+      "label": "Shopify Help Center: negozi in trasferimento al cliente e collaborazioni",
+      "href": "https://help.shopify.com/en/partners/dashboard/managing-stores/request-access"
+    },
+    {
+      "label": "Shopify.dev: Shopify CLI per i temi",
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/cli"
+    },
+    {
+      "label": "Shopify Help Center: licenze dei temi",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "ICO: quando serve un contratto tra titolare e responsabile del trattamento?",
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/"
+    }
+  ],
+  "cta": {
+    "title": "Cerchi un partner Shopify da mettere alla prova prima?",
+    "body": "Inviaci un'attività reale, come una sezione su misura o un breve elenco di bug, con il tuo brief e la scheda del brand. Te la quotiamo come pilota a pagamento, così puoi valutare il lavoro prima di qualsiasi lancio per un cliente."
+  },
+  "translatedAt": "2026-11-30"
+}

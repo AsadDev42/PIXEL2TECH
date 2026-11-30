@@ -3057,7 +3057,7 @@ const POSTS = [
     slug: "logo-design-cost",
     title: "How Much Does a Logo Cost in 2026? US, UK and Europe Prices",
     excerpt:
-      "Logo prices in USD, GBP and EUR, from ,49 contests to agency rates, what each tier includes, and USPTO, UK IPO and EUIPO trademark fees.",
+      "Logo prices in USD, GBP and EUR, from $249 contests to agency rates, what each tier includes, and USPTO, UK IPO and EUIPO trademark fees.",
     tag: "Branding",
     date: "September 10, 2026",
     time: "9:00 am",

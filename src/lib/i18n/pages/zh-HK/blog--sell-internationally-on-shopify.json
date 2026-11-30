@@ -1,0 +1,243 @@
+{
+  "kind": "article",
+  "path": "/blog/sell-internationally-on-shopify",
+  "nav": "Shopify 跨境電商指南",
+  "title": "Shopify 跨境電商：Markets、關稅及增值稅設定",
+  "description": "Shopify 跨境電商設定：Markets、本地定價、DDP 與 DDU、歐盟 IOSS（EUR 150）、英國增值稅（GBP 135）及美國小額豁免（2026 年 9 月）。",
+  "heading": "Shopify 跨境電商指南：Markets、關稅及增值稅",
+  "intro": "Shopify Markets 設定、本地定價、DDP 與 DDU、歐盟 IOSS 的 EUR 150 門檻、英國增值稅的 GBP 135 門檻，以及美國小額豁免的終結，並附上線檢查清單。",
+  "keyTakeaways": [
+    "在 Shopify 做跨境電商，即是以 Shopify Markets 經營一間網店：每個地區設一個市場，各有自己的價格、貨幣、語言及關稅設定，並配合正確的稅務登記。",
+    "以本地貨幣結帳需要 Shopify Payments 或 Adyen。按市場設定的價格及百分比調整，則適用於所有方案。",
+    "盡可能以 DDP 寄貨。如你的產品有 HS 編碼，而承運商支援 DDP 標籤，Shopify 便可在結帳時收取關稅；Managed Markets 則把整項工作交給 Global-e，由其擔任交易登記商（merchant of record）。",
+    "EUR 150 或以下的歐盟訂單可使用 IOSS，而由 2026 年 7 月 1 日起，這些訂單每件物品須繳付 EUR 3 關稅。GBP 135 或以下的英國訂單，賣家必須登記英國增值稅，並在結帳時收取。",
+    "截至 2026 年 9 月，美國已沒有免稅的小額豁免：CBP 由 2025 年 8 月 29 日起對所有國家暫停小額豁免，所以每個寄往美國的包裹都可能須繳付關稅。"
+  ],
+  "sections": [
+    {
+      "heading": "如何在 Shopify 做跨境電商？",
+      "definition": "你以 Shopify Markets 經營一間網店，為每個地區建立一個市場（例如英國、歐盟、美國），設定本地價格和貨幣，決定由誰支付關稅（DDP 或 DDU），按每個目的地的要求進行稅務登記（歐盟 IOSS、英國增值稅、美國關稅），並翻譯買家付款前會閱讀的頁面。",
+      "paragraphs": [
+        "這份 Shopify 跨境電商指南，適合開拓英國及歐盟市場的美國品牌，以及銷售到美國的英國或歐盟品牌。兩個方向的 Shopify 設定都一樣，但稅務規則不同，而且其中三項規則在 2025 至 2026 年間有所改變。先處理好稅務和關稅，因為它們會決定你的定價。"
+      ]
+    },
+    {
+      "heading": "如何為英國、歐盟及美國設定 Shopify Markets？",
+      "paragraphs": [
+        "Shopify Markets 位於「設定 > 市場」。每個市場是一組共用同一貨幣、價目表、語言及域名的國家。合理的首次設定包括三個市場：本國市場、一個與你使用相同語言的市場，以及把歐盟設為一個單一市場，日後再按國家拆分。"
+      ],
+      "bullets": [
+        "建立市場並加入其國家（美國品牌可先加入英國，然後是歐盟）。",
+        "設定市場貨幣，並決定使用自動換算，還是為每件產品設定固定價格。",
+        "指定一個域名或子資料夾，例如 example.com/en-gb 或 example.com/de。",
+        "發佈該市場需要的語言，並在上線前審閱每一個已翻譯的頁面。",
+        "為你會以 DDP 寄貨的國家開啟關稅及進口稅收取功能。",
+        "為每件會寄往海外的產品加入 HS 編碼及原產地。",
+        "為該市場建立運費，而不是複製本地運費。"
+      ]
+    },
+    {
+      "heading": "貨幣及本地定價：哪些功能需要 Shopify Payments",
+      "paragraphs": [
+        "Shopify 有關[以本地貨幣銷售](https://help.shopify.com/en/manual/international/pricing/limitations)的頁面清楚說明了主要限制：只有 Shopify Payments 或 Adyen 可以用顧客的本地貨幣收款。經其他第三方付款服務商處理的訂單，會以你網店的預設貨幣處理。",
+        "美國、英國及大部分歐盟國家的企業都可以[使用 Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries)，所以對本指南針對的品牌來說，這通常是最簡單的方法。同一個 Shopify 頁面亦指出，按市場設定的產品價格及百分比價格調整適用於所有方案，即使沒有使用 Shopify Payments 亦可。",
+        "先換算價格，再人手調整成整數。英國顧客看到 GBP 42.00 會覺得是一個價錢，看到 GBP 41.37 則會覺得是換算出來的數字。把只在海外才出現的成本計算在內：貨幣兌換、包裝、更昂貴的退貨，以及你自行承擔的任何關稅。",
+        "每季檢討一次各市場的價格。至於每個市場應開啟哪些付款方式，請參閱我們的[美國、英國及歐盟 Shopify 付款閘道](/blog/shopify-payment-gateways-us-uk-eu)指南。"
+      ]
+    },
+    {
+      "heading": "由誰支付關稅：DDP 還是 DDU？",
+      "definition": "在 DDP（完稅後交貨）安排下，你在結帳時收取關稅及進口稅，顧客收貨時毋須再付款。在 DDU 或 DAP 安排下，顧客在包裹到達時支付這些稅費。",
+      "paragraphs": [
+        "Shopify 的[關稅及進口稅指南](https://help.shopify.com/en/manual/international/duties-and-import-taxes)提醒，DAP 方式可能令顧客要支付額外費用。收貨時突然收到賬單，正是包裹被拒收的原因，所以就消費者訂單而言，DDP 通常值得花功夫設定。",
+        "如要[在結帳時收取關稅](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties)，Shopify 要求你的產品有 HS 編碼；如你透過 Shopify 購買運送標籤，承運商必須支援 DDP 標籤；而且不可使用 Shopify Fulfillment Network。Shopify 計算的關稅不包括承運商的報關費，所以請把這筆費用加入運費。",
+        "另一個選擇是 [Managed Markets](https://help.shopify.com/en/manual/international/managed-markets/overview)，由 Global-e 擔任交易登記商。Global-e 會在你銷售的國家進行稅務登記，並代你繳付關稅及稅款。這項服務適用於美國本土的企業，以及加拿大和英國的部分網店。"
+      ],
+      "table": {
+        "caption": "在 Shopify 處理關稅的方式（費用按 Shopify 說明中心所列，2026 年 9 月）",
+        "headers": ["選項", "由誰處理稅務登記", "Shopify 收費", "最適合"],
+        "rows": [
+          [
+            "以 DDU／DAP 寄貨",
+            "顧客收貨時付款；在有要求的地方，你仍需要英國增值稅登記或 IOSS",
+            "無",
+            "以少量訂單測試需求；自行處理進口的 B2B 買家"
+          ],
+          [
+            "在結帳時收取關稅",
+            "你自己（英國增值稅、IOSS，以及經承運商擔任的美國進口商角色）",
+            "使用 Shopify Payments 為訂單金額的 0.85%，使用其他服務商為 1.5%（Shopify 列出臨時優惠費率 0.5%）",
+            "已有會計師並已為 DDP 設定好承運商的品牌"
+          ],
+          [
+            "Managed Markets（Global-e）",
+            "由 Global-e 擔任交易登記商",
+            "Basic、Grow 及 Advanced 方案為 3.5%；Plus 方案為 3.25%；另加貨幣兌換及付款處理費用",
+            "希望由一個合作夥伴處理稅務、關稅及本地付款的美國品牌及合資格英國品牌"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "歐盟增值稅及 IOSS：EUR 150 門檻",
+      "paragraphs": [
+        "歐盟對每個進口包裹都徵收增值稅，不論價值多少。對於 EUR 150 或以下的貨件，[進口一站式服務（IOSS）](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en)讓你在結帳時收取買家所在國家的增值稅，並透過單一 IOSS 申報表申報，因此包裹清關時顧客毋須額外付款。IOSS 屬自願性質，而須繳付消費稅的貨品不包括在內。",
+        "大部分位於歐盟以外的賣家，包括美國品牌，必須委任一名在歐盟成立的中介人才能登記。歐盟委員會的登記頁面以挪威作為例外的例子，原因是挪威與歐盟訂有增值稅追收協議。英國賣家應向顧問確認自己的情況。",
+        "如沒有使用 IOSS，增值稅會在進口時徵收，通常由承運商在送貨前向顧客收取。超過 EUR 150 的貨件完全不適用 IOSS，而是按一般的進口增值稅及關稅規則處理。",
+        "2026 年還有一項重要改變。歐盟委員會有關[臨時固定關稅的指引](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en)指出，由 2026 年 7 月 1 日起，EUR 150 或以下的電子商務貨件，每件物品（而非每個包裹）須繳付 EUR 3 關稅，不論採用哪種增值稅計劃，直至 2028 年 7 月 1 日改為適用一般關稅。一張有三件物品的訂單，現在未計增值稅已有 EUR 9 關稅，所以為組合套裝定價時要考慮這一點。"
+      ]
+    },
+    {
+      "heading": "英國進口增值稅：GBP 135 規則",
+      "paragraphs": [
+        "對於從英國以外直接寄給英國消費者、價值 GBP 135 或以下的貨件，[GOV.UK 指引](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk)指出賣家必須在銷售時收取並申報增值稅。這即是說，無論銷售額多少，你都要登記英國增值稅。經網上市集的銷售另有規則，而禮物及應課消費稅貨品則不包括在內。",
+        "超過 GBP 135 的貨件，會在邊境按一般進口增值稅及海關規則處理。GBP 135 以下的關稅寬免亦將取消。政府於 2026 年 7 月 13 日更新的[低價值進口政策文件](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk)指出，這項改變最遲會在 2028 年 10 月生效，實際日期由規例訂定。請預計兩年內每個寄往英國的包裹都要繳付關稅。"
+      ],
+      "table": {
+        "caption": "三個主要市場的低價值進口規則（截至 2026 年 9 月）",
+        "headers": ["市場", "門檻", "增值稅或銷售稅", "關稅"],
+        "rows": [
+          [
+            "歐盟",
+            "EUR 150",
+            "所有進口貨品均須繳付增值稅；EUR 150 或以下經 IOSS 在結帳時收取，否則在進口時收取",
+            "2026 年 7 月 1 日至 2028 年 7 月 1 日，EUR 150 或以下的貨件每件物品 EUR 3；EUR 150 以上按一般關稅"
+          ],
+          [
+            "英國",
+            "GBP 135",
+            "GBP 135 或以下由賣家登記並在結帳時收取英國增值稅；以上則繳付進口增值稅",
+            "GBP 135 或以下的寬免仍然適用，最遲於 2028 年 10 月取消"
+          ],
+          [
+            "美國",
+            "USD 800（已暫停）",
+            "沒有聯邦增值稅；在某州有關聯（nexus）的賣家須遵守該州的銷售稅規則",
+            "自 2025 年 8 月 29 日起對所有國家暫停免稅小額豁免；任何價值均須繳付關稅"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2026 年的美國小額豁免：英國及歐盟品牌須知",
+      "paragraphs": [
+        "價值 USD 800 或以下的包裹，過往可以免稅進入美國。CBP 宣布，[對所有國家的暫停措施已於 2025 年 8 月 29 日生效](https://www.cbp.gov/newsroom/national-media-release/cbp-ready-enforce-end-de-minimis-loophole-securing-borders-and)，而按法例永久廢除的日期定於 2027 年 7 月 1 日。",
+        "CBP 最後更新於 2026 年 9 月 2 日的[電子商務常見問題](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs)指出，暫停措施涵蓋以任何方式運抵、價值 USD 800 或以下的貨品，包括經國際郵政網絡寄送的貨品。所有適用的關稅、稅款及費用，均按分類、原產地及價值計算。一項新的郵件非正式報關程序已於 2026 年 7 月 24 日生效。",
+        "對英國或歐盟品牌來說，現在每張美國訂單都可能要繳付關稅，並由你的承運商或報關行處理報關。自 2025 年起，美國進口關稅稅率已多次改變，所以在設定美國價格前，請承運商為你最主要的五個 HS 編碼報上現行稅率，並在每個旺季前再次核對。",
+        "美國銷售稅是另一回事：美國沒有聯邦增值稅，但各州自訂規則，而遙距賣家在某州的銷售額超過該州門檻後，便可能要在該州繳稅。請及早諮詢美國稅務顧問。"
+      ]
+    },
+    {
+      "heading": "翻譯、域名及本地信任",
+      "paragraphs": [
+        "Shopify 的[語言設定](https://help.shopify.com/en/manual/international/languages)讓 Basic、Grow 及 Advanced 方案最多發佈 20 種語言，Shopify Plus 則最多 30 種。語言按市場透過子資料夾（example.com/de）或子域名（de.example.com）指定，而 Shopify 會加入 hreflang 標籤，並把已發佈的語言納入網站地圖。",
+        "把機器翻譯當作初稿。請以該語言為母語的人審閱產品名稱、尺碼指引、結帳提示及退貨政策。",
+        "只在貨幣上有分別的英式及美式英文頁面，需要正確的 hreflang 及標準網址（canonical）設定；請參閱我們有關 [Shopify 重複系列網址](/blog/shopify-duplicate-content-collection-urls)的說明。"
+      ],
+      "bullets": [
+        "尺寸同時以英寸及厘米標示，並在英國、歐盟及美國尺碼不同時提供換算。",
+        "在產品頁顯示每個國家的預計送貨時間，而不只在結帳時顯示。",
+        "清楚說明關稅：「已包括關稅及稅款」（DDP）或「收貨時你可能須支付進口費用」（DDU）。"
+      ]
+    },
+    {
+      "heading": "跨境運送及退貨",
+      "paragraphs": [
+        "選擇哪個承運商，取決於你的關稅決定。Shopify 的關稅指南列出了哪些承運商支援透過 Shopify 購買的 DDP 標籤，包括 DHL Express 及 DHL eCommerce。如你使用自己的承運商帳戶或第三方物流（3PL），請以書面確認對方能以 DDP 寄往每個目的地。",
+        "退貨正是國際銷售利潤消失的地方。上線前就要決定採用免費退貨、經承運商或第三方物流提供的本地退貨地址、商店積分，還是在指定金額以下毋須退貨直接退款，並確保每個頁面的說法一致。",
+        "開始寄往海外後，欺詐模式亦會改變。我們的[減少 Shopify 拒付及欺詐](/blog/reduce-shopify-chargebacks-and-fraud)指南，介紹了開拓新國家前值得加入的檢查。"
+      ]
+    },
+    {
+      "heading": "首個海外市場的上線檢查清單",
+      "paragraphs": ["先開一個市場，以真實訂單測試，然後才加入下一個。"],
+      "bullets": [
+        "已建立市場，並設定其國家、貨幣、域名或子資料夾及語言。",
+        "已按市場設定價格並調整成整數，並計入只在海外出現的成本。",
+        "已啟用 Shopify Payments（或 Adyen），讓買家以自己的貨幣付款。",
+        "每件會寄往海外的產品都有 HS 編碼及原產地。",
+        "已按市場決定 DDP 或 DDU，並在產品頁、購物車及確認頁面顯示關稅說明。",
+        "已完成稅務登記：GBP 135 或以下的訂單登記英國增值稅，EUR 150 或以下的歐盟訂單使用 IOSS（如有需要經中介人），並訂好美國關稅方案。",
+        "已確認承運商能以 DDP 寄往每個目的地，並以書面列明運送時間。",
+        "翻譯已由母語人士審閱；已在頁面原始碼檢查 hreflang。",
+        "已發佈國際退貨政策，並完成一次退貨測試。",
+        "已由頭到尾完成五張測試訂單：付款、標籤、追蹤電郵、送貨及退款。"
+      ],
+      "callout": {
+        "title": "工作室經驗分享",
+        "body": "為客戶開啟一個市場之前，我們會用 VPN 和一張真實信用卡，從該市場內下測試訂單，然後像顧客一樣細看結帳流程：每一行的貨幣、關稅字眼、預計送貨時間，以及訂單確認電郵。我們會留意細節，例如佈景主題程式碼片段中寫死了的美元符號，或從本國市場複製過來的運費。上線前，我們亦會請客戶的會計師以書面確認英國增值稅、IOSS 及美國關稅的設定。這是流程建議，並非稅務意見。"
+      }
+    },
+    {
+      "heading": "一間網店不夠用的時候",
+      "paragraphs": [
+        "以 Markets 經營一間網店，已能滿足大部分品牌。當某個地區需要不同的法律實體、付款服務商或產品目錄時，第二間網店便合理。對於複雜的多地區需求，[無頭 Shopify 建置](/blog/headless-shopify-commerce-guide)是另一個選擇，但很少會是第一步。",
+        "如你亦在海外做批發，同一間網店可以用另一套價格服務批發買家；請參閱我們的[不用 Shopify Plus 也能做 Shopify B2B](/blog/shopify-b2b-without-shopify-plus) 指南。Pixel2Tech 的 [WordPress 及 Shopify 團隊](/services/wordpress-and-shopify)為拓展美國、英國及歐盟市場的品牌設定市場、定價、翻譯及產品頁面。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "每個國家都需要一間獨立的 Shopify 網店嗎？",
+      "a": "通常不需要。Shopify Markets 讓一間網店銷售到多個國家，每個市場可設定不同的價格、貨幣、語言及域名。當某個地區需要不同的法律實體、不同的付款服務商或很不同的產品目錄時，第二間網店才合理。先由一間網店開始，只有在合併管理多個市場所增加的工作多於節省的工作時，才拆分出去。"
+    },
+    {
+      "q": "銷售給英國顧客必須登記英國增值稅嗎？",
+      "a": "如你從英國以外直接向英國消費者銷售價值 GBP 135 或以下的貨件，GOV.UK 的指引指出你必須在銷售時收取並申報英國增值稅，即是要登記英國增值稅。經網上市集的銷售另有規則。超過 GBP 135 的貨件，則改為在邊境處理進口增值稅及關稅。"
+    },
+    {
+      "q": "甚麼是 IOSS？美國賣家需要嗎？",
+      "a": "IOSS 是歐盟的進口一站式服務。它讓賣家在結帳時，就 EUR 150 或以下的進口貨件收取歐盟增值稅，令顧客收貨時毋須付款。IOSS 屬自願性質，但如不使用，增值稅會在進口時徵收，通常由顧客支付。大部分位於歐盟以外的賣家，包括美國品牌，都需要一名在歐盟成立的中介人才能登記。"
+    },
+    {
+      "q": "寄往美國的包裹還有 USD 800 免稅限額嗎？",
+      "a": "截至 2026 年 9 月，已經沒有。CBP 由 2025 年 8 月 29 日起，暫停所有國家貨件的免稅小額豁免待遇，涵蓋以任何方式（包括郵寄）運送、價值 USD 800 或以下的貨品。按法例永久廢除的日期定於 2027 年 7 月 1 日。現在的關稅取決於每件產品的分類、原產地及價值。"
+    },
+    {
+      "q": "寄給海外顧客應該用 DDP 還是 DDU？",
+      "a": "就消費者訂單而言，DDP 通常是較好的選擇。顧客在結帳時支付關稅及稅款，收貨時毋須再付款，可減少包裹被拒收和客服查詢。DDU 設定成本較低，可用於測試需求，或用於自行處理進口的企業買家，但必須在產品頁、購物車及訂單確認中清楚說明。"
+    },
+    {
+      "q": "Shopify 可以用歐元或英鎊向顧客收款嗎？",
+      "a": "可以，只要你使用 Shopify Payments 或 Adyen。Shopify 只透過這兩個服務商支援以本地貨幣結帳；其他付款服務商會以你網店的預設貨幣處理訂單。按市場設定的價格及百分比價格調整適用於所有方案，所以即使未開啟本地貨幣結帳，你仍可設定歐盟及英國價格。"
+    }
+  ],
+  "internalLinks": [
+    { "label": "WordPress 及 Shopify 服務", "to": "/services/wordpress-and-shopify" },
+    { "label": "美國、英國及歐盟的 Shopify 付款閘道", "to": "/blog/shopify-payment-gateways-us-uk-eu" },
+    { "label": "減少 Shopify 拒付及欺詐", "to": "/blog/reduce-shopify-chargebacks-and-fraud" },
+    { "label": "不用 Shopify Plus 也能做 Shopify B2B", "to": "/blog/shopify-b2b-without-shopify-plus" },
+    { "label": "無頭 Shopify 指南", "to": "/blog/headless-shopify-commerce-guide" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify 說明中心：Collecting international duties and import taxes at checkout",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Shopify 說明中心：Overview of Managed Markets",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/overview"
+    },
+    {
+      "label": "歐盟委員會（European Commission）：Guidance on the temporary flat duty on low-value imports",
+      "href": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+      "label": "歐盟委員會 VAT One Stop Shop：Registering for the import scheme (IOSS)",
+      "href": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en"
+    },
+    {
+      "label": "GOV.UK：VAT and overseas goods sold directly to customers in the UK",
+      "href": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+    },
+    {
+      "label": "美國海關及邊境保衛局（U.S. Customs and Border Protection）：E-commerce FAQs",
+      "href": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+    }
+  ],
+  "cta": {
+    "title": "準備開拓你的第一個海外市場？",
+    "body": "告訴我們你想銷售到哪個國家，以及你賣甚麼。我們會在 Shopify 設定市場、本地定價、翻譯及關稅設定，並在上線前指出需要與你的會計師確認的稅務登記。"
+  },
+  "translatedAt": "2026-11-30"
+}

@@ -1,0 +1,312 @@
+{
+  "kind": "article",
+  "path": "/blog/woocommerce-to-shopify-migration",
+  "nav": "Van WooCommerce naar Shopify",
+  "title": "Migratie van WooCommerce naar Shopify: data, redirects, SEO",
+  "description": "Migratie van WooCommerce naar Shopify: wat goed overgaat, wat niet (wachtwoorden, abonnementen, reviews, eigen velden) en een 301-plan dat je SEO beschermt.",
+  "heading": "Migratie van WooCommerce naar Shopify: wat er misgaat en hoe je je SEO behoudt",
+  "intro": "Wat er van WooCommerce naar Shopify verhuist, wat er misgaat (wachtwoorden, abonnementen, reviews, plugindata) en een redirectplan dat je zoekverkeer beschermt.",
+  "keyTakeaways": [
+    "Producten, klanten, historische bestellingen en blogcontent kunnen naar Shopify via CSV-bestanden, de Store Migration-app van Shopify of migratie-apps van derden. Reviews, wachtwoorden, abonnementen en plugindata hebben een eigen plan nodig.",
+    "Wachtwoorden van klanten kun je niet migreren, omdat ze buiten Shopify versleuteld zijn. Met de huidige klantaccounts van Shopify loggen shoppers in met een eenmalige code per e-mail, dus een wachtwoord is niet nodig.",
+    "Bij actieve abonnementen moeten de opgeslagen betaalmethoden via een abonnementsapp worden overgezet. De migratiegids van Shopify behandelt Stripe, Braintree, PayPal Express en Authorize.net.",
+    "WooCommerce-URL's zoals /product/ en /product-category/ worden in Shopify /products/ en /collections/. Koppel dus elke oude URL met een 301 aan de nieuwe pagina die er het dichtst bij komt, en houd redirects minstens een jaar aan, zoals Google aanraadt.",
+    "Reken op tijdelijke schommelingen in je posities na de lancering. Volgens Google kan het bij middelgrote sites een paar weken of langer duren voordat nieuwe URL's verschijnen, dus monitor na 30, 60 en 90 dagen."
+  ],
+  "sections": [
+    {
+      "heading": "Wat komt er kijken bij een migratie van WooCommerce naar Shopify?",
+      "definition": "Bij een migratie van WooCommerce naar Shopify verhuis je je producten, klanten, bestellingen en content naar Shopify, richt je betalingen, belastingen en verzending opnieuw in, en stuur je elke oude WooCommerce-URL door naar het nieuwe Shopify-adres. Sommige data, waaronder wachtwoorden van klanten, reviews, actieve abonnementen en plugintabellen, gaat niet direct over en heeft een geplande oplossing nodig.",
+      "paragraphs": [
+        "Bij een migratie van WooCommerce naar Shopify praten aanbieders vooral over het verhuizen van de data, maar daar gaat het zelden mis. De problemen zitten meestal aan de randen: een abonneebestand waar niemand rekening mee had gehouden, productopties die niet in het model van Shopify passen, of een URL-structuur van WooCommerce die posities verliest als redirects haastig worden gemaakt.",
+        "Shopify's eigen [migratiegids voor WooCommerce](https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce) noemt de routes: de Store Migration-app (per september 2026 in early access), CSV-imports voor producten en klanten, apps van derden uit de Shopify App Store voor data zoals historische bestellingen, en een Shopify Partner inhuren. De meeste winkels gebruiken een mix, omdat geen enkele tool elk type data aankan.",
+        "Eén structurele beperking check je vóór al het andere: dezelfde gids vermeldt dat Shopify 3 productopties toestaat, en dat bij producten met meer dan 3 opties de opties niet worden geïmporteerd. Gebruikt je WooCommerce-catalogus vier of meer attributen op een product, bepaal dan hoe je dat herstructureert vóór de eerste testimport."
+      ]
+    },
+    {
+      "heading": "Moet je eigenlijk wel migreren?",
+      "paragraphs": [
+        "Een migratie kost tijd, geld en tijdelijk wat zichtbaarheid in zoekmachines. Het is de moeite waard om je af te vragen of het probleem dat je wilt oplossen echt het platform is.",
+        "WooCommerce past nog steeds goed als je winkel vooral een contentsite met een shop eraan is, als je bedrijf afhangt van plugins op maat die duur zijn om opnieuw te bouwen, of als je volledige controle wilt over hosting en data. Shopify past meestal beter als plugin-updates, hosting en beveiligingspatches de tijd van je team opslokken, of als je een gehoste checkout en een groter ecosysteem van apps wilt zonder zelf servers te beheren."
+      ],
+      "bullets": [
+        "Migreer als: pluginconflicten of updates de winkel vaker dan eens per kwartaal breken.",
+        "Migreer als: hosting, caching en beveiliging bij één persoon liggen die al overvol zit.",
+        "Migreer als: je de checkout, markten of B2B-functies van Shopify wilt gebruiken in plaats van plugins aan elkaar te knopen.",
+        "Wacht als: je omzet afhangt van pluginlogica op maat die nog niemand heeft gedocumenteerd.",
+        "Wacht als: je een actief abonneebestand hebt op een betaalprovider die de migratietools van Shopify niet ondersteunen.",
+        "Wacht als: je organische verkeer vooral uit blogcontent komt en je geen budget hebt voor redirects."
+      ]
+    },
+    {
+      "heading": "Wat gaat goed over en wat niet",
+      "definition": "Producten, klanten, bestellingen en content gaan met de juiste tools over; wachtwoorden, reviews, abonnementen en pluginspecifieke data hebben een oplossing nodig.",
+      "paragraphs": [
+        "Gebruik deze matrix om de scope van het project te bepalen voordat je offertes opvraagt. Elke rij met 'oplossing nodig' is een post op de offerte, en offertes die die rijen negeren zijn niet goedkoper, alleen onvolledig."
+      ],
+      "table": {
+        "caption": "Van WooCommerce naar Shopify: wat verhuist en wat misgaat (per september 2026)",
+        "headers": ["Data", "Gaat direct over?", "Oplossing"],
+        "rows": [
+          [
+            "Producten en varianten",
+            "Ja, via CSV of een migratie-app",
+            "Herstructureer producten met meer dan 3 opties vóór de import"
+          ],
+          [
+            "Klanten",
+            "Ja, via CSV",
+            "Zet om naar de template van Shopify; bestanden mogen maximaal 15 MB zijn, dus splits grote lijsten"
+          ],
+          [
+            "Wachtwoorden van klanten",
+            "Nee",
+            "Klanten loggen met de huidige klantaccounts in met een eenmalige code per e-mail, of je nodigt ze uit om een wachtwoord in te stellen"
+          ],
+          [
+            "Historische bestellingen",
+            "Via apps van derden",
+            "Bepaal hoeveel jaar je nodig hebt; importeer ze voor de klantgeschiedenis en rapportages"
+          ],
+          [
+            "Productreviews",
+            "Geen standaard export of migratie",
+            "Importeer ze in een reviewapp uit de Shopify App Store"
+          ],
+          [
+            "Actieve abonnementen",
+            "Nee, niet via CSV",
+            "Migreer contracten en opgeslagen betaalmethoden via een abonnementsapp"
+          ],
+          [
+            "Eigen velden en plugintabellen",
+            "Geen standaardroute",
+            "Koppel elk veld aan metafields of metaobjects in Shopify; vraagt tijd van een developer"
+          ],
+          [
+            "Blogposts en pagina's",
+            "Ja, via een app of handmatig",
+            "Check na de import afbeeldingen, interne links en auteursgegevens"
+          ],
+          [
+            "Coupons en kortingscodes",
+            "Hangt af van de app",
+            "Maak actieve codes opnieuw aan in Shopify en test ze in de checkout"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wat gebeurt er met wachtwoorden en abonnementen van klanten?",
+      "paragraphs": [
+        "Eerst de wachtwoorden. Het [Shopify Help Center](https://help.shopify.com/en/manual/customers/import-export-customers) is er duidelijk over: omdat wachtwoorden buiten Shopify versleuteld zijn, kun je ze niet met een CSV migreren vanuit een andere webshop. Vroeger was het antwoord om elke geïmporteerde klant uit te nodigen een nieuw wachtwoord in te stellen. Met de huidige [klantaccounts](https://help.shopify.com/en/manual/customers/customer-accounts) van Shopify vullen shoppers hun e-mailadres in en krijgen ze een eenmalige code van 6 cijfers, dus een wachtwoord is helemaal niet nodig. Laat het klanten in beide gevallen vóór de lancering weten, zodat de verandering niet als een beveiligingsprobleem overkomt.",
+        "Abonnementen vragen meer zorg, omdat WooCommerce Subscriptions bestellingen verlengt door betaalmethoden te belasten die bij je betaalprovider zijn opgeslagen. Die opgeslagen kaarten moeten worden gekoppeld aan de nieuwe klantrecords in Shopify, anders stoppen de verlengingen.",
+        "Shopify's [migratiegids voor abonnementen voor developers](https://shopify.dev/docs/apps/build/purchase-options/subscriptions/migrate-to-subscriptions-api/migrate-customer-information) noemt vier ondersteunde betaalproviders: Stripe, Braintree, PayPal Express en Authorize.net. Elke provider moet als secundaire betaalprovider worden gekoppeld, PayPal vereist goedkeuring voor reference transactions, en de migratie bij Braintree dekt alleen creditcards en Apple Pay. Klantrecords hebben een e-mailadres, voornaam en achternaam nodig. Lopen je abonnementen via een andere betaalprovider, reken er dan op dat abonnees hun betaalgegevens opnieuw invoeren, en vraag de aanbieder van je abonnementsapp wat die kan importeren."
+      ]
+    },
+    {
+      "heading": "Zo koppel je WooCommerce-URL's aan Shopify",
+      "definition": "Maak een een-op-eenoverzicht van elke geïndexeerde WooCommerce-URL naar de Shopify-URL die er het dichtst bij komt, importeer dat als 301-redirects en houd die redirects minstens een jaar aan.",
+      "paragraphs": [
+        "De URL-structuur van Shopify ligt vast, dus de meeste WooCommerce-URL's veranderen. Volgens de [documentatie van WooCommerce over permalinks](https://woocommerce.com/document/permalinks/) staan producten standaard onder /product/product-name, categorieën onder /product-category/name en tags onder /product-tag/name. In Shopify staan producten onder /products/, collecties onder /collections/, pagina's onder /pages/ en posts onder /blogs/ gevolgd door de handle van de blog. De standaardblog van Shopify heet News, dus posts komen meestal uit op /blogs/news/post-name.",
+        "De [richtlijnen van Google voor een verhuizing van je site](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) raden permanente redirects aan, zoals 301 of 308, die je zo lang mogelijk aanhoudt en in het algemeen minstens een jaar. Ze waarschuwen er ook voor om veel oude URL's naar één irrelevante pagina zoals de homepage te sturen, wat als soft 404 kan worden gezien. Maak je je zorgen dat Shopify meerdere URL's voor één product aanmaakt, lees dan onze notitie over [dubbele content in Shopify door collectie-URL's](/blog/shopify-duplicate-content-collection-urls) voordat je het overzicht maakt."
+      ],
+      "table": {
+        "caption": "Standaard-URL's van WooCommerce en hun gebruikelijke tegenhangers in Shopify",
+        "headers": ["WooCommerce-URL", "Shopify-URL", "Toelichting"],
+        "rows": [
+          [
+            "/product/hoodie-with-logo/",
+            "/products/hoodie-with-logo",
+            "Houd waar mogelijk dezelfde slug aan als handle in Shopify"
+          ],
+          [
+            "/product-category/accessories/",
+            "/collections/accessories",
+            "Bouw de categoriestructuur opnieuw op als collecties en menu's"
+          ],
+          [
+            "/product-tag/casual/",
+            "Een passende collectie, of de categorie die er het dichtst bij komt",
+            "Stuur niet elke tagpagina naar de homepage"
+          ],
+          [
+            "Blogposts (volgens je permalinkinstelling in WordPress)",
+            "/blogs/news/post-slug",
+            "Check oude URL's met datums als je permalinks die gebruikten"
+          ],
+          ["/about/ en andere pagina's", "/pages/about", "Rechtstreekse een-op-eenkoppeling"],
+          [
+            "/shop/ en URL's daaronder",
+            "Test vóór de lancering",
+            "De redirecttool van Shopify accepteert geen oude URL's die beginnen met /shop"
+          ]
+        ]
+      },
+      "bullets": [
+        "Haal oude URL's uit je XML-sitemap, de landingspagina's in je analytics, Search Console en backlinkrapporten.",
+        "Koppel elke URL aan de meest relevante nieuwe pagina, niet aan de homepage.",
+        "Importeer redirects via CSV in het scherm voor URL-redirects van Shopify.",
+        "Onthoud dat Shopify alleen doorstuurt vanaf URL's die een 404 geven, dus een live pagina op het oude pad blokkeert de redirect.",
+        "Standaardabonnementen staan tot 100.000 redirects toe; Plus tot 20.000.000.",
+        "Crawl na de lancering de lijst met oude URL's en herstel alle URL's die niet in één stap op een pagina met status 200 uitkomen."
+      ]
+    },
+    {
+      "heading": "Plugins vervangen door apps of code op maat",
+      "paragraphs": [
+        "Exporteer je lijst met actieve WordPress-plugins en deel elke plugin in een van vier groepen in: een standaardfunctie van Shopify, een Shopify-app, code op maat of niet meer nodig. De laatste groep is meestal groter dan mensen verwachten, en elke app die je overslaat, is één script minder op je productpagina's.",
+        "Twee soorten plugins verdienen extra aandacht. SEO-plugins bewaren je eigen paginatitels en metabeschrijvingen in hun eigen velden. Check dus of je migratietool die koppelt aan de velden voor SEO-titel en -beschrijving in Shopify, anders vallen zoekresultaten op de dag van de lancering terug op standaardteksten. Reviewplugins bevatten jaren aan klantcontent, en volgens de gids van Shopify kunnen WooCommerce-reviews niet direct worden geëxporteerd of gemigreerd, alleen geïmporteerd via een app van derden. Exporteer ze met SKU's of productslugs, zodat de app elke review aan het juiste product kan koppelen.",
+        "Wees streng met code op maat. Logica die specifiek is voor je winkel, zoals een prijsregel of een ERP-koppeling, kan een kleine app op maat rechtvaardigen. Cosmetische functies doen dat zelden, en een themasectie die je team kan bewerken, is meestal het betere antwoord."
+      ],
+      "bullets": [
+        "Zet elke plugin op een lijst, met wat hij doet en wie in het team ervan afhankelijk is.",
+        "Markeer plugins die hun eigen data opslaan, zoals reviews, verlanglijstjes of loyaliteitspunten, want die data heeft een eigen export nodig.",
+        "Check bij elke kandidaat-app de reviews, de prijs en of hij blokken toevoegt via theme app extensions.",
+        "Reken developertijd in voor alles wat de checkout, prijzen of fulfilment raakt."
+      ]
+    },
+    {
+      "heading": "Betalingen, belastingen en verzending opnieuw inrichten",
+      "paragraphs": [
+        "Instellingen migreren niet mee. De [migratiechecklist van Shopify](https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/new-to-shopify-checklists/migrating-to-shopify-checklist) behandelt betaalproviders, verzending, belastingen en winkelbeleid als aparte stappen in de inrichting, gevolgd door testbestellingen. Hij herinnert merchants er ook aan dat het naleven van belastingregels hun eigen verantwoordelijkheid is: Shopify berekent belastingen, maar doet geen aangifte en draagt ze niet af, tenzij je de automatische aangifte van Shopify Tax gebruikt.",
+        "Bouw verzendzones en -tarieven opnieuw op vanuit je WooCommerce-instellingen, niet uit je geheugen, en vergelijk een handvol echte eerdere bestellingen om te zien of de nieuwe tarieven kloppen. Doe hetzelfde voor belastingen: neem een aantal recente bestellingen uit verschillende staten en check of Shopify dezelfde totalen berekent."
+      ]
+    },
+    {
+      "heading": "De overstapdag: bestelstop, DNS en testen",
+      "paragraphs": [
+        "Het grootste deel van de migratie gebeurt vóór de lanceringsdag, via testimports. Bij de overstap draait het om het verhuizen van de laatste wijzigingen en het omzetten van het verkeer met zo weinig mogelijk overlap."
+      ],
+      "bullets": [
+        "Kondig vanaf de laatste import een stop aan op het bewerken van producten en content in WooCommerce.",
+        "Voer een delta-import uit van bestellingen en klanten die sinds de laatste volledige synchronisatie zijn aangemaakt.",
+        "Importeer de CSV met redirects en controleer steekproefsgewijs je top 50 URL's op verkeer.",
+        "Koppel het domein aan Shopify en controleer het primaire domein en SSL.",
+        "Installeer analytics, advertentiepixels en consenttools, en controleer daarna of events afgaan bij een testaankoop.",
+        "Plaats testbestellingen met elke betaalmethode, een kortingscode en elke verzendzone.",
+        "Dien de nieuwe sitemap in bij Google Search Console.",
+        "Houd je de oude WooCommerce-site aan als naslag, zet hem dan achter een wachtwoord zodat hij niet kan worden geïndexeerd."
+      ],
+      "callout": {
+        "title": "Uit de studio",
+        "body": "We doen vóór de overstap minstens twee volledige testimports in een ontwikkelwinkel. De eerste vindt altijd iets: een attribuut dat niet te koppelen is, HTML in beschrijvingen die de lay-out breekt, of afbeeldingen die nog uit de oude mediabibliotheek van WordPress laden. We houden ook een spreadsheet bij met de top 200 URL's op verkeer en hun doel-URL in Shopify, en controleren ze op de lanceringsdag allemaal met de hand, omdat CSV's met redirects zonder foutmelding mislukken."
+      }
+    },
+    {
+      "heading": "SEO monitoren na de lancering: na 30, 60 en 90 dagen",
+      "paragraphs": [
+        "Volgens de documentatie van Google over een verhuizing van je site moet je tijdens een verhuizing rekenen op tijdelijke schommelingen in je posities, en kan het bij middelgrote sites een paar weken of langer duren voordat Google de nieuwe URL's gaat tonen. Een dip in week twee is geen eindoordeel. Een dip die op dag 60 nog groeit, wel.",
+        "Daalt het verkeer meer dan je verwachtte, loop de oorzaken dan op volgorde na: redirects, indexering en daarna content die is veranderd. Onze gids over [minder websiteverkeer na een redesign](/blog/website-traffic-drop-after-redesign) behandelt de diagnose stap voor stap."
+      ],
+      "table": {
+        "caption": "SEO-checks na de migratie",
+        "headers": ["Wanneer", "Wat je checkt", "Wat je doet als het niet klopt"],
+        "rows": [
+          [
+            "Lanceringsweek",
+            "Redirects op de belangrijkste URL's, sitemap ingediend, robotsregels, analytics en pixels die afgaan",
+            "Herstel kapotte redirects dezelfde dag; die kosten het meeste verkeer"
+          ],
+          [
+            "Dag 30",
+            "Dekking in Search Console, 404-rapport, crawl van de lijst met oude URL's, belangrijkste landingspagina's",
+            "Voeg ontbrekende redirects toe; check pagina's die zonder canonical zijn geïndexeerd"
+          ],
+          [
+            "Dag 60",
+            "Klikken en posities voor de top 50 zoekopdrachten vergeleken met de nulmeting van vóór de lancering",
+            "Vergelijk bij pagina's die zijn gedaald de content en titels met de oude versies"
+          ],
+          [
+            "Dag 90",
+            "Organische omzet, conversieratio en Core Web Vitals per template",
+            "Plan verbeteringen voor templates die verkeer of snelheid hebben verloren"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wat bepaalt het budget en de planning van een migratie",
+      "paragraphs": [
+        "De omvang van de catalogus telt minder dan mensen denken. De grotere factoren zijn de complexiteit van de data, abonnementen en hoeveel van de winkel tegelijk opnieuw wordt ontworpen. Zie de lijst hieronder als de scopevragen die beantwoord moeten zijn voordat iemand je een bedrag noemt, en bekijk ons overzicht van [tarieven voor Shopify-developers](/blog/shopify-developer-rates) om te zien hoe verschillende aanbieders het werk prijzen.",
+        "Bij Pixel2Tech doen we overstappen van WooCommerce naar Shopify als onderdeel van ons [WordPress- en Shopify-werk](/services/wordpress-and-shopify), van het koppelen van data en redirects tot het inrichten van het thema. De checklist hieronder is dezelfde die we je zouden sturen voordat we een offerte maken."
+      ],
+      "bullets": [
+        "Aantal producten, en hoeveel daarvan meer dan 3 opties gebruiken.",
+        "Eigen velden, plugindata en alles wat buiten de standaardtabellen van WooCommerce is opgeslagen.",
+        "Actieve abonnementen en via welke betaalprovider ze worden gefactureerd.",
+        "Hoeveel jaar aan bestelgeschiedenis je in Shopify nodig hebt.",
+        "Aantal geïndexeerde URL's, inclusief blogposts en tagpagina's.",
+        "Of het design opnieuw wordt gebouwd of wordt overgezet naar een bestaand Shopify-thema.",
+        "Integraties met ERP, magazijn, boekhouding of e-mailtools."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kan ik de wachtwoorden van klanten van WooCommerce naar Shopify overzetten?",
+      "a": "Nee. Shopify zegt dat je wachtwoorden niet met een CSV vanuit een andere winkel kunt migreren, omdat ze buiten Shopify versleuteld zijn. Met de huidige klantaccounts van Shopify maakt dat minder uit, omdat klanten inloggen met hun e-mailadres en een eenmalige code van 6 cijfers in plaats van een wachtwoord. Mail je klanten vóór de lancering, zodat de nieuwe manier van inloggen ze niet overvalt."
+    },
+    {
+      "q": "Verlies ik posities in Google als ik van WooCommerce naar Shopify overstap?",
+      "a": "Google zegt dat je bij elke verhuizing van een site met gewijzigde URL's moet rekenen op tijdelijke schommelingen in je posities. Verlies wordt blijvend als redirects ontbreken, naar irrelevante pagina's wijzen, of als de content tegelijk sterk verandert. Koppel elke geïndexeerde URL met een 301 aan de Shopify-pagina die er het dichtst bij komt, houd redirects minstens een jaar aan en vergelijk het verkeer met een nulmeting van vóór de lancering."
+    },
+    {
+      "q": "Hoe migreer ik WooCommerce-abonnementen naar Shopify?",
+      "a": "Gebruik een abonnementsapp voor Shopify die migratie ondersteunt. Die maakt de abonnementscontracten opnieuw aan en koppelt opgeslagen betaalmethoden aan je geïmporteerde klanten. De gids voor developers van Shopify behandelt Stripe, Braintree, PayPal Express en Authorize.net, elk gekoppeld als secundaire betaalprovider. Bij abonnementen die via andere betaalproviders lopen, moeten klanten meestal hun betaalgegevens opnieuw invoeren, dus plan die communicatie vooraf."
+    },
+    {
+      "q": "Kan ik mijn blog op WordPress houden als de winkel naar Shopify gaat?",
+      "a": "Ja, maar dan moet de blog meestal naar een subdomein zoals blog.example.com, omdat Shopify de paden op je primaire domein bedient. Dat is nog steeds een URL-wijziging, dus oude URL's van posts hebben redirects nodig. Zet je de posts in de blog van Shopify, dan blijft alles op één domein en in één analytics-opzet, al kunnen redacteuren in WordPress plugins missen waar ze op leunden."
+    },
+    {
+      "q": "Hoe lang duurt een migratie van WooCommerce naar Shopify?",
+      "a": "Dat hangt meer af van de complexiteit van de data dan van de omvang van de catalogus: eigen velden, abonnementen, bestelgeschiedenis en een redesign kosten allemaal extra tijd. Plan een audit, minstens twee testimports, werk aan het thema, testen en de overstap. Het SEO-deel loopt door na de lancering, want volgens Google kan het bij middelgrote sites een paar weken of langer duren voordat nieuwe URL's de oude in de zoekresultaten vervangen."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Tarieven voor Shopify-developers", "to": "/blog/shopify-developer-rates" },
+    {
+      "label": "Minder websiteverkeer na een redesign",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Dubbele content in Shopify door collectie-URL's",
+      "to": "/blog/shopify-duplicate-content-collection-urls"
+    },
+    { "label": "Gids voor headless Shopify", "to": "/blog/headless-shopify-commerce-guide" },
+    { "label": "WordPress- en Shopify-diensten", "to": "/services/wordpress-and-shopify" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Migrating from WooCommerce",
+      "href": "https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce"
+    },
+    {
+      "label": "Shopify Help Center: Creating and managing URL redirects",
+      "href": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect"
+    },
+    {
+      "label": "Shopify Help Center: Importing and exporting customer lists",
+      "href": "https://help.shopify.com/en/manual/customers/import-export-customers"
+    },
+    {
+      "label": "Shopify.dev: Migrate customer information for subscriptions",
+      "href": "https://shopify.dev/docs/apps/build/purchase-options/subscriptions/migrate-to-subscriptions-api/migrate-customer-information"
+    },
+    {
+      "label": "Google Search Central: Site moves with URL changes",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "WooCommerce: Permalinks documentation",
+      "href": "https://woocommerce.com/document/permalinks/"
+    }
+  ],
+  "cta": {
+    "title": "Plan je een overstap van WooCommerce?",
+    "body": "Stuur ons de URL van je winkel en je lijst met plugins. We brengen in kaart wat goed overgaat, wat een oplossing nodig heeft en hoeveel URL's redirects nodig hebben, zodat je een budget kunt maken voordat je je vastlegt."
+  },
+  "translatedAt": "2026-11-30"
+}

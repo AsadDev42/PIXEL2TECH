@@ -1,0 +1,295 @@
+{
+  "kind": "article",
+  "path": "/blog/white-label-shopify-development-for-agencies",
+  "nav": "Shopify en marque blanche pour agences",
+  "title": "Développement Shopify en marque blanche pour agences",
+  "description": "Développement Shopify en marque blanche : modèles de prix, accès à la boutique, passation, contrats et test d'un partenaire avant de lui confier vos clients.",
+  "heading": "Développement Shopify en marque blanche : le guide pour les agences",
+  "intro": "Comment les agences gèrent le développement Shopify en marque blanche : modèles de tarification, accès collaborateur et propriété, passation et recette, contrats, et test d'un partenaire.",
+  "disclosure": "Pixel2Tech est un studio de design et de développement basé à Lahore, au Pakistan, qui travaille avec des agences aux États-Unis, au Royaume-Uni et en Europe, et propose du développement Shopify et de la création en marque blanche.",
+  "keyTakeaways": [
+    "Le développement Shopify en marque blanche signifie qu'un partenaire spécialisé réalise des thèmes, des sections, des applications ou des migrations que votre agence livre sous sa propre marque. Vous gardez le client, le prix et la responsabilité de la qualité.",
+    "C'est pertinent quand la demande Shopify est irrégulière, quand il vous manque une compétence précise comme le développement d'applications, ou quand un recrutement interne coûterait plus cher que la marge que vous conserveriez.",
+    "Le client doit être propriétaire de la boutique Shopify et de la licence du thème. Les partenaires obtiennent un accès collaborateur avec des autorisations limitées, idéalement via l'organisation Partner de votre agence.",
+    "Mettez par écrit les clauses de NDA, de non-sollicitation, de cession de propriété intellectuelle et de SLA, et gardez en tête que l'accord partenaire de Shopify laisse le partenaire responsable du travail qu'il sous-traite.",
+    "Testez chaque partenaire avec une tâche pilote payante et une grille d'évaluation avant de lui confier le lancement d'un client."
+  ],
+  "sections": [
+    {
+      "heading": "Qu'est-ce qu'un service de développement Shopify en marque blanche ?",
+      "definition": "Le développement Shopify en marque blanche, c'est lorsqu'un studio spécialisé réalise des thèmes, des sections, des applications ou des migrations Shopify pour une agence, et que l'agence livre ce travail à ses clients sous sa propre marque. L'agence garde la relation client, fixe le prix et répond de la qualité ; le partenaire travaille en coulisses.",
+      "paragraphs": [
+        "La plupart des résultats en première page sur ce sujet sont des listes de prestataires qui se classent eux-mêmes en tête. Ce guide n'est volontairement pas une liste. Il explique comment faire fonctionner le développement Shopify en marque blanche au quotidien : cadrage, accès, passation, contrats et test d'un partenaire avant de lui confier un lancement.",
+        "Le travail en marque blanche se répartit en général en cinq catégories : la réalisation de thèmes à partir des maquettes de l'agence, les sections et modèles sur mesure sur des thèmes premium, les applications et intégrations sur mesure, les migrations de plateforme et la maintenance mensuelle. Chacune présente un niveau de risque différent, c'est pourquoi beaucoup d'agences commencent avec un nouveau partenaire par des sections ou de la maintenance avant de lui confier une boutique complète.",
+        "Si vous cherchez un partenaire, notre page [développement web en marque blanche](/white-label-web-development) explique comment nous travaillons avec les agences, et notre page [agence de développement Shopify](/shopify-development-agency) présente la réalisation des boutiques elles-mêmes."
+      ]
+    },
+    {
+      "heading": "Quand la marque blanche est-elle pertinente pour une agence ?",
+      "paragraphs": [
+        "Le déclencheur habituel est une demande irrégulière. Une agence vend trois boutiques Shopify un trimestre et aucune le suivant, et un développeur à temps plein est soit débordé, soit inoccupé. Un partenaire transforme ce coût fixe en coût variable.",
+        "Les compétences sont le deuxième déclencheur. Une agence de branding ou de marketing à la performance peut très bien gérer le design et les campagnes, mais pas Liquid, l'API GraphQL Admin ou les migrations de données. Plutôt que de refuser des projets, elle s'appuie sur un partenaire pour le développement."
+      ],
+      "bullets": [
+        "C'est adapté quand Shopify est une offre que vous vendez, mais pas ce qui vous différencie.",
+        "C'est adapté quand vous avez en interne quelqu'un capable de relire le design et de faire la recette du résultat.",
+        "C'est adapté quand vos clients apprécient votre stratégie et votre design, et que le développement n'est qu'un moyen d'y arriver.",
+        "Réfléchissez-y à deux fois si vous ne pouvez pas vérifier vous-même le travail du partenaire.",
+        "Réfléchissez-y à deux fois si vos prix ne laissent pas de place aux honoraires d'un partenaire en plus de votre propre gestion de projet.",
+        "Réfléchissez-y à deux fois si le contrat du client interdit la sous-traitance sans son accord."
+      ]
+    },
+    {
+      "heading": "Modèles de collaboration et de tarification",
+      "definition": "Les agences achètent en général le travail Shopify en marque blanche au projet, sous forme de forfait mensuel d'heures ou via un développeur dédié, et chaque modèle répartit le risque différemment.",
+      "paragraphs": [
+        "Le prix au projet est le plus simple à revendre, car vous pouvez appliquer une marge sur un montant fixe. Il suppose un périmètre précis, donc votre brief devient le contrat. Les forfaits conviennent aux agences qui ont une maintenance régulière et de petites modifications sur de nombreuses boutiques clientes. Un développeur dédié convient aux agences qui ont assez de volume pour occuper une personne à plein temps et un responsable capable d'organiser ses journées.",
+        "Comptez votre propre temps quand vous fixez votre prix. À titre d'illustration uniquement : si un partenaire chiffre une boutique à 4 000 $ et que votre chef de projet passe 20 heures sur le brief, les relectures et les appels clients, ces heures sont prises sur la marge que vous ajoutez. Notre analyse des [tarifs des développeurs Shopify](/blog/shopify-developer-rates) explique comment différents prestataires chiffrent le même travail.",
+        "Mettez-vous d'accord sur la gestion des changements de périmètre avant le premier projet. Le partenaire doit signaler par écrit tout ce qui sort du brief avant de le faire, avec une estimation. C'est vous qui décidez de l'absorber, de le facturer au client ou de refuser. Un partenaire qui fait discrètement du travail en plus et le facture ensuite vous oblige à justifier une facture inattendue auprès de votre propre client."
+      ],
+      "table": {
+        "caption": "Modèles de collaboration Shopify en marque blanche",
+        "headers": ["Modèle", "Idéal pour", "Risque principal", "À fixer par écrit"],
+        "rows": [
+          [
+            "Au projet, périmètre fixe",
+            "Réalisation de thèmes, migrations, fonctionnalités ponctuelles",
+            "Les oublis de périmètre deviennent des avenants",
+            "Périmètre, critères de validation, nombre de tours de corrections"
+          ],
+          [
+            "Forfait mensuel",
+            "Maintenance et petites modifications sur de nombreuses boutiques",
+            "Heures non utilisées, priorités floues",
+            "Heures, délais de réponse, règles de report"
+          ],
+          [
+            "Développeur dédié",
+            "Agences avec un volume Shopify régulier",
+            "Votre équipe doit gérer sa charge de travail",
+            "Horaires, plage commune, remplacement s'il part"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qui doit être propriétaire de la boutique, du thème et du code ?",
+      "paragraphs": [
+        "Le client doit être propriétaire de la boutique Shopify, payer l'abonnement et détenir la licence du thème. La [page de Shopify sur les licences de thèmes](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes) indique qu'un achat sur le Theme Store n'est concédé que pour la boutique sur laquelle il a été acheté. Achetez donc les thèmes premium sur la boutique du client, pas sur une boutique de développement du partenaire.",
+        "L'accès passe par des comptes collaborateurs. Le [centre d'aide Shopify](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) explique que les collaborateurs sont des Shopify Partners que le propriétaire de la boutique autorise, que les propriétaires peuvent exiger un code de demande à 4 chiffres et définir les autorisations, et que l'accès expire après 90 jours sans connexion. La propriété de la boutique ne peut pas être transférée à un collaborateur. Côté partenaire, la [page d'aide de Shopify sur les collaborations](https://help.shopify.com/en/partners/dashboard/managing-stores/request-access) confirme que la boutique n'apparaît qu'après l'approbation du marchand, et que le marchand contrôle les zones auxquelles le partenaire a accès.",
+        "L'accès collaborateur nécessite un compte Shopify Partner. Une agence qui revend du travail Shopify doit donc faire partie elle-même du [Shopify Partner Program](https://www.shopify.com/partners) plutôt que de dépendre du compte du partenaire. En marque blanche, la configuration la plus propre consiste souvent à ajouter les développeurs du partenaire comme utilisateurs dans l'organisation Partner de votre agence. Le [guide d'accès au Partner Dashboard](https://help.shopify.com/en/partners/dashboard/account-access) de Shopify explique comment ajouter des utilisateurs et leur attribuer des rôles avec les autorisations nécessaires. Les demandes de collaboration viennent alors de votre agence, et vous pouvez retirer l'accès d'un développeur sans impliquer le client."
+      ],
+      "bullets": [
+        "Le client est propriétaire de la boutique, de la facturation et de la licence du thème.",
+        "L'agence détient la relation collaborateur via son organisation Partner.",
+        "Les développeurs du partenaire n'obtiennent que les autorisations nécessaires à chaque tâche.",
+        "Le code se trouve dans un dépôt appartenant à l'agence ou au client, avec le partenaire ajouté comme collaborateur.",
+        "L'hébergement des applications et les identifiants d'API sont sur des comptes contrôlés par l'agence ou le client."
+      ]
+    },
+    {
+      "heading": "Processus de passation : du brief au thème en ligne",
+      "paragraphs": [
+        "La plupart des frictions en marque blanche viennent des passations, pas du code. Le partenaire ne peut pas deviner ce que pense votre client, donc tout ce que le client vous a dit doit parvenir au partenaire par écrit.",
+        "Un brief exploitable indique l'URL et le forfait de la boutique, le thème et sa version, le lien Figma, les éléments que l'équipe du client doit pouvoir modifier, les applications concernées, la date limite et les critères de validation. Ajoutez tout ce à quoi le client est sensible, comme un lancement passé qui s'est mal déroulé ou un concurrent auquel il ne veut pas ressembler.",
+        "Les outils de Shopify facilitent un processus propre. D'après la [documentation de Shopify CLI](https://shopify.dev/docs/storefronts/themes/tools/cli), les thèmes de développement sont masqués, ne comptent pas dans la limite de thèmes de la boutique et sont supprimés après sept jours d'inactivité, tandis que le travail qui demande un aperçu durable peut être envoyé sur un thème non publié. Le CLI fonctionne aussi avec l'intégration GitHub de Shopify, qui ajoute le contrôle de version au travail sur les thèmes."
+      ],
+      "table": {
+        "caption": "Qui fait quoi dans un projet Shopify en marque blanche",
+        "headers": ["Étape", "Agence", "Partenaire"],
+        "rows": [
+          [
+            "Découverte et périmètre",
+            "Anime les ateliers client, rédige le brief",
+            "Relit le brief, pose des questions, chiffre"
+          ],
+          [
+            "Design",
+            "Livre des fichiers Figma avec les états et les vues mobiles",
+            "Signale tout ce qui ne fonctionnera pas dans Shopify"
+          ],
+          [
+            "Développement",
+            "Répond aux questions dans un délai convenu",
+            "Développe sur des thèmes de développement et non publiés"
+          ],
+          [
+            "Recette",
+            "Vérifie la conformité au brief et à la charte de la marque",
+            "Teste d'abord les appareils, l'accessibilité et la vitesse"
+          ],
+          [
+            "Revue client",
+            "Présente le thème d'aperçu et recueille les retours",
+            "Effectue les corrections convenues"
+          ],
+          [
+            "Lancement",
+            "Décide de la mise en ligne et gère la communication client",
+            "Publie et surveille avec l'agence"
+          ]
+        ]
+      },
+      "bullets": [
+        "Checklist de recette avant que quoi que ce soit n'arrive chez votre client : mobile et ordinateur sur de vrais appareils.",
+        "Navigation au clavier, états de focus et contraste des couleurs.",
+        "Titres de produits longs, images manquantes, états « épuisé » et « en promotion ».",
+        "Vérification dans l'éditeur de thème : l'équipe du client peut-elle modifier chaque nouvelle section ?",
+        "Test de vitesse de la page produit avant et après l'ajout de nouvelles applications ou sections.",
+        "Aucune trace de la marque du partenaire, de crédits ou de commentaires dans le code que le client pourrait voir."
+      ],
+      "callout": {
+        "title": "Côté studio",
+        "body": "Quand nous travaillons en marque blanche, nous demandons à l'agence une fiche de marque d'une page en plus du fichier Figma : le ton du client pour les microtextes, les mots qu'il n'utilise jamais et la personne qui valide. Nous convenons aussi d'un canal unique pour les questions, en général un fil partagé que suit le chef de projet de l'agence, pour que rien n'arrive au client sans que l'agence l'ait vu d'abord."
+      }
+    },
+    {
+      "heading": "Contrats : NDA, non-sollicitation, cession de propriété intellectuelle et SLA",
+      "paragraphs": [
+        "Réglez les documents avant le premier projet, pas pendant. Ceci n'est pas un conseil juridique ; faites relire les modèles par votre propre avocat. Les points ci-dessous sont ceux que les agences oublient le plus souvent.",
+        "Vérifiez aussi vos obligations envers Shopify. Le [Shopify Partner Program Agreement](https://www.shopify.com/partners/terms), mis à jour le 27 février 2026, indique qu'un partenaire ne peut accéder aux boutiques des marchands que pour un travail autorisé par le marchand, avec des outils autorisés, et qu'il reste responsable de ses obligations même lorsqu'il les sous-traite. Si votre agence est le Partner de référence, la boutique du client relève de votre responsabilité, quel que soit l'auteur du code."
+      ],
+      "bullets": [
+        "NDA couvrant les noms des clients, les données des boutiques, les maquettes et les prix.",
+        "Non-sollicitation : le partenaire ne démarche pas vos clients et n'accepte pas de travail de leur part en direct pendant une période convenue.",
+        "Cession de propriété intellectuelle : le code et les maquettes sont transférés à l'agence ou au client au paiement.",
+        "SLA : délais de réponse pour les questions, les corrections de bugs et les incidents urgents en production.",
+        "Traitement des données : comment les données clients vues pendant le travail sont stockées et supprimées. Si la boutique a des clients au Royaume-Uni ou dans l'UE, les recommandations de l'ICO britannique sur [les cas où un contrat de sous-traitance est nécessaire](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/) précisent qu'un sous-traitant qui fait appel à un autre sous-traitant doit obtenir l'autorisation écrite du responsable du traitement et lui imposer par contrat les mêmes obligations en matière de protection des données.",
+        "Sous-traitance : le partenaire ne peut pas confier votre travail à quelqu'un d'autre sans votre accord.",
+        "Conditions de sortie : ce qui est remis, et quand, si l'une des parties met fin à la relation."
+      ]
+    },
+    {
+      "heading": "Comment choisir et tester une agence Shopify en marque blanche",
+      "paragraphs": [
+        "Ne testez pas un nouveau partenaire sur le lancement d'un client. Payez d'abord une tâche réelle mais limitée, comme une section sur mesure tirée de l'une de vos maquettes ou une courte liste de bugs sur une boutique de préproduction, et évaluez le résultat.",
+        "Observez les questions qu'il pose avant de commencer avec autant d'attention que le code. Un partenaire qui pose des questions sur les réglages modifiables, le comportement sur mobile et les cas limites avant de chiffrer vous montre comment il travaillera sur le gros projet.",
+        "Après le pilote, organisez un court appel de bilan et demandez au partenaire ce qu'il changerait dans votre brief. Sa réponse montre s'il saura vous alerter quand quelque chose n'est pas clair, ce dont vous avez justement besoin quand l'échéance d'un client approche. Lancez une deuxième tâche un peu plus importante avant une boutique complète si le premier résultat était mitigé."
+      ],
+      "table": {
+        "caption": "Grille d'évaluation de la tâche pilote",
+        "headers": ["Critère", "Ce qu'on attend"],
+        "rows": [
+          ["Questions sur le brief", "Questions précises avant de commencer ; hypothèses mises par écrit"],
+          ["Fiabilité de l'estimation", "Livré proche de l'estimation, avec une alerte anticipée en cas de changement"],
+          [
+            "Qualité du code",
+            "Nouveaux fichiers de section avec presets ; aucune modification des fichiers de base du thème sans notes"
+          ],
+          ["Modifiabilité", "Votre équipe peut changer le contenu et les réglages dans l'éditeur de thème"],
+          ["Recette", "Testé sur mobile, avec des contenus longs et des images manquantes"],
+          ["Communication", "Points écrits clairs ; questions traitées dans le délai convenu"],
+          ["Documentation", "Notes courtes sur ce qui a changé et comment l'utiliser"]
+        ]
+      }
+    },
+    {
+      "heading": "Communication et rythme entre fuseaux horaires",
+      "paragraphs": [
+        "Si votre partenaire est à l'étranger, les fuseaux horaires organisent la journée de travail. Nous sommes basés au Pakistan, voici donc ce que cela donne depuis des bureaux aux États-Unis, au Royaume-Uni et en Europe. L'heure normale du Pakistan est UTC+5, sans heure d'été, donc l'écart avec votre bureau change quand vous changez d'heure. Le Pakistan a 9 heures d'avance sur New York pendant l'heure d'été américaine et 10 heures en hiver, et 4 heures d'avance sur Londres pendant l'heure d'été britannique et 5 heures en hiver.",
+        "Cet écart peut jouer en votre faveur. Un brief envoyé à la fin d'une journée à New York peut revenir sous forme de thème d'aperçu le lendemain matin, tandis que les équipes de Londres, Berlin et Paris partagent avec la nôtre la majeure partie de leur matinée ou de leur journée de travail pour des revues en direct. Cela ne fonctionne qu'avec des briefs écrits et une courte plage commune pour les appels. Pour en savoir plus sur les contrats et les paiements avec des équipes offshore, consultez notre guide pour [externaliser le développement web](/blog/how-to-outsource-web-development)."
+      ],
+      "bullets": [
+        "Un point écrit du partenaire en fin de journée : terminé, en cours, bloqué.",
+        "Un créneau fixe de chevauchement pour les appels en direct, court.",
+        "Un tableau de tâches partagé, mis à jour des deux côtés, plutôt que des messages dispersés.",
+        "Un contact d'escalade nommé de chaque côté pour les jours de lancement.",
+        "Des lancements planifiés quand les deux équipes sont en ligne, jamais à la fin de la journée du partenaire."
+      ],
+      "table": {
+        "caption": "Décalage horaire avec le Pakistan (PKT, UTC+5)",
+        "headers": ["Ville de l'agence", "Heure d'été", "Heure d'hiver", "Exemple de chevauchement"],
+        "rows": [
+          [
+            "New York",
+            "PKT a 9 heures d'avance",
+            "PKT a 10 heures d'avance",
+            "9 h à New York correspond à 18 h au Pakistan en été"
+          ],
+          [
+            "Los Angeles",
+            "PKT a 12 heures d'avance",
+            "PKT a 13 heures d'avance",
+            "Les appels tôt le matin à Los Angeles tombent le soir au Pakistan"
+          ],
+          [
+            "Londres",
+            "PKT a 4 heures d'avance",
+            "PKT a 5 heures d'avance",
+            "La majeure partie de la matinée britannique chevauche l'après-midi au Pakistan"
+          ],
+          [
+            "Berlin ou Paris",
+            "PKT a 3 heures d'avance",
+            "PKT a 4 heures d'avance",
+            "La majeure partie de la journée de travail se chevauche"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La place de Pixel2Tech",
+      "paragraphs": [
+        "Nous sommes un studio basé à Lahore qui réalise des thèmes, des sections et des intégrations Shopify pour des agences, sous leur marque, et nous avons produit des créations pour Swishtag, une agence Shopify Plus. Si ce qui vous manque relève du design ou des créas publicitaires plutôt que du code, notre guide sur la [création en marque blanche pour les agences](/blog/white-label-creative-for-agencies) couvre ce volet.",
+        "Si vous souhaitez lancer une tâche pilote, notre page [services WordPress et Shopify](/services/wordpress-and-shopify) explique comment nous travaillons. La grille d'évaluation ci-dessus est celle que nous vous invitons à utiliser pour nous juger."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qu'est-ce que le développement Shopify en marque blanche ?",
+      "a": "C'est un dispositif dans lequel un studio spécialisé réalise du travail Shopify, comme des thèmes, des sections sur mesure, des applications ou des migrations, pour une agence, qui le livre ensuite à ses clients sous sa propre marque. L'agence garde la relation client, les prix et la responsabilité de la qualité, tandis que le partenaire assure le développement en coulisses, dans le cadre d'un NDA et d'un accord de non-sollicitation."
+    },
+    {
+      "q": "Nos clients sauront-ils que nous sous-traitons ?",
+      "a": "Seulement si vous le leur dites ou si votre configuration le révèle. En ajoutant les développeurs du partenaire comme utilisateurs dans l'organisation Partner de votre agence, les demandes de collaboration viennent de votre agence. Cela dit, vérifiez les clauses de sous-traitance dans les contrats clients, et ne trompez pas un client qui pose la question directement. Beaucoup d'agences disent simplement qu'elles travaillent avec une équipe de développement spécialisée."
+    },
+    {
+      "q": "Comment fixer le prix du travail Shopify en marque blanche ?",
+      "a": "Les agences achètent en général au projet pour les boutiques et les migrations, sous forme de forfait mensuel pour la maintenance de plusieurs boutiques, ou via un développeur dédié quand le volume est régulier. À la revente, facturez votre propre gestion de projet, votre recette et votre communication client en plus des honoraires du partenaire. Ces heures sont de vrais coûts, et c'est pour elles que les clients font appel à une agence."
+    },
+    {
+      "q": "Qui doit être propriétaire de la boutique Shopify et du code du thème ?",
+      "a": "Le client doit être propriétaire de la boutique, payer l'abonnement et détenir la licence du thème, car Shopify ne concède un achat sur le Theme Store que pour la boutique sur laquelle il a été acheté. Le code doit se trouver dans un dépôt appartenant à l'agence ou au client, avec le partenaire ajouté comme collaborateur, et la propriété intellectuelle doit être transférée au paiement selon votre contrat."
+    },
+    {
+      "q": "Comment protéger nos relations clients quand nous travaillons avec un partenaire ?",
+      "a": "Prévoyez une clause écrite de non-sollicitation et un NDA, faites passer toute la communication client par votre agence, et gardez l'accès aux boutiques dans votre propre organisation Partner pour pouvoir le retirer à tout moment. Relisez le travail avant que le client ne le voie, et vérifiez qu'aucune marque ni aucun commentaire du partenaire n'apparaît dans le code, les aperçus ou les e-mails."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Partenaire de développement Shopify en marque blanche", "to": "/white-label-web-development" },
+    { "label": "Services de développement Shopify et réalisations", "to": "/shopify-development-agency" },
+    { "label": "Tarifs des développeurs Shopify", "to": "/blog/shopify-developer-rates" },
+    { "label": "Migration de WooCommerce vers Shopify", "to": "/blog/woocommerce-to-shopify-migration" },
+    { "label": "Création en marque blanche pour les agences", "to": "/blog/white-label-creative-for-agencies" },
+    { "label": "Externaliser le développement web au Pakistan", "to": "/blog/how-to-outsource-web-development" },
+    { "label": "Services WordPress et Shopify", "to": "/services/wordpress-and-shopify" }
+  ],
+  "sources": [
+    { "label": "Shopify Partner Program", "href": "https://www.shopify.com/partners" },
+    { "label": "Shopify Partner Program Agreement", "href": "https://www.shopify.com/partners/terms" },
+    {
+      "label": "Centre d'aide Shopify : Collaborator accounts",
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts"
+    },
+    {
+      "label": "Centre d'aide Shopify : Client transfer stores and collaborations",
+      "href": "https://help.shopify.com/en/partners/dashboard/managing-stores/request-access"
+    },
+    { "label": "Shopify.dev : Shopify CLI for themes", "href": "https://shopify.dev/docs/storefronts/themes/tools/cli" },
+    {
+      "label": "Centre d'aide Shopify : Theme licensing",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "ICO : When is a controller-processor contract needed?",
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/"
+    }
+  ],
+  "cta": {
+    "title": "Vous cherchez un partenaire Shopify que vous pouvez tester d'abord ?",
+    "body": "Envoyez-nous une vraie tâche, comme une section sur mesure ou une courte liste de bugs, avec votre brief et votre fiche de marque. Nous la chiffrerons comme un pilote payant pour que vous puissiez évaluer le travail avant tout lancement client."
+  },
+  "translatedAt": "2026-11-30"
+}

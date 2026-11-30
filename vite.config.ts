@@ -57,9 +57,11 @@ export default defineConfig(({ command, mode }): UserConfig => {
           path.resolve(__dirname, "src/nitro/media-range.ts"),
           path.resolve(__dirname, "src/nitro/compress.ts"),
         ],
-        // Write .br/.gz/.zst copies of text files in public/ (JS, CSS, SVG, XML, txt) at
+        // Write .br/.gz copies of text files in public/ (JS, CSS, SVG, XML, txt) at
         // build time; Nitro's static handler serves the best one the browser accepts.
-        compressPublicAssets: true,
+        // No .zst: every browser that accepts zstd also accepts brotli, and the extra
+        // copies cost ~13 MB of the 256 MB deploy limit.
+        compressPublicAssets: { gzip: true, brotli: true, zstd: false },
         routeRules: {
           // Self-hosted media lives in UUID folders that never change, so cache it for a year.
           "/media/**": { headers: { "cache-control": "public, max-age=31536000, immutable" } },

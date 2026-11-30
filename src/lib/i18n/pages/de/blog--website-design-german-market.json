@@ -1,0 +1,237 @@
+{
+  "kind": "article",
+  "path": "/blog/website-design-german-market",
+  "nav": "Webdesign für den deutschen Markt",
+  "title": "Webdesign für den deutschen Markt: Impressum, Datenschutz",
+  "description": "Webdesign für den deutschen Markt: Pflichtangaben im Impressum nach § 5 DDG, Datenschutz, Cookies, Bestellbutton und wo alles im Design hingehört.",
+  "heading": "Webdesign für den deutschen Markt: Impressum, Datenschutz und Vertrauen",
+  "intro": "Was das Impressum nach § 5 DDG enthalten muss, Cookie-Einwilligung nach § 25 TDDDG, die Beschriftung des Bestellbuttons im Shop und wo jedes Element im Design hingehört.",
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das mit Kunden weltweit arbeitet, darunter in den USA, Großbritannien, Kanada und der EU. Wir bauen Websites, keine Rechtstexte. Dieser Artikel ist eine allgemeine Information und keine Rechtsberatung. Lassen Sie Ihr Impressum und Ihre Datenschutzerklärung deshalb von einem deutschen Anwalt prüfen.",
+  "keyTakeaways": [
+    "Webdesign für den deutschen Markt beginnt mit dem Impressum. § 5 des Digitale-Dienste-Gesetzes (DDG) verlangt, dass geschäftsmäßige Websites die Anbieterangaben leicht erkennbar, unmittelbar erreichbar und ständig verfügbar halten.",
+    "Das DDG trat am 14. Mai 2024 in Kraft und ersetzte die älteren Regeln des Telemediengesetzes. Wer die Angaben nach § 5 nicht verfügbar hält, riskiert ein Bußgeld von bis zu 50.000 Euro.",
+    "Cookies brauchen nach § 25 TDDDG eine Einwilligung, sofern sie nicht unbedingt erforderlich sind, und laut Planet49-Urteil ist ein vorangekreuztes Kästchen keine Einwilligung.",
+    "Onlineshops müssen akzeptierte Zahlungsmittel und Lieferbeschränkungen zu Beginn des Bestellvorgangs nennen und den Bestellbutton mit „zahlungspflichtig bestellen“ oder einer ebenso eindeutigen Formulierung beschriften.",
+    "Setzen Sie Links zu Impressum und Datenschutz in den Footer jeder Seite, halten Sie sie auf Mobilgeräten lesbar und sorgen Sie dafür, dass der Cookie-Banner sie nie verdeckt."
+  ],
+  "sections": [
+    {
+      "heading": "Was braucht Webdesign für den deutschen Markt?",
+      "definition": "Das Impressum ist die Seite zur Anbieterkennzeichnung, die das deutsche Recht auf geschäftsmäßigen Websites verlangt. Es nennt, wer die Website betreibt, wo der Anbieter sitzt und wie man ihn erreicht.",
+      "paragraphs": [
+        "Webdesign für den deutschen Markt muss vier rechtliche Elemente ins Layout einbauen: ein Impressum mit Ihren Anbieterangaben, eine Datenschutzerklärung, eine Cookie-Einwilligung, die auf ein Ja wartet, und bei Onlineshops klare Zahlungsinformationen sowie einen Bestellbutton mit der gesetzlich vorgeschriebenen Beschriftung. Dann schreiben Sie die Website in natürlichem Deutsch und testen das Layout mit echten deutschen Texten.",
+        "Nichts davon ist schwer umzusetzen. Es wird aber leicht vergessen, wenn eine Website zuerst für Großbritannien oder die USA gestaltet und später übersetzt wird. Footer, Cookie-Banner und Checkout ändern sich. Dieser Leitfaden erklärt, was jede Regel sagt, in welchem Gesetz sie steht und wie Sie sie im Design platzieren.",
+        "Wenn Sie in mehrere EU-Länder verkaufen, erklärt unsere Seite zum [Website-Redesign](/website-redesign-services), wie wir diese Elemente in einen Relaunch einplanen, statt sie nach dem Launch nachzurüsten."
+      ]
+    },
+    {
+      "heading": "Was muss im Impressum stehen?",
+      "paragraphs": [
+        "Die Regel steht in [§ 5 des Digitale-Dienste-Gesetzes](https://www.gesetze-im-internet.de/ddg/__5.html) (DDG). Sie gilt für Anbieter geschäftsmäßiger, in der Regel gegen Entgelt angebotener digitaler Dienste. Laut [amtlichem Text des DDG](https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html) trat das Gesetz am 14. Mai 2024 in Kraft. Ältere Leitfäden verweisen auf § 5 des Telemediengesetzes (TMG), den das DDG ersetzt hat.",
+        "§ 5 nennt die folgenden Angaben. Nicht jede Zeile gilt für jedes Unternehmen. Ein Einzelunternehmer ohne Registereintrag muss weniger angeben als eine GmbH in einem reglementierten Beruf."
+      ],
+      "bullets": [
+        "Name und Anschrift, unter der das Unternehmen niedergelassen ist. Juristische Personen nennen zusätzlich die Rechtsform und den Vertretungsberechtigten.",
+        "Angaben, die eine schnelle elektronische Kontaktaufnahme und unmittelbare Kommunikation ermöglichen, einschließlich einer E-Mail-Adresse.",
+        "Die zuständige Aufsichtsbehörde, wenn das Unternehmen für seine Tätigkeit eine behördliche Zulassung braucht.",
+        "Das Handelsregister oder ein ähnliches Register und die Registernummer.",
+        "Bei bestimmten reglementierten Berufen die Kammer, die gesetzliche Berufsbezeichnung mit dem Staat, der sie verliehen hat, und die geltenden berufsrechtlichen Regelungen.",
+        "Die Umsatzsteuer-Identifikationsnummer oder Wirtschafts-Identifikationsnummer, sofern vorhanden.",
+        "Ein Hinweis, wenn sich eine Aktiengesellschaft oder eine GmbH in Abwicklung oder Liquidation befindet."
+      ],
+      "callout": {
+        "title": "Warum das wichtig ist",
+        "body": "Nach [§ 33 DDG](https://www.gesetze-im-internet.de/ddg/__33.html) ist es eine Ordnungswidrigkeit, die Angaben nach § 5 nicht verfügbar, nicht richtig oder nicht vollständig zu halten. Das Bußgeld dafür kann bis zu 50.000 Euro betragen. Schreiben und prüfen Sie das Impressum mit derselben Sorgfalt wie Ihre AGB."
+      }
+    },
+    {
+      "heading": "Wo gehört das Impressum im Design hin?",
+      "paragraphs": [
+        "§ 5 verlangt, dass die Angaben leicht erkennbar, unmittelbar erreichbar und ständig verfügbar sind. Designer machen daraus ein paar einfache Regeln. Üblich ist ein Link mit der Beschriftung Impressum im Footer jeder Seite, neben dem Link zur Datenschutzerklärung."
+      ],
+      "bullets": [
+        "Nutzen Sie die Beschriftung Impressum, auch auf einer englischen Version der Website, damit der Link leicht erkennbar ist.",
+        "Zeigen Sie die Footer-Links auch auf Mobilgeräten. Verstecken Sie sie nicht in einem eingeklappten Menü.",
+        "Schreiben Sie die Angaben als Text auf eine normale Webseite, nicht als Bild oder PDF-Download.",
+        "Prüfen Sie, dass der Cookie-Banner die Footer-Links nicht verdeckt. Besucher sollten Impressum und Datenschutzerklärung lesen können, bevor sie ihre Wahl treffen.",
+        "Halten Sie die Seite im Haupttemplate, damit sie sich aktualisiert, wenn Sie Ihre Anschrift oder Registerangaben ändern."
+      ]
+    },
+    {
+      "heading": "Datenschutzerklärung und Cookie-Einwilligung",
+      "paragraphs": [
+        "Eine deutsche Website braucht außerdem eine Datenschutzerklärung, im Footer meist als Datenschutzerklärung oder Datenschutz verlinkt. Der Inhalt ergibt sich aus [Art. 13 DSGVO](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679). Sie nennt, wer Sie sind und wie man Sie erreicht, warum und auf welcher Rechtsgrundlage Sie Daten verarbeiten, wer sie erhält und ob sie die EU verlassen.",
+        "Die Cookie-Einwilligung fällt in Deutschland unter [§ 25 TDDDG](https://www.gesetze-im-internet.de/ttdsg/__25.html), das Gesetz, das früher TTDSG hieß. Informationen auf dem Gerät eines Besuchers zu speichern oder auszulesen, ist nur mit Einwilligung erlaubt, auf Grundlage klarer und umfassender Informationen im Einklang mit der DSGVO. Die Ausnahme gilt für das, was unbedingt erforderlich ist, um einen Dienst bereitzustellen, den der Besucher ausdrücklich gewünscht hat.",
+        "Ein wichtiges EU-Urteil dazu nahm in Deutschland seinen Anfang. Im Fall Planet49 ging ein deutscher Verbraucherverband gegen ein vorangekreuztes Cookie-Kästchen vor, und der [Gerichtshof der Europäischen Union](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) entschied, dass ein solches Kästchen keine wirksame Einwilligung ist. Das Gericht sagte außerdem, dass Besucher erfahren müssen, wie lange Cookies aktiv sind und ob Dritte darauf zugreifen können."
+      ],
+      "bullets": [
+        "Geben Sie Akzeptieren und Ablehnen auf der ersten Ebene des Banners das gleiche visuelle Gewicht.",
+        "Lassen Sie optionale Cookie-Kategorien unangekreuzt.",
+        "Laden Sie Analytics, Werbepixel und eingebettete Videos oder Karten erst nach der Einwilligung.",
+        "Nennen Sie in den Details zur Einwilligung die Laufzeit der Cookies und jeden Zugriff durch Dritte."
+      ]
+    },
+    {
+      "heading": "Zahlungsangaben und Bestellbutton im Onlineshop",
+      "paragraphs": [
+        "Wenn Sie online an Verbraucher verkaufen, ergänzt [§ 312j des Bürgerlichen Gesetzbuchs](https://www.gesetze-im-internet.de/bgb/__312j.html) (BGB) Regeln für den Checkout. Spätestens bei Beginn des Bestellvorgangs muss der Shop klar angeben, ob es Lieferbeschränkungen gibt und welche Zahlungsmittel er akzeptiert.",
+        "Unmittelbar bevor der Kunde die Bestellung abgibt, muss der Shop die wesentlichen Vertragsangaben klar und hervorgehoben zeigen. Die Bestellsituation muss so gestaltet sein, dass der Kunde ausdrücklich bestätigt, dass er sich zur Zahlung verpflichtet. Erfolgt die Bestellung über einen Button, muss dieser gut lesbar und ausschließlich mit „zahlungspflichtig bestellen“ oder einer entsprechend eindeutigen Formulierung beschriftet sein. § 312j Abs. 4 BGB sagt, dass der Vertrag nur zustande kommt, wenn der Shop diese Pflicht erfüllt.",
+        "Für das Design bedeutet das ein paar feste Punkte. Zeigen Sie Zahlungslogos und Lieferländer früh, auf Produkt- oder Warenkorbseiten, nicht erst im letzten Schritt. Halten Sie die abschließende Zusammenfassung lesbar. Ersetzen Sie die Beschriftung des Bestellbuttons nicht durch eine weichere Formulierung wie „Weiter“ oder „Abschließen“."
+      ]
+    },
+    {
+      "heading": "Hinweis zur Verbraucherstreitbeilegung",
+      "paragraphs": [
+        "Ein weiterer Hinweis erwischt viele ausländische Unternehmen. Nach [§ 36 des Verbraucherstreitbeilegungsgesetzes](https://www.gesetze-im-internet.de/vsbg/__36.html) (VSBG) muss ein Unternehmen mit Website oder AGB Verbraucher darüber informieren, ob es bereit oder verpflichtet ist, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Der Hinweis gehört auf die Website oder in die AGB.",
+        "Der erste Teil dieser Pflicht gilt nicht für Unternehmen, die am 31. Dezember des Vorjahres zehn oder weniger Personen beschäftigt haben. Wenn Sie sich zur Teilnahme an einer Schlichtungsstelle verpflichten oder verpflichtet sind, müssen Sie diese mit Anschrift und Website nennen. Fragen Sie Ihren Anwalt, ob das für Sie gilt und wo der Text stehen sollte, meist in den AGB oder in der Nähe des Impressums."
+      ]
+    },
+    {
+      "heading": "Barrierefreiheit für deutsche Käufer",
+      "paragraphs": [
+        "Onlineshops in Deutschland fallen auch unter den European Accessibility Act, der Dienstleistungen im elektronischen Geschäftsverkehr in der gesamten EU abdeckt. Nach [Artikel 31 der Richtlinie (EU) 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882) wenden die EU-Länder ihre Regeln ab dem 28. Juni 2025 an. Kleinstunternehmen, die Dienstleistungen erbringen, also solche mit weniger als 10 Beschäftigten und höchstens 2 Millionen Euro Jahresumsatz oder Jahresbilanzsumme, sind ausgenommen.",
+        "Deutschland setzt diese Regeln in eigenes nationales Recht um, das Barrierefreiheitsstärkungsgesetz (BFSG). Fragen Sie Ihren Anwalt, welche Teile für Ihren Shop gelten. Unabhängig von der Antwort sollten Sie die Grundlagen von Anfang an ins Design einbauen. Prüfen Sie Farbkontraste, sorgen Sie dafür, dass jeder Schritt im Checkout mit der Tastatur funktioniert, beschriften Sie jedes Formularfeld und halten Sie eine klare Reihenfolge der Überschriften ein. Diese Korrekturen kosten während der Umsetzung wenig und nach dem Launch viel."
+      ]
+    },
+    {
+      "heading": "Schreiben Sie für deutsche Leser, nicht für ein Übersetzungstool",
+      "paragraphs": [
+        "Die Rechtstexte legen das Fundament. Der Rest des Vertrauens entsteht durch Texte und Layout. Eine Website, die wie eine maschinelle Übersetzung klingt, untergräbt die Sorgfalt, die Sie in das Impressum gesteckt haben."
+      ],
+      "bullets": [
+        "Lassen Sie jede Seite von einem deutschen Muttersprachler schreiben oder überarbeiten, einschließlich Buttons, Fehlermeldungen und E-Mails.",
+        "Entscheiden Sie, ob Sie Besucher förmlich mit Sie oder locker mit du ansprechen, und bleiben Sie überall dabei.",
+        "Testen Sie Layouts mit echten deutschen Texten. Im Deutschen gibt es oft lange zusammengesetzte Wörter. Prüfen Sie deshalb Buttons, Menüs und Überschriften auf kleinen Bildschirmen auf Überlauf.",
+        "Legen Sie im Code Deutsch als Seitensprache fest, damit Browser und Screenreader den Text richtig verarbeiten.",
+        "Nutzen Sie deutsche Formate für Preise, Datumsangaben und Telefonnummern, mit Eurozeichen und einer deutschen Kontaktmöglichkeit.",
+        "Wenn Sie eine deutsche und eine englische Version betreiben, verknüpfen Sie sie mit hreflang-Tags, damit Suchmaschinen die richtige zeigen."
+      ]
+    },
+    {
+      "heading": "Checkliste: Webdesign für den deutschen Markt auf einen Blick",
+      "paragraphs": [
+        "Nutzen Sie diese Tabelle, wenn Sie Ihren Designer briefen, und noch einmal vor dem Launch. Die rechtlichen Formulierungen sind Sache Ihres Anwalts. Platzierung und Umsetzung sind Sache Ihres Web-Teams."
+      ],
+      "table": {
+        "caption": "Checkliste für Webdesign für den deutschen Markt",
+        "headers": ["Element", "Woher die Regel kommt", "Hinweis für Design und Umsetzung"],
+        "rows": [
+          ["Impressum", "§ 5 DDG", "Footer-Link auf jeder Seite, reine Textseite, auf Mobilgeräten sichtbar"],
+          [
+            "Datenschutzerklärung (Datenschutz)",
+            "Art. 13 DSGVO",
+            "Footer-Link neben dem Impressum, aktualisiert für jedes Tool, das die Website nutzt"
+          ],
+          [
+            "Cookie-Einwilligung",
+            "§ 25 TDDDG und das Planet49-Urteil",
+            "Akzeptieren und Ablehnen gleichwertig, keine vorangekreuzten Kästchen, nichts Optionales vor der Einwilligung"
+          ],
+          [
+            "Zahlungsmittel und Lieferbeschränkungen",
+            "§ 312j Abs. 1 BGB",
+            "Spätestens bei Beginn des Bestellvorgangs angezeigt"
+          ],
+          [
+            "Bestellbutton",
+            "§ 312j Abs. 3 BGB",
+            "Beschriftet mit „zahlungspflichtig bestellen“ oder einer ebenso eindeutigen Formulierung"
+          ],
+          [
+            "Hinweis zur Streitbeilegung",
+            "§ 36 VSBG",
+            "Auf der Website oder in den AGB, sofern die Ausnahme für kleine Unternehmen nicht greift"
+          ],
+          [
+            "Deutsche Texte",
+            "Keine Rechtsvorschrift",
+            "Muttersprachliche Texter, einheitlich Sie oder du, Layouts mit langen Wörtern getestet"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wo Pixel2Tech ins Bild passt",
+      "paragraphs": [
+        "Unser Service für [Website-Entwicklung](/services/website-development) umfasst Design und Umsetzung, und wir planen Footer, Einwilligungs-Setup und Checkout-Layout rund um die Länder, in die Sie verkaufen. Wenn Ihre Marke vor der Website Arbeit braucht, deckt unser Service für [Branding und Design](/services/branding-and-design) Logo und visuelles System ab. Mehr zum Verkauf in andere europäische Märkte lesen Sie in unserem Leitfaden zum [Verkauf an Kunden in Spanien und Italien](/blog/selling-spain-italy-website) und in unserer Vorlage für ein [Briefing für Ihr Websiteprojekt](/blog/website-project-brief-for-service-business).",
+        "Wir schreiben keine Rechtstexte. Ihr Impressum, Ihre Datenschutzerklärung und Ihre AGB sollten von einem deutschen Anwalt oder einem vertrauenswürdigen Rechtstext-Service stammen. [Kontaktieren Sie uns](/contact), wenn Sie sie haben, und wir bauen sie ins Design ein."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was sollte eine Checkliste für Webdesign für den deutschen Markt enthalten?",
+      "a": "Sie sollte ein Impressum nach § 5 DDG, eine Datenschutzerklärung nach Art. 13 DSGVO und eine Cookie-Einwilligung nach § 25 TDDDG enthalten. Onlineshops brauchen außerdem Angaben zu Zahlung und Lieferung zu Beginn des Checkouts und einen Bestellbutton mit der Beschriftung „zahlungspflichtig bestellen“ oder einer ebenso eindeutigen Formulierung. Dazu kommen muttersprachliche deutsche Texte."
+    },
+    {
+      "q": "Ist das Impressum noch Pflicht, nachdem das TMG ersetzt wurde?",
+      "a": "Ja. Die Regel steht jetzt in § 5 des Digitale-Dienste-Gesetzes (DDG), das am 14. Mai 2024 in Kraft trat. Früher war es § 5 des Telemediengesetzes. Die Liste der Pflichtangaben ist ähnlich. Aktualisieren Sie jede Vorlage und jeden Footer-Text, der noch das TMG nennt, und prüfen Sie, ob alle Angaben aktuell sind."
+    },
+    {
+      "q": "Braucht ein ausländisches Unternehmen, das nach Deutschland verkauft, ein Impressum?",
+      "a": "§ 5 DDG gilt für Anbieter geschäftsmäßiger, in der Regel gegen Entgelt angebotener digitaler Dienste. Ob ein Unternehmen mit Sitz außerhalb Deutschlands darunter fällt, hängt davon ab, wo es niedergelassen ist und wie es deutsche Kunden anspricht. Das ist eine Rechtsfrage. Fragen Sie deshalb vor dem Launch einen deutschen Anwalt. Im Zweifel kostet ein vollständiges Impressum wenig."
+    },
+    {
+      "q": "Darf das Impressum auf der Kontaktseite stehen?",
+      "a": "Es kann auf jeder Seite stehen, solange es leicht erkennbar, unmittelbar erreichbar und ständig verfügbar ist, wie § 5 DDG es verlangt. Ein eigener Footer-Link mit der Beschriftung Impressum auf jeder Seite ist der übliche Weg, das zu erfüllen. Wenn Sie es mit der Kontaktseite zusammenlegen, machen Sie die Beschriftung eindeutig und testen Sie sie auf Mobilgeräten."
+    },
+    {
+      "q": "Wie muss der Bestellbutton in einem deutschen Onlineshop beschriftet sein?",
+      "a": "§ 312j BGB sagt, dass ein Bestellbutton gut lesbar und ausschließlich mit „zahlungspflichtig bestellen“ oder einer entsprechend eindeutigen Formulierung beschriftet sein muss, die zeigt, dass sich der Kunde zur Zahlung verpflichtet. Erfüllt der Shop diese Pflicht nicht, kommt der Vertrag nicht zustande. Vermeiden Sie weiche Beschriftungen wie „Weiter“ oder „Bestellung abschließen“."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Website-Entwicklung", "to": "/services/website-development" },
+    { "label": "Website-Redesign", "to": "/website-redesign-services" },
+    { "label": "Branding und Design", "to": "/services/branding-and-design" },
+    { "label": "Verkaufen nach Spanien und Italien", "to": "/blog/selling-spain-italy-website" },
+    {
+      "label": "Briefing für Ihr Websiteprojekt",
+      "to": "/blog/website-project-brief-for-service-business"
+    },
+    { "label": "Kontakt", "to": "/contact" }
+  ],
+  "sources": [
+    {
+      "label": "Gesetze im Internet: § 5 DDG, Allgemeine Informationspflichten",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    },
+    {
+      "label": "Gesetze im Internet: Digitale-Dienste-Gesetz, Volltext",
+      "href": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 33 DDG, Bußgeldvorschriften",
+      "href": "https://www.gesetze-im-internet.de/ddg/__33.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 25 TDDDG",
+      "href": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 312j BGB",
+      "href": "https://www.gesetze-im-internet.de/bgb/__312j.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 36 VSBG",
+      "href": "https://www.gesetze-im-internet.de/vsbg/__36.html"
+    },
+    {
+      "label": "EUR-Lex: Richtlinie (EU) 2019/882 (European Accessibility Act)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    {
+      "label": "EUR-Lex: Verordnung (EU) 2016/679 (DSGVO)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "Gerichtshof der Europäischen Union: Pressemitteilung 125/19, Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    }
+  ],
+  "cta": {
+    "title": "Bauen Sie eine Website, die für deutsche Kunden bereit ist",
+    "body": "Senden Sie uns Ihre aktuelle Website und Ihre Rechtstexte. Wir planen Footer, Einwilligungs-Setup und Checkout für den deutschen Markt und erstellen ein Angebot für die Umsetzung."
+  },
+  "translatedAt": "2026-11-30"
+}

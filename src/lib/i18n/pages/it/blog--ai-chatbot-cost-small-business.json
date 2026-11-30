@@ -1,0 +1,271 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-chatbot-cost-small-business",
+  "nav": "Quanto costa un chatbot IA",
+  "title": "Quanto costa un chatbot IA: comprare o sviluppare (2026)",
+  "description": "Quanto costa un chatbot IA a una piccola impresa: SaaS o sviluppo su misura, prezzo per risoluzione o per token, costi di gestione, rischi e foglio di budget.",
+  "heading": "Quanto costa un chatbot IA per piccole imprese: comprare o sviluppare",
+  "intro": "Chatbot SaaS o su misura, prezzo per risoluzione o per token, un esempio calcolato del costo per conversazione, costi di gestione, rischi e un foglio per il budget.",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo con sede a Lahore, in Pakistan, e offre soluzioni IA su misura, una delle opzioni messe a confronto qui.",
+  "keyTakeaways": [
+    "A settembre 2026, una piccola impresa può partire gratis con Shopify Inbox su Shopify, pagare circa da 13 a 67 $ al mese con fatturazione annuale per Zapier Chatbots, oppure pagare per risultato, per esempio 0,99 $ per ogni outcome di Intercom Fin.",
+    "Uno sviluppo su misura su un'API di LLM costa di più all'inizio, ma nel nostro esempio illustrativo i costi del modello vanno da un quarto di centesimo a circa 5 centesimi per conversazione. Il costo continuativo è soprattutto manutenzione e aggiornamento della knowledge base.",
+    "Il prezzo per risoluzione è prevedibile per ogni successo ma cresce con il volume. Il prezzo per token è basso per conversazione, ma serve qualcuno che sviluppi e mantenga tutto ciò che sta attorno al modello.",
+    "Se gli utenti sono i tuoi dipendenti, un piano IA per team come ChatGPT Business o Claude Team, da 20 a 25 $ per postazione al mese, potrebbe essere tutto ciò che ti serve.",
+    "Metti a budget le risposte sbagliate: passaggio a una persona, test e un responsabile designato per la knowledge base. L'AI Risk Management Framework del NIST è una guida gratuita e volontaria per gestire questo rischio."
+  ],
+  "sections": [
+    {
+      "heading": "Quanto costa un chatbot IA a una piccola impresa?",
+      "definition": "A settembre 2026, un chatbot IA può non costare nulla (Shopify Inbox è un'app Shopify gratuita), costare circa da 13 a 67 $ al mese con i piani SaaS di base come Zapier Chatbots con fatturazione annuale, oppure 0,99 $ per ogni risultato positivo con un prezzo per outcome come quello di Intercom Fin. Gli sviluppi su misura aggiungono un costo di sviluppo ma possono funzionare con pochi centesimi per conversazione.",
+      "paragraphs": [
+        "La maggior parte delle pagine su quanto costa un chatbot IA è scritta dai fornitori che li vendono, e ognuno imposta la domanda attorno al proprio modello. Questa guida separa i tre modi per avere un chatbot, spiega le unità di prezzo che incontrerai e si chiude con un foglio di lavoro da compilare con i tuoi numeri.",
+        "I prezzi qui riportati sono stati verificati sulle pagine dei fornitori a settembre 2026. Cambiano spesso, quindi ricontrollali prima di firmare qualsiasi cosa.",
+        "Una domanda prima di tutto questo: un chatbot è davvero la soluzione che ti serve? Se il vero problema è che il sito non genera richieste, un bot non lo risolverà. Parti dalla nostra [diagnosi per i siti che non generano contatti](/blog/website-not-generating-leads)."
+      ]
+    },
+    {
+      "heading": "Tre modi per avere un chatbot IA",
+      "paragraphs": [
+        "RAG, abbreviazione di retrieval-augmented generation, significa che l'assistente cerca nei tuoi documenti i passaggi pertinenti e li passa al modello insieme alla domanda del cliente. È così che di solito funziona un bot «addestrato sui tuoi documenti». È più economico e più facile da tenere aggiornato rispetto al fine-tuning di un modello, perché aggiornare una risposta significa modificare un documento.",
+        "La maggior parte delle piccole imprese dovrebbe partire dalla prima opzione, passare alla seconda quando il bot continua a dire che non può verificare qualcosa, e considerare la terza solo quando volumi, regole sui dati o esigenze di canale la giustificano."
+      ],
+      "table": {
+        "caption": "Le tre strade per avere un chatbot IA",
+        "headers": ["Approccio", "Cos'è", "Struttura tipica dei costi", "Adatto quando"],
+        "rows": [
+          [
+            "Chatbot SaaS",
+            "Un prodotto in hosting che configuri: aggiungi FAQ e documenti, imposti il tono, lo inserisci nel tuo sito",
+            "Piano mensile, a volte con costi per risoluzione",
+            "Domande comuni, strumenti standard, pochi dati personalizzati"
+          ],
+          [
+            "SaaS con integrazioni su misura",
+            "Lo stesso prodotto, collegato al tuo sistema ordini, CRM o strumento di prenotazione tramite la sua API o un livello di automazione",
+            "Costo del piano, uno sviluppo una tantum dell'integrazione e un po' di manutenzione",
+            "Le risposte dipendono da dati in tempo reale come stato dell'ordine o disponibilità"
+          ],
+          [
+            "Sviluppo su misura",
+            "Un tuo assistente su un'API di LLM, con ricerca nei tuoi documenti e una tua interfaccia o un canale WhatsApp",
+            "Sviluppo iniziale, poi costi di modello, hosting e manutenzione",
+            "Flussi di lavoro particolari, controllo rigoroso dei dati, volumi alti o più canali"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "I modelli di prezzo spiegati: per postazione, per risoluzione e per token",
+      "paragraphs": [
+        "Intercom definisce un outcome come una conversazione in cui il cliente conferma che il problema è risolto, non chiede altro aiuto dopo la risposta di Fin, oppure Fin completa un flusso di lavoro definito; la sua [pagina dei prezzi](https://www.intercom.com/pricing) dice che quest'ultimo caso comprende i passaggi a una persona, e che l'addebito avviene una volta per conversazione. Leggi la definizione di «risolto» di ogni fornitore prima di confrontare i prezzi.",
+        "Il prezzo per token richiede un esempio calcolato. Supponiamo, a titolo illustrativo, una conversazione di assistenza di sei messaggi in cui ogni turno invia circa 3.000 token di input (la domanda, la chat fino a quel momento e i passaggi recuperati dal centro assistenza) e restituisce circa 250 token di output. Fanno 18.000 token di input e 1.500 di output per conversazione. Usando i prezzi di listino di [Anthropic](https://claude.com/pricing) e [OpenAI](https://developers.openai.com/api/docs/pricing) a settembre 2026:"
+      ],
+      "bullets": [
+        "Claude Haiku 4.5 (1 $ di input e 5 $ di output per milione di token): 0,018 $ più 0,0075 $, cioè circa 2,6 centesimi per conversazione",
+        "Claude Sonnet 5 (2 $ e 10 $ per milione): 0,036 $ più 0,015 $, cioè circa 5 centesimi",
+        "OpenAI gpt-6-luna (0,10 $ e 0,50 $ per milione): 0,0018 $ più 0,00075 $, cioè circa un quarto di centesimo",
+        "Con 1.000 conversazioni al mese fanno circa 26 $, 51 $ o 2,55 $ di costi del modello, prima di ricerca, hosting e manutenzione"
+      ],
+      "table": {
+        "caption": "Come viene misurato il prezzo dei chatbot IA (esempi di fornitori a settembre 2026)",
+        "headers": ["Modello", "Cosa paghi", "Esempio", "Attenzione a"],
+        "rows": [
+          [
+            "Per postazione",
+            "Ogni operatore che usa l'helpdesk",
+            "I piani Essential, Advanced ed Expert di Intercom si pagano per postazione, in aggiunta agli outcome di Fin",
+            "L'uso dell'IA spesso viene fatturato a parte"
+          ],
+          [
+            "Per risoluzione o outcome",
+            "Ogni conversazione che l'IA risolve",
+            "Intercom Fin a 0,99 $ per outcome, con un minimo mensile come 50 outcome",
+            "Come il fornitore definisce «risolto»"
+          ],
+          [
+            "Per interazione automatizzata",
+            "Ogni conversazione che l'IA gestisce",
+            "Gorgias AI Agent a 0,90 $ l'una con i piani annuali o 1,00 $ con quelli mensili; ognuna conta anche come ticket dell'helpdesk",
+            "Il doppio conteggio rispetto ai ticket inclusi"
+          ],
+          [
+            "Fasce di piano",
+            "Un pacchetto di bot e fonti di conoscenza",
+            "[Zapier Chatbots](https://zapier.com/pricing) Pro: 5 chatbot con 10 fonti di conoscenza ciascuno, 13,33 $ al mese con fatturazione annuale",
+            "Limiti su fonti, messaggi o branding"
+          ],
+          [
+            "Per token",
+            "Il testo elaborato dal modello",
+            "Claude Haiku 4.5 a 1 $ per milione di token di input e 5 $ per milione di output",
+            "Prompt lunghi e cronologia della chat si sommano"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Cosa ti dice il confronto",
+          "paragraphs": [
+            "Accanto a 0,99 $ per outcome, i costi puri del modello sembrano minimi. La differenza paga tutto ciò che un fornitore SaaS fa per te: l'interfaccia della chat, il passaggio alle persone, le analisi, le protezioni e la manutenzione. Uno sviluppo su misura deve pagare queste cose in tempo di sviluppo e di manutenzione, quindi confronta il costo totale, non i costi del modello con quelli per risoluzione."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quanto costa sviluppare un chatbot IA su misura?",
+      "definition": "Uno sviluppo su misura si prezza in base all'impegno in cinque fasi: analisi, preparazione della knowledge base, integrazioni, test e protezioni, lancio. Integrazioni e test tendono a richiedere più tempo dell'interfaccia della chat.",
+      "paragraphs": [
+        "L'analisi definisce a cosa il bot deve e non deve rispondere, quali sistemi può leggere, quando passa la conversazione a una persona e come verrà misurato il successo.",
+        "La preparazione della knowledge base è poco appariscente, ma decide la qualità. Policy, FAQ e dati di prodotto devono essere aggiornati, coerenti e scritti in modo che ogni passaggio abbia senso da solo. Documenti contraddittori producono risposte sbagliate date con sicurezza.",
+        "Le integrazioni sono il punto in cui il costo varia di più: leggere lo stato degli ordini da Shopify, verificare la disponibilità in uno strumento di prenotazione, creare un ticket o un record nel CRM, inviare messaggi WhatsApp. Ognuna richiede autenticazione, gestione degli errori e test, e spesso un livello di automazione; la nostra guida ai [costi dell'automazione con n8n](/blog/n8n-automation-cost) tratta questa parte.",
+        "Testare significa avere un elenco scritto di domande reali dei clienti, comprese quelle scomode, da eseguire prima del lancio e dopo ogni modifica, con le risposte verificate da qualcuno che conosce l'attività.",
+        "Come stima di pianificazione illustrativa, non come preventivo: un assistente per il sito che risponde partendo da circa 50 pagine del centro assistenza, con passaggio a una persona, potrebbe richiedere da 40 a 80 ore nelle cinque fasi. Aggiungere un'integrazione per lo stato degli ordini e un canale WhatsApp potrebbe circa raddoppiarle. A un'ipotetica tariffa di 50 $ l'ora, da 40 a 80 ore fanno da 2.000 a 4.000 $. Chiedi a chi fa un'offerta le ore per fase, così i preventivi si possono confrontare."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Prima di scegliere qualsiasi piattaforma, recupera gli ultimi 200 messaggi dei clienti e assegna un'etichetta a ciascuno: stato dell'ordine, resi, domande sui prodotti, prezzi, reclami o altro. Le etichette mostrano quale quota un bot potrebbe gestire solo con i documenti, cosa richiede dati in tempo reale e cosa dovrebbe sempre andare a una persona. Quel foglio di calcolo ti guida nella scelta tra comprare e sviluppare meglio di qualsiasi demo di un fornitore."
+      }
+    },
+    {
+      "heading": "Costi di gestione dopo il lancio",
+      "paragraphs": [
+        "L'ultima voce dell'elenco qui sotto è quella da tenere d'occhio. Policy, prezzi e prodotti cambiano, e un bot che risponde con la politica di reso del trimestre scorso può costare in rimborsi e reclami più di quanto faccia risparmiare. Assegna alla knowledge base un responsabile e una revisione mensile, e metti a budget il suo tempo.",
+        "Per WhatsApp, la [pagina dei prezzi](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) di Meta dice che dal 1° luglio 2025 addebita ogni messaggio modello consegnato in base alla categoria, mentre i messaggi non basati su modelli sono gratuiti. Le risposte all'interno di una conversazione avviata dal cliente quindi non hanno costi di messaggistica; i modelli proattivi sì."
+      ],
+      "bullets": [
+        "Costi del modello: token per conversazione × prezzo × conversazioni (vedi l'esempio sopra)",
+        "Ricerca e archiviazione: per esempio, OpenAI indica l'archiviazione per la ricerca nei file a 0,10 $ per GB al giorno dopo 1 GB gratuito, più 2,50 $ ogni 1.000 chiamate di ricerca nei file",
+        "Hosting per app, database e log delle conversazioni, se su misura",
+        "Costi di messaggistica per i modelli WhatsApp a pagamento, se usi WhatsApp",
+        "Costi del piano SaaS, per postazione o per risoluzione, se hai comprato invece di sviluppare",
+        "Manutenzione: aggiornamenti della knowledge base, modifiche ai prompt, correzioni delle integrazioni e revisione delle conversazioni"
+      ]
+    },
+    {
+      "heading": "Caso d'uso e-commerce: stato dell'ordine, resi e taglie su Shopify",
+      "paragraphs": [
+        "Per i negozi Shopify, parti da ciò che è gratuito. [Shopify Inbox](https://apps.shopify.com/inbox) è indicata come app gratuita nello Shopify App Store. Le sue risposte istantanee mostrano domande predefinite nella finestra della chat, e una risposta predefinita Traccia il mio ordine usa il numero d'ordine e l'email del cliente per mostrare lo stato dell'ordine. Puoi mostrare fino a 100 risposte istantanee.",
+        "La [pagina di aiuto di Shopify sulle risposte istantanee](https://help.shopify.com/en/manual/inbox/chat-settings-and-appearance/instant-answers) aggiunge due avvertenze da riportare in qualsiasi piano per un chatbot: i suggerimenti di risposta generati con l'IA sono disponibili solo in inglese, e sei responsabile dell'accuratezza dei contenuti che pubblichi, anche quando sono generati automaticamente.",
+        "Gli strumenti di helpdesk sono adatti ai negozi che gestiscono insieme volumi di email, social e chat. A settembre 2026, Gorgias indica il suo helpdesk Starter a 10 $ al mese per 50 ticket, con le interazioni di AI Agent prezzate a parte e conteggiate come ticket ([prezzi di Gorgias](https://www.gorgias.com/pricing)). App di chat come Tidio stanno a metà strada.",
+        "Passa al su misura quando le risposte dipendono da dati che le app non raggiungono: gli eventi di tracciamento di un 3PL, i tempi di produzione su ordinazione, taglie che dipendono dal taglio di un prodotto o regole di reso che variano per tipo di prodotto. Per le taglie in particolare, tabelle chiare e note sulla vestibilità nella pagina prodotto aiutano sia il bot sia il cliente."
+      ]
+    },
+    {
+      "heading": "Assistente interno o bot per i clienti",
+      "definition": "Se gli utenti sono i tuoi dipendenti, di solito basta un piano IA per team con assistenti personalizzati condivisi. Sviluppa o compra un bot per i clienti solo quando gli utenti sono i clienti.",
+      "paragraphs": [
+        "Molte richieste di chatbot in realtà significano «il nostro team non trova le risposte nei nostri stessi documenti». Per questo, un piano IA business costa meno ed è più veloce di qualsiasi sviluppo. A settembre 2026, [ChatGPT Business](https://openai.com/business/pricing/) indica una postazione standard a 20 $ al mese con fatturazione annuale o 25 $ con fatturazione mensile, e include la creazione e la condivisione di GPT all'interno di un workspace. Claude Team indica una postazione standard agli stessi 20 $ con fatturazione annuale o 25 $ mensili.",
+        "La pagina dei prezzi business di OpenAI dice che con quel piano i dati aziendali non vengono usati per l'addestramento per impostazione predefinita. Verifica le condizioni equivalenti di qualsiasi strumento prima che il tuo team carichi file dei clienti.",
+        "Tieni i clienti fuori dagli strumenti per i dipendenti. Un bot pubblico ha bisogno di protezioni, passaggio alle persone, log delle conversazioni e un ambito chiaro, e nessuna di queste cose è prevista in un workspace per il personale."
+      ]
+    },
+    {
+      "heading": "Costi nascosti e rischi",
+      "paragraphs": [
+        "Le risposte sbagliate sono il costo nascosto più grande. Un bot che si inventa una politica di rimborso o una data di consegna genera rimborsi, reclami e, in alcuni casi, rischi legali. Limitalo a fonti approvate, fagli dire «Non lo so» e passare la conversazione a una persona, e registra le conversazioni in modo che qualcuno possa rivederle.",
+        "Privacy dei dati: sappi quali dati dei clienti vede il bot, dove li conserva il fornitore, se vengono usati per l'addestramento e per quanto tempo vengono conservati i log. Non dare al bot dati di cui non ha bisogno.",
+        "Dipendenza dal fornitore: i bot delle piattaforme conservano i tuoi contenuti e la cronologia delle conversazioni nel loro formato. Tieni la knowledge base in una fonte che controlli tu, come il tuo centro assistenza o un archivio di documenti, e verifica di poter esportare le conversazioni.",
+        "Per un approccio strutturato, l'[AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) del NIST è gratuito e volontario. L'AI RMF 1.0 è stato pubblicato il 26 gennaio 2023, è costruito attorno a quattro funzioni (Govern, Map, Measure e Manage), e il 26 luglio 2024 il NIST ha pubblicato un Generative AI Profile, NIST-AI-600-1. Una piccola impresa non ha bisogno dell'intero framework, ma le sue domande sono un'ottima checklist prima del lancio."
+      ],
+      "bullets": [
+        "Il bot risponde solo da fonti approvate e datate",
+        "Passa la conversazione a una persona su richiesta, quando non è sicuro e sui temi delicati",
+        "Il personale può vedere e correggere le conversazioni",
+        "I clienti sanno che stanno parlando con un assistente IA",
+        "Raccoglie il minimo di dati personali, con un periodo di conservazione definito",
+        "Un responsabile designato rivede le risposte e aggiorna le fonti ogni mese"
+      ]
+    },
+    {
+      "heading": "Foglio di lavoro per il budget",
+      "paragraphs": [
+        "Confronta il totale mensile con quanto costano oggi quelle conversazioni in tempo del personale, e con il costo delle risposte lente. Se il bot si ripaga solo con un tasso di risoluzione ottimistico, parti dall'opzione gratuita o più economica e misura prima di impegnarti di più.",
+        "Se il vuoto più grande sono le telefonate fuori orario, leggi la nostra guida ai receptionist IA per studi legali. Per cosa succede quando un bot raccoglie un contatto, leggi [come automatizzare il follow-up dei contatti](/blog/automate-lead-follow-up). Pixel2Tech definisce e sviluppa assistenti IA e le integrazioni attorno a loro con il nostro [servizio di soluzioni IA](/services/ai-solutions)."
+      ],
+      "table": {
+        "caption": "Foglio di lavoro per il budget di un chatbot IA (inserisci i tuoi numeri)",
+        "headers": ["Voce", "Come stimarla", "Una tantum o mensile"],
+        "rows": [
+          [
+            "Conversazioni al mese",
+            "Chat, email e messaggi attuali sui temi che il bot coprirà",
+            "Dato di partenza"
+          ],
+          [
+            "Quota che il bot può risolvere",
+            "Dall'etichettatura dei messaggi recenti; sii prudente",
+            "Dato di partenza"
+          ],
+          ["Costo della piattaforma", "Prezzo del piano SaaS, o 0 $ per uno sviluppo su misura", "Mensile"],
+          [
+            "Costi per risoluzione o interazione",
+            "Conversazioni risolte × prezzo del fornitore",
+            "Mensile"
+          ],
+          [
+            "Costi di modello e ricerca (su misura)",
+            "Token per conversazione × prezzo × conversazioni, più archiviazione",
+            "Mensile"
+          ],
+          ["Costi di messaggistica", "Modelli WhatsApp a pagamento × tariffa del tuo mercato", "Mensile"],
+          ["Sviluppo e integrazioni", "Ore per fase × tariffa, dai preventivi", "Una tantum"],
+          ["Preparazione della knowledge base", "Ore per sistemare e scrivere i contenuti di partenza", "Una tantum"],
+          ["Manutenzione e revisione", "Ore al mese × tariffa interna o del fornitore", "Mensile"],
+          ["Tempo per il passaggio a una persona", "Conversazioni non risolte × minuti ciascuna × costo del personale", "Mensile"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quanto costa al mese un chatbot IA?",
+      "a": "A settembre 2026, per la maggior parte delle piccole imprese si va da zero a qualche centinaio di dollari. Shopify Inbox è gratuita su Shopify, Zapier Chatbots costa circa da 13 a 67 $ al mese con fatturazione annuale, e gli strumenti con prezzo per outcome come Intercom Fin addebitano 0,99 $ per outcome più il costo delle postazioni. Per uno sviluppo su misura i costi del modello possono andare da pochi dollari a qualche decina di dollari ogni 1.000 conversazioni, più la manutenzione."
+    },
+    {
+      "q": "Conviene di più sviluppare o comprare un chatbot?",
+      "a": "Comprare costa meno all'inizio e di solito anche con volumi bassi, perché il fornitore si occupa di interfaccia, passaggio alle persone, analisi e manutenzione. Sviluppare costa di più all'inizio, ma i costi del modello per conversazione possono essere molto bassi, quindi può convenire con volumi alti o quando ti servono integrazioni o un controllo dei dati che le piattaforme non offrono. Confronta il costo totale su un anno, compreso il tempo di manutenzione."
+    },
+    {
+      "q": "Posso addestrare ChatGPT sui documenti della mia azienda?",
+      "a": "Per l'uso interno sì, in senso pratico: ChatGPT Business ti permette di creare e condividere GPT personalizzati all'interno di un workspace usando i tuoi file. Per i clienti, la maggior parte dei bot non riaddestra affatto un modello. Usa la ricerca: cerca nei tuoi documenti e passa i passaggi pertinenti al modello insieme a ogni domanda. È più economico e più facile da aggiornare rispetto al fine-tuning, perché cambiare una risposta significa modificare un documento."
+    },
+    {
+      "q": "Cosa significa prezzo per risoluzione?",
+      "a": "Paghi ogni volta che l'IA risolve una conversazione, invece che per postazione o per messaggio. Il problema sta nella definizione. Intercom, per esempio, addebita 0,99 $ per outcome, contando i casi in cui il cliente conferma che il problema è risolto, non chiede altro aiuto, oppure l'IA completa un flusso di lavoro definito, che secondo la sua pagina dei prezzi comprende i passaggi a una persona. Leggi sempre come un fornitore conta una risoluzione."
+    },
+    {
+      "q": "Un chatbot IA può rispondere a «dov'è il mio ordine» su Shopify?",
+      "a": "Sì. Shopify Inbox, un'app gratuita, include una risposta istantanea predefinita Traccia il mio ordine che usa il numero d'ordine e l'email del cliente per mostrare lo stato dell'ordine. Gli strumenti di helpdesk e i bot su misura possono fare di più, recuperando gli eventi di tracciamento del corriere o del 3PL e gestendo la logica dei resi, ma richiedono integrazioni e test. Parti dall'opzione gratuita e aggiungi altro solo se i clienti continuano a chiedere."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Receptionist IA per studi legali", "to": "/blog/ai-receptionist-for-law-firms" },
+    { "label": "Come automatizzare il follow-up dei contatti", "to": "/blog/automate-lead-follow-up" },
+    {
+      "label": "Il sito non genera contatti? Una diagnosi",
+      "to": "/blog/website-not-generating-leads"
+    },
+    { "label": "Costi dell'automazione con n8n", "to": "/blog/n8n-automation-cost" },
+    { "label": "Soluzioni IA", "to": "/services/ai-solutions" }
+  ],
+  "sources": [
+    { "label": "Anthropic: prezzi di Claude", "href": "https://claude.com/pricing" },
+    { "label": "OpenAI: prezzi dell'API", "href": "https://developers.openai.com/api/docs/pricing" },
+    {
+      "label": "Shopify Help Center: risposte istantanee per Shopify Inbox",
+      "href": "https://help.shopify.com/en/manual/inbox/chat-settings-and-appearance/instant-answers"
+    },
+    { "label": "Intercom: prezzi", "href": "https://www.intercom.com/pricing" },
+    { "label": "Gorgias: prezzi", "href": "https://www.gorgias.com/pricing" },
+    {
+      "label": "NIST: AI Risk Management Framework",
+      "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ],
+  "cta": {
+    "title": "Non sai se comprare o sviluppare il tuo chatbot?",
+    "body": "Inviaci un campione delle domande recenti dei clienti e gli strumenti che usi. Ti diciamo quale approccio è adatto, quanto dovrebbe costare ogni mese e cosa testeremmo prima del lancio."
+  },
+  "translatedAt": "2026-11-30"
+}

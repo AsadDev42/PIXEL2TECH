@@ -1,0 +1,297 @@
+{
+  "kind": "article",
+  "path": "/blog/how-to-outsource-web-development",
+  "nav": "Sviluppo web in outsourcing",
+  "title": "Sviluppo web in outsourcing: guida per aziende USA, UK e UE",
+  "description": "Sviluppo web in outsourcing da USA, Regno Unito o UE: confronta tariffe, valuta i fornitori, resta proprietario del codice, gestisci il GDPR e i fusi orari.",
+  "heading": "Come affidare lo sviluppo web in outsourcing: guida per aziende di USA, Regno Unito e UE",
+  "intro": "Come affidare lo sviluppo web in outsourcing da USA, Regno Unito o UE. Confronta le tariffe, valuta i fornitori, resta proprietario del codice, gestisci il GDPR, scegli come pagare e pianifica i fusi orari.",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo con sede a Lahore, in Pakistan, che lavora con clienti negli Stati Uniti, nel Regno Unito, in Canada e nell'UE, e offre i servizi di sviluppo web di cui si parla qui.",
+  "keyTakeaways": [
+    "Affida lo sviluppo web in outsourcing quando il perimetro è messo per iscritto e una persona dal tuo lato può rivedere il lavoro e rispondere alle domande entro una giornata lavorativa.",
+    "Confronta il costo totale per una consegna definita. La mediana BLS per gli sviluppatori web negli USA era di 92.650 $ l'anno a maggio 2025, benefit esclusi, e la maggior parte delle agenzie statunitensi su Clutch indicava da 100 a 199 $ l'ora a settembre 2026.",
+    "Calcola la sovrapposizione dei fusi orari prima di firmare. Un team in UTC+5 condivide gran parte della giornata lavorativa britannica o europea, mentre i clienti della costa orientale degli USA di solito hanno due o tre ore.",
+    "Inserisci nel contratto una cessione del copyright firmata, tieni repository, dominio e hosting a nome della tua azienda e firma un accordo sul trattamento dei dati se il team vedrà dati personali.",
+    "Verifica il soggetto che emette le fatture, i lavori online e una referenza, poi paga una piccola prova sul tuo stack reale prima di impegnarti in un progetto completo."
+  ],
+  "sections": [
+    {
+      "heading": "Quando conviene lo sviluppo web in outsourcing?",
+      "definition": "Affida lo sviluppo web in outsourcing quando il perimetro è messo per iscritto, qualcuno dal tuo lato può rivedere il lavoro e rispondere entro un giorno, e tariffe più basse contano per te più di uno sviluppatore disponibile tutto il giorno. Funziona bene per siti di marketing, e-commerce, sviluppo di funzionalità e manutenzione. Va male nei progetti vaghi e con i team che si aspettano uno sviluppatore in call nel giro di pochi minuti.",
+      "paragraphs": [
+        "La maggior parte dei problemi di outsourcing nasce da un brief scarno o da una selezione saltata. Il paese del fornitore conta meno. I controlli di questa guida valgono per qualsiasi team di sviluppo web offshore, e anche per uno studio nella tua città.",
+        "I casi più adatti sono un sito di marketing o un negozio Shopify con un design già approvato, lo sviluppo di funzionalità su un codice esistente, la manutenzione di WordPress o Shopify e strumenti interni con un elenco definito di schermate. Le agenzie spesso acquistano capacità esterna come produzione white label, in cui il fornitore sviluppa e l'agenzia mantiene il rapporto con il cliente. La nostra pagina sullo [sviluppo web white label](/white-label-web-development) spiega come lo gestiamo.",
+        "Se non c'è ancora nulla di scritto, parti dal brief. La nostra guida su [come scrivere un brief per il sito web che ottenga preventivi accurati](/blog/website-brief-accurate-developer-quotes) elenca le pagine, le funzionalità e le decisioni di cui uno sviluppatore ha bisogno prima di fare un preventivo. Un brief chiaro accorcia ogni conversazione con i fornitori descritta qui sotto."
+      ]
+    },
+    {
+      "heading": "Quanto costa lo sviluppo web offshore rispetto ad assumere localmente?",
+      "definition": "Gli studi offshore di solito applicano una tariffa oraria più bassa delle agenzie in USA, Regno Unito o Europa occidentale. Il confronto corretto è il costo totale per la stessa consegna, inclusi gestione del progetto, QA e il tempo di revisione da parte tua.",
+      "paragraphs": [
+        "La tabella raccoglie cifre pubbliche che puoi verificare. Gli stipendi sono solo stipendi. La mediana [BLS](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) per sviluppatori web e designer digitali negli USA corrisponde a 47,85 $ l'ora, prima di benefit, contributi, attrezzature e tempo di gestione. Le aziende dichiarano da sole le proprie fasce tariffarie su Clutch e le aggiornano nel tempo, quindi leggile come intervalli.",
+        "Clutch ha anche una directory per ogni paese. Apri quella del fornitore che stai valutando e confronta le sue fasce tariffarie con le righe locali qui sotto. Poi chiedi a ogni fornitore selezionato di quotare lo stesso brief.",
+        "Gli stessi fattori muovono ogni preventivo, offshore o locale. Esperienza, stack, gestione del progetto, QA e l'inclusione o meno del design cambiano il prezzo. Uno sviluppo su misura in React o Laravel costa di più all'ora della configurazione di un tema, e una tariffa oraria bassa su un perimetro vago può comunque produrre una fattura alta. La nostra guida su [come confrontare i preventivi per lo sviluppo di un sito web](/blog/compare-website-development-quotes) ripercorre il confronto voce per voce."
+      ],
+      "table": {
+        "caption": "Riferimenti di costo pubblicati, controllati a settembre 2026. Le cifre convertite usano i tassi di riferimento BCE del 25 settembre 2026 (circa 1,33 $ per sterlina e 1,14 $ per euro), arrotondati.",
+        "headers": ["Opzione", "Cifra pubblicata (USD)", "Circa GBP / EUR", "Cosa comprende"],
+        "rows": [
+          [
+            "Sviluppatore web interno negli USA",
+            "Mediana di 92.650 $ l'anno (BLS, maggio 2025)",
+            "Circa 69.900 £ / 81.300 €",
+            "Solo stipendio, prima di benefit e contributi"
+          ],
+          [
+            "Sviluppatore web interno nel Regno Unito",
+            "Circa 62.900 $ l'anno (convertito)",
+            "Mediana degli annunci 47.500 £ (ITJobsWatch); circa 55.200 €",
+            "Stipendi indicati negli annunci, prima dei costi a carico del datore di lavoro"
+          ],
+          [
+            "Agenzie statunitensi nella directory USA di Clutch",
+            "La maggior parte indica da 100 a 199 $ l'ora",
+            "Circa da 75 a 150 £ / da 88 a 175 € l'ora",
+            "Tariffa d'agenzia con gestione del progetto e QA"
+          ],
+          [
+            "Agenzie tedesche nella directory per la Germania di Clutch",
+            "La maggior parte indica da 50 a 99 $ l'ora",
+            "Circa da 38 a 75 £ / da 44 a 87 € l'ora",
+            "Tariffa d'agenzia"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Meglio un freelance, uno studio o un team dedicato?",
+      "paragraphs": [
+        "Un freelance è il modo più economico per portare a termine un singolo compito, ma diventi tu il project manager, il tester e il piano B. Uno studio costa di più all'ora perché il prezzo include design, test, gestione del progetto e un secondo sviluppatore che può subentrare. Uno sviluppatore dedicato con un accordo mensile sta a metà strada. Hai l'attenzione piena di una persona, e tocca a te tenere piena la coda di lavoro.",
+        "Se non riesci a descrivere il risultato finale in una pagina, non sei pronto per un progetto a prezzo fisso. Paga una breve fase di analisi che trasformi i tuoi appunti in una mappa del sito, un elenco di funzionalità e una stima, e scegli il modello dopo."
+      ],
+      "table": {
+        "caption": "Modelli di collaborazione per lo sviluppo web in outsourcing",
+        "headers": ["Modello", "Ideale per", "Cosa gestisci tu", "Rischio principale"],
+        "rows": [
+          [
+            "Freelance da marketplace",
+            "Piccole correzioni, funzionalità singole, ritocchi al tema",
+            "Perimetro, QA, rilascio, backup",
+            "Dipendi da una sola persona se sparisce o è troppo impegnata"
+          ],
+          [
+            "Progetto con uno studio (perimetro fisso)",
+            "Un nuovo sito o un restyling con un brief chiaro",
+            "Approvazioni e feedback a ogni milestone",
+            "Le richieste di modifica costano in più se il brief era scarno"
+          ],
+          [
+            "Sviluppatore o team dedicato (mensile)",
+            "Lavoro continuativo sul prodotto, manutenzione, un backlog che non si svuota mai",
+            "Priorità e pianificazione settimanale",
+            "Pagare tempo inattivo se non tieni pieno il backlog"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Quanta sovrapposizione di fuso orario avrai?",
+      "definition": "La sovrapposizione è il numero di ore lavorative che tu e il fornitore condividete ogni giorno. Calcolala dai due scostamenti UTC e verifica se una delle due parti cambia l'ora per l'ora legale.",
+      "paragraphs": [
+        "Nel Regno Unito e nell'UE le lancette sono tornate indietro il 25 ottobre 2026, negli USA il 1° novembre 2026. Andranno di nuovo avanti il 14 marzo 2027 negli USA e il 28 marzo 2027 nel Regno Unito e nell'UE. Se il paese del fornitore non usa l'ora legale, la differenza con te è di un'ora più grande in inverno che in estate.",
+        "Come esempio concreto, il nostro team lavora tutto l'anno in UTC+5. I clienti britannici ed europei condividono con un team in UTC+5 gran parte della giornata lavorativa. I clienti della costa orientale degli USA hanno da due a tre ore di sovrapposizione in diretta se il team lavora con un orario spostato, per esempio dalle 12:00 alle 21:00 ora locale. I clienti della costa occidentale di solito hanno una call al mattino presto e gestiscono il resto per iscritto. Chiedi a ogni fornitore in quali orari lavorano gli sviluppatori, non in quali orari il commerciale risponde alle email."
+      ],
+      "table": {
+        "caption": "Cosa significa una riunione alle 9:00 del cliente per un team in UTC+5",
+        "headers": [
+          "Città del cliente",
+          "Differenza in inverno",
+          "Differenza in estate",
+          "Le 9:00 del cliente in UTC+5"
+        ],
+        "rows": [
+          ["New York (ET)", "10 ore", "9 ore", "19:00 in inverno, 18:00 in estate"],
+          ["Los Angeles (PT)", "13 ore", "12 ore", "22:00 in inverno, 21:00 in estate"],
+          ["Londra (UK)", "5 ore", "4 ore", "14:00 in inverno, 13:00 in estate"],
+          [
+            "Berlino, Parigi (CET)",
+            "4 ore",
+            "3 ore",
+            "13:00 in inverno, 12:00 in estate"
+          ]
+        ]
+      },
+      "bullets": [
+        "Costa orientale USA. Una breve call alle 9:00 ET, lo sviluppatore lavora durante la sua serata e un link di demo ti aspetta nella casella di posta la mattina dopo.",
+        "Costa occidentale USA. Un aggiornamento scritto ti aspetta all'inizio della giornata, con una call settimanale in diretta e ogni altra domanda in un tracker condiviso.",
+        "Regno Unito ed Europa. Vi sovrapponete per gran parte della tua giornata lavorativa, quindi gli stand-up quotidiani sono facili da organizzare."
+      ]
+    },
+    {
+      "heading": "Come si valuta un'azienda di sviluppo web offshore?",
+      "paragraphs": [
+        "Sottoponi ogni fornitore selezionato alla stessa checklist, così confronti prove concrete invece di call commerciali."
+      ],
+      "bullets": [
+        "URL online, non screenshot. Apri sul telefono tre siti del portfolio e chiedi esattamente cosa ha sviluppato il team su ciascuno.",
+        "Una call di referenza con un ex cliente del tuo paese. Chiedi come il team ha gestito una scadenza mancata o un bug dopo il lancio.",
+        "Il soggetto che fattura. Chiedi quale entità giuridica firma il contratto e ti emette le fatture, e dove è registrata. È contro quell'entità che puoi far valere il contratto.",
+        "Registrazione dell'azienda. Chiedi il certificato del registro delle imprese del paese del fornitore e verifica che la ragione sociale corrisponda al contratto e alle coordinate bancarie.",
+        "Chi scrive il codice. Fatti dare i nomi e i ruoli delle persone sul tuo progetto, e chiedi se subappaltano parte del lavoro.",
+        "Accesso a repository e hosting. Verifica che il codice stia nella tua organizzazione GitHub o GitLab e che tu abbia l'accesso amministrativo all'hosting fin dal primo giorno.",
+        "Trattamento dei dati. Chiedi se il team ha bisogno di accedere ai dati dei clienti e se firmerà il tuo accordo sul trattamento dei dati.",
+        "Un compito di prova pagato. Paga un lavoro reale, come un template o un'integrazione, e valuta insieme codice, comunicazione e tempi."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Quando un cliente ci chiede una prova, suggeriamo un compito sul suo stack reale, come un template di prodotto o un modulo collegato al suo CRM, dimensionato su qualche giorno invece che su qualche ora. Un test minuscolo mostra solo se qualcuno sa programmare. Un piccolo compito reale mostra se fa le domande giuste, segnala i rischi per tempo e consegna nella data indicata."
+      }
+    },
+    {
+      "heading": "Chi è proprietario del codice e cosa richiede il GDPR?",
+      "definition": "Sei proprietario del codice solo se un contratto scritto e firmato te lo trasferisce. Se il team tratterà dati personali di residenti nel Regno Unito o nell'UE, ti servono anche un accordo sul trattamento dei dati e una base lecita per trasferire i dati.",
+      "paragraphs": [
+        "Negli USA, il lavoro esterno vale come \"work made for hire\" solo se rientra in una delle nove categorie del [17 U.S.C. § 101](https://www.law.cornell.edu/uscode/text/17/101) ed entrambe le parti firmano un accordo scritto che lo dichiara. Il codice di un sito web raramente rientra in quelle categorie, quindi i contratti ben fatti aggiungono una cessione. La sezione 204(a) del Copyright Act rende non valido un trasferimento di proprietà se il titolare non lo firma per iscritto.",
+        "Nel Regno Unito, l'autore è il primo titolare del copyright ai sensi della sezione 11 del Copyright, Designs and Patents Act 1988, e la regola sul datore di lavoro non copre i collaboratori esterni. La [sezione 90(3)](https://www.legislation.gov.uk/ukpga/1988/48/section/90) dice che una cessione non ha effetto se il cedente non la firma per iscritto. Le regole UE variano da Stato membro a Stato membro, quindi fai controllare la clausola da un avvocato locale. In ogni caso, chiedi la cessione di tutti i deliverable al momento del pagamento più una licenza per gli strumenti che il fornitore possedeva già e riutilizza.",
+        "Se il fornitore può vedere gli invii dei moduli, le schede clienti o una copia del tuo database di produzione, è un tuo responsabile del trattamento. L'articolo 28 del GDPR richiede un contratto che copra le tue istruzioni documentate, la riservatezza del personale, la sicurezza, l'approvazione dei sub-responsabili, il supporto nelle richieste degli interessati, la cancellazione o la restituzione dei dati e gli audit.",
+        "Verifica se il paese del fornitore compare nell'elenco delle decisioni di adeguatezza della Commissione europea. Se non compare, le aziende dell'UE hanno bisogno di una garanzia come le clausole contrattuali tipo della Commissione. Le aziende del Regno Unito usano l'International Data Transfer Agreement dell'ICO o l'UK Addendum, più una valutazione del rischio del trasferimento. I dati anonimizzati in staging sono il controllo più semplice, perché così i dati personali non lasciano mai i tuoi sistemi. Queste sono informazioni generali, non consulenza legale."
+      ]
+    },
+    {
+      "heading": "Come si paga un team di sviluppo offshore?",
+      "paragraphs": [
+        "Le strade abituali sono un bonifico bancario internazionale, Payoneer o Wise. [Payoneer](https://www.payoneer.com/solutions/receive-payments/) fornisce ai fornitori coordinate di incasso locali in diverse valute, così i clienti possono pagare con ACH, bonifico, bonifico bancario locale o carta a seconda di dove si trovano. Wise paga sul conto bancario locale del fornitore nella sua valuta. Confronta il tasso di cambio e la commissione di ogni strada prima di sceglierne una.",
+        "Se vuoi una fattura Stripe, controlla il paese del fornitore nell'[elenco di disponibilità di Stripe](https://stripe.com/global). Un fornitore in un paese non supportato può fatturare tramite Stripe solo da una società registrata in un paese supportato. Se ricevi una fattura Stripe, verifica che la società indicata corrisponda al tuo contratto.",
+        "Per chi acquista nel Regno Unito, [HMRC applica l'inversione contabile (reverse charge)](https://www.gov.uk/vat-on-services-from-abroad) quando la tua azienda acquista servizi da fuori del Regno Unito. Registri l'IVA nella tua dichiarazione, e di solito il saldo è zero a meno che la tua azienda non sia parzialmente esente. Le aziende dell'UE dovrebbero chiedere al proprio commercialista come il loro paese tratta i servizi acquistati da fuori dell'UE."
+      ],
+      "bullets": [
+        "Paga a milestone, con un acconto per iniziare e pagamenti all'approvazione del design, al via libera dello staging e al lancio.",
+        "Collega ogni pagamento a qualcosa su cui puoi cliccare, come un link di staging o una pull request unita.",
+        "Concorda la valuta della fattura (USD, GBP o EUR) e chi paga le commissioni di trasferimento prima che inizi il lavoro.",
+        "Fai in modo che il pagamento finale resti abbastanza consistente da contare fino al completamento della consegna."
+      ]
+    },
+    {
+      "heading": "Come gestire il progetto settimana per settimana?",
+      "paragraphs": [
+        "I progetti offshore si reggono sulla scrittura. Concordate un solo tracker (Jira, Linear, Trello o GitHub Issues), un solo canale chat e una demo settimanale fissa. Scrivi nel tracker lo stesso giorno ogni decisione presa in call, altrimenti considerala non presa.",
+        "Pretendi un sito di staging che rispecchi la produzione. Ogni funzionalità va prima in staging, tu la approvi lì, e solo dopo va online. Rendi l'approvazione del QA un passaggio con un nome e una checklist che copra layout mobile, moduli, eventi di tracciamento, velocità delle pagine e accessibilità di base.",
+        "Pianifica tenendo conto delle festività da entrambe le parti. Alcune festività seguono il calendario lunare e cambiano data ogni anno, e i team di USA, Regno Unito ed Europa rallentano a fine dicembre, mentre i team USA rallentano anche intorno al Thanksgiving. Chiedi il calendario delle festività del fornitore al kickoff e tieni le date di lancio lontane da quelle settimane."
+      ],
+      "subsections": [
+        {
+          "heading": "Checklist di consegna prima del pagamento finale",
+          "paragraphs": [
+            "Il progetto finisce con la consegna, non con il lancio. Trattieni il pagamento finale finché qualcuno dal tuo lato non ha controllato e testato ogni voce qui sotto."
+          ],
+          "bullets": [
+            "Il repository è nella tua organizzazione, con un README su come avviare e rilasciare il progetto.",
+            "Hai l'accesso amministrativo a hosting, registrar del dominio, DNS, analytics, Search Console e plugin a pagamento, tutto con l'email aziendale.",
+            "Hai un elenco di ogni servizio di terze parti da cui dipende il sito e di chi paga ciascuno.",
+            "I backup girano secondo una pianificazione, e qualcuno ha completato un ripristino di prova.",
+            "Hai rimosso o ridotto l'accesso del fornitore ai dati personali, come richiede il tuo accordo sul trattamento dei dati."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quali sono i campanelli d'allarme e qual è il tuo piano di uscita?",
+      "paragraphs": [
+        "Rallenta, o lascia perdere, se noti uno di questi segnali prima di firmare."
+      ],
+      "bullets": [
+        "Nessun URL online né referenze, o referenze che non sanno dire cosa ha sviluppato il team.",
+        "Un preventivo a prezzo fisso entro un'ora da un brief di un paragrafo, senza nessuna domanda.",
+        "L'offerta di registrare dominio o hosting a nome del fornitore \"per semplificare le cose\".",
+        "Nessun accesso al repository fino al pagamento finale.",
+        "Un contratto o una fattura di un'entità che nessuno sa nominare o localizzare.",
+        "Pressioni per pagare l'intero importo in anticipo."
+      ],
+      "subsections": [
+        {
+          "heading": "Inserisci il piano di uscita nel contratto",
+          "paragraphs": [
+            "Metti per iscritto cosa succede se il rapporto finisce. Il fornitore consegna repository, credenziali e documentazione entro un numero fissato di giorni, cancella o restituisce i tuoi dati, e tu paghi solo il lavoro accettato. Se il codice sta già nella tua organizzazione GitHub e gli account sono a tuo nome, gran parte dell'uscita è già fatta. La nostra [checklist sulla proprietà del sito web](/blog/website-ownership-checklist) elenca ogni account da controllare."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dove si colloca Pixel2Tech",
+      "paragraphs": [
+        "Siamo uno studio con un team interno che sviluppa siti di marketing, negozi Shopify e WordPress e piattaforme su misura per clienti negli USA, nel Regno Unito, in Canada e nell'UE. Inviamo un preventivo scritto a prezzo fisso dopo una call gratuita di definizione del perimetro, concordiamo in anticipo le ore di sovrapposizione e creiamo ogni account a tuo nome. Consulta il nostro [servizio di sviluppo siti web](/services/website-development) e [come funzionano i nostri preventivi](/pricing). Le agenzie possono leggere della produzione white label nella nostra [pagina per le agenzie](/for-agencies). Le checklist qui sopra funzionano con qualsiasi fornitore, noi compresi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quanto costa lo sviluppo web in outsourcing?",
+      "a": "Dipende da perimetro, stack ed esperienza. A settembre 2026, la maggior parte delle agenzie statunitensi nella directory USA di Clutch indicava da 100 a 199 $ l'ora, e la maggior parte delle agenzie tedesche da 50 a 99 $. Gli studi offshore di solito indicano fasce più basse, che puoi verificare nella directory di Clutch per il paese del fornitore. Confronta il prezzo totale per una consegna definita, perché un perimetro vago può rendere cara una tariffa bassa."
+    },
+    {
+      "q": "Lo sviluppo web offshore è sicuro per un'azienda di USA, Regno Unito o UE?",
+      "a": "Può esserlo, se valuti il fornitore e controlli gli account. Chiedi URL online del portfolio, una referenza nel tuo paese, il nome del soggetto che fattura e la sua registrazione societaria, poi inizia con una piccola prova pagata. Tieni dominio, hosting e repository a nome della tua azienda e paga a milestone che puoi verificare su un sito di staging."
+    },
+    {
+      "q": "Quanta sovrapposizione di fuso orario devo aspettarmi da un team offshore?",
+      "a": "Sottrai i due scostamenti UTC e verifica l'ora legale da entrambe le parti. Un team in UTC+5 è avanti di 10 ore rispetto a New York, di 5 rispetto a Londra e di 4 rispetto a Berlino in inverno, e di un'ora in meno in estate. I clienti britannici ed europei condividono con quel team gran parte della giornata lavorativa. I clienti della costa orientale degli USA di solito hanno due o tre ore."
+    },
+    {
+      "q": "Mi serve un accordo GDPR sul trattamento dei dati con uno sviluppatore offshore?",
+      "a": "Sì, se lo sviluppatore accederà a dati personali come schede clienti o invii dei moduli. L'articolo 28 del GDPR richiede un contratto scritto con il responsabile del trattamento. Se il paese del fornitore non ha una decisione di adeguatezza dell'UE, le aziende dell'UE hanno bisogno anche di una garanzia per il trasferimento come le clausole contrattuali tipo, e le aziende del Regno Unito dell'IDTA o dell'UK Addendum più una valutazione del rischio del trasferimento. I dati anonimizzati in staging evitano gran parte di tutto questo."
+    },
+    {
+      "q": "Chi è proprietario del codice quando affido lo sviluppo in outsourcing?",
+      "a": "Sei proprietario di ciò che il contratto ti trasferisce, e di nient'altro. Negli USA, il codice sviluppato da un collaboratore esterno spesso non si qualifica come work made for hire, e nel Regno Unito il primo titolare del copyright è l'autore. In entrambi i paesi una cessione deve essere scritta e firmata. Chiedi la cessione di tutti i deliverable al momento del pagamento, tieni il repository nel tuo account e fai esaminare il contratto da un avvocato."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Come scrivere un brief per il sito web che ottenga preventivi accurati",
+      "to": "/blog/website-brief-accurate-developer-quotes"
+    },
+    {
+      "label": "Come confrontare i preventivi per lo sviluppo di un sito web",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    { "label": "Checklist sulla proprietà del sito web", "to": "/blog/website-ownership-checklist" },
+    { "label": "Servizio di sviluppo siti web", "to": "/services/website-development" },
+    { "label": "Sviluppo web white label", "to": "/white-label-web-development" },
+    { "label": "Pixel2Tech per le agenzie", "to": "/for-agencies" }
+  ],
+  "sources": [
+    {
+      "label": "U.S. Bureau of Labor Statistics, Web Developers and Digital Designers",
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+    },
+    {
+      "label": "ITJobsWatch, Web Developer salaries in the UK",
+      "href": "https://www.itjobswatch.co.uk/jobs/uk/web%20developer.do"
+    },
+    {
+      "label": "Commissione europea, Decisioni di adeguatezza",
+      "href": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en"
+    },
+    {
+      "label": "ICO, The UK IDTA and the Addendum",
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/appropriate-safeguards/what-are-standard-data-protection-clauses-the-uk-idta-and-the-addendum/"
+    },
+    {
+      "label": "Copyright, Designs and Patents Act 1988, section 90",
+      "href": "https://www.legislation.gov.uk/ukpga/1988/48/section/90"
+    },
+    {
+      "label": "Stripe, Global availability",
+      "href": "https://stripe.com/global"
+    },
+    {
+      "label": "GOV.UK, VAT on services from abroad",
+      "href": "https://www.gov.uk/vat-on-services-from-abroad"
+    }
+  ],
+  "cta": {
+    "title": "Ricevi un preventivo di sviluppo confrontabile voce per voce",
+    "body": "Inviaci il tuo brief o un preventivo che hai già. Ti risponderemo con una stima a prezzo fisso, le ore in cui possiamo sovrapporci al tuo team e gli account che dovrebbero restare a tuo nome."
+  },
+  "translatedAt": "2026-11-30"
+}

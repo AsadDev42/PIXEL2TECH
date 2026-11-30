@@ -1,0 +1,297 @@
+{
+  "kind": "article",
+  "path": "/blog/how-to-outsource-web-development",
+  "nav": "Externaliser le développement web",
+  "title": "Externaliser le développement web : guide US, UK et UE",
+  "description": "Externaliser le développement web depuis les États-Unis, le Royaume-Uni ou l'UE : tarifs, choix du prestataire, propriété du code, RGPD, paiement et fuseaux.",
+  "heading": "Comment externaliser le développement web : guide pour les entreprises aux États-Unis, au Royaume-Uni et dans l'UE",
+  "intro": "Comment externaliser le développement web depuis les États-Unis, le Royaume-Uni ou l'UE : comparer les tarifs, vérifier les prestataires, rester propriétaire du code, gérer le RGPD, choisir un mode de paiement et planifier les fuseaux horaires.",
+  "disclosure": "Pixel2Tech est un studio de design et de développement basé à Lahore, au Pakistan, qui travaille avec des clients aux États-Unis, au Royaume-Uni, au Canada et dans l'UE, et qui propose les services de développement web présentés ici.",
+  "keyTakeaways": [
+    "Externalisez le développement web quand le périmètre est écrit et qu'une personne de votre côté peut valider le travail et répondre aux questions dans la journée.",
+    "Comparez le coût total pour un livrable défini. Le salaire médian des développeurs web aux États-Unis selon le BLS était de 92 650 $ par an en mai 2025, hors avantages, et la plupart des agences américaines sur Clutch affichaient de 100 à 199 $ de l'heure en septembre 2026.",
+    "Calculez les heures communes avant de signer. Une équipe en UTC+5 partage la plus grande partie d'une journée de travail britannique ou européenne, tandis que les clients de la côte Est des États-Unis ont en général deux ou trois heures.",
+    "Inscrivez une cession de droits d'auteur signée dans le contrat, gardez le dépôt de code, le domaine et l'hébergement au nom de votre entreprise, et signez un accord de traitement des données si l'équipe a accès à des données personnelles.",
+    "Vérifiez l'entité qui facture, des réalisations en ligne et une référence, puis payez un petit test sur votre vraie stack avant de vous engager sur un projet complet."
+  ],
+  "sections": [
+    {
+      "heading": "Quand faut-il externaliser le développement web ?",
+      "definition": "Externalisez le développement web quand le périmètre est écrit, qu'une personne de votre côté peut valider le travail et répondre dans la journée, et que des tarifs plus bas comptent davantage pour vous qu'un développeur joignable toute la journée. Cela fonctionne bien pour les sites marketing, les boutiques e-commerce, le développement de fonctionnalités et la maintenance. Cela se passe mal sur les projets flous et pour les équipes qui attendent un développeur en appel en quelques minutes.",
+      "paragraphs": [
+        "Quand on veut externaliser le développement web, la plupart des problèmes viennent d'un brief trop mince ou d'une vérification bâclée. Le pays du prestataire compte moins. Les vérifications de ce guide s'appliquent à toute équipe de développement web offshore, comme à un studio de votre propre ville.",
+        "Les cas les plus adaptés sont un site marketing ou une boutique Shopify au design validé, des fonctionnalités à ajouter sur une base de code existante, la maintenance WordPress ou Shopify, et des outils internes avec une liste d'écrans définie. Les agences achètent souvent de la capacité externe en production en marque blanche : le prestataire développe et l'agence garde la relation client. Notre page [développement web en marque blanche](/white-label-web-development) explique comment nous gérons ce cas.",
+        "Si rien n'est encore écrit, commencez par le brief. Notre guide pour [rédiger un brief de site qui donne des devis précis](/blog/website-brief-accurate-developer-quotes) liste les pages, les fonctionnalités et les décisions dont un développeur a besoin avant de chiffrer. Un brief clair raccourcit chacun des échanges avec les prestataires décrits ci-dessous."
+      ]
+    },
+    {
+      "heading": "Combien coûte le développement web offshore par rapport à un recrutement local ?",
+      "definition": "Les studios offshore facturent généralement un taux horaire plus bas que les agences aux États-Unis, au Royaume-Uni ou en Europe de l'Ouest. La comparaison juste porte sur le coût total d'un même livrable, gestion de projet, recette et votre propre temps de validation compris.",
+      "paragraphs": [
+        "Le tableau rassemble des chiffres publics que vous pouvez vérifier. Les salaires sont des salaires seuls. Le salaire médian des développeurs web et designers numériques aux États-Unis selon le [BLS](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) revient à 47,85 $ de l'heure, hors avantages, charges sociales, matériel et temps d'encadrement. Les entreprises déclarent elles-mêmes leurs tranches de tarifs sur Clutch et les mettent à jour au fil du temps : lisez-les comme des fourchettes.",
+        "Clutch propose aussi un annuaire pour chaque pays. Ouvrez celui du prestataire que vous envisagez et comparez ses tranches de tarifs avec les lignes locales ci-dessous. Demandez ensuite à chaque prestataire présélectionné de chiffrer le même brief.",
+        "Les mêmes facteurs font varier chaque devis, offshore ou local. Le niveau d'expérience, la stack, la gestion de projet, la recette et l'inclusion ou non du design changent tous le prix. Un développement React ou Laravel sur mesure coûte plus cher à l'heure que la configuration d'un thème, et un taux horaire bas sur un périmètre flou peut tout de même aboutir à une grosse facture. Notre guide pour [comparer des devis de développement de site](/blog/compare-website-development-quotes) détaille la comparaison ligne par ligne."
+      ],
+      "table": {
+        "caption": "Repères de coût publiés, vérifiés en septembre 2026. Les montants convertis utilisent les taux de référence de la BCE du 25 septembre 2026 (environ 1,33 $ pour une livre et 1,14 $ pour un euro), arrondis.",
+        "headers": ["Option", "Chiffre publié (USD)", "Environ en GBP / EUR", "Ce que cela couvre"],
+        "rows": [
+          [
+            "Développeur web salarié aux États-Unis",
+            "Médiane de 92 650 $ par an (BLS, mai 2025)",
+            "Environ 69 900 £ / 81 300 €",
+            "Salaire seul, hors avantages et charges sociales"
+          ],
+          [
+            "Développeur web salarié au Royaume-Uni",
+            "Environ 62 900 $ par an (converti)",
+            "Médiane des annonces à 47 500 £ (ITJobsWatch) ; environ 55 200 €",
+            "Salaires annoncés, hors charges patronales"
+          ],
+          [
+            "Agences américaines dans l'annuaire américain de Clutch",
+            "La plupart affichent de 100 à 199 $ de l'heure",
+            "Environ 75 à 150 £ / 88 à 175 € de l'heure",
+            "Tarif d'agence avec gestion de projet et recette"
+          ],
+          [
+            "Agences allemandes dans l'annuaire allemand de Clutch",
+            "La plupart affichent de 50 à 99 $ de l'heure",
+            "Environ 38 à 75 £ / 44 à 87 € de l'heure",
+            "Tarif d'agence"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Freelance, studio ou équipe dédiée : que choisir ?",
+      "paragraphs": [
+        "Un freelance est la solution la moins chère pour une tâche ponctuelle, mais c'est vous qui devenez chef de projet, testeur et plan de secours. Un studio coûte plus cher à l'heure, car le prix comprend le design, les tests, la gestion de projet et un deuxième développeur capable de prendre le relais. Un développeur dédié au mois se situe entre les deux. Vous avez toute l'attention d'une personne, et c'est à vous de garder sa file de tâches remplie.",
+        "Si vous ne pouvez pas décrire le résultat final sur une page, vous n'êtes pas prêt pour un projet au forfait. Payez une courte phase de cadrage qui transforme vos notes en arborescence, en liste de fonctionnalités et en estimation, puis choisissez le modèle."
+      ],
+      "table": {
+        "caption": "Modèles de collaboration pour le développement web externalisé",
+        "headers": ["Modèle", "Idéal pour", "Ce que vous gérez", "Principal risque"],
+        "rows": [
+          [
+            "Freelance sur une plateforme",
+            "Petites corrections, fonctionnalités ponctuelles, ajustements de thème",
+            "Périmètre, recette, déploiement, sauvegardes",
+            "Une seule personne sur qui compter si elle disparaît ou est débordée"
+          ],
+          [
+            "Projet en studio (périmètre fixe)",
+            "Un nouveau site ou une refonte avec un brief clair",
+            "Validations et retours à chaque jalon",
+            "Les demandes de modification coûtent en plus si le brief était mince"
+          ],
+          [
+            "Développeur ou équipe dédiés (au mois)",
+            "Développement produit continu, maintenance, backlog qui ne se vide jamais",
+            "Priorités et planification hebdomadaire",
+            "Payer du temps inoccupé si vous ne gardez pas le backlog rempli"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Combien d'heures communes aurez-vous avec le prestataire ?",
+      "definition": "Les heures communes sont les heures de travail que vous partagez avec le prestataire chaque jour. Calculez-les à partir des deux décalages UTC, et vérifiez si l'un des deux côtés change d'heure en été.",
+      "paragraphs": [
+        "Le Royaume-Uni et l'UE sont passés à l'heure d'hiver le 25 octobre 2026, et les États-Unis le 1er novembre 2026. Ils repasseront à l'heure d'été le 14 mars 2027 aux États-Unis et le 28 mars 2027 au Royaume-Uni et dans l'UE. Si le pays du prestataire n'applique pas l'heure d'été, l'écart avec vous est plus grand d'une heure en hiver qu'en été.",
+        "Prenons l'exemple de notre propre équipe, qui travaille en UTC+5 toute l'année. Les clients britanniques et européens partagent la plus grande partie d'une journée de travail avec une équipe en UTC+5. Les clients de la côte Est des États-Unis ont deux à trois heures de chevauchement en direct si l'équipe travaille en horaires décalés, par exemple de midi à 21 h, heure locale. Les clients de la côte Ouest ont en général un appel tôt le matin et gèrent le reste par écrit. Demandez à chaque prestataire les horaires de travail des développeurs, pas les horaires auxquels le service commercial répond aux emails."
+      ],
+      "table": {
+        "caption": "Ce que représente une réunion client à 9 h pour une équipe en UTC+5",
+        "headers": [
+          "Ville du client",
+          "Écart en hiver",
+          "Écart en été",
+          "9 h chez le client, en UTC+5"
+        ],
+        "rows": [
+          ["New York (ET)", "10 heures", "9 heures", "19 h en hiver, 18 h en été"],
+          ["Los Angeles (PT)", "13 heures", "12 heures", "22 h en hiver, 21 h en été"],
+          ["Londres (Royaume-Uni)", "5 heures", "4 heures", "14 h en hiver, 13 h en été"],
+          [
+            "Berlin, Paris (CET)",
+            "4 heures",
+            "3 heures",
+            "13 h en hiver, 12 h en été"
+          ]
+        ]
+      },
+      "bullets": [
+        "Côte Est des États-Unis. Un court appel à 9 h (ET), le développeur travaille pendant sa soirée, et un lien de démo vous attend le lendemain matin.",
+        "Côte Ouest des États-Unis. Un point écrit vous attend en début de journée, avec un appel en direct par semaine et toutes les autres questions dans un outil de suivi partagé.",
+        "Royaume-Uni et Europe. Vous partagez la plus grande partie de votre journée de travail : les points quotidiens sont donc faciles à planifier."
+      ]
+    },
+    {
+      "heading": "Comment vérifier une société de développement web offshore ?",
+      "paragraphs": [
+        "Passez chaque prestataire présélectionné à la même checklist, pour comparer des preuves plutôt que des appels commerciaux."
+      ],
+      "bullets": [
+        "Des URL en ligne, pas des captures d'écran. Ouvrez trois sites du portfolio sur votre téléphone et demandez précisément ce que l'équipe a développé sur chacun.",
+        "Un appel de référence avec un ancien client de votre pays. Demandez comment l'équipe a géré une échéance manquée ou un bug après la mise en ligne.",
+        "L'entité qui facture. Demandez quelle entité juridique signe le contrat et vous facture, et où elle est immatriculée. C'est contre cette entité que vous pourrez faire appliquer le contrat.",
+        "L'immatriculation de la société. Demandez le certificat du registre national des sociétés du prestataire et vérifiez que la raison sociale correspond au contrat et aux coordonnées bancaires.",
+        "Qui écrit le code. Obtenez les noms et les rôles des personnes affectées à votre projet, et demandez si une partie du travail est sous-traitée.",
+        "L'accès au dépôt de code et à l'hébergement. Vérifiez que le code sera hébergé dans votre organisation GitHub ou GitLab et que vous aurez un accès administrateur à l'hébergement dès le premier jour.",
+        "Le traitement des données. Demandez si l'équipe a besoin d'accéder aux données clients, et si elle signera votre accord de traitement des données.",
+        "Un test payé. Payez une vraie mission, comme un modèle de page ou une intégration, et jugez ensemble le code, la communication et le respect des délais."
+      ],
+      "callout": {
+        "title": "Côté studio",
+        "body": "Quand un client nous demande un test, nous proposons une tâche sur sa vraie stack, comme un modèle de fiche produit ou un formulaire relié à son CRM, cadrée sur quelques jours plutôt que quelques heures. Un tout petit test montre seulement si quelqu'un sait coder. Une petite tâche réelle montre s'il pose les bonnes questions, signale les risques tôt et livre à la date annoncée."
+      }
+    },
+    {
+      "heading": "À qui appartient le code, et qu'exige le RGPD ?",
+      "definition": "Vous n'êtes propriétaire du code que si un contrat écrit et signé vous le transfère. Si l'équipe traite des données personnelles de résidents britanniques ou européens, il vous faut aussi un accord de traitement des données et une base légale pour transférer ces données.",
+      "paragraphs": [
+        "Aux États-Unis, un travail externe ne compte comme « work made for hire » que s'il relève de l'une des neuf catégories du [17 U.S.C. § 101](https://www.law.cornell.edu/uscode/text/17/101) et que les deux parties signent un accord écrit qui le précise. Le code d'un site entre rarement dans ces catégories : les contrats bien rédigés ajoutent donc une cession. La section 204(a) du Copyright Act rend un transfert de propriété invalide s'il n'est pas signé par écrit par le titulaire des droits.",
+        "Au Royaume-Uni, l'auteur est le premier titulaire des droits d'auteur selon la section 11 du Copyright, Designs and Patents Act 1988, et la règle applicable aux salariés ne couvre pas les prestataires extérieurs. La [section 90(3)](https://www.legislation.gov.uk/ukpga/1988/48/section/90) précise qu'une cession n'a aucun effet si le cédant ne la signe pas par écrit. Les règles de l'UE varient selon les États membres : faites vérifier la clause par un avocat local. Dans tous les cas, demandez la cession de tous les livrables au paiement, plus une licence pour les outils que le prestataire possédait déjà et réutilise.",
+        "Si le prestataire peut voir les envois de formulaires, les fiches clients ou une copie de votre base de données de production, il est votre sous-traitant. L'article 28 du RGPD exige un contrat qui couvre vos instructions documentées, la confidentialité du personnel, la sécurité, l'autorisation des sous-traitants ultérieurs, l'aide pour les demandes des personnes concernées, la suppression ou la restitution des données, et les audits.",
+        "Vérifiez si le pays du prestataire figure sur la liste des décisions d'adéquation de la Commission européenne. Si ce n'est pas le cas, les entreprises de l'UE ont besoin d'une garantie comme les clauses contractuelles types de la Commission. Les entreprises britanniques utilisent l'International Data Transfer Agreement de l'ICO ou l'UK Addendum, accompagnés d'une évaluation des risques liés au transfert. Des données anonymisées en préproduction sont la mesure la plus simple, car les données personnelles ne quittent alors jamais vos systèmes. Il s'agit d'informations générales et non d'un conseil juridique."
+      ]
+    },
+    {
+      "heading": "Comment payer une équipe de développement offshore ?",
+      "paragraphs": [
+        "Les solutions habituelles sont le virement bancaire international, Payoneer ou Wise. [Payoneer](https://www.payoneer.com/solutions/receive-payments/) donne aux prestataires des coordonnées de réception locales dans plusieurs devises : les clients peuvent ainsi payer par ACH, virement, virement bancaire local ou carte selon leur pays. Wise verse le paiement sur le compte bancaire local du prestataire, dans sa devise. Comparez le taux de change et les frais de chaque solution avant de choisir.",
+        "Si vous voulez une facture Stripe, vérifiez le pays du prestataire dans la [liste de disponibilité de Stripe](https://stripe.com/global). Un prestataire situé dans un pays non pris en charge ne peut facturer via Stripe qu'à partir d'une société immatriculée dans un pays pris en charge. Si vous recevez une facture Stripe, vérifiez que la société indiquée correspond à votre contrat.",
+        "Pour les acheteurs britanniques, [le HMRC applique l'autoliquidation](https://www.gov.uk/vat-on-services-from-abroad) quand votre entreprise achète des services hors du Royaume-Uni. Vous déclarez la TVA sur votre propre déclaration, et elle s'annule généralement, sauf si votre entreprise est partiellement exonérée. Les entreprises de l'UE doivent demander à leur expert-comptable comment leur pays traite les services achetés hors de l'UE."
+      ],
+      "bullets": [
+        "Payez par jalons, avec un acompte pour démarrer puis des paiements à la validation du design, à la validation en préproduction et à la mise en ligne.",
+        "Liez chaque paiement à quelque chose que vous pouvez ouvrir, comme un lien de préproduction ou une pull request fusionnée.",
+        "Convenez de la devise de facturation (USD, GBP ou EUR) et de qui paie les frais de transfert avant le début du travail.",
+        "Gardez un dernier paiement assez important pour compter jusqu'à la fin de la passation."
+      ]
+    },
+    {
+      "heading": "Comment piloter le projet semaine après semaine ?",
+      "paragraphs": [
+        "Les projets offshore fonctionnent à l'écrit. Mettez-vous d'accord sur un seul outil de suivi (Jira, Linear, Trello ou GitHub Issues), un seul canal de discussion et une démo hebdomadaire à heure fixe. Consignez chaque décision prise en appel dans l'outil de suivi le jour même, sinon considérez qu'elle n'a pas été prise.",
+        "Exigez un site de préproduction identique à la production. Chaque fonctionnalité passe d'abord en préproduction, vous la validez là, et seulement ensuite elle est mise en ligne. Faites de la validation de la recette une étape nommée, avec une checklist qui couvre l'affichage mobile, les formulaires, les événements de suivi, la vitesse des pages et les bases de l'accessibilité.",
+        "Tenez compte des jours fériés des deux côtés. Certains jours fériés suivent le calendrier lunaire et changent de date chaque année, et les équipes américaines, britanniques et européennes ralentissent fin décembre, les équipes américaines ralentissant aussi autour de Thanksgiving. Demandez le calendrier des jours fériés du prestataire au lancement du projet et évitez ces semaines pour les mises en ligne."
+      ],
+      "subsections": [
+        {
+          "heading": "Checklist de passation avant le dernier paiement",
+          "paragraphs": [
+            "Le projet se termine à la passation, pas à la mise en ligne. Retenez le dernier paiement jusqu'à ce qu'une personne de votre côté ait vérifié et testé chaque point ci-dessous."
+          ],
+          "bullets": [
+            "Le dépôt de code est dans votre organisation, avec un README qui explique comment lancer et déployer le projet.",
+            "Vous avez un accès administrateur à l'hébergement, au registraire du domaine, au DNS, aux outils d'analyse, à la Search Console et aux plugins payants, tous rattachés à l'email de votre entreprise.",
+            "Vous avez la liste de chaque service tiers dont dépend le site et de qui paie chacun d'eux.",
+            "Les sauvegardes sont planifiées, et quelqu'un a effectué une restauration test.",
+            "Vous avez supprimé ou réduit l'accès du prestataire aux données personnelles, comme l'exige votre accord de traitement des données."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quels signaux d'alerte, et quel plan de sortie ?",
+      "paragraphs": [
+        "Ralentissez, ou renoncez, si vous constatez l'un de ces points avant de signer."
+      ],
+      "bullets": [
+        "Pas d'URL en ligne ni de références, ou des références incapables de dire ce que l'équipe a développé.",
+        "Un devis fixe envoyé moins d'une heure après un brief d'un paragraphe, sans aucune question.",
+        "Une proposition d'enregistrer votre domaine ou votre hébergement au nom du prestataire « pour simplifier les choses ».",
+        "Pas d'accès au dépôt de code avant le dernier paiement.",
+        "Un contrat ou une facture émis par une entité que personne ne sait nommer ou localiser.",
+        "Une pression pour payer la totalité d'avance."
+      ],
+      "subsections": [
+        {
+          "heading": "Inscrivez le plan de sortie dans le contrat",
+          "paragraphs": [
+            "Écrivez ce qui se passe si la relation prend fin. Le prestataire remet le dépôt de code, les identifiants et la documentation dans un nombre de jours défini, supprime ou restitue vos données, et vous ne payez que le travail validé. Si le code est déjà dans votre propre organisation GitHub et que les comptes sont à votre nom, l'essentiel de la sortie est déjà fait. Notre [checklist de propriété de votre site web](/blog/website-ownership-checklist) liste tous les comptes à vérifier."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "La place de Pixel2Tech",
+      "paragraphs": [
+        "Nous sommes un studio intégré qui développe des sites marketing, des boutiques Shopify et WordPress et des plateformes sur mesure pour des clients aux États-Unis, au Royaume-Uni, au Canada et dans l'UE. Nous envoyons un devis fixe écrit après un appel de cadrage gratuit, nous convenons des heures communes dès le départ et nous créons chaque compte à votre nom. Consultez notre [service de développement de site web](/services/website-development) et [la façon dont nous établissons nos devis](/pricing). Les agences peuvent découvrir notre production en marque blanche sur notre [page dédiée aux agences](/for-agencies). Les checklists ci-dessus fonctionnent avec n'importe quel prestataire, nous compris."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Combien coûte l'externalisation du développement web ?",
+      "a": "Cela dépend du périmètre, de la stack et du niveau d'expérience. En septembre 2026, la plupart des agences américaines de l'annuaire américain de Clutch affichaient de 100 à 199 $ de l'heure, et la plupart des agences allemandes de 50 à 99 $. Les studios offshore affichent généralement des tranches plus basses, que vous pouvez vérifier dans l'annuaire Clutch du pays du prestataire. Comparez le prix total pour un livrable défini, car un périmètre flou peut rendre un taux bas coûteux."
+    },
+    {
+      "q": "Le développement web offshore est-il sûr pour une entreprise américaine, britannique ou européenne ?",
+      "a": "Il peut l'être, si vous vérifiez le prestataire et gardez le contrôle des comptes. Demandez des URL de portfolio en ligne, une référence dans votre pays, le nom de l'entité qui facture et son immatriculation, puis commencez par un petit test payé. Gardez le domaine, l'hébergement et le dépôt de code au nom de votre entreprise, et payez par jalons que vous pouvez vérifier sur un site de préproduction."
+    },
+    {
+      "q": "Combien d'heures communes attendre d'une équipe offshore ?",
+      "a": "Faites la différence entre les deux décalages UTC et vérifiez l'heure d'été des deux côtés. Une équipe en UTC+5 a 10 heures d'avance sur New York, 5 sur Londres et 4 sur Berlin en hiver, et une heure de moins en été. Les clients britanniques et européens partagent la plus grande partie d'une journée de travail avec cette équipe. Les clients de la côte Est des États-Unis ont en général deux ou trois heures."
+    },
+    {
+      "q": "Ai-je besoin d'un accord de traitement des données RGPD avec un développeur offshore ?",
+      "a": "Oui, si le développeur a accès à des données personnelles comme des fiches clients ou des envois de formulaires. L'article 28 du RGPD exige un contrat de sous-traitance écrit. Si le pays du prestataire ne bénéficie d'aucune décision d'adéquation de l'UE, les entreprises de l'UE ont aussi besoin d'une garantie pour le transfert, comme les clauses contractuelles types, et les entreprises britanniques de l'IDTA ou de l'UK Addendum, accompagnés d'une évaluation des risques liés au transfert. Des données anonymisées en préproduction évitent l'essentiel de ces démarches."
+    },
+    {
+      "q": "À qui appartient le code quand j'externalise ?",
+      "a": "Vous êtes propriétaire de ce que le contrat vous transfère, et de rien de plus. Aux États-Unis, le code développé par un prestataire ne remplit souvent pas les conditions du work made for hire, et au Royaume-Uni, l'auteur est le premier titulaire des droits d'auteur. Dans les deux pays, une cession doit être écrite et signée. Demandez la cession de tous les livrables au paiement, gardez le dépôt de code dans votre propre compte et faites relire le contrat par un avocat."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Rédiger un brief de site qui donne des devis précis",
+      "to": "/blog/website-brief-accurate-developer-quotes"
+    },
+    {
+      "label": "Comment comparer des devis de développement de site",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    { "label": "Checklist de propriété de votre site web", "to": "/blog/website-ownership-checklist" },
+    { "label": "Service de développement de site web", "to": "/services/website-development" },
+    { "label": "Développement web en marque blanche", "to": "/white-label-web-development" },
+    { "label": "Pixel2Tech pour les agences", "to": "/for-agencies" }
+  ],
+  "sources": [
+    {
+      "label": "U.S. Bureau of Labor Statistics, Web Developers and Digital Designers",
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+    },
+    {
+      "label": "ITJobsWatch, Web Developer salaries in the UK",
+      "href": "https://www.itjobswatch.co.uk/jobs/uk/web%20developer.do"
+    },
+    {
+      "label": "Commission européenne, Adequacy decisions",
+      "href": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en"
+    },
+    {
+      "label": "ICO, The UK IDTA and the Addendum",
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/appropriate-safeguards/what-are-standard-data-protection-clauses-the-uk-idta-and-the-addendum/"
+    },
+    {
+      "label": "Copyright, Designs and Patents Act 1988, section 90",
+      "href": "https://www.legislation.gov.uk/ukpga/1988/48/section/90"
+    },
+    {
+      "label": "Stripe, Global availability",
+      "href": "https://stripe.com/global"
+    },
+    {
+      "label": "GOV.UK, VAT on services from abroad",
+      "href": "https://www.gov.uk/vat-on-services-from-abroad"
+    }
+  ],
+  "cta": {
+    "title": "Obtenez un devis de développement comparable ligne par ligne",
+    "body": "Envoyez-nous votre brief ou un devis que vous avez déjà reçu. Nous vous répondrons avec une estimation à prix fixe, les heures que nous pouvons partager avec votre équipe et les comptes qui doivent rester à votre nom."
+  },
+  "translatedAt": "2026-11-30"
+}

@@ -1,0 +1,245 @@
+{
+  "kind": "article",
+  "path": "/blog/sell-internationally-on-shopify",
+  "nav": "Vendre à l'international sur Shopify",
+  "title": "Vendre à l'international sur Shopify : Markets, douane, TVA",
+  "description": "Vendre à l'international sur Shopify : Markets pour le Royaume-Uni, l'UE et les États-Unis, prix locaux, DDP ou DDU, IOSS à 150 €, TVA britannique à 135 £.",
+  "heading": "Comment vendre à l'international sur Shopify : Markets, droits de douane et TVA",
+  "intro": "Configuration de Shopify Markets, prix locaux, DDP ou DDU, IOSS européen à 150 €, TVA britannique à 135 £ et fin du de minimis américain, avec une checklist de lancement.",
+  "keyTakeaways": [
+    "Vendre à l'international sur Shopify, c'est gérer une seule boutique avec Shopify Markets : un marché par région avec ses propres prix, sa devise, sa langue et ses réglages de droits de douane, appuyé par les bonnes immatriculations fiscales.",
+    "Le paiement en devise locale nécessite Shopify Payments ou Adyen. Les prix propres à chaque marché et les ajustements en pourcentage fonctionnent sur tous les forfaits.",
+    "Expédiez en DDP quand c'est possible. Shopify peut percevoir les droits au moment du paiement si vos produits ont des codes SH et si votre transporteur prend en charge les étiquettes DDP ; Managed Markets confie tout le travail à Global-e en tant que marchand officiel (merchant of record).",
+    "Les commandes vers l'UE de 150 € ou moins peuvent passer par l'IOSS, et un droit de douane de 3 € par article s'y applique depuis le 1er juillet 2026. Pour les commandes vers le Royaume-Uni de 135 £ ou moins, le vendeur doit s'immatriculer à la TVA britannique et la facturer au moment du paiement.",
+    "En septembre 2026, les États-Unis n'ont plus de franchise de minimis : le CBP l'a suspendue pour tous les pays à partir du 29 août 2025, donc chaque colis entrant aux États-Unis peut être soumis à des droits."
+  ],
+  "sections": [
+    {
+      "heading": "Comment vendre à l'international sur Shopify ?",
+      "definition": "Vous gérez une seule boutique avec Shopify Markets, vous créez un marché pour chaque région (par exemple Royaume-Uni, UE, États-Unis), vous définissez des prix et des devises locaux, vous décidez qui paie les droits (DDP ou DDU), vous vous immatriculez aux taxes exigées par chaque destination (IOSS européen, TVA britannique, droits américains) et vous traduisez les pages que les acheteurs lisent avant de payer.",
+      "paragraphs": [
+        "Ce guide s'adresse aux marques américaines qui s'ouvrent au Royaume-Uni et à l'UE, et aux marques britanniques ou européennes qui vendent aux États-Unis. Pour vendre à l'international sur Shopify, la configuration est la même dans les deux sens. Les règles fiscales, elles, diffèrent, et trois d'entre elles ont changé entre 2025 et 2026. Réglez d'abord la fiscalité et les droits de douane, car ils déterminent vos prix."
+      ]
+    },
+    {
+      "heading": "Comment configurer Shopify Markets pour le Royaume-Uni, l'UE et les États-Unis ?",
+      "paragraphs": [
+        "Shopify Markets se trouve dans Paramètres > Marchés. Chaque marché est un groupe de pays qui partagent une devise, une liste de prix, une langue et un domaine. Une première configuration raisonnable en compte trois : votre marché d'origine, un marché qui partage votre langue, et l'UE comme marché unique que vous diviserez par pays plus tard."
+      ],
+      "bullets": [
+        "Créez le marché et ajoutez ses pays (pour une marque américaine : d'abord le Royaume-Uni, puis l'UE).",
+        "Définissez la devise du marché et choisissez entre conversion automatique et prix fixes par produit.",
+        "Attribuez un domaine ou un sous-dossier, par exemple example.com/en-gb ou example.com/de.",
+        "Publiez les langues dont ce marché a besoin et relisez chaque page traduite avant le lancement.",
+        "Activez la perception des droits et taxes d'importation pour les pays où vous expédierez en DDP.",
+        "Ajoutez les codes SH et le pays d'origine à chaque produit que vous expédierez à l'étranger.",
+        "Créez des tarifs d'expédition propres au marché au lieu de copier ceux du marché national."
+      ]
+    },
+    {
+      "heading": "Devises et prix locaux : ce qui nécessite Shopify Payments",
+      "paragraphs": [
+        "La page de Shopify sur la [vente en devises locales](https://help.shopify.com/en/manual/international/pricing/limitations) est claire sur la limite principale : seuls Shopify Payments ou Adyen peuvent facturer les clients dans leur devise locale. Les commandes passées via d'autres prestataires tiers sont traitées dans la devise par défaut de votre boutique.",
+        "[Shopify Payments est disponible](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) pour les entreprises aux États-Unis, au Royaume-Uni et dans la plupart des pays de l'UE. Pour les marques auxquelles s'adresse ce guide, c'est donc en général la solution la plus simple. La même page de Shopify précise que les prix de produits par marché et les ajustements de prix en pourcentage sont disponibles sur tous les forfaits, même sans Shopify Payments.",
+        "Convertissez les prix, puis arrondissez-les à la main. Un acheteur britannique lit 42,00 £ comme un prix et 41,37 £ comme une conversion. Intégrez les coûts qui n'existent qu'à l'étranger : conversion de devises, emballage, retours plus chers et droits de douane que vous prenez à votre charge.",
+        "Revoyez les prix par marché chaque trimestre. Pour savoir quels moyens de paiement activer sur chaque marché, consultez notre guide des [passerelles de paiement Shopify aux États-Unis, au Royaume-Uni et dans l'UE](/blog/shopify-payment-gateways-us-uk-eu)."
+      ]
+    },
+    {
+      "heading": "Qui paie les droits de douane : DDP ou DDU ?",
+      "definition": "En DDP (rendu droits acquittés), vous percevez les droits et taxes d'importation au moment du paiement et le client ne paie rien à la livraison. En DDU ou DAP, le client les paie à l'arrivée du colis.",
+      "paragraphs": [
+        "Le [guide de Shopify sur les droits et taxes d'importation](https://help.shopify.com/en/manual/international/duties-and-import-taxes) prévient que l'option DAP peut entraîner des frais supplémentaires pour le client. Une facture inattendue à la porte est à l'origine des colis refusés, donc le DDP vaut généralement l'effort de configuration pour les commandes de particuliers.",
+        "Pour [percevoir les droits au moment du paiement](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties), Shopify exige des codes SH sur vos produits, un transporteur qui prend en charge les étiquettes DDP si vous achetez vos étiquettes via Shopify, et de ne pas utiliser Shopify Fulfillment Network. Les frais de dédouanement du transporteur ne sont pas inclus dans les droits calculés par Shopify, ajoutez-les donc à vos tarifs d'expédition.",
+        "L'autre option est [Managed Markets](https://help.shopify.com/en/manual/international/managed-markets/overview), où Global-e agit en tant que marchand officiel (merchant of record). Global-e s'immatricule fiscalement dans les pays où vous vendez et reverse les droits et taxes à votre place. Le service est disponible pour les entreprises de la partie continentale des États-Unis et pour certaines boutiques au Canada et au Royaume-Uni."
+      ],
+      "table": {
+        "caption": "Façons de gérer les droits de douane sur Shopify (frais indiqués dans le centre d'aide Shopify, septembre 2026)",
+        "headers": ["Option", "Qui gère les immatriculations fiscales", "Frais Shopify", "Idéal pour"],
+        "rows": [
+          [
+            "Expédier en DDU/DAP",
+            "Le client paie à la porte ; vous avez quand même besoin de la TVA britannique ou de l'IOSS là où c'est obligatoire",
+            "Aucun",
+            "Tester la demande avec quelques commandes ; acheteurs B2B qui gèrent eux-mêmes leurs importations"
+          ],
+          [
+            "Perception des droits au moment du paiement",
+            "Vous (TVA britannique, IOSS, rôle d'importateur aux États-Unis via votre transporteur)",
+            "0,85 % de la commande avec Shopify Payments, 1,5 % avec les autres prestataires (Shopify indique un taux réduit temporaire de 0,5 %)",
+            "Marques avec un expert-comptable et un transporteur configurés pour le DDP"
+          ],
+          [
+            "Managed Markets (Global-e)",
+            "Global-e en tant que marchand officiel",
+            "3,5 % sur Basic, Grow et Advanced ; 3,25 % sur Plus ; plus la conversion de devises et le traitement des paiements",
+            "Marques américaines et britanniques éligibles qui veulent un seul partenaire pour la fiscalité, les droits et les paiements locaux"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "TVA européenne et IOSS : le seuil de 150 €",
+      "paragraphs": [
+        "L'UE applique la TVA sur chaque colis importé, quelle que soit sa valeur. Pour les envois de 150 € ou moins, le [guichet unique pour les importations (IOSS)](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en) vous permet de facturer la TVA locale de l'acheteur au moment du paiement et de la déclarer dans une seule déclaration IOSS, de sorte que le colis est dédouané sans que le client paie de supplément. L'IOSS est facultatif, et les produits soumis à accises en sont exclus.",
+        "La plupart des vendeurs établis hors de l'UE, y compris les marques américaines, doivent désigner un intermédiaire établi dans l'UE pour s'immatriculer. La page d'immatriculation de la Commission cite la Norvège comme exemple d'exception, sur la base d'un accord de recouvrement de la TVA avec l'UE. Les vendeurs britanniques doivent faire confirmer leur situation par un conseiller.",
+        "Sans IOSS, la TVA est perçue à l'importation, et le transporteur la réclame généralement au client avant la livraison. Au-delà de 150 €, l'IOSS ne s'applique pas du tout, et les règles habituelles de TVA à l'importation et de droits de douane prennent le relais.",
+        "Un autre changement compte pour 2026. Les [orientations de la Commission sur le droit forfaitaire temporaire](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en) indiquent qu'un droit de douane de 3 € par article (et non par colis) s'applique à partir du 1er juillet 2026 aux envois de commerce électronique de 150 € ou moins, quel que soit le régime de TVA, jusqu'au 1er juillet 2028, date à laquelle les droits de douane habituels s'appliqueront. Une commande de trois articles supporte désormais 9 € de droits avant TVA, alors fixez le prix de vos lots en conséquence."
+      ]
+    },
+    {
+      "heading": "TVA britannique sur les importations : la règle des 135 £",
+      "paragraphs": [
+        "Pour les marchandises envoyées depuis l'extérieur du Royaume-Uni directement à des consommateurs britanniques en envois de 135 £ ou moins, les [recommandations de GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk) indiquent que le vendeur doit facturer et déclarer la TVA au moment de la vente. Cela signifie s'immatriculer à la TVA britannique, quel que soit votre volume de ventes. Les ventes via des places de marché en ligne suivent des règles distinctes, et les cadeaux et les produits soumis à accises sont exclus.",
+        "Au-delà de 135 £, les règles habituelles de TVA à l'importation et de douane s'appliquent à la frontière. L'exonération de droits sous 135 £ va elle aussi disparaître. Le [document d'orientation du gouvernement sur les importations de faible valeur](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk), mis à jour le 13 juillet 2026, indique que le changement entrera en vigueur au plus tard en octobre 2028, à une date fixée par règlement. Prévoyez des droits sur chaque colis britannique d'ici deux ans."
+      ],
+      "table": {
+        "caption": "Règles sur les importations de faible valeur pour les trois principaux marchés, en septembre 2026",
+        "headers": ["Marché", "Seuil", "TVA ou taxe de vente", "Droits de douane"],
+        "rows": [
+          [
+            "Union européenne",
+            "150 €",
+            "TVA sur chaque importation ; au moment du paiement via l'IOSS pour 150 € ou moins, sinon à l'importation",
+            "3 € par article sur les envois de 150 € ou moins du 1er juillet 2026 au 1er juillet 2028 ; droits habituels au-delà de 150 €"
+          ],
+          [
+            "Royaume-Uni",
+            "135 £",
+            "Le vendeur s'immatricule et facture la TVA britannique au moment du paiement pour 135 £ ou moins ; TVA à l'importation au-delà",
+            "L'exonération pour 135 £ ou moins s'applique encore, elle sera supprimée au plus tard en octobre 2028"
+          ],
+          [
+            "États-Unis",
+            "800 USD (suspendu)",
+            "Pas de TVA fédérale ; les règles de taxe de vente des États s'appliquent aux vendeurs ayant un lien fiscal (nexus) dans un État",
+            "Franchise de minimis suspendue pour tous les pays depuis le 29 août 2025 ; droits applicables quelle que soit la valeur"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Le de minimis américain en 2026 : ce que les marques britanniques et européennes doivent savoir",
+      "paragraphs": [
+        "Les colis d'une valeur de 800 USD ou moins entraient auparavant aux États-Unis en franchise de droits. Le CBP a annoncé que la [suspension pour tous les pays a pris effet le 29 août 2025](https://www.cbp.gov/newsroom/national-media-release/cbp-ready-enforce-end-de-minimis-loophole-securing-borders-and), avant une abrogation législative définitive prévue pour le 1er juillet 2027.",
+        "La [FAQ e-commerce du CBP](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs), mise à jour le 2 septembre 2026, indique que la suspension couvre les marchandises d'une valeur de 800 USD ou moins arrivant par tous les modes de transport, y compris le réseau postal international. Tous les droits, taxes et frais applicables sont dus en fonction du classement, du pays d'origine et de la valeur. Une nouvelle procédure de déclaration simplifiée pour le courrier est entrée en vigueur le 24 juillet 2026.",
+        "Pour une marque britannique ou européenne, chaque commande vers les États-Unis peut désormais être soumise à des droits, et c'est votre transporteur ou votre commissionnaire en douane qui gère la déclaration. Les taux de droits sur les importations américaines ont changé plusieurs fois depuis 2025. Demandez donc à votre transporteur le taux actuel pour vos cinq principaux codes SH avant de fixer vos prix américains, et revérifiez-les avant chaque période de pointe.",
+        "La taxe de vente américaine (sales tax) est un sujet distinct : il n'y a pas de TVA fédérale, mais chaque État fixe ses propres règles, et les vendeurs à distance peuvent devoir la taxe dans un État dès que leurs ventes y dépassent son seuil. Consultez tôt un conseiller fiscal américain."
+      ]
+    },
+    {
+      "heading": "Traduction, domaines et confiance locale",
+      "paragraphs": [
+        "Les [paramètres de langue de Shopify](https://help.shopify.com/en/manual/international/languages) vous permettent de publier jusqu'à 20 langues sur les forfaits Basic, Grow et Advanced, et jusqu'à 30 sur Shopify Plus. Les langues sont attribuées par marché via des sous-dossiers (example.com/de) ou des sous-domaines (de.example.com), et Shopify ajoute les balises hreflang et inclut les langues publiées dans votre sitemap.",
+        "Considérez la traduction automatique comme un brouillon. Faites relire par un locuteur natif les titres de produits, les guides des tailles, les mentions du checkout et votre politique de retour.",
+        "Les pages en anglais britannique et américain qui ne diffèrent que par la devise ont besoin de balises hreflang et canonical correctes ; consultez notre article sur les [URL de collections dupliquées sur Shopify](/blog/shopify-duplicate-content-collection-urls)."
+      ],
+      "bullets": [
+        "Les tailles en pouces et en centimètres, avec les correspondances britanniques, européennes et américaines quand elles diffèrent.",
+        "Des délais de livraison estimés par pays sur la page produit, pas seulement au checkout.",
+        "Une mention claire sur les droits : « Droits et taxes inclus » (DDP) ou « Des frais d'importation peuvent vous être facturés à la livraison » (DDU)."
+      ]
+    },
+    {
+      "heading": "Expédition et retours à l'international",
+      "paragraphs": [
+        "Le choix du transporteur découle de votre décision sur les droits. Le guide de Shopify sur les droits liste les transporteurs qui prennent en charge les étiquettes DDP achetées via Shopify, dont DHL Express et DHL eCommerce. Si vous utilisez votre propre compte transporteur ou un prestataire logistique (3PL), faites-lui confirmer par écrit qu'il expédie en DDP vers chaque destination.",
+        "C'est sur les retours que les marges internationales disparaissent. Choisissez avant le lancement entre retours gratuits, adresse de retour locale via votre transporteur ou votre 3PL, avoir, ou remboursement sans retour en dessous d'une valeur fixée, et faites en sorte que chaque page dise la même chose.",
+        "Les schémas de fraude changent aussi quand vous expédiez à l'étranger. Notre guide pour [réduire les rétrofacturations et la fraude sur Shopify](/blog/reduce-shopify-chargebacks-and-fraud) présente les contrôles à ajouter avant d'ouvrir de nouveaux pays."
+      ]
+    },
+    {
+      "heading": "Checklist de lancement pour votre premier marché international",
+      "paragraphs": [
+        "Ouvrez un marché, faites-y passer de vraies commandes, puis ajoutez le suivant."
+      ],
+      "bullets": [
+        "Marché créé avec ses pays, sa devise, son domaine ou sous-dossier et sa langue.",
+        "Prix fixés et arrondis par marché, avec les coûts propres à l'étranger intégrés.",
+        "Shopify Payments (ou Adyen) activé pour que les acheteurs paient dans leur propre devise.",
+        "Codes SH et pays d'origine sur chaque produit que vous expédierez à l'étranger.",
+        "DDP ou DDU choisi par marché, avec la mention sur les droits sur les pages produit, panier et confirmation.",
+        "Immatriculations fiscales en place : TVA britannique pour les commandes de 135 £ ou moins, IOSS (avec un intermédiaire si nécessaire) pour les commandes vers l'UE de 150 € ou moins, et un plan pour les droits américains.",
+        "Transporteur confirmé pour le DDP vers chaque destination, avec des délais d'acheminement écrits.",
+        "Traductions relues par un locuteur natif ; hreflang vérifié dans le code source de la page.",
+        "Politique de retour internationale publiée et un retour test effectué.",
+        "Cinq commandes test passées de bout en bout : paiement, étiquette, e-mail de suivi, livraison et remboursement."
+      ],
+      "callout": {
+        "title": "Côté studio",
+        "body": "Avant d'activer un marché pour un client, nous passons des commandes test depuis ce marché avec un VPN et une vraie carte, puis nous lisons le checkout comme le ferait un client : la devise sur chaque ligne, la formulation sur les droits, le délai de livraison estimé et l'e-mail de confirmation de commande. Nous cherchons les petits détails, comme un symbole dollar codé en dur dans un snippet du thème ou un tarif d'expédition copié du marché d'origine. Nous demandons aussi à l'expert-comptable du client de confirmer par écrit la configuration de la TVA britannique, de l'IOSS et des droits américains avant le lancement. Il s'agit de conseils de méthode, pas de conseils fiscaux."
+      }
+    },
+    {
+      "heading": "Quand une seule boutique ne suffit pas",
+      "paragraphs": [
+        "Une seule boutique avec Markets convient à la plupart des marques. Une deuxième boutique se justifie quand une région nécessite une autre entité juridique, un autre prestataire de paiement ou un autre catalogue. Pour des besoins multirégionaux complexes, une [boutique Shopify headless](/blog/headless-shopify-commerce-guide) est une autre voie, même si c'est rarement la première étape.",
+        "Si vous vendez aussi en gros à l'étranger, la même boutique peut servir les acheteurs professionnels avec des prix distincts ; consultez notre guide sur [le B2B Shopify sans Shopify Plus](/blog/shopify-b2b-without-shopify-plus). L'[équipe WordPress et Shopify](/services/wordpress-and-shopify) de Pixel2Tech configure les marchés, les prix, les traductions et les pages produit pour les marques qui se développent aux États-Unis, au Royaume-Uni et dans l'UE."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Ai-je besoin d'une boutique Shopify distincte pour chaque pays ?",
+      "a": "En général, non. Shopify Markets permet à une seule boutique de vendre dans de nombreux pays avec des prix, des devises, des langues et des domaines distincts par marché. Une deuxième boutique se justifie quand une région nécessite une autre entité juridique, un autre prestataire de paiement ou un catalogue très différent. Commencez avec une seule boutique et ne la divisez que si gérer les marchés ensemble crée plus de travail que cela n'en fait gagner."
+    },
+    {
+      "q": "Dois-je m'immatriculer à la TVA britannique pour vendre à des clients au Royaume-Uni ?",
+      "a": "Si vous vendez des marchandises depuis l'extérieur du Royaume-Uni directement à des consommateurs britanniques en envois de 135 £ ou moins, les recommandations de GOV.UK indiquent que vous devez facturer et déclarer la TVA britannique au moment de la vente, ce qui implique de vous immatriculer à la TVA britannique. Les ventes via des places de marché en ligne suivent d'autres règles. Au-delà de 135 £, la TVA à l'importation et les droits sont gérés à la frontière."
+    },
+    {
+      "q": "Qu'est-ce que l'IOSS et les vendeurs américains en ont-ils besoin ?",
+      "a": "L'IOSS est le guichet unique pour les importations de l'UE. Il permet aux vendeurs de facturer la TVA européenne au moment du paiement sur les envois importés de 150 € ou moins, de sorte que les clients ne paient rien à la livraison. Il est facultatif, mais sans lui la TVA est perçue à l'importation, généralement auprès du client. La plupart des vendeurs établis hors de l'UE, y compris les marques américaines, ont besoin d'un intermédiaire établi dans l'UE pour s'immatriculer."
+    },
+    {
+      "q": "Existe-t-il encore une franchise de droits de 800 USD pour les colis vers les États-Unis ?",
+      "a": "Non, pas en septembre 2026. Le CBP a suspendu la franchise de minimis pour les envois en provenance de tous les pays à compter du 29 août 2025, pour les marchandises d'une valeur de 800 USD ou moins, quel que soit le mode de transport, courrier compris. Une abrogation législative définitive est prévue pour le 1er juillet 2027. Les droits dépendent désormais du classement, du pays d'origine et de la valeur de chaque produit."
+    },
+    {
+      "q": "Dois-je expédier en DDP ou en DDU à mes clients internationaux ?",
+      "a": "Pour les commandes de particuliers, le DDP est généralement le meilleur choix. Le client paie les droits et taxes au moment du paiement et rien à la livraison, ce qui réduit les colis refusés et les demandes au service client. Le DDU coûte moins cher à mettre en place et peut convenir pour tester la demande ou pour des acheteurs professionnels qui gèrent eux-mêmes leurs importations, mais indiquez-le clairement sur la page produit, le panier et la confirmation de commande."
+    },
+    {
+      "q": "Shopify peut-il facturer les clients en euros ou en livres sterling ?",
+      "a": "Oui, si vous utilisez Shopify Payments ou Adyen. Shopify ne prend en charge le paiement en devise locale qu'avec ces deux prestataires ; les autres prestataires de paiement traitent les commandes dans la devise par défaut de votre boutique. Les prix par marché et les ajustements de prix en pourcentage sont disponibles sur tous les forfaits, vous pouvez donc fixer des prix pour l'UE et le Royaume-Uni avant même d'activer le paiement en devise locale."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Services WordPress et Shopify", "to": "/services/wordpress-and-shopify" },
+    { "label": "Passerelles de paiement Shopify aux États-Unis, au Royaume-Uni et dans l'UE", "to": "/blog/shopify-payment-gateways-us-uk-eu" },
+    { "label": "Réduire les rétrofacturations et la fraude sur Shopify", "to": "/blog/reduce-shopify-chargebacks-and-fraud" },
+    { "label": "Le B2B Shopify sans Shopify Plus", "to": "/blog/shopify-b2b-without-shopify-plus" },
+    { "label": "Guide de Shopify headless", "to": "/blog/headless-shopify-commerce-guide" }
+  ],
+  "sources": [
+    {
+      "label": "Centre d'aide Shopify : Collecting international duties and import taxes at checkout",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Centre d'aide Shopify : Overview of Managed Markets",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/overview"
+    },
+    {
+      "label": "Commission européenne : orientations sur le droit forfaitaire temporaire sur les importations de faible valeur",
+      "href": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+      "label": "Guichet unique TVA de la Commission européenne : s'immatriculer au régime d'importation (IOSS)",
+      "href": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en"
+    },
+    {
+      "label": "GOV.UK : VAT and overseas goods sold directly to customers in the UK",
+      "href": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+    },
+    {
+      "label": "U.S. Customs and Border Protection : E-commerce FAQs",
+      "href": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+    }
+  ],
+  "cta": {
+    "title": "Vous ouvrez votre premier marché à l'étranger ?",
+    "body": "Dites-nous dans quel pays vous voulez vendre et ce que vous vendez. Nous configurerons le marché, les prix locaux, les traductions et les réglages de droits dans Shopify, et nous vous signalerons les immatriculations fiscales à faire confirmer par votre expert-comptable avant le lancement."
+  },
+  "translatedAt": "2026-11-30"
+}

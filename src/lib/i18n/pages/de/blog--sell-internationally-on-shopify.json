@@ -1,0 +1,249 @@
+{
+  "kind": "article",
+  "path": "/blog/sell-internationally-on-shopify",
+  "nav": "International verkaufen mit Shopify",
+  "title": "International verkaufen mit Shopify: Märkte, Zölle, MwSt.",
+  "description": "International verkaufen mit Shopify: Markets für UK, EU und USA, lokale Preise, DDP oder DDU, IOSS bis 150 EUR, UK-VAT bis 135 GBP und US-De-minimis 2026.",
+  "heading": "International verkaufen mit Shopify: Märkte, Zölle und Mehrwertsteuer",
+  "intro": "Einrichtung von Shopify Markets, lokale Preise, DDP vs. DDU, EU-IOSS bei 150 EUR, britische Mehrwertsteuer bei 135 GBP und das Ende der US-De-minimis-Regel, mit einer Launch-Checkliste.",
+  "keyTakeaways": [
+    "International verkaufen mit Shopify heißt: ein Shop mit Shopify Markets. Pro Region gibt es einen Markt mit eigenen Preisen, eigener Währung, Sprache und Zolleinstellungen, abgesichert durch die richtigen steuerlichen Registrierungen.",
+    "Ein Checkout in Landeswährung braucht Shopify Payments oder Adyen. Marktspezifische Preise und prozentuale Anpassungen funktionieren in jedem Tarif.",
+    "Versenden Sie wo möglich DDP. Shopify kann Zölle im Checkout erheben, wenn Ihre Produkte HS-Codes haben und Ihr Versanddienstleister DDP-Etiketten unterstützt. Bei Managed Markets übernimmt Global-e als Merchant of Record die gesamte Aufgabe.",
+    "EU-Bestellungen bis 150 EUR können IOSS nutzen, und ab dem 1. Juli 2026 gilt für sie ein Zoll von 3 EUR pro Artikel. Bei britischen Bestellungen bis 135 GBP muss sich der Verkäufer für die britische Mehrwertsteuer registrieren und sie im Checkout berechnen.",
+    "Stand September 2026 gibt es in den USA keine zollfreie De-minimis-Grenze mehr: Die CBP hat sie ab dem 29. August 2025 für alle Länder ausgesetzt. Auf jedes Paket in die USA können also Zölle anfallen."
+  ],
+  "sections": [
+    {
+      "heading": "Wie verkaufen Sie international mit Shopify?",
+      "definition": "Sie betreiben einen Shop mit Shopify Markets, legen für jede Region einen Markt an (zum Beispiel UK, EU, USA), setzen lokale Preise und Währungen, entscheiden, wer die Zölle zahlt (DDP oder DDU), registrieren sich für die Steuern, die jedes Zielland verlangt (EU-IOSS, britische Mehrwertsteuer, US-Zölle), und übersetzen die Seiten, die Käufer vor dem Bezahlen lesen.",
+      "paragraphs": [
+        "Dieser Leitfaden zum internationalen Verkauf mit Shopify richtet sich an US-Marken, die Großbritannien und die EU erschließen, und an Marken aus Großbritannien oder der EU, die in die USA verkaufen. Die Einrichtung in Shopify ist in beide Richtungen gleich. Die Steuerregeln sind es nicht, und drei davon haben sich zwischen 2025 und 2026 geändert. Klären Sie Steuern und Zölle zuerst, denn sie bestimmen Ihre Preise."
+      ]
+    },
+    {
+      "heading": "Wie richten Sie Shopify Markets für UK, EU und USA ein?",
+      "paragraphs": [
+        "Shopify Markets finden Sie unter Einstellungen > Märkte. Jeder Markt ist eine Gruppe von Ländern, die Währung, Preisliste, Sprache und Domain teilen. Eine sinnvolle erste Einrichtung hat drei Märkte: den Heimatmarkt, einen Markt mit Ihrer Sprache und die EU als einen Markt, den Sie später nach Ländern aufteilen."
+      ],
+      "bullets": [
+        "Legen Sie den Markt an und fügen Sie seine Länder hinzu (für eine US-Marke: zuerst Großbritannien, dann die EU).",
+        "Legen Sie die Marktwährung fest und entscheiden Sie zwischen automatischer Umrechnung und festen Preisen pro Produkt.",
+        "Weisen Sie eine Domain oder einen Unterordner zu, zum Beispiel example.com/en-gb oder example.com/de.",
+        "Veröffentlichen Sie die Sprachen, die dieser Markt braucht, und prüfen Sie jede übersetzte Seite vor dem Launch.",
+        "Aktivieren Sie die Erhebung von Zöllen und Einfuhrabgaben für die Länder, in die Sie DDP versenden.",
+        "Ergänzen Sie HS-Codes und Ursprungsland bei jedem Produkt, das Sie ins Ausland versenden.",
+        "Legen Sie eigene Versandtarife für den Markt an, statt die inländischen zu kopieren."
+      ]
+    },
+    {
+      "heading": "Währungen und lokale Preise: was Shopify Payments voraussetzt",
+      "paragraphs": [
+        "Shopifys Seite zum [Verkauf in Landeswährungen](https://help.shopify.com/en/manual/international/pricing/limitations) nennt die wichtigste Grenze klar: Nur Shopify Payments oder Adyen können Kunden in ihrer Landeswährung belasten. Bestellungen über andere Drittanbieter werden in der Standardwährung Ihres Shops abgewickelt.",
+        "[Shopify Payments ist verfügbar](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) für Unternehmen in den USA, in Großbritannien und in den meisten EU-Ländern. Für die Marken, an die sich dieser Leitfaden richtet, ist es deshalb meist der einfachste Weg. Dieselbe Shopify-Seite weist darauf hin, dass marktspezifische Produktpreise und prozentuale Preisanpassungen in allen Tarifen verfügbar sind, auch ohne Shopify Payments.",
+        "Rechnen Sie Preise um und runden Sie sie dann von Hand. Ein britischer Käufer liest 42,00 GBP als Preis und 41,37 GBP als Umrechnung. Kalkulieren Sie Kosten ein, die nur im Ausland entstehen: Währungsumrechnung, Verpackung, teurere Retouren und jeden Zoll, den Sie selbst tragen.",
+        "Prüfen Sie die Marktpreise jedes Quartal. Welche Zahlungsarten Sie pro Markt aktivieren sollten, lesen Sie in unserem Leitfaden zu [Shopify-Zahlungsanbietern in den USA, UK und der EU](/blog/shopify-payment-gateways-us-uk-eu)."
+      ]
+    },
+    {
+      "heading": "Wer zahlt die Zölle: DDP oder DDU?",
+      "definition": "Bei DDP (delivered duty paid, verzollt geliefert) erheben Sie Zölle und Einfuhrabgaben im Checkout, und der Kunde zahlt bei der Lieferung nichts. Bei DDU oder DAP zahlt der Kunde sie, wenn das Paket ankommt.",
+      "paragraphs": [
+        "Shopifys [Leitfaden zu Zöllen und Einfuhrabgaben](https://help.shopify.com/en/manual/international/duties-and-import-taxes) warnt, dass der DAP-Weg zu zusätzlichen Kosten für den Kunden führen kann. Eine überraschende Rechnung an der Haustür ist der Grund für verweigerte Pakete. Bei Bestellungen von Verbrauchern lohnt sich der Aufwand für DDP deshalb meist.",
+        "Um [Zölle im Checkout zu erheben](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties), verlangt Shopify HS-Codes bei Ihren Produkten, einen Versanddienstleister, der DDP-Etiketten unterstützt, wenn Sie Etiketten über Shopify kaufen, und keine Nutzung des Shopify Fulfillment Network. Verzollungsgebühren der Versanddienstleister sind in den von Shopify berechneten Zöllen nicht enthalten. Schlagen Sie sie deshalb auf Ihre Versandtarife auf.",
+        "Die Alternative ist [Managed Markets](https://help.shopify.com/en/manual/international/managed-markets/overview). Dabei tritt Global-e als Merchant of Record auf. Global-e registriert sich in den Ländern, in die Sie verkaufen, steuerlich und führt Zölle und Steuern für Sie ab. Das Angebot steht Unternehmen auf dem US-Festland und bestimmten Shops in Kanada und Großbritannien offen."
+      ],
+      "table": {
+        "caption": "Möglichkeiten, Zölle in Shopify abzuwickeln (Gebühren laut Shopify Help Center, September 2026)",
+        "headers": ["Option", "Wer übernimmt die steuerliche Registrierung", "Shopify-Gebühr", "Am besten für"],
+        "rows": [
+          [
+            "Versand DDU/DAP",
+            "Der Kunde zahlt an der Haustür. Britische Mehrwertsteuer oder IOSS brauchen Sie trotzdem, wo vorgeschrieben",
+            "Keine",
+            "Nachfrage mit wenigen Bestellungen testen, B2B-Käufer, die ihre Einfuhr selbst abwickeln"
+          ],
+          [
+            "Zollerhebung im Checkout",
+            "Sie (britische Mehrwertsteuer, IOSS, Rolle als US-Importeur über Ihren Versanddienstleister)",
+            "0,85 % der Bestellung mit Shopify Payments, 1,5 % mit anderen Anbietern (Shopify nennt einen befristet reduzierten Satz von 0,5 %)",
+            "Marken mit Steuerberater und einem für DDP eingerichteten Versanddienstleister"
+          ],
+          [
+            "Managed Markets (Global-e)",
+            "Global-e als Merchant of Record",
+            "3,5 % bei Basic, Grow und Advanced, 3,25 % bei Plus, zuzüglich Währungsumrechnung und Zahlungsabwicklung",
+            "US-Marken und berechtigte britische Marken, die einen Partner für Steuern, Zölle und lokale Zahlungen wollen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "EU-Mehrwertsteuer und IOSS: die Grenze von 150 EUR",
+      "paragraphs": [
+        "Die EU erhebt auf jedes importierte Paket Mehrwertsteuer, unabhängig vom Wert. Für Sendungen bis 150 EUR können Sie über den [Import One-Stop-Shop (IOSS)](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en) die lokale Mehrwertsteuer des Käufers im Checkout berechnen und über eine einzige IOSS-Erklärung melden. Das Paket wird dann abgefertigt, ohne dass der Kunde etwas extra zahlt. IOSS ist freiwillig, und verbrauchsteuerpflichtige Waren sind ausgenommen.",
+        "Die meisten Verkäufer mit Sitz außerhalb der EU, darunter US-Marken, müssen für die Registrierung einen in der EU ansässigen Vertreter benennen. Die Registrierungsseite der Kommission nennt Norwegen als Beispiel für eine Ausnahme, auf Grundlage eines Abkommens mit der EU über die Beitreibung der Mehrwertsteuer. Verkäufer aus Großbritannien sollten ihre Lage mit einem Berater klären.",
+        "Ohne IOSS wird die Mehrwertsteuer bei der Einfuhr erhoben, und der Versanddienstleister zieht sie meist vor der Zustellung beim Kunden ein. Über 150 EUR gilt IOSS gar nicht, und es greifen die normalen Regeln für Einfuhrumsatzsteuer und Zoll.",
+        "Eine weitere Änderung ist für 2026 wichtig. Laut [Leitfaden der Kommission zum befristeten Pauschalzoll](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en) gilt ab dem 1. Juli 2026 ein Zoll von 3 EUR pro Artikel (nicht pro Paket) für E-Commerce-Sendungen bis 150 EUR, unabhängig vom Mehrwertsteuerverfahren. Das gilt bis zum 1. Juli 2028, danach greifen die normalen Zölle. Eine Bestellung mit drei Artikeln trägt jetzt 9 EUR Zoll vor Mehrwertsteuer. Kalkulieren Sie Bundles entsprechend."
+      ]
+    },
+    {
+      "heading": "Britische Mehrwertsteuer auf Importe: die 135-GBP-Regel",
+      "paragraphs": [
+        "Für Waren, die von außerhalb Großbritanniens direkt an britische Verbraucher in Sendungen bis 135 GBP verschickt werden, sagt der [Leitfaden auf GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk), dass der Verkäufer die Mehrwertsteuer beim Verkauf berechnen und abführen muss. Das heißt: Registrierung für die britische Mehrwertsteuer, unabhängig von Ihrem Umsatz. Verkäufe über Online-Marktplätze folgen eigenen Regeln, und Geschenke sowie verbrauchsteuerpflichtige Waren sind ausgenommen.",
+        "Über 135 GBP gelten an der Grenze die normalen Regeln für Einfuhrumsatzsteuer und Zoll. Auch die Zollbefreiung unter 135 GBP fällt weg. Das [Grundsatzpapier der Regierung zu geringwertigen Importen](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk), aktualisiert am 13. Juli 2026, sagt, dass die Änderung spätestens im Oktober 2028 in Kraft tritt, zu einem per Verordnung festgelegten Termin. Planen Sie innerhalb von zwei Jahren Zoll auf jedes britische Paket ein."
+      ],
+      "table": {
+        "caption": "Regeln für geringwertige Importe in den drei Hauptmärkten, Stand September 2026",
+        "headers": ["Markt", "Schwellenwert", "Mehrwertsteuer oder Sales Tax", "Zoll"],
+        "rows": [
+          [
+            "Europäische Union",
+            "150 EUR",
+            "Mehrwertsteuer auf jeden Import, bis 150 EUR im Checkout per IOSS, sonst bei der Einfuhr",
+            "3 EUR pro Artikel auf Sendungen bis 150 EUR vom 1. Juli 2026 bis 1. Juli 2028, normaler Zoll über 150 EUR"
+          ],
+          [
+            "Vereinigtes Königreich",
+            "135 GBP",
+            "Bis 135 GBP registriert sich der Verkäufer und berechnet die britische Mehrwertsteuer im Checkout, darüber Einfuhrumsatzsteuer",
+            "Befreiung bis 135 GBP gilt noch, wird spätestens im Oktober 2028 abgeschafft"
+          ],
+          [
+            "Vereinigte Staaten",
+            "800 USD (ausgesetzt)",
+            "Keine bundesweite Mehrwertsteuer, für Verkäufer mit Nexus in einem Bundesstaat gelten die dortigen Sales-Tax-Regeln",
+            "Zollfreie De-minimis-Grenze seit dem 29. August 2025 für alle Länder ausgesetzt, Zölle fallen bei jedem Wert an"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "US-De-minimis 2026: was Marken aus UK und EU wissen müssen",
+      "paragraphs": [
+        "Pakete im Wert bis 800 USD durften früher zollfrei in die USA. Die CBP hat angekündigt, dass die [Aussetzung für alle Länder am 29. August 2025 in Kraft trat](https://www.cbp.gov/newsroom/national-media-release/cbp-ready-enforce-end-de-minimis-loophole-securing-borders-and), vor einer dauerhaften gesetzlichen Aufhebung, die für den 1. Juli 2027 geplant ist.",
+        "Die [E-Commerce-FAQs der CBP](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs), zuletzt aktualisiert am 2. September 2026, sagen, dass die Aussetzung für Waren im Wert bis 800 USD auf allen Transportwegen gilt, auch im internationalen Postnetz. Alle anfallenden Zölle, Steuern und Gebühren richten sich nach Tarifierung, Ursprungsland und Wert. Ein neues vereinfachtes Einfuhrverfahren für Postsendungen gilt seit dem 24. Juli 2026.",
+        "Für eine Marke aus Großbritannien oder der EU kann jetzt auf jede US-Bestellung Zoll anfallen, und Ihr Versanddienstleister oder Zollagent übernimmt die Einfuhranmeldung. Die Zollsätze für US-Importe haben sich seit 2025 mehrfach geändert. Lassen Sie sich deshalb von Ihrem Versanddienstleister den aktuellen Satz für Ihre fünf wichtigsten HS-Codes nennen, bevor Sie US-Preise festlegen, und prüfen Sie ihn vor jeder Hauptsaison erneut.",
+        "Die US-Sales-Tax ist ein eigenes Thema: Es gibt keine bundesweite Mehrwertsteuer, aber die Bundesstaaten legen eigene Regeln fest. Verkäufer ohne Sitz im Staat können dort steuerpflichtig werden, sobald ihre Umsätze den Schwellenwert überschreiten. Sprechen Sie früh mit einem US-Steuerberater."
+      ]
+    },
+    {
+      "heading": "Übersetzung, Domains und lokales Vertrauen",
+      "paragraphs": [
+        "In Shopifys [Spracheinstellungen](https://help.shopify.com/en/manual/international/languages) können Sie in den Tarifen Basic, Grow und Advanced bis zu 20 Sprachen veröffentlichen, bei Shopify Plus bis zu 30. Sprachen werden pro Markt über Unterordner (example.com/de) oder Subdomains (de.example.com) zugewiesen, und Shopify ergänzt hreflang-Tags und nimmt veröffentlichte Sprachen in Ihre Sitemap auf.",
+        "Betrachten Sie maschinelle Übersetzung als Entwurf. Lassen Sie Produkttitel, Größenhinweise, Hinweise im Checkout und Ihre Rückgaberichtlinie von einem Muttersprachler prüfen.",
+        "Seiten in britischem und amerikanischem Englisch, die sich nur durch die Währung unterscheiden, brauchen korrekte hreflang-Tags und Canonicals. Mehr dazu in unserem Beitrag zu [doppelten Collection-URLs in Shopify](/blog/shopify-duplicate-content-collection-urls)."
+      ],
+      "bullets": [
+        "Größen in Zoll und Zentimetern, mit Umrechnungen für UK-, EU- und US-Größen, wo sie sich unterscheiden.",
+        "Lieferzeiten pro Land auf der Produktseite, nicht erst im Checkout.",
+        "Eine klare Zeile zu Zöllen: „Zölle und Steuern inklusive“ (DDP) oder „Bei der Lieferung können Einfuhrabgaben anfallen“ (DDU)."
+      ]
+    },
+    {
+      "heading": "Versand und Retouren über Grenzen hinweg",
+      "paragraphs": [
+        "Die Wahl des Versanddienstleisters folgt Ihrer Zollentscheidung. Shopifys Leitfaden zu Zöllen listet, welche Versanddienstleister DDP-Etiketten unterstützen, die über Shopify gekauft werden, darunter DHL Express und DHL eCommerce. Wenn Sie ein eigenes Versandkonto oder einen 3PL nutzen, lassen Sie sich schriftlich bestätigen, dass er in jedes Zielland DDP versendet.",
+        "Bei Retouren verschwinden internationale Margen. Entscheiden Sie vor dem Launch zwischen kostenlosen Retouren, einer lokalen Rücksendeadresse über Ihren Versanddienstleister oder 3PL, Gutschriften oder einer Erstattung ohne Rücksendung unter einem festgelegten Wert. Sorgen Sie dafür, dass jede Seite dasselbe sagt.",
+        "Auch Betrugsmuster ändern sich, sobald Sie ins Ausland versenden. Unser Leitfaden zu [weniger Rückbuchungen und Betrug bei Shopify](/blog/reduce-shopify-chargebacks-and-fraud) beschreibt die Prüfungen, die sich lohnen, bevor Sie neue Länder öffnen."
+      ]
+    },
+    {
+      "heading": "Launch-Checkliste für Ihren ersten internationalen Markt",
+      "paragraphs": ["Öffnen Sie einen Markt, wickeln Sie echte Bestellungen darüber ab und fügen Sie dann den nächsten hinzu."],
+      "bullets": [
+        "Markt angelegt mit Ländern, Währung, Domain oder Unterordner und Sprache.",
+        "Preise pro Markt festgelegt und gerundet, mit eingerechneten Kosten, die nur im Ausland anfallen.",
+        "Shopify Payments (oder Adyen) aktiv, damit Käufer in ihrer eigenen Währung zahlen.",
+        "HS-Codes und Ursprungsland bei jedem Produkt, das Sie ins Ausland versenden.",
+        "DDP oder DDU pro Markt entschieden, mit dem Hinweis zu Zöllen auf Produktseite, Warenkorb und Bestätigungsseite.",
+        "Steuerliche Registrierungen erledigt: britische Mehrwertsteuer für Bestellungen bis 135 GBP, IOSS (bei Bedarf mit Vertreter) für EU-Bestellungen bis 150 EUR und ein Plan für US-Zölle.",
+        "Versanddienstleister für DDP in jedes Zielland bestätigt, mit schriftlichen Laufzeiten.",
+        "Übersetzungen von einem Muttersprachler geprüft, hreflang im Quelltext der Seite kontrolliert.",
+        "Internationale Rückgaberichtlinie veröffentlicht und eine Testretoure abgeschlossen.",
+        "Fünf Testbestellungen komplett durchlaufen: Zahlung, Etikett, Tracking-E-Mail, Zustellung und Erstattung."
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Bevor wir für einen Kunden einen Markt freischalten, geben wir Testbestellungen aus diesem Markt auf, mit VPN und einer echten Karte. Dann lesen wir den Checkout wie ein Kunde: die Währung in jeder Zeile, die Formulierung zu Zöllen, die Lieferzeit und die Bestellbestätigung per E-Mail. Wir achten auf Kleinigkeiten wie ein fest einprogrammiertes Dollarzeichen in einem Theme-Snippet oder einen aus dem Heimatmarkt kopierten Versandtarif. Außerdem bitten wir den Steuerberater des Kunden, die Einrichtung für britische Mehrwertsteuer, IOSS und US-Zölle vor dem Launch schriftlich zu bestätigen. Das ist ein Rat zum Ablauf, keine Steuerberatung."
+      }
+    },
+    {
+      "heading": "Wenn ein Shop nicht reicht",
+      "paragraphs": [
+        "Ein Shop mit Markets reicht für die meisten Marken. Ein zweiter Shop ist sinnvoll, wenn eine Region eine andere juristische Person, einen anderen Zahlungsanbieter oder einen anderen Katalog braucht. Für komplexe Anforderungen über mehrere Regionen ist eine [Headless-Shopify-Umsetzung](/blog/headless-shopify-commerce-guide) ein weiterer Weg, wenn auch selten der erste Schritt.",
+        "Wenn Sie auch im Ausland an Händler verkaufen, kann derselbe Shop Geschäftskunden mit eigenen Preisen bedienen. Mehr dazu in unserem Leitfaden zu [Shopify B2B ohne Shopify Plus](/blog/shopify-b2b-without-shopify-plus). Das [WordPress- und Shopify-Team](/services/wordpress-and-shopify) von Pixel2Tech richtet Märkte, Preise, Übersetzungen und Produktseiten für Marken ein, die in die USA, nach Großbritannien und in die EU expandieren."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Brauche ich für jedes Land einen eigenen Shopify-Shop?",
+      "a": "Meist nicht. Mit Shopify Markets verkauft ein Shop in viele Länder, mit eigenen Preisen, Währungen, Sprachen und Domains pro Markt. Ein zweiter Shop ist sinnvoll, wenn eine Region eine andere juristische Person, einen anderen Zahlungsanbieter oder einen sehr anderen Katalog braucht. Starten Sie mit einem Shop und trennen Sie erst, wenn der gemeinsame Betrieb der Märkte mehr Arbeit macht, als er spart."
+    },
+    {
+      "q": "Muss ich mich für die britische Mehrwertsteuer registrieren, um an Kunden in Großbritannien zu verkaufen?",
+      "a": "Wenn Sie Waren von außerhalb Großbritanniens direkt an britische Verbraucher in Sendungen bis 135 GBP verkaufen, müssen Sie laut GOV.UK die britische Mehrwertsteuer beim Verkauf berechnen und abführen. Dafür ist eine Registrierung für die britische Mehrwertsteuer nötig. Verkäufe über Online-Marktplätze folgen anderen Regeln. Über 135 GBP werden Einfuhrumsatzsteuer und Zoll stattdessen an der Grenze abgewickelt."
+    },
+    {
+      "q": "Was ist IOSS und brauchen US-Verkäufer es?",
+      "a": "IOSS ist der Import One-Stop-Shop der EU. Verkäufer können damit die EU-Mehrwertsteuer auf importierte Sendungen bis 150 EUR im Checkout berechnen, sodass Kunden bei der Lieferung nichts zahlen. Das Verfahren ist freiwillig. Ohne IOSS wird die Mehrwertsteuer aber bei der Einfuhr erhoben, meist beim Kunden. Die meisten Verkäufer mit Sitz außerhalb der EU, darunter US-Marken, brauchen für die Registrierung einen in der EU ansässigen Vertreter."
+    },
+    {
+      "q": "Gibt es noch eine zollfreie Grenze von 800 USD für Pakete in die USA?",
+      "a": "Nein, Stand September 2026 nicht. Die CBP hat die zollfreie De-minimis-Behandlung für Sendungen aus allen Ländern mit Wirkung zum 29. August 2025 ausgesetzt. Das betrifft Waren im Wert bis 800 USD auf allen Transportwegen, auch per Post. Eine dauerhafte gesetzliche Aufhebung ist für den 1. Juli 2027 geplant. Zölle hängen jetzt von Tarifierung, Ursprungsland und Wert jedes Produkts ab."
+    },
+    {
+      "q": "Sollte ich an internationale Kunden DDP oder DDU versenden?",
+      "a": "Für Bestellungen von Verbrauchern ist DDP meist die bessere Wahl. Der Kunde zahlt Zölle und Steuern im Checkout und bei der Lieferung nichts. Das senkt die Zahl verweigerter Pakete und Supportanfragen. DDU ist günstiger einzurichten und kann funktionieren, um Nachfrage zu testen, oder für Geschäftskunden, die ihre Einfuhr selbst abwickeln. Sagen Sie das dann aber klar auf der Produktseite, im Warenkorb und in der Bestellbestätigung."
+    },
+    {
+      "q": "Kann Shopify Kunden in Euro oder Pfund belasten?",
+      "a": "Ja, wenn Sie Shopify Payments oder Adyen nutzen. Shopify unterstützt den Checkout in Landeswährung nur über diese beiden Anbieter. Andere Zahlungsanbieter wickeln Bestellungen in der Standardwährung Ihres Shops ab. Marktspezifische Preise und prozentuale Preisanpassungen sind in allen Tarifen verfügbar. Sie können also EU- und UK-Preise festlegen, noch bevor der Checkout in Landeswährung aktiv ist."
+    }
+  ],
+  "internalLinks": [
+    { "label": "WordPress- und Shopify-Service", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Shopify-Zahlungsanbieter in den USA, UK und der EU",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Rückbuchungen und Betrug bei Shopify senken",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    { "label": "Shopify B2B ohne Shopify Plus", "to": "/blog/shopify-b2b-without-shopify-plus" },
+    { "label": "Leitfaden zu Headless Shopify", "to": "/blog/headless-shopify-commerce-guide" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Collecting international duties and import taxes at checkout",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Shopify Help Center: Overview of Managed Markets",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/overview"
+    },
+    {
+      "label": "Europäische Kommission: Guidance on the temporary flat duty on low-value imports",
+      "href": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+      "label": "Europäische Kommission, VAT One Stop Shop: Registering for the import scheme (IOSS)",
+      "href": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en"
+    },
+    {
+      "label": "GOV.UK: VAT and overseas goods sold directly to customers in the UK",
+      "href": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+    },
+    {
+      "label": "U.S. Customs and Border Protection: E-commerce FAQs",
+      "href": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+    }
+  ],
+  "cta": {
+    "title": "Sie eröffnen Ihren ersten Markt im Ausland?",
+    "body": "Sagen Sie uns, in welches Land Sie verkaufen möchten und was Sie verkaufen. Wir richten in Shopify den Markt, lokale Preise, Übersetzungen und Zolleinstellungen ein und nennen Ihnen die steuerlichen Registrierungen, die Sie vor dem Launch mit Ihrem Steuerberater klären sollten."
+  },
+  "translatedAt": "2026-11-30"
+}

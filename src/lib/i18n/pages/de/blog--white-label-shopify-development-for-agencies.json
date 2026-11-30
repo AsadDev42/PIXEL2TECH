@@ -1,0 +1,307 @@
+{
+  "kind": "article",
+  "path": "/blog/white-label-shopify-development-for-agencies",
+  "nav": "White-Label Shopify-Entwicklung",
+  "title": "White-Label Shopify-Entwicklung für Agenturen",
+  "description": "White-Label Shopify-Entwicklung für Agenturen: Preismodelle, Shop-Zugriff, Übergabe-Workflow, Verträge und wie Sie einen Partner vorab testen.",
+  "heading": "White-Label Shopify-Entwicklung: ein Leitfaden für Agenturen",
+  "intro": "So setzen Agenturen White-Label-Projekte mit Shopify um: Preismodelle, Mitarbeiterzugriff und Eigentum, Übergabe und QA, Verträge und wie Sie einen Partner testen.",
+  "disclosure": "Pixel2Tech ist ein Design- und Entwicklungsstudio in Lahore, Pakistan, das mit Agenturen in den USA, Großbritannien und Europa arbeitet und White-Label Shopify-Entwicklung sowie Kreativleistungen anbietet.",
+  "keyTakeaways": [
+    "White-Label Shopify-Entwicklung bedeutet: Ein spezialisierter Partner baut Themes, Sections, Apps oder Migrationen, die Ihre Agentur unter eigenem Namen liefert. Sie behalten den Kunden, den Preis und die Verantwortung für die Qualität.",
+    "Sie lohnt sich, wenn die Nachfrage nach Shopify schwankt, wenn Ihnen eine bestimmte Fähigkeit wie App-Entwicklung fehlt oder wenn eine interne Einstellung mehr kosten würde als die Marge, die Ihnen bleibt.",
+    "Der Kunde sollte den Shopify-Shop und die Theme-Lizenz besitzen. Partner erhalten Mitarbeiterzugriff mit eingeschränkten Berechtigungen, idealerweise über die eigene Partner-Organisation Ihrer Agentur.",
+    "Halten Sie NDA, Abwerbeverbot, Übertragung der Rechte und SLAs schriftlich fest. Und denken Sie daran: Laut Shopify-Partnervertrag bleibt ein Partner für Arbeit verantwortlich, die er an Dritte vergibt.",
+    "Testen Sie jeden Partner mit einer bezahlten Pilotaufgabe und einer Bewertungsliste, bevor Sie ihm einen Kunden-Launch anvertrauen."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist White-Label Shopify-Entwicklung als Dienstleistung?",
+      "definition": "Bei White-Label Shopify-Entwicklung baut ein spezialisiertes Studio Shopify-Themes, Sections, Apps oder Migrationen für eine Agentur, und die Agentur liefert die Arbeit unter eigenem Namen an ihre Kunden. Die Agentur behält die Kundenbeziehung, legt den Preis fest und verantwortet die Qualität. Der Partner arbeitet im Hintergrund.",
+      "paragraphs": [
+        "Die meisten Ergebnisse auf Seite eins zur White-Label Shopify-Entwicklung sind Anbieterlisten, die das eigene Unternehmen auf Platz eins setzen. Dieser Leitfaden ist bewusst keine Liste. Er zeigt, wie Sie die Zusammenarbeit führen: Umfang, Zugriff, Übergabe, Verträge und wie Sie einen Partner testen, bevor Sie ihm einen Launch anvertrauen.",
+        "White-Label-Arbeit fällt meist in fünf Bereiche: Theme-Umsetzungen nach den Designs der Agentur, individuelle Sections und Templates auf Premium-Themes, individuelle Apps und Integrationen, Plattform-Migrationen und monatliche Wartung. Jeder Bereich hat ein anderes Risikoprofil. Viele Agenturen starten mit einem neuen Partner deshalb bei Sections oder Wartung, bevor sie ein komplettes Projekt übergeben.",
+        "Wenn Sie einen Partner suchen, erklärt unsere Seite zur [White-Label-Webentwicklung](/white-label-web-development), wie wir mit Agenturen arbeiten. Unsere Seite zur [Shopify Agentur](/shopify-development-agency) behandelt die Shop-Umsetzungen selbst."
+      ]
+    },
+    {
+      "heading": "Wann lohnt sich White-Label für eine Agentur?",
+      "paragraphs": [
+        "Der häufigste Auslöser ist schwankende Nachfrage. Eine Agentur verkauft in einem Quartal drei Shopify-Projekte und im nächsten keines. Ein Entwickler in Vollzeit ist dann entweder überlastet oder hat nichts zu tun. Ein Partner macht aus diesen Fixkosten variable Kosten.",
+        "Der zweite Auslöser sind Fähigkeiten. Eine Branding- oder Performance-Marketing-Agentur kann Design und Kampagnen gut abdecken, aber nicht Liquid, die GraphQL Admin API oder Datenmigrationen. Statt Aufträge abzulehnen, holt sie sich für die Umsetzung einen Partner dazu."
+      ],
+      "bullets": [
+        "Es passt, wenn Shopify-Arbeit eine Leistung ist, die Sie verkaufen, aber nicht Ihr zentrales Unterscheidungsmerkmal.",
+        "Es passt, wenn Sie intern jemanden haben, der das Design prüfen und das Ergebnis per QA abnehmen kann.",
+        "Es passt, wenn Ihre Kunden Ihre Strategie und Ihr Design schätzen und die Umsetzung Mittel zum Zweck ist.",
+        "Überlegen Sie es sich gut, wenn Sie die Arbeit des Partners nicht selbst prüfen können.",
+        "Überlegen Sie es sich gut, wenn Ihre Preise keinen Raum für das Honorar eines Partners plus Ihr eigenes Projektmanagement lassen.",
+        "Überlegen Sie es sich gut, wenn der Vertrag des Kunden die Vergabe an Subunternehmer ohne Zustimmung verbietet."
+      ]
+    },
+    {
+      "heading": "Modelle der Zusammenarbeit und Preismodelle",
+      "definition": "Agenturen kaufen White-Label-Arbeit für Shopify meist pro Projekt, als monatliches Stundenkontingent oder als dedizierten Entwickler ein. Jedes Modell verteilt das Risiko anders.",
+      "paragraphs": [
+        "Preise pro Projekt lassen sich am einfachsten weiterverkaufen, weil Sie einen festen Betrag mit Aufschlag versehen können. Das setzt einen klar abgegrenzten Umfang voraus, Ihr Briefing wird also zum Vertrag. Retainer passen zu Agenturen mit laufender Wartung und kleinen Änderungen an vielen Kundenshops. Ein dedizierter Entwickler passt zu Agenturen mit genug Volumen, um eine Person auszulasten, und mit einer Leitung, die deren Tag organisieren kann.",
+        "Rechnen Sie Ihre eigene Zeit mit ein, wenn Sie Ihren Preis festlegen. Ein rein illustratives Beispiel: Wenn ein Partner 4.000 $ für ein Projekt ansetzt und Ihr Projektmanager 20 Stunden für Briefing, Reviews und Kundentermine aufwendet, gehen diese Stunden von der Marge ab, die Sie aufschlagen. Unsere Übersicht zu [Stundensätzen für Shopify-Entwickler](/blog/shopify-developer-rates) zeigt, wie verschiedene Anbieter dieselbe Arbeit berechnen.",
+        "Legen Sie vor dem ersten Projekt fest, wie Änderungen am Umfang behandelt werden. Der Partner sollte alles außerhalb des Briefings schriftlich und mit Schätzung melden, bevor er es umsetzt. Sie entscheiden, ob Sie es selbst tragen, dem Kunden berechnen oder ablehnen. Ein Partner, der still zusätzliche Arbeit erledigt und sie später abrechnet, bringt Sie in die Lage, Ihrem eigenen Kunden eine überraschende Rechnung erklären zu müssen."
+      ],
+      "table": {
+        "caption": "Modelle für White-Label-Zusammenarbeit bei Shopify",
+        "headers": ["Modell", "Am besten für", "Hauptrisiko", "Schriftlich festhalten"],
+        "rows": [
+          [
+            "Pro Projekt, fester Umfang",
+            "Theme-Umsetzungen, Migrationen, einzelne Funktionen",
+            "Lücken im Umfang werden zu Nachträgen",
+            "Umfang, Abnahmekriterien, Korrekturschleifen"
+          ],
+          [
+            "Monatlicher Retainer",
+            "Wartung und kleine Änderungen an vielen Shops",
+            "Ungenutzte Stunden, unklare Prioritäten",
+            "Stunden, Reaktionszeiten, Regeln für übertragene Stunden"
+          ],
+          [
+            "Dedizierter Entwickler",
+            "Agenturen mit stetigem Shopify-Volumen",
+            "Ihr Team muss die Auslastung steuern",
+            "Arbeitszeiten, Überschneidung, Ersatz bei Weggang"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wem sollten Shop, Theme und Code gehören?",
+      "paragraphs": [
+        "Der Kunde sollte den Shopify-Shop besitzen, das Abo bezahlen und jede Theme-Lizenz halten. Shopifys [Seite zur Theme-Lizenzierung](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes) sagt, dass ein Kauf im Theme Store nur für den Shop lizenziert ist, für den er gekauft wurde. Kaufen Sie Premium-Themes deshalb im Shop des Kunden, nicht im Entwicklungsshop eines Partners.",
+        "Der Zugriff läuft über Mitarbeiterkonten. Das [Shopify Help Center](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) erklärt, dass Mitarbeiter Shopify-Partner sind, die der Shop-Inhaber hereinlässt. Inhaber können einen vierstelligen Anfragecode verlangen und Berechtigungen festlegen, und der Zugriff läuft nach 90 Tagen ohne Anmeldung ab. Das Eigentum am Shop lässt sich nicht an einen Mitarbeiter übertragen. Auf Partnerseite bestätigt [Shopifys Hilfeseite zu Kooperationen](https://help.shopify.com/en/partners/dashboard/managing-stores/request-access), dass der Shop erst nach Freigabe durch den Händler erscheint und der Händler steuert, auf welche Bereiche der Partner zugreifen kann.",
+        "Mitarbeiterzugriff setzt ein Shopify-Partnerkonto voraus. Eine Agentur, die Shopify-Arbeit weiterverkauft, sollte deshalb selbst am [Shopify Partner Program](https://www.shopify.com/partners) teilnehmen, statt sich auf das Konto des Partners zu verlassen. Für White-Label-Arbeit ist es oft am saubersten, die Entwickler des Partners als Nutzer in die eigene Partner-Organisation Ihrer Agentur aufzunehmen. Shopifys [Leitfaden zum Zugriff auf das Partner-Dashboard](https://help.shopify.com/en/partners/dashboard/account-access) beschreibt, wie Sie Nutzer hinzufügen und Rollen mit den nötigen Berechtigungen vergeben. Mitarbeiteranfragen kommen dann von Ihrer Agentur, und Sie können einem Entwickler den Zugriff entziehen, ohne den Kunden einzubeziehen."
+      ],
+      "bullets": [
+        "Der Kunde besitzt den Shop, die Abrechnung und die Theme-Lizenz.",
+        "Die Agentur hält die Mitarbeiterbeziehung über ihre Partner-Organisation.",
+        "Entwickler des Partners erhalten nur die Berechtigungen, die jede Aufgabe braucht.",
+        "Der Code liegt in einem Repository, das der Agentur oder dem Kunden gehört, und der Partner wird als Mitarbeiter hinzugefügt.",
+        "App-Hosting und API-Zugangsdaten liegen in Konten, die die Agentur oder der Kunde kontrolliert."
+      ]
+    },
+    {
+      "heading": "Übergabe-Workflow: vom Briefing zum Live-Theme",
+      "paragraphs": [
+        "Die meisten Reibungen bei White-Label-Arbeit entstehen bei Übergaben, nicht im Code. Der Partner kann nicht die Gedanken Ihres Kunden lesen. Alles, was der Kunde Ihnen gesagt hat, muss den Partner also schriftlich erreichen.",
+        "Ein brauchbares Briefing nennt Shop-URL und Tarif, Theme und Version, den Figma-Link, welche Elemente das Team des Kunden bearbeiten können muss, die beteiligten Apps, die Deadline und die Abnahmekriterien. Ergänzen Sie alles, worauf der Kunde empfindlich reagiert, etwa einen früheren Launch, der schiefging, oder einen Wettbewerber, dem er nicht ähneln möchte.",
+        "Shopifys Werkzeuge unterstützen einen sauberen Ablauf. Laut [Dokumentation der Shopify CLI](https://shopify.dev/docs/storefronts/themes/tools/cli) sind Entwicklungs-Themes verborgen, zählen nicht zum Theme-Limit des Shops und werden nach sieben Tagen Inaktivität gelöscht. Arbeit, die eine dauerhafte Vorschau braucht, lässt sich in ein unveröffentlichtes Theme übertragen. Die CLI arbeitet außerdem mit Shopifys GitHub-Integration zusammen, die Versionskontrolle für die Theme-Arbeit ergänzt."
+      ],
+      "table": {
+        "caption": "Wer was in einem White-Label-Projekt mit Shopify übernimmt",
+        "headers": ["Schritt", "Agentur", "Partner"],
+        "rows": [
+          [
+            "Analyse und Umfang",
+            "Führt Workshops mit dem Kunden, schreibt das Briefing",
+            "Prüft das Briefing, stellt Fragen, schätzt den Aufwand"
+          ],
+          [
+            "Design",
+            "Liefert Figma-Dateien mit Zuständen und mobilen Ansichten",
+            "Meldet alles, was in Shopify nicht funktioniert"
+          ],
+          [
+            "Umsetzung",
+            "Beantwortet Fragen innerhalb einer vereinbarten Zeit",
+            "Baut auf Entwicklungs- und unveröffentlichten Themes"
+          ],
+          [
+            "QA",
+            "Prüft gegen Briefing und Markenstandards",
+            "Testet zuerst Geräte, Barrierefreiheit und Geschwindigkeit"
+          ],
+          [
+            "Kundenreview",
+            "Präsentiert das Vorschau-Theme und sammelt Feedback",
+            "Setzt vereinbarte Korrekturen um"
+          ],
+          [
+            "Launch",
+            "Entscheidet über den Go-live und kommuniziert mit dem Kunden",
+            "Veröffentlicht und überwacht gemeinsam mit der Agentur"
+          ]
+        ]
+      },
+      "bullets": [
+        "QA-Checkliste, bevor etwas Ihren Kunden erreicht: Mobil und Desktop auf echten Geräten.",
+        "Tastaturnavigation, Fokuszustände und Farbkontrast.",
+        "Lange Produkttitel, fehlende Bilder, ausverkaufte Produkte und Sale-Zustände.",
+        "Prüfung im Theme-Editor: Kann das Team des Kunden jede neue Section bearbeiten?",
+        "Geschwindigkeitstest auf der Produktseite vor und nach neuen Apps oder Sections.",
+        "Kein verirrtes Branding, keine Credits und keine Kommentare des Partners im Code, die der Kunde sehen könnte."
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Wenn wir als White Label arbeiten, bitten wir die Agentur zusätzlich zur Figma-Datei um ein einseitiges Brand Sheet: die Tonalität des Kunden für Microcopy, Wörter, die er nie verwendet, und wer freigibt. Außerdem vereinbaren wir einen einzigen Kanal für Fragen, meist einen gemeinsamen Thread, den der Projektmanager der Agentur verfolgt. So erreicht den Kunden nichts, was die Agentur nicht zuerst gesehen hat."
+      }
+    },
+    {
+      "heading": "Verträge: NDA, Abwerbeverbot, Rechteübertragung und SLAs",
+      "paragraphs": [
+        "Regeln Sie die Verträge vor dem ersten Projekt, nicht währenddessen. Dies ist keine Rechtsberatung. Lassen Sie die Vorlagen von Ihrem eigenen Anwalt prüfen. Die folgenden Punkte vergessen Agenturen am häufigsten.",
+        "Prüfen Sie auch Ihre Pflichten gegenüber Shopify. Das [Shopify Partner Program Agreement](https://www.shopify.com/partners/terms), zuletzt aktualisiert am 27. Februar 2026, besagt, dass ein Partner nur für Arbeit auf Händlershops zugreifen darf, die der Händler genehmigt hat, und dabei nur zulässige Werkzeuge nutzt. Ein Partner bleibt für seine Pflichten verantwortlich, auch wenn er sie an Subunternehmer vergibt. Wenn Ihre Agentur der eingetragene Partner ist, liegt der Shop des Kunden in Ihrer Verantwortung, egal wer den Code schreibt."
+      ],
+      "bullets": [
+        "NDA für Kundennamen, Shop-Daten, Designs und Preise.",
+        "Abwerbeverbot: Der Partner spricht Ihre Kunden für einen vereinbarten Zeitraum nicht direkt an und nimmt keine Aufträge von ihnen an.",
+        "Rechteübertragung: Code und Designs gehen nach Zahlung an die Agentur oder den Kunden über.",
+        "SLAs: Reaktionszeiten für Fragen, Fehlerbehebungen und dringende Probleme im Live-Shop.",
+        "Umgang mit Daten: wie Kundendaten, die während der Arbeit sichtbar werden, gespeichert und gelöscht werden. Hat der Shop Kunden in Großbritannien oder der EU, sagt der Leitfaden der britischen Datenschutzbehörde ICO dazu, [wann ein Auftragsverarbeitungsvertrag nötig ist](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/): Ein Auftragsverarbeiter, der einen Unterauftragsverarbeiter einsetzt, braucht die schriftliche Genehmigung des Verantwortlichen und muss dieselben Datenschutzpflichten vertraglich weitergeben.",
+        "Vergabe an Dritte: Der Partner darf Ihre Arbeit nicht ohne Zustimmung an jemand anderen weitergeben.",
+        "Ausstiegsregeln: Was wird wann übergeben, wenn eine Seite die Zusammenarbeit beendet?"
+      ]
+    },
+    {
+      "heading": "So wählen und testen Sie eine White-Label Shopify Agentur",
+      "paragraphs": [
+        "Testen Sie einen neuen Partner nicht am Launch eines Kunden. Bezahlen Sie zuerst eine echte, aber abgegrenzte Aufgabe, etwa eine individuelle Section nach einem Ihrer Designs oder eine kurze Fehlerliste auf einem Staging-Shop, und bewerten Sie das Ergebnis.",
+        "Achten Sie auf die Fragen vor dem Start genauso wie auf den Code. Ein Partner, der vor dem Angebot nach bearbeitbaren Einstellungen, dem Verhalten auf Mobilgeräten und Sonderfällen fragt, zeigt Ihnen, wie er am großen Projekt arbeiten wird.",
+        "Führen Sie nach dem Pilotprojekt ein kurzes Review-Gespräch und fragen Sie den Partner, was er an Ihrem Briefing ändern würde. Seine Antwort zeigt, ob er widerspricht, wenn etwas unklar ist. Genau das brauchen Sie, wenn eine Kunden-Deadline naht. War das erste Ergebnis gemischt, vergeben Sie vor einem kompletten Projekt eine zweite, etwas größere Aufgabe."
+      ],
+      "table": {
+        "caption": "Bewertungsliste für die Pilotaufgabe",
+        "headers": ["Kriterium", "So sieht gute Arbeit aus"],
+        "rows": [
+          ["Fragen zum Briefing", "Konkrete Fragen vor dem Start, Annahmen schriftlich festgehalten"],
+          ["Genauigkeit der Schätzung", "Nah an der Schätzung geliefert, mit früher Warnung bei Änderungen"],
+          [
+            "Codequalität",
+            "Neue Section-Dateien mit Presets, keine Änderungen an Kerndateien des Themes ohne Notizen"
+          ],
+          ["Bearbeitbarkeit", "Ihr Team kann Inhalte und Einstellungen im Theme-Editor ändern"],
+          ["QA", "Mobil getestet, mit langen Inhalten und fehlenden Bildern"],
+          ["Kommunikation", "Klare schriftliche Updates, Fragen innerhalb des vereinbarten Zeitfensters beantwortet"],
+          ["Dokumentation", "Kurze Notizen dazu, was sich geändert hat und wie man es nutzt"]
+        ]
+      }
+    },
+    {
+      "heading": "Kommunikation und Rhythmus über Zeitzonen",
+      "paragraphs": [
+        "Sitzt Ihr Partner im Ausland, prägen Zeitzonen den Arbeitstag. Wir sitzen in Pakistan, deshalb zeigen wir hier, wie das aus Büros in den USA, Großbritannien und Europa aussieht. Die Pakistan Standard Time ist UTC+5 ohne Sommerzeit. Der Abstand zu Ihrem Büro ändert sich also, wenn Ihre Uhren umgestellt werden. Pakistan ist New York während der US-Sommerzeit 9 Stunden und im Winter 10 Stunden voraus, London während der britischen Sommerzeit 4 Stunden und im Winter 5 Stunden.",
+        "Dieser Abstand kann Ihnen helfen. Ein Briefing, das am Ende eines New Yorker Arbeitstags verschickt wird, kann am nächsten Morgen als Vorschau-Theme zurückkommen. Teams in London, Berlin und Paris teilen den Großteil ihres Vormittags oder Arbeitstags mit uns für Live-Reviews. Das funktioniert nur mit schriftlichen Briefings und einem kurzen gemeinsamen Zeitfenster für Gespräche. Mehr zu Verträgen und Zahlungen mit Offshore-Teams lesen Sie in unserem Leitfaden zum [Auslagern der Webentwicklung](/blog/how-to-outsource-web-development)."
+      ],
+      "bullets": [
+        "Ein schriftliches Update des Partners am Ende des Tages: erledigt, in Arbeit, blockiert.",
+        "Ein festes gemeinsames Zeitfenster für Live-Gespräche, kurz gehalten.",
+        "Ein gemeinsames Aufgabenboard, das beide Seiten pflegen, statt verstreuter Chatnachrichten.",
+        "Eine benannte Eskalationsperson auf jeder Seite für Launch-Tage.",
+        "Launches planen, wenn beide Teams online sind, nie am Ende des Arbeitstags des Partners."
+      ],
+      "table": {
+        "caption": "Zeitunterschied zu Pakistan (PKT, UTC+5)",
+        "headers": ["Standort der Agentur", "Sommerzeit", "Winterzeit", "Beispiel für die Überschneidung"],
+        "rows": [
+          [
+            "New York",
+            "PKT ist 9 Stunden voraus",
+            "PKT ist 10 Stunden voraus",
+            "9 Uhr in New York ist im Sommer 18 Uhr in Pakistan"
+          ],
+          [
+            "Los Angeles",
+            "PKT ist 12 Stunden voraus",
+            "PKT ist 13 Stunden voraus",
+            "Frühe Gespräche aus LA erreichen Pakistan am Abend"
+          ],
+          [
+            "London",
+            "PKT ist 4 Stunden voraus",
+            "PKT ist 5 Stunden voraus",
+            "Der Großteil des britischen Vormittags überschneidet sich mit dem Nachmittag in Pakistan"
+          ],
+          [
+            "Berlin oder Paris",
+            "PKT ist 3 Stunden voraus",
+            "PKT ist 4 Stunden voraus",
+            "Der Großteil des Arbeitstags überschneidet sich"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wo Pixel2Tech ins Bild passt",
+      "paragraphs": [
+        "Wir sind ein Studio in Lahore, das Shopify-Themes, Sections und Integrationen für Agenturen unter deren Namen baut, und wir haben Kreativarbeit für Swishtag produziert, eine Shopify Plus Agentur. Wenn Ihnen eher Design oder Werbemittel fehlen als Code, behandelt unser Leitfaden zu [White-Label-Kreativarbeit für Agenturen](/blog/white-label-creative-for-agencies) diese Seite der Zusammenarbeit.",
+        "Wenn Sie eine Pilotaufgabe durchführen möchten, erklärt unsere Seite zu [WordPress und Shopify](/services/wordpress-and-shopify), wie wir arbeiten. Die Bewertungsliste oben ist die, die Sie unserer Erwartung nach auch bei uns anwenden sollten."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was ist White-Label Shopify-Entwicklung?",
+      "a": "Es ist eine Zusammenarbeit, bei der ein spezialisiertes Studio Shopify-Arbeit wie Themes, individuelle Sections, Apps oder Migrationen für eine Agentur umsetzt, und die Agentur liefert sie unter eigenem Namen an ihre Kunden. Die Agentur behält Kundenbeziehung, Preisgestaltung und Verantwortung für die Qualität. Der Partner übernimmt die Entwicklung im Hintergrund, abgesichert durch NDA und Abwerbeverbot."
+    },
+    {
+      "q": "Erfahren unsere Kunden, dass wir auslagern?",
+      "a": "Nur wenn Sie es ihnen sagen oder Ihr Setup es verrät. Wenn Sie die Entwickler des Partners als Nutzer in die Partner-Organisation Ihrer Agentur aufnehmen, kommen Mitarbeiteranfragen von Ihrer Agentur. Prüfen Sie trotzdem Kundenverträge auf Klauseln zur Vergabe an Subunternehmer, und täuschen Sie keinen Kunden, der direkt fragt. Viele Agenturen sagen einfach, dass sie mit einem spezialisierten Entwicklungsteam arbeiten."
+    },
+    {
+      "q": "Wie sollte White-Label-Arbeit für Shopify bepreist werden?",
+      "a": "Agenturen kaufen meist pro Projekt für Umsetzungen und Migrationen ein, als monatlichen Retainer für Wartung über mehrere Shops oder als dedizierten Entwickler, wenn das Volumen stetig ist. Beim Weiterverkauf berechnen Sie Ihr eigenes Projektmanagement, die QA und die Kundenkommunikation zusätzlich zum Honorar des Partners. Diese Stunden sind echte Kosten, und sie sind der Grund, warum Kunden eine Agentur beauftragen."
+    },
+    {
+      "q": "Wem sollten der Shopify-Shop und der Theme-Code gehören?",
+      "a": "Der Kunde sollte den Shop besitzen, das Abo bezahlen und die Theme-Lizenz halten, denn Shopify lizenziert einen Kauf im Theme Store nur für den Shop, für den er gekauft wurde. Der Code sollte in einem Repository liegen, das der Agentur oder dem Kunden gehört, mit dem Partner als Mitarbeiter. Die Rechte sollten laut Vertrag nach Zahlung übergehen."
+    },
+    {
+      "q": "Wie schützen wir unsere Kundenbeziehungen, wenn wir einen Partner einsetzen?",
+      "a": "Nutzen Sie ein schriftliches Abwerbeverbot und eine NDA, leiten Sie die gesamte Kundenkommunikation über Ihre Agentur und halten Sie den Shop-Zugriff in Ihrer eigenen Partner-Organisation, damit Sie ihn jederzeit entziehen können. Prüfen Sie die Arbeit, bevor der Kunde sie sieht, und stellen Sie sicher, dass kein Branding und keine Kommentare des Partners in Code, Vorschauen oder E-Mails auftauchen."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Partner für White-Label Shopify-Entwicklung", "to": "/white-label-web-development" },
+    { "label": "Shopify-Entwicklung und Portfolio", "to": "/shopify-development-agency" },
+    { "label": "Stundensätze für Shopify-Entwickler", "to": "/blog/shopify-developer-rates" },
+    { "label": "Umzug von WooCommerce zu Shopify", "to": "/blog/woocommerce-to-shopify-migration" },
+    { "label": "White-Label-Kreativarbeit für Agenturen", "to": "/blog/white-label-creative-for-agencies" },
+    {
+      "label": "Webentwicklung nach Pakistan auslagern",
+      "to": "/blog/how-to-outsource-web-development"
+    },
+    { "label": "WordPress- und Shopify-Service", "to": "/services/wordpress-and-shopify" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Partner Program",
+      "href": "https://www.shopify.com/partners"
+    },
+    {
+      "label": "Shopify Partner Program Agreement",
+      "href": "https://www.shopify.com/partners/terms"
+    },
+    {
+      "label": "Shopify Help Center: Collaborator accounts",
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts"
+    },
+    {
+      "label": "Shopify Help Center: Client transfer stores and collaborations",
+      "href": "https://help.shopify.com/en/partners/dashboard/managing-stores/request-access"
+    },
+    {
+      "label": "Shopify.dev: Shopify CLI for themes",
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/cli"
+    },
+    {
+      "label": "Shopify Help Center: Theme licensing",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "ICO: When is a controller-processor contract needed?",
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/"
+    }
+  ],
+  "cta": {
+    "title": "Sie suchen einen Shopify-Partner, den Sie zuerst testen können?",
+    "body": "Senden Sie uns eine echte Aufgabe, etwa eine individuelle Section oder eine kurze Fehlerliste, zusammen mit Ihrem Briefing und Brand Sheet. Wir erstellen ein Angebot als bezahltes Pilotprojekt, damit Sie die Arbeit vor jedem Kunden-Launch bewerten können."
+  },
+  "translatedAt": "2026-11-30"
+}

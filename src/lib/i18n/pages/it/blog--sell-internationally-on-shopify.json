@@ -1,0 +1,249 @@
+{
+  "kind": "article",
+  "path": "/blog/sell-internationally-on-shopify",
+  "nav": "Vendere all'estero con Shopify",
+  "title": "Vendere all'estero con Shopify: mercati, dazi e IVA",
+  "description": "Vendere all'estero con Shopify Markets in Regno Unito, UE e USA: prezzi locali, DDP o DDU, IOSS a 150 €, IVA UK a 135 £ e de minimis USA a settembre 2026.",
+  "heading": "Come vendere all'estero con Shopify: mercati, dazi e IVA",
+  "intro": "Configurazione di Shopify Markets, prezzi locali, DDP o DDU, IOSS UE a 150 €, IVA britannica a 135 £ e la fine del de minimis negli Stati Uniti, con una checklist per il lancio.",
+  "keyTakeaways": [
+    "Vendere all'estero con Shopify significa avere un solo negozio con Shopify Markets: un mercato per ogni area, con prezzi, valuta, lingua e impostazioni dei dazi propri, supportato dalle registrazioni fiscali corrette.",
+    "Il checkout in valuta locale richiede Shopify Payments o Adyen. I prezzi specifici per mercato e le rettifiche percentuali funzionano con tutti i piani.",
+    "Spedisci DDP quando puoi. Shopify può riscuotere i dazi al checkout se i tuoi prodotti hanno i codici HS e il tuo corriere supporta le etichette DDP; con Managed Markets affidi tutto il lavoro a Global-e come merchant of record.",
+    "Gli ordini UE di 150 € o meno possono usare l'IOSS, e dal 1° luglio 2026 si applica loro un dazio doganale di 3 € per articolo. Per gli ordini britannici di 135 £ o meno il venditore deve registrarsi ai fini dell'IVA britannica e applicarla al checkout.",
+    "A settembre 2026 gli Stati Uniti non hanno più una soglia de minimis esente da dazi: la CBP l'ha sospesa per tutti i paesi dal 29 agosto 2025, quindi ogni pacco diretto negli USA può essere soggetto a dazi."
+  ],
+  "sections": [
+    {
+      "heading": "Come si vende all'estero con Shopify?",
+      "definition": "Gestisci un solo negozio con Shopify Markets, crei un mercato per ogni area (per esempio Regno Unito, UE, USA), imposti prezzi e valute locali, decidi chi paga i dazi (DDP o DDU), ti registri alle imposte richieste da ogni destinazione (IOSS UE, IVA britannica, dazi USA) e traduci le pagine che gli acquirenti leggono prima di pagare.",
+      "paragraphs": [
+        "Questa guida su come vendere all'estero con Shopify è pensata per i brand statunitensi che aprono a Regno Unito e UE, e per i brand britannici o europei che vendono negli Stati Uniti. La configurazione di Shopify è la stessa in entrambe le direzioni. Le regole fiscali no, e tre di esse sono cambiate tra il 2025 e il 2026. Definisci prima imposte e dazi, perché sono loro a determinare i tuoi prezzi."
+      ]
+    },
+    {
+      "heading": "Come si configura Shopify Markets per Regno Unito, UE e USA?",
+      "paragraphs": [
+        "Shopify Markets si trova in Impostazioni > Mercati. Ogni mercato è un gruppo di paesi che condividono valuta, listino prezzi, lingua e dominio. Una prima configurazione sensata ne ha tre: il mercato di casa, un mercato che parla la tua lingua e l'UE come mercato unico, da suddividere per paese in seguito."
+      ],
+      "bullets": [
+        "Crea il mercato e aggiungi i suoi paesi (per un brand statunitense: prima il Regno Unito, poi l'UE).",
+        "Imposta la valuta del mercato e scegli tra conversione automatica e prezzi fissi per prodotto.",
+        "Assegna un dominio o una sottocartella, per esempio example.com/en-gb o example.com/de.",
+        "Pubblica le lingue di cui il mercato ha bisogno e rivedi ogni pagina tradotta prima del lancio.",
+        "Attiva la riscossione di dazi e imposte di importazione per i paesi in cui spedirai DDP.",
+        "Aggiungi codici HS e paese di origine a ogni prodotto che spedirai all'estero.",
+        "Crea tariffe di spedizione specifiche per il mercato invece di copiare quelle nazionali."
+      ]
+    },
+    {
+      "heading": "Valute e prezzi locali: cosa richiede Shopify Payments",
+      "paragraphs": [
+        "La pagina di Shopify sulla [vendita in valuta locale](https://help.shopify.com/en/manual/international/pricing/limitations) è chiara sul limite principale: solo Shopify Payments o Adyen possono addebitare ai clienti l'importo nella loro valuta locale. Gli ordini elaborati da altri provider terzi vengono gestiti nella valuta predefinita del negozio.",
+        "[Shopify Payments è disponibile](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) per le aziende negli Stati Uniti, nel Regno Unito e nella maggior parte dei paesi UE, quindi per i brand a cui si rivolge questa guida è di solito la strada più semplice. La stessa pagina di Shopify precisa che i prezzi dei prodotti specifici per mercato e le rettifiche percentuali dei prezzi sono disponibili con tutti i piani, anche senza Shopify Payments.",
+        "Converti i prezzi, poi arrotondali a mano. Un acquirente britannico legge 42,00 £ come un prezzo e 41,37 £ come una conversione. Includi i costi che esistono solo all'estero: conversione di valuta, imballaggio, resi più costosi ed eventuali dazi che assorbi tu.",
+        "Rivedi i prezzi dei mercati ogni trimestre. Per sapere quali metodi di pagamento attivare in ogni mercato, leggi la nostra guida ai [gateway di pagamento Shopify negli Stati Uniti, nel Regno Unito e nell'UE](/blog/shopify-payment-gateways-us-uk-eu)."
+      ]
+    },
+    {
+      "heading": "Chi paga i dazi: DDP o DDU?",
+      "definition": "Con il DDP (delivered duty paid, reso sdoganato) riscuoti dazi e imposte di importazione al checkout e il cliente non paga nulla alla consegna. Con il DDU o il DAP è il cliente a pagarli all'arrivo del pacco.",
+      "paragraphs": [
+        "La [guida di Shopify su dazi e imposte di importazione](https://help.shopify.com/en/manual/international/duties-and-import-taxes) avverte che la modalità DAP può comportare costi aggiuntivi per il cliente. Una fattura a sorpresa alla porta è la causa dei pacchi rifiutati, quindi per gli ordini dei consumatori di solito vale la pena configurare il DDP.",
+        "Per [riscuotere i dazi al checkout](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties), Shopify richiede i codici HS sui prodotti, un corriere che supporti le etichette DDP se acquisti le etichette tramite Shopify, e che tu non usi lo Shopify Fulfillment Network. Le commissioni di intermediazione doganale del corriere non sono incluse nei dazi calcolati da Shopify, quindi aggiungile alle tariffe di spedizione.",
+        "L'alternativa è [Managed Markets](https://help.shopify.com/en/manual/international/managed-markets/overview), in cui Global-e agisce come merchant of record, cioè il venditore registrato ai fini fiscali. Global-e si registra alle imposte nei paesi in cui vendi e versa dazi e imposte per tuo conto. È disponibile per le aziende negli Stati Uniti continentali e per alcuni negozi in Canada e nel Regno Unito."
+      ],
+      "table": {
+        "caption": "Modi per gestire i dazi su Shopify (commissioni come indicate nel centro assistenza di Shopify, settembre 2026)",
+        "headers": ["Opzione", "Chi gestisce la registrazione fiscale", "Commissione Shopify", "Ideale per"],
+        "rows": [
+          [
+            "Spedizione DDU/DAP",
+            "Il cliente paga alla porta; ti servono comunque IVA britannica o IOSS dove richiesti",
+            "Nessuna",
+            "Testare la domanda con pochi ordini; acquirenti B2B che gestiscono le proprie importazioni"
+          ],
+          [
+            "Riscossione dei dazi al checkout",
+            "Tu (IVA britannica, IOSS, ruolo di importatore negli USA tramite il corriere)",
+            "0,85% dell'ordine con Shopify Payments, 1,5% con altri provider (Shopify indica una tariffa ridotta temporanea dello 0,5%)",
+            "Brand con un commercialista e un corriere configurati per il DDP"
+          ],
+          [
+            "Managed Markets (Global-e)",
+            "Global-e come merchant of record",
+            "3,5% su Basic, Grow e Advanced; 3,25% su Plus; più conversione di valuta ed elaborazione dei pagamenti",
+            "Brand statunitensi e britannici idonei che vogliono un solo partner per imposte, dazi e pagamenti locali"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "IVA UE e IOSS: la soglia dei 150 €",
+      "paragraphs": [
+        "L'UE applica l'IVA a ogni pacco importato, qualunque sia il suo valore. Per le spedizioni di 150 € o meno, lo [sportello unico per le importazioni (IOSS)](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en) ti permette di applicare l'IVA locale dell'acquirente al checkout e di dichiararla con un'unica dichiarazione IOSS, così il pacco viene sdoganato senza che il cliente paghi nulla in più. L'IOSS è facoltativo, e le merci soggette ad accisa sono escluse.",
+        "La maggior parte dei venditori con sede fuori dall'UE, compresi i brand statunitensi, deve nominare un intermediario stabilito nell'UE per registrarsi. La pagina di registrazione della Commissione cita la Norvegia come esempio di eccezione, sulla base di un accordo con l'UE sul recupero dell'IVA. I venditori britannici dovrebbero verificare la propria posizione con un consulente.",
+        "Senza IOSS, l'IVA viene riscossa all'importazione e di solito è il corriere a farla pagare al cliente prima della consegna. Sopra i 150 € l'IOSS non si applica affatto e valgono le normali regole su IVA all'importazione e dazi doganali.",
+        "Nel 2026 conta un'altra novità. Le [indicazioni della Commissione sul dazio forfettario temporaneo](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en) dicono che dal 1° luglio 2026 si applica un dazio doganale di 3 € per articolo (non per pacco) alle spedizioni e-commerce di 150 € o meno, qualunque sia il regime IVA, fino al 1° luglio 2028, quando si applicheranno i normali dazi doganali. Un ordine di tre articoli ora comporta 9 € di dazio prima dell'IVA, quindi tienine conto quando prezzi i bundle."
+      ]
+    },
+    {
+      "heading": "IVA britannica sulle importazioni: la regola dei 135 £",
+      "paragraphs": [
+        "Per le merci spedite da fuori dal Regno Unito direttamente ai consumatori britannici in spedizioni di 135 £ o meno, le [indicazioni di GOV.UK](https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk) dicono che il venditore deve applicare e contabilizzare l'IVA al momento della vendita. Significa registrarsi ai fini dell'IVA britannica, qualunque sia il tuo volume di vendite. Le vendite tramite marketplace online seguono regole diverse, e regali e prodotti soggetti ad accisa sono esclusi.",
+        "Sopra i 135 £ si applicano alla frontiera le normali regole su IVA all'importazione e dogana. Anche l'esenzione dai dazi sotto i 135 £ sta per sparire. Il [documento programmatico del governo sulle importazioni di basso valore](https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk), aggiornato il 13 luglio 2026, dice che la modifica entrerà in vigore al più tardi entro ottobre 2028, in una data fissata da regolamenti. Prevedi dazi su ogni pacco verso il Regno Unito entro due anni."
+      ],
+      "table": {
+        "caption": "Regole sulle importazioni di basso valore nei tre mercati principali, a settembre 2026",
+        "headers": ["Mercato", "Soglia", "IVA o imposta sulle vendite", "Dazio doganale"],
+        "rows": [
+          [
+            "Unione europea",
+            "150 €",
+            "IVA su ogni importazione; al checkout tramite IOSS per 150 € o meno, altrimenti all'importazione",
+            "3 € per articolo sulle spedizioni di 150 € o meno dal 1° luglio 2026 al 1° luglio 2028; dazio normale sopra i 150 €"
+          ],
+          [
+            "Regno Unito",
+            "135 £",
+            "Il venditore si registra e applica l'IVA britannica al checkout per 135 £ o meno; IVA all'importazione sopra",
+            "L'esenzione per 135 £ o meno si applica ancora, sarà eliminata al più tardi entro ottobre 2028"
+          ],
+          [
+            "Stati Uniti",
+            "800 USD (sospesa)",
+            "Nessuna IVA federale; le regole statali sulla sales tax si applicano ai venditori con nexus in uno Stato",
+            "De minimis esente da dazi sospeso per tutti i paesi dal 29 agosto 2025; dazi dovuti a qualsiasi valore"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "De minimis USA nel 2026: cosa devono sapere i brand britannici ed europei",
+      "paragraphs": [
+        "I pacchi di valore pari o inferiore a 800 USD entravano negli Stati Uniti senza dazi. La CBP ha annunciato che la [sospensione per tutti i paesi è entrata in vigore il 29 agosto 2025](https://www.cbp.gov/newsroom/national-media-release/cbp-ready-enforce-end-de-minimis-loophole-securing-borders-and), in attesa di un'abrogazione legislativa definitiva prevista per il 1° luglio 2027.",
+        "Le [FAQ della CBP sull'e-commerce](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs), aggiornate l'ultima volta il 2 settembre 2026, dicono che la sospensione riguarda le merci di valore pari o inferiore a 800 USD che arrivano con qualsiasi modalità, compresa la rete postale internazionale. Tutti i dazi, le imposte e le tariffe applicabili sono dovuti in base a classificazione, paese di origine e valore. Il 24 luglio 2026 è entrata in vigore una nuova procedura di dichiarazione semplificata per la posta.",
+        "Per un brand britannico o europeo, ogni ordine verso gli USA ora può essere soggetto a dazi, con il corriere o lo spedizioniere doganale che gestisce la dichiarazione. Le aliquote dei dazi sulle importazioni negli USA sono cambiate più volte dal 2025, quindi chiedi al tuo corriere l'aliquota attuale per i tuoi cinque codici HS principali prima di fissare i prezzi per gli USA, e ricontrollale prima di ogni periodo di picco.",
+        "La sales tax statunitense è un'altra cosa: non esiste un'IVA federale, ma gli Stati fissano le proprie regole, e i venditori a distanza possono dovere l'imposta in uno Stato quando le vendite lì superano la sua soglia. Chiedi presto a un consulente fiscale statunitense."
+      ]
+    },
+    {
+      "heading": "Traduzione, domini e fiducia locale",
+      "paragraphs": [
+        "Le [impostazioni della lingua di Shopify](https://help.shopify.com/en/manual/international/languages) ti permettono di pubblicare fino a 20 lingue con i piani Basic, Grow e Advanced, e fino a 30 con Shopify Plus. Le lingue vengono assegnate per mercato tramite sottocartelle (example.com/de) o sottodomini (de.example.com), e Shopify aggiunge i tag hreflang e include le lingue pubblicate nella sitemap.",
+        "Considera la traduzione automatica una bozza. Fai rivedere da un madrelingua titoli dei prodotti, indicazioni sulle taglie, avvisi del checkout e politica di reso.",
+        "Le pagine in inglese britannico e statunitense che differiscono solo per la valuta hanno bisogno di hreflang e canonical corretti; leggi la nostra nota sugli [URL duplicati delle collezioni Shopify](/blog/shopify-duplicate-content-collection-urls)."
+      ],
+      "bullets": [
+        "Taglie in pollici e in centimetri, con la conversione tra taglie britanniche, europee e statunitensi dove differiscono.",
+        "Stime di consegna per paese nella pagina prodotto, non solo al checkout.",
+        "Una frase chiara sui dazi: «Dazi e imposte inclusi» (DDP) oppure «Potresti pagare oneri di importazione alla consegna» (DDU)."
+      ]
+    },
+    {
+      "heading": "Spedizioni e resi oltre confine",
+      "paragraphs": [
+        "La scelta del corriere segue la tua decisione sui dazi. La guida di Shopify sui dazi elenca i corrieri che supportano le etichette DDP acquistate tramite Shopify, tra cui DHL Express e DHL eCommerce. Se usi un tuo account corriere o un 3PL, fatti confermare per iscritto che spedisce DDP verso ogni destinazione.",
+        "I resi sono il punto in cui i margini internazionali spariscono. Prima del lancio scegli tra resi gratuiti, un indirizzo di reso locale tramite il corriere o il 3PL, un buono d'acquisto o un rimborso senza reso sotto un certo valore, e fai in modo che ogni pagina dica la stessa cosa.",
+        "Anche le frodi cambiano quando inizi a spedire all'estero. La nostra guida per [ridurre chargeback e frodi su Shopify](/blog/reduce-shopify-chargebacks-and-fraud) spiega quali controlli conviene aggiungere prima di aprire nuovi paesi."
+      ]
+    },
+    {
+      "heading": "Checklist di lancio per il tuo primo mercato internazionale",
+      "paragraphs": ["Apri un mercato, fai passare ordini reali, poi aggiungi il successivo."],
+      "bullets": [
+        "Mercato creato con i suoi paesi, valuta, dominio o sottocartella e lingua.",
+        "Prezzi impostati e arrotondati per mercato, con i costi esteri inclusi.",
+        "Shopify Payments (o Adyen) attivo, così gli acquirenti pagano nella propria valuta.",
+        "Codici HS e paese di origine su ogni prodotto che spedirai all'estero.",
+        "DDP o DDU deciso per ogni mercato, con la frase sui dazi nelle pagine prodotto, carrello e conferma.",
+        "Registrazioni fiscali in ordine: IVA britannica per ordini di 135 £ o meno, IOSS (con un intermediario se necessario) per ordini UE di 150 € o meno e un piano per i dazi USA.",
+        "Corriere confermato per il DDP verso ogni destinazione, con tempi di transito per iscritto.",
+        "Traduzioni riviste da un madrelingua; hreflang verificato nel codice sorgente della pagina.",
+        "Politica di reso internazionale pubblicata e un reso di prova completato.",
+        "Cinque ordini di prova completati dall'inizio alla fine: pagamento, etichetta, email di tracciamento, consegna e rimborso."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Prima di attivare un mercato per un cliente, facciamo ordini di prova dall'interno di quel mercato con una VPN e una carta reale, poi leggiamo il checkout come farebbe un cliente: la valuta su ogni riga, la formulazione sui dazi, la stima di consegna e l'email di conferma dell'ordine. Cerchiamo piccole cose, come un simbolo del dollaro scritto a mano in uno snippet del tema o una tariffa di spedizione copiata dal mercato di casa. Chiediamo anche al commercialista del cliente di confermare per iscritto la configurazione di IVA britannica, IOSS e dazi USA prima del lancio. Questo è un consiglio di processo, non una consulenza fiscale."
+      }
+    },
+    {
+      "heading": "Quando un solo negozio non basta",
+      "paragraphs": [
+        "Un negozio con Markets basta alla maggior parte dei brand. Un secondo negozio ha senso quando un'area richiede una diversa entità legale, un diverso provider di pagamento o un catalogo diverso. Per esigenze complesse su più aree, uno [sviluppo Shopify headless](/blog/headless-shopify-commerce-guide) è un'altra strada, anche se raramente è il primo passo.",
+        "Se vendi anche all'ingrosso all'estero, lo stesso negozio può servire i clienti professionali con prezzi separati; leggi la nostra guida a [Shopify B2B senza Shopify Plus](/blog/shopify-b2b-without-shopify-plus). Il [team WordPress e Shopify](/services/wordpress-and-shopify) di Pixel2Tech configura mercati, prezzi, traduzioni e pagine prodotto per i brand che si espandono tra Stati Uniti, Regno Unito e UE."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Mi serve un negozio Shopify separato per ogni paese?",
+      "a": "Di solito no. Shopify Markets permette a un solo negozio di vendere in molti paesi con prezzi, valute, lingue e domini separati per mercato. Un secondo negozio ha senso quando un'area richiede una diversa entità legale, un diverso provider di pagamento o un catalogo molto diverso. Parti con un negozio e separalo solo quando gestire i mercati insieme crea più lavoro di quanto ne faccia risparmiare."
+    },
+    {
+      "q": "Devo registrarmi ai fini dell'IVA britannica per vendere ai clienti nel Regno Unito?",
+      "a": "Se vendi merci da fuori dal Regno Unito direttamente ai consumatori britannici in spedizioni di 135 £ o meno, le indicazioni di GOV.UK dicono che devi applicare e contabilizzare l'IVA britannica al momento della vendita, il che significa registrarti ai fini dell'IVA britannica. Le vendite tramite marketplace online seguono regole diverse. Sopra i 135 £, IVA all'importazione e dazi vengono invece gestiti alla frontiera."
+    },
+    {
+      "q": "Cos'è l'IOSS e serve ai venditori statunitensi?",
+      "a": "L'IOSS è lo sportello unico per le importazioni dell'UE. Permette ai venditori di applicare l'IVA UE al checkout sulle spedizioni importate di 150 € o meno, così i clienti non pagano nulla alla consegna. È facoltativo, ma senza IOSS l'IVA viene riscossa all'importazione, di solito dal cliente. La maggior parte dei venditori con sede fuori dall'UE, compresi i brand statunitensi, ha bisogno di un intermediario stabilito nell'UE per registrarsi."
+    },
+    {
+      "q": "Esiste ancora un limite di 800 USD esente da dazi per i pacchi verso gli Stati Uniti?",
+      "a": "No, non a settembre 2026. La CBP ha sospeso il trattamento de minimis esente da dazi per le spedizioni da tutti i paesi a partire dal 29 agosto 2025, per le merci di valore pari o inferiore a 800 USD con qualsiasi modalità, posta compresa. Un'abrogazione legislativa definitiva è prevista per il 1° luglio 2027. I dazi ora dipendono da classificazione, paese di origine e valore di ogni prodotto."
+    },
+    {
+      "q": "Devo spedire DDP o DDU ai clienti internazionali?",
+      "a": "Per gli ordini dei consumatori il DDP è di solito la scelta migliore. Il cliente paga dazi e imposte al checkout e nulla alla consegna, il che riduce i pacchi rifiutati e le richieste all'assistenza. Il DDU costa meno da configurare e può funzionare per testare la domanda o per acquirenti business che gestiscono le proprie importazioni, ma dichiaralo chiaramente nella pagina prodotto, nel carrello e nella conferma d'ordine."
+    },
+    {
+      "q": "Shopify può far pagare i clienti in euro o in sterline?",
+      "a": "Sì, se usi Shopify Payments o Adyen. Shopify supporta il checkout in valuta locale solo tramite questi due provider; gli altri provider di pagamento elaborano gli ordini nella valuta predefinita del negozio. I prezzi specifici per mercato e le rettifiche percentuali dei prezzi sono disponibili con tutti i piani, quindi puoi impostare i prezzi per UE e Regno Unito anche prima di attivare il checkout in valuta locale."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Servizi WordPress e Shopify", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Gateway di pagamento Shopify negli Stati Uniti, nel Regno Unito e nell'UE",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Ridurre chargeback e frodi su Shopify",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    { "label": "Shopify B2B senza Shopify Plus", "to": "/blog/shopify-b2b-without-shopify-plus" },
+    { "label": "Guida a Shopify headless", "to": "/blog/headless-shopify-commerce-guide" }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: riscuotere dazi e imposte di importazione internazionali al checkout",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Shopify Help Center: panoramica di Managed Markets",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/overview"
+    },
+    {
+      "label": "Commissione europea: indicazioni sul dazio forfettario temporaneo sulle importazioni di basso valore",
+      "href": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+      "label": "Commissione europea, VAT One Stop Shop: registrazione al regime di importazione (IOSS)",
+      "href": "https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en"
+    },
+    {
+      "label": "GOV.UK: VAT and overseas goods sold directly to customers in the UK",
+      "href": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+    },
+    {
+      "label": "U.S. Customs and Border Protection: FAQ sull'e-commerce",
+      "href": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+    }
+  ],
+  "cta": {
+    "title": "Stai aprendo il tuo primo mercato estero?",
+    "body": "Dicci in quale paese vuoi vendere e cosa vendi. Configuriamo in Shopify il mercato, i prezzi locali, le traduzioni e le impostazioni dei dazi, e ti segnaliamo le registrazioni fiscali da confermare con il tuo commercialista prima del lancio."
+  },
+  "translatedAt": "2026-11-30"
+}

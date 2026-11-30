@@ -1,0 +1,297 @@
+{
+  "kind": "article",
+  "path": "/blog/how-to-outsource-web-development",
+  "nav": "Webentwicklung auslagern",
+  "title": "Webentwicklung auslagern: Leitfaden für USA, UK und EU",
+  "description": "Webentwicklung auslagern aus den USA, UK oder der EU: Sätze vergleichen, Anbieter prüfen, Code besitzen, DSGVO regeln, Zahlungsweg und Zeitzonen planen.",
+  "heading": "Webentwicklung auslagern: ein Leitfaden für Unternehmen in den USA, Großbritannien und der EU",
+  "intro": "So lagern Sie Webentwicklung aus den USA, Großbritannien oder der EU aus: Stundensätze vergleichen, Anbieter prüfen, den Code besitzen, die DSGVO einhalten, einen Zahlungsweg wählen und Zeitzonen planen.",
+  "disclosure": "Pixel2Tech ist ein Design- und Entwicklungsstudio in Lahore, Pakistan, das mit Kunden in den USA, Großbritannien, Kanada und der EU arbeitet und die hier besprochenen Leistungen in der Webentwicklung anbietet.",
+  "keyTakeaways": [
+    "Lagern Sie Webentwicklung aus, wenn der Umfang schriftlich festgehalten ist und eine Person auf Ihrer Seite Arbeit prüfen und Fragen innerhalb eines Arbeitstags beantworten kann.",
+    "Vergleichen Sie die Gesamtkosten für ein klar definiertes Ergebnis. Der BLS-Median für US-Webentwickler lag im Mai 2025 bei 92.650 $ im Jahr vor Zusatzleistungen, und die meisten US-Agenturen auf Clutch nannten im September 2026 100 bis 199 $ pro Stunde.",
+    "Klären Sie die Überschneidung der Zeitzonen vor der Unterschrift. Ein Team in UTC+5 teilt den Großteil eines britischen oder europäischen Arbeitstags, während Kunden an der US-Ostküste meist zwei oder drei Stunden bekommen.",
+    "Nehmen Sie eine unterschriebene Übertragung des Urheberrechts in den Vertrag auf, führen Sie Repository, Domain und Hosting auf den Namen Ihres Unternehmens und unterschreiben Sie einen Auftragsverarbeitungsvertrag, wenn das Team personenbezogene Daten sieht.",
+    "Prüfen Sie das abrechnende Unternehmen, Live-Projekte und eine Referenz, und bezahlen Sie dann einen kleinen Testauftrag auf Ihrem echten Tech-Stack, bevor Sie sich auf ein vollständiges Projekt festlegen."
+  ],
+  "sections": [
+    {
+      "heading": "Wann sollten Sie Webentwicklung auslagern?",
+      "definition": "Lagern Sie Webentwicklung aus, wenn der Umfang schriftlich festgehalten ist, jemand auf Ihrer Seite Arbeit prüfen und innerhalb eines Tages antworten kann und niedrigere Sätze für Sie wichtiger sind als ein Entwickler, der den ganzen Tag erreichbar ist. Das funktioniert gut für Marketing-Websites, Onlineshops, Feature-Entwicklung und Wartung. Schlecht läuft es bei vagen Projekten und bei Teams, die erwarten, dass ein Entwickler innerhalb von Minuten in einem Call ist.",
+      "paragraphs": [
+        "Die meisten Probleme beim Auslagern beginnen mit einem dünnen Briefing oder einer übersprungenen Prüfung. Das Land des Anbieters zählt weniger. Die Prüfungen in diesem Leitfaden gelten für jedes Offshore-Team in der Webentwicklung und genauso für ein Studio in Ihrer eigenen Stadt, wenn Sie Webentwicklung auslagern.",
+        "Am besten passen eine Marketing-Website oder ein Shopify-Shop mit freigegebenem Design, Feature-Entwicklung in einer bestehenden Codebasis, Wartung von WordPress oder Shopify und interne Tools mit einer festgelegten Liste von Ansichten. Agenturen kaufen externe Kapazität oft als White-Label-Produktion ein: Der Anbieter baut, und die Agentur behält die Kundenbeziehung. Unsere Seite zur [White-Label-Webentwicklung](/white-label-web-development) erklärt, wie wir damit umgehen.",
+        "Wenn noch nichts schriftlich festgehalten ist, beginnen Sie mit dem Briefing. Unser Leitfaden, wie Sie [ein Website-Briefing für genaue Angebote schreiben](/blog/website-brief-accurate-developer-quotes), listet die Seiten, Funktionen und Entscheidungen auf, die ein Entwickler vor einem Angebot braucht. Ein klares Briefing macht jedes der Gespräche mit Anbietern unten kürzer."
+      ]
+    },
+    {
+      "heading": "Was kostet Offshore-Webentwicklung im Vergleich zu einer Einstellung vor Ort?",
+      "definition": "Offshore-Studios berechnen meist einen niedrigeren Stundensatz als Agenturen in den USA, Großbritannien oder Westeuropa. Der faire Vergleich sind die Gesamtkosten für dasselbe Ergebnis, einschließlich Projektmanagement, Qualitätssicherung und Ihrer eigenen Zeit für die Abnahme.",
+      "paragraphs": [
+        "Die Tabelle sammelt öffentliche Zahlen, die Sie prüfen können. Löhne sind reine Löhne. Der [BLS](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm)-Median für US-Webentwickler und Digitaldesigner entspricht 47,85 $ pro Stunde, vor Zusatzleistungen, Lohnsteuern, Ausstattung und Managementzeit. Firmen geben ihre Stundensatzspannen auf Clutch selbst an und aktualisieren sie im Lauf der Zeit. Lesen Sie sie deshalb als Spannen.",
+        "Clutch hat außerdem ein Verzeichnis für jedes Land. Öffnen Sie das Verzeichnis für den Anbieter, den Sie in Betracht ziehen, und vergleichen Sie seine Stundensatzspannen mit den lokalen Zeilen unten. Bitten Sie dann jeden Anbieter auf Ihrer Shortlist, dasselbe Briefing zu bepreisen.",
+        "Dieselben Faktoren bewegen jedes Angebot, ob offshore oder vor Ort. Erfahrungsstufe, Tech-Stack, Projektmanagement, Qualitätssicherung und die Frage, ob Design enthalten ist, verändern den Preis. Eine individuelle Entwicklung mit React oder Laravel kostet pro Stunde mehr als die Einrichtung eines Themes, und ein niedriger Stundensatz auf einen vagen Umfang kann trotzdem zu einer hohen Rechnung führen. Unser Leitfaden zum [Vergleich von Angeboten für Website-Entwicklung](/blog/compare-website-development-quotes) geht den Vergleich Zeile für Zeile durch."
+      ],
+      "table": {
+        "caption": "Veröffentlichte Kostenrichtwerte, geprüft im September 2026. Umgerechnete Zahlen nutzen die EZB-Referenzkurse vom 25. September 2026 (etwa 1,33 $ pro Pfund und 1,14 $ pro Euro), gerundet.",
+        "headers": ["Option", "Veröffentlichte Zahl (USD)", "Ca. GBP / EUR", "Was enthalten ist"],
+        "rows": [
+          [
+            "Festangestellter Webentwickler in den USA",
+            "Median 92.650 $ im Jahr (BLS, Mai 2025)",
+            "Etwa 69.900 £ / 81.300 €",
+            "Nur Lohn, vor Zusatzleistungen und Lohnsteuern"
+          ],
+          [
+            "Festangestellter Webentwickler in Großbritannien",
+            "Etwa 62.900 $ im Jahr (umgerechnet)",
+            "Median der ausgeschriebenen Gehälter 47.500 £ (ITJobsWatch); etwa 55.200 €",
+            "Ausgeschriebene Gehälter, vor Arbeitgeberkosten"
+          ],
+          [
+            "US-Agenturen im US-Verzeichnis von Clutch",
+            "Die meisten nennen 100 bis 199 $ pro Stunde",
+            "Etwa 75 bis 150 £ / 88 bis 175 € pro Stunde",
+            "Agentursatz mit Projektmanagement und Qualitätssicherung"
+          ],
+          [
+            "Deutsche Agenturen im Deutschland-Verzeichnis von Clutch",
+            "Die meisten nennen 50 bis 99 $ pro Stunde",
+            "Etwa 38 bis 75 £ / 44 bis 87 € pro Stunde",
+            "Agentursatz"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Freelancer, Studio oder festes Team: was sollten Sie beauftragen?",
+      "paragraphs": [
+        "Ein Freelancer ist der günstigste Weg, eine einzelne Aufgabe zu erledigen, aber Sie werden zum Projektmanager, zum Tester und zum Plan B. Ein Studio kostet pro Stunde mehr, weil der Preis Design, Tests, Projektmanagement und einen zweiten Entwickler enthält, der einspringen kann. Ein fester Entwickler auf Monatsbasis liegt dazwischen. Sie bekommen die volle Aufmerksamkeit einer Person und halten die Aufgabenliste gefüllt.",
+        "Wenn Sie das fertige Ergebnis nicht auf einer Seite beschreiben können, sind Sie nicht bereit für ein Festpreisprojekt. Bezahlen Sie eine kurze Discovery-Phase, die Ihre Notizen in eine Sitemap, eine Funktionsliste und eine Schätzung verwandelt, und wählen Sie das Modell danach."
+      ],
+      "table": {
+        "caption": "Modelle der Zusammenarbeit für ausgelagerte Webentwicklung",
+        "headers": ["Modell", "Am besten für", "Sie steuern", "Hauptrisiko"],
+        "rows": [
+          [
+            "Freelancer über einen Marktplatz",
+            "Kleine Korrekturen, einzelne Funktionen, Anpassungen am Theme",
+            "Umfang, Tests, Deployment, Backups",
+            "Sie hängen von einer Person ab, falls sie verschwindet oder ausgelastet ist"
+          ],
+          [
+            "Studio-Projekt (fester Umfang)",
+            "Eine neue Website oder ein Redesign mit klarem Briefing",
+            "Freigaben und Feedback bei jedem Meilenstein",
+            "Änderungswünsche kosten extra, wenn das Briefing dünn war"
+          ],
+          [
+            "Fester Entwickler oder festes Team (monatlich)",
+            "Laufende Produktarbeit, Wartung, ein Backlog, das nie leer wird",
+            "Prioritäten und Wochenplanung",
+            "Sie zahlen für Leerlauf, wenn Sie das Backlog nicht gefüllt halten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wie viel Überschneidung der Zeitzonen bekommen Sie?",
+      "definition": "Die Überschneidung ist die Zahl der Arbeitsstunden, die Sie und der Anbieter jeden Tag teilen. Berechnen Sie sie aus beiden UTC-Abständen und prüfen Sie, ob eine der beiden Seiten die Uhren auf Sommerzeit umstellt.",
+      "paragraphs": [
+        "In Großbritannien und der EU wurden die Uhren am 25. Oktober 2026 zurückgestellt, in den USA am 1. November 2026. Vorgestellt werden sie wieder am 14. März 2027 in den USA und am 28. März 2027 in Großbritannien und der EU. Wenn das Land des Anbieters keine Sommerzeit nutzt, ist der Abstand zu Ihnen im Winter eine Stunde größer als im Sommer.",
+        "Als Rechenbeispiel: Unser eigenes Team arbeitet das ganze Jahr in UTC+5. Kunden in Großbritannien und Europa teilen mit einem Team in UTC+5 den Großteil eines Arbeitstags. Kunden an der US-Ostküste bekommen zwei bis drei Stunden Live-Überschneidung, wenn das Team mit verschobenen Arbeitszeiten arbeitet, etwa von 12 bis 21 Uhr Ortszeit. Kunden an der Westküste bekommen meist einen frühen Call und wickeln den Rest schriftlich ab. Fragen Sie jeden Anbieter, zu welchen Zeiten die Entwickler arbeiten, nicht, zu welchen Zeiten der Vertrieb E-Mails beantwortet."
+      ],
+      "table": {
+        "caption": "Was ein Kundentermin um 9:00 Uhr für ein Team in UTC+5 bedeutet",
+        "headers": [
+          "Stadt des Kunden",
+          "Abstand im Winter",
+          "Abstand im Sommer",
+          "9:00 Uhr Kundenzeit in UTC+5"
+        ],
+        "rows": [
+          ["New York (ET)", "10 Stunden", "9 Stunden", "19:00 Uhr im Winter, 18:00 Uhr im Sommer"],
+          ["Los Angeles (PT)", "13 Stunden", "12 Stunden", "22:00 Uhr im Winter, 21:00 Uhr im Sommer"],
+          ["London (UK)", "5 Stunden", "4 Stunden", "14:00 Uhr im Winter, 13:00 Uhr im Sommer"],
+          [
+            "Berlin, Paris (MEZ)",
+            "4 Stunden",
+            "3 Stunden",
+            "13:00 Uhr im Winter, 12:00 Uhr im Sommer"
+          ]
+        ]
+      },
+      "bullets": [
+        "US-Ostküste. Ein kurzer Call um 9:00 Uhr ET, der Entwickler arbeitet bis in seinen Abend, und am nächsten Morgen liegt ein Demo-Link in Ihrem Postfach.",
+        "US-Westküste. Zu Beginn Ihres Tages wartet ein schriftliches Update, dazu ein wöchentlicher Live-Call und alle anderen Fragen in einem gemeinsamen Tracker.",
+        "Großbritannien und Europa. Sie überschneiden sich während des Großteils Ihres Arbeitstags, sodass sich tägliche Stand-ups leicht planen lassen."
+      ]
+    },
+    {
+      "heading": "Wie prüfen Sie einen Offshore-Anbieter für Webentwicklung?",
+      "paragraphs": [
+        "Prüfen Sie jeden Anbieter auf Ihrer Shortlist anhand derselben Checkliste. So vergleichen Sie Belege statt Verkaufsgespräche."
+      ],
+      "bullets": [
+        "Live-URLs, keine Screenshots. Öffnen Sie drei Websites aus dem Portfolio auf Ihrem Smartphone und fragen Sie genau, was das Team an jeder gebaut hat.",
+        "Ein Referenzgespräch mit einem früheren Kunden in Ihrem Land. Fragen Sie, wie das Team mit einer verpassten Frist oder einem Fehler nach dem Launch umgegangen ist.",
+        "Das abrechnende Unternehmen. Fragen Sie, welche juristische Person den Vertrag unterschreibt und Ihnen Rechnungen stellt und wo sie registriert ist. Gegen dieses Unternehmen können Sie den Vertrag durchsetzen.",
+        "Handelsregistereintrag. Fragen Sie nach dem Nachweis aus dem nationalen Unternehmensregister des Anbieters und prüfen Sie, ob der rechtliche Name mit Vertrag und Bankverbindung übereinstimmt.",
+        "Wer den Code schreibt. Lassen Sie sich Namen und Rollen der Personen in Ihrem Projekt nennen und fragen Sie, ob Teile der Arbeit an Subunternehmer gehen.",
+        "Zugang zu Repository und Hosting. Klären Sie, dass der Code in Ihrer GitHub- oder GitLab-Organisation liegt und Sie ab dem ersten Tag Admin-Zugang zum Hosting haben.",
+        "Umgang mit Daten. Fragen Sie, ob das Team Zugriff auf Kundendaten braucht und ob es Ihren Auftragsverarbeitungsvertrag unterschreibt.",
+        "Ein bezahlter Testauftrag. Bezahlen Sie ein echtes Arbeitspaket, etwa ein Template oder eine Integration, und beurteilen Sie Code, Kommunikation und Termintreue zusammen."
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Wenn ein Kunde uns um einen Testauftrag bittet, schlagen wir eine Aufgabe auf seinem echten Tech-Stack vor, etwa ein Produkt-Template oder ein Formular, das an sein CRM angebunden ist, mit einem Umfang von einigen Tagen statt einigen Stunden. Ein winziger Test zeigt nur, ob jemand programmieren kann. Eine kleine echte Aufgabe zeigt, ob jemand die richtigen Fragen stellt, Risiken früh anspricht und zum zugesagten Termin liefert."
+      }
+    },
+    {
+      "heading": "Wem gehört der Code, und was verlangt die DSGVO?",
+      "definition": "Der Code gehört Ihnen nur, wenn ein unterschriebener, schriftlicher Vertrag ihn auf Sie überträgt. Wenn das Team personenbezogene Daten von Personen in Großbritannien oder der EU verarbeitet, brauchen Sie außerdem einen Auftragsverarbeitungsvertrag und eine rechtmäßige Grundlage für die Datenübermittlung.",
+      "paragraphs": [
+        "In den USA zählt externe Arbeit nur dann als „work made for hire“, wenn sie in eine der neun Kategorien in [17 U.S.C. § 101](https://www.law.cornell.edu/uscode/text/17/101) fällt und beide Seiten eine schriftliche Vereinbarung darüber unterschreiben. Website-Code passt selten in diese Kategorien. Sorgfältige Verträge ergänzen deshalb eine Übertragung. Nach Section 204(a) des Copyright Act ist eine Übertragung von Eigentum unwirksam, wenn der Rechteinhaber sie nicht schriftlich unterschreibt.",
+        "In Großbritannien ist nach Section 11 des Copyright, Designs and Patents Act 1988 der Urheber der erste Inhaber des Urheberrechts, und die Regel für Arbeitgeber gilt nicht für externe Auftragnehmer. [Section 90(3)](https://www.legislation.gov.uk/ukpga/1988/48/section/90) sagt, dass eine Übertragung nur wirksam ist, wenn der Übertragende sie schriftlich unterschreibt. Die Regeln in der EU unterscheiden sich je nach Mitgliedstaat. Lassen Sie die Klausel deshalb von einem Anwalt vor Ort prüfen. Fordern Sie in jedem Fall eine Übertragung aller Arbeitsergebnisse bei Zahlung plus eine Lizenz für alle Tools, die der Anbieter bereits besaß und wiederverwendet.",
+        "Wenn der Anbieter Formulareinsendungen, Kundendatensätze oder eine Kopie Ihrer Produktionsdatenbank sehen kann, ist er Ihr Auftragsverarbeiter. Art. 28 DSGVO verlangt einen Vertrag, der Ihre dokumentierten Weisungen, die Vertraulichkeit der Mitarbeiter, Sicherheit, die Genehmigung von Unterauftragsverarbeitern, Unterstützung bei Anfragen betroffener Personen, Löschung oder Rückgabe der Daten und Prüfungen abdeckt.",
+        "Prüfen Sie, ob das Land des Anbieters auf der Liste der Angemessenheitsbeschlüsse der Europäischen Kommission steht. Wenn nicht, brauchen Unternehmen in der EU eine Garantie wie die Standardvertragsklauseln der Kommission. Unternehmen in Großbritannien nutzen das International Data Transfer Agreement des ICO oder das UK Addendum, dazu eine Bewertung des Übermittlungsrisikos. Anonymisierte Staging-Daten sind die einfachste Maßnahme, denn dann verlassen personenbezogene Daten Ihre Systeme nie. Das ist eine allgemeine Information, keine Rechtsberatung."
+      ]
+    },
+    {
+      "heading": "Wie bezahlen Sie ein Offshore-Entwicklungsteam?",
+      "paragraphs": [
+        "Die üblichen Wege sind eine internationale Banküberweisung, Payoneer oder Wise. [Payoneer](https://www.payoneer.com/solutions/receive-payments/) gibt Anbietern lokale Empfangsdaten in mehreren Währungen, sodass Kunden je nach Standort per ACH, Überweisung, lokaler Banküberweisung oder Karte zahlen können. Wise zahlt in der Währung des Anbieters auf dessen lokales Bankkonto aus. Vergleichen Sie Wechselkurs und Gebühr jedes Wegs, bevor Sie sich entscheiden.",
+        "Wenn Sie eine Rechnung über Stripe möchten, prüfen Sie das Land des Anbieters auf der [Verfügbarkeitsliste von Stripe](https://stripe.com/global). Ein Anbieter in einem nicht unterstützten Land kann nur über ein Unternehmen, das in einem unterstützten Land registriert ist, über Stripe abrechnen. Wenn Sie eine Stripe-Rechnung bekommen, prüfen Sie, ob das Unternehmen darauf mit Ihrem Vertrag übereinstimmt.",
+        "Für Käufer in Großbritannien [wendet HMRC das Reverse-Charge-Verfahren an](https://www.gov.uk/vat-on-services-from-abroad), wenn Ihr Unternehmen Dienstleistungen von außerhalb Großbritanniens bezieht. Sie erfassen die Umsatzsteuer in Ihrer eigenen Erklärung, und sie gleicht sich meist auf null aus, sofern Ihr Unternehmen nicht teilweise steuerbefreit ist. Unternehmen in der EU sollten ihren Steuerberater fragen, wie ihr Land Dienstleistungen von außerhalb der EU behandelt."
+      ],
+      "bullets": [
+        "Zahlen Sie nach Meilensteinen, mit einer Anzahlung zum Start und Zahlungen bei Designfreigabe, Abnahme auf Staging und Launch.",
+        "Knüpfen Sie jede Zahlung an etwas, das Sie anklicken können, etwa einen Staging-Link oder einen gemergten Pull Request.",
+        "Vereinbaren Sie vor Arbeitsbeginn die Rechnungswährung (USD, GBP oder EUR) und wer die Überweisungsgebühren trägt.",
+        "Halten Sie die Schlusszahlung bis zur vollständigen Übergabe so hoch, dass sie zählt."
+      ]
+    },
+    {
+      "heading": "Wie steuern Sie das Projekt Woche für Woche?",
+      "paragraphs": [
+        "Offshore-Projekte laufen über Schriftliches. Einigen Sie sich auf einen Tracker (Jira, Linear, Trello oder GitHub Issues), einen Chat-Kanal und eine feste wöchentliche Demo. Halten Sie jede Entscheidung aus einem Call noch am selben Tag im Tracker fest, sonst gilt sie als nicht getroffen.",
+        "Bestehen Sie auf einer Staging-Umgebung, die die Produktion abbildet. Jede Funktion geht zuerst auf Staging, Sie geben sie dort frei, und erst dann geht sie live. Machen Sie die Abnahme durch die Qualitätssicherung zu einem benannten Schritt mit einer Checkliste, die mobile Layouts, Formulare, Tracking-Events, Ladezeit und grundlegende Barrierefreiheit abdeckt.",
+        "Planen Sie Feiertage auf beiden Seiten ein. Manche Feiertage folgen dem Mondkalender und verschieben sich jedes Jahr, und Teams in den USA, Großbritannien und Europa arbeiten Ende Dezember langsamer, US-Teams auch rund um Thanksgiving. Fragen Sie beim Kickoff nach dem Feiertagskalender des Anbieters und halten Sie Launch-Termine aus diesen Wochen heraus."
+      ],
+      "subsections": [
+        {
+          "heading": "Checkliste zur Übergabe vor der Schlusszahlung",
+          "paragraphs": [
+            "Das Projekt endet mit der Übergabe, nicht mit dem Launch. Halten Sie die Schlusszahlung zurück, bis jemand auf Ihrer Seite jeden Punkt unten geprüft und getestet hat."
+          ],
+          "bullets": [
+            "Das Repository liegt in Ihrer Organisation, mit einer README, die erklärt, wie das Projekt läuft und deployt wird.",
+            "Sie haben Admin-Zugang zu Hosting, Domain-Registrar, DNS, Analytics, Search Console und kostenpflichtigen Plugins, alles unter der E-Mail-Adresse Ihres Unternehmens.",
+            "Sie haben eine Liste aller externen Dienste, von denen die Website abhängt, und wer jeden davon bezahlt.",
+            "Backups laufen nach Zeitplan, und jemand hat eine Testwiederherstellung durchgeführt.",
+            "Sie haben den Zugriff des Anbieters auf personenbezogene Daten entfernt oder eingeschränkt, wie es Ihr Auftragsverarbeitungsvertrag verlangt."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was sind die Warnsignale, und wie sieht Ihr Ausstiegsplan aus?",
+      "paragraphs": [
+        "Treten Sie auf die Bremse oder gehen Sie, wenn Sie vor der Unterschrift eines dieser Signale sehen."
+      ],
+      "bullets": [
+        "Keine Live-URLs oder Referenzen, oder Referenzen, die nicht sagen können, was das Team gebaut hat.",
+        "Ein Festpreisangebot innerhalb einer Stunde auf ein Briefing von einem Absatz, ohne eine einzige Rückfrage.",
+        "Das Angebot, Ihre Domain oder Ihr Hosting auf den Namen des Anbieters zu registrieren, „um es einfacher zu machen“.",
+        "Kein Zugang zum Repository bis zur Schlusszahlung.",
+        "Ein Vertrag oder eine Rechnung von einem Unternehmen, das niemand benennen oder ausfindig machen kann.",
+        "Druck, den vollen Betrag im Voraus zu zahlen."
+      ],
+      "subsections": [
+        {
+          "heading": "Verankern Sie den Ausstiegsplan im Vertrag",
+          "paragraphs": [
+            "Halten Sie schriftlich fest, was passiert, wenn die Zusammenarbeit endet. Der Anbieter übergibt Repository, Zugangsdaten und Dokumentation innerhalb einer festgelegten Zahl von Tagen, löscht Ihre Daten oder gibt sie zurück, und Sie zahlen nur für abgenommene Arbeit. Wenn der Code bereits in Ihrer eigenen GitHub-Organisation liegt und die Konten auf Ihren Namen laufen, ist der Großteil des Ausstiegs schon erledigt. Unsere [Checkliste zum Website-Eigentum](/blog/website-ownership-checklist) listet jedes Konto auf, das Sie prüfen sollten."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wo Pixel2Tech passt",
+      "paragraphs": [
+        "Wir sind ein Studio mit eigenem Team, das Marketing-Websites, Shopify- und WordPress-Shops und individuelle Plattformen für Kunden in den USA, Großbritannien, Kanada und der EU baut. Nach einem kostenlosen Scoping-Gespräch schicken wir ein schriftliches Festpreisangebot, vereinbaren die gemeinsamen Arbeitszeiten vorab und richten jedes Konto auf Ihren Namen ein. Sehen Sie sich unseren Service [Website-Entwicklung](/services/website-development) an und [wie unsere Angebote funktionieren](/pricing). Agenturen finden Informationen zur White-Label-Produktion auf unserer [Seite für Agenturen](/for-agencies). Die Checklisten oben funktionieren bei jedem Anbieter, auch bei uns."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was kostet es, Webentwicklung auszulagern?",
+      "a": "Das hängt von Umfang, Tech-Stack und Erfahrungsstufe ab. Im September 2026 nannten die meisten US-Agenturen im US-Verzeichnis von Clutch 100 bis 199 $ pro Stunde und die meisten deutschen Agenturen 50 bis 99 $. Offshore-Studios nennen meist niedrigere Spannen, die Sie im Clutch-Verzeichnis für das Land des Anbieters prüfen können. Vergleichen Sie den Gesamtpreis für ein klar definiertes Ergebnis, denn ein vager Umfang kann einen niedrigen Satz teuer machen."
+    },
+    {
+      "q": "Ist Offshore-Webentwicklung für ein Unternehmen in den USA, Großbritannien oder der EU sicher?",
+      "a": "Das kann sie sein, wenn Sie den Anbieter prüfen und die Konten kontrollieren. Fragen Sie nach Live-URLs aus dem Portfolio, einer Referenz in Ihrem Land, dem Namen des abrechnenden Unternehmens und seinem Registereintrag, und starten Sie dann mit einem kleinen bezahlten Testauftrag. Führen Sie Domain, Hosting und Repository auf den Namen Ihres Unternehmens und zahlen Sie nach Meilensteinen, die Sie auf einer Staging-Umgebung prüfen können."
+    },
+    {
+      "q": "Wie viel Überschneidung der Zeitzonen kann ich von einem Offshore-Team erwarten?",
+      "a": "Ziehen Sie die beiden UTC-Abstände voneinander ab und prüfen Sie die Sommerzeit auf beiden Seiten. Ein Team in UTC+5 ist im Winter New York 10 Stunden, London 5 Stunden und Berlin 4 Stunden voraus, im Sommer jeweils eine Stunde weniger. Kunden in Großbritannien und Europa teilen mit diesem Team den Großteil eines Arbeitstags. Kunden an der US-Ostküste bekommen meist zwei oder drei Stunden."
+    },
+    {
+      "q": "Brauche ich mit einem Offshore-Entwickler einen Auftragsverarbeitungsvertrag nach DSGVO?",
+      "a": "Ja, wenn der Entwickler auf personenbezogene Daten wie Kundendatensätze oder Formulareinsendungen zugreift. Art. 28 DSGVO verlangt einen schriftlichen Vertrag mit dem Auftragsverarbeiter. Wenn es für das Land des Anbieters keinen Angemessenheitsbeschluss der EU gibt, brauchen Unternehmen in der EU zusätzlich eine Garantie für die Übermittlung wie Standardvertragsklauseln, Unternehmen in Großbritannien das IDTA oder das UK Addendum plus eine Bewertung des Übermittlungsrisikos. Anonymisierte Staging-Daten vermeiden das meiste davon."
+    },
+    {
+      "q": "Wem gehört der Code, wenn ich auslagere?",
+      "a": "Ihnen gehört, was der Vertrag auf Sie überträgt, und nichts darüber hinaus. In den USA gilt von Auftragnehmern geschriebener Code oft nicht als „work made for hire“, und in Großbritannien hält zunächst der Urheber das Urheberrecht. In beiden Ländern muss eine Übertragung schriftlich erfolgen und unterschrieben sein. Fordern Sie eine Übertragung aller Arbeitsergebnisse bei Zahlung, führen Sie das Repository in Ihrem eigenen Konto und lassen Sie den Vertrag von einem Anwalt prüfen."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Ein Website-Briefing für genaue Angebote schreiben",
+      "to": "/blog/website-brief-accurate-developer-quotes"
+    },
+    {
+      "label": "Angebote für Website-Entwicklung vergleichen",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    { "label": "Checkliste zum Website-Eigentum", "to": "/blog/website-ownership-checklist" },
+    { "label": "Website-Entwicklung", "to": "/services/website-development" },
+    { "label": "White-Label-Webentwicklung", "to": "/white-label-web-development" },
+    { "label": "Pixel2Tech für Agenturen", "to": "/for-agencies" }
+  ],
+  "sources": [
+    {
+      "label": "U.S. Bureau of Labor Statistics, Web Developers and Digital Designers",
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+    },
+    {
+      "label": "ITJobsWatch, Web Developer salaries in the UK",
+      "href": "https://www.itjobswatch.co.uk/jobs/uk/web%20developer.do"
+    },
+    {
+      "label": "Europäische Kommission, Angemessenheitsbeschlüsse",
+      "href": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en"
+    },
+    {
+      "label": "ICO, The UK IDTA and the Addendum",
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/appropriate-safeguards/what-are-standard-data-protection-clauses-the-uk-idta-and-the-addendum/"
+    },
+    {
+      "label": "Copyright, Designs and Patents Act 1988, section 90",
+      "href": "https://www.legislation.gov.uk/ukpga/1988/48/section/90"
+    },
+    {
+      "label": "Stripe, Global availability",
+      "href": "https://stripe.com/global"
+    },
+    {
+      "label": "GOV.UK, VAT on services from abroad",
+      "href": "https://www.gov.uk/vat-on-services-from-abroad"
+    }
+  ],
+  "cta": {
+    "title": "Ein Entwicklungsangebot, das Sie Zeile für Zeile vergleichen können",
+    "body": "Schicken Sie uns Ihr Briefing oder ein Angebot, das Sie bereits haben. Wir antworten mit einer Festpreisschätzung, den Stunden, die wir uns mit Ihrem Team überschneiden können, und den Konten, die auf Ihren Namen laufen sollten."
+  },
+  "translatedAt": "2026-11-30"
+}

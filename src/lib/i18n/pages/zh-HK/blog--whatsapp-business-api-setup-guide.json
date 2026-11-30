@@ -1,0 +1,308 @@
+{
+  "kind": "article",
+  "path": "/blog/whatsapp-business-api-setup-guide",
+  "nav": "WhatsApp API 設定指南",
+  "title": "WhatsApp Business API 設定與收費指南",
+  "description": "WhatsApp Business API 設定指南：Meta 商家驗證、Cloud API 與 BSP 比較、以美元、英鎊和歐元計的每則訊息收費，以及 GDPR 同意規則。",
+  "heading": "WhatsApp Business API 設定：英國、歐盟及美國企業指南",
+  "intro": "如何在英國、歐盟或美國設定 WhatsApp Business API：商家驗證、Cloud API 與 BSP 比較、Meta 以美元、英鎊和歐元計的每則訊息收費，以及同意接收規則。",
+  "disclosure": "Pixel2Tech 是位於巴基斯坦拉合爾（Lahore）的設計及開發工作室，服務美國、英國及歐洲客戶，並提供本文討論的 WhatsApp API 設定及整合服務。",
+  "keyTakeaways": [
+    "你要透過 Meta 商家資產組合和 WhatsApp Business 帳戶使用 WhatsApp Business API，再直接連接 Meta 的 Cloud API（需要開發人員），或透過提供收件匣和計費服務的商業解決方案供應商（BSP）連接。",
+    "Meta 按每則已送達的訊息收費，並按範本類別和收件人的國家代碼計算。截至 2026 年 9 月，一則營銷訊息發送到英國號碼收費 US$0.0635（£0.0458），發送到德國收費 US$0.1365（€0.1131），發送到美國或加拿大收費 US$0.025。",
+    "收費在 2026 年 10 月 1 日起改變：每個電話號碼每月有 1,000 則免費服務回覆，超出後按實用類收費計算；而在 24 小時時段內發送的實用範本將不再免費。",
+    "盡早驗證你的商家。新的商家資產組合在客戶服務時段以外，每滾動 24 小時可向 250 位不同人士發送訊息；驗證是把上限提升至 2,000 的方法之一。",
+    "WhatsApp 的政策規定，每則由商家主動發出的訊息都必須事先取得對方同意接收。在英國和歐盟，GDPR 的同意規則和英國 PECR 的營銷規則亦同時適用，所以要記錄誰在何時、為何同意接收。"
+  ],
+  "sections": [
+    {
+      "heading": "WhatsApp Business API 是甚麼？如何設定？",
+      "definition": "WhatsApp Business API 是 Meta 讓企業透過軟件而非手機發送 WhatsApp 訊息的平台。設定方法是建立 Meta 商家資產組合、驗證商家、把電話號碼和顯示名稱登記到 WhatsApp Business 帳戶，然後直接連接 Meta 的 Cloud API，或透過商業解決方案供應商連接。",
+      "paragraphs": [
+        "搜尋 WhatsApp Business API 設定，大部分結果都是服務供應商的宣傳頁面。本指南保持中立：講解你需要甚麼、兩種接入方式、Meta 在英國、歐洲和北美的收費，以及適用於英國和歐盟客戶的同意規則。",
+        "API 不是一個可以下載的應用程式。你要透過軟件使用它，例如服務供應商的共用收件匣、你的 CRM、客服系統，或你自己的程式碼。"
+      ]
+    },
+    {
+      "heading": "WhatsApp Business 應用程式，還是 Business Platform（Cloud API）？",
+      "definition": "如果只有一兩個人用手機回覆訊息，就繼續使用免費的應用程式。當你需要多位客服人員、自動化訊息、系統整合或大量訊息時，就轉用 Business Platform。",
+      "paragraphs": [
+        "這個平台適合需要把 WhatsApp 當作一個正式渠道運作的企業：自動發送訂單更新、共用收件匣、可轉交真人處理的聊天機械人，以及每段對話都記錄在 CRM 中。"
+      ],
+      "table": {
+        "caption": "WhatsApp Business 應用程式與 WhatsApp Business Platform 比較（截至 2026 年 9 月）",
+        "headers": ["問題", "WhatsApp Business 應用程式", "WhatsApp Business Platform（Cloud API）"],
+        "rows": [
+          ["使用成本", "免費", "Meta 按類別和國家，就每則已送達的訊息收費；服務供應商可能另收平台費"],
+          ["由誰回覆", "使用已連結手機和裝置的人", "透過軟件，任何數量的客服人員或機械人"],
+          ["自動化", "歡迎訊息、離開訊息和快速回覆", "任何你的系統或服務供應商可以觸發的動作"],
+          ["商家主動發出的訊息", "廣播名單", "已獲批核的訊息範本"],
+          ["整合", "有限", "透過 webhook 連接 CRM、Shopify、客服系統和訂製系統"],
+          ["最適合", "由東主經營的店舖和小型團隊", "訊息量大或有多位客服人員的網店和服務型企業"]
+        ]
+      }
+    },
+    {
+      "heading": "開始之前需要準備甚麼？",
+      "paragraphs": ["大部分延誤都發生在任何技術工作開始之前。請先準備好以下各項。"],
+      "bullets": [
+        "一個由公司電郵地址擁有的 Meta 商家資產組合（前稱 Business Manager），並至少有兩位管理員。",
+        "你的法定商業名稱，必須與官方文件上的寫法完全一致，例如英國的 Companies House 記錄、德國的商業登記冊（Handelsregister）摘錄，或美國的州政府公司成立文件。",
+        "顯示該法定名稱連同你的地址或電話號碼的文件。上載前請查閱 Meta 目前接受的文件清單。",
+        "一個使用你自己網域、正在運作的網站，顯示相同的商業名稱、地址和電話，並附上涵蓋 WhatsApp 訊息的私隱聲明。",
+        "一個由商家擁有、可以透過短訊或語音來電接收驗證碼的電話號碼。",
+        "一個與你網站、招牌和文件上的名稱相符的顯示名稱。",
+        "為號碼預先計劃好雙重驗證，因為日後申請藍剔號時必須啟用。"
+      ],
+      "subsections": [
+        {
+          "heading": "為甚麼商家驗證會影響你的發送上限",
+          "paragraphs": [
+            "Meta 的 [訊息發送上限](https://developers.facebook.com/docs/whatsapp/messaging-limits) 限制一個商家資產組合在滾動 24 小時內，於客戶服務時段以外可以發送訊息的不同人數。新的商家資產組合由 250 開始。驗證你的商家、由合作夥伴代為驗證，或在 30 天內向不同人士送達 2,000 則高質素範本訊息，都可以把上限提升至 2,000。",
+            "之後，如果你的範本保持高質素評級，而你在七天內用了目前上限的至少一半，Meta 便會自動把上限提升至 10,000、100,000 和無上限。上限由商家資產組合內的所有號碼共用。"
+          ]
+        },
+        {
+          "heading": "選擇號碼和顯示名稱",
+          "paragraphs": [
+            "使用由商家擁有的號碼，而不是員工的個人 SIM 卡。Meta 的電話號碼文件指出，已在 WhatsApp 上使用的號碼不能登記到 Cloud API，除非先從 WhatsApp 刪除，或透過共存（coexistence）方式轉移（下文會講解）。",
+            "Meta 會審核顧客看到的顯示名稱。最穩妥的選擇，是使用與你網站和文件上完全相同的營業名稱，不要加上標語、關鍵字或你並無營業的地點。",
+            "平台上的藍剔號來自官方商業帳戶（Official Business Account）身份。Meta 的 [OBA 文件](https://developers.facebook.com/documentation/business-messaging/whatsapp/official-business-accounts/) 要求在平台上使用至少 30 天、商家資產組合已驗證、已啟用雙重驗證、顯示名稱已獲批核，並遵守 WhatsApp 的政策。申請被拒後，可在 30 天後重新提交。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何直接設定 Cloud API",
+      "definition": "直接接入的方式，適合有開發人員（內部或外聘）、不想支付平台費，並希望完全掌控數據和邏輯的企業。",
+      "paragraphs": [
+        "Cloud API 由 Meta 託管，所以你不用運行任何 WhatsApp 伺服器。Meta 的 [Cloud API 入門指南](https://developers.facebook.com/docs/whatsapp/cloud-api/get-started) 列出核心步驟；最後一步是把測試設定轉為正式運作："
+      ],
+      "bullets": [
+        "註冊成為 Meta 開發人員，並建立一個選用 WhatsApp 使用案例的應用程式，連結到你的商家資產組合。",
+        "把應用程式連接到新的或現有的 WhatsApp Business 帳戶。",
+        "產生臨時存取權杖，並發送一則測試訊息。",
+        "設定 webhook 端點，以接收收到的訊息和送達狀態。",
+        "建立一個系統用戶和永久權杖，並授予 business_management、whatsapp_business_messaging 和 whatsapp_business_management 權限。",
+        "登記你真正的商業電話號碼和顯示名稱，加入付款方式，然後提交你的第一批範本供審核。"
+      ],
+      "subsections": [
+        {
+          "heading": "使用 Cloud API 需要開發人員嗎？",
+          "paragraphs": [
+            "需要，或者找服務供應商。Cloud API 沒有收件匣。必須有人建立或連接負責接收 webhook、儲存對話和發送回覆的軟件。n8n 等自動化工具可以處理簡單的流程（參閱我們的 [n8n 自動化成本](/blog/n8n-automation-cost) 分析），但仍然要有人負責管理權杖、範本和修正。",
+            "走這條路的成本包括 Meta 的訊息收費、託管費用，以及開發和維護所需的開發人員時間。如果只有一項清晰的工作，例如網店訂單更新，這往往是較精簡的選擇。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "應該使用商業解決方案供應商，還是直接接入？",
+      "paragraphs": [
+        "商業解決方案供應商（BSP）是 Meta 的合作夥伴，負責設定你的帳戶，並在其上銷售軟件：共用收件匣、推廣活動工具、聊天機械人建立工具和現成的整合。你通常要支付每月平台費，加上 Meta 的訊息收費，有時供應商還會在這些收費上加價。",
+        "對沒有開發人員的團隊來說，BSP 是較快的選擇。風險在於被綁定，因為範本、聯絡人和對話記錄可能最終都存放在供應商的系統中。簽約前請問以下問題："
+      ],
+      "bullets": [
+        "WhatsApp Business 帳戶是建立在我的商家資產組合之下，還是你們的？",
+        "你們是按原價轉嫁 Meta 的訊息收費，還是會加價？請在一張樣本發票上給我看這兩項。",
+        "你們以哪種貨幣收費？報價是否已包括增值稅（VAT）？",
+        "如果我終止合作，可以匯出聯絡人、同意接收記錄、範本和對話記錄嗎？",
+        "對話數據存放在哪裏？你們會簽署數據處理協議嗎？",
+        "你們能否透過共存方式，接入我現有的應用程式號碼？",
+        "包括哪些整合：Shopify、HubSpot、Salesforce、Zendesk、Google Sheets？",
+        "最短合約期和通知期是多久？"
+      ],
+      "subsections": [
+        {
+          "heading": "可以保留現有的 WhatsApp 號碼嗎？",
+          "paragraphs": [
+            "可以，方法是透過 Meta 的 [共存接入流程](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users)。它把 WhatsApp Business 應用程式號碼連接到 Cloud API，同時讓你繼續使用應用程式。這項服務透過解決方案合作夥伴（Solution Partners）和技術供應商（Tech Providers）提供，並需要應用程式 2.24.17 或以上版本。最多可同步 180 天的一對一聊天記錄；群組聊天則不會同步。",
+            "這有一些取捨。同時在應用程式和 API 上使用的號碼，傳輸量固定為每秒 20 則訊息。廣播名單、限時訊息、一次性查看訊息和即時位置都會被關閉。從應用程式發送的訊息仍然免費，而透過 API 發送的訊息則按 API 收費計算。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "WhatsApp Business API 在英國、歐盟和美國的收費是多少？",
+      "definition": "Meta 按每則已送達的範本訊息收費，收費根據範本類別和收件人的國際電話區號計算，而不是你的商家註冊地點。截至 2026 年 9 月，發送到本指南所涵蓋市場的營銷訊息，每則收費由 US$0.025（美國及加拿大）至 US$0.1597（荷蘭）不等；實用類訊息的收費則低得多。",
+      "paragraphs": [
+        "Meta 在 2025 年 7 月 1 日改為按每則訊息收費。按適用至 2026 年 9 月 30 日的收費，營銷範本一律收費，實用及驗證範本在客戶服務時段以外發送時收費，而在 24 小時時段內的回覆則免費。Meta 以多種貨幣收費，包括美元、英鎊和歐元，並為每種貨幣公布收費表。",
+        "下列數字直接取自 Meta 的 [收費文件](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) 及其美元、英鎊和歐元收費表。這些只是 Meta 的收費，未計訊息量級別折扣、任何 BSP 費用或加價，以及稅項。"
+      ],
+      "table": {
+        "caption": "Meta 按收件人市場劃分的每則訊息收費，收費表於 2026 年 7 月 1 日生效（美元／英鎊／歐元，截至 2026 年 9 月）",
+        "headers": ["收件人市場", "營銷", "實用及驗證"],
+        "rows": [
+          ["英國", "US$0.0635 / £0.0458 / €0.0526", "US$0.022 / £0.0159 / €0.0182"],
+          ["德國", "US$0.1365 / £0.0985 / €0.1131", "US$0.055 / £0.0397 / €0.0456"],
+          ["法國", "US$0.0859 / £0.0620 / €0.0712", "US$0.030 / £0.0216 / €0.0248"],
+          ["荷蘭", "US$0.1597 / £0.1152 / €0.1323", "US$0.050 / £0.0361 / €0.0414"],
+          ["西班牙", "US$0.0707 / £0.0509 / €0.0585", "US$0.020 / £0.0144 / €0.0166"],
+          ["意大利", "US$0.0795 / £0.0573 / €0.0658", "US$0.030 / £0.0216 / €0.0248"],
+          [
+            "西歐其他地區（包括愛爾蘭、比利時、奧地利、北歐國家）",
+            "US$0.0592 / £0.0427 / €0.0490",
+            "US$0.0171 / £0.0123 / €0.0142"
+          ],
+          ["北美（美國及加拿大）", "US$0.025 / £0.0180 / €0.0207", "US$0.0034 / £0.0025 / €0.0028"]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "2026 年 10 月 1 日起的改變",
+          "paragraphs": [
+            "Meta 公布了兩項由 2026 年 10 月 1 日起生效的改變。第一，服務訊息（你在 24 小時時段內自由撰寫的回覆）將按各市場的實用及驗證收費計算。每個商業電話號碼每月有 1,000 則已送達服務訊息的共用免費額度，額度每月重設，不會累積到下月。",
+            "第二，在客戶服務時段開啟期間發送的實用範本，自 2025 年 7 月 1 日起一直免費，但日後也會收費。Meta 的 10 月收費表維持上述英國、德國、法國、西班牙、意大利、荷蘭、西歐其他地區和北美的營銷、實用及驗證收費不變。如果沒有登記付款方式，免費額度用完後，Meta 便會停止送達服務訊息。",
+            "有兩類訊息仍然免費：一是 72 小時免費入口時段內的訊息，當顧客透過 Click to WhatsApp 廣告或 Facebook 專頁的行動呼籲按鈕向你發訊息，而你在 24 小時內回覆，這個時段便會開啟；二是在共存號碼上從 WhatsApp Business 應用程式發送的訊息。"
+          ]
+        },
+        {
+          "heading": "計算示例",
+          "paragraphs": [
+            "假設一間英國網店每月在客戶服務時段以外發送 5,000 則實用類訂單更新和 2,000 則營銷訊息，全部發送到英國號碼。按 Meta 的英鎊收費，實用訊息約 £79.50，營銷訊息約 £91.60，即每月約 £171，未計訊息量級別、服務供應商費用或增值稅。同樣的訊息量發送到德國號碼，費用約 US$275 加 US$273，即 US$548，而英國則約為 US$237，因為德國的收費高出一倍多。",
+            "由 2026 年 10 月起，如果同一間網店每月再從一個號碼發送 3,000 則客服回覆，首 1,000 則免費，其餘 2,000 則按英國服務收費 £0.0159 計算，約為 £31.80。這些是根據 Meta 公布的收費計算出來的數字，並非報價。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "英國和歐盟的同意接收規則是甚麼？",
+      "paragraphs": [
+        "WhatsApp 本身的規則適用於所有地方。[WhatsApp Business 訊息政策](https://whatsappbusiness.com/policy/) 只容許你在對方提供了電話號碼，並同意在 WhatsApp 上接收你的訊息時，才與對方聯絡。同意範圍應涵蓋你會發送的訊息類別，例如訂單更新或優惠，而你必須尊重對方在 WhatsApp 內外提出的取消接收和封鎖要求。政策亦規定，商家有責任確保其取得同意的方式符合當地法律。",
+        "在歐盟和英國，根據 GDPR（以及英國 GDPR）取得的同意，必須是自願給予、具體、知情和明確的。歐盟委員會的 [同意指引](https://commission.europa.eu/law/law-topic/data-protection/reform/rights-citizens/how-my-personal-data-protected/how-should-my-consent-be-requested_en) 指出，預先剔選的方格不算數，而且對方必須能夠撤回同意。各國的電子私隱規則另有針對營銷的要求，並因國家而異，所以在新市場推出推廣活動前，請先諮詢法律顧問。",
+        "在英國，營銷訊息亦受 PECR 規管。英國資訊專員辦公室（ICO）的 [電子郵件營銷指引](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/) 對「電子郵件」的定義很廣，包括短訊和社交媒體上的私訊，並要求取得個人的具體同意，除非適用「軟性同意」（soft opt-in）：對象是現有客戶、內容涉及類似產品，以及在收集資料時和每則訊息中都清楚提供取消接收的機會。ICO 表示，在《2025 年數據（使用及存取）法》（Data (Use and Access) Act 2025）通過後，這份指引正在檢討中。在美國，WhatsApp 的政策是最低要求；短訊營銷法例亦可能適用，所以推出營銷活動前請先尋求意見。"
+      ],
+      "bullets": [
+        "使用未預先剔選的方格或清晰的按鈕，寫明 WhatsApp 和訊息類型，並與你的條款分開。",
+        "儲存同意接收記錄：電話號碼、日期、時間、來源（結帳、表格、廣告）以及當時顯示的字眼。",
+        "把營銷同意和交易通知同意分開，讓顧客可以停止接收優惠，但仍收到訂單更新。",
+        "在每個發送訊息的系統中執行取消接收要求，包括你的 CRM、BSP 和電郵工具。",
+        "在每則訊息中寫明商家名稱，並提供簡單的停止方法，例如回覆 STOP。"
+      ]
+    },
+    {
+      "heading": "WhatsApp API 應該用來做甚麼？",
+      "paragraphs": [
+        "當每則訊息都有清晰的用途，API 的成本才物有所值。以下三種用途涵蓋大部分中小型企業的需要。"
+      ],
+      "subsections": [
+        {
+          "heading": "訂單及預約更新",
+          "paragraphs": [
+            "訂單確認、發貨及送達通知、預約提示和付款收據都屬於實用範本。它們比營銷訊息便宜，顧客通常會閱讀，也能減少「我的訂單在哪裏？」這類查詢。不要在其中加入推廣內容：根據 Meta 的分類規則，把更新與優惠混在一起的範本會被視為營銷訊息。"
+          ]
+        },
+        {
+          "heading": "客戶支援",
+          "paragraphs": [
+            "在 24 小時客戶服務時段內的回覆不需要範本。共用收件匣讓多位客服人員使用同一個號碼，而聊天機械人可以先回答有關營業時間、退貨和訂單狀態的重複問題，再轉交真人處理。如果每個號碼每月回覆超過 1,000 段對話，請為 2026 年 10 月起的服務收費預留預算。"
+          ]
+        },
+        {
+          "heading": "跟進潛在客戶",
+          "paragraphs": [
+            "潛在客戶填寫表格並剔選同意接收 WhatsApp 訊息後，可以在幾分鐘內收到回覆，而對話會記錄在對方的 CRM 記錄中。我們的 [自動跟進潛在客戶](/blog/automate-lead-follow-up) 指南講解分配規則和回應時間。由於有免費入口時段，回覆來自 Click to WhatsApp 廣告的潛在客戶成本很低。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把 WhatsApp 連接到你的 CRM",
+      "paragraphs": [
+        "Webhook 把收到的訊息和送達狀態帶進你的系統，而當你的網店或 CRM 發生某些事件時，範本訊息便會發出。最先見效的整合通常包括："
+      ],
+      "bullets": [
+        "CRM（HubSpot、Salesforce、Pipedrive 或類似系統）：建立新的 WhatsApp 聯絡人，並記錄來源、同意接收記錄和第一則訊息。",
+        "Shopify 或 WooCommerce：由訂單事件觸發訂單確認、發貨及送達更新。",
+        "客服系統或共用收件匣：把對話分配給客服人員，附上備註、標籤，並由機械人轉交。",
+        "報告：按範本列出已發送、已送達、已讀和已回覆的訊息，以及按類別劃分的 Meta 收費。"
+      ],
+      "callout": {
+        "title": "工作室經驗分享",
+        "body": "在連接任何系統之前，我們會先寫一頁訊息地圖：列出商家會發送的每個範本、觸發條件、所屬類別、所依據的同意、由誰負責回覆，以及哪些內容會記錄在 CRM 中。這只需一個下午，卻能加快範本審批，因為每個範本只有一個用途；而當工具更換時，這份文件也會留給客戶繼續使用。"
+      }
+    },
+    {
+      "heading": "WhatsApp Business API 設定清單",
+      "paragraphs": [
+        "即使距離推出還有幾個月，也請現在就開始商家驗證，因為這是你無法加快的一步。然後按次序完成其餘各項。",
+        "如果潛在客戶已經從多個收件匣湧入，在加入另一個工具之前，請先閱讀 [為甚麼企業需要更好的系統](/blog/why-businesses-need-better-systems)。Pixel2Tech 的 [自動化及 CRM 團隊](/services/automation-and-crm) 為美國、英國和歐洲的客戶設定 WhatsApp API，並把它連接到 Shopify、CRM 和聊天機械人。"
+      ],
+      "bullets": [
+        "已建立 Meta 商家資產組合，加入兩位管理員，法定名稱與文件相符。",
+        "已提交商家驗證，所附文件與網站資料相符。",
+        "已選定由商家擁有的電話號碼，而且未在 WhatsApp 上使用，或已準備好以共存方式接入。",
+        "顯示名稱與營業名稱相符；已啟用雙重驗證。",
+        "已選定接入方式：配合開發人員使用 Cloud API，或選用已回答合約問題的 BSP。",
+        "已加入付款方式，並設定收費貨幣（美元、英鎊或歐元）。",
+        "結帳頁面和表格已加上同意接收字眼，並儲存記錄。",
+        "已寫好訊息地圖，並以正確類別提交第一批範本。",
+        "已把 webhook 連接到你的 CRM、網店或客服系統，並完成端對端測試。",
+        "已按 Meta 對你客戶所在國家的收費，計算每月預算，包括 2026 年 10 月起的服務收費。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "WhatsApp Business API 在英國每則訊息收費多少？",
+      "a": "截至 2026 年 9 月，Meta 就發送到英國號碼的營銷訊息收費 £0.0458，在客戶服務時段以外發送的實用或驗證訊息收費 £0.0159。以美元計，即 US$0.0635 和 US$0.022。由 2026 年 10 月 1 日起，每個電話號碼每月首 1,000 則服務回覆免費，之後每則收費 £0.0159。BSP 費用和增值稅另計。"
+    },
+    {
+      "q": "WhatsApp Business API 是免費的嗎？",
+      "a": "不是，但部分是免費的。使用 Cloud API 本身不收費，而來自 Click to WhatsApp 廣告、在 72 小時免費入口時段內的訊息亦免費。在 2026 年 9 月 30 日之前，24 小時時段內的回覆也是免費的。由 2026 年 10 月 1 日起，每個號碼每月有 1,000 則免費服務訊息，超出後按該市場的實用類收費計算。"
+    },
+    {
+      "q": "在 WhatsApp 上向客戶發訊息需要 GDPR 同意嗎？",
+      "a": "你需要有處理對方號碼的合法依據；如果是營銷訊息，通常需要自願給予、具體、知情和明確的同意。WhatsApp 本身的政策亦規定，商家主動發出的訊息必須事先取得同意。在英國，PECR 的軟性同意可以涵蓋向現有客戶推廣類似產品。請保存每次同意接收的記錄，並在推出推廣活動前尋求法律意見。"
+    },
+    {
+      "q": "應該使用 BSP，還是直接使用 Meta 的 Cloud API？",
+      "a": "如果你有開發人員，而且只有一項清晰的用途，例如訂單更新，就直接接入，因為你可以省去平台費並保持完全掌控。如果你的團隊需要盡快使用共用收件匣、推廣活動工具和整合，就選用 BSP。無論哪種方式，都要確保 WhatsApp Business 帳戶建立在你自己的商家資產組合之下，方便日後轉換。"
+    },
+    {
+      "q": "可以保留現有的 WhatsApp Business 號碼嗎？",
+      "a": "可以。Meta 的共存接入流程透過解決方案合作夥伴或技術供應商，把現有的 WhatsApp Business 應用程式號碼連接到 Cloud API，而你可以繼續使用應用程式。你需要應用程式 2.24.17 或以上版本。最多可同步 180 天的一對一聊天記錄，但廣播名單和部分應用程式功能會被關閉。"
+    },
+    {
+      "q": "新帳戶可以多快大量發送訊息？",
+      "a": "起初並不快。新的商家資產組合在客戶服務時段以外，於滾動 24 小時內可向 250 位不同人士發送訊息。商家驗證，或在 30 天內送達 2,000 則高質素範本，可以把上限提升至 2,000。之後只要質素保持良好，Meta 便會自動把上限提升至 10,000、100,000 和無上限。"
+    }
+  ],
+  "internalLinks": [
+    { "label": "自動化及 CRM 服務", "to": "/services/automation-and-crm" },
+    { "label": "如何自動跟進和分配潛在客戶", "to": "/blog/automate-lead-follow-up" },
+    { "label": "為甚麼企業需要更好的系統", "to": "/blog/why-businesses-need-better-systems" },
+    { "label": "小型企業的 AI 聊天機械人成本", "to": "/blog/ai-chatbot-cost-small-business" }
+  ],
+  "sources": [
+    {
+      "label": "Meta for Developers：WhatsApp Business Platform pricing and rate cards",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "label": "Meta for Developers：WhatsApp messaging limits",
+      "href": "https://developers.facebook.com/docs/whatsapp/messaging-limits"
+    },
+    {
+      "label": "Meta for Developers：WhatsApp Cloud API, get started",
+      "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"
+    },
+    {
+      "label": "Meta for Developers：Onboard WhatsApp Business app users (coexistence)",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users"
+    },
+    {
+      "label": "WhatsApp Business Messaging Policy",
+      "href": "https://whatsappbusiness.com/policy/"
+    },
+    {
+      "label": "ICO：Electronic mail marketing (PECR)",
+      "href": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/"
+    }
+  ],
+  "cta": {
+    "title": "讓 WhatsApp 與你的 CRM 互通",
+    "body": "告訴我們你的客戶身處哪些國家、你發送多少訊息，以及哪些系統存放客戶數據。我們會建議你使用 Cloud API 還是 BSP，以美元、英鎊或歐元估算你的 Meta 成本，並把 WhatsApp 連接到你的網店或 CRM。"
+  },
+  "translatedAt": "2026-11-30"
+}

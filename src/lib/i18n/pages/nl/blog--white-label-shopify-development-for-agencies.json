@@ -1,0 +1,298 @@
+{
+  "kind": "article",
+  "path": "/blog/white-label-shopify-development-for-agencies",
+  "nav": "White-label Shopify voor bureaus",
+  "title": "White-label Shopify-ontwikkeling voor bureaus: de gids",
+  "description": "Zo besteed je als bureau white-label Shopify-ontwikkeling uit onder je eigen merk: prijsmodellen, toegang tot de winkel, overdracht, contracten en een proef.",
+  "heading": "White-label Shopify-ontwikkeling: een gids voor bureaus",
+  "intro": "Zo regelen bureaus white-label Shopify-werk: prijsmodellen, collaborator-toegang en eigendom, overdracht en QA, contracten en het testen van een partner.",
+  "disclosure": "Pixel2Tech is een design- en developmentstudio in Lahore, Pakistan, die werkt met bureaus in de VS, het VK en Europa, en biedt white-label Shopify-ontwikkeling en creatief werk aan.",
+  "keyTakeaways": [
+    "White-label Shopify-ontwikkeling betekent dat een gespecialiseerde partner thema's, secties, apps of migraties bouwt die jouw bureau onder eigen merk oplevert. Jij houdt de klant, de prijs en de verantwoordelijkheid voor de kwaliteit.",
+    "Het is zinvol als de vraag naar Shopify-werk wisselt, als je een specifieke vaardigheid mist zoals app-ontwikkeling, of als iemand in dienst nemen meer kost dan de marge die je overhoudt.",
+    "De klant hoort eigenaar te zijn van de Shopify-winkel en de themalicentie. Partners krijgen collaborator-toegang met beperkte rechten, bij voorkeur via de eigen Partner-organisatie van je bureau.",
+    "Leg NDA, non-solicitatie, overdracht van IE-rechten en SLA's schriftelijk vast, en onthoud dat een partner volgens de partnerovereenkomst van Shopify verantwoordelijk blijft voor werk dat hij uitbesteedt.",
+    "Test elke partner met een betaalde proefopdracht en een scorekaart voordat je hem een klantlancering toevertrouwt."
+  ],
+  "sections": [
+    {
+      "heading": "Wat is white-label Shopify-ontwikkeling?",
+      "definition": "Bij white-label Shopify-ontwikkeling bouwt een gespecialiseerde studio Shopify-thema's, secties, apps of migraties voor een bureau, en levert het bureau dat werk onder eigen merk aan zijn klanten. Het bureau houdt de klantrelatie, bepaalt de prijs en is verantwoordelijk voor de kwaliteit. De partner werkt achter de schermen.",
+      "paragraphs": [
+        "De meeste resultaten op de eerste pagina voor dit onderwerp zijn lijstjes van aanbieders die hun eigen bedrijf bovenaan zetten. Deze gids is bewust geen lijst. Hij gaat over hoe je white-label Shopify-ontwikkeling organiseert: scope, toegang, overdracht, contracten en hoe je een partner test voordat je hem een lancering toevertrouwt.",
+        "White-label werk valt meestal in vijf categorieën: thema's bouwen op basis van de ontwerpen van het bureau, maatwerksecties en templates op premium thema's, apps en integraties op maat, platformmigraties en maandelijks onderhoud. Elke categorie heeft een ander risicoprofiel. Veel bureaus laten een nieuwe partner daarom eerst secties of onderhoud doen voordat ze een complete build overdragen.",
+        "Zoek je een partner? Op onze pagina over [white-label webontwikkeling](/white-label-web-development) lees je hoe we met bureaus werken, en onze pagina [Shopify-bureau](/shopify-development-agency) gaat over de webshops zelf."
+      ]
+    },
+    {
+      "heading": "Wanneer is white-label zinvol voor een bureau?",
+      "paragraphs": [
+        "De meest voorkomende aanleiding is een wisselende vraag. Een bureau verkoopt in het ene kwartaal drie Shopify-builds en in het volgende geen enkele, en een fulltime developer heeft dan te veel of juist niets te doen. Een partner maakt van die vaste kosten variabele kosten.",
+        "Vaardigheden zijn de tweede aanleiding. Een brandingbureau of performancemarketingbureau kan sterk zijn in design en campagnes, maar niet in Liquid, de GraphQL Admin API of datamigraties. In plaats van werk af te wijzen, haalt het een partner erbij voor de build."
+      ],
+      "bullets": [
+        "Het past als Shopify-werk een dienst is die je verkoopt, maar niet waarmee je je onderscheidt.",
+        "Het past als je iemand in huis hebt die het design kan beoordelen en het resultaat kan testen.",
+        "Het past als je klanten je strategie en design waarderen, en de build een middel is om daar te komen.",
+        "Denk twee keer na als je het werk van de partner niet zelf kunt controleren.",
+        "Denk twee keer na als je prijzen geen ruimte laten voor het tarief van een partner plus je eigen projectmanagement.",
+        "Denk twee keer na als het contract van de klant uitbesteding zonder toestemming verbiedt."
+      ]
+    },
+    {
+      "heading": "Samenwerkings- en prijsmodellen",
+      "definition": "Bureaus kopen white-label Shopify-werk meestal per project, als maandelijkse urenbundel (retainer) of als vaste developer in, en elk model verdeelt het risico anders.",
+      "paragraphs": [
+        "Prijzen per project zijn het makkelijkst door te verkopen, omdat je een opslag op een vast bedrag kunt zetten. Dat werkt alleen met een strakke scope, dus je briefing wordt het contract. Retainers passen bij bureaus met vast onderhoud en kleine wijzigingen in veel klantwinkels. Een vaste developer past bij bureaus met genoeg volume om één persoon bezig te houden en een lead die zijn dag kan aansturen.",
+        "Reken je eigen tijd mee als je je prijs bepaalt. Puur als rekenvoorbeeld: als een partner $4.000 vraagt voor een build en je projectmanager 20 uur besteedt aan briefen, reviews en klantgesprekken, dan gaan die uren af van de marge die je erbovenop zet. In ons overzicht van [tarieven voor Shopify-developers](/blog/shopify-developer-rates) lees je hoe verschillende aanbieders hetzelfde werk prijzen.",
+        "Spreek vóór het eerste project af hoe scopewijzigingen lopen. De partner moet alles wat buiten de briefing valt eerst schriftelijk melden, met een schatting, voordat hij het doet. Jij beslist of je het zelf opvangt, aan de klant doorberekent of terugduwt. Een partner die stilletjes extra werk doet en dat later factureert, zet je in de positie dat je een onverwachte factuur aan je eigen klant moet uitleggen."
+      ],
+      "table": {
+        "caption": "Samenwerkingsmodellen voor white-label Shopify-werk",
+        "headers": ["Model", "Geschikt voor", "Grootste risico", "Schriftelijk vastleggen"],
+        "rows": [
+          [
+            "Per project, vaste scope",
+            "Thema-builds, migraties, losse functies",
+            "Gaten in de scope worden meerwerk",
+            "Scope, acceptatiecriteria, aantal revisierondes"
+          ],
+          [
+            "Maandelijkse retainer",
+            "Onderhoud en kleine wijzigingen in veel winkels",
+            "Ongebruikte uren, onduidelijke prioriteiten",
+            "Uren, reactietijden, regels voor het meenemen van uren"
+          ],
+          [
+            "Vaste developer",
+            "Bureaus met een constant Shopify-volume",
+            "Je team moet zijn werklast aansturen",
+            "Werktijden, overlap, vervanging als hij vertrekt"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wie hoort eigenaar te zijn van de winkel, het thema en de code?",
+      "paragraphs": [
+        "De klant hoort eigenaar te zijn van de Shopify-winkel, betaalt het abonnement en heeft de eventuele themalicentie. Volgens Shopify's [pagina over themalicenties](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes) geldt een aankoop in de Theme Store alleen voor de winkel waarvoor hij is gekocht. Koop premium thema's dus op de winkel van de klant, niet op een ontwikkelwinkel van de partner.",
+        "Toegang loopt via collaborator-accounts. Het [Shopify Help Center](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) legt uit dat collaborators Shopify Partners zijn die de eigenaar van de winkel toelaat, dat eigenaren een verzoekcode van 4 cijfers kunnen vereisen en rechten kunnen instellen, en dat de toegang vervalt na 90 dagen zonder login. Het eigendom van de winkel kan niet worden overgedragen aan een collaborator. Aan de kant van de partner bevestigt [de helppagina van Shopify over samenwerkingen](https://help.shopify.com/en/partners/dashboard/managing-stores/request-access) dat de winkel pas verschijnt nadat de merchant akkoord geeft, en dat de merchant bepaalt welke onderdelen de partner kan openen.",
+        "Voor collaborator-toegang is een Shopify Partner-account nodig. Een bureau dat Shopify-werk doorverkoopt, hoort dus zelf in het [Shopify Partner Program](https://www.shopify.com/partners) te zitten in plaats van te leunen op het account van de partner. Bij white-label werk is de netste opzet vaak om de developers van de partner als gebruikers toe te voegen aan de eigen Partner-organisatie van je bureau. Shopify's [handleiding voor toegang tot het Partner Dashboard](https://help.shopify.com/en/partners/dashboard/account-access) beschrijft hoe je gebruikers toevoegt en rollen toewijst met de rechten die ze nodig hebben. Collaborator-verzoeken komen dan van jouw bureau, en je kunt de toegang van een developer intrekken zonder de klant erbij te betrekken."
+      ],
+      "bullets": [
+        "De klant is eigenaar van de winkel, de facturering en de themalicentie.",
+        "Het bureau beheert de collaborator-relatie via zijn Partner-organisatie.",
+        "Developers van de partner krijgen alleen de rechten die elke taak nodig heeft.",
+        "De code staat in een repository van het bureau of de klant, met de partner toegevoegd als collaborator.",
+        "App-hosting en API-gegevens staan in accounts die het bureau of de klant beheert."
+      ]
+    },
+    {
+      "heading": "Overdracht: van briefing tot live thema",
+      "paragraphs": [
+        "De meeste wrijving bij white-label werk komt door overdrachten, niet door code. De partner kan niet in het hoofd van je klant kijken, dus alles wat de klant jou vertelde, moet de partner schriftelijk bereiken.",
+        "Een bruikbare briefing bevat de URL en het abonnement van de winkel, het thema en de versie, de Figma-link, welke elementen het team van de klant zelf moet kunnen bewerken, de betrokken apps, de deadline en de acceptatiecriteria. Voeg toe waar de klant gevoelig voor is, zoals een eerdere lancering die slecht ging of een concurrent waar ze niet op willen lijken.",
+        "De tools van Shopify ondersteunen een strak proces. Volgens de [documentatie van Shopify CLI](https://shopify.dev/docs/storefronts/themes/tools/cli) zijn ontwikkelthema's verborgen, tellen ze niet mee voor de themalimiet van de winkel en worden ze na zeven dagen zonder activiteit verwijderd. Werk dat een blijvende preview nodig heeft, kun je naar een ongepubliceerd thema pushen. De CLI werkt ook samen met de GitHub-integratie van Shopify, die versiebeheer toevoegt aan themawerk."
+      ],
+      "table": {
+        "caption": "Wie doet wat in een white-label Shopify-project",
+        "headers": ["Stap", "Bureau", "Partner"],
+        "rows": [
+          [
+            "Verkenning en scope",
+            "Leidt workshops met de klant, schrijft de briefing",
+            "Beoordeelt de briefing, stelt vragen, maakt een schatting"
+          ],
+          [
+            "Design",
+            "Levert Figma-bestanden met states en mobiele weergaven",
+            "Meldt alles wat in Shopify niet werkt"
+          ],
+          [
+            "Build",
+            "Beantwoordt vragen binnen een afgesproken tijd",
+            "Bouwt op ontwikkelthema's en ongepubliceerde thema's"
+          ],
+          [
+            "QA",
+            "Controleert tegen briefing en merkrichtlijnen",
+            "Test eerst apparaten, toegankelijkheid en snelheid"
+          ],
+          [
+            "Review door de klant",
+            "Presenteert het previewthema en verzamelt feedback",
+            "Voert de afgesproken revisies door"
+          ],
+          [
+            "Lancering",
+            "Beslist over de livegang en communiceert met de klant",
+            "Publiceert en monitort samen met het bureau"
+          ]
+        ]
+      },
+      "bullets": [
+        "QA-checklist voordat iets je klant bereikt: mobiel en desktop op echte apparaten.",
+        "Toetsenbordnavigatie, focusstatussen en kleurcontrast.",
+        "Lange producttitels, ontbrekende afbeeldingen, uitverkocht- en aanbiedingsstatussen.",
+        "Check in de thema-editor: kan het team van de klant elke nieuwe sectie bewerken?",
+        "Snelheidscheck op de productpagina voor en na nieuwe apps of secties.",
+        "Geen achtergebleven branding, credits of opmerkingen van de partner in code die de klant kan zien."
+      ],
+      "callout": {
+        "title": "Uit de studio",
+        "body": "Als we white-label werken, vragen we het bureau naast het Figma-bestand om een merkoverzicht van één pagina: de toon van de klant voor microcopy, woorden die ze nooit gebruiken en wie de goedkeuring geeft. We spreken ook één kanaal af voor vragen, meestal een gedeelde thread die de projectmanager van het bureau volgt. Zo bereikt niets de klant wat het bureau niet eerst heeft gezien."
+      }
+    },
+    {
+      "heading": "Contracten: NDA, non-solicitatie, overdracht van IE-rechten en SLA's",
+      "paragraphs": [
+        "Regel het papierwerk vóór het eerste project, niet tijdens. Dit is geen juridisch advies. Laat je eigen jurist de templates nakijken. De punten hieronder zijn de punten die bureaus het vaakst vergeten.",
+        "Check ook je verplichtingen tegenover Shopify. De [Shopify Partner Program Agreement](https://www.shopify.com/partners/terms), voor het laatst bijgewerkt op 27 februari 2026, zegt dat een partner winkels van merchants alleen mag openen voor werk waarvoor de merchant toestemming heeft gegeven, met toegestane tools, en dat een partner verantwoordelijk blijft voor zijn verplichtingen, ook als hij die uitbesteedt. Is jouw bureau de officiële partner, dan is de winkel van de klant jouw verantwoordelijkheid, wie de code ook schrijft."
+      ],
+      "bullets": [
+        "Een NDA die klantnamen, winkeldata, ontwerpen en prijzen dekt.",
+        "Non-solicitatie: de partner benadert je klanten niet en neemt geen werk rechtstreeks van hen aan gedurende een afgesproken periode.",
+        "Overdracht van IE-rechten: code en ontwerpen gaan na betaling over naar het bureau of de klant.",
+        "SLA's: reactietijden voor vragen, bugfixes en dringende productieproblemen.",
+        "Omgang met data: hoe klantgegevens die tijdens het werk zichtbaar zijn, worden opgeslagen en verwijderd. Heeft de winkel klanten in het VK of de EU, dan zegt de richtlijn van de Britse ICO over [wanneer een verwerkersovereenkomst nodig is](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/) dat een verwerker die een subverwerker inschakelt, schriftelijke toestemming van de verwerkingsverantwoordelijke nodig heeft en dezelfde gegevensbeschermingsvoorwaarden contractueel moet doorgeven.",
+        "Uitbesteding: de partner mag je werk niet zonder toestemming aan iemand anders doorgeven.",
+        "Exitvoorwaarden: wat er wordt overgedragen, en wanneer, als een van beide partijen de samenwerking beëindigt."
+      ]
+    },
+    {
+      "heading": "Zo kies en test je een white-label Shopify-bureau",
+      "paragraphs": [
+        "Test een nieuwe partner niet op de lancering van een klant. Betaal eerst voor een echte maar afgebakende taak, zoals een maatwerksectie op basis van een van je ontwerpen of een korte lijst bugs op een stagingwinkel, en scoor het resultaat.",
+        "Let net zo goed op de vragen die ze vooraf stellen als op de code. Een partner die vóór de offerte vraagt naar bewerkbare instellingen, gedrag op mobiel en randgevallen, laat zien hoe hij aan het grote project zal werken.",
+        "Houd na de proefopdracht een kort evaluatiegesprek en vraag de partner wat hij aan je briefing zou veranderen. Zijn antwoord laat zien of hij tegengas geeft als iets onduidelijk is, en dat is precies wat je nodig hebt als een deadline van een klant nadert. Was het eerste resultaat wisselend, doe dan nog een iets grotere taak voordat je een complete build uitbesteedt."
+      ],
+      "table": {
+        "caption": "Scorekaart voor de proefopdracht",
+        "headers": ["Criterium", "Zo ziet goed eruit"],
+        "rows": [
+          ["Vragen over de briefing", "Concrete vragen vóór de start, aannames op papier"],
+          ["Nauwkeurigheid van de schatting", "Opgeleverd dicht bij de schatting, met tijdige waarschuwing bij wijzigingen"],
+          [
+            "Codekwaliteit",
+            "Nieuwe sectiebestanden met presets, geen wijzigingen in kernbestanden van het thema zonder toelichting"
+          ],
+          ["Bewerkbaarheid", "Je team kan content en instellingen aanpassen in de thema-editor"],
+          ["QA", "Getest op mobiel, met lange content en ontbrekende afbeeldingen"],
+          ["Communicatie", "Duidelijke schriftelijke updates, vragen beantwoord binnen de afgesproken tijd"],
+          ["Documentatie", "Korte notities over wat er is veranderd en hoe je het gebruikt"]
+        ]
+      }
+    },
+    {
+      "heading": "Communicatie en tijdzones",
+      "paragraphs": [
+        "Zit je partner in het buitenland, dan bepalen tijdzones de werkdag. Wij zitten in Pakistan, dus zo ziet dat eruit vanuit kantoren in de VS, het VK en Europa. Pakistan Standard Time is UTC+5 zonder zomertijd, dus het verschil met je kantoor verandert als jouw klok verzet wordt. Pakistan loopt tijdens de Amerikaanse zomertijd 9 uur voor op New York en in de winter 10 uur, en 4 uur voor op Londen tijdens de Britse zomertijd en 5 uur in de winter.",
+        "Dat verschil kan in je voordeel werken. Een briefing die aan het eind van een werkdag in New York wordt verstuurd, kan de volgende ochtend terugkomen als previewthema, terwijl teams in Londen, Berlijn en Parijs het grootste deel van hun ochtend of werkdag met ons delen voor live reviews. Dat werkt alleen met schriftelijke briefings en één kort overlapmoment voor gesprekken. Meer over contracten en betalingen met teams in het buitenland lees je in onze gids over [webontwikkeling uitbesteden](/blog/how-to-outsource-web-development)."
+      ],
+      "bullets": [
+        "Een schriftelijke update van de partner aan het eind van de dag: klaar, mee bezig, geblokkeerd.",
+        "Eén vast overlapmoment voor live gesprekken, kort gehouden.",
+        "Een gedeeld takenbord dat beide kanten bijwerken, geen losse chatberichten.",
+        "Op lanceringsdagen aan beide kanten een vaste contactpersoon voor escalaties.",
+        "Lanceringen gepland als beide teams online zijn, nooit aan het eind van de dag van de partner."
+      ],
+      "table": {
+        "caption": "Tijdverschil met Pakistan (PKT, UTC+5)",
+        "headers": ["Locatie van het bureau", "Zomertijd", "Wintertijd", "Voorbeeld van overlap"],
+        "rows": [
+          [
+            "New York",
+            "PKT loopt 9 uur voor",
+            "PKT loopt 10 uur voor",
+            "9 uur 's ochtends in New York is in de zomer 18.00 uur in Pakistan"
+          ],
+          [
+            "Los Angeles",
+            "PKT loopt 12 uur voor",
+            "PKT loopt 13 uur voor",
+            "Gesprekken vroeg in de ochtend in LA vallen in de avond in Pakistan"
+          ],
+          [
+            "Londen",
+            "PKT loopt 4 uur voor",
+            "PKT loopt 5 uur voor",
+            "Het grootste deel van de Britse ochtend overlapt met de middag in Pakistan"
+          ],
+          [
+            "Berlijn of Parijs",
+            "PKT loopt 3 uur voor",
+            "PKT loopt 4 uur voor",
+            "Het grootste deel van de werkdag overlapt"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Waar Pixel2Tech past",
+      "paragraphs": [
+        "We zijn een studio in Lahore die Shopify-thema's, secties en integraties bouwt voor bureaus onder hun merk, en we hebben creatief werk gemaakt voor Swishtag, een Shopify Plus-bureau. Zit je gat in design of advertentiecreatives in plaats van code? Dan behandelt onze gids over [white-label creatief werk voor bureaus](/blog/white-label-creative-for-agencies) die kant van de samenwerking.",
+        "Wil je een proefopdracht doen? Op onze pagina over [WordPress- en Shopify-diensten](/services/wordpress-and-shopify) lees je hoe we werken. De scorekaart hierboven is de scorekaart die we verwachten dat je op ons gebruikt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat is white-label Shopify-ontwikkeling?",
+      "a": "Het is een samenwerking waarbij een gespecialiseerde studio Shopify-werk bouwt, zoals thema's, maatwerksecties, apps of migraties, voor een bureau, en het bureau dat onder eigen merk aan klanten oplevert. Het bureau houdt de klantrelatie, de prijzen en de verantwoordelijkheid voor de kwaliteit, terwijl de partner de ontwikkeling achter de schermen doet onder een NDA en een non-solicitatieafspraak."
+    },
+    {
+      "q": "Weten onze klanten dat we uitbesteden?",
+      "a": "Alleen als je het ze vertelt of als je opzet het laat zien. Voeg je de developers van de partner als gebruikers toe aan de Partner-organisatie van je bureau, dan komen collaborator-verzoeken van jouw bureau. Check wel de contracten met klanten op clausules over uitbesteding, en misleid geen klant die er direct naar vraagt. Veel bureaus zeggen gewoon dat ze werken met een gespecialiseerd developmentteam."
+    },
+    {
+      "q": "Hoe prijs je white-label Shopify-werk?",
+      "a": "Bureaus kopen meestal per project in voor builds en migraties, een maandelijkse retainer voor onderhoud aan meerdere winkels, of een vaste developer als het volume constant is. Reken bij doorverkoop je eigen projectmanagement, QA en klantcommunicatie bovenop het tarief van de partner. Die uren zijn echte kosten, en ze zijn de reden dat klanten een bureau inhuren."
+    },
+    {
+      "q": "Wie hoort eigenaar te zijn van de Shopify-winkel en de themacode?",
+      "a": "De klant hoort eigenaar te zijn van de winkel, betaalt het abonnement en heeft de themalicentie, omdat Shopify een aankoop in de Theme Store alleen licentieert voor de winkel waarvoor hij is gekocht. Code hoort in een repository van het bureau of de klant te staan, met de partner als collaborator, en de IE-rechten gaan volgens je contract na betaling over."
+    },
+    {
+      "q": "Hoe bescherm je je klantrelaties als je met een partner werkt?",
+      "a": "Gebruik een schriftelijke non-solicitatieclausule en een NDA, laat alle klantcommunicatie via je bureau lopen en houd de toegang tot winkels onder je eigen Partner-organisatie, zodat je die op elk moment kunt intrekken. Controleer het werk voordat de klant het ziet, en zorg dat er geen branding of opmerkingen van de partner in code, previews of e-mails staan."
+    }
+  ],
+  "internalLinks": [
+    { "label": "Partner voor white-label Shopify-ontwikkeling", "to": "/white-label-web-development" },
+    { "label": "Shopify-ontwikkeling en portfolio", "to": "/shopify-development-agency" },
+    { "label": "Tarieven voor Shopify-developers", "to": "/blog/shopify-developer-rates" },
+    { "label": "Migratie van WooCommerce naar Shopify", "to": "/blog/woocommerce-to-shopify-migration" },
+    { "label": "White-label creatief werk voor bureaus", "to": "/blog/white-label-creative-for-agencies" },
+    { "label": "Webontwikkeling uitbesteden aan Pakistan", "to": "/blog/how-to-outsource-web-development" },
+    { "label": "WordPress- en Shopify-diensten", "to": "/services/wordpress-and-shopify" }
+  ],
+  "sources": [
+    { "label": "Shopify Partner Program", "href": "https://www.shopify.com/partners" },
+    { "label": "Shopify Partner Program Agreement", "href": "https://www.shopify.com/partners/terms" },
+    {
+      "label": "Shopify Help Center: Collaborator accounts",
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts"
+    },
+    {
+      "label": "Shopify Help Center: Client transfer stores and collaborations",
+      "href": "https://help.shopify.com/en/partners/dashboard/managing-stores/request-access"
+    },
+    {
+      "label": "Shopify.dev: Shopify CLI for themes",
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/cli"
+    },
+    {
+      "label": "Shopify Help Center: Theme licensing",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "ICO: When is a controller-processor contract needed?",
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/"
+    }
+  ],
+  "cta": {
+    "title": "Op zoek naar een Shopify-partner die je eerst kunt testen?",
+    "body": "Stuur ons één echte taak, zoals een maatwerksectie of een korte lijst bugs, samen met je briefing en merkoverzicht. We offreren die als betaalde proefopdracht, zodat je het werk kunt scoren vóór een klantlancering."
+  },
+  "translatedAt": "2026-11-30"
+}

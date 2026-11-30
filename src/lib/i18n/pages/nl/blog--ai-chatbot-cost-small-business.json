@@ -1,0 +1,271 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-chatbot-cost-small-business",
+  "nav": "Kosten van een AI-chatbot",
+  "title": "Kosten van een AI-chatbot: kopen of zelf bouwen (2026)",
+  "description": "Kosten van een AI-chatbot voor kleine bedrijven: SaaS of maatwerk, prijs per opgelost gesprek of token, lopende kosten, verborgen risico's en een rekenblad.",
+  "heading": "Kosten van een AI-chatbot voor kleine bedrijven: kopen of zelf bouwen",
+  "intro": "SaaS of een chatbot op maat, prijs per opgelost gesprek of per token, een uitgewerkt voorbeeld van de kosten per gesprek, lopende kosten, risico's en een rekenblad voor je budget.",
+  "disclosure": "Pixel2Tech is een design- en developmentstudio in Lahore, Pakistan, en biedt AI-oplossingen op maat aan, een van de opties die hier worden vergeleken.",
+  "keyTakeaways": [
+    "Per september 2026 kan een klein bedrijf gratis beginnen met Shopify Inbox op Shopify, ongeveer $13 tot $67 per maand betalen bij jaarlijkse facturering voor Zapier Chatbots, of per uitkomst betalen, zoals $0,99 per outcome bij Intercom Fin.",
+    "Een build op maat op een LLM-API kost vooraf meer, maar in ons rekenvoorbeeld komen de modelkosten uit op tussen een kwart cent en ongeveer 5 cent per gesprek. De doorlopende kosten zitten vooral in onderhoud en het bijhouden van de kennisbank.",
+    "Prijzen per opgelost gesprek zijn voorspelbaar per succes, maar groeien mee met het volume. Prijzen per token zijn goedkoop per gesprek, maar vragen iemand die alles rond het model bouwt en onderhoudt.",
+    "Zijn je medewerkers de gebruikers, dan is een AI-teamabonnement zoals ChatGPT Business of Claude Team, voor $20 tot $25 per gebruiker per maand, misschien alles wat je nodig hebt.",
+    "Reken op foute antwoorden: overdracht aan een mens, testen en een vaste eigenaar van de kennisbank. Het AI Risk Management Framework van NIST is een gratis, vrijwillige leidraad om dat risico te beheersen."
+  ],
+  "sections": [
+    {
+      "heading": "Wat kost een AI-chatbot voor een klein bedrijf?",
+      "definition": "Per september 2026 kan een AI-chatbot niets kosten (Shopify Inbox is een gratis Shopify-app), ongeveer $13 tot $67 per maand bij instapabonnementen van SaaS zoals Zapier Chatbots met jaarlijkse facturering, of $0,99 per geslaagde uitkomst bij prijzen per uitkomst zoals Intercom Fin. Builds op maat voegen ontwikkelkosten toe, maar kunnen draaien voor centen per gesprek.",
+      "paragraphs": [
+        "De meeste pagina's over de kosten van een AI-chatbot zijn geschreven door de aanbieders die ze verkopen, en elke aanbieder benadert de vraag vanuit zijn eigen model. Deze gids zet de drie manieren om aan een chatbot te komen naast elkaar, legt de prijseenheden uit die je tegenkomt en eindigt met een rekenblad dat je met je eigen cijfers invult.",
+        "De prijzen hier zijn in september 2026 gecontroleerd op de eigen pagina's van de aanbieders. Ze veranderen vaak, dus check ze opnieuw voordat je iets tekent.",
+        "Eerst één vraag: is een chatbot wel de oplossing die je nodig hebt? Is je echte probleem dat de website geen aanvragen oplevert, dan lost een bot dat niet op. Begin dan met onze [diagnose voor websites die geen leads opleveren](/blog/website-not-generating-leads)."
+      ]
+    },
+    {
+      "heading": "Drie manieren om aan een AI-chatbot te komen",
+      "paragraphs": [
+        "RAG, kort voor retrieval-augmented generation, betekent dat de assistent in je documenten zoekt naar relevante passages en die samen met de vraag van de klant aan het model geeft. Zo werkt een bot die 'getraind is op je documenten' meestal. Het is goedkoper en makkelijker actueel te houden dan een model fine-tunen, omdat je een antwoord bijwerkt door een document aan te passen.",
+        "De meeste kleine bedrijven beginnen het best met de eerste optie, stappen over op de tweede als de bot steeds zegt dat hij iets niet kan nakijken, en overwegen de derde pas als volume, dataregels of kanalen dat rechtvaardigen."
+      ],
+      "table": {
+        "caption": "De drie routes naar een AI-chatbot",
+        "headers": ["Aanpak", "Wat het is", "Typische kostenopbouw", "Past als"],
+        "rows": [
+          [
+            "SaaS-chatbot",
+            "Een gehost product dat je configureert: FAQ's en documenten toevoegen, de toon instellen, op je site plaatsen",
+            "Maandabonnement, soms plus kosten per opgelost gesprek",
+            "Veelgestelde vragen, standaardtools, weinig eigen data"
+          ],
+          [
+            "SaaS plus integraties op maat",
+            "Hetzelfde product, gekoppeld aan je ordersysteem, CRM of boekingstool via de API of een automatiseringslaag",
+            "Abonnementskosten, een eenmalige integratie en wat onderhoud",
+            "Antwoorden afhangen van live data, zoals orderstatus of beschikbaarheid"
+          ],
+          [
+            "Build op maat",
+            "Je eigen assistent op een LLM-API, met retrieval over je documenten en je eigen interface of WhatsApp-kanaal",
+            "Bouwkosten vooraf, daarna kosten voor model, hosting en onderhoud",
+            "Ongewone workflows, strikte controle over data, hoog volume of meerdere kanalen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Prijsmodellen uitgelegd: per gebruiker, per opgelost gesprek en per token",
+      "paragraphs": [
+        "Intercom definieert een outcome als een gesprek waarin de klant bevestigt dat het probleem is opgelost, niet om meer hulp vraagt nadat Fin heeft gereageerd, of waarin Fin een vastgelegde workflow afrondt. De [prijspagina](https://www.intercom.com/pricing) zegt dat dat laatste geval ook overdrachten omvat, en dat je één keer per gesprek betaalt. Lees bij elke aanbieder wat 'opgelost' betekent voordat je prijzen vergelijkt.",
+        "Prijzen per token vragen om een rekenvoorbeeld. Stel, ter illustratie, een supportgesprek van zes berichten waarin elke beurt ongeveer 3.000 inputtokens verstuurt (de vraag, het gesprek tot dan toe en opgehaalde passages uit het helpcentrum) en ongeveer 250 outputtokens terugkrijgt. Dat is 18.000 input- en 1.500 outputtokens per gesprek. Met de catalogusprijzen van [Anthropic](https://claude.com/pricing) en [OpenAI](https://developers.openai.com/api/docs/pricing) per september 2026:"
+      ],
+      "bullets": [
+        "Claude Haiku 4.5 ($1 input en $5 output per miljoen tokens): $0,018 plus $0,0075, ofwel ongeveer 2,6 cent per gesprek",
+        "Claude Sonnet 5 ($2 en $10 per miljoen): $0,036 plus $0,015, ofwel ongeveer 5 cent",
+        "OpenAI gpt-6-luna ($0,10 en $0,50 per miljoen): $0,0018 plus $0,00075, ofwel ongeveer een kwart cent",
+        "Bij 1.000 gesprekken per maand is dat ruwweg $26, $51 of $2,55 aan modelkosten, nog zonder retrieval, hosting en onderhoud"
+      ],
+      "table": {
+        "caption": "Hoe de prijs van een AI-chatbot wordt bemeten (voorbeelden van aanbieders per september 2026)",
+        "headers": ["Model", "Je betaalt voor", "Voorbeeld", "Let op"],
+        "rows": [
+          [
+            "Per gebruiker",
+            "Elke medewerker die de helpdesk gebruikt",
+            "De abonnementen Essential, Advanced en Expert van Intercom rekenen per gebruiker, bovenop de outcomes van Fin",
+            "AI-gebruik wordt vaak apart gefactureerd"
+          ],
+          [
+            "Per opgelost gesprek of uitkomst",
+            "Elk gesprek dat de AI oplost",
+            "Intercom Fin voor $0,99 per outcome, met een maandelijks minimum zoals 50 outcomes",
+            "Hoe de aanbieder 'opgelost' definieert"
+          ],
+          [
+            "Per geautomatiseerde interactie",
+            "Elk gesprek dat de AI afhandelt",
+            "Gorgias AI Agent voor $0,90 per stuk bij jaarabonnementen of $1,00 per maand; elke interactie telt ook als helpdeskticket",
+            "Dubbel tellen tegen je ticketlimiet"
+          ],
+          [
+            "Abonnementsniveaus",
+            "Een bundel bots en kennisbronnen",
+            "[Zapier Chatbots](https://zapier.com/pricing) Pro: 5 chatbots met elk 10 kennisbronnen, $13,33 per maand bij jaarlijkse facturering",
+            "Limieten op bronnen, berichten of branding"
+          ],
+          [
+            "Per token",
+            "Tekst die het model verwerkt",
+            "Claude Haiku 4.5 voor $1 per miljoen inputtokens en $5 per miljoen outputtokens",
+            "Lange prompts en gespreksgeschiedenis tellen op"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Wat de vergelijking je vertelt",
+          "paragraphs": [
+            "Naast $0,99 per outcome lijken de kale modelkosten piepklein. Het verschil betaalt voor alles wat een SaaS-aanbieder voor je doet: de chatinterface, overdracht aan mensen, analytics, guardrails en onderhoud. Een build op maat moet die betalen in ontwikkel- en onderhoudstijd. Vergelijk dus de totale kosten, niet modelkosten met kosten per opgelost gesprek."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wat kost een AI-chatbot op maat?",
+      "definition": "Een build op maat wordt geprijsd op inspanning over vijf fasen: verkenning, voorbereiding van de kennisbank, integraties, testen en guardrails, en lancering. Integraties en testen duren meestal langer dan de chatinterface zelf.",
+      "paragraphs": [
+        "In de verkenning leg je vast wat de bot wel en niet moet beantwoorden, welke systemen hij mag lezen, wanneer hij overdraagt aan een persoon en hoe je succes meet.",
+        "De voorbereiding van de kennisbank is weinig spectaculair, maar bepaalt de kwaliteit. Beleid, FAQ's en productdata moeten actueel en consistent zijn, en zo geschreven dat elke passage op zichzelf te begrijpen is. Tegenstrijdige documenten leveren zelfverzekerde foute antwoorden op.",
+        "Bij integraties lopen de kosten het meest uiteen: orderstatus uit Shopify lezen, beschikbaarheid checken in een boekingstool, een ticket of CRM-record aanmaken, WhatsApp-berichten versturen. Elke integratie vraagt om authenticatie, foutafhandeling en testen, en vaak om een automatiseringslaag. Onze gids over [de kosten van automatisering met n8n](/blog/n8n-automation-cost) behandelt dat deel.",
+        "Testen betekent een uitgeschreven set echte klantvragen, ook lastige, die je vóór de lancering en na elke wijziging doorloopt, met antwoorden die worden gecontroleerd door iemand die het bedrijf kent.",
+        "Als illustratieve planningsschatting, geen offerte: een websiteassistent die antwoordt op basis van ongeveer 50 pagina's uit het helpcentrum, met overdracht aan een persoon, kan 40 tot 80 uur kosten over de vijf fasen. Een integratie voor orderstatus en een WhatsApp-kanaal erbij kan dat ruwweg verdubbelen. Bij een hypothetisch tarief van $50 per uur is 40 tot 80 uur $2.000 tot $4.000. Vraag aanbieders om uren per fase, zodat je hun offertes kunt vergelijken."
+      ],
+      "callout": {
+        "title": "Uit de studio",
+        "body": "Haal voordat je een platform kiest je laatste 200 klantberichten op en tag elk bericht: orderstatus, retouren, productvragen, prijzen, klachten of overig. De tags laten zien welk deel een bot alleen met documenten kan beantwoorden, wat live data nodig heeft en wat altijd naar een persoon moet. Die spreadsheet is een betere gids voor de keuze tussen kopen en bouwen dan welke demo van een aanbieder ook."
+      }
+    },
+    {
+      "heading": "Lopende kosten na de lancering",
+      "paragraphs": [
+        "Houd vooral de laatste regel in de lijst hieronder in de gaten. Beleid, prijzen en producten veranderen, en een bot die antwoordt met het retourbeleid van vorig kwartaal kan meer kosten aan terugbetalingen en klachten dan hij oplevert. Geef de kennisbank een eigenaar en een maandelijkse review, en reken hun tijd mee in je budget.",
+        "Voor WhatsApp zegt de [prijspagina van Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) dat Meta sinds 1 juli 2025 per afgeleverd templatebericht rekent, per categorie, terwijl berichten zonder template gratis zijn. Antwoorden binnen een gesprek dat de klant is begonnen, kosten dus niets aan berichtkosten; proactieve templates wel."
+      ],
+      "bullets": [
+        "Modelkosten: tokens per gesprek × prijs × aantal gesprekken (zie het voorbeeld hierboven)",
+        "Retrieval en opslag: OpenAI noemt bijvoorbeeld $0,10 per GB per dag voor opslag voor file search na 1 GB gratis, plus $2,50 per 1.000 file search-aanroepen",
+        "Hosting voor de app, de database en de gesprekslogs, bij een build op maat",
+        "Berichtkosten voor betaalde WhatsApp-templates, als je WhatsApp gebruikt",
+        "SaaS-abonnement, kosten per gebruiker of per opgelost gesprek, als je hebt gekocht in plaats van gebouwd",
+        "Onderhoud: updates van de kennisbank, aanpassingen aan prompts, reparaties van integraties en reviews van gesprekken"
+      ]
+    },
+    {
+      "heading": "Toepassing in e-commerce: orderstatus, retouren en maten in Shopify",
+      "paragraphs": [
+        "Begin voor Shopify-winkels met wat gratis is. [Shopify Inbox](https://apps.shopify.com/inbox) staat als gratis app in de Shopify App Store. De directe antwoorden tonen vooraf ingestelde vragen in het chatvenster, en een standaardantwoord 'Mijn bestelling volgen' gebruikt het ordernummer en e-mailadres van de klant om de orderstatus te tonen. Je kunt tot 100 directe antwoorden weergeven.",
+        "De [helppagina van Shopify over directe antwoorden](https://help.shopify.com/en/manual/inbox/chat-settings-and-appearance/instant-answers) noemt twee kanttekeningen die je in elk chatbotplan kunt overnemen: door AI gegenereerde antwoordsuggesties zijn alleen in het Engels beschikbaar, en je bent verantwoordelijk voor de juistheid van content die je publiceert, ook als die automatisch is gegenereerd.",
+        "Helpdesktools passen bij winkels die e-mail, social en chat samen beheren. Per september 2026 noemt Gorgias een prijs van $10 per maand voor 50 tickets voor zijn Starter-helpdesk, met interacties van de AI Agent apart geprijsd en geteld als tickets ([prijzen van Gorgias](https://www.gorgias.com/pricing)). Chatapps zoals Tidio zitten daartussenin.",
+        "Kies maatwerk als antwoorden afhangen van data die de apps niet kunnen bereiken: trackinggegevens van een 3PL, levertijden van producten op bestelling, maten die afhangen van de snit van een product, of retourregels die per producttype verschillen. Vooral bij maten helpen duidelijke maattabellen en pasvormnotities op de productpagina zowel de bot als de klant."
+      ]
+    },
+    {
+      "heading": "Interne assistent of chatbot voor klanten",
+      "definition": "Zijn je medewerkers de gebruikers, dan is een AI-teamabonnement met gedeelde assistenten op maat meestal genoeg. Bouw of koop alleen een chatbot voor klanten als klanten de gebruikers zijn.",
+      "paragraphs": [
+        "Veel vragen om een chatbot gaan eigenlijk over 'ons team kan geen antwoorden vinden in onze eigen documenten'. Daarvoor is een zakelijk AI-abonnement goedkoper en sneller dan elke build. Per september 2026 noemt [ChatGPT Business](https://openai.com/business/pricing/) een standaardplek voor $20 per maand bij jaarlijkse facturering of $25 per maand, inclusief het maken en delen van GPT's binnen een werkruimte. Claude Team noemt voor een standaardplek dezelfde $20 bij jaarlijkse facturering of $25 per maand.",
+        "Volgens de pagina met zakelijke prijzen van OpenAI wordt zakelijke data in dat abonnement standaard niet gebruikt voor training. Check de vergelijkbare voorwaarden van elke tool voordat je team klantbestanden uploadt.",
+        "Houd klanten weg uit tools voor medewerkers. Een openbare bot heeft guardrails, overdracht aan mensen, gesprekslogs en een duidelijke afbakening nodig, en een werkruimte voor medewerkers is daar niet voor ontworpen."
+      ]
+    },
+    {
+      "heading": "Verborgen kosten en risico's",
+      "paragraphs": [
+        "Foute antwoorden zijn de grootste verborgen kosten. Een bot die een retourbeleid of een leverdatum verzint, zorgt voor terugbetalingen, klachten en in sommige gevallen juridische risico's. Beperk hem tot goedgekeurde bronnen, laat hem 'dat weet ik niet' zeggen en overdragen, en log gesprekken zodat iemand ze kan nakijken.",
+        "Privacy: weet welke klantgegevens de bot ziet, waar de aanbieder ze opslaat, of ze worden gebruikt voor training en hoe lang logs worden bewaard. Geef de bot geen data die hij niet nodig heeft.",
+        "Afhankelijkheid van een aanbieder: platformbots bewaren je content en gespreksgeschiedenis in hun eigen formaat. Houd je kennisbank in een bron die je zelf beheert, zoals je helpcentrum of een documentopslag, en check of je gesprekken kunt exporteren.",
+        "Voor een gestructureerde aanpak is het [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) van NIST gratis en vrijwillig. AI RMF 1.0 verscheen op 26 januari 2023 en is opgebouwd rond vier functies (Govern, Map, Measure en Manage). Op 26 juli 2024 publiceerde NIST een Generative AI Profile, NIST-AI-600-1. Een klein bedrijf heeft niet het hele framework nodig, maar de vragen erin vormen een goede checklist vóór de lancering."
+      ],
+      "bullets": [
+        "De bot antwoordt alleen op basis van goedgekeurde, gedateerde bronnen",
+        "Hij draagt over aan een persoon op verzoek, bij twijfel en bij gevoelige onderwerpen",
+        "Medewerkers kunnen gesprekken inzien en corrigeren",
+        "Klanten horen dat ze met een AI-assistent praten",
+        "Hij verzamelt zo min mogelijk persoonsgegevens, met een vaste bewaartermijn",
+        "Een vaste eigenaar controleert elke maand de antwoorden en werkt de bronnen bij"
+      ]
+    },
+    {
+      "heading": "Rekenblad voor je budget",
+      "paragraphs": [
+        "Vergelijk het maandtotaal met wat die gesprekken je nu kosten aan tijd van medewerkers, en met de kosten van trage antwoorden. Verdient de bot zich alleen terug bij een optimistisch oplospercentage, begin dan met de gratis of goedkoopste optie en meet voordat je meer vastlegt.",
+        "Zijn telefoontjes buiten kantoortijd het grotere gat, lees dan onze gids over AI-receptionisten voor advocatenkantoren. Wat er gebeurt zodra een bot een lead binnenhaalt, lees je in [zo automatiseer je de opvolging van leads](/blog/automate-lead-follow-up). Pixel2Tech bakent AI-assistenten en de integraties eromheen af en bouwt ze via onze dienst [AI-oplossingen](/services/ai-solutions)."
+      ],
+      "table": {
+        "caption": "Rekenblad voor het budget van een AI-chatbot (vul je eigen cijfers in)",
+        "headers": ["Post", "Zo schat je het in", "Eenmalig of maandelijks"],
+        "rows": [
+          [
+            "Gesprekken per maand",
+            "Huidige chats, e-mails en berichten over de onderwerpen die de bot gaat behandelen",
+            "Invoer"
+          ],
+          [
+            "Deel dat de bot kan oplossen",
+            "Op basis van het taggen van je recente berichten; schat voorzichtig",
+            "Invoer"
+          ],
+          ["Platformkosten", "Prijs van het SaaS-abonnement, of $0 bij een build op maat", "Maandelijks"],
+          [
+            "Kosten per opgelost gesprek of interactie",
+            "Opgeloste gesprekken × prijs van de aanbieder",
+            "Maandelijks"
+          ],
+          [
+            "Kosten voor model en retrieval (maatwerk)",
+            "Tokens per gesprek × prijs × aantal gesprekken, plus opslag",
+            "Maandelijks"
+          ],
+          ["Berichtkosten", "Betaalde WhatsApp-templates × het tarief voor je markt", "Maandelijks"],
+          ["Bouw en integraties", "Uren per fase × tarief, uit offertes", "Eenmalig"],
+          ["Voorbereiding van de kennisbank", "Uren om broncontent op te schonen en te schrijven", "Eenmalig"],
+          ["Onderhoud en review", "Uren per maand × intern tarief of tarief van de aanbieder", "Maandelijks"],
+          ["Tijd voor overdracht aan mensen", "Niet-opgeloste gesprekken × minuten per gesprek × kosten van medewerkers", "Maandelijks"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat kost een AI-chatbot per maand?",
+      "a": "Per september 2026 voor de meeste kleine bedrijven ergens tussen niets en een paar honderd dollar. Shopify Inbox is gratis op Shopify, Zapier Chatbots kost ongeveer $13 tot $67 per maand bij jaarlijkse facturering, en tools met prijzen per uitkomst zoals Intercom Fin rekenen $0,99 per outcome plus kosten per gebruiker. De modelkosten van een build op maat kunnen een paar dollar tot tientallen dollars per 1.000 gesprekken zijn, plus onderhoud."
+    },
+    {
+      "q": "Is een chatbot bouwen of kopen goedkoper?",
+      "a": "Kopen is goedkoper om mee te beginnen en meestal goedkoper bij een laag volume, omdat de aanbieder de interface, overdracht, analytics en het onderhoud regelt. Bouwen kost vooraf meer, maar de modelkosten per gesprek kunnen heel laag zijn. Daardoor kan bouwen winnen bij een hoog volume, of als je integraties of controle over data nodig hebt die platforms niet bieden. Vergelijk de totale kosten over een jaar, inclusief onderhoudstijd."
+    },
+    {
+      "q": "Kan ik ChatGPT trainen op de documenten van mijn bedrijf?",
+      "a": "Voor gebruik door medewerkers in praktische zin wel: met ChatGPT Business kun je binnen een werkruimte GPT's op maat maken en delen met je eigen bestanden. Voor klanten trainen de meeste bots helemaal geen model opnieuw. Ze gebruiken retrieval: ze zoeken in je documenten en geven relevante passages met elke vraag aan het model. Dat is goedkoper en makkelijker bij te werken dan fine-tunen, omdat je een antwoord verandert door een document aan te passen."
+    },
+    {
+      "q": "Wat betekent een prijs per opgelost gesprek?",
+      "a": "Je betaalt elke keer dat de AI een gesprek oplost, in plaats van per gebruiker of per bericht. Het addertje zit in de definitie. Intercom rekent bijvoorbeeld $0,99 per outcome, en telt gevallen waarin de klant bevestigt dat het probleem is opgelost, niet om meer hulp vraagt, of waarin de AI een vastgelegde workflow afrondt, wat volgens de prijspagina ook overdrachten omvat. Lees altijd hoe een aanbieder een opgelost gesprek telt."
+    },
+    {
+      "q": "Kan een AI-chatbot in Shopify antwoord geven op 'waar is mijn bestelling'?",
+      "a": "Ja. Shopify Inbox, een gratis app, heeft een standaard direct antwoord 'Mijn bestelling volgen' dat het ordernummer en e-mailadres van de klant gebruikt om de orderstatus te tonen. Helpdesktools en bots op maat kunnen verder gaan: ze halen trackinggegevens van de vervoerder of 3PL op en verwerken retourlogica, maar daarvoor zijn integraties en testen nodig. Begin met de gratis optie en voeg pas meer toe als klanten het blijven vragen."
+    }
+  ],
+  "internalLinks": [
+    { "label": "AI-receptionist voor advocatenkantoren", "to": "/blog/ai-receptionist-for-law-firms" },
+    { "label": "Zo automatiseer je de opvolging van leads", "to": "/blog/automate-lead-follow-up" },
+    {
+      "label": "Website levert geen leads op? Een diagnose",
+      "to": "/blog/website-not-generating-leads"
+    },
+    { "label": "Kosten van automatisering met n8n", "to": "/blog/n8n-automation-cost" },
+    { "label": "AI-oplossingen", "to": "/services/ai-solutions" }
+  ],
+  "sources": [
+    { "label": "Anthropic: Claude pricing", "href": "https://claude.com/pricing" },
+    { "label": "OpenAI: API pricing", "href": "https://developers.openai.com/api/docs/pricing" },
+    {
+      "label": "Shopify Help Center: Instant answers for Shopify Inbox",
+      "href": "https://help.shopify.com/en/manual/inbox/chat-settings-and-appearance/instant-answers"
+    },
+    { "label": "Intercom: Pricing", "href": "https://www.intercom.com/pricing" },
+    { "label": "Gorgias: Pricing", "href": "https://www.gorgias.com/pricing" },
+    {
+      "label": "NIST: AI Risk Management Framework",
+      "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ],
+  "cta": {
+    "title": "Twijfel je of je je chatbot moet kopen of laten bouwen?",
+    "body": "Stuur ons een selectie recente klantvragen en de tools die je gebruikt. We vertellen je welke aanpak past, wat het je per maand zou moeten kosten en wat we vóór de lancering zouden testen."
+  },
+  "translatedAt": "2026-11-30"
+}
