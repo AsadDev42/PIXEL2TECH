@@ -1,0 +1,255 @@
+{
+  "kind": "article",
+  "path": "/blog/japanese-corporate-video-global-audiences",
+  "nav": "Edición de vídeos corporativos japoneses para audiencias globales: subtítulos, ritmo y formatos",
+  "title": "Edición de vídeos corporativos en Japón: subtítulos, ritmo y formatos",
+  "description": "Edición de videos corporativos para empresas japonesas que se globalizan. Cómo adaptar subtítulos en inglés, acortar el ritmo, arreglar el texto en pantalla y exportar cada formato.",
+  "heading": "Edición de vídeos corporativos en Japón para audiencias globales: subtítulos, ritmo y formatos",
+  "intro": "Cómo reeditar un vídeo corporativo japonés para espectadores extranjeros, con reglas de subtítulos en inglés, cambios de ritmo, texto en pantalla y exportaciones.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Lo que necesita la edición de vídeo corporativo en Japón para una audiencia global",
+      "definition": "Adaptar un vídeo corporativo japonés para espectadores globales significa reeditarlo con nuevos subtítulos en inglés, una estructura más estricta, texto en pantalla traducido o reemplazado y los formatos que cada plataforma extranjera espera.",
+      "paragraphs": [
+        "Un vídeo de empresa realizado para espectadores japoneses puede ser excelente y aun así perder audiencia extranjera en el primer minuto. La razón rara vez es el metraje. Son los subtítulos, el orden de la historia y el texto en pantalla, todos creados para los lectores japoneses.",
+        "Por lo tanto, la edición de vídeo corporativo en Japón para un lanzamiento global funciona mejor como reedición. Conservas el metraje y el mensaje, y reconstruyes las partes que dependen del idioma. Esta guía cubre las decisiones en el orden en que las toma el editor, para que su equipo pueda informar el trabajo con claridad y revisarlo en menos rondas."
+      ]
+    },
+    {
+      "heading": "¿Subtítulos, voz en off o un nuevo presentador?",
+      "table": {
+        "caption": "Formas de adaptar un vídeo corporativo japonés para espectadores ingleses",
+        "headers": ["Opción", "Lo mejor para", "¿Qué cambios en la edición?"],
+        "rows": [
+          [
+            "subtítulos en inglés",
+            "Entrevistas, mensajes ejecutivos, visitas a fábricas y oficinas.",
+            "Nuevo archivo de subtítulos y sincronización, texto en pantalla traducido"
+          ],
+          [
+            "locución en inglés",
+            "Explicadores narrados y videos de productos con poco discurso ante la cámara.",
+            "Nueva pista de narración, música y efectos de sonido mantenidos en temas separados."
+          ],
+          [
+            "Nuevo presentador de habla inglesa",
+            "Vídeos de contratación y ventas dirigidos a un mercado extranjero.",
+            "Nuevas imágenes cortadas en la estructura existente."
+          ],
+          [
+            "Versión de solo texto",
+            "Cortes sociales cortos que se ejecutan sin sonido.",
+            "El texto en pantalla transmite el mensaje, sin voz que traducir"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Comience con cómo los espectadores en inglés escucharán el mensaje. Hay cuatro opciones comunes y una videoteca puede usar más de una de ellas.",
+        "También puedes mezclar métodos dentro de un video. El perfil de una empresa podría mantener el mensaje del presidente en japonés con subtítulos en inglés, porque los espectadores quieren escuchar al líder hablar, y cambiar las secciones narradas a una voz en off en inglés. Esto ofrece a los espectadores extranjeros una visualización más fácil sin perder la voz de la empresa. Decida el método sección por sección en la edición del artículo, para que el traductor y el locutor sepan exactamente qué líneas pertenecen."
+      ]
+    },
+    {
+      "heading": "¿En qué deberían diferenciarse los subtítulos en inglés de los japoneses?",
+      "bullets": [
+        "Traduce de las palabras habladas, no de los subtítulos en japonés, que es posible que ya estén acortados.",
+        "Divida las líneas donde el lector haría una pausa, no donde se agote el número de caracteres.",
+        "Mantenga cada subtítulo en la pantalla el tiempo suficiente para leerlo y nunca cambie de toma si puede evitarlo.",
+        "Entregue un archivo .srt o .vtt para YouTube, donde ambos se encuentran entre los [formatos de subtítulos admitidos](https://support.google.com/youtube/answer/2734698), y un archivo SRT para LinkedIn."
+      ],
+      "paragraphs": [
+        "Los subtítulos en inglés y japonés siguen reglas diferentes, por lo que no puedes simplemente traducir el archivo japonés línea por línea y mantener el tiempo. Netflix publica guías de estilo que muchos subtituladores utilizan como referencia. La [guía japonesa](https://partnerhelp.netflixstudios.com/hc/en-us/articles/215767517-Japanese-Timed-Text-Style-Guide) permite hasta 13 caracteres de ancho completo por línea horizontal y una velocidad de lectura de hasta 4 caracteres por segundo. La [guía en inglés (EE. UU.)](https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide) permite 42 caracteres por línea y hasta 20 caracteres por segundo para programas para adultos. Ambos tapan los subtítulos en dos líneas.",
+        "En la práctica, esto significa que el archivo en inglés necesita sus propios saltos de línea y su propia sincronización. Un traductor que trabaja a partir de la transcripción y el vídeo juntos obtiene mejores resultados que uno que trabaja únicamente con el archivo de subtítulos en japonés. Solicite un inglés condensado donde el discurso sea rápido, en lugar de una versión palabra por palabra que pasa demasiado rápido para leer."
+      ]
+    },
+    {
+      "heading": "Cambiar el ritmo sin perder el mensaje",
+      "callout": {
+        "title": "Del estudio",
+        "body": "Solicite primero una edición en papel. Enumere cada sección del original con su código de tiempo, luego escriba el nuevo orden y duración al lado. El cliente puede aprobar la estructura en una reunión y el editor empieza a cortar sin dudas sobre lo que se mueve y lo que se queda."
+      },
+      "paragraphs": [
+        "Algunos vídeos corporativos comienzan con un saludo largo, la historia de la empresa o una secuencia lenta del edificio antes de que alguien explique lo que hace la empresa. Eso puede ser adecuado para una audiencia japonesa que ya conoce el nombre. Un espectador extranjero suele necesitar el punto antes.",
+        "Un recorte global generalmente hace subir la respuesta. Habla sobre lo que la empresa fabrica o resuelve, muestra cómo funciona y luego presenta el mensaje del presidente en una forma más breve. Mantén la historia, pero como una breve sección más adelante en el video o como un capítulo separado. Nada importante tiene que desaparecer. Sólo cambia de lugar.",
+        "Hable sobre estos cambios con el cliente antes de editarlos. Es posible que el mensaje de un presidente deba permanecer completo por razones internas, incluso en la versión en inglés. En ese caso, manténgalo entero y apriete las secciones a su alrededor."
+      ]
+    },
+    {
+      "heading": "Nombres, títulos y texto en pantalla.",
+      "bullets": [
+        "Pregúntele al cliente qué orden de nombres usar en inglés, el apellido primero o el nombre de pila primero, y utilícelo de la misma manera en cada tercio inferior.",
+        "Utilice los títulos de los puestos de los materiales en inglés del propio cliente, como el sitio web o el informe anual, para que el vídeo coincida.",
+        "Mantenga un glosario de nombres de productos, nombres de departamentos y términos técnicos en ambos idiomas.",
+        "Verifique las fuentes de ambos idiomas si aparece algún texto en japonés en la pantalla junto al inglés.",
+        "Decida cómo mostrar la moneda y las fechas, por ejemplo, los importes en yenes con un billete en inglés, y utilice el mismo estilo en todo momento.",
+        "Acuerde si el nombre de la empresa aparecerá en inglés, en caracteres japoneses o en ambos."
+      ],
+      "paragraphs": [
+        "Los vídeos corporativos japoneses suelen contener una gran cantidad de texto grabado, como nombres de oradores, puestos de trabajo, frases clave y subtítulos explicativos. A este texto se le suele llamar telop. Debido a que es parte de la imagen, no desaparece cuando agregas subtítulos en inglés. Cada línea necesita una decisión.",
+        "Si el archivo y los gráficos originales del proyecto están disponibles, el editor puede reemplazar el texto japonés con versiones en inglés con el mismo estilo. Si sólo existe el vídeo terminado, las opciones son cubrir el texto con nuevos gráficos, subtitularlo o cortarlo. Solicite al cliente los archivos del proyecto con antelación, porque hacen el trabajo mucho más rápido."
+      ]
+    },
+    {
+      "heading": "Sonido, música y derechos de la versión global.",
+      "bullets": [
+        "Obtenga diálogos, música y efectos, o el proyecto original, antes de que comience la reedición.",
+        "Verifique el territorio de la licencia y los medios para cada pista y clip de archivo.",
+        "Mantenga una lista de la música utilizada en la versión global, con la licencia de cada pista.",
+        "Verifique la mezcla final en los parlantes de una computadora portátil y en un teléfono, así como en los parlantes de estudio."
+      ],
+      "paragraphs": [
+        "La versión en inglés necesita una nueva mirada tanto a la banda sonora como a la imagen. Si agregas subtítulos, las voces originales permanecen, por lo que la mezcla sólo necesita una revisión. Si agregas una voz en off en inglés, el editor necesita el diálogo, la música y los efectos de sonido en pistas separadas, para que la narración japonesa salga limpia. Pregunta al cliente por estos tallos o el proyecto original antes que nada.",
+        "Las licencias de música son el otro control. Es posible que una pista con licencia para una campaña nacional no cubra el uso mundial, la publicidad en línea o una nueva duración. Pregunte al cliente por los términos de licencia de cada pista y clip de archivo en el original. Si los términos no cubren el nuevo uso, el editor puede cambiar la pista por una licenciada a nombre del cliente para los nuevos territorios.",
+        "Esté atento también al sonido que incluya texto en japonés. Los anuncios de fondo, una canción con letra japonesa o un narrador escuchado durante una entrevista pueden confundir a un espectador inglés. Decide si subtitularlos, bajarlos o reemplazarlos."
+      ]
+    },
+    {
+      "heading": "¿En qué formatos debería convertirse un vídeo maestro?",
+      "table": {
+        "caption": "Versiones habituales de un vídeo corporativo, con especificaciones confirmadas en noviembre de 2026",
+        "headers": ["Versión", "donde corre", "Que comprobar"],
+        "rows": [
+          [
+            "Maestro completo 16:9",
+            "Sitio web, YouTube, ferias comerciales",
+            "Pistas de subtítulos en inglés y japonés separados, capítulos si son largos."
+          ],
+          [
+            "Corte corto de LinkedIn",
+            "Feed y anuncios de LinkedIn",
+            "4:5, 1:1, 9:16 o 16:9, entre 3 segundos y 30 minutos, solo subtítulos SRT"
+          ],
+          [
+            "Clips verticales",
+            "Cortos de YouTube y carretes de Instagram",
+            "Marco cuadrado o vertical, cortos de hasta tres minutos, texto alejado de los bordes"
+          ],
+          [
+            "Corte social silencioso",
+            "Feeds donde el sonido está desactivado de forma predeterminada",
+            "Texto grabado en inglés que transmite el mensaje completo."
+          ]
+        ]
+      },
+      "bullets": [
+        "Las [especificaciones de anuncios de video](https://www.linkedin.com/help/lms/answer/a424737) de LinkedIn  recomiendan de 15 a 30 segundos para videos destinados a calificar para cada ubicación del Feed.",
+        "La página de ayuda de YouTube en [Duración de los cortos](https://support.google.com/youtube/answer/15424877) confirma que los cortos pueden durar hasta tres minutos.",
+        "Si el maestro dura mucho tiempo, los [capítulos](https://support.google.com/youtube/answer/9884579) de YouTube  necesitan al menos tres marcas de tiempo, comenzando a las 00:00, cada una de al menos 10 segundos de duración."
+      ],
+      "paragraphs": [
+        "Un lanzamiento global rara vez utiliza un archivo. El vídeo completo se publica en el sitio web y en YouTube, los cortes más cortos se publican en LinkedIn para audiencias empresariales y los clips verticales se publican en Shorts o Reels. Planifique estas versiones antes de editarlas, para que el editor encuadre las tomas y coloque el texto teniendo en cuenta todos los formatos. Nuestra guía sobre [entregas de video y relaciones de aspecto](/blog/video-deliverables-aspect-ratio-brief) cubre cómo informar un conjunto completo."
+      ]
+    },
+    {
+      "heading": "Un proceso de revisión que funciona en todos los idiomas",
+      "paragraphs": [
+        "La mayoría de los retrasos en una edición localizada se deben a la revisión, no a la edición. Por lo general, dos grupos de personas necesitan aprobar el video: el equipo japonés propietario del mensaje y el equipo extranjero que lo utilizará. Si envían notas por separado, el editor tiene que adivinar cuáles ganan.",
+        "Nombre un revisor bilingüe del lado del cliente que recopile notas de ambos grupos y envíe una lista por ronda. Revise el texto de los subtítulos en una hoja de cálculo antes de incluirlo en el vídeo, con el japonés, el inglés y el código de tiempo en cada fila. Luego revisa la imagen. Acuerde por escrito el número de rondas y escriba cada fecha límite en la hora de Japón y en la zona horaria del editor.",
+        "Nuestra guía sobre [cómo informar a un editor de video](/blog/how-to-brief-a-video-editor-first-cut) cubre el informe escrito y [cómo subcontratar la edición de video](/blog/how-to-outsource-video-editing) cubre los contratos y la propiedad."
+      ],
+      "subsections": [
+        {
+          "heading": "Donde encaja Pixel2Tech",
+          "paragraphs": [
+            "Reeditamos películas corporativas, explicaciones y cortes sociales, reconstruimos textos en pantalla y exportamos cada versión que necesita un lanzamiento. Trabajamos a partir de traducciones que su equipo o su traductor apruebe. Consulte nuestro [servicio de edición de video y anuncios](/services/video-editing-and-ads), nuestra página [subcontratar edición de video](/outsource-video-editing) o [contáctenos](/contact) para cotizar un primer video."
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech es un estudio en Lahore, Pakistán, que trabaja con clientes de todo el mundo, incluidos EE. UU., Reino Unido, Canadá y la UE, y ofrece los servicios de edición de vídeo que se analizan aquí.",
+  "keyTakeaways": [
+    "La edición de videos corporativos en Japón para una audiencia global es una reedición, porque los subtítulos, el ritmo y el texto en pantalla cambian.",
+    "Los subtítulos en inglés siguen reglas diferentes a las del japonés, por lo que el archivo en inglés necesita su propia redacción y sincronización.",
+    "Las aperturas largas y los saludos formales pueden permanecer, pero un corte global generalmente comienza con lo que hace la empresa y mantiene el saludo breve.",
+    "El texto japonés grabado en la pantalla, a menudo llamado telop, debe ser reemplazado, subtitulado o eliminado antes de que el video funcione para los espectadores en inglés.",
+    "Acuerde un glosario de nombres, puestos de trabajo y términos de productos con el cliente antes del primer corte y haga que un revisor bilingüe lo apruebe."
+  ],
+  "faqs": [
+    {
+      "q": "¿En qué se diferencia la edición de vídeos corporativos en Japón de una audiencia global?",
+      "a": "El metraje permanece, pero la capa del idioma cambia. Los subtítulos en inglés necesitan su propia redacción y sincronización, el texto japonés grabado debe ser reemplazado o subtitulado y la estructura a menudo adelanta el punto principal. Trátelo como una reedición con una edición en papel, un glosario y un revisor bilingüe, no como un trabajo rápido de subtítulos."
+    },
+    {
+      "q": "¿Puedo reutilizar la sincronización del archivo de subtítulos en japonés?",
+      "a": "Generalmente no. Las guías de estilo de Netflix permiten 13 caracteres de ancho completo por línea para japonés y 42 caracteres por línea para inglés, con diferentes velocidades de lectura. Por lo tanto, las líneas inglesas se dividen y cronometran de manera diferente. Traduzca el discurso y el video juntos, luego cronometre el archivo en inglés por sí solo y compare cada subtítulo con los cambios de toma."
+    },
+    {
+      "q": "¿Un vídeo corporativo japonés debería utilizar subtítulos o voz en off en inglés?",
+      "a": "Los subtítulos son adecuados para entrevistas y mensajes ejecutivos, porque los espectadores aún escuchan la propia voz del hablante. Los trajes de locución narraban explicaciones y videos de productos con poco discurso ante la cámara. Algunas empresas contratan a un nuevo presentador de habla inglesa para un mercado extranjero. Elija por video y mantenga la música y los efectos de sonido en temas separados para que sea fácil agregar una nueva pista de voz."
+    },
+    {
+      "q": "¿Qué debemos hacer con el texto japonés grabado en el vídeo?",
+      "a": "Si tiene el proyecto original y los archivos de gráficos, el editor puede cambiar el texto japonés por inglés con el mismo estilo. Si solo tienes el vídeo terminado, el texto se puede cubrir con nuevos gráficos, subtitularlo o recortarlo. Envíe los archivos del proyecto con anticipación si los tiene, porque son los que ahorran más tiempo."
+    },
+    {
+      "q": "¿Qué orden de nombres deberían usar los tercios inferiores en inglés?",
+      "a": "Pregúntale al cliente y sigue su elección. Algunas empresas japonesas escriben los nombres primero el apellido en inglés y otras utilizan el nombre de pila primero. Lo más importante es que cada tercio inferior, subtítulo y crédito final utilice el mismo orden y que coincida con el sitio web y los materiales en inglés de la empresa."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Servicio de edición de vídeo y publicidad.",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Subcontratar servicios de edición de vídeo.",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "Entregables de vídeo y relaciones de aspecto",
+      "to": "/blog/video-deliverables-aspect-ratio-brief"
+    },
+    {
+      "label": "Cómo informar a un editor de vídeo",
+      "to": "/blog/how-to-brief-a-video-editor-first-cut"
+    },
+    {
+      "label": "Cómo subcontratar la edición de vídeo",
+      "to": "/blog/how-to-outsource-video-editing"
+    },
+    {
+      "label": "Contacto",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ayuda para socios de Netflix, guía de estilo de texto cronometrado en japonés",
+      "href": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215767517-Japanese-Timed-Text-Style-Guide"
+    },
+    {
+      "label": "Ayuda para socios de Netflix, guía de estilo de texto cronometrado en inglés (EE. UU.)",
+      "href": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide"
+    },
+    {
+      "label": "Ayuda de YouTube, archivos de subtítulos y subtítulos opcionales admitidos",
+      "href": "https://support.google.com/youtube/answer/2734698"
+    },
+    {
+      "label": "Ayuda de YouTube, capítulos de vídeo",
+      "href": "https://support.google.com/youtube/answer/9884579"
+    },
+    {
+      "label": "Ayuda de YouTube, duración de los cortos",
+      "href": "https://support.google.com/youtube/answer/15424877"
+    },
+    {
+      "label": "Ayuda de LinkedIn, especificaciones de publicidad de anuncios de vídeo",
+      "href": "https://www.linkedin.com/help/lms/answer/a424737"
+    }
+  ],
+  "cta": {
+    "title": "Convierta un vídeo corporativo japonés en un set global",
+    "body": "Envíanos el vídeo, los archivos del proyecto si los tienes y tu texto en inglés aprobado. Propondremos una edición en papel, cotizaremos la reedición y todos los formatos que necesite, y acordaremos los plazos en la hora de Japón."
+  },
+  "keywords": [
+    "edición de videos corporativos japón",
+    "Vídeo corporativo japonés subtítulos en inglés.",
+    "localizar vídeo de empresa japonesa",
+    "Subtítulos de vídeo del japonés al inglés",
+    "vídeo corporativo para audiencias globales",
+    "traducción telopa"
+  ],
+  "translationMethod": "machine"
+}

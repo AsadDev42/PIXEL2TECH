@@ -179,3 +179,39 @@ test("article anchors retain Arabic, Japanese, Chinese and Cyrillic headings", a
   }
   assert.equal(headingId("What To Build First"), "what-to-build-first");
 });
+
+test("new archive translations retain complete article structure and link destinations", async () => {
+  const blog = await server.ssrLoadModule("/src/lib/blog-index.ts");
+  const outline = (section) => ({
+    paragraphs: (section.paragraphs ?? section.body ?? []).length,
+    bullets: (section.bullets ?? []).length,
+    table: section.table?.rows.map((row) => row.length),
+    headers: section.table?.headers.length,
+    image: section.image?.src,
+    video: section.video?.id,
+    subsections: section.subsections?.map(outline),
+  });
+  const urls = (value) => {
+    if (typeof value === "string")
+      return [...value.matchAll(/\[[^\]]*\]\(([^)]+)\)/g)].map((m) => m[1]);
+    if (Array.isArray(value)) return value.flatMap(urls);
+    return value && typeof value === "object" ? Object.values(value).flatMap(urls) : [];
+  };
+  for (const entry of i18n.TRANSLATIONS.filter((entry) => entry.path.startsWith("/blog/"))) {
+    const locale = i18n.LOCALES.find((item) => item.code === entry.locale);
+    const article = await i18n.loadLocalizedPage(locale, entry.path);
+    if (article.translationMethod !== "machine") continue;
+    const original = await blog.loadPost(entry.path.slice("/blog/".length));
+    assert.deepEqual(article.sections.map(outline), original.content.map(outline), entry.path);
+    assert.equal(article.faqs?.length, original.faqs?.length, entry.path);
+    assert.deepEqual(urls(article.sections).sort(), urls(original.content).sort(), entry.path);
+    assert.deepEqual(
+      article.internalLinks?.map((link) => link.to),
+      original.internalLinks?.map((link) => link.to),
+    );
+    assert.deepEqual(
+      article.sources?.map((link) => link.href),
+      original.sources?.map((link) => link.href),
+    );
+  }
+});

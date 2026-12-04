@@ -27,10 +27,11 @@ Dubai/Qatar posts in ar). Other blog posts stay English only. A language
 prefix on a page with no translation redirects (301) to English.
 
 Deploy size: the build must stay under Prisma Compute's 256 MB. Article
-documents are compressed during `i18n:prepare` into deterministic gzip/base64
-payloads under `src/lib/i18n/article-data/`. The browser and server load and
-decompress only the requested article. This keeps the original article fields
-and template while reducing the space needed for the multilingual archive.
+documents are compressed during `i18n:prepare` into content-addressed gzip
+assets under `public/i18n/articles/`. Each article is stored once. Server
+rendering reads the local asset; browser navigation fetches and decompresses
+that same asset. This keeps article bodies out of duplicated JavaScript
+bundles and preserves every field and the original template.
 
 A page is published in a language only when every string, its title and its
 description are translated, so a visitor never sees a half-English page.

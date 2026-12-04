@@ -1,0 +1,286 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-theme-customization-vs-custom-theme",
+  "nav": "Shopify-themaaanpassing versus aangepast thema: wat u moet kiezen",
+  "title": "Shopify-themaaanpassing versus aangepast thema: hoe te kiezen",
+  "description": "Een premium Shopify-thema aanpassen of een aangepast thema bouwen? Een beslissingskader dat betrekking heeft op merk, catalogus, snelheid, onderhoud, kostenfactoren en Figma-overdracht.",
+  "heading": "Shopify-themaaanpassing versus aangepast thema: wat u moet kiezen",
+  "intro": "Configureren, uitbreiden of bouwen: een beslissingskader voor Shopify-thema's met betrekking tot merk, catalogus, snelheid, thema-updates, kostenfactoren en Figma-overdracht.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Moet u een Shopify-thema aanpassen of een aangepast thema bouwen?",
+      "definition": "Pas een premiumthema aan wanneer uw merk en catalogus in de sjablonen passen en u lagere kosten en updates van leveranciers wilt. Bouw een aangepast thema wanneer uw merkervaring, productstructuur of functies niet in een thema passen zonder zware codebewerkingen. Veel merken komen daar tussenin: een premium thema uitgebreid met aangepaste secties.",
+      "paragraphs": [
+        "De vraag wordt meestal geformuleerd als goedkoop versus duur. Een nuttiger kader: hoeveel van uw winkel verschilt van wat een goed thema al doet? Als het antwoord 'de held van de startpagina en een paar productpaginablokken' is, is een aangepast thema het geld dat wordt besteed aan het opnieuw opbouwen van dingen die al werken.",
+        "Als het antwoord is 'de manier waarop klanten producten kiezen, de manier waarop we het verhaal vertellen en de gegevens achter de catalogus', dan zal het bestrijden van de structuur van een thema in de loop van de tijd meer kosten dan het bouwen van je eigen structuur."
+      ]
+    },
+    {
+      "heading": "De drie paden: configureren, uitbreiden of bouwen",
+      "table": {
+        "caption": "Drie manieren om een Shopify-winkel te krijgen",
+        "headers": ["Pad", "Wat het betekent", "Thema-updates", "Beste voor"],
+        "rows": [
+          [
+            "Configureer",
+            "Gebruik de eigen secties, instellingen en blokken van het thema in de thema-editor",
+            "Eenvoudig; Aanpassingen van de editor worden overgedragen",
+            "Nieuwe winkels, kleine catalogi, snelle lanceringen"
+          ],
+          [
+            "Verlengen",
+            "Voeg aangepaste secties, blokken en sjablonen toe aan een premium thema",
+            "Codebewerkingen worden alleen overgedragen als ze niet conflicteren",
+            "Groeiende merken die een paar onderscheidende kenmerken nodig hebben"
+          ],
+          [
+            "Bouw",
+            "Ontwerp en ontwikkel een thema dat specifiek is voor uw merk",
+            "Geen leveranciersupdates; u of uw ontwikkelaar onderhoudt het",
+            "Ongebruikelijke catalogi, aangepaste koopstromen, sterke merkervaringen"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Online Store 2.0 maakte de middelste optie praktisch. Shopify's [thema-architectuurdocumentatie](https://shopify.dev/docs/storefronts/themes/architecture) beschrijft JSON-sjablonen als wrappers voor secties, die verkopers kunnen toevoegen, verwijderen en opnieuw ordenen in de thema-editor. Dat betekent dat een ontwikkelaar nieuwe secties aan een gekocht thema kan toevoegen en dat uw team deze op elke pagina kan plaatsen zonder code aan te raken.",
+        "Gekochte thema's hebben een licentie per winkel. Volgens [Shopify's helppagina voor licenties](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes) wordt een aankoop in de Theme Store alleen gelicentieerd aan de winkel waarvoor deze is gekocht. Op de dag dat we in september 2026 controleerden, varieerde de eerste pagina met betaalde thema's in de [Shopify Theme Store](https://themes.shopify.com/) van $ 100 tot $ 420, en de winkel zegt dat de thema's worden geleverd met ondersteuning voor ontwikkelaars en gratis updates.",
+        "Een custom build hoeft niet vanuit een lege map te starten. Veel ontwikkelaars beginnen vanuit een goed gestructureerd basisthema en herschrijven de sjablonen en secties rond uw ontwerp. Vraag welke basis ze gebruiken, wat ze ervan achterhouden en of je de toekomstige updates ervan ontvangt of zelf het onderhoud op je neemt."
+      ]
+    },
+    {
+      "heading": "Een beslissingskader: merk, catalogus, kenmerken, budget, team",
+      "definition": "Scoor uw winkel op vijf factoren; als de meeste in de rechterkolom terechtkomen, is een custom build waarschijnlijk gerechtvaardigd.",
+      "table": {
+        "caption": "Beslissingsmatrix: pas een thema aan of bouw het op maat",
+        "headers": [
+          "Factor",
+          "Neigt naar het aanpassen van een thema",
+          "Neigt naar een custom build"
+        ],
+        "rows": [
+          [
+            "Merk",
+            "Merk komt tot uiting door typografie, kleur en fotografie",
+            "Merk is afhankelijk van lay-outs en interacties die geen thema biedt"
+          ],
+          [
+            "Catalogus",
+            "Standaardproducten met enkele varianten",
+            "Bundels, configureerbare producten of productgegevens opgeslagen in metaobjecten"
+          ],
+          [
+            "Kenmerken",
+            "Behoeften worden gedekt door het thema plus goedgebouwde apps",
+            "Kernfuncties zouden zware bewerkingen van de themacode vereisen"
+          ],
+          [
+            "Begroting",
+            "Het budget omvat de installatie en een paar aangepaste secties",
+            "Het budget omvat ontwerp, bouw en doorlopend onderhoud"
+          ],
+          [
+            "Team",
+            "Marketing bewerkt pagina's wekelijks in de thema-editor",
+            "Maandelijks is er een ontwikkelaar beschikbaar voor wijzigingen en reparaties"
+          ],
+          [
+            "Tijdlijn",
+            "De lanceringsdatum is dichtbij en staat vast",
+            "Tijd voor ontwerp-, bouw- en testrondes"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Er is geen enkele factor die dit bepaalt. Een merk met een sterke visuele identiteit maar een eenvoudige catalogus kan er vaak komen met een premium thema en een handvol aangepaste secties. Een eenvoudig ogend merk met een complexe catalogus heeft wellicht meer behoefte aan aangepaste sjablonen dan aan aangepaste styling."
+      ]
+    },
+    {
+      "heading": "Het middenpad: premiumthema plus aangepaste secties",
+      "bullets": [
+        "Plaats maatwerk in nieuwe sectie- en fragmentbestanden met een duidelijk voorvoegsel.",
+        "Geef elke sectie voorinstellingen zodat uw team deze vanuit de editor kan toevoegen.",
+        "Maak instellingen zichtbaar die uw team daadwerkelijk zal veranderen, en verberg de rest.",
+        "Houd een changelog bij van alle wijzigingen in de originele bestanden van het thema.",
+        "Test elke aangepaste sectie op mobiel, met lange inhoud en met ontbrekende afbeeldingen."
+      ],
+      "paragraphs": [
+        "Voor de meeste groeiende merken ligt hier de waarde. U behoudt de updates van de leverancier, het toegankelijkheidswerk en de ondersteuning voor het grootste deel van de winkel, en geeft alleen een aangepast budget uit waar uw merk het nodig heeft: een productvergelijkingsblok, een maattabel, een bundelbouwer, een lookbook.",
+        "Secties hebben limieten die de moeite waard zijn om te weten voordat u pagina's plant. Shopify's [sectiedocumentatie](https://shopify.dev/docs/storefronts/themes/architecture/sections) zegt dat JSON-sjablonen en sectiegroepen maximaal 25 secties kunnen weergeven, en elke sectie kan maximaal 50 blokken bevatten. Secties hebben ook voorinstellingen in hun schema nodig om via de thema-editor toe te voegen; zonder deze moet een ontwikkelaar de sectie met de hand aan het sjabloonbestand toevoegen.",
+        "Bouw aangepaste secties als afzonderlijke bestanden in plaats van de eigen secties van het thema te bewerken. Dat houdt je werk goed vindbaar en vermindert conflicten als de thema-ontwikkelaar een update uitbrengt."
+      ]
+    },
+    {
+      "heading": "Wat bepaalt de kosten en tijdlijn?",
+      "bullets": [
+        "Aantal unieke templates, zoals losse producttemplates voor bundels en losse artikelen.",
+        "Aantal aangepaste secties en hoe configureerbaar elke sectie moet zijn.",
+        "Hoe compleet het ontwerp is: afgewerkte Figma-bestanden of alleen een moodboard.",
+        "Integraties met reviews, abonnementen, zoek-, ERP- of loyaliteitstools.",
+        "Inhoudelijk werk: schrijven, fotograferen en migreren van bestaande pagina's.",
+        "Bereikbaarheids- en prestatiedoelstellingen geschreven in acceptatiecriteria."
+      ],
+      "paragraphs": [
+        "We zullen hier geen universele prijsklasse noemen, omdat de gepubliceerde prijsklassen zeer verschillende scopes combineren. Wat het getal beweegt is telbaar, wat betekent dat u het zelf kunt inschatten voordat u een offerte aanvraagt.",
+        "Ter illustratie om de opties te vergelijken: noteer elke sjabloon die je nodig hebt (home, collectie, product, pagina's, blog, winkelwagen), vervolgens elke aangepaste sectie en vervolgens elke integratie. Een project dat alleen configureert, raakt de eerste lijst lichtjes. Een uitbreidingsproject voegt de tweede lijst toe. Een op maat gemaakte versie ontwerpt en ontwikkelt ze alle drie vanaf het begin, en voegt vervolgens tests toe op verschillende apparaten. In onze gids voor [Shopify ontwikkelaarstarieven](/blog/shopify-developer-rates) wordt uitgelegd hoe verschillende providers dat werken.",
+        "Ook budget voor de jaren na de lancering. Bij een premium-thema bestaan ​​de terugkerende kosten uit het toepassen van leveranciersupdates en het opnieuw testen van uw aangepaste secties. Met een aangepast thema zijn het bugfixes, nieuwe functies en het bijhouden van Shopify-platformwijzigingen allemaal betaald aan uw ontwikkelaar omdat er geen leverancier is die dat werk voor u doet."
+      ]
+    },
+    {
+      "heading": "Afwegingen op het gebied van prestaties en onderhoud",
+      "paragraphs": [
+        "Maatwerk betekent niet automatisch sneller. Google's [Core Web Vitals](https://web.dev/articles/vitals) stellen een goede drempel in van 2,5 seconden voor de grootste inhoudsvolle verf, 200 milliseconden voor interactie met de volgende verf en 0,1 voor cumulatieve lay-outverschuiving, gemeten op het 75e percentiel van het laden van pagina's. Zowel een premiumthema als een aangepaste build kunnen deze cijfers halen of falen, afhankelijk van afbeeldingen, apps en scripts. Als interactievertraging jouw probleem is, doorloopt onze gids voor [Shopify INP en Core Web Vitals](/blog/shopify-inp-core-web-vitals) de gebruikelijke oorzaken.",
+        "Bij onderhoud splitsen de paden zich echt. Shopify's [thema-updategids](https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes) zegt dat aanpassingen die in de thema-editor zijn gemaakt naar het bijgewerkte thema worden gekopieerd en dat codebewerkingen alleen worden opgenomen als ze niet conflicteren met de update. Als ze conflicteren, voegt Shopify het thema toe met een bericht dat codebewerkingen niet kunnen worden opgenomen, en wordt geadviseerd een kopie van de aangepaste code op te slaan voordat deze wordt bijgewerkt.",
+        "Apps voegen nog een laag toe. Apps die code in themabestanden injecteren, kunnen deze achterlaten nadat u ze hebt verwijderd. Dit is een van de redenen waarom we de voorkeur geven aan apps die zijn gebouwd op thema-app-extensies. Zie [hoe je de overgebleven Shopify-app-code verwijdert](/blog/remove-leftover-shopify-app-code) als je thema meerdere apps heeft gebruikt.",
+        "Test het eerst voordat je het thema de schuld geeft van een trage winkel. Dupliceer het live-thema, schakel app-insluitingen één voor één uit in de thema-editor en vergelijk laboratoriumresultaten voor dezelfde productpagina. Als de pagina veel sneller wordt als apps uitgeschakeld zijn, zal een nieuw thema het probleem niet oplossen; minder of betere apps zullen dat wel doen."
+      ]
+    },
+    {
+      "heading": "Tekenen dat je een premium thema bent ontgroeid",
+      "bullets": [
+        "De meeste oorspronkelijke secties van uw thema zijn bewerkt, dus updates mislukken of worden overgeslagen.",
+        "Uw team vermijdt de thema-editor omdat wijzigingen de lay-outs verbreken.",
+        "Belangrijke productpagina's zijn afhankelijk van verschillende apps die aan elkaar zijn samengevoegd om één functie weer te geven.",
+        "Je catalogusgegevens, zoals materialen, afmetingen of compatibiliteit, bevinden zich in metavelden die het thema niet goed kan weergeven.",
+        "Ontwerpers blijven lay-outs produceren die de secties van het thema niet kunnen weergeven zonder nieuwe code."
+      ],
+      "paragraphs": [
+        "Premium-thema's bestrijken veel terreinen, maar sommige winkels rekken ze voorbij het punt waarop uitbreiden nog steeds zinvol is. Als een aantal van deze bekend in de oren klinken, prijs dan een op maat gemaakte build naast de uitbreidingsoptie en vergelijk over twee of drie jaar, niet alleen bij de lancering."
+      ]
+    },
+    {
+      "heading": "Controlelijst voor overdracht van Figma-naar-Shopify",
+      "definition": "Een goede overdracht vertelt de ontwikkelaar hoe elk element er in elke staat uitziet, wat uw team moet kunnen bewerken en hoe de inhoud zich op zijn langst en kortst gedraagt.",
+      "bullets": [
+        "Desktop- en mobiele frames voor elke sjabloon, niet alleen voor de startpagina.",
+        "Statussen voor elk onderdeel: hover, focus, uitverkocht, in de uitverkoop, fout en leeg.",
+        "Welke elementen bewerkbaar zijn in de thema-editor en welke instellingen elk nodig heeft.",
+        "Inhoudslimieten: de langste producttitel, de meeste varianten, een product met één afbeelding.",
+        "Beeldverhoudingen voor product-, collectie- en hero-afbeeldingen.",
+        "Lettertypen met weblicenties en de volledige lettertypeschaal.",
+        "Gedrag van variantkiezer, inclusief niet-beschikbare combinaties.",
+        "Waar apps verschijnen: recensies, abonnementen, upsells.",
+        "Toegankelijkheidsopmerkingen: kleurcontrast, focusvolgorde en alternatieve tekstregels."
+      ],
+      "callout": {
+        "title": "Vanuit het atelier",
+        "body": "Wanneer een klant een Figma-bestand verzendt, markeren we elk element als vast, thema-instelling, sectie-instelling of blok voordat we een schatting maken. Die ene stap verandert de reikwijdte meestal meer dan welke andere stap dan ook, omdat het laat zien welke ontwerpen echt één herbruikbare sectie met verschillende inhoud zijn, en welke echt nieuwe sjablonen zijn. Het samen bekijken van die markup voordat de build begint, is het goedkoopste punt om de reikwijdte te wijzigen."
+      },
+      "paragraphs": [
+        "De meeste vertragingen bij het bouwen beginnen met een ontwerpbestand dat één perfecte staat van elke pagina laat zien. Shopify-pagina's zijn samengesteld op basis van echte productgegevens, dus het ontwerp moet ook de rommelige hoesjes bedekken."
+      ]
+    },
+    {
+      "heading": "Hoe u een Shopify-ontwikkelaar brieft en evalueert",
+      "bullets": [
+        "Deel de naam en versie van het thema, of zeg dat u een aangepaste versie wilt.",
+        "Voeg het Figma-bestand en de lijst met bewerkbare elementen toe.",
+        "Vraag waar aangepaste code zal verschijnen en hoe deze thema-updates overleeft.",
+        "Vraag hoe ze de toegankelijkheid testen: toetsenbordnavigatie, focusstatussen, labels en kleurcontrast in elke aangepaste sectie.",
+        "Vraag naar Core Web Vitals doelstellingen in de acceptatiecriteria.",
+        "Bevestig dat het thema in uw winkel is gekocht, onder uw licentie."
+      ],
+      "paragraphs": [
+        "Welk pad u ook kiest, de opdracht is belangrijker dan het tarief. Stuur hetzelfde document naar elke ontwikkelaar en vraag hoe zij het werk hebben verdeeld over thema-instellingen, aangepaste secties en aangepaste sjablonen. Een goed antwoord benoemt specifieke secties en legt uit waarom."
+      ]
+    },
+    {
+      "heading": "Welk pad past? Drie voorbeeldscenario's",
+      "paragraphs": [
+        "Dit zijn illustratieve scenario's, geen casestudy's van klanten, om te laten zien hoe het raamwerk uitpakt.",
+        "Een nieuw kledingmerk met een kleine catalogus en een lancering binnen zes weken: configureer een premium thema, geef geld uit aan fotografie en voeg aangepaste secties toe na de lancering zodra je weet waar klanten naar vragen. Een groeiend merk met bundels, een quiz en redactionele landingspagina's: breid een premiumthema uit met aangepaste secties en een bundelproductsjabloon. Een merk waarvan het product door de klant wordt gebouwd, zoals op bestelling gemaakt meubilair met veel opties: een aangepast thema of aangepaste sjablonen zijn waarschijnlijk gerechtvaardigd, omdat de koopstroom de productervaring is.",
+        "Bij Pixel2Tech ontwerpen en bouwen we op alle drie de paden, inclusief aangepaste secties voor premiumthema's en volledig op maat gemaakte builds. Als je hulp nodig hebt bij het kiezen, begin dan met onze [WordPress- en Shopify-services](/services/wordpress-and-shopify)."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Er zijn drie paden, niet twee: configureer een thema, breid het uit met aangepaste secties en blokken, of bouw een volledig aangepast thema.",
+    "De meeste groeiende merken komen het verst met de middenweg: een premium Online Store 2.0-thema plus aangepaste secties die hun team kan bewerken in de thema-editor.",
+    "Een volledig aangepast thema verdient zijn geld wanneer uw merkervaring, catalogusstructuur of functies niet in de sjablonen van een thema passen zonder zware codebewerkingen.",
+    "Elke codebewerking van een gekocht thema maakt updates moeilijker. Shopify neemt alleen codebewerkingen over in een thema-update als ze er niet mee conflicteren.",
+    "De snelheid hangt af van wat er naar de browser wordt verzonden, zoals apps, scripts en afbeeldingen, en niet van de vraag of het thema op maat is gemaakt. Meet LCP, INP en CLS hoe dan ook."
+  ],
+  "faqs": [
+    {
+      "q": "Is een aangepast Shopify-thema de kosten waard?",
+      "a": "Het is de moeite waard als uw merkervaring, catalogusstructuur of koopstroom niet in een premiumthema past zonder zware codebewerkingen, en als u een ontwikkelaar beschikbaar heeft voor doorlopend onderhoud. Als uw verschillen vooral visueel zijn, levert een premiumthema plus een paar aangepaste secties meestal het meeste voordeel op, blijven leveranciersupdates behouden en blijft er meer budget over voor fotografie en marketing."
+    },
+    {
+      "q": "Kan ik een premium thema nog steeds updaten nadat ik het heb aangepast?",
+      "a": "Ja, met grenzen. Shopify kopieert aanpassingen die in de thema-editor zijn gemaakt naar het bijgewerkte thema. Codebewerkingen worden alleen opgenomen als ze niet conflicteren met de update; anders voegt Shopify de nieuwe versie toe met een bericht dat codebewerkingen niet konden worden opgenomen. Bewaar aangepaste code in afzonderlijke sectiebestanden en sla een kopie op voordat u deze bijwerkt."
+    },
+    {
+      "q": "Hoe lang duurt het om een ​​aangepast Shopify-thema te bouwen?",
+      "a": "Het hangt af van het aantal unieke templates, aangepaste secties en integraties, en of het ontwerp klaar is voordat de ontwikkeling begint. Bij een custom build worden het ontwerp, de ontwikkeling, het laden van de inhoud en het testen als afzonderlijke fasen uitgevoerd, elk met beoordelingsrondes. Vraag elke ontwikkelaar om een ​​fase-voor-fase tijdlijn op basis van uw sjabloon en sectielijst, in plaats van een enkel cijfer."
+    },
+    {
+      "q": "Wat is het verschil tussen een sectie en een thema?",
+      "a": "Een thema is de hele winkel: lay-out, sjablonen, secties, fragmenten, stijlen en instellingen. Een sectie is een herbruikbare module binnen een thema, zoals een hero-banner of een productvergelijkingsblok. Bij Online Store 2.0-thema's kunnen verkopers secties op JSON-sjablonen toevoegen, verwijderen en opnieuw ordenen in de thema-editor, tot 25 secties per sjabloon."
+    },
+    {
+      "q": "Laden aangepaste thema's sneller dan premiumthema's?",
+      "a": "Niet automatisch. De snelheid is afhankelijk van wat de browser bereikt: afbeeldingsgroottes, app-scripts, lettertypen en JavaScript. Een strak aangepast thema kan sneller zijn dan een premium thema met veel functies, maar een aangepaste build met te veel scripts kan langzamer zijn. Meet LCP, INP en CLS tegen de drempelwaarden van Google van 2,5 seconden, 200 milliseconden en 0,1."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify ontwikkelaarstarieven",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Shopify INP en Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Shopify ADA-nalevingscontrolelijst",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Verwijder overgebleven Shopify-appcode",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "WordPress- en Shopify-services",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify.dev - Thema-architectuur",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture"
+    },
+    {
+      "label": "Shopify.dev — Secties",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture/sections"
+    },
+    {
+      "label": "Shopify Helpcentrum — Thema's bijwerken",
+      "href": "https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes"
+    },
+    {
+      "label": "Shopify Helpcentrum — Themalicenties",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "Shopify-themawinkel",
+      "href": "https://themes.shopify.com/"
+    },
+    {
+      "label": "web.dev - Webvitalen",
+      "href": "https://web.dev/articles/vitals"
+    }
+  ],
+  "cta": {
+    "title": "Weet u niet zeker hoe ver uw thema kan reiken?",
+    "body": "Stuur ons uw themanaam en uw ontwerp- of functielijst. We vertellen u welke onderdelen passen als aangepaste secties, welke nieuwe sjablonen nodig hebben en of een volledige aangepaste constructie gerechtvaardigd is."
+  },
+  "keywords": [
+    "shopify-themaaanpassing versus aangepast thema",
+    "shopify aangepaste themakosten",
+    "premium shopify-thema",
+    "shopify aangepaste secties",
+    "online winkel 2.0 maatwerk",
+    "figma om te winkelen"
+  ],
+  "translationMethod": "machine"
+}

@@ -1,0 +1,286 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-theme-customization-vs-custom-theme",
+  "nav": "Personnalisation du thème Shopify vs thème personnalisé : lequel choisir",
+  "title": "Personnalisation du thème Shopify vs thème personnalisé : comment choisir",
+  "description": "Personnaliser un thème Shopify premium ou en créer un personnalisé ? Un cadre de décision couvrant la marque, le catalogue, la vitesse, la maintenance, les facteurs de coûts et le transfert Figma.",
+  "heading": "Personnalisation du thème Shopify vs thème personnalisé : lequel choisir",
+  "intro": "Configurez, étendez ou créez : un cadre de décision pour les thèmes Shopify couvrant la marque, le catalogue, la vitesse, les mises à jour des thèmes, les facteurs de coûts et le transfert Figma.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Devriez-vous personnaliser un thème Shopify ou en créer un sur mesure ?",
+      "definition": "Personnalisez un thème premium lorsque votre marque et votre catalogue correspondent à ses modèles et que vous souhaitez des mises à jour à moindre coût et auprès des fournisseurs. Créez un thème personnalisé lorsque votre expérience de marque, la structure de votre produit ou vos fonctionnalités ne peuvent pas correspondre à un thème sans de lourdes modifications de code. De nombreuses marques se situent entre les deux : un thème premium étendu avec des sections personnalisées.",
+      "paragraphs": [
+        "La question est généralement présentée comme étant bon marché ou cher. Un cadrage plus utile : dans quelle mesure votre boutique est-elle différente de ce qu'un bon thème fait déjà ? Si la réponse est « le héros de la page d'accueil et quelques blocs de page produit », un thème personnalisé représente l'argent dépensé pour reconstruire des éléments qui fonctionnent déjà.",
+        "Si la réponse est « la façon dont les clients choisissent les produits, la façon dont nous racontons l’histoire et les données derrière le catalogue », alors lutter contre la structure d’un thème coûtera plus cher au fil du temps que créer la vôtre."
+      ]
+    },
+    {
+      "heading": "Les trois chemins : configurer, étendre ou construire",
+      "table": {
+        "caption": "Trois façons d'obtenir une vitrine Shopify",
+        "headers": ["Chemin", "Ce que cela signifie", "Mises à jour du thème", "Idéal pour"],
+        "rows": [
+          [
+            "Configurer",
+            "Utilisez les propres sections, paramètres et blocs du thème dans l'éditeur de thème",
+            "Simple ; les personnalisations de l'éditeur sont reportées",
+            "Nouveaux magasins, petits catalogues, lancements rapides"
+          ],
+          [
+            "Prolonger",
+            "Ajoutez des sections, des blocs et des modèles personnalisés à un thème premium",
+            "Les modifications de code ne sont reportées que lorsqu'elles n'entrent pas en conflit",
+            "Des marques en croissance qui ont besoin de quelques caractéristiques distinctives"
+          ],
+          [
+            "Construire",
+            "Concevoir et développer un thème spécifique à votre marque",
+            "Aucune mise à jour du fournisseur ; vous ou votre développeur le maintenez",
+            "Catalogues insolites, flux d'achat personnalisés, expériences de marque fortes"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "La boutique en ligne 2.0 a rendu l'option intermédiaire pratique. La [documentation sur l'architecture du thème](https://shopify.dev/docs/storefronts/themes/architecture) de Shopify décrit les modèles JSON comme wrappers pour les sections, que les commerçants peuvent ajouter, supprimer et réorganiser dans l'éditeur de thème. Cela signifie qu'un développeur peut ajouter de nouvelles sections à un thème acheté et que votre équipe peut les placer sur n'importe quelle page sans toucher au code.",
+        "Les thèmes achetés sont sous licence par magasin. Selon [Page d'aide sur les licences de Shopify](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes), un achat dans une boutique thématique est concédé sous licence uniquement au magasin pour lequel il a été acheté. Le jour de notre vérification en septembre 2026, la première page de thèmes payants sur le [Shopify Theme Store](https://themes.shopify.com/) variait entre 100 $ et 420 $, et le magasin indique que ses thèmes sont accompagnés d'une assistance pour les développeurs et de mises à jour gratuites.",
+        "Il n’est pas nécessaire qu’une build personnalisée démarre à partir d’un dossier vide. De nombreux développeurs partent d’un thème de base bien structuré et réécrivent les modèles et les sections autour de votre conception. Demandez quelle base ils utilisent, ce qu'ils en retiennent et si vous recevrez ses futures mises à jour ou si vous en assurerez vous-même la maintenance."
+      ]
+    },
+    {
+      "heading": "Un cadre de décision : marque, catalogue, fonctionnalités, budget, équipe",
+      "definition": "Notez votre magasin sur cinq facteurs ; si la plupart se trouvent dans la colonne de droite, une construction personnalisée est probablement justifiée.",
+      "table": {
+        "caption": "Matrice de décision : personnaliser un thème ou créer du sur mesure",
+        "headers": [
+          "Facteur",
+          "Penche vers la personnalisation d’un thème",
+          "Prend vers une construction personnalisée"
+        ],
+        "rows": [
+          [
+            "Marque",
+            "La marque se manifeste à travers la typographie, la couleur et la photographie",
+            "La marque dépend des mises en page et des interactions, aucun thème n'offre"
+          ],
+          [
+            "Catalogue",
+            "Produits standards avec quelques variantes",
+            "Offres groupées, produits configurables ou données de produits stockées dans des métaobjets"
+          ],
+          [
+            "Caractéristiques",
+            "Les besoins sont couverts par le thème et par des applications bien construites",
+            "Les fonctionnalités de base nécessiteraient de lourdes modifications du code du thème"
+          ],
+          [
+            "Budget",
+            "Le budget couvre la configuration et quelques sections personnalisées",
+            "Le budget couvre la conception, la construction et la maintenance continue"
+          ],
+          [
+            "Équipe",
+            "Le marketing édite les pages chaque semaine dans l'éditeur de thème",
+            "Un développeur est disponible mensuellement pour les modifications et les correctifs"
+          ],
+          [
+            "Chronologie",
+            "La date de lancement est proche et fixée",
+            "Temps consacré aux cycles de conception, de construction et de test"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Aucun facteur n’en décide à lui seul. Une marque avec une identité visuelle forte mais un simple catalogue peut souvent y arriver avec un thème premium et une poignée de rubriques personnalisées. Une marque d'apparence simple avec un catalogue complexe peut avoir besoin de modèles personnalisés plus que d'un style personnalisé."
+      ]
+    },
+    {
+      "heading": "La voie du milieu : thème premium et sections personnalisées",
+      "bullets": [
+        "Placez le travail personnalisé dans une nouvelle section et des fichiers d'extraits avec un préfixe clair.",
+        "Donnez des préréglages à chaque section afin que votre équipe puisse l'ajouter depuis l'éditeur.",
+        "Exposez les paramètres que votre équipe va réellement modifier et masquez le reste.",
+        "Conservez un journal des modifications de toutes les modifications apportées aux fichiers originaux du thème.",
+        "Testez chaque section personnalisée sur mobile, avec un contenu long et avec des images manquantes."
+      ],
+      "paragraphs": [
+        "Pour la plupart des marques en croissance, c’est là que réside la valeur. Vous conservez les mises à jour, le travail d'accessibilité et le support du fournisseur pour la majeure partie du magasin, et dépensez un budget personnalisé uniquement là où votre marque en a besoin : un bloc de comparaison de produits, un guide des tailles, un créateur de bundles, un lookbook.",
+        "Les sections ont des limites qu'il convient de connaître avant de planifier des pages. La [documentation des sections](https://shopify.dev/docs/storefronts/themes/architecture/sections) de Shopify  indique que les modèles JSON et les groupes de sections peuvent afficher jusqu'à 25 sections, et chaque section peut contenir jusqu'à 50 blocs. Les sections nécessitent également que des préréglages dans leur schéma soient ajoutés via l'éditeur de thème ; sans eux, un développeur doit ajouter manuellement la section au fichier modèle.",
+        "Créez des sections personnalisées sous forme de fichiers séparés plutôt que de modifier les propres sections du thème. Cela permet de trouver facilement votre travail et réduit les conflits lorsque le développeur du thème publie une mise à jour."
+      ]
+    },
+    {
+      "heading": "Qu’est-ce qui détermine les coûts et les délais ?",
+      "bullets": [
+        "Nombre de modèles uniques, tels que des modèles de produits distincts pour les offres groupées et les articles uniques.",
+        "Nombre de sections personnalisées et degré de configuration de chacune d'entre elles.",
+        "Dans quelle mesure la conception est-elle complète : des fichiers Figma terminés ou seulement un mood board.",
+        "Intégrations avec des outils d'avis, d'abonnements, de recherche, d'ERP ou de fidélisation.",
+        "Travail de contenu : rédaction, photographie et migration de pages existantes.",
+        "Objectifs d’accessibilité et de performance inscrits dans les critères d’acceptation."
+      ],
+      "paragraphs": [
+        "Nous ne citerons pas ici une fourchette de prix universelle, car celles publiées mélangent des périmètres très différents. Ce qui fait bouger le nombre est dénombrable, ce qui signifie que vous pouvez l'estimer vous-même avant de demander des devis.",
+        "À titre illustratif pour comparer les options : répertoriez tous les modèles dont vous avez besoin (accueil, collection, produit, pages, blog, panier), puis chaque section personnalisée, puis chaque intégration. Un projet de configuration uniquement touche légèrement la première liste. Un projet d'extension ajoute la deuxième liste. Une version personnalisée conçoit et développe les trois à partir de zéro, puis ajoute des tests sur tous les appareils. Notre guide des [Tarifs des développeurs Shopify](/blog/shopify-developer-rates) explique comment les différents fournisseurs évaluent ce travail.",
+        "Budget pour les années après le lancement également. Avec un thème premium, le coût récurrent consiste à appliquer les mises à jour des fournisseurs et à tester à nouveau vos sections personnalisées par rapport à celles-ci. Avec un thème personnalisé, ce sont des corrections de bugs, de nouvelles fonctionnalités et le suivi des modifications de la plate-forme Shopify, le tout payé à votre développeur car aucun fournisseur ne fait ce travail à votre place."
+      ]
+    },
+    {
+      "heading": "Compromis en termes de performances et de maintenance",
+      "paragraphs": [
+        "Personnalisé ne signifie pas automatiquement plus rapide. Les [Core Web Vitals](https://web.dev/articles/vitals) de Google  fixent un bon seuil de 2,5 secondes pour la plus grande peinture de contenu, de 200 millisecondes pour l'interaction avec la peinture suivante et de 0,1 pour le changement de mise en page cumulatif, mesuré au 75e centile des chargements de page. Un thème premium et une version personnalisée peuvent réussir ou échouer ces chiffres en fonction des images, des applications et des scripts. Si le retard d'interaction est votre problème, notre guide de [Shopify INP et Core Web Vitals](/blog/shopify-inp-core-web-vitals) passe en revue les causes habituelles.",
+        "C'est dans la maintenance que les chemins se séparent vraiment. Le [guide de mise à jour du thème](https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes) de Shopify  indique que les personnalisations effectuées dans l'éditeur de thème sont copiées dans le thème mis à jour et que les modifications de code ne sont incluses que si elles n'entrent pas en conflit avec la mise à jour. En cas de conflit, Shopify ajoute le thème avec un message indiquant que les modifications de code ne peuvent pas être incluses et conseille d'enregistrer une copie du code personnalisé avant la mise à jour.",
+        "Les applications ajoutent une autre couche. Les applications qui injectent du code dans les fichiers de thème peuvent le laisser après leur désinstallation, ce qui est l'une des raisons pour lesquelles nous préférons les applications basées sur des extensions d'applications de thème. Voir [comment supprimer le code de l'application Shopify restant](/blog/remove-leftover-shopify-app-code) si votre thème a été utilisé dans plusieurs applications.",
+        "Avant de blâmer le thème pour un magasin lent, testez-le. Dupliquez le thème en direct, désactivez les intégrations d'applications une par une dans l'éditeur de thème et comparez les résultats de laboratoire pour la même page de produit. Si la page devient beaucoup plus rapide avec les applications désactivées, un nouveau thème ne résoudra pas le problème ; moins ou de meilleures applications le feront."
+      ]
+    },
+    {
+      "heading": "Signes que vous avez dépassé un thème premium",
+      "bullets": [
+        "La plupart des sections originales de votre thème ont été modifiées, de sorte que les mises à jour échouent ou sont ignorées.",
+        "Votre équipe évite l’éditeur de thème car les modifications interrompent les mises en page.",
+        "Les pages de produits clés s'appuient sur plusieurs applications assemblées pour afficher une seule fonctionnalité.",
+        "Les données de votre catalogue, telles que les matériaux, les tailles ou la compatibilité, se trouvent dans des champs méta que le thème ne peut pas afficher correctement.",
+        "Les concepteurs continuent de produire des mises en page que les sections du thème ne peuvent pas exprimer sans un nouveau code."
+      ],
+      "paragraphs": [
+        "Les thèmes premium couvrent beaucoup de terrain, mais certains magasins les étendent au-delà du point où l'extension a encore du sens. Si plusieurs d’entre eux vous semblent familiers, évaluez une version personnalisée parallèlement à l’option d’extension et comparez sur deux ou trois ans, pas seulement au lancement."
+      ]
+    },
+    {
+      "heading": "Liste de contrôle de transfert de Figma vers Shopify",
+      "definition": "Un bon transfert indique au développeur à quoi ressemble chaque élément dans chaque état, ce que votre équipe doit pouvoir modifier et comment le contenu se comporte dans sa forme la plus longue et la plus courte.",
+      "bullets": [
+        "Cadres de bureau et mobiles pour chaque modèle, pas seulement la page d'accueil.",
+        "États pour chaque composant : survol, focus, épuisé, en vente, erreur et vide.",
+        "Quels éléments sont modifiables dans l'éditeur de thème et de quels paramètres chacun a besoin.",
+        "Limites de contenu : le titre du produit le plus long, le plus grand nombre de variantes, un produit avec une seule image.",
+        "Rapports d'aspect des images pour les images de produits, de collections et de héros.",
+        "Polices avec licences Web et échelle de caractères complète.",
+        "Comportement du sélecteur de variantes, y compris les combinaisons indisponibles.",
+        "Où les applications apparaissent : avis, abonnements, ventes incitatives.",
+        "Notes d'accessibilité : contraste des couleurs, ordre de mise au point et règles de texte alternatif."
+      ],
+      "callout": {
+        "title": "De l'atelier",
+        "body": "Lorsqu'un client envoie un fichier Figma, nous marquons chaque élément comme fixe, paramètre de thème, paramètre de section ou bloc avant d'estimer. Cette seule passe modifie généralement la portée plus que toute autre étape, car elle montre quelles conceptions constituent réellement une section réutilisable avec un contenu différent et lesquelles sont de véritables nouveaux modèles. Examiner ce balisage ensemble avant le début de la construction est le point le moins cher pour modifier la portée."
+      },
+      "paragraphs": [
+        "La plupart des retards de construction commencent par un fichier de conception qui montre un état parfait de chaque page. Les pages Shopify sont assemblées à partir de données de produits réelles, la conception doit donc également couvrir les cas compliqués."
+      ]
+    },
+    {
+      "heading": "Comment briefer et évaluer un développeur Shopify",
+      "bullets": [
+        "Partagez le nom et la version du thème, ou dites que vous souhaitez une version personnalisée.",
+        "Joindre le fichier Figma et la liste des éléments modifiables.",
+        "Demandez où le code personnalisé vivra et comment il survivra aux mises à jour du thème.",
+        "Demandez-leur comment ils testent l'accessibilité : navigation au clavier, états de focus, étiquettes et contraste des couleurs dans chaque section personnalisée.",
+        "Demandez les objectifs Core Web Vitals dans les critères d’acceptation.",
+        "Confirmez que le thème est acheté sur votre boutique, sous votre licence."
+      ],
+      "paragraphs": [
+        "Quelle que soit la voie que vous choisissez, le brief compte plus que le tarif. Envoyez le même document à chaque développeur et demandez-lui comment il répartirait le travail entre les paramètres de thème, les sections personnalisées et les modèles personnalisés. Une bonne réponse nomme des sections spécifiques et explique pourquoi."
+      ]
+    },
+    {
+      "heading": "Quel chemin convient ? Trois exemples de scénarios",
+      "paragraphs": [
+        "Il s'agit de scénarios illustratifs, et non d'études de cas clients, pour montrer comment le cadre se déroule.",
+        "Une nouvelle marque de vêtements avec un petit catalogue et un lancement dans six semaines : configurez un thème premium, dépensez en photographie et ajoutez des sections personnalisées après le lancement une fois que vous savez ce que les clients demandent. Une marque en pleine croissance proposant des offres groupées, un quiz et des pages de destination éditoriales : étendez un thème premium avec des sections personnalisées et un modèle de produit groupé. Une marque dont le produit est construit par le client, comme des meubles sur commande avec de nombreuses options : un thème personnalisé ou des modèles personnalisés sont probablement justifiés, car le flux d'achat est l'expérience produit.",
+        "Chez Pixel2Tech, nous concevons et construisons sur les trois chemins, y compris des sections personnalisées pour les thèmes premium et des versions entièrement personnalisées. Si vous avez besoin d'aide pour choisir, commencez par nos [services WordPress et Shopify](/services/wordpress-and-shopify)."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Il existe trois chemins, et non deux : configurer un thème, l'étendre avec des sections et des blocs personnalisés ou créer un thème entièrement personnalisé.",
+    "La plupart des marques en croissance vont plus loin avec la voie du milieu : un thème premium de boutique en ligne 2.0 ainsi que des sections personnalisées que leur équipe peut modifier dans l'éditeur de thème.",
+    "Un thème entièrement personnalisé gagne son prix lorsque votre expérience de marque, la structure de votre catalogue ou vos fonctionnalités ne peuvent pas s'adapter aux modèles d'un thème sans de lourdes modifications de code.",
+    "Chaque modification de code sur un thème acheté rend les mises à jour plus difficiles. Shopify effectue les modifications de code dans une mise à jour de thème uniquement lorsqu'elles n'entrent pas en conflit avec celle-ci.",
+    "La vitesse dépend de ce qui est livré au navigateur, comme les applications, les scripts et les images, et non du fait que le thème soit personnalisé. Mesurez LCP, INP et CLS dans les deux cas."
+  ],
+  "faqs": [
+    {
+      "q": "Un thème Shopify personnalisé en vaut-il la peine ?",
+      "a": "Cela en vaut la peine lorsque votre expérience de marque, la structure de votre catalogue ou votre flux d'achat ne peuvent pas s'adapter à un thème premium sans de lourdes modifications de code, et lorsque vous disposez d'un développeur pour une maintenance continue. Si vos différences sont principalement visuelles, un thème premium et quelques sections personnalisées offrent généralement la plupart des avantages, conservent les mises à jour des fournisseurs et laissent plus de budget pour la photographie et le marketing."
+    },
+    {
+      "q": "Puis-je toujours mettre à jour un thème premium après l’avoir personnalisé ?",
+      "a": "Oui, avec des limites. Shopify copie les personnalisations effectuées dans l'éditeur de thème dans le thème mis à jour. Les modifications de code sont incluses uniquement si elles n'entrent pas en conflit avec la mise à jour ; sinon Shopify ajoute la nouvelle version avec un message indiquant que les modifications de code ne peuvent pas être incluses. Conservez le code personnalisé dans des fichiers de section séparés et enregistrez une copie avant la mise à jour."
+    },
+    {
+      "q": "Combien de temps faut-il pour créer un thème Shopify personnalisé ?",
+      "a": "Cela dépend du nombre de modèles uniques, de sections personnalisées et d'intégrations, et du fait que la conception soit terminée ou non avant le début du développement. Une version personnalisée exécute la conception, le développement, le chargement du contenu et les tests en tant que phases distinctes, chacune avec des cycles de révision. Demandez à chaque développeur un calendrier étape par phase basé sur votre modèle et votre liste de sections, plutôt qu'un seul chiffre."
+    },
+    {
+      "q": "Quelle est la différence entre une section et un thème ?",
+      "a": "Un thème représente l'ensemble de la vitrine : mise en page, modèles, sections, extraits de code, styles et paramètres. Une section est un module réutilisable à l'intérieur d'un thème, comme une bannière de héros ou un bloc de comparaison de produits. Sur les thèmes de la boutique en ligne 2.0, les commerçants ajoutent, suppriment et réorganisent des sections sur les modèles JSON dans l'éditeur de thèmes, jusqu'à 25 sections par modèle."
+    },
+    {
+      "q": "Les thèmes personnalisés se chargent-ils plus rapidement que les thèmes premium ?",
+      "a": "Pas automatiquement. La vitesse dépend de ce qui atteint le navigateur : tailles d'image, scripts d'application, polices et JavaScript. Un thème personnalisé léger peut être plus rapide qu'un thème premium riche en fonctionnalités, mais une construction personnalisée avec trop de scripts peut être plus lente. Mesurez LCP, INP et CLS par rapport aux seuils de Google de 2,5 secondes, 200 millisecondes et 0,1."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Tarifs des développeurs Shopify",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Shopify INP et Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Liste de contrôle de conformité Shopify ADA",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Supprimer le code de l'application Shopify restant",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Services WordPress et Shopify",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify.dev — Architecture du thème",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture"
+    },
+    {
+      "label": "Shopify.dev — Sections",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture/sections"
+    },
+    {
+      "label": "Centre d'aide Shopify — Mise à jour des thèmes",
+      "href": "https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes"
+    },
+    {
+      "label": "Centre d'aide Shopify — Licences de thème",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "Boutique de thèmes Shopify",
+      "href": "https://themes.shopify.com/"
+    },
+    {
+      "label": "web.dev — Éléments vitaux du Web",
+      "href": "https://web.dev/articles/vitals"
+    }
+  ],
+  "cta": {
+    "title": "Vous ne savez pas jusqu'où votre thème peut s'étendre ?",
+    "body": "Envoyez-nous le nom de votre thème et votre conception ou liste de fonctionnalités. Nous vous indiquerons quelles parties conviennent aux sections personnalisées, lesquelles nécessitent de nouveaux modèles et si une construction entièrement personnalisée est justifiée."
+  },
+  "keywords": [
+    "personnalisation du thème Shopify vs thème personnalisé",
+    "coût du thème personnalisé Shopify",
+    "thème shopify premium",
+    "sections personnalisées Shopify",
+    "personnalisation de la boutique en ligne 2.0",
+    "figma pour shopify"
+  ],
+  "translationMethod": "machine"
+}

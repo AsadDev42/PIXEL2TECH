@@ -1,0 +1,269 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-store-japan-launch",
+  "nav": "Shopify Japan 啟動指南：付款、語言和信任訊號",
+  "title": "Shopify Japan 發布：支付、語言和信任訊號",
+  "description": "Shopify 日本啟動指南。查看 Shopify Payments 接受哪些付款、法律聲明必須包含哪些內容、如何顯示價格以及哪些細節可以建立信任。",
+  "heading": "Shopify Japan 啟動指南：付款、語言和信任訊號",
+  "intro": "Shopify Payments 在日本接受什麼、tokushoho 法律聲明的位置、如何顯示價格以及哪些詳細資訊有助於日本買家信任您。",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "要在日本推出 Shopify，您需要什麼？",
+      "definition": "《特定商業交易法》是日本法律，規定了郵購賣家（包括線上商店）必須在廣告中展示的內容。",
+      "paragraphs": [
+        "Shopify Japan 的推出要做好三件事。您需要買家認可的付款方式（在 Shopify Payments 中開啟 JCB）、根據《特定商業交易法》發布的法律聲明，以及為日本客戶編寫的商店文字、政策和價格。做好這些，商店的其餘部分就會遵循通常的 Shopify 設定。",
+        "本指南涵蓋了目前適用於日本的 Shopify 文件以及法律要求您出示的內容。它不涵蓋完整的多語言商店構建。它重點關注決定日本買家是否信任您的結帳的部分。"
+      ]
+    },
+    {
+      "heading": "Shopify Payments 在日本提供哪些付款方式？",
+      "table": {
+        "caption": "Shopify 於 2026 年 11 月列出的日本 Shopify Payments 付款方式",
+        "headers": ["方法", "Shopify 怎麼說", "要檢查什麼"],
+        "rows": [
+          ["維薩卡、萬事達卡、美國運通卡", "透過 Shopify Payments 啟用", "發布前測試付款和退款"],
+          [
+            "傑西博",
+            "還允許您接受 Discover 和 Diners Club，並且僅處理日元",
+            "JCB 審核每個申請，啟動可能需要長達 3 週的時間"
+          ],
+          ["蘋果支付、谷歌支付、商店支付", "可加速結帳", "檢查手機上顯示的按鈕"],
+          [
+            "Bancontact、iDEAL |韋羅，MB WAY",
+            "僅向比利時、荷蘭和葡萄牙的買家展示",
+            "理想| Wero 首先需要 100 個 Shopify Payments 訂單"
+          ]
+        ]
+      },
+      "bullets": [
+        "儘早申請JCB。如果顯示「正在審核」超過 3 週，Shopify 會要求您聯絡 Shopify 客服。",
+        "日本的 Shopify Payments 僅適用於線上銷售。使用 Shopify POS 進行面對面銷售需要外部卡終端機和另一個處理器。",
+        "Shopify 不希望您就 JCB 問題直接聯絡 JCB。 Shopify 支援處理這些問題。"
+      ],
+      "paragraphs": [
+        "啟動 Shopify Payments 後，卡片付款就會立即開啟。 Shopify 列出了日本的四個銀行卡品牌、三個加速結帳以及歐洲買家的本地支付方式的簡短清單。"
+      ],
+      "subsections": [
+        {
+          "heading": "用日元支付 Shopify",
+          "paragraphs": [
+            "Shopify 的 2024 年夏季版表示，日本的商家可以用日圓支付 Basic、Shopify 或 Advanced 方案。這使您的訂閱與銷售和付款採用相同的貨幣，因此每月的費用更容易規劃。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "誰可以在日本使用 Shopify Payments？",
+      "paragraphs": [
+        "日本的 Shopify Payments 適用於位於日本的企業。個人必須居住在日本。公司和非營利組織必須在日本註冊，擁有日本營業地址，並指定一名擁有日本政府頒發的照片身分證件的客戶代表。",
+        "付款以日元形式存入日本一家銀行的 Futsu 帳戶。 Shopify 不支援儲蓄帳戶、多幣種帳戶或付款轉帳服務。法定名稱必須以漢字和假名輸入，銀行和分行名稱必須以全角漢字輸入，因此在開始之前請準備好這些詳細資料。",
+        "總部位於日本境外、向日本買家銷售產品的品牌在其本國使用 Shopify Payments（如果該國支持），並將日本加入市場。本指南中的法律和信任要點仍然有幫助，但請取得當地建議，以了解哪些日本規則適用於您。"
+      ]
+    },
+    {
+      "heading": "便利商店和銀行轉帳付款怎麼樣？",
+      "paragraphs": [
+        "Shopify 宣佈在 2024 年夏季版中為日本提供更便利的便利商店和二維碼支付。目前的日本 Shopify Payments 頁面（於 2026 年 11 月檢查）並未列出 konbini、銀行轉帳或二維碼付款方式。檢查您自己的管理員的“付款”部分，因為您在那裡看到的是您的商店可以打開的內容。",
+        "如果您的買家需要 Shopify Payments 未顯示的方法，請查看第三方提供者。 Shopify 按「設定」和「常規」中的商店地址過濾提供者列表，因此提供者可能會因為地址與其營運所在國家/地區不匹配而丟失。一些提供者（包括區域支付方式）會新增到「其他付款方式」部分，而不是添加到提供者選擇器中。",
+        "詢問任何提供者它為日本買家支持哪些方法、未付款訂單如何過期以及現金付款的退款如何進行。在啟動前測試每一項。"
+      ]
+    },
+    {
+      "heading": "根據《特定商業交易法》，您的法律聲明必須顯示哪些內容？",
+      "bullets": [
+        "商品的價格，以及不包含在價格中的運費。",
+        "買方付款的時間和方式。",
+        "貨物何時交付。",
+        "優惠的任何時間限制及其詳細資訊。",
+        "撤回訂單或取消銷售的規則，包括您自己的退貨條款。",
+        "主管部門命令規定的任何其他細節。"
+      ],
+      "callout": {
+        "title": "清楚寫下您的退貨條款",
+        "body": "第 15-3 條允許買家在交貨後八天內撤回訂單或取消銷售，除非您的廣告聲明了您自己的特殊退貨條款。在這種情況下，買方支付退回貨物的費用。如果您需要不同的術語，請明確說明並取得當地關於如何顯示它們的建議。"
+      },
+      "paragraphs": [
+        "Shopify 表示，在日本使用 Shopify Payments 的每個商家都必須擁有《特定商業交易法》的法律通知，即使他們不在日本境內發貨。將其新增至“設定”的“法律聲明”部分，然後新增至“政策”，而不是作為普通頁面。 Shopify 在那裡提供了日本模板，該通知應出現在線上商店和結帳時。儲存的政策會自動連結到結帳頁腳。",
+        "該法第11條規定了郵購廣告必須顯示的內容。簡而言之，該清單涵蓋了這些要點。"
+      ]
+    },
+    {
+      "heading": "您應該如何處理語言和價格？",
+      "bullets": [
+        "用日語寫下法律聲明、退款政策、運輸政策和隱私權政策。",
+        "翻譯結帳文字、訂單電子郵件和出貨通知，而不僅僅是產品頁面。",
+        "在出現價格的地方顯示含稅價格。",
+        "讓母語人士在發布前閱讀商店。機器翻譯本身就不夠語氣。"
+      ],
+      "paragraphs": [
+        "Shopify 的商店政策範本僅提供英文版本，因此您需要自己或與翻譯一起編寫日文政策。如果您的預設語言不是日語，Shopify 建議使用翻譯和調整應用程式來處理日文版本的政策和結帳文字。",
+        "價格也是一個信任點。 Shopify 表示，結帳訂單摘要預設包含稅費，並要求日本商家在「稅金和關稅」下設定稅收徵收，並確認價格和運費包含銷售稅。檢查產品頁面上的價格是否與結帳時的價格相符，不要有意外。",
+        "Shopify 的日本清單推薦了針對日本的免費 Rise 主題，Shopify 的 Summer 2024 Editions 表示，日本的商家可以使用新的預設主題，並有 17 種日文字體可供選擇。無論您選擇什麼主題，請檢查它如何在行動裝置上顯示日文文本，包括產品標題和按鈕中的換行符。"
+      ]
+    },
+    {
+      "heading": "哪些信任訊號對新開的日本商店有幫助？",
+      "bullets": [
+        "在頁腳和結帳時很容易找到法律聲明，並保持最新的業務詳細資訊。",
+        "產品頁面和購物車中的交貨時間，而不僅僅是政策中的交貨時間。",
+        "僅針對您已開啟的付款方式顯示付款徽標，如果您接受，則會顯示 JCB。",
+        "指定本地業者。 Shopify 表示，應用程式可以將商店與日本郵政、佐川急便和大和運輸連接起來。",
+        "與法律聲明相符的明確退貨和取消規則。",
+        "您可以保留真實的聯絡方式和回覆時間。"
+      ],
+      "paragraphs": [
+        "許多信任訊號與法律已經要求的答案相同。如果買家可以在幾秒鐘內看到賣家的詳細資料、全價、交貨日期和退貨規則，那麼買家就沒有理由離開。我們的 [Shopify 結帳問題貼文](/blog/shopify-checkout-questions-before-buy) 中的結帳問題指南顯示了在頁面上回答每個問題的位置。"
+      ],
+      "subsections": [
+        {
+          "heading": "日本境內運送",
+          "paragraphs": [
+            "Shopify 的日本運輸指南將 Plus Shipping 稱為與當地承運商聯繫的應用程式。根據應用程式的不同，您可以建立國內和國際標籤、向客戶發送追蹤號碼並追蹤訂單狀態。首先在管理員中設定您的送貨區域和費率，然後添加應用程式。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "您應該避免哪些啟動錯誤？",
+      "bullets": [
+        "將法律聲明添加為普通頁面而不是在法律聲明部分中，因此它不會在結帳時顯示。",
+        "顯示未開啟方式的支付標識。",
+        "翻譯產品頁面，但用英文留下訂單電子郵件和出貨通知。",
+        "產品頁面顯示不含稅價格，結帳時顯示含稅價格。",
+        "將 JCB 申請留到啟動週。",
+        "退款政策中寫入的退貨規則與法律聲明不符。"
+      ],
+      "paragraphs": [
+        "這些都是小的設定失誤，而不是策略錯誤，每一個錯誤都遵循上述步驟。每個問題在發布前都很容易修復，但在第一個訂單到達後很難修復。"
+      ]
+    },
+    {
+      "heading": "Shopify 日本商店的啟動清單",
+      "bullets": [
+        "儘早啟動 Shopify Payments 並申請 JCB。",
+        "決定您是否需要 konbini 或銀行轉賬，並測試您新增的任何第三方提供者。",
+        "在「設定」和「政策」中發布法律聲明，並檢查其在結帳時是否顯示。",
+        "編寫日文政策並翻譯結帳文字和通知。",
+        "確認產品和運輸的含稅定價。",
+        "安裝運營商應用程式並測試標籤。",
+        "測試成功和失敗的付款、退款、取消以及全部和部分履行。",
+        "檢查您的詐欺分析設置，然後預覽商店並刪除密碼。"
+      ],
+      "paragraphs": [
+        "在刪除商店密碼之前，Shopify 自己的日本清單以一組測試結束。使用您開啟的每種付款方式來執行所有這些程式。"
+      ],
+      "subsections": [
+        {
+          "heading": "Pixel2Tech 適合的地方",
+          "paragraphs": [
+            "我們為跨境銷售的品牌建立和設立 Shopify 商店，包括支付、政策和營運商應用程式。請參閱我們的 [Shopify 開發機構](/shopify-development-agency) 頁面、我們的 [WordPress 和 Shopify 服務](/services/wordpress-and-shopify) 或 [聯絡我們](/contact)。對於從國外向日本銷售的情況，我們的[在 Shopify 上進行國際銷售](/blog/sell-internationally-on-shopify) 指南涵蓋了市場和職責。"
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech 是一家位於巴基斯坦拉合爾的工作室，與世界各地的客戶合作，包括美國、英國、加拿大和歐盟。我們建立 Shopify 商店，因此我們不是中立方。本指南是一般訊息，並非法律建議，以下 Shopify 功能已於 2026 年 11 月在 Shopify 幫助頁面上進行了檢查。",
+  "keyTakeaways": [
+    "日本的 Shopify Payments 接受 Visa、Mastercard、American Express 和 JCB，以及 Apple Pay、Google Pay 和 Shop Pay。 JCB 僅處理日圓付款。",
+    "Shopify 目前的日本付款方式頁面未列出 konbini 或銀行轉賬，因此如果您的客戶需要第三方供應商，請在您的後台檢查第三方提供者。",
+    "Shopify 要求日本 Shopify Payments 上的每個商家在「設定」的「法律聲明」部分和「政策」中發布特定商業交易法的法律聲明。",
+    "Shopify 的政策範本僅提供英文版本，因此日文政策必須由您或翻譯人員撰寫。",
+    "法律聲明已經回答了買家最常問的問題，例如價格、運費、付款時間、交貨時間和退貨，因此使其易於找到。"
+  ],
+  "faqs": [
+    {
+      "q": "Shopify 日本商店可以使用 Shopify Payments 接受哪些卡片？",
+      "a": "Shopify 在日本列出了用於 Shopify Payments 的 Visa、Mastercard、American Express 和 JCB。接受 JCB 還可以讓您接受 Discover 和 Diners Club。 JCB 會審核每個申請，因此啟動可能需要長達三週的時間，並且 JCB 僅處理日元付款。以其他貨幣付款的買家需要使用其他卡片品牌之一。"
+    },
+    {
+      "q": "日本的 Shopify Payments 是否支援 konbini 付款？",
+      "a": "Shopify 宣布將於 2024 年在日本提供更便利的便利支付，但其目前的日本 Shopify Payments 頁面（於 2026 年 11 月檢查）並未列出便利支付。查看管理員的「付款」部分，了解您的商店可以開啟哪些功能。如果沒有 konbini，請詢問第三方支付提供者是否支援以及未付款訂單如何過期。"
+    },
+    {
+      "q": "在 Shopify 中的哪裡添加 tokushoho 法律聲明？",
+      "a": "將其新增至“設定”的“法律聲明”部分，然後新增至“政策”，而不是作為常規頁面。 Shopify 在那裡提供了日本模板。該通知應顯示在您的線上商店和結帳時，並且已儲存的政策會自動連結到結帳頁腳。 Shopify 表示，日本 Shopify Payments 上的每個商家都必須顯示該訊息，即使不在日本境內發貨。"
+    },
+    {
+      "q": "我需要用日文寫商店政策嗎？",
+      "a": "如果你賣給日本買家，是的。 Shopify 的政策範本僅提供英文版本，因此您需要自行起草日文政策。 Shopify 建議使用 Translate and Adapt 應用程式來翻譯日文版本的政策和結帳文字。讓母語人士檢查結果，因為合法和返回措辭需要清晰準確。"
+    },
+    {
+      "q": "如果我的法律通知沒有提及退貨，會發生什麼事？",
+      "a": "根據《特定商業交易法》第 15-3 條，除非您的廣告註明了特殊的退貨條款，否則買家可以在交貨後八天內撤回訂單或取消銷售。買家支付退貨費用。在法律聲明和退款政策中清楚地寫下您的退貨條款，並獲得當地建議。"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify開發機構",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "WordPress 和 Shopify 服務",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "如何在 Shopify 上進行國際銷售",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "客戶詢問的 Shopify 結帳問題",
+      "to": "/blog/shopify-checkout-questions-before-buy"
+    },
+    {
+      "label": "Shopify 支付網關",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "聯絡方式",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify 幫助中心：日本使用 Shopify Payments 的客戶付款方式",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/japan/payment-methods"
+    },
+    {
+      "label": "Shopify 幫助中心：日本的 Shopify Payments 要求",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/japan/requirements"
+    },
+    {
+      "label": "Shopify 幫助中心：在日本結帳時顯示商店政策",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-checkout-page"
+    },
+    {
+      "label": "Shopify 幫助中心：在日本銷售的一般清單",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-getting-started-to-do"
+    },
+    {
+      "label": "Shopify 幫助中心：日本運送",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-shipping"
+    },
+    {
+      "label": "Shopify 幫助中心：配置第三方支付供應商",
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers"
+    },
+    {
+      "label": "Shopify 2024 年夏季版",
+      "href": "https://www.shopify.com/editions/summer2024"
+    },
+    {
+      "label": "日本法律翻譯：特定商業交易法",
+      "href": "https://www.japaneselawtranslation.go.jp/en/laws/view/4646/en"
+    }
+  ],
+  "cta": {
+    "title": "在發布前檢查您的日本商店",
+    "body": "將您的商店網址發送給我們。我們將審查您的付款方式、法律聲明位置、日本政策和結帳文本，並列出在向日本買家開放之前需要修復的問題。"
+  },
+  "keywords": [
+    "日購物",
+    "日本 Shopify 支付",
+    "在日本推出 Shopify 商店",
+    "tokushoho 法律聲明 Shopify",
+    "特定商業交易法",
+    "jcb 店鋪"
+  ],
+  "translationMethod": "machine"
+}

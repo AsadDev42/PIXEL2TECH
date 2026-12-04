@@ -1,0 +1,351 @@
+{
+  "kind": "article",
+  "path": "/blog/custom-web-app-development-cost",
+  "nav": "Costo per lo sviluppo di app Web personalizzate nel 2026: tariffe per Stati Uniti, Regno Unito e UE",
+  "title": "Costo di sviluppo di app Web personalizzate nel 2026 (Stati Uniti, Regno Unito, UE)",
+  "description": "Quanto costa un'app Web personalizzata nel 2026: budget per tipo di app, tariffe per sviluppatori negli Stati Uniti, nel Regno Unito e nell'UE, fasce tariffarie offshore, costi di gestione e come definire l'ambito di un MVP.",
+  "heading": "Costo per lo sviluppo di app Web personalizzate nel 2026: tariffe per Stati Uniti, Regno Unito e UE",
+  "intro": "Quanto costa un'app Web personalizzata nel 2026: budget per strumenti interni, portali, MVP SaaS e marketplace, oltre a tariffe per sviluppatori statunitensi, britannici, europei e offshore.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Quanto costa una web app personalizzata nel 2026?",
+      "definition": "Un'app Web personalizzata costa le ore stimate moltiplicate per la tariffa oraria del team, oltre all'hosting e alla manutenzione. A settembre 2026, Clutch elenca da 25 a 49 dollari l’ora per le aziende in Messico, Ucraina e Filippine e da 100 a 149 dollari per le società di sviluppo web statunitensi, quindi ambito e ubicazione possono spostare il totale molte volte.",
+      "paragraphs": [
+        "Le guide ai prezzi di Clutch, aggiornate il 21 settembre 2026, collocano il progetto di sviluppo web medio sulla sua piattaforma a circa $ 66.500 in nove mesi, con il budget più comune inferiore a $ 10.000. Il progetto medio di sviluppo software è stato di circa 132.500 dollari in 13 mesi. Le medie nascondono uno spread molto ampio, quindi trattale come contesto, non come obiettivo.",
+        "Il resto di questa guida suddivide il numero in parti che puoi controllare: cosa fa girare le ore, cosa fanno pagare gli sviluppatori negli Stati Uniti, nel Regno Unito e nell'UE, cosa fanno pagare i team offshore e nearshore e quanto costa l'app per continuare a funzionare. Se il tuo progetto è più simile a un sito di marketing con un modulo di contatto, la nostra [guida ai costi di sviluppo del sito web](/blog/website-development-cost) è il punto di partenza migliore."
+      ]
+    },
+    {
+      "heading": "Quanto addebitano gli sviluppatori negli Stati Uniti, nel Regno Unito e nell'UE?",
+      "table": {
+        "caption": "Tassi di sviluppo pubblicati per mercato, a settembre 2026 (equivalenti in USD convertiti ai tassi di riferimento della BCE del 25 settembre 2026: circa 1,33 $ per GBP e 1,14 $ per EUR, arrotondati)",
+        "headers": ["Mercato", "Figura pubblicata", "Cosa misura", "ca. USD"],
+        "rows": [
+          [
+            "Stati Uniti",
+            "$ 64,44 l'ora media",
+            "Salario dei dipendenti, sviluppatori di software, analisti e tester del controllo qualità (BLS, maggio 2025)",
+            "$ 64,44 l'ora"
+          ],
+          [
+            "Stati Uniti",
+            "Da $ 50 a $ 99 / da $ 100 a $ 149 l'ora",
+            "Società di sviluppo software/web su Clutch",
+            "Lo stesso"
+          ],
+          [
+            "Regno Unito",
+            "Mediana di £ 525 al giorno (da £ 366 a £ 606, dal 10° al 90° percentile)",
+            "Tariffa giornaliera per contratto sviluppatore software (ITJobsWatch)",
+            "Circa $ 700 al giorno (da $ 485 a $ 805)"
+          ],
+          [
+            "Germania, Austria, Svizzera",
+            "91€ l'ora in media",
+            "Tariffa sviluppatore freelance (freelancermap 2026)",
+            "Circa $ 104 l'ora"
+          ],
+          ["Polonia", "Da $ 50 a $ 99 l'ora", "Società di sviluppo su Clutch", "Lo stesso"],
+          [
+            "Spagna, Ucraina, Messico, Filippine",
+            "$ 25 a $ 49 l'ora",
+            "Società di sviluppo su Clutch",
+            "Lo stesso"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Le tariffe sono pubblicate in forme diverse in ciascun mercato. Il governo degli Stati Uniti pubblica le retribuzioni dei dipendenti, i forum di lavoro del Regno Unito tengono traccia delle tariffe giornaliere degli appaltatori e i sondaggi tra i liberi professionisti europei riportano le tariffe orarie. Nessuno di questi è un preventivo di agenzia, ma insieme mostrano quanto costa il tempo di uno sviluppatore dove ti trovi.",
+        "Negli Stati Uniti, il Bureau of Labor Statistics stima che la retribuzione media per sviluppatori di software, analisti di controllo qualità e tester a maggio 2025 sia pari a 64,44 dollari l’ora, ovvero 134.040 dollari all’anno. Si tratta di un salario al lordo dei benefici, delle imposte sui salari, delle spese d'ufficio e del margine di un'agenzia, motivo per cui le tariffe delle agenzie sono ben al di sopra di tale cifra. Clutch elenca le aziende statunitensi di sviluppo software da 50 a 99 dollari l'ora e le aziende statunitensi di sviluppo web da 100 a 149 dollari.",
+        "Nel Regno Unito, [ITJobsWatch](https://www.itjobswatch.co.uk/contracts/uk/software%20developer.do) riporta una tariffa mediana contrattuale di £ 525 al giorno per gli sviluppatori di software nei sei mesi fino al 28 settembre 2026, con il 10° e il 90° percentile a £ 366 e £ 606. Clutch mostra che la tariffa del Regno Unito è sconosciuta, quindi la tariffa giornaliera dell'appaltatore è il punto di riferimento pubblico più affidabile.",
+        "In Germania, Austria e Svizzera, l’indagine di freelancermap del 2026 sui freelance IT ha rilevato che gli sviluppatori (web, dispositivi mobili e software) addebitano una media di 91 euro l’ora, in calo rispetto ai 94 euro del 2024. Altrove in Europa, Clutch elenca la Polonia tra 50 e 99 dollari e la Spagna tra 25 e 49 dollari l’ora."
+      ]
+    },
+    {
+      "heading": "Onshore, nearshore o offshore: qual è la differenza di prezzo?",
+      "bullets": [
+        "Onshore: comunicazione e ricorso legale più semplici, tariffa più alta. Ideale quando il prodotto necessita di un accesso costante da parte delle parti interessate.",
+        "Nearshore: orari sovrapposti con tariffa moderata. Per gli acquirenti del Regno Unito e dell’UE, anche un team all’interno dell’UE, come in Polonia o Spagna, lavora secondo il GDPR.",
+        "Offshore: tariffa più bassa, una minore sovrapposizione di ore. Funziona bene con un backlog chiaro, demo registrate e aggiornamenti asincroni.",
+        "Ibrido: la proprietà del prodotto e la revisione della progettazione rimangono onshore, la costruzione e il QA vanno all'estero. Mantiene le decisioni vicine all'azienda e crea ore a una tariffa inferiore."
+      ],
+      "paragraphs": [
+        "Onshore significa una squadra nel tuo paese. Nearshore significa un team a pochi fusi orari di distanza: Messico o America Latina per gli acquirenti statunitensi, Polonia, Ucraina o Spagna per gli acquirenti del Regno Unito e dell'UE. Offshore significa una squadra più lontana, tipicamente nell’Asia meridionale o nel sud-est asiatico.",
+        "Le bande pubblicate da Clutch rendono visibile il divario. Le aziende statunitensi di sviluppo web costano dai 100 ai 149 dollari l’ora. La Polonia si trova tra i 50 e i 99 dollari. Messico, Ucraina, Spagna e Filippine si collocano tra i 25 e i 49 dollari, mentre l’India risulta sotto i 25 dollari per lo sviluppo web e tra i 25 e i 49 dollari per lo sviluppo del software. Nell'elenco pakistano di Clutch, la maggior parte delle aziende in prima pagina elenca tariffe medie inferiori a 50 dollari l'ora.",
+        "Il tasso più basso è reale, ma non rappresenta l’intero costo. Il lavoro offshore richiede un ambito scritto, orari di lavoro sovrapposti e qualcuno al tuo fianco che riveda le demo e risponda rapidamente alle domande. La nostra guida allo [sviluppo web in outsourcing](/blog/how-to-outsource-web-development) tratta in dettaglio i contratti, la proprietà del codice e la comunicazione."
+      ]
+    },
+    {
+      "heading": "Quanto costa ogni tipo di app Web?",
+      "table": {
+        "caption": "Budget illustrativi delle app Web in USD (ore presunte x fasce tariffarie Clutch, settembre 2026)",
+        "headers": [
+          "Tipo di applicazione",
+          "Sforzo presunto",
+          "Da $ 25 a $ 49 l'ora",
+          "Da $ 50 a $ 99 l'ora",
+          "Da $ 100 a $ 149 l'ora"
+        ],
+        "rows": [
+          [
+            "Strumento interno (uno o due ruoli, alcuni flussi di lavoro)",
+            "Dalle 300 alle 600 ore",
+            "Da $ 7.500 a $ 29.400",
+            "Da $ 15.000 a $ 59.400",
+            "Da $ 30.000 a $ 89.400"
+          ],
+          [
+            "Portale clienti (login cliente, record, documenti, notifiche)",
+            "Da 500 a 1.000 ore",
+            "Da $ 12.500 a $ 49.000",
+            "Da $ 25.000 a $ 99.000",
+            "Da $ 50.000 a $ 149.000"
+          ],
+          [
+            "SaaS MVP (registrazione, fatturazione, flusso di lavoro principale, pannello di amministrazione)",
+            "Da 800 a 1.500 ore",
+            "Da $ 20.000 a $ 73.500",
+            "Da $ 40.000 a $ 148.500",
+            "Da $ 80.000 a $ 223.500"
+          ],
+          [
+            "Marketplace (fronte-retro, pagamenti e vincite, ricerca, moderazione)",
+            "Da 1.500 a 3.000 ore",
+            "Da $ 37.500 a $ 147.000",
+            "Da $ 75.000 a $ 297.000",
+            "Da $ 150.000 a $ 447.000"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Nessuno può valutare la tua app senza un ambito, ma puoi metterla tra parentesi. La tabella seguente è una stima illustrativa, non un preventivo. Abbiamo ipotizzato un intervallo di impegno per ciascun tipo di app (le nostre ipotesi, mostrate in modo che tu possa scambiarle con la tua) e lo abbiamo moltiplicato per le tre fasce tariffarie che Clutch pubblica per le aziende offshore, nearshore e statunitensi.",
+        "Uno strumento interno è un'app di back-office per il tuo personale, come un sistema di approvazioni o un dashboard delle operazioni. Un portale clienti consente ai clienti di accedere per visualizzare ordini, documenti o fatture. Un MVP SaaS aggiunge la registrazione, la fatturazione dell'abbonamento e un pannello di amministrazione attorno a un flusso di lavoro principale. Un mercato ha almeno due tipi di utenti, come acquirenti e venditori, oltre a pagamenti, compensi, ricerca e moderazione.",
+        "Il tuo numero reale dipende da quanti ruoli, flussi di lavoro e integrazioni ha il tuo ambito. Per leggere la tabella in libbre dividere per circa 1,33; in euro dividere per circa 1,14."
+      ]
+    },
+    {
+      "heading": "Cosa determina le ore in un'app Web?",
+      "definition": "Cinque cose guidano la maggior parte delle ore: ruoli utente, flussi di lavoro, integrazioni, reporting e sicurezza.",
+      "bullets": [
+        "Ruoli e permessi utente: ogni ruolo necessita delle proprie schermate, regole e test. Il Broken Access Control è il primo in [OWASP Top 10:2025](https://top10.owasp.org/2025), quindi questo non è un posto dove risparmiare ore.",
+        "Flussi di lavoro: approvazioni, cambiamenti di stato e notifiche moltiplicano i casi limite. Mappa ciascuno su una pagina prima della stima.",
+        "Integrazioni: fornitori di pagamenti, CRM, strumenti di contabilità e API di posta elettronica o SMS necessitano ciascuno di configurazione, gestione degli errori e monitoraggio.",
+        "Reporting: la creazione di dashboard e filtri personalizzati è lenta. Spedisci prima un'esportazione CSV, quindi crea i report che le persone effettivamente aprono.",
+        "Sicurezza e conformità: autenticazione, registri di controllo, crittografia e obblighi GDPR o GDPR del Regno Unito se gestisci dati personali di persone nel Regno Unito o nell'UE."
+      ],
+      "paragraphs": [
+        "Un sito web mostra principalmente informazioni. Un'app Web consente alle persone di lavorare: creare record, approvare richieste, caricare file, pagare fatture. Ogni azione necessita di modelli di dati, regole aziendali, autorizzazioni, gestione degli errori e test e ognuna interagisce con le altre.",
+        "Quando due stime per la stessa app differiscono molto, di solito la ragione è una di queste cinque. Chiedi a ciascun fornitore quante ore ha assegnato a ciascuno e metti in discussione qualsiasi linea che sembra sottile."
+      ],
+      "subsections": [
+        {
+          "heading": "Due righe spesso mancano dai preventivi economici",
+          "paragraphs": [
+            "La QA e la gestione del progetto sono le linee più spesso tralasciate. Non scompaiono quando non hanno un prezzo; i test avvengono in produzione e il coordinamento ricade su di te. Se un preventivo non prevede orari per nessuno dei due, chiedi chi sta svolgendo quel lavoro e quando."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Come si definisce l'ambito di un MVP senza rompere il prodotto?",
+      "definition": "Un MVP è la versione più piccola che consente agli utenti reali di completare il lavoro principale dall'inizio alla fine, quindi taglia l'ampiezza, non il flusso principale.",
+      "bullets": [
+        "Un tipo di utente principale al momento del lancio. Aggiungi il secondo ruolo quando il primo funziona.",
+        "Un flusso di lavoro principale, creato end-to-end con convalida e messaggi di errore chiari.",
+        "Amministrazione manuale per casi rari. Se succede qualcosa una volta al mese, una persona può inizialmente gestirlo manualmente.",
+        "Servizi standard per autenticazione, pagamenti ed e-mail invece di build personalizzate.",
+        "Esporta CSV invece di report personalizzati finché non sai quali numeri controllano le persone.",
+        "Un semplice pannello di amministrazione per il tuo team. Ne avrai bisogno nella prima settimana."
+      ],
+      "paragraphs": [
+        "I fondatori spesso tagliano le cose sbagliate. Mantengono la dashboard, la modalità oscura e tre tipi di utenti e eliminano la gestione degli errori e gli strumenti di amministrazione che consentono loro di supportare i clienti. Quindi i primi dieci utenti si trovano in un caso limite e nessuno può correggere i propri dati senza uno sviluppatore.",
+        "Ambito dal lavoro principale all'indietro. Annotare l'unica cosa che un utente deve essere in grado di fare affinché valga la pena pagare il prodotto e costruire quel percorso completamente, compresi i casi di fallimento. Tutto il resto va in un elenco successivo."
+      ]
+    },
+    {
+      "heading": "Quanto costa l'esecuzione di un'app Web dopo il lancio?",
+      "bullets": [
+        "Hosting cloud: server o funzioni serverless, database, archiviazione di file e larghezza di banda.",
+        "Monitoraggio e tracciamento degli errori, per conoscere i guasti prima che lo facciano i clienti.",
+        "Backup e processo di ripristino che hai effettivamente testato.",
+        "Commissioni API di terze parti: consegna di e-mail, SMS, mappe, elaborazione dei pagamenti, modelli di intelligenza artificiale.",
+        "Manutenzione: patch di sicurezza, aggiornamenti delle dipendenze e aggiornamenti del framework.",
+        "Supporto e piccoli miglioramenti, solitamente sotto forma di acconto mensile o di blocco di ore."
+      ],
+      "paragraphs": [
+        "Il lancio avviene quando iniziano i costi di gestione. I fornitori di servizi cloud fatturano in base all'utilizzo. AWS, ad esempio, descrive i suoi prezzi come pay-as-you-go e offre piani di risparmio che riducono le tariffe in cambio di un impegno di utilizzo di uno o tre anni. Ciò significa che la tua fattura di hosting dipende dalle scelte di traffico, dati e architettura, non da un piano fisso.",
+        "Chiedi al tuo fornitore una stima mensile dei costi di gestione per tre livelli di utilizzo: lancio, 10 volte il traffico di lancio e 100 volte. Il punto non è la precisione. Significa individuare un servizio il cui costo cresce più velocemente delle tue entrate."
+      ],
+      "subsections": [
+        {
+          "heading": "Rendi la manutenzione un elemento pubblicitario denominato",
+          "paragraphs": [
+            "Framework, librerie e servizi cloud cambiano sotto la tua app anche se nessuno tocca il codice. I fallimenti della catena di fornitura del software si trovano al terzo posto nella OWASP Top 10:2025, a ricordare che le dipendenze obsolete sono un problema di sicurezza, non un problema di ordine.",
+            "Concordare in anticipo chi aggiorna le dipendenze, con quale frequenza e quanto velocemente vengono rilasciate le patch di sicurezza. Inseriscilo nel contratto come acconto o blocco di ore in modo che accada effettivamente."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prezzo fisso o tempo e materiali?",
+      "table": {
+        "caption": "Prezzo fisso rispetto a tempo e materiali",
+        "headers": ["", "Prezzo fisso", "Tempo e materiali"],
+        "rows": [
+          [
+            "Meglio per",
+            "Ambiti piccoli, stabili e completamente scritti",
+            "MVP e prodotti ancora in fase di definizione"
+          ],
+          [
+            "Chi trasporta il rischio stimato",
+            "Venditore (prezzato nel preventivo)",
+            "Tu (controllato da limiti e rapporti)"
+          ],
+          [
+            "Gestire il cambiamento",
+            "Richieste di modifica e nuovi preventivi",
+            "Ristabilire le priorità del backlog a ogni sprint"
+          ],
+          [
+            "Su cosa insistere",
+            "Criteri di accettazione dettagliati",
+            "Rapporto orario settimanale e limite mensile"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Chiediamo una breve scoperta a pagamento prima di citare qualsiasi build più grande di pochi schermi. L'output è qualcosa che il cliente conserva qualunque cosa decida: flussi di utenti, un prototipo cliccabile e un backlog con una stima per funzionalità. Trasforma un'ipotesi in un numero e consente al cliente di portare quel pacchetto a qualsiasi altra squadra per un preventivo concorrente."
+      },
+      "paragraphs": [
+        "Il prezzo fisso funziona quando l’ambito è piccolo, stabile e scritto in dettaglio. Conosci il totale e il venditore si assume il rischio della propria stima. Il problema è che ogni modifica diventa una richiesta di modifica e i fornitori riempiono preventivi fissi per coprire le incognite.",
+        "Il tempo e i materiali funzionano quando ti aspetti di apprendere e adattarti man mano che procedi, il che descrive la maggior parte degli MVP. Paghi per le ore lavorate, con un report settimanale e un limite per sprint o mese. Il problema è che devi gestire il backlog e leggere i report.",
+        "Un percorso intermedio comune è una fase di scoperta a prezzo fisso che produce un prototipo cliccabile, un backlog con priorità e una stima, seguita da tempo e materiali con un limite mensile. Funziona altrettanto bene sia onshore che offshore."
+      ]
+    },
+    {
+      "heading": "Come ottenere un preventivo di cui ti puoi fidare?",
+      "bullets": [
+        "Una dichiarazione del problema di un paragrafo: chi usa l'app e quale lavoro svolge per lui.",
+        "Ruoli utente, con ciò che ogni ruolo può vedere e fare.",
+        "I flussi di lavoro principali, disegnati come elenchi di passaggi o caselle e frecce.",
+        "Integrazioni, con collegamenti alla documentazione API di ciascun servizio.",
+        "Report ed esportazioni di cui il tuo team ha bisogno sin dal primo giorno.",
+        "Esigenze non funzionali: utenti previsti, sensibilità dei dati, regione di hosting (Stati Uniti, Regno Unito o UE), tempo di attività.",
+        "Ciò che già esiste: fogli di calcolo, vecchi sistemi, design, linee guida del marchio.",
+        "Il tuo intervallo di budget e la data di lancio prevista.",
+        "Per qualsiasi team esterno, un elenco nominato del team e una conferma scritta che possiedi il codice e gli account."
+      ],
+      "paragraphs": [
+        "La qualità di un preventivo dipende dalla qualità del brief. Invia a ogni squadra selezionata lo stesso pacchetto di scoping, quindi confronta il modo in cui suddividono le ore. La nostra guida al [confronto tra preventivi di sviluppo](/blog/compare-website-development-quotes) mostra cosa cercare riga per riga."
+      ],
+      "subsections": [
+        {
+          "heading": "Dove si inserisce Pixel2Tech",
+          "paragraphs": [
+            "Progettiamo e realizziamo portali, strumenti interni e MVP per clienti negli Stati Uniti, nel Regno Unito e in Europa, iniziando con una scoperta a pagamento in modo che la stima si basi su un ambito reale. Forniamo un prezzo fisso per la scoperta e forniamo successivamente un preventivo scritto per la costruzione; non pubblichiamo un listino prezzi. Il nostro [servizio di piattaforme e app personalizzate](/services/custom-platforms-and-apps) spiega come lavoriamo."
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech è uno studio di progettazione e sviluppo con sede a Lahore, in Pakistan, che lavora con clienti negli Stati Uniti, nel Regno Unito e in Europa e crea le piattaforme personalizzate e le app Web discusse qui.",
+  "keyTakeaways": [
+    "Il prezzo di un'app Web personalizzata viene calcolato in base all'impegno: ore dedicate alla scoperta, alla progettazione, allo sviluppo, al controllo qualità e alla gestione del progetto, moltiplicate per la tariffa del team, più i costi di gestione dopo il lancio.",
+    "A settembre 2026, Clutch elenca le società di sviluppo web statunitensi da 100 a 149 dollari l’ora, la Polonia da 50 a 99 dollari e Spagna, Ucraina, Messico e Filippine da 25 a 49 dollari.",
+    "Gli appaltatori di sviluppatori di software del Regno Unito avevano una tariffa giornaliera media di £ 525 nei sei mesi fino al 28 settembre 2026 (ITJobsWatch); Gli sviluppatori freelance DACH guadagnavano in media 91 euro l'ora (freelancermap).",
+    "I budget indicativi vanno da circa 7.500 dollari per un piccolo strumento interno costruito offshore a oltre 400.000 dollari per un grande mercato costruito da un’azienda statunitense. L'ambito sposta il numero più della posizione.",
+    "Riduci un MVP a un flusso di lavoro principale e a un tipo di utente primario, stabilisci un budget mensile per l'hosting e la manutenzione e paga per una breve scoperta prima di impegnarti in una build completa."
+  ],
+  "faqs": [
+    {
+      "q": "Quanto costa un'app Web personalizzata negli Stati Uniti?",
+      "a": "Dipende dalle ore, non dalle pagine. A settembre 2026, Clutch elenca le società di sviluppo web statunitensi con prezzi da 100 a 149 dollari l’ora. A titolo illustrativo, un piccolo strumento interno da 300 a 600 ore costa da $ 30.000 a $ 89.400 a queste tariffe e un SaaS MVP da 800 a 1.500 ore da $ 80.000 a $ 223.500. Ottieni una stima circoscritta prima di definire il budget."
+    },
+    {
+      "q": "Quanto fanno pagare gli sviluppatori di software nel Regno Unito?",
+      "a": "ITJobsWatch riporta una tariffa contrattuale media di £ 525 al giorno per gli sviluppatori di software del Regno Unito nei sei mesi fino al 28 settembre 2026, con la maggior parte delle tariffe comprese tra £ 366 e £ 606. Le agenzie di solito addebitano più di un singolo appaltatore perché il loro prezzo copre la progettazione, il controllo qualità, la gestione del progetto e la gestione dei conti. Chiedi a ogni agenzia del Regno Unito la tariffa giornaliera e il numero di giorni per ruolo."
+    },
+    {
+      "q": "È più economico assumere un team offshore o nearshore?",
+      "a": "Di solito sì, solo in base alla tariffa. Clutch elenca le aziende in Messico, Ucraina, Spagna e Filippine da 25 a 49 dollari l’ora, la Polonia da 50 a 99 dollari e le aziende di sviluppo web statunitensi da 100 a 149 dollari. Il risparmio vale quando si fornisce un ambito chiaro, si rivede il lavoro settimanalmente e si mantengono alcune ore di sovrapposizione ogni giorno. Brief vaghi lo cancellano attraverso la rielaborazione."
+    },
+    {
+      "q": "Quanto tempo ci vuole per costruire un MVP?",
+      "a": "Dividere le ore stimate per la reale capacità settimanale del team. A titolo illustrativo, un MVP di 800 ore con tre persone ciascuna che forniscono circa 35 ore produttive a settimana richiede circa otto settimane di tempo di costruzione, prima della scoperta, dei cicli di feedback e della preparazione al lancio. Il feedback lento del cliente e le modifiche tardive dell'ambito allungano le tempistiche più della velocità di codifica."
+    },
+    {
+      "q": "Quali sono i costi correnti per l'esecuzione di un'app Web?",
+      "a": "Sono previsti hosting nel cloud basato sull'utilizzo, monitoraggio e tracciamento degli errori, backup, tariffe API di terze parti per e-mail, SMS, mappe o pagamenti e manutenzione per patch di sicurezza e aggiornamenti del framework. Chiedi al tuo fornitore una stima mensile al momento del lancio e a dieci e cento volte tanto, in modo da poter vedere quali costi crescono più velocemente."
+    },
+    {
+      "q": "Dovrei scegliere il prezzo fisso o il tempo e i materiali?",
+      "a": "Scegli il prezzo fisso per oscilloscopi piccoli, stabili e completamente documentati. Scegli il tempo e i materiali per gli MVP e i prodotti in cui prevedi di apprendere e cambiare direzione, con report settimanali e un limite mensile. Molti team li combinano: prima una fase di scoperta a prezzo fisso, poi tempo e materiali una volta chiariti il ​​backlog e le priorità."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Costo di sviluppo del sito web",
+      "to": "/blog/website-development-cost"
+    },
+    {
+      "label": "Come confrontare i preventivi di sviluppo",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    {
+      "label": "Sviluppo web in outsourcing in Pakistan",
+      "to": "/blog/how-to-outsource-web-development"
+    },
+    {
+      "label": "Lista di controllo della proprietà del sito web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Servizio di piattaforme e app personalizzate",
+      "to": "/services/custom-platforms-and-apps"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bureau of Labor Statistics degli Stati Uniti: sviluppatori di software, analisti e tester del controllo qualità",
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+    },
+    {
+      "label": "Clutch: guida ai prezzi dello sviluppo software",
+      "href": "https://clutch.co/developers/pricing"
+    },
+    {
+      "label": "Clutch: guida ai prezzi dello sviluppo web",
+      "href": "https://clutch.co/web-developers/pricing"
+    },
+    {
+      "label": "ITJobsWatch: tariffe dei contratti per sviluppatori di software, Regno Unito",
+      "href": "https://www.itjobswatch.co.uk/contracts/uk/software%20developer.do"
+    },
+    {
+      "label": "freelancermap: studio di mercato dei freelance IT (DACH)",
+      "href": "https://www.freelancermap.com/blog/freelance-market-study-germany/"
+    },
+    {
+      "label": "Banca Centrale Europea: tassi di cambio di riferimento dell'euro",
+      "href": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "cta": {
+    "title": "Hai un elenco di funzionalità ma nessun numero affidabile?",
+    "body": "Inviaci il tuo pacchetto di scoping o un elenco approssimativo di schermate. Ti diremo quali parti determinano il costo, cosa un MVP potrebbe tralasciare e se una scoperta a pagamento ha senso prima di qualsiasi creazione."
+  },
+  "keywords": [
+    "costo di sviluppo di app Web personalizzate",
+    "costo di sviluppo dell'app web",
+    "quanto costa una web app",
+    "Costo di sviluppo MVP",
+    "Costo di sviluppo SaaS",
+    "Tariffe per gli sviluppatori di software nel Regno Unito",
+    "Tariffa oraria per sviluppatore web USA",
+    "tassi di sviluppo offshore"
+  ],
+  "translationMethod": "machine"
+}

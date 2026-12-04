@@ -38,29 +38,25 @@ Across the nine configured translation languages, ${ready}/${total} page-languag
 | --- | ---: | ---: | ---: | ---: |
 ${rows.join("\n")}
 
-## Published baseline and this batch
+## Current batch: 41 articles per language
 
-- GitHub main at inspection: ff5cb889be9169678066e5068377a40f8a9d4984. Its quality-checks and prisma-deploy workflows both completed successfully on 4 December.
-- That published source reports 363 URLs per translated language: 338 non-blog URLs and 25 articles, or 3,267 translations in total. Deployment success is not a full HTTP or native-language review of those URLs.
-- Twenty additional article translations already existed locally when this check began. One complete French translation of /blog/branding-agency-vs-freelancer was added during this task. The 21-article batch preserves the source sections, paragraph and bullet counts, table shape, FAQs and link destinations.
-- The published baseline uses compressed article-data modules. Local changes to a different public-payload implementation remain separate from this content batch; they are not needed to publish the translations.
-- Publication of this batch must be confirmed by its own workflow result and live URL checks. Source-ready counts above do not independently prove publication.
+The owner requested 41 translated articles in each of the nine configured non-English languages. This batch adds 123 complete article translations to the previous 246, bringing the total to 369 translated articles. Existing translations and the page layout are preserved. Each language now has 338 non-blog URLs plus 41 article URLs: 379 translated URLs, with 200 articles still missing.
 
-## Remaining work, in order
+New articles include translated titles, descriptions, introductions, sections, paragraphs, bullets, table cells, FAQs, source labels and calls to action where present in the English original. Internal and external link destinations are preserved. Translations are machine-assisted drafts; native-language editorial review remains outstanding. Existing cover artwork is retained.
 
-1. Publish and check the 21 ready article translations, including localized titles, canonical URLs and reciprocal language links.
-2. Translate the missing articles listed in multilingual-remaining.tsv, starting with Europe, Hong Kong and Japan buying-intent topics. Preserve all article fields and the existing page template. The previous 25-article-per-language limit does not meet the owner's requested page parity.
-3. Add the other 10 languages needed for the original 20-language goal. Do not count an English redirect as a translated page.
-4. Review translated copy with native speakers, starting with service and conversion pages. Current article translations are machine drafts with structural checks; no native review is claimed.
-5. Verify all translated routes over HTTP, including language/direction, titles, canonical, hreflang, sitemap and redirects; check representative desktop/mobile LTR and Arabic RTL pages. The older local report's 581 checks is a limited historical check, not proof that all current URLs were crawled.
-6. Check Search Console coverage per language after recrawling. Indexing and ranking are not established by these source counts.
+## Publication and validation
 
-## Checks run during this task
+These are source-file counts. They do not establish that deployment succeeded or that Google indexed the URLs. Release evidence is recorded separately in multilingual-release-41-2026-12-04.md.
 
-- Existing local i18n tests: 11/11 passed before the new French article; the new article is included in the follow-up run.
-- TypeScript check passed.
-- Existing local production build passed at 228.9 MB of its configured 256 MB deployment limit, before the final French addition. This tests the local implementation; the published content batch also requires its own CI result.
-- Arabic custom-platforms service page was fetched live and contains Arabic page content. Other routes still require the checks described above.
+The earlier 21-article release was deployed in commit 4aa95723bdbe0086651ce5bf442759e70872776f. The current batch must pass its own checks and deployment before being described as live.
+
+## Remaining work
+
+1. Translate the 200 remaining articles per language listed in multilingual-remaining.tsv.
+2. Select, configure and translate the 10 further languages needed for the original 20-language goal.
+3. Review wording with native speakers and prepare language-neutral or localized cover artwork.
+4. Verify deployed routes, canonical URLs, reciprocal hreflang, sitemap entries and representative LTR/Arabic RTL layouts.
+5. Check Search Console coverage after recrawling. Source coverage does not establish indexing or rankings.
 
 ## Reproduce these counts
 

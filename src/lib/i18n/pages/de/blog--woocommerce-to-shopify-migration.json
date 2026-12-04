@@ -1,0 +1,331 @@
+{
+  "kind": "article",
+  "path": "/blog/woocommerce-to-shopify-migration",
+  "nav": "Migration von WooCommerce zu Shopify: Was kaputt geht und wie man SEO aufrechterhält",
+  "title": "Migration von WooCommerce zu Shopify: Daten, Weiterleitungen, SEO",
+  "description": "Wechseln Sie von WooCommerce zu Shopify? Sehen Sie, was sauber migriert und was nicht (Passwörter, Abonnements, Bewertungen, benutzerdefinierte Felder) und einen 301-Plan für SEO.",
+  "heading": "Migration von WooCommerce zu Shopify: Was kaputt geht und wie man SEO aufrechterhält",
+  "intro": "Was von WooCommerce zu Shopify wechselt, was kaputt geht (Passwörter, Abonnements, Bewertungen, Plugin-Daten) und ein Weiterleitungsplan, der den Suchverkehr schützt.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Was beinhaltet eine WooCommerce-zu-Shopify-Migration?",
+      "definition": "Eine WooCommerce-zu-Shopify-Migration verschiebt Ihre Produkte, Kunden, Bestellungen und Inhalte in Shopify, baut Zahlungen, Steuern und Versand neu auf und leitet jede alte WooCommerce-URL an ihre neue Shopify-Adresse um. Einige Daten, darunter Kundenpasswörter, Bewertungen, aktive Abonnements und Plugin-Tabellen, werden nicht direkt übertragen und erfordern eine geplante Problemumgehung.",
+      "paragraphs": [
+        "Die Datenverschiebung ist der Teil, über den Anbieter am meisten sprechen, und es kommt selten vor, dass bei Migrationen etwas schiefgeht. Das Problem sitzt normalerweise an den Rändern: eine Abonnementbasis, die niemand geplant hat, Produktoptionen, die nicht zum Shopify-Modell passen, oder eine WooCommerce-URL-Struktur, die bei überstürzten Weiterleitungen an Rankings verliert.",
+        "Shopifys eigener [WooCommerce-Migrationsleitfaden](https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce) listet die Routen auf: die Store Migration-App (ab September 2026 im Early Access), CSV-Importe für Produkte und Kunden, Drittanbieter-Apps aus dem Shopify App Store für Daten wie historische Bestellungen und die Einstellung eines Shopify-Partners. Die meisten Geschäfte verwenden eine Mischung, da kein einzelnes Tool jeden Datentyp verarbeiten kann.",
+        "Eine strukturelle Einschränkung, die Sie vor allem anderen überprüfen sollten: Derselbe Leitfaden weist darauf hin, dass Shopify drei Produktoptionen zulässt und bei Produkten mit mehr als drei Optionen die Optionen nicht importiert werden. Wenn Ihr WooCommerce-Katalog vier oder mehr Attribute für ein Produkt verwendet, entscheiden Sie vor dem ersten Testimport, wie Sie ihn umstrukturieren."
+      ]
+    },
+    {
+      "heading": "Sollte man überhaupt migrieren?",
+      "bullets": [
+        "Migrieren Sie, wenn Plugin-Konflikte oder Updates den Store mehr als einmal im Quartal beschädigen.",
+        "Migrieren Sie, wenn: Hosting, Caching und Sicherheit von einer Person erledigt werden, die über wenig Ressourcen verfügt.",
+        "Migrieren Sie, wenn: Sie die Checkout-, Markt- oder B2B-Funktionen von Shopify nutzen möchten, anstatt Plugins zusammenzufügen.",
+        "Warten Sie, wenn: Ihr Umsatz von einer benutzerdefinierten Plugin-Logik abhängt, die noch niemand dokumentiert hat.",
+        "Warten Sie, wenn: Sie über eine aktive Abonnementbasis auf einem Zahlungsgateway verfügen, das die Migrationstools von Shopify nicht unterstützen.",
+        "Warten Sie, wenn: Ihr organischer Traffic hauptsächlich aus Blog-Inhalten besteht und Sie kein Weiterleitungsbudget haben."
+      ],
+      "paragraphs": [
+        "Eine Migration kostet Zeit, Geld und eine gewisse kurzfristige Sichtbarkeit in der Suche. Es lohnt sich zu fragen, ob das Problem, das Sie lösen möchten, wirklich die Plattform ist.",
+        "WooCommerce ist immer noch eine sinnvolle Lösung, wenn es sich bei Ihrem Shop hauptsächlich um eine Content-Site mit angeschlossenem Shop handelt, wenn Ihr Unternehmen auf benutzerdefinierte Plugins angewiesen ist, deren Neuerstellung teuer wäre, oder wenn Sie die volle Kontrolle über Hosting und Daten haben möchten. Shopify eignet sich in der Regel besser, wenn Plugin-Updates, Hosting und Sicherheitspatches die Zeit Ihres Teams verschlingen oder wenn Sie einen gehosteten Checkout und ein größeres App-Ökosystem ohne laufende Server wünschen."
+      ]
+    },
+    {
+      "heading": "Was lässt sich sauber übertragen und was nicht",
+      "definition": "Produkte, Kunden, Bestellungen und Content-Übertragung mit den richtigen Tools; Passwörter, Bewertungen, Abonnements und Plugin-spezifische Daten benötigen Workarounds.",
+      "table": {
+        "caption": "WooCommerce zu Shopify: Was bewegt sich und was bricht (Stand September 2026)",
+        "headers": ["Daten", "Bewegt sich direkt?", "Problemumgehung"],
+        "rows": [
+          [
+            "Produkte und Varianten",
+            "Ja, per CSV oder Migrations-App",
+            "Restrukturieren Sie Produkte mit mehr als 3 Optionen vor dem Import"
+          ],
+          [
+            "Kunden",
+            "Ja, per CSV",
+            "Neuformatierung zur Shopify-Vorlage; Dateien dürfen maximal 15 MB groß sein, teilen Sie daher große Listen auf"
+          ],
+          [
+            "Kundenpasswörter",
+            "Nein",
+            "Kunden melden sich mit einem einmaligen E-Mail-Code bei aktuellen Kundenkonten an oder Sie laden sie ein, ein Passwort festzulegen"
+          ],
+          [
+            "Historische Orden",
+            "Über Apps von Drittanbietern",
+            "Entscheiden Sie, wie viele Jahre Sie benötigen; Importieren Sie sie für die Kundenhistorie und das Reporting"
+          ],
+          [
+            "Produktbewertungen",
+            "Kein nativer Export oder Migration",
+            "Importieren Sie es aus dem Shopify App Store in eine Bewertungs-App"
+          ],
+          [
+            "Aktive Abonnements",
+            "Nein, nicht per CSV",
+            "Migrieren Sie Verträge und gespeicherte Zahlungsmethoden über eine Abonnement-App"
+          ],
+          [
+            "Benutzerdefinierte Felder und Plugin-Tabellen",
+            "Kein Standardpfad",
+            "Ordnen Sie jedes Feld Shopify-Metafeldern oder Metaobjekten zu; benötigt Entwicklerzeit"
+          ],
+          [
+            "Blogbeiträge und -seiten",
+            "Ja, per App oder manuell",
+            "Überprüfen Sie Bilder, interne Links und Autorendaten nach dem Import"
+          ],
+          [
+            "Gutscheine und Rabattcodes",
+            "Hängt von der App ab",
+            "Erstellen Sie aktive Codes in Shopify neu und testen Sie sie an der Kasse"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Verwenden Sie diese Matrix, um den Umfang des Projekts festzulegen, bevor Sie Angebote anfordern. Jede Zeile, in der eine Problemumgehung erforderlich ist, ist ein Einzelposten, und Angebote, die diese Zeilen ignorieren, sind nicht billiger, sondern nur unvollständig."
+      ]
+    },
+    {
+      "heading": "Was passiert mit Kundenpasswörtern und Abonnements?",
+      "paragraphs": [
+        "Passwörter zuerst. Im [Shopify-Hilfecenter](https://help.shopify.com/en/manual/customers/import-export-customers) geht es direkt darum: Da Passwörter außerhalb von Shopify verschlüsselt werden, können Sie sie nicht mit einer CSV-Datei von einem anderen Online-Shop migrieren. Die ältere Antwort bestand darin, jeden importierten Kunden einzuladen, ein neues Passwort festzulegen. Bei Shopifys aktuellen [Kundenkonten](https://help.shopify.com/en/manual/customers/customer-accounts) geben Käufer ihre E-Mail-Adresse ein und erhalten einen einmaligen 6-stelligen Code, sodass kein Passwort erforderlich ist. Informieren Sie die Kunden in jedem Fall vor der Einführung, damit die Änderung nicht wie ein Sicherheitsproblem aussieht.",
+        "Abonnements erfordern mehr Sorgfalt, da WooCommerce-Abonnements Bestellungen verlängern, indem sie die in Ihrem Gateway gespeicherten Zahlungsmethoden belasten. Diese gespeicherten Karten müssen mit den neuen Shopify-Kundendatensätzen verknüpft werden, sonst werden die Verlängerungen gestoppt.",
+        "Shopifys [Abonnementmigrationsleitfaden für Entwickler](https://shopify.dev/docs/apps/build/purchase-options/subscriptions/migrate-to-subscriptions-api/migrate-customer-information) listet vier unterstützte Gateways auf: Stripe, Braintree, PayPal Express und Authorize.net. Jedes muss als sekundäres Gateway verbunden sein, PayPal erfordert eine Genehmigung für Referenztransaktionen und die Braintree-Migration deckt nur Kreditkarten und Apple Pay ab. Kundendatensätze erfordern eine E-Mail-Adresse, einen Vor- und Nachnamen. Wenn Ihre Abonnements über ein anderes Gateway abgerechnet werden, planen Sie, dass Abonnenten ihre Zahlungsdetails erneut eingeben und mit dem Anbieter Ihrer Abonnement-App bestätigen, was sie importieren können."
+      ]
+    },
+    {
+      "heading": "So ordnen Sie WooCommerce-URLs Shopify zu",
+      "definition": "Erstellen Sie eine Eins-zu-eins-Zuordnung von jeder indizierten WooCommerce-URL zur nächstgelegenen Shopify-URL, importieren Sie sie als 301-Weiterleitungen und bewahren Sie diese Weiterleitungen mindestens ein Jahr lang auf.",
+      "table": {
+        "caption": "Standard-WooCommerce-URLs und ihre üblichen Shopify-Entsprechungen",
+        "headers": ["WooCommerce-URL", "Shopify-URL", "Notizen"],
+        "rows": [
+          [
+            "/Produkt/Hoodie-mit-Logo/",
+            "/products/hoodie-with-logo",
+            "Behalten Sie nach Möglichkeit den gleichen Slug wie das Shopify-Handle bei"
+          ],
+          [
+            "/Produktkategorie/Zubehör/",
+            "/Kollektionen/Zubehör",
+            "Erstellen Sie die Kategoriehierarchie als Sammlungen und Menüs neu"
+          ],
+          [
+            "/product-tag/casual/",
+            "Eine passende Sammlung oder die nächstgelegene Kategorie",
+            "Senden Sie nicht jede Tag-Seite an die Startseite"
+          ],
+          [
+            "Blogbeiträge (gemäß Ihrer WordPress-Permalink-Einstellung)",
+            "/blogs/news/post-slug",
+            "Überprüfen Sie alte datumsbasierte URLs, wenn Ihre Permalinks diese verwendet haben"
+          ],
+          ["/about/ und andere Seiten", "/pages/about", "Direkte Eins-zu-eins-Zuordnung"],
+          [
+            "/shop/ und die URLs darunter",
+            "Testen Sie vor dem Start",
+            "Das Weiterleitungstool von Shopify akzeptiert keine alten URLs, die mit /shop beginnen"
+          ]
+        ]
+      },
+      "bullets": [
+        "Rufen Sie alte URLs aus Ihrer XML-Sitemap, Ihren Analytics-Landingpages, Ihrer Search Console und Ihren Backlink-Berichten ab.",
+        "Ordnen Sie jede URL der relevantesten neuen Seite zu, nicht der Startseite.",
+        "Importieren Sie Weiterleitungen per CSV im URL-Weiterleitungsbildschirm von Shopify.",
+        "Denken Sie daran, dass Shopify nur von URLs weiterleitet, die eine 404 zurückgeben, sodass eine Live-Seite im alten Pfad die Weiterleitung blockiert.",
+        "Standardpläne ermöglichen bis zu 100.000 Weiterleitungen; Plus ermöglicht bis zu 20.000.000.",
+        "Crawlen Sie die alte URL-Liste nach dem Start und beheben Sie alle URLs, die nicht auf einer 200-Seiten-Seite landen, in einem Hop."
+      ],
+      "paragraphs": [
+        "Die URL-Struktur von Shopify ist fest, daher ändern sich die meisten WooCommerce-URLs. Laut [WooCommerces Permalink-Dokumentation](https://woocommerce.com/document/permalinks/) sind Produkte standardmäßig auf /product/product-name, Kategorien auf /product-category/name und Tags auf /product-tag/name eingestellt. Auf Shopify befinden sich Produkte unter /products/, Sammlungen unter /collections/, Seiten unter /pages/ und Beiträge unter /blogs/, gefolgt vom Blog-Handle. Der Standardblog von Shopify heißt News, daher landen Beiträge normalerweise unter /blogs/news/post-name.",
+        "[Googles Anleitung zum Verschieben von Websites](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) empfiehlt dauerhafte Weiterleitungen wie 301 oder 308, die so lange wie möglich und in der Regel mindestens ein Jahr aufbewahrt werden. Außerdem wird davor gewarnt, viele alte URLs an eine irrelevante Seite wie die Startseite zu senden, die als Soft 404 behandelt werden kann. Wenn Sie befürchten, dass Shopify mehrere URLs für ein Produkt erstellt, lesen Sie unseren Hinweis zu [Duplikate von Shopify-Inhalten aus Sammlungs-URLs](/blog/shopify-duplicate-content-collection-urls), bevor Sie die Karte erstellen."
+      ]
+    },
+    {
+      "heading": "Ersetzen von Plugins durch Apps oder benutzerdefinierten Code",
+      "bullets": [
+        "Listen Sie jedes Plugin auf, was es tut und wer im Team darauf vertraut.",
+        "Markieren Sie Plugins, die eigene Daten wie Bewertungen, Wunschlisten oder Treuepunkte speichern, da diese Daten einen eigenen Export benötigen.",
+        "Überprüfen Sie die Bewertungen und Preise jeder Kandidaten-App und ob sie durch thematische App-Erweiterungen Blöcke hinzufügt.",
+        "Planen Sie Entwicklerzeit für alles ein, was den Checkout, die Preisgestaltung oder die Auftragsabwicklung betrifft."
+      ],
+      "paragraphs": [
+        "Exportieren Sie Ihre Liste der aktiven WordPress-Plugins und fügen Sie jedes einzelne einem von vier Buckets zu: einer nativen Shopify-Funktion, einer Shopify-App, benutzerdefiniertem Code oder nicht mehr benötigt. Der letzte Eimer ist normalerweise größer, als die Leute erwarten, und jede App, die Sie überspringen, bedeutet ein Skript weniger auf Ihren Produktseiten.",
+        "Zwei Plugin-Typen verdienen besondere Aufmerksamkeit. SEO-Plugins speichern Ihre benutzerdefinierten Seitentitel und Meta-Beschreibungen in ihren eigenen Feldern. Stellen Sie daher sicher, dass Ihr Migrationstool sie den SEO-Titel- und Beschreibungsfeldern von Shopify zuordnet. Andernfalls werden die Suchausschnitte am Tag der Veröffentlichung auf die Standardeinstellungen zurückgesetzt. Bewertungs-Plugins speichern jahrelange Kundeninhalte und im Shopify-Leitfaden heißt es, dass WooCommerce-Bewertungen nicht direkt exportiert oder migriert, sondern nur über eine Drittanbieter-App importiert werden können. Exportieren Sie sie mit SKUs oder Produkt-Slugs, damit die App jede Bewertung dem richtigen Produkt zuordnen kann.",
+        "Seien Sie streng bei benutzerdefiniertem Code. Filialspezifische Logik, wie etwa eine Preisregel oder eine ERP-Synchronisierung, kann eine kleine benutzerdefinierte App rechtfertigen. Kosmetische Funktionen reichen selten aus, und ein Themenbereich, den Ihr Team bearbeiten kann, ist normalerweise die bessere Lösung."
+      ]
+    },
+    {
+      "heading": "Zahlungen, Steuern und Versandkosten für den Wiederaufbau",
+      "paragraphs": [
+        "Einstellungen werden nicht migriert. Shopifys [Migrationscheckliste](https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/new-to-shopify-checklists/migrating-to-shopify-checklist) geht als separate Einrichtungsschritte durch Zahlungsanbieter, Versand, Steuern und Shop-Richtlinien, gefolgt von Testbestellungen. Es erinnert Händler auch daran, dass die Einhaltung von Steuervorschriften in ihrer eigenen Verantwortung liegt: Shopify berechnet Steuern, reicht sie jedoch nicht ein oder überweist sie nicht, es sei denn, Sie nutzen die automatische Steuererklärung von Shopify Tax.",
+        "Erstellen Sie Versandzonen und Tarife anhand Ihrer WooCommerce-Einstellungen neu, nicht aus dem Gedächtnis, und vergleichen Sie eine Handvoll realer früherer Bestellungen, um sicherzustellen, dass die neuen Tarife übereinstimmen. Machen Sie dasselbe für die Steuer: Nehmen Sie mehrere aktuelle Bestellungen aus verschiedenen Bundesstaaten entgegen und prüfen Sie, ob Shopify die gleichen Gesamtbeträge berechnet."
+      ]
+    },
+    {
+      "heading": "Cutover-Tag: Auftragsstopp, DNS und Tests",
+      "bullets": [
+        "Kündigen Sie ein Einfrieren der Produkt- und Inhaltsänderungen in WooCommerce ab dem endgültigen Import an.",
+        "Führen Sie einen Deltaimport von Bestellungen und Kunden durch, die seit der letzten vollständigen Synchronisierung erstellt wurden.",
+        "Importieren Sie die Weiterleitungs-CSV-Datei und überprüfen Sie stichprobenartig Ihre Top-50-URLs nach Traffic.",
+        "Verbinden Sie die Domain mit Shopify und bestätigen Sie die primäre Domain und SSL.",
+        "Installieren Sie Analysen, Werbepixel und Einwilligungstools und bestätigen Sie dann, dass bei einem Testkauf Ereignisse ausgelöst werden.",
+        "Geben Sie Testbestellungen mit jeder Zahlungsart, einem Rabattcode und jeder Versandzone auf.",
+        "Reichen Sie die neue Sitemap in der Google Search Console ein.",
+        "Wenn Sie die alte WooCommerce-Site als Referenz behalten, hinterlegen Sie sie mit einem Passwort, damit sie nicht indiziert werden kann."
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Vor der Umstellung führen wir mindestens zwei vollständige Testimporte in einen Entwicklungsshop durch. Der erste findet immer etwas: ein Attribut, das nicht zugeordnet werden kann, HTML in Beschreibungen, das das Layout stört, oder Bilder, die immer noch aus der alten WordPress-Medienbibliothek geladen werden. Wir führen außerdem eine Tabelle mit den Top-200-URLs nach Traffic und ihrer Shopify-Ziel-URL und überprüfen jede einzelne URL am Tag der Veröffentlichung manuell, da Weiterleitungs-CSVs stillschweigend fehlschlagen."
+      },
+      "paragraphs": [
+        "Der Großteil der Migration erfolgt vor dem Tag der Veröffentlichung durch Testimporte. Beim Cutover geht es darum, die letzten Änderungen zu verschieben und den Datenverkehr mit möglichst wenig Überschneidungen zu verlagern."
+      ]
+    },
+    {
+      "heading": "SEO-Überwachung nach dem Start nach 30, 60 und 90 Tagen",
+      "table": {
+        "caption": "SEO-Checks nach der Migration",
+        "headers": ["Wann", "Was zu überprüfen ist", "Was tun, wenn es aus ist?"],
+        "rows": [
+          [
+            "Startwoche",
+            "Weiterleitungen zu Top-URLs, übermittelte Sitemap, Roboterregeln, Analysen und Pixelauslösung",
+            "Beheben Sie defekte Weiterleitungen noch am selben Tag. Sie kosten den meisten Verkehr"
+          ],
+          [
+            "Tag 30",
+            "Search Console-Abdeckung, 404-Bericht, Crawl der alten URL-Liste, Top-Landingpages",
+            "Fehlende Weiterleitungen hinzufügen; Überprüfen Sie Seiten, die ohne Canonical indiziert sind"
+          ],
+          [
+            "Tag 60",
+            "Klicks und Positionen für die Top-50-Anfragen im Vergleich zur Pre-Launch-Basislinie",
+            "Vergleichen Sie Seiteninhalte und Titel mit den alten Versionen für gelöschte Seiten"
+          ],
+          [
+            "Tag 90",
+            "Organischer Umsatz, Conversion-Rate und Core Web Vitals nach Vorlage",
+            "Planen Sie Korrekturen für Vorlagen, die Traffic oder Geschwindigkeit verloren haben"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "In der Dokumentation zur Website-Verschiebung von Google heißt es, dass während einer Verschiebung mit vorübergehenden Schwankungen im Ranking zu rechnen ist und dass es bei mittelgroßen Websites einige Wochen oder länger dauern kann, bis Google mit der Anzeige der neuen URLs beginnt. Ein Rückgang in Woche zwei ist kein Urteil. Ein Rückgang, der am Tag 60 immer noch zunimmt, ist.",
+        "Wenn der Datenverkehr stärker zurückgeht als erwartet, gehen Sie die Ursachen der Reihe nach durch: Weiterleitungen, Indizierung und dann geänderte Inhalte. Unser Leitfaden zu einem [Website-Traffic-Drop nach einer Neugestaltung](/blog/website-traffic-drop-after-redesign) behandelt die Diagnose Schritt für Schritt."
+      ]
+    },
+    {
+      "heading": "Was bestimmt das Migrationsbudget und den Zeitplan?",
+      "bullets": [
+        "Anzahl der Produkte und wie viele davon mehr als drei Optionen verwenden.",
+        "Benutzerdefinierte Felder, Plugin-Daten und alles, was außerhalb der Standardtabellen von WooCommerce gespeichert ist.",
+        "Aktive Abonnements und welches Gateway diese abrechnet.",
+        "Jahrelange Bestellhistorie, die Sie in Shopify benötigen.",
+        "Anzahl der indizierten URLs, einschließlich Blog-Beiträge und Tag-Seiten.",
+        "Ob das Design neu erstellt oder auf ein bestehendes Shopify-Theme übertragen wird.",
+        "Integrationen mit ERP-, Lager-, Buchhaltungs- oder E-Mail-Tools."
+      ],
+      "paragraphs": [
+        "Die Kataloggröße ist weniger wichtig als man denkt. Die größeren Treiber sind die Datenkomplexität, die Abonnements und der Umfang der gleichzeitigen Neugestaltung des Shops. Betrachten Sie die folgende Liste als die Umfangsfragen, die Sie beantworten müssen, bevor Ihnen jemand eine Zahl nennt, und sehen Sie sich unsere Aufschlüsselung der [Shopify-Entwicklerpreise](/blog/shopify-developer-rates) an, um zu sehen, wie verschiedene Anbieter die Arbeit bewerten.",
+        "Bei Pixel2Tech kümmern wir uns im Rahmen unserer [WordPress- und Shopify-Arbeit](/services/wordpress-and-shopify) um die Umstellung von WooCommerce auf Shopify, von der Datenzuordnung und Weiterleitungen bis zur Theme-Einrichtung. Die folgende Checkliste ist dieselbe, die wir Ihnen vor der Angebotserstellung zusenden würden."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Produkte, Kunden, historische Bestellungen und Blog-Inhalte können über CSV-Dateien, die Store Migration-App von Shopify oder Migrations-Apps von Drittanbietern zu Shopify verschoben werden. Bewertungen, Passwörter, Abonnements und Plugin-Daten benötigen einen eigenen Plan.",
+    "Kundenpasswörter können nicht migriert werden, da sie außerhalb von Shopify verschlüsselt sind. Bei den aktuellen Kundenkonten von Shopify melden sich Käufer mit einem einmaligen E-Mail-Code an, sodass kein Passwort erforderlich ist.",
+    "Bei aktiven Abonnements müssen die gespeicherten Zahlungsmethoden über eine Abonnement-App verschoben werden. Der Migrationsleitfaden von Shopify deckt Stripe, Braintree, PayPal Express und Authorize.net ab.",
+    "WooCommerce-URLs wie /product/ und /product-category/ werden auf Shopify zu /products/ und /collections/. Ordnen Sie also jede alte URL der nächstgelegenen neuen Seite mit einem 301 zu und behalten Sie die Weiterleitungen mindestens ein Jahr lang bei, wie Google empfiehlt.",
+    "Erwarten Sie nach der Veröffentlichung vorübergehende Änderungen im Ranking. Laut Google kann es bei mittelgroßen Websites einige Wochen oder länger dauern, bis neue URLs angezeigt werden. Überwachen Sie sie daher nach 30, 60 und 90 Tagen."
+  ],
+  "faqs": [
+    {
+      "q": "Kann ich Kundenpasswörter von WooCommerce nach Shopify verschieben?",
+      "a": "Nein. Shopify gibt an, dass Passwörter nicht mit einer CSV-Datei aus einem anderen Shop migriert werden können, da sie außerhalb von Shopify verschlüsselt werden. Bei den aktuellen Kundenkonten von Shopify ist dies weniger wichtig, da sich Kunden mit ihrer E-Mail-Adresse und einem einmaligen 6-stelligen Code anstelle eines Passworts anmelden. Senden Sie Ihren Kunden vor der Einführung eine E-Mail, damit sie von der neuen Anmeldung nicht überrascht werden."
+    },
+    {
+      "q": "Verliere ich SEO-Rankings, wenn ich von WooCommerce zu Shopify wechsle?",
+      "a": "Google gibt an, bei jedem Website-Umzug mit URL-Änderungen mit vorübergehenden Ranking-Schwankungen zu rechnen. Verluste werden nachhaltig, wenn Weiterleitungen fehlen, auf irrelevante Seiten verweisen oder sich der Inhalt gleichzeitig stark ändert. Ordnen Sie jede indizierte URL mit einem 301 der nächstgelegenen Shopify-Seite zu, behalten Sie Weiterleitungen mindestens ein Jahr lang bei und vergleichen Sie den Traffic mit einer Baseline vor dem Start."
+    },
+    {
+      "q": "Wie migriere ich WooCommerce-Abonnements zu Shopify?",
+      "a": "Verwenden Sie eine Shopify-Abonnement-App, die die Migration unterstützt. Es erstellt Abonnementverträge neu und verknüpft gespeicherte Zahlungsmethoden mit Ihren importierten Kunden. Der Entwicklerleitfaden von Shopify behandelt Stripe, Braintree, PayPal Express und Authorize.net, die jeweils als sekundäres Gateway verbunden sind. Bei Abonnements, die über andere Gateways abgerechnet werden, müssen Kunden in der Regel ihre Zahlungsdetails erneut eingeben. Planen Sie diese Kommunikation daher im Voraus."
+    },
+    {
+      "q": "Kann ich mein Blog auf WordPress behalten, nachdem ich den Shop zu Shopify verschoben habe?",
+      "a": "Ja, aber normalerweise muss es in eine Subdomain wie blog.example.com verschoben werden, da Shopify die Pfade auf Ihrer primären Domain bereitstellt. Da es sich immer noch um eine URL-Änderung handelt, benötigen alte Beitrags-URLs Weiterleitungen. Durch das Verschieben von Beiträgen in den Shopify-Blog bleibt alles auf einer Domain und einem Analyse-Setup, obwohl WordPress-Redakteure möglicherweise Plugins verpassen, auf die sie sich verlassen haben."
+    },
+    {
+      "q": "Wie lange dauert eine Migration von WooCommerce zu Shopify?",
+      "a": "Es hängt mehr von der Datenkomplexität als von der Kataloggröße ab: Benutzerdefinierte Felder, Abonnements, Bestellhistorie und eine Neugestaltung verursachen zusätzliche Zeit. Planen Sie ein Audit, mindestens zwei Testimporte, Themenarbeit, Tests und Umstellung ein. Der SEO-Teil wird nach dem Start fortgesetzt, da Google feststellt, dass es bei mittelgroßen Websites einige Wochen oder länger dauern kann, bis neue URLs die alten in den Ergebnissen ersetzen."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Preise für Shopify-Entwickler",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Rückgang des Website-Verkehrs nach einer Neugestaltung",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Shopify duplizierte Inhalte aus Sammlungs-URLs",
+      "to": "/blog/shopify-duplicate-content-collection-urls"
+    },
+    {
+      "label": "Headless Shopify-Leitfaden",
+      "to": "/blog/headless-shopify-commerce-guide"
+    },
+    {
+      "label": "WordPress- und Shopify-Dienste",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify-Hilfecenter – Migration von WooCommerce",
+      "href": "https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce"
+    },
+    {
+      "label": "Shopify-Hilfecenter – URL-Weiterleitungen erstellen und verwalten",
+      "href": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect"
+    },
+    {
+      "label": "Shopify Help Center – Kundenlisten importieren und exportieren",
+      "href": "https://help.shopify.com/en/manual/customers/import-export-customers"
+    },
+    {
+      "label": "Shopify.dev – Kundeninformationen für Abonnements migrieren",
+      "href": "https://shopify.dev/docs/apps/build/purchase-options/subscriptions/migrate-to-subscriptions-api/migrate-customer-information"
+    },
+    {
+      "label": "Google Search Central – Website wird mit URL-Änderungen verschoben",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "WooCommerce – Permalinks-Dokumentation",
+      "href": "https://woocommerce.com/document/permalinks/"
+    }
+  ],
+  "cta": {
+    "title": "Planen Sie einen Abschied von WooCommerce?",
+    "body": "Senden Sie uns Ihre Shop-URL und Plugin-Liste. Wir stellen fest, was sauber migriert wird, was eine Problemumgehung erfordert und wie viele URLs Weiterleitungen benötigen, damit Sie vor der Festlegung ein Budget festlegen können."
+  },
+  "keywords": [
+    "Woocommerce zur Shopify-Migration",
+    "WooCommerce zu Shopify migrieren",
+    "Woocommerce für Shopify-SEO-Weiterleitungen",
+    "Woocommerce zum Einkaufen von Kundenpasswörtern",
+    "Woocommerce-Abonnements für Shopify",
+    "Woocommerce zu Shopify-Migrationskosten",
+    "Woocommerce vs. Shopify für wachsendes Geschäft"
+  ],
+  "translationMethod": "machine"
+}

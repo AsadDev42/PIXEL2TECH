@@ -1,0 +1,258 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-gdpr-cookie-consent-eu",
+  "nav": "適用於歐盟商店的 Shopify GDPR 清單：Cookie、同意和客戶數據",
+  "title": "Shopify GDPR 清單：Cookie、同意和客戶數據",
+  "description": "適用於歐盟和英國商店的 Shopify GDPR 清單。設定 Cookie 橫幅、同步應用程式的同意、在一個月內處理資料請求並檢查您的 DPA 條款。",
+  "heading": "適用於歐盟商店的 Shopify GDPR 清單：Cookie、同意和客戶數據",
+  "intro": "為歐盟和英國訪客設定 Shopify cookie 同意、同步橫幅應用程式、在一個月內回覆資料請求，並了解 2026 年英國法律發生了哪些變化。",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Shopify GDPR 合規性涉及哪些內容？",
+      "definition": "GDPR 是歐盟的資料保護法。它決定您如何收集、使用和刪除歐盟境內人員的個人數據，包括您商店的訪客和顧客。",
+      "paragraphs": [
+        "Shopify GDPR 合規性意味著您作為數據控制者，建立了一種合法的方式來收集和使用客戶數據，而 Shopify 作為您的處理者，為您提供了執行此操作的工具。在實踐中，您發布隱私權政策，運行一個 cookie 橫幅，在訪客同意之前保留非必要的 cookie，確保每個應用程式尊重該選擇，並按時答覆存取和刪除請求。 Shopify 的自動設定涵蓋了部分內容，但不是全部。",
+        "此清單逐步介紹了 Shopify 後台中的每個步驟。它是為向歐盟和英國銷售的商店編寫的，它標誌著英國規則現在的不同之處。"
+      ]
+    },
+    {
+      "heading": "誰該負責，是您還是 Shopify？",
+      "paragraphs": [
+        "Shopify 的資料處理附錄規定，您充當資料控制者，Shopify 充當客戶個人資料的資料處理者。 Shopify 成為一些被稱為增強服務的額外服務的控制者，因此請閱讀您使用的功能的條款的這一部分。",
+        "該附錄包含 GDPR、英國 GDPR 和瑞士法律的附錄。它允許 Shopify 根據類似的合約條款使用子處理者，並透過 2021 年標準合約條款和其他保障措施涵蓋歐洲以外的轉移。",
+        "應用程式是分開的。您安裝的每個應用程式都有自己的條款，並且可能以自己的方式處理客戶資料。檢查每個應用程式的資料處理條款和隱私權政策，並在您自己的隱私權政策中列出接觸個人資料的應用程式。"
+      ]
+    },
+    {
+      "heading": "您的商店收集哪些客戶資料？",
+      "bullets": [
+        "結帳和客戶帳戶，其中包含姓名、地址、電子郵件和訂單歷史記錄。",
+        "電子郵件和簡訊行銷應用程序，以及每個應用程式如何收集市場同意。",
+        "分析和廣告像素，例如搜尋、社交和聯盟的像素。",
+        "儲存客戶詳細資訊的評論、忠誠度、訂閱和支援應用程式。",
+        "接收訂單資料的運輸、履行和會計工具。"
+      ],
+      "paragraphs": [
+        "在觸摸橫幅之前，請寫下您的商店收集或發送個人資料的每個位置的簡短清單。如果您不知道資料的去向，則無法要求正確的同意或完全答覆刪除請求。",
+        "將清單儲存在共用文件中，並在您新增應用程式、像素或新市場時更新它。它成為您的隱私權政策以及當客戶要求刪除時您聯繫的公司的基礎。"
+      ]
+    },
+    {
+      "heading": "Shopify cookie 橫幅如何運作？",
+      "bullets": [
+        "首先發布隱私權政策。如果沒有 Cookie 橫幅，Shopify 不會讓您使用 Cookie 橫幅。",
+        "僅當您想手動編輯橫幅時才關閉自動設定。",
+        "訪客可以稍後透過頁腳中的 Cookie 首選項連結或您的政策更改他們的選擇。",
+        "Shopify 的橫幅涵蓋了 Shopify 自己的工具。您手動安裝的 Cookie 或像素可能需要它們自己的阻止邏輯。",
+        "Shopify 表示，自動隱私設定不能取代法律建議，因此請檢查結果。"
+      ],
+      "paragraphs": [
+        "Shopify 的隱私設定位於「設定」中，然後位於「客戶隱私」中。新商店一開始就開啟了自動隱私設定。當某些商店設定發生變更時，自動化設定也會更新您的隱私權政策，並且 Shopify 會將這些變更記錄在商店活動日誌中。",
+        "當英國和歐洲經濟區是活躍市場時，Shopify 會自動為來自英國和歐洲經濟區的訪客配置其 cookie 橫幅。這些是選擇加入的區域，您在收集非必要數據之前等待同意。在它們之外，橫幅預設為關閉狀態，但您可以在任何地方將其打開。"
+      ]
+    },
+    {
+      "heading": "什麼才算是有效的 cookie 同意？",
+      "table": {
+        "caption": "EDPB 指南中的同意規則及其如何應用於商店橫幅",
+        "headers": ["EDPB位置", "這對您的橫幅意味著什麼"],
+        "rows": [
+          ["預先勾選的選擇加入框無效", "預設情況下，不勾選每個可選類別"],
+          ["滾動或滑動不是明確的平權行動", "請勿將瀏覽商店視為同意"],
+          [
+            "訪問不能依賴於接受cookie，即所謂的cookie wall",
+            "如果訪客拒絕可選 cookie，則允許他們購物"
+          ],
+          ["人們應該單獨選擇目的，而不是捆綁在一起", "為分析和行銷提供單獨的選擇"],
+          ["撤回同意必須與給予同意一樣簡單", "在每個頁面上保留可見的 Cookie 首選項鏈接"]
+        ]
+      },
+      "paragraphs": [
+        "在歐盟，cookie 同意規則來自《電子隱私指令》，歐洲資料保護委員會表示，該指令下的同意遵循 GDPR 標準。 EDP​​B 關於同意的準則 05/2020 規定了該標準對於 cookie 橫幅的含義。",
+        "Shopify 的客戶隱私 API 將同意分為偏好、分析和行銷。訪客應該能夠接受或拒絕每個目的，而不僅僅是同時接受或拒絕所有目的。資料銷售作為選擇退出單獨處理，Shopify 表示客戶應該開始選擇退出，而不是直接在橫幅中看到。"
+      ]
+    },
+    {
+      "heading": "如果您使用 cookie 橫幅應用程式怎麼辦？",
+      "bullets": [
+        "在客戶隱私設定和應用程式中使用相同的同意區域。 Shopify 警告說，如果區域不匹配，則可以在訪客同意之前處理非必要資料。",
+        "確保應用程式透過客戶隱私 API 將同意同步到 Shopify。如果不這樣做，即使客戶同意，您的像素也可能不會啟動。",
+        "在同意之前詢問應用程式的開發人員橫幅在哪裡呈現以及它如何阻止腳本。",
+        "請勿在您自己的程式碼中讀取或更改 Shopify 的 cookie。 Shopify 表示，新版發佈時就會中斷，API 是支援的路線。"
+      ],
+      "callout": {
+        "title": "像訪客一樣測試一下",
+        "body": "在歐洲位置的私人視窗中開啟商店，拒絕所有選用 cookie，並在瀏覽器的開發人員工具中檢查出現的 cookie 和網路請求。然後僅接受分析並再次檢查。每次安裝新應用程式後都執行此操作，因為應用程式是過早觸發的標籤的常見來源。"
+      },
+      "paragraphs": [
+        "許多商店使用同意應用程式而不是 Shopify 自己的橫幅。這是可行的，但前提是應用程式和 Shopify 就同意者達成協議。 Shopify 為此設定提供了兩條規則。"
+      ]
+    },
+    {
+      "heading": "2026 年英國商店發生了什麼變化？",
+      "paragraphs": [
+        "英國於 2026 年 2 月 5 日更改了 cookie 規則，《2025 年資料（使用和存取）法案》將新的附表 A1 納入《隱私和電子通訊條例》。附表 A1 新增了同意規則的例外。",
+        "其中兩個對於商店很重要。僅用於收集統計資料以改善您的網站的 Cookie，以及僅用於根據訪客的偏好調整網站的外觀或運作方式的 Cookie，在英國不再需要同意。在這兩種情況下，訪客都必須獲得有關目的的清晰、完整的資訊以及簡單、自由的反對方式，並且不得反對。",
+        "這些例外僅適用於英國法律。歐盟訪客仍然受到電子隱私指令的保護，因此大多數歐盟商店不斷要求分析同意。如果您向兩者出售產品，最簡單的安全設定是保留一個符合歐盟標準的同意橫幅，並在放寬對英國遊客的限制之前徵求建議。"
+      ]
+    },
+    {
+      "heading": "您如何處理 Shopify 中的存取和刪除請求？",
+      "paragraphs": [
+        "客戶可以要求提供其資料的副本或要求您刪除資料。歐盟委員會表示，您必須在一個月內做出答复，不得無故拖延，而 EDPB 表示，如果您在第一個月內告知該人，複雜的請求可以再延長兩個月。除非明顯毫無根據或過度，否則必須免費處理請求。"
+      ],
+      "subsections": [
+        {
+          "heading": "資料存取請求",
+          "paragraphs": [
+            "在客戶中開啟客戶，然後選擇更多操作和請求客戶資料。 Shopify 準備一份其處理的相關客戶存取您商店的資料的副本，並將其透過電子郵件發送給店主。您可能需要先確認該人的身份，然後根據法律和您的政策決定要發送什麼內容。"
+          ]
+        },
+        {
+          "heading": "擦除請求",
+          "bullets": [
+            "聯絡您與之共享客戶資料的任何其他公司，因為 Shopify 表示這是您的工作。",
+            "擦除會停止預訂訂單的剩餘付款並取消該客戶的訂閱。",
+            "來自 Shop 和 Shop Pay 的數據不包括在內。這些客戶使用 Shop 應用程式或 Shopify 的隱私入口網站。"
+          ],
+          "paragraphs": [
+            "選擇更多操作並刪除客戶個人資料上的個人資料。 Shopify 會刪除姓名和地址等個人詳細信息，而銷售商品和銷售時間等訂單事實則保留在您的後台中。該請求也可以到達已安裝的應用程式和頻道，並且您有 5 天的時間取消它。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "適用於歐盟商店的 Shopify GDPR 清單",
+      "bullets": [
+        "閱讀 Shopify 的資料處理附錄並記下您使用的增強服務。",
+        "發布隱私權政策，然後檢查自動化版本遺漏的內容，例如處理個人資料的每個應用程式。",
+        "檢查英國和歐洲經濟區訪客的 cookie 橫幅顯示，以及選用類別是否未勾選。",
+        "確保訪客在拒絕 cookie 後可以購物，並且可以從頁腳更改他們的選擇。",
+        "匹配 Shopify 和任何橫幅應用程式之間的同意區域，並透過客戶隱私 API 確認應用程式同步。",
+        "每次安裝新應用程式後，以歐洲訪客身分進行測試。",
+        "寫下誰處理訪問和刪除請求以及您如何在一個月的期限內完成任務。",
+        "列出您與之共享客戶資料的公司，以便刪除請求到達所有這些公司。",
+        "如果您打算依賴 2026 年新的例外規定，請單獨審查英國遊客。"
+      ],
+      "paragraphs": [
+        "在發佈時檢查此清單一次，並在應用程式、追蹤或市場發生任何變更後再次檢查此清單。我們的[Shopify 刪除其他腳本後修復追蹤](/blog/shopify-additional-scripts-removed-tracking-fix) 指南涵蓋了像素設置，我們的[刪除剩餘應用程式碼](/blog/remove-leftover-shopify-app-code) 指南幫助清除舊應用程式留下的腳本。"
+      ],
+      "subsections": [
+        {
+          "heading": "Pixel2Tech 適合的地方",
+          "paragraphs": [
+            "我們在 Shopify 商店上設定同意橫幅、像素和應用程式集成，並像歐洲訪客一樣對其進行測試。請參閱我們的 [Shopify 開發機構](/shopify-development-agency) 頁面、我們的 [WordPress 和 Shopify 服務](/services/wordpress-and-shopify) 或 [聯絡我們](/contact) 以獲得同意和追蹤審核。"
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech 是一家位於巴基斯坦拉合爾的工作室，與世界各地的客戶合作，包括美國、英國、加拿大和歐盟。我們建立和維護 Shopify 商店。此清單是一般訊息，而不是法律建議，因此請隱私律師審查您的設定。",
+  "keyTakeaways": [
+    "根據 Shopify 的資料處理附錄，您是資料控制者，Shopify 是客戶個人資料的資料處理者。",
+    "當英國和歐洲經濟區的訪客處於活躍市場時，Shopify 的 cookie 橫幅會自動為這些訪客打開，但前提是您發布了隱私權政策。",
+    "如果 Cookie 橫幅應用程式管理同意，則它必須使用與 Shopify 相同的區域並透過客戶隱私 API 同步選擇，否則可以在同意之前處理資料。",
+    "EDP​​ 表示，預先勾選的方塊、滾動和 cookie 牆並不表示有效同意，撤回同意必須像給予同意一樣容易。",
+    "在一個月內回覆訪問和刪除請求。 Shopify 擁有適用於這兩種情況的工具，但您必須告知您與之共享資料的任何其他公司。"
+  ],
+  "faqs": [
+    {
+      "q": "Shopify 是否立即符合 GDPR 要求？",
+      "a": "Shopify 為您提供工具，但合規性取決於您如何設定商店。根據其資料處理附錄，您是控制者，Shopify 是處理者。您仍然需要已發布的隱私權政策、有效的 cookie 橫幅、尊重同意的應用程式以及資料請求流程。 Shopify 本身表示，自動隱私設定並不能取代法律建議。"
+    },
+    {
+      "q": "Shopify 是否有內建 cookie 橫幅？",
+      "a": "是的。它位於「設定」中，然後位於「客戶隱私」中，Shopify 會在英國和歐洲經濟區活躍市場時自動為這些訪客打開它。您必須先發布隱私權政策，然後才能使用它。該橫幅涵蓋了 Shopify 自己的工具，因此您手動新增的 Cookie 或像素可能需要單獨阻止，直到訪客同意為止。"
+    },
+    {
+      "q": "我可以在 Shopify 上使用第三方 Cookie 同意應用程式嗎？",
+      "a": "是的，但要小心設定。在應用程式和 Shopify 的客戶隱私設定中使用相同的同意區域，並確保應用程式透過客戶隱私 API 將選擇同步到 Shopify。 Shopify 警告說，不匹配的區域可能會導致資料在同意之前被處理，而未同步的同意可能會在訪客同意後阻止您的像素觸發。"
+    },
+    {
+      "q": "我必須以多快的速度回覆客戶的資料請求？",
+      "a": "歐盟委員會表示，您必須在收到請求後一個月內做出答复，並且不得無故拖延。 EDP​​ 表示，對於複雜的請求，您可以將期限再延長兩個月，只要您在第一個月內告知該人即可。除非明顯沒有根據或過度，否則請求是免費的。記錄每個請求和答案。"
+    },
+    {
+      "q": "英國訪客還需要接受分析 cookie 嗎？",
+      "a": "並非總是如此，自 2026 年 2 月 5 日起。英國對僅用於統計的 cookie 增加了例外情況，以改善網站以及調整網站的外觀或工作方式，只要訪客獲得清晰的資訊和簡單、免費的反對方式即可。歐盟遊客不屬於這些例外情況，因此大多數商店都會保留一面符合歐盟標準的橫幅。"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify開發機構",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "WordPress 和 Shopify 服務",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "修復 Shopify 刪除其他腳本後的追蹤問題",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "刪除剩餘的 Shopify 應用程式碼",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "在 Shopify 上進行國際銷售",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "聯絡方式",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify 幫助中心：隱私設置",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/customer-privacy-settings/privacy-settings"
+    },
+    {
+      "label": "Shopify 幫助中心：處理客戶資料請求",
+      "href": "https://help.shopify.com/en/manual/privacy-and-security/privacy/processing-customer-data-requests"
+    },
+    {
+      "label": "Shopify 開發人員文件：客戶隱私 API",
+      "href": "https://shopify.dev/docs/api/customer-privacy"
+    },
+    {
+      "label": "Shopify 資料處理附錄",
+      "href": "https://www.shopify.com/legal/dpa"
+    },
+    {
+      "label": "EDPB：關於第 2016/679 號法規下同意的指南 05/2020",
+      "href": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"
+    },
+    {
+      "label": "EDPB 中小企業指南：尊重個人權利",
+      "href": "https://www.edpb.europa.eu/sme/be-compliant/respect-individuals-rights_en"
+    },
+    {
+      "label": "歐盟委員會：處理個人請求",
+      "href": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals_en"
+    },
+    {
+      "label": "立法.gov.uk：PECR 條例 6",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/6"
+    },
+    {
+      "label": "立法.gov.uk：PECR 附表 A1",
+      "href": "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1"
+    }
+  ],
+  "cta": {
+    "title": "像歐盟訪客一樣測試您的同意設置",
+    "body": "將您的商店網址發送給我們。我們將以歐盟和英國訪客的身份測試您的 Cookie 橫幅和像素，列出在同意之前觸發的標籤，並向您展示如何修復它們。"
+  },
+  "keywords": [
+    "Shopify GDPR",
+    "Shopify Cookie 橫幅",
+    "Shopify Cookie 同意",
+    "Shopify 客戶隱私設置",
+    "Shopify 客戶資料請求",
+    "GDPR 電子商務清單"
+  ],
+  "translationMethod": "machine"
+}

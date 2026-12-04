@@ -1,0 +1,277 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-store-japan-launch",
+  "nav": "Einführungsleitfaden für Shopify Japan: Zahlungen, Sprache und Vertrauenssignale",
+  "title": "Einführung von Shopify Japan: Zahlungen, Sprache und Vertrauenssignale",
+  "description": "Ein Leitfaden zur Einführung von Shopify Japan. Erfahren Sie, welche Zahlungen Shopify Payments entgegennimmt, was im Impressum stehen muss, wie Preise angezeigt werden und welche Details Vertrauen schaffen.",
+  "heading": "Einführungsleitfaden für Shopify Japan: Zahlungen, Sprache und Vertrauenssignale",
+  "intro": "Was Shopify Payments in Japan akzeptiert, wo die rechtlichen Hinweise zu tokushoho gelten, wie Preise angezeigt werden und welche Details japanischen Käufern helfen, Ihnen zu vertrauen.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Was benötigen Sie für den Start von Shopify Japan?",
+      "definition": "Der Specified Commercial Transactions Act ist das japanische Gesetz, das festlegt, was Versandhändler, einschließlich Online-Shops, in ihrer Werbung angeben müssen.",
+      "paragraphs": [
+        "Für den Start von Shopify Japan sind drei Dinge erforderlich. Sie benötigen Zahlungsmethoden, die Ihre Käufer erkennen, wobei JCB in Shopify Payments aktiviert ist, ein veröffentlichter rechtlicher Hinweis gemäß dem Specified Commercial Transactions Act und Shop-Texte, Richtlinien und Preise für japanische Kunden. Machen Sie diese richtig und der Rest des Shops folgt dem üblichen Shopify-Setup.",
+        "In diesem Leitfaden erfahren Sie, was Shopify heute für Japan dokumentiert und was Sie gesetzlich vorlegen müssen. Es deckt nicht den vollständigen Aufbau eines mehrsprachigen Shops ab. Es konzentriert sich auf die Teile, die darüber entscheiden, ob ein japanischer Käufer Ihrem Checkout vertraut."
+      ]
+    },
+    {
+      "heading": "Welche Zahlungsmethoden bietet Shopify Payments in Japan an?",
+      "table": {
+        "caption": "Zahlungsmethoden mit Shopify Payments in Japan, aufgeführt von Shopify im November 2026",
+        "headers": ["Methode", "Was Shopify sagt", "Was zu überprüfen ist"],
+        "rows": [
+          [
+            "Visa, Mastercard, American Express",
+            "Mit Shopify Payments aktiviert",
+            "Testen Sie vor dem Start eine Zahlung und eine Rückerstattung"
+          ],
+          [
+            "JCB",
+            "Ermöglicht auch die Annahme von Discover und Diners Club und verarbeitet nur JPY",
+            "JCB prüft jeden Antrag und die Aktivierung kann bis zu 3 Wochen dauern"
+          ],
+          [
+            "Apple Pay, Google Pay, Shop Pay",
+            "Verfügbar als beschleunigter Checkout",
+            "Überprüfen Sie, welche Schaltflächen auf dem Mobilgerät angezeigt werden"
+          ],
+          [
+            "Bancontact, iDEAL | Wero, MB WAY",
+            "Wird nur Käufern in Belgien, den Niederlanden und Portugal angezeigt",
+            "iDEAL | Wero benötigt zunächst 100 Shopify Payments-Bestellungen"
+          ]
+        ]
+      },
+      "bullets": [
+        "Bewerben Sie sich frühzeitig bei JCB. Wenn „In Prüfung für mehr als 3 Wochen“ angezeigt wird, fordert Shopify Sie auf, sich an den Shopify-Support zu wenden.",
+        "Shopify Payments ist in Japan nur für den Online-Verkauf vorgesehen. Für den persönlichen Verkauf mit Shopify POS sind ein externes Kartenterminal und ein weiterer Prozessor erforderlich.",
+        "Shopify möchte nicht, dass Sie sich bei JCB-Problemen direkt an JCB wenden. Der Shopify-Support kümmert sich darum."
+      ],
+      "paragraphs": [
+        "Kartenzahlungen werden aktiviert, sobald Sie Shopify Payments aktivieren. Shopify listet vier Kartenmarken für Japan, drei beschleunigte Checkouts und eine kurze Liste lokaler Zahlungsmethoden für Käufer in Europa auf."
+      ],
+      "subsections": [
+        {
+          "heading": "Bezahlen Sie Shopify in Yen",
+          "paragraphs": [
+            "In den Sommerausgaben 2024 von Shopify heißt es, dass Händler in Japan den Basic-, Shopify- oder Advanced-Plan in japanischen Yen bezahlen können. Dadurch bleibt Ihr Abonnement in der gleichen Währung wie Ihre Verkäufe und Auszahlungen, sodass die monatlichen Kosten einfacher zu planen sind."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wer kann Shopify Payments in Japan nutzen?",
+      "paragraphs": [
+        "Shopify Payments in Japan richtet sich an Unternehmen mit Sitz in Japan. Einzelpersonen müssen in Japan leben. Unternehmen und gemeinnützige Organisationen müssen in Japan registriert sein, über eine japanische Geschäftsadresse verfügen und einen Kontovertreter mit einem von der japanischen Regierung ausgestellten Lichtbildausweis benennen.",
+        "Auszahlungen erfolgen in JPY auf ein Futsu-Konto bei einer Bank in Japan. Shopify unterstützt keine Sparkonten, Konten mit mehreren Währungen oder Geldtransferdienste für Auszahlungen. Firmennamen müssen sowohl in Kanji als auch in Kana eingegeben werden, Bank- und Filialnamen müssen in Kanji in voller Breite eingegeben werden. Halten Sie diese Angaben also bereit, bevor Sie beginnen.",
+        "Eine außerhalb Japans ansässige Marke, die an japanische Käufer verkauft, nutzt Shopify Payments im eigenen Land, sofern es dort unterstützt wird, und fügt Japan als Markt hinzu. Die Rechts- und Vertrauenspunkte in diesem Leitfaden sind weiterhin hilfreich, aber lassen Sie sich vor Ort beraten, welche japanischen Regeln für Sie gelten."
+      ]
+    },
+    {
+      "heading": "Was ist mit Konbini- und Banküberweisungszahlungen?",
+      "paragraphs": [
+        "Shopify kündigte in seinen Sommerausgaben 2024 einfachere Konbini- und QR-Code-Zahlungen für Japan an. Auf der aktuellen Shopify-Zahlungsseite für Japan, die im November 2026 überprüft wurde, sind Konbini-, Banküberweisungs- oder QR-Code-Zahlungen nicht als Zahlungsmethoden aufgeführt. Überprüfen Sie den Abschnitt „Zahlungen“ in Ihrem eigenen Adminbereich, denn was Sie dort sehen, ist das, was Ihr Shop aktivieren kann.",
+        "Wenn Ihre Käufer eine Methode erwarten, die Shopify Payments nicht anzeigt, schauen Sie sich Drittanbieter an. Shopify filtert die Anbieterliste nach der Shop-Adresse in den Einstellungen und dann nach „Allgemein“, sodass ein Anbieter fehlen kann, einfach weil die Adresse nicht mit dem Land übereinstimmt, in dem er tätig ist. Einige Anbieter, darunter auch regionale Zahlungsmethoden, werden im Abschnitt „Zusätzliche Zahlungsmethoden“ und nicht in der Anbieterauswahl hinzugefügt.",
+        "Fragen Sie jeden Anbieter, welche Methoden er für japanische Käufer unterstützt, wie unbezahlte Bestellungen verfallen und wie Rückerstattungen bei bargeldlosen Zahlungen funktionieren. Testen Sie jedes einzelne vor dem Start."
+      ]
+    },
+    {
+      "heading": "Was muss Ihr Impressum nach dem Specified Commercial Transactions Act enthalten?",
+      "bullets": [
+        "Der Preis der Ware und die Versandkosten, sofern diese nicht im Preis enthalten sind.",
+        "Wann und wie der Käufer bezahlt.",
+        "Wann die Ware geliefert wird.",
+        "Etwaige zeitliche Begrenzung des Angebots und seine Einzelheiten.",
+        "Die Regeln für den Widerruf einer Bestellung oder die Stornierung eines Verkaufs, einschließlich Ihrer eigenen Rückgabebedingungen.",
+        "Alle weiteren Einzelheiten, die in der Anordnung des zuständigen Ministeriums festgelegt sind."
+      ],
+      "callout": {
+        "title": "Formulieren Sie Ihre Rückgabebedingungen deutlich",
+        "body": "Gemäß Artikel 15-3 kann ein Käufer eine Bestellung zurückziehen oder den Verkauf stornieren, bis acht Tage seit der Lieferung vergangen sind, es sei denn, in Ihrer Anzeige sind Ihre eigenen besonderen Bedingungen für Rücksendungen angegeben. In diesem Fall trägt der Käufer die Kosten für die Rücksendung der Ware. Wenn Sie andere Begriffe wünschen, geben Sie diese klar an und lassen Sie sich vor Ort beraten, wie Sie sie anzeigen können."
+      },
+      "paragraphs": [
+        "Laut Shopify muss jeder Händler, der Shopify Payments in Japan nutzt, über einen rechtlichen Hinweis zum Specified Commercial Transactions Act verfügen, auch wenn er nicht innerhalb Japans versendet. Fügen Sie es im Abschnitt „Rechtliche Hinweise“ der Einstellungen und dann „Richtlinien“ hinzu, nicht als normale Seite. Shopify stellt dort eine Japan-Vorlage zur Verfügung und der Hinweis sollte im Online-Shop und an der Kasse erscheinen. Gespeicherte Richtlinien werden automatisch in der Fußzeile des Bezahlvorgangs verlinkt.",
+        "Artikel 11 des Gesetzes listet auf, was eine Versandhandelsanzeige enthalten muss. Im Klartext deckt die Liste diese Punkte ab."
+      ]
+    },
+    {
+      "heading": "Wie gehen Sie mit Sprache und Preisen um?",
+      "bullets": [
+        "Schreiben Sie den rechtlichen Hinweis, die Rückerstattungsrichtlinie, die Versandrichtlinie und die Datenschutzrichtlinie auf Japanisch.",
+        "Übersetzen Sie Checkout-Texte, Bestell-E-Mails und Versandbenachrichtigungen, nicht nur Produktseiten.",
+        "Zeigen Sie Preise inklusive Steuern überall dort an, wo ein Preis erscheint.",
+        "Lassen Sie den Store vor dem Start von einem Muttersprachler lesen. Allein die maschinelle Übersetzung verfehlt den Ton."
+      ],
+      "paragraphs": [
+        "Die Vorlagen für Shopify-Shop-Richtlinien sind nur auf Englisch verfügbar. Sie müssen die japanischen Richtlinien also selbst oder mit einem Übersetzer verfassen. Shopify empfiehlt seine Translate and Adapt-App für japanische Versionen von Richtlinien und Checkout-Texten, wenn Ihre Standardsprache nicht Japanisch ist.",
+        "Auch die Preise sind ein Vertrauenspunkt. Shopify gibt an, dass in der Zusammenfassung der Checkout-Bestellung standardmäßig Steuern enthalten sind, und bittet Händler in Japan, die Steuererhebung unter „Steuern und Zölle“ einzurichten und zu bestätigen, dass Preise und Versandkosten die Umsatzsteuer enthalten. Überprüfen Sie, ob der Preis auf der Produktseite mit dem Preis an der Kasse übereinstimmt, ohne Überraschungen.",
+        "In der Japan-Checkliste von Shopify wird das kostenlose Rise-Theme für Japan empfohlen, und in den Sommerausgaben 2024 von Shopify heißt es, dass Händler in Japan das neue Standard-Theme mit 17 japanischen Schriftarten zur Auswahl verwenden können. Unabhängig davon, für welches Thema Sie sich entscheiden, prüfen Sie, wie japanischer Text auf Mobilgeräten angezeigt wird, einschließlich Zeilenumbrüchen in Produkttiteln und Schaltflächen."
+      ]
+    },
+    {
+      "heading": "Welche Vertrauenssignale helfen einem neuen japanischen Shop?",
+      "bullets": [
+        "Ein rechtlicher Hinweis, der in der Fußzeile und an der Kasse leicht zu finden ist und dessen Geschäftsdaten stets auf dem neuesten Stand sind.",
+        "Lieferzeiten auf Produktseiten und im Warenkorb, nicht nur in der Richtlinie.",
+        "Zahlungslogos nur für die von Ihnen aktivierten Methoden, wobei JCB angezeigt wird, wenn Sie es akzeptieren.",
+        "Benannte lokale Fluggesellschaften. Laut Shopify können Apps Geschäfte mit Japan Post, Sagawa Express und Yamato Transport verbinden.",
+        "Eine klare Rückgabe- und Stornierungsregelung, die den Angaben im Impressum entspricht.",
+        "Echte Kontaktdaten und eine Antwortzeit, die Sie behalten können."
+      ],
+      "paragraphs": [
+        "Viele Vertrauenssignale sind die gleichen Antworten, die das Gesetz bereits verlangt. Ein Käufer, der in wenigen Sekunden die Angaben des Verkäufers, den vollständigen Preis, das Lieferdatum und die Rückgaberegeln sehen kann, hat weniger Gründe, das Geschäft zu verlassen. Der Leitfaden zu Checkout-Fragen in unserem [Beitrag zu Shopify-Checkout-Fragen](/blog/shopify-checkout-questions-before-buy) zeigt, wo Sie die einzelnen Fragen auf der Seite beantworten können."
+      ],
+      "subsections": [
+        {
+          "heading": "Versand innerhalb Japans",
+          "paragraphs": [
+            "Im Japan-Versandführer von Shopify wird Plus Shipping als eine App genannt, die eine Verbindung zu lokalen Spediteuren herstellt. Je nach App können Sie nationale und internationale Etiketten erstellen, Tracking-Nummern an Kunden senden und den Bestellstatus verfolgen. Richten Sie zunächst Ihre Versandzonen und Tarife im Admin ein und fügen Sie dann die App hinzu."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Welche Startfehler sollten Sie vermeiden?",
+      "bullets": [
+        "Fügen Sie den rechtlichen Hinweis als normale Seite statt im Abschnitt „Rechtlicher Hinweis“ hinzu, sodass er beim Bezahlen nicht angezeigt wird.",
+        "Zahlungslogos für Methoden anzeigen, die nicht aktiviert sind.",
+        "Produktseiten übersetzen, Bestell-E-Mails und Versandbenachrichtigungen jedoch auf Englisch hinterlassen.",
+        "Auf den Produktseiten werden Preise ohne Mehrwertsteuer und an der Kasse mit Mehrwertsteuer angezeigt.",
+        "Belassen Sie die JCB-Anwendung bis zur Startwoche.",
+        "Schreiben einer Rückgaberegel in die Rückerstattungsrichtlinie, die nicht mit den rechtlichen Hinweisen übereinstimmt."
+      ],
+      "paragraphs": [
+        "Hierbei handelt es sich um kleine Fehler bei der Einrichtung, nicht um Strategiefehler, und jeder Fehler ergibt sich aus den oben genannten Schritten. Jedes einzelne Problem lässt sich vor der Markteinführung leicht beheben, ist aber umständlich, wenn die ersten Bestellungen eintreffen."
+      ]
+    },
+    {
+      "heading": "Eine Checkliste für die Einführung Ihres Shopify Japan-Shops",
+      "bullets": [
+        "Aktivieren Sie Shopify Payments und beantragen Sie JCB frühzeitig.",
+        "Entscheiden Sie, ob Sie Konbini oder Banküberweisung benötigen, und testen Sie alle von Ihnen hinzugefügten Drittanbieter.",
+        "Veröffentlichen Sie den rechtlichen Hinweis unter „Einstellungen“, dann „Richtlinien“ und prüfen Sie, ob er beim Bezahlen angezeigt wird.",
+        "Schreiben Sie japanische Richtlinien und übersetzen Sie Checkout-Texte und Benachrichtigungen.",
+        "Bestätigen Sie die Preise inklusive Steuern für Produkte und Versand.",
+        "Installieren Sie eine Carrier-App und testen Sie ein Etikett.",
+        "Testen Sie erfolgreiche und fehlgeschlagene Zahlungen, Rückerstattungen, Stornierungen sowie vollständige und teilweise Erfüllung.",
+        "Überprüfen Sie Ihre Einstellungen für die Betrugsanalyse, zeigen Sie dann eine Vorschau des Shops an und entfernen Sie das Passwort."
+      ],
+      "paragraphs": [
+        "Shopifys eigene Japan-Checkliste endet mit einer Reihe von Tests, bevor Sie das Shop-Passwort entfernen. Führen Sie alle mit jeder von Ihnen aktivierten Zahlungsmethode aus."
+      ],
+      "subsections": [
+        {
+          "heading": "Wo Pixel2Tech passt",
+          "paragraphs": [
+            "Wir erstellen und richten Shopify-Shops für Marken ein, die grenzüberschreitend verkaufen, einschließlich Zahlungen, Richtlinien und Anbieter-Apps. Sehen Sie sich unsere Seite [Shopify-Entwicklungsagentur](/shopify-development-agency), unseren [WordPress- und Shopify-Service](/services/wordpress-and-shopify) oder [Kontakt](/contact) an. Für den Verkauf aus dem Ausland nach Japan deckt unser Leitfaden zum [internationalen Verkauf auf Shopify](/blog/sell-internationally-on-shopify) Märkte und Zölle ab."
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das mit Kunden weltweit zusammenarbeitet, darunter den USA, Großbritannien, Kanada und der EU. Wir bauen Shopify-Shops auf und sind daher keine neutrale Partei. Bei diesem Leitfaden handelt es sich um allgemeine Informationen und nicht um Rechtsberatung. Die folgenden Shopify-Funktionen wurden im November 2026 auf den Hilfeseiten von Shopify überprüft.",
+  "keyTakeaways": [
+    "Shopify Payments in Japan akzeptiert Visa, Mastercard, American Express und JCB sowie Apple Pay, Google Pay und Shop Pay. JCB verarbeitet Zahlungen nur in JPY.",
+    "Auf der aktuellen Seite mit den japanischen Zahlungsmethoden von Shopify werden weder Konbini noch Banküberweisung aufgeführt. Überprüfen Sie daher in Ihrem Administratorbereich die Drittanbieter, wenn Ihre Kunden diese erwarten.",
+    "Shopify verlangt von jedem Händler bei Shopify Payments in Japan, einen rechtlichen Hinweis zum Specified Commercial Transactions Act im Abschnitt „Rechtliche Hinweise“ der Einstellungen und dann „Richtlinien“ zu veröffentlichen.",
+    "Die Richtlinienvorlagen von Shopify sind nur auf Englisch verfügbar, daher müssen japanische Richtlinien von Ihnen oder einem Übersetzer verfasst werden.",
+    "Der rechtliche Hinweis beantwortet bereits die Fragen, die Käufer am häufigsten stellen, wie z. B. Preis, Versandkosten, Zahlungszeitpunkt, Lieferfrist und Rücksendungen, also machen Sie ihn leicht auffindbar."
+  ],
+  "faqs": [
+    {
+      "q": "Welche Karten kann ein Shopify Japan-Shop mit Shopify Payments akzeptieren?",
+      "a": "Shopify listet Visa, Mastercard, American Express und JCB für Shopify Payments in Japan auf. Wenn Sie JCB akzeptieren, können Sie auch Discover und Diners Club akzeptieren. JCB prüft jeden Antrag, daher kann die Aktivierung bis zu drei Wochen dauern und JCB verarbeitet Zahlungen nur in JPY. Käufer, die in anderen Währungen bezahlen, müssen eine der anderen Kartenmarken verwenden."
+    },
+    {
+      "q": "Unterstützt Shopify Payments in Japan Konbini-Zahlungen?",
+      "a": "Shopify kündigte einfachere Konbini-Zahlungen für Japan im Jahr 2024 an, aber auf der aktuellen Shopify-Zahlungsseite für Japan, die im November 2026 überprüft wurde, ist Konbini nicht aufgeführt. Schauen Sie im Abschnitt „Zahlungen“ Ihres Admins nach, was Ihr Shop aktivieren kann. Wenn Konbini nicht vorhanden ist, erkundigen Sie sich bei externen Zahlungsanbietern, ob sie es unterstützen und wie unbezahlte Bestellungen ablaufen."
+    },
+    {
+      "q": "Wo füge ich den tokushoho-Rechtshinweis in Shopify hinzu?",
+      "a": "Fügen Sie es im Abschnitt „Rechtliche Hinweise“ der Einstellungen und dann „Richtlinien“ hinzu, nicht als normale Seite. Shopify bietet dort eine Japan-Vorlage an. Der Hinweis sollte in Ihrem Online-Shop und an der Kasse angezeigt werden und gespeicherte Richtlinien werden automatisch in der Fußzeile der Kasse verlinkt. Shopify sagt, dass jeder Händler bei Shopify Payments in Japan dies anzeigen muss, auch ohne Versand innerhalb Japans."
+    },
+    {
+      "q": "Muss ich meine Shop-Richtlinien auf Japanisch verfassen?",
+      "a": "Wenn Sie an japanische Käufer verkaufen, ja. Die Richtlinienvorlagen von Shopify sind nur auf Englisch verfügbar, Sie müssen also selbst japanische Richtlinien entwerfen. Shopify empfiehlt die Translate and Adapt-App für japanische Versionen von Richtlinien und Checkout-Texten. Lassen Sie das Ergebnis von einem Muttersprachler überprüfen, denn die Formulierung von Rechts- und Retourentexten muss klar und präzise sein."
+    },
+    {
+      "q": "Was passiert mit Rücksendungen, wenn in meinem Impressum nichts darüber steht?",
+      "a": "Gemäß Artikel 15-3 des Specified Commercial Transactions Act kann ein Käufer eine Bestellung zurückziehen oder den Verkauf stornieren, bis seit der Lieferung acht Tage vergangen sind, es sei denn, in Ihrer Anzeige sind besondere Bedingungen für Rücksendungen angegeben. Der Käufer trägt die Kosten für die Rücksendung der Ware. Schreiben Sie Ihre Rückgabebedingungen deutlich in die rechtlichen Hinweise und Rückerstattungsrichtlinien und lassen Sie sich vor Ort beraten."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify-Entwicklungsagentur",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "WordPress- und Shopify-Dienst",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "So verkaufen Sie international auf Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Fragen zum Shopify-Checkout, die Kunden stellen",
+      "to": "/blog/shopify-checkout-questions-before-buy"
+    },
+    {
+      "label": "Shopify-Zahlungsgateways",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Kontakt",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify-Hilfecenter: Kundenzahlungsmethoden mit Shopify Payments in Japan",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/japan/payment-methods"
+    },
+    {
+      "label": "Shopify-Hilfecenter: Anforderungen für Shopify-Zahlungen in Japan",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/japan/requirements"
+    },
+    {
+      "label": "Shopify-Hilfecenter: Anzeige der Shop-Richtlinien an der Kasse in Japan",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-checkout-page"
+    },
+    {
+      "label": "Shopify-Hilfecenter: Allgemeine Checkliste für den Verkauf in Japan",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-getting-started-to-do"
+    },
+    {
+      "label": "Shopify-Hilfecenter: Versand in Japan",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-shipping"
+    },
+    {
+      "label": "Shopify-Hilfecenter: Drittanbieter-Zahlungsanbieter konfigurieren",
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers"
+    },
+    {
+      "label": "Shopify-Editionen Sommer 2024",
+      "href": "https://www.shopify.com/editions/summer2024"
+    },
+    {
+      "label": "Japanische Rechtsübersetzung: Gesetz über bestimmte Handelsgeschäfte",
+      "href": "https://www.japaneselawtranslation.go.jp/en/laws/view/4646/en"
+    }
+  ],
+  "cta": {
+    "title": "Lassen Sie Ihren japanischen Shop vor dem Start überprüfen",
+    "body": "Senden Sie uns Ihre Shop-URL. Wir überprüfen Ihre Zahlungsmethoden, die Platzierung der rechtlichen Hinweise, die japanischen Richtlinien und den Bezahltext und listen auf, was behoben werden muss, bevor Sie es für Käufer in Japan öffnen."
+  },
+  "keywords": [
+    "Shopify Japan",
+    "Shopify-Zahlungen Japan",
+    "Shopify Store Japan eröffnen",
+    "tokushoho Impressum Shopify",
+    "bestimmtes Handelsgeschäftsgesetz",
+    "jcb shopify"
+  ],
+  "translationMethod": "machine"
+}

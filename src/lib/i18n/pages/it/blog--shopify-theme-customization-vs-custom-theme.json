@@ -1,0 +1,286 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-theme-customization-vs-custom-theme",
+  "nav": "Personalizzazione del tema Shopify vs tema personalizzato: quale scegliere",
+  "title": "Personalizzazione del tema Shopify e tema personalizzato: come scegliere",
+  "description": "Personalizzare un tema Shopify premium o crearne uno personalizzato? Un quadro decisionale che copre marchio, catalogo, velocità, manutenzione, fattori di costo e trasferimento di Figma.",
+  "heading": "Personalizzazione del tema Shopify vs tema personalizzato: quale scegliere",
+  "intro": "Configura, estendi o costruisci: un quadro decisionale per i temi Shopify che copre marchio, catalogo, velocità, aggiornamenti dei temi, fattori di costo e trasferimento di Figma.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Dovresti personalizzare un tema Shopify o crearne uno personalizzato?",
+      "definition": "Personalizza un tema premium quando il tuo marchio e il tuo catalogo si adattano ai suoi modelli e desideri costi inferiori e aggiornamenti del fornitore. Crea un tema personalizzato quando l'esperienza del tuo marchio, la struttura del prodotto o le funzionalità non possono adattarsi a un tema senza pesanti modifiche al codice. Molti marchi si collocano nel mezzo: un tema premium esteso con sezioni personalizzate.",
+      "paragraphs": [
+        "La questione di solito viene inquadrata come economica rispetto a quella costosa. Un'inquadratura più utile: quanto del tuo negozio è diverso da ciò che già fa un buon tema? Se la risposta è \"l'eroe della home page e un paio di blocchi di pagine di prodotto\", un tema personalizzato consiste nel denaro speso per ricostruire cose che già funzionano.",
+        "Se la risposta è \"il modo in cui i clienti scelgono i prodotti, il modo in cui raccontiamo la storia e i dati alla base del catalogo\", allora combattere la struttura di un tema costerà di più nel tempo che costruirne una propria."
+      ]
+    },
+    {
+      "heading": "I tre percorsi: configurare, estendere o costruire",
+      "table": {
+        "caption": "Tre modi per ottenere una vetrina Shopify",
+        "headers": ["Percorso", "Cosa significa", "Aggiornamenti sul tema", "Meglio per"],
+        "rows": [
+          [
+            "Configura",
+            "Utilizza le sezioni, le impostazioni e i blocchi del tema nell'editor del tema",
+            "Semplice; le personalizzazioni dell'editor vengono trasferite",
+            "Nuovi negozi, piccoli cataloghi, lanci veloci"
+          ],
+          [
+            "Estendi",
+            "Aggiungi sezioni, blocchi e modelli personalizzati a un tema premium",
+            "Le modifiche al codice vengono mantenute solo quando non sono in conflitto",
+            "Brand in crescita che necessitano di alcuni tratti distintivi"
+          ],
+          [
+            "Costruisci",
+            "Progetta e sviluppa un tema specifico per il tuo marchio",
+            "Nessun aggiornamento del fornitore; tu o il tuo sviluppatore lo mantenete",
+            "Cataloghi insoliti, flussi di acquisto personalizzati, forti esperienze di marca"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "L'Online Store 2.0 ha reso pratica la soluzione intermedia. La [documentazione sull'architettura del tema](https://shopify.dev/docs/storefronts/themes/architecture) di Shopify descrive i modelli JSON come wrapper per le sezioni, che i commercianti possono aggiungere, rimuovere e riordinare nell'editor del tema. Ciò significa che uno sviluppatore può aggiungere nuove sezioni a un tema acquistato e il tuo team può inserirle in qualsiasi pagina senza toccare il codice.",
+        "I temi acquistati sono concessi in licenza per negozio. Secondo la [pagina di aiuto sulla licenza di Shopify](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes), l'acquisto di un negozio di temi è concesso in licenza solo al negozio per cui è stato acquistato. Il giorno del nostro controllo, nel settembre 2026, la prima pagina di temi a pagamento sul [negozio di temi Shopify](https://themes.shopify.com/) variava da $ 100 a $ 420 e il negozio afferma che i suoi temi sono dotati di supporto per gli sviluppatori e aggiornamenti gratuiti.",
+        "Non è necessario che una build personalizzata inizi da una cartella vuota. Molti sviluppatori iniziano da un tema di base ben strutturato e riscrivono i modelli e le sezioni attorno al tuo design. Chiedi quale base usano, cosa ne tengono e se riceverai i suoi aggiornamenti futuri o ne farai tu stesso la manutenzione."
+      ]
+    },
+    {
+      "heading": "Un quadro decisionale: marchio, catalogo, caratteristiche, budget, team",
+      "definition": "Assegna un punteggio al tuo negozio in base a cinque fattori; se la maggior parte si trova nella colonna di destra, è probabilmente giustificata una costruzione personalizzata.",
+      "table": {
+        "caption": "Matrice decisionale: personalizzare un tema o crearlo su misura",
+        "headers": [
+          "Fattore",
+          "Si inclina verso la personalizzazione di un tema",
+          "Si inclina verso una costruzione personalizzata"
+        ],
+        "rows": [
+          [
+            "Marchio",
+            "Il marchio si manifesta attraverso la tipografia, il colore e la fotografia",
+            "Il marchio dipende dai layout e dalle interazioni che nessun tema offre"
+          ],
+          [
+            "Catalogo",
+            "Prodotti standard con alcune varianti",
+            "Pacchetti, prodotti configurabili o dati di prodotto archiviati in metaoggetti"
+          ],
+          [
+            "Caratteristiche",
+            "Le esigenze sono coperte dal tema e da app ben costruite",
+            "Le funzionalità principali avrebbero bisogno di pesanti modifiche al codice del tema"
+          ],
+          [
+            "Bilancio",
+            "Il budget copre la configurazione e alcune sezioni personalizzate",
+            "Il budget copre la progettazione, la costruzione e la manutenzione continua"
+          ],
+          [
+            "Squadra",
+            "Il marketing modifica le pagine settimanalmente nell'editor del tema",
+            "Uno sviluppatore è disponibile mensilmente per modifiche e correzioni"
+          ],
+          [
+            "Cronologia",
+            "La data di lancio è vicina e fissa",
+            "È tempo di progettare, costruire e testare i round"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Nessun singolo fattore lo decide. Un marchio con una forte identità visiva ma un catalogo semplice spesso riesce ad arrivare a questo obiettivo con un tema premium e una manciata di sezioni personalizzate. Un marchio dall'aspetto semplice con un catalogo complesso potrebbe aver bisogno di modelli personalizzati più che di uno stile personalizzato."
+      ]
+    },
+    {
+      "heading": "La via di mezzo: tema premium più sezioni personalizzate",
+      "bullets": [
+        "Inserisci il lavoro personalizzato in una nuova sezione e in file di frammenti con un prefisso chiaro.",
+        "Assegna preimpostazioni a ogni sezione in modo che il tuo team possa aggiungerla dall'editor.",
+        "Esponi le impostazioni che il tuo team cambierà effettivamente e nascondi il resto.",
+        "Conserva un registro delle modifiche di eventuali modifiche ai file originali del tema.",
+        "Testa ogni sezione personalizzata su dispositivi mobili, con contenuti lunghi e con immagini mancanti."
+      ],
+      "paragraphs": [
+        "Per la maggior parte dei marchi in crescita, è qui che risiede il valore. Mantieni gli aggiornamenti del fornitore, il lavoro sull'accessibilità e il supporto per la maggior parte del negozio e spendi il budget personalizzato solo dove il tuo marchio ne ha bisogno: un blocco di confronto dei prodotti, una guida alle taglie, un generatore di pacchetti, un lookbook.",
+        "Le sezioni hanno limiti che vale la pena conoscere prima di pianificare le pagine. La [documentazione delle sezioni](https://shopify.dev/docs/storefronts/themes/architecture/sections) di Shopify afferma che i modelli JSON e i gruppi di sezioni possono visualizzare fino a 25 sezioni e ciascuna sezione può avere fino a 50 blocchi. Le sezioni necessitano inoltre di preimpostazioni nel loro schema da aggiungere tramite l'editor del tema; senza di essi, uno sviluppatore deve aggiungere manualmente la sezione al file modello.",
+        "Crea sezioni personalizzate come file separati anziché modificare le sezioni del tema. Ciò mantiene il tuo lavoro facile da trovare e riduce i conflitti quando lo sviluppatore del tema rilascia un aggiornamento."
+      ]
+    },
+    {
+      "heading": "Cosa determina costi e tempistiche?",
+      "bullets": [
+        "Numero di modelli univoci, ad esempio modelli di prodotto separati per pacchetti e singoli articoli.",
+        "Numero di sezioni personalizzate e quanto deve essere configurabile ciascuna di esse.",
+        "Quanto è completo il design: file Figma finiti o solo una mood board.",
+        "Integrazioni con recensioni, abbonamenti, ricerca, ERP o strumenti di fidelizzazione.",
+        "Lavoro sui contenuti: scrittura, fotografia e migrazione delle pagine esistenti.",
+        "Accessibilità e obiettivi prestazionali inseriti nei criteri di accettazione."
+      ],
+      "paragraphs": [
+        "Non citeremo qui una fascia di prezzo universale, perché quelle pubblicate mescolano ambiti molto diversi. Ciò che muove il numero è numerabile, il che significa che puoi stimarlo tu stesso prima di chiedere preventivi.",
+        "A titolo illustrativo per confrontare le opzioni: elenca tutti i modelli di cui hai bisogno (home, collezione, prodotto, pagine, blog, carrello), quindi ogni sezione personalizzata, quindi ogni integrazione. Un progetto di sola configurazione tocca leggermente il primo elenco. Un progetto extend aggiunge il secondo elenco. Una build personalizzata progetta e sviluppa tutti e tre da zero, quindi aggiunge test su tutti i dispositivi. La nostra guida alle [tariffe per sviluppatori Shopify](/blog/shopify-developer-rates) spiega come i diversi fornitori valutano il funzionamento di tali tariffe.",
+        "Budget anche per gli anni successivi al lancio. Con un tema premium, il costo ricorrente consiste nell'applicare gli aggiornamenti del fornitore e nel testare nuovamente le sezioni personalizzate rispetto ad essi. Con un tema personalizzato, correzioni di bug, nuove funzionalità e mantenimento del passo con le modifiche della piattaforma Shopify, tutto pagato al tuo sviluppatore perché non c'è nessun fornitore che faccia questo lavoro per te."
+      ]
+    },
+    {
+      "heading": "Compromessi tra prestazioni e manutenzione",
+      "paragraphs": [
+        "Personalizzato non significa automaticamente più veloce. I [Core Web Vitals](https://web.dev/articles/vitals) di Google stabiliscono una buona soglia di 2,5 secondi per il dipinto con contenuto più grande, 200 millisecondi per l'interazione con il disegno successivo e 0,1 per lo spostamento cumulativo del layout, misurato al 75° percentile dei caricamenti della pagina. Sia un tema premium che una build personalizzata possono superare o fallire questi numeri a seconda delle immagini, delle app e degli script. Se il ritardo nell'interazione è il tuo problema, la nostra guida a [Shopify INP e Core Web Vitals](/blog/shopify-inp-core-web-vitals) esamina le cause più comuni.",
+        "La manutenzione è il punto in cui le strade si dividono davvero. La [guida all'aggiornamento del tema](https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes) di Shopify afferma che le personalizzazioni apportate nell'editor del tema vengono copiate nel tema aggiornato e le modifiche al codice vengono incluse solo se non sono in conflitto con l'aggiornamento. In caso di conflitto, Shopify aggiunge il tema con un messaggio che informa che le modifiche al codice non possono essere incluse e consiglia di salvare una copia del codice personalizzato prima dell'aggiornamento.",
+        "Le app aggiungono un altro livello. Le app che inseriscono codice nei file dei temi possono lasciarlo indietro dopo averle disinstallate, motivo per cui preferiamo le app basate su estensioni delle app dei temi. Scopri [come rimuovere il codice rimanente dell'app Shopify](/blog/remove-leftover-shopify-app-code) se il tuo tema è stato utilizzato in diverse app.",
+        "Prima di incolpare il tema per un negozio lento, provalo. Duplica il tema attivo, disattiva gli incorporamenti di app uno alla volta nell'editor del tema e confronta i risultati del laboratorio per la stessa pagina di prodotto. Se la pagina diventa molto più veloce con le app disattivate, un nuovo tema non risolverà il problema; lo faranno meno o migliori app."
+      ]
+    },
+    {
+      "heading": "Segni che hai superato un tema premium",
+      "bullets": [
+        "La maggior parte delle sezioni originali del tuo tema sono state modificate, quindi gli aggiornamenti falliscono o vengono saltati.",
+        "Il tuo team evita l'editor del tema perché le modifiche interrompono i layout.",
+        "Le pagine dei prodotti chiave si basano su diverse app unite insieme per mostrare una funzionalità.",
+        "I dati del tuo catalogo, come materiali, dimensioni o compatibilità, risiedono in metafield che il tema non può visualizzare bene.",
+        "I designer continuano a produrre layout che le sezioni del tema non possono esprimere senza nuovo codice."
+      ],
+      "paragraphs": [
+        "I temi premium coprono molti aspetti, ma alcuni negozi li estendono oltre il punto in cui l'estensione ha ancora senso. Se molti di questi ti sembrano familiari, valuta una build personalizzata insieme all'opzione di estensione e confrontala nell'arco di due o tre anni, non solo al momento del lancio."
+      ]
+    },
+    {
+      "heading": "Elenco di controllo del passaggio da Figma a Shopify",
+      "definition": "Un buon passaggio comunica allo sviluppatore come appare ciascun elemento in ogni stato, cosa il tuo team deve essere in grado di modificare e come si comporta il contenuto nel suo periodo più lungo e più breve.",
+      "bullets": [
+        "Cornici desktop e mobili per ogni modello, non solo la home page.",
+        "Stati per ciascun componente: passaggio del mouse, focus, esaurito, in vendita, errore e vuoto.",
+        "Quali elementi sono modificabili nell'editor del tema e quali impostazioni sono necessarie per ciascuno.",
+        "Limiti di contenuto: il titolo del prodotto più lungo, il maggior numero di varianti, un prodotto con un'immagine.",
+        "Proporzioni delle immagini per immagini di prodotti, collezioni e eroi.",
+        "Caratteri con licenze Web e scala di caratteri completa.",
+        "Comportamento del selettore di varianti, incluse le combinazioni non disponibili.",
+        "Dove appaiono le app: recensioni, abbonamenti, upsell.",
+        "Note sull'accessibilità: contrasto di colore, ordine di messa a fuoco e regole del testo alternativo."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Quando un cliente invia un file Figma, contrassegniamo ogni elemento come fisso, impostazione del tema, impostazione della sezione o blocco prima di effettuare una stima. Quel singolo passaggio di solito cambia l'ambito più di qualsiasi altro passaggio, perché mostra quali progetti sono realmente una sezione riutilizzabile con contenuti diversi e quali sono modelli veramente nuovi. Rivedere insieme il markup prima dell'inizio della compilazione è il punto più economico per modificare l'ambito."
+      },
+      "paragraphs": [
+        "La maggior parte dei ritardi nella creazione iniziano con un file di progettazione che mostra uno stato perfetto di ciascuna pagina. Le pagine di Shopify sono assemblate da dati di prodotto reali, quindi il design deve coprire anche i casi disordinati."
+      ]
+    },
+    {
+      "heading": "Come fornire informazioni e valutare uno sviluppatore Shopify",
+      "bullets": [
+        "Condividi il nome e la versione del tema oppure dì che desideri una build personalizzata.",
+        "Allega il file Figma e l'elenco degli elementi modificabili.",
+        "Chiedi dove vivrà il codice personalizzato e come sopravvivrà agli aggiornamenti del tema.",
+        "Chiedi come testano l'accessibilità: navigazione da tastiera, stati di messa a fuoco, etichette e contrasto di colore in ogni sezione personalizzata.",
+        "Richiedi gli obiettivi Core Web Vitals nei criteri di accettazione.",
+        "Verifica che il tema sia stato acquistato nel tuo negozio, sotto la tua licenza."
+      ],
+      "paragraphs": [
+        "Qualunque percorso tu scelga, il brief conta più della tariffa. Invia lo stesso documento a ciascuno sviluppatore e chiedi come dividerebbero il lavoro tra impostazioni del tema, sezioni personalizzate e modelli personalizzati. Una buona risposta nomina sezioni specifiche e spiega il perché."
+      ]
+    },
+    {
+      "heading": "Quale percorso si adatta? Tre scenari esemplificativi",
+      "paragraphs": [
+        "Si tratta di scenari illustrativi, non di casi di studio dei clienti, per mostrare come si svolge la struttura.",
+        "Un nuovo marchio di abbigliamento con un piccolo catalogo e un lancio in sei settimane: configura un tema premium, spendi in fotografia e aggiungi sezioni personalizzate dopo il lancio una volta che sai cosa chiedono i clienti. Un marchio in crescita che offre pacchetti, un quiz e pagine di destinazione editoriali: estendi un tema premium con sezioni personalizzate e un modello di prodotto in bundle. Un marchio il cui prodotto è costruito dal cliente, come mobili su misura con molte opzioni: un tema personalizzato o modelli personalizzati sono probabilmente giustificati, perché il flusso di acquisto è l'esperienza del prodotto.",
+        "In Pixel2Tech progettiamo e realizziamo su tutti e tre i percorsi, comprese sezioni personalizzate per temi premium e build completamente personalizzate. Se hai bisogno di aiuto nella scelta, inizia con i nostri [servizi WordPress e Shopify](/services/wordpress-and-shopify)."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Esistono tre percorsi, non due: configurare un tema, estenderlo con sezioni e blocchi personalizzati o creare un tema completamente personalizzato.",
+    "La maggior parte dei marchi in crescita arriva più lontano con la via di mezzo: un tema Premium Online Store 2.0 più sezioni personalizzate che il loro team può modificare nell'editor del tema.",
+    "Un tema completamente personalizzato guadagna il suo costo quando l'esperienza del tuo marchio, la struttura del catalogo o le funzionalità non possono adattarsi ai modelli di un tema senza pesanti modifiche al codice.",
+    "Ogni modifica al codice di un tema acquistato rende gli aggiornamenti più difficili. Shopify apporta modifiche al codice in un aggiornamento del tema solo quando non sono in conflitto con esso.",
+    "La velocità dipende da ciò che viene fornito al browser, come app, script e immagini, non dal fatto che il tema sia personalizzato. Misurare LCP, INP e CLS in entrambi i casi."
+  ],
+  "faqs": [
+    {
+      "q": "Un tema Shopify personalizzato vale il costo?",
+      "a": "Ne vale la pena quando l'esperienza del tuo marchio, la struttura del catalogo o il flusso di acquisto non possono adattarsi a un tema premium senza pesanti modifiche al codice e quando hai uno sviluppatore disponibile per la manutenzione continua. Se le differenze sono principalmente visive, un tema premium più alcune sezioni personalizzate di solito offre la maggior parte dei vantaggi, mantiene gli aggiornamenti dei fornitori e lascia più budget per la fotografia e il marketing."
+    },
+    {
+      "q": "Posso comunque aggiornare un tema premium dopo averlo personalizzato?",
+      "a": "Sì, con dei limiti. Shopify copia le personalizzazioni apportate nell'editor del tema nel tema aggiornato. Le modifiche al codice sono incluse solo se non sono in conflitto con l'aggiornamento; in caso contrario Shopify aggiunge la nuova versione con un messaggio che informa che le modifiche al codice non possono essere incluse. Conserva il codice personalizzato in file di sezione separati e salva una copia prima dell'aggiornamento."
+    },
+    {
+      "q": "Quanto tempo occorre per creare un tema Shopify personalizzato?",
+      "a": "Dipende dal numero di modelli univoci, sezioni personalizzate e integrazioni e dal fatto che la progettazione sia completata prima dell'inizio dello sviluppo. Una build personalizzata esegue la progettazione, lo sviluppo, il caricamento dei contenuti e il test come fasi separate, ciascuna con cicli di revisione. Chiedi a ogni sviluppatore una sequenza temporale fase per fase basata sul modello e sull'elenco delle sezioni, anziché su una singola figura."
+    },
+    {
+      "q": "Qual è la differenza tra una sezione e un tema?",
+      "a": "Un tema è l'intera vetrina: layout, modelli, sezioni, snippet, stili e impostazioni. Una sezione è un modulo riutilizzabile all'interno di un tema, ad esempio un banner hero o un blocco di confronto prodotti. Sui temi del Negozio online 2.0, i commercianti aggiungono, rimuovono e riordinano le sezioni sui modelli JSON nell'editor del tema, fino a 25 sezioni per modello."
+    },
+    {
+      "q": "I temi personalizzati si caricano più velocemente dei temi premium?",
+      "a": "Non automaticamente. La velocità dipende da ciò che raggiunge il browser: dimensioni delle immagini, script dell'app, caratteri e JavaScript. Un tema personalizzato snello può essere più veloce di uno premium ricco di funzionalità, ma una build personalizzata con troppi script può essere più lenta. Misura LCP, INP e CLS rispetto alle soglie di Google di 2,5 secondi, 200 millisecondi e 0,1."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Tariffe per sviluppatori Shopify",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Shopify INP e Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Elenco di controllo della conformità ADA di Shopify",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Rimuovi il codice rimanente dell'app Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Servizi WordPress e Shopify",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify.dev: architettura del tema",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture"
+    },
+    {
+      "label": "Shopify.dev — Sezioni",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture/sections"
+    },
+    {
+      "label": "Centro Assistenza Shopify: aggiornamento dei temi",
+      "href": "https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes"
+    },
+    {
+      "label": "Centro Assistenza Shopify: licenza per temi",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "Negozio di temi Shopify",
+      "href": "https://themes.shopify.com/"
+    },
+    {
+      "label": "web.dev: Web Vital",
+      "href": "https://web.dev/articles/vitals"
+    }
+  ],
+  "cta": {
+    "title": "Non sei sicuro di quanto lontano possa estendersi il tuo tema?",
+    "body": "Inviaci il nome del tuo tema e il tuo design o elenco di funzionalità. Ti diremo quali parti si adattano alle sezioni personalizzate, quali necessitano di nuovi modelli e se è giustificata una creazione completamente personalizzata."
+  },
+  "keywords": [
+    "personalizzazione del tema Shopify e tema personalizzato",
+    "Shopify costo del tema personalizzato",
+    "tema Shopify premium",
+    "Shopify sezioni personalizzate",
+    "personalizzazione del negozio online 2.0",
+    "figma per shopify"
+  ],
+  "translationMethod": "machine"
+}

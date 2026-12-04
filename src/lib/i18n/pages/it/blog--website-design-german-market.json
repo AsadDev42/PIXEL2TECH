@@ -1,0 +1,265 @@
+{
+  "kind": "article",
+  "path": "/blog/website-design-german-market",
+  "nav": "Progettazione di siti web per il mercato tedesco: impronta, privacy e fiducia",
+  "title": "Progettazione di siti Web Germania: impronta, privacy e fiducia",
+  "description": "Guida alla progettazione di siti Web in Germania. Scopri cosa deve elencare l'Impressum ai sensi del § 5 DDG, oltre alle regole sulla privacy, sui cookie e sui pulsanti di acquisto, e dove ognuno di essi va nel design.",
+  "heading": "Website Design Germania: impronta, privacy e fiducia per il mercato tedesco",
+  "intro": "Cosa deve elencare l'Impressum ai sensi del § 5 DDG, il consenso ai cookie ai sensi del § 25 TDDDG, la dicitura del pulsante di acquisto e la posizione di ciascuno nel design.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Di cosa ha bisogno il design di un sito web per il mercato tedesco?",
+      "definition": "Un Impressum è la pagina di identificazione del fornitore che la legge tedesca richiede sui siti web aziendali. Indica chi gestisce il sito, dove ha sede e come contattarlo.",
+      "paragraphs": [
+        "Progettazione del sito web I progetti tedeschi necessitano di quattro elementi legali integrati nel layout. Aggiungi un Impressum con i dettagli del tuo fornitore, un'informativa sulla privacy, un consenso ai cookie in attesa di un sì e, per i negozi online, informazioni di pagamento chiare e un pulsante di ordine con la dicitura richiesta dalla legge. Quindi scrivi il sito in tedesco naturale e prova il layout con una copia in tedesco reale.",
+        "Niente di tutto questo è difficile da costruire, ma è facile dimenticarlo quando un sito è progettato prima per il Regno Unito o gli Stati Uniti e tradotto poi. Il footer, il banner dei cookie e il checkout cambiano tutti. Questa guida spiega cosa dice ciascuna regola, in quale legge si trova e come inserirla nel progetto.",
+        "Se vendi in diversi paesi dell'UE, la nostra pagina [servizi di riprogettazione del sito web](/website-redesign-services) spiega come pianifichiamo questi elementi in una riprogettazione anziché aggiungerli dopo il lancio."
+      ]
+    },
+    {
+      "heading": "Cosa deve contenere l'Impressum?",
+      "bullets": [
+        "Il nome e l'indirizzo in cui ha sede l'impresa. Le persone giuridiche indicano anche la forma giuridica e la persona autorizzata a rappresentarle.",
+        "Dettagli che consentono un contatto elettronico rapido e una comunicazione diretta, incluso un indirizzo e-mail.",
+        "L'autorità di vigilanza, se l'impresa necessita di una licenza ufficiale per la sua attività.",
+        "Il registro delle imprese o registro simile e il numero di registrazione.",
+        "Per alcune professioni regolamentate, l'albo professionale, il titolo professionale legale presso il paese che lo ha concesso e le norme professionali applicabili.",
+        "Il numero di identificazione IVA o il numero di identificazione dell'impresa, se l'impresa ne ha uno.",
+        "Una nota se una società per azioni o una GmbH è in liquidazione."
+      ],
+      "callout": {
+        "title": "Perché è importante",
+        "body": "Ai sensi della [sezione 33 della DDG](https://www.gesetze-im-internet.de/ddg/__33.html), non mantenere le informazioni della sezione 5 disponibili, corrette e complete è un illecito amministrativo. La multa per questo può arrivare a 50.000 euro. Scrivi e rivedi l'Impressum con la stessa cura dei tuoi termini."
+      },
+      "paragraphs": [
+        "La norma si trova nella [sezione 5 della legge tedesca sui servizi digitali](https://www.gesetze-im-internet.de/ddg/__5.html) (Digitale-Dienste-Gesetz, DDG). Si applica ai fornitori di servizi digitali aziendali che di solito vengono offerti a pagamento. Secondo il [testo ufficiale della DDG](https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html), la legge è entrata in vigore il 14 maggio 2024. Le guide più vecchie si riferiscono all'articolo 5 della legge sui telemedia (TMG), che la DDG ha sostituito.",
+        "La sezione 5 elenca i dettagli di seguito. Non tutte le linee si applicano a tutte le attività. Una ditta individuale senza iscrizione nel registro ha meno da elencare di una società a responsabilità limitata in una professione regolamentata."
+      ]
+    },
+    {
+      "heading": "Dove dovrebbe andare l'Impressum nel design?",
+      "bullets": [
+        "Utilizza l'etichetta Impressum, anche su una versione inglese del sito, in modo che il collegamento sia facile da riconoscere.",
+        "Mostra i link a piè di pagina anche sui dispositivi mobili. Non nasconderli all'interno di un menu compresso.",
+        "Scrivi i dettagli come testo su una normale pagina web, non come immagine o download PDF.",
+        "Controlla che il banner dei cookie non copra i link del footer. I visitatori dovrebbero essere in grado di leggere l'Impressum e l'informativa sulla privacy prima di scegliere.",
+        "Mantieni la pagina nel modello principale, in modo che si aggiorni quando cambi indirizzo o registri i dettagli."
+      ],
+      "paragraphs": [
+        "La sezione 5 afferma che le informazioni devono essere facilmente riconoscibili, direttamente raggiungibili e sempre disponibili. I designer lo trasformano in poche semplici regole. L'approccio abituale è un collegamento a piè di pagina etichettato Impressum su ogni pagina, accanto al collegamento all'informativa sulla privacy."
+      ]
+    },
+    {
+      "heading": "Informativa privacy e consenso cookie",
+      "bullets": [
+        "Dai ad accettare e rifiuta lo stesso peso visivo sul primo strato del banner.",
+        "Lascia deselezionate le categorie di cookie opzionali.",
+        "Carica analisi, pixel pubblicitari e video o mappe incorporati solo dopo il consenso.",
+        "Elenca la durata dei cookie e gli eventuali accessi di terze parti nei dettagli del consenso."
+      ],
+      "paragraphs": [
+        "Un sito tedesco necessita anche di un'informativa sulla privacy, solitamente chiamata Datenschutzerklärung o Datenschutz nel piè di pagina. Il contenuto proviene dall'[Articolo 13 del GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679). Copre chi sei e come contattarti, perché tratti i dati e su quale base giuridica, chi li riceve e se lasciano l'UE.",
+        "Il consenso ai cookie in Germania rientra nella [sezione 25 del TDDDG](https://www.gesetze-im-internet.de/ttdsg/__25.html), la legge precedentemente nota come TTDSG. La memorizzazione o la lettura di informazioni sul dispositivo di un visitatore è consentita solo previo consenso, sulla base di informazioni chiare e complete fornite in linea con il GDPR. L'eccezione riguarda quanto strettamente necessario per fornire un servizio esplicitamente richiesto dal visitatore.",
+        "Un caso giudiziario chiave dell’UE su questo argomento è iniziato in Germania. Nel caso Planet49, una federazione tedesca dei consumatori ha contestato una casella di controllo dei cookie preselezionata e la [Corte di giustizia dell'UE](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) ha stabilito che tale casella non costituisce un consenso valido. La corte ha inoltre affermato che i visitatori devono essere informati per quanto tempo funzionano i cookie e se terze parti possono accedervi."
+      ]
+    },
+    {
+      "heading": "Dettagli di pagamento e pulsante di ordinazione nei negozi online",
+      "paragraphs": [
+        "Se vendi ai consumatori online, la [sezione 312j del Codice civile tedesco](https://www.gesetze-im-internet.de/bgb/__312j.html) (BGB) aggiunge regole di pagamento. Al più tardi all'inizio del processo di ordinazione, il negozio deve indicare chiaramente se esistono limitazioni di consegna e quali metodi di pagamento accetta.",
+        "Subito prima che il cliente effettui l'ordine, il negozio deve mostrare i dettagli chiave del contratto in modo chiaro ed evidente. La situazione dell'ordine deve far sì che il cliente confermi che accetta di pagare. Se l'ordine viene effettuato tramite un pulsante, tale pulsante deve essere facilmente leggibile ed etichettato solo con zahlungspflichtig bestellen o con una frase altrettanto chiara. La sezione 312j(4) afferma che il contratto viene stipulato solo quando il negozio adempie a questo dovere.",
+        "Per il design ciò significa alcuni punti fermi. Mostra i loghi di pagamento e i paesi di consegna in anticipo, sulle pagine del prodotto o del carrello, non solo nell'ultimo passaggio. Mantieni leggibile il riepilogo finale. Non sostituire l'etichetta del pulsante dell'ordine con una frase più morbida come Continua o Completa."
+      ]
+    },
+    {
+      "heading": "Avviso di risoluzione delle controversie dei consumatori",
+      "paragraphs": [
+        "Un altro avviso cattura molte imprese straniere. Ai sensi della [sezione 36 della legge sulla risoluzione delle controversie dei consumatori](https://www.gesetze-im-internet.de/vsbg/__36.html) (VSBG), un'azienda con un sito web o condizioni standard deve comunicare ai consumatori se è disposta o obbligata a prendere parte alla risoluzione delle controversie dinanzi a un organismo arbitrale dei consumatori. L'avviso va sul sito web o con i termini.",
+        "La prima parte di tale obbligo non si applica alle imprese che impiegavano dieci o meno persone al 31 dicembre dell'anno precedente. Se ti impegni o devi utilizzare un organismo arbitrale, devi nominarlo, con il suo indirizzo e sito web. Chiedi al tuo avvocato se questo si applica a te e dove dovrebbe trovarsi la dicitura, di solito nei termini o vicino all'Impressum."
+      ]
+    },
+    {
+      "heading": "Accessibilità per gli acquirenti tedeschi",
+      "paragraphs": [
+        "Anche i negozi online in Germania rientrano nella legge europea sull’accessibilità, che copre i servizi di commercio elettronico in tutta l’UE. Ai sensi dell’[articolo 31 della direttiva 2019/882](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882), i paesi dell’UE applicano le sue norme a partire dal 28 giugno 2025. Le microimprese che forniscono servizi, ovvero quelle con meno di 10 dipendenti e non più di 2 milioni di euro di fatturato annuo o di bilancio, sono esenti.",
+        "La Germania inserisce queste regole nella propria legge nazionale, quindi chiedi al tuo avvocato quali parti si applicano al tuo negozio. Qualunque sia la risposta, inserisci le nozioni di base nel progetto fin dall'inizio. Controlla il contrasto dei colori, fai in modo che ogni fase del pagamento funzioni con una tastiera, etichetta ogni campo del modulo e mantieni un ordine chiaro delle intestazioni. Queste correzioni costano poco durante la compilazione e molto dopo il lancio."
+      ]
+    },
+    {
+      "heading": "Scrivi per i lettori tedeschi, non per uno strumento di traduzione",
+      "bullets": [
+        "Chiedi a uno scrittore nativo tedesco di scrivere o modificare ogni pagina, inclusi pulsanti, messaggi di errore ed e-mail.",
+        "Decidi se rivolgerti ai visitatori con il formale Sie o con l'informale du, e mantienilo uguale ovunque.",
+        "Layout di prova con una vera copia tedesca. Il tedesco utilizza spesso parole composte lunghe, quindi controlla i pulsanti, i menu e le intestazioni per eventuali overflow su schermi piccoli.",
+        "Imposta la lingua della pagina sul tedesco nel codice, in modo che i browser e gli screen reader gestiscano correttamente il testo.",
+        "Utilizza i formati tedeschi per prezzi, date e numeri di telefono, con il simbolo dell'euro e un'opzione di contatto tedesca.",
+        "Se esegui sia la versione tedesca che quella inglese, collegale con i tag hreflang in modo che i motori di ricerca mostrino quello giusto."
+      ],
+      "paragraphs": [
+        "Le pagine legali costituiscono la base. Il resto della fiducia deriva dal testo e dall'impaginazione. Un sito che si legge come un traduttore automatico mina la cura che dedichi all'Impressum."
+      ]
+    },
+    {
+      "heading": "L'elenco di controllo per la progettazione del sito Web in Germania in un'unica tabella",
+      "table": {
+        "caption": "Lista di controllo per la progettazione di siti Web in Germania",
+        "headers": ["Elemento", "Da dove viene la regola", "Nota di progettazione e costruzione"],
+        "rows": [
+          [
+            "Impronta",
+            "§ 5 DDG",
+            "Collegamento a piè di pagina su ogni pagina, pagina di testo semplice, visibile su dispositivi mobili"
+          ],
+          [
+            "Informativa sulla privacy (Datanschutz)",
+            "Articolo 13 del GDPR",
+            "Collegamento al footer accanto all'Impressum, aggiornato per ogni strumento utilizzato dal sito"
+          ],
+          [
+            "Consenso ai cookie",
+            "§ 25 TDDDG e la sentenza Planet49",
+            "Uguale accettazione e rifiuto, nessuna casella preselezionata, nulla di facoltativo prima del consenso"
+          ],
+          [
+            "Modalità di pagamento e limiti di consegna",
+            "§ 312j comma 1 BGB",
+            "Mostrato entro e non oltre l'inizio del processo di ordinazione"
+          ],
+          [
+            "Pulsante Ordina",
+            "§ 312j comma 3 BGB",
+            "Etichettato zahlungspflichtig bestellen o una frase altrettanto chiara"
+          ],
+          [
+            "Avviso di risoluzione delle controversie",
+            "§ 36 VSBG",
+            "Sul sito web o nei termini, a meno che non si applichi l'esenzione per le piccole imprese"
+          ],
+          [
+            "Copia tedesca",
+            "Non una regola legale",
+            "Scrittore nativo, Sie o du coerente, layout testati con parole lunghe"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Utilizza questa tabella quando fornisci informazioni al progettista e di nuovo prima del lancio. La formulazione legale appartiene al tuo avvocato. Il posizionamento e la build appartengono al tuo team web."
+      ]
+    },
+    {
+      "heading": "Dove si inserisce Pixel2Tech",
+      "paragraphs": [
+        "Il nostro [servizio di sviluppo di siti web](/services/website-development) copre la progettazione e la realizzazione e pianifichiamo il piè di pagina, l'impostazione del consenso e il layout di pagamento nei paesi in cui vendi. Se il tuo brand ha bisogno di interventi prima del sito, il nostro [servizio di branding e design](/services/branding-and-design) copre il logo e il sistema visivo. Per ulteriori informazioni sulla vendita in altri mercati europei, consulta la nostra guida alla [vendita ai clienti in Spagna e Italia](/blog/selling-spain-italy-website) e il nostro modello [brief-for-service-business](/blog/website-project-brief-for-service-business).",
+        "Non scriviamo testi legali. Il tuo Impressum, l'informativa sulla privacy e i termini dovrebbero provenire da un avvocato tedesco o da un servizio di testo legale affidabile. [Contattaci](/contact) quando li avrai e li integreremo nel progetto."
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech è uno studio con sede a Lahore, in Pakistan, che lavora con clienti in tutto il mondo, inclusi Stati Uniti, Regno Unito, Canada e Unione Europea. Realizziamo siti web, non testi giuridici. Questo articolo costituisce informazioni generali, non consulenza legale, quindi chiedi a un avvocato tedesco di rivedere il tuo Impressum e la tua informativa sulla privacy.",
+  "keyTakeaways": [
+    "La progettazione del sito web per la Germania inizia con l'Impressum. La sezione 5 della legge tedesca sui servizi digitali (DDG) afferma che i siti aziendali devono mantenere i dettagli del fornitore facili da riconoscere, direttamente raggiungibili e sempre disponibili.",
+    "La DDG è entrata in vigore il 14 maggio 2024 e ha sostituito le vecchie norme della legge sui telemedia. La mancata conservazione dei dettagli del § 5 può comportare una multa fino a 50.000 euro.",
+    "I cookie necessitano del consenso ai sensi del § 25 TDDDG a meno che non siano strettamente necessari e la sentenza Planet49 afferma che una casella preselezionata non costituisce consenso.",
+    "I negozi online devono indicare all'inizio dell'ordine i metodi di pagamento accettati e i limiti di consegna e contrassegnare il pulsante dell'ordine con zahlungspflichtig bestellen o parole altrettanto chiare.",
+    "Inserisci i link Impressum e Datenschutz nel footer di ogni pagina, mantienili leggibili sui dispositivi mobili e assicurati che il banner dei cookie non li copra mai."
+  ],
+  "faqs": [
+    {
+      "q": "Cosa dovrebbe includere la lista di controllo per la progettazione di un sito web in Germania?",
+      "a": "Dovrebbe includere un Impressum ai sensi della sezione 5 del DDG, un'informativa sulla privacy ai sensi dell'articolo 13 del GDPR e il consenso ai cookie ai sensi della sezione 25 del TDDDG. I negozi online necessitano inoltre di informazioni sul pagamento e sulla consegna all'inizio del checkout e di un pulsante per l'ordine con la dicitura zahlungspflichtig bestellen o con parole altrettanto chiare. Aggiungi la copia nativa tedesca in alto."
+    },
+    {
+      "q": "L'Impressum è ancora necessario dopo la sostituzione del TMG?",
+      "a": "SÌ. La norma ora si trova nella sezione 5 della legge tedesca sui servizi digitali (DDG), entrata in vigore il 14 maggio 2024. Prima era la sezione 5 della legge sui telemedia. L'elenco dei dettagli richiesti è simile. Aggiorna qualsiasi modello o testo a piè di pagina che citi ancora il TMG e controlla che ogni dettaglio sia aggiornato."
+    },
+    {
+      "q": "Un’azienda straniera che vende in Germania ha bisogno di un Impressum?",
+      "a": "Ai fornitori di servizi digitali aziendali solitamente offerti a pagamento si applica il § 5 DDG. Se un'impresa stabilita al di fuori della Germania rientra in tale normativa dipende da dove è stabilita e da come si rivolge ai clienti tedeschi. Questa è una questione legale, quindi chiedi a un avvocato tedesco prima del lancio. In caso di dubbio, aggiungere un Impressum completo costa poco."
+    },
+    {
+      "q": "L'Impressum può essere sulla pagina dei contatti?",
+      "a": "Può trovarsi su qualsiasi pagina, purché sia ​​facilmente riconoscibile, direttamente raggiungibile e sempre disponibile, come prevede la sezione 5 DDG. Un collegamento a piè di pagina separato etichettato Impressum su ogni pagina è il modo comune per soddisfarlo. Se lo combini con la pagina dei contatti, rendi l'etichetta chiara e testala su mobile."
+    },
+    {
+      "q": "Quale dicitura deve utilizzare il pulsante d'ordine in un negozio online tedesco?",
+      "a": "La sezione 312j del codice civile tedesco afferma che il pulsante dell'ordine deve essere facile da leggere ed etichettato solo con zahlungspflichtig bestellen o una frase altrettanto chiara che dimostri che il cliente accetta di pagare. Se il negozio viene meno a questo obbligo, il contratto non viene concluso. Evita le etichette soft come Continua o Completa l'ordine."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Servizio di sviluppo siti web",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Servizi di restyling del sito web",
+      "to": "/website-redesign-services"
+    },
+    {
+      "label": "Servizio di branding e progettazione",
+      "to": "/services/branding-and-design"
+    },
+    {
+      "label": "Vendo in Spagna e Italia",
+      "to": "/blog/selling-spain-italy-website"
+    },
+    {
+      "label": "Brief sul progetto del sito web",
+      "to": "/blog/website-project-brief-for-service-business"
+    },
+    {
+      "label": "Contatto",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Gesetze im Internet: § 5 DDG, obblighi generali di informazione",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    },
+    {
+      "label": "Gesetze im Internet: Digitale-Dienste-Gesetz, testo completo",
+      "href": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 33 DDG, multe",
+      "href": "https://www.gesetze-im-internet.de/ddg/__33.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 25 TDDDG",
+      "href": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 312j BGB",
+      "href": "https://www.gesetze-im-internet.de/bgb/__312j.html"
+    },
+    {
+      "label": "Gesetze im Internet: § 36 VSBG",
+      "href": "https://www.gesetze-im-internet.de/vsbg/__36.html"
+    },
+    {
+      "label": "EUR-Lex: Direttiva (UE) 2019/882 (Atto europeo sull'accessibilità)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    {
+      "label": "EUR-Lex: Regolamento (UE) 2016/679 (GDPR)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "Corte di giustizia dell'UE: comunicato stampa 125/19, Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    }
+  ],
+  "cta": {
+    "title": "Costruisci un sito pronto per i clienti tedeschi",
+    "body": "Inviaci il tuo sito attuale e i tuoi testi legali. Pianificheremo il footer, consentiremo l'impostazione e il checkout per il mercato tedesco e citeremo la build."
+  },
+  "keywords": [
+    "progettazione sito web germania",
+    "impression",
+    "requisiti del sito web tedesco",
+    "requisiti di impronta",
+    "sito web per i clienti tedeschi",
+    "datenschutzerklärung"
+  ],
+  "translationMethod": "machine"
+}

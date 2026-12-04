@@ -1,0 +1,351 @@
+{
+  "kind": "article",
+  "path": "/blog/custom-web-app-development-cost",
+  "nav": "Coût de développement d'applications Web personnalisées en 2026 : tarifs aux États-Unis, au Royaume-Uni et dans l'UE",
+  "title": "Coût de développement d'applications Web personnalisées en 2026 (États-Unis, Royaume-Uni, UE)",
+  "description": "Combien coûte une application Web personnalisée en 2026 : budgets par type d'application, tarifs des développeurs aux États-Unis, au Royaume-Uni et dans l'UE, tranches tarifaires offshore, coûts de fonctionnement et définition du périmètre d'un MVP.",
+  "heading": "Coût de développement d'applications Web personnalisées en 2026 : tarifs aux États-Unis, au Royaume-Uni et dans l'UE",
+  "intro": "Combien coûte une application Web personnalisée en 2026 : budgets pour les outils internes, les portails, les MVP SaaS et les places de marché, ainsi que les tarifs des développeurs aux États-Unis, au Royaume-Uni, dans l'UE et à l'étranger.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Combien coûte une application web personnalisée en 2026 ?",
+      "definition": "Une application Web personnalisée coûte ses heures estimées multipliées par le taux horaire de l'équipe, plus l'hébergement et la maintenance. En septembre 2026, Clutch répertorie entre 25 et 49 dollars de l'heure pour les entreprises du Mexique, d'Ukraine et des Philippines et entre 100 et 149 dollars pour les entreprises de développement Web américaines, de sorte que la portée et l'emplacement peuvent déplacer le total plusieurs fois.",
+      "paragraphs": [
+        "Les guides de tarification de Clutch, mis à jour le 21 septembre 2026, évaluent le projet de développement Web moyen sur sa plate-forme à environ 66 500 $ sur neuf mois, le budget le plus courant étant inférieur à 10 000 $. Le projet moyen de développement de logiciels s'élevait à environ 132 500 $ sur 13 mois. Les moyennes cachent un écart très large, alors considérez-les comme un contexte et non comme un objectif.",
+        "Le reste de ce guide divise le nombre en parties que vous pouvez vérifier : ce qui détermine les heures, ce que facturent les développeurs aux États-Unis, au Royaume-Uni et dans l'UE, ce que facturent les équipes offshore et nearshore et ce que coûte l'application pour continuer à fonctionner. Si votre projet est plus proche d'un site marketing avec un formulaire de contact, notre [guide des coûts de développement de site Web](/blog/website-development-cost) est le meilleur point de départ."
+      ]
+    },
+    {
+      "heading": "Que facturent les développeurs aux États-Unis, au Royaume-Uni et dans l’Union européenne ?",
+      "table": {
+        "caption": "Tarifs des développeurs publiés par marché, en septembre 2026 (équivalents en USD convertis aux taux de référence de la BCE du 25 septembre 2026 : environ 1,33 $ par GBP et 1,14 $ par EUR, arrondis)",
+        "headers": ["Marché", "Chiffre publié", "Ce qu'il mesure", "Env. USD"],
+        "rows": [
+          [
+            "États-Unis",
+            "64,44 $ l'heure médiane",
+            "Salaire des employés, développeurs de logiciels, analystes et testeurs d'assurance qualité (BLS, mai 2025)",
+            "64,44 $ l'heure"
+          ],
+          [
+            "États-Unis",
+            "50$ à 99$ / 100$ à 149$ de l'heure",
+            "Entreprises de développement de logiciels/web sur Clutch",
+            "Idem"
+          ],
+          [
+            "Royaume-Uni",
+            "525 £ par jour médian (366 £ à 606 £, 10e au 90e percentile)",
+            "Taux journalier du contrat de développeur de logiciels (ITJobsWatch)",
+            "Environ 700$ par jour (485$ à 805$)"
+          ],
+          [
+            "Allemagne, Autriche, Suisse",
+            "91 € de l'heure en moyenne",
+            "Tarif développeur freelance (freelancermap 2026)",
+            "Environ 104 $ de l'heure"
+          ],
+          ["Pologne", "50 $ à 99 $ de l'heure", "Entreprises de développement sur Clutch", "Idem"],
+          [
+            "Espagne, Ukraine, Mexique, Philippines",
+            "25 $ à 49 $ de l'heure",
+            "Entreprises de développement sur Clutch",
+            "Idem"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Les tarifs sont publiés sous différentes formes sur chaque marché. Le gouvernement américain publie les salaires des employés, les sites d'emploi britanniques suivent les taux journaliers des entrepreneurs et les enquêtes européennes auprès des indépendants font état des tarifs horaires. Aucun d'entre eux n'est un devis d'agence, mais ensemble, ils montrent combien coûte le temps d'un développeur là où vous vous trouvez.",
+        "Aux États-Unis, le Bureau of Labor Statistics estime le salaire médian des développeurs de logiciels, des analystes d'assurance qualité et des testeurs en mai 2025 à 64,44 dollars de l'heure, soit 134 040 dollars par an. Il s'agit d'un salaire avant avantages sociaux, charges sociales, frais de bureau et marge de l'agence, c'est pourquoi les tarifs de l'agence se situent bien au-dessus. Clutch répertorie les sociétés américaines de développement de logiciels entre 50 et 99 dollars de l'heure et les sociétés américaines de développement Web entre 100 et 149 dollars.",
+        "Au Royaume-Uni, [ITJobsWatch](https://www.itjobswatch.co.uk/contracts/uk/software%20developer.do) rapporte un taux contractuel médian de 525 £ par jour pour les développeurs de logiciels au cours des six mois précédant le 28 septembre 2026, avec les 10e et 90e centiles à 366 £ et 606 £. Clutch indique que le tarif britannique est inconnu, donc le tarif journalier d'un entrepreneur constitue la référence publique la plus fiable.",
+        "En Allemagne, en Autriche et en Suisse, l'enquête 2026 de freelancermap auprès des indépendants en informatique a révélé que les développeurs (web, mobiles et logiciels) facturaient en moyenne 91 € de l'heure, contre 94 € en 2024. Ailleurs en Europe, Clutch classe la Pologne entre 50 et 99 dollars de l'heure et l'Espagne entre 25 et 49 dollars de l'heure."
+      ]
+    },
+    {
+      "heading": "Onshore, nearshore ou offshore : quelle est la différence de prix ?",
+      "bullets": [
+        "Onshore : communication et recours juridiques les plus simples, tarif le plus élevé. Idéal lorsque le produit nécessite un accès constant des parties prenantes.",
+        "Nearshore : horaires chevauchants avec un tarif modéré. Pour les acheteurs britanniques et européens, une équipe au sein de l’UE, comme en Pologne ou en Espagne, travaille également dans le cadre du RGPD.",
+        "Offshore : tarif le plus bas, chevauchement horaire plus faible. Fonctionne bien avec un backlog clair, des démos enregistrées et des mises à jour asynchrones.",
+        "Hybride : la propriété du produit et la révision de la conception restent à terre, la construction et l'assurance qualité sont transférées à l'étranger. Cela permet de garder les décisions proches de l'entreprise et de créer des heures à un tarif inférieur."
+      ],
+      "paragraphs": [
+        "Onshore signifie une équipe dans votre propre pays. Nearshore signifie une équipe située à quelques fuseaux horaires : le Mexique ou l’Amérique latine pour les acheteurs américains, la Pologne, l’Ukraine ou l’Espagne pour les acheteurs britanniques et européens. Offshore signifie une équipe plus éloignée, généralement en Asie du Sud ou en Asie du Sud-Est.",
+        "Les bandes publiées par Clutch rendent l'écart visible. Les entreprises américaines de développement Web se situent entre 100 et 149 dollars de l'heure. La Pologne se situe entre 50 et 99 dollars. Le Mexique, l'Ukraine, l'Espagne et les Philippines se situent entre 25 et 49 dollars, et l'Inde apparaît sous les 25 dollars pour le développement Web et entre 25 et 49 dollars pour le développement de logiciels. Dans l'annuaire de Clutch au Pakistan, la plupart des entreprises figurant sur la première page affichent des tarifs moyens inférieurs à 50 dollars de l'heure.",
+        "Le taux inférieur est réel, mais il ne représente pas la totalité du coût. Le travail offshore nécessite une portée écrite, des horaires de travail qui se chevauchent et une personne à vos côtés qui examine les démos et répond rapidement aux questions. Notre guide sur [l'externalisation du développement Web](/blog/how-to-outsource-web-development) couvre en détail les contrats, la propriété du code et la communication."
+      ]
+    },
+    {
+      "heading": "Combien coûte chaque type d’application Web ?",
+      "table": {
+        "caption": "Budgets indicatifs des applications Web en USD (heures supposées x tranches de taux d'embrayage, septembre 2026)",
+        "headers": [
+          "Type d'application",
+          "Effort supposé",
+          "De 25 $ à 49 $ de l'heure",
+          "De 50 $ à 99 $ de l'heure",
+          "De 100 $ à 149 $ de l'heure"
+        ],
+        "rows": [
+          [
+            "Outil interne (un ou deux rôles, quelques workflows)",
+            "300 à 600 heures",
+            "7 500 $ à 29 400 $",
+            "15 000 $ à 59 400 $",
+            "30 000 $ à 89 400 $"
+          ],
+          [
+            "Portail client (connexion client, enregistrements, documents, notifications)",
+            "500 à 1 000 heures",
+            "12 500 $ à 49 000 $",
+            "25 000 $ à 99 000 $",
+            "50 000 $ à 149 000 $"
+          ],
+          [
+            "SaaS MVP (inscription, facturation, workflow unique, panneau d'administration)",
+            "800 à 1 500 heures",
+            "20 000 $ à 73 500 $",
+            "40 000 $ à 148 500 $",
+            "80 000 $ à 223 500 $"
+          ],
+          [
+            "Marketplace (recto-verso, paiements et déboursements, recherche, modération)",
+            "1 500 à 3 000 heures",
+            "37 500 $ à 147 000 $",
+            "75 000 $ à 297 000 $",
+            "150 000 $ à 447 000 $"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Personne ne peut fixer le prix de votre application sans une portée, mais vous pouvez la mettre entre parenthèses. Le tableau ci-dessous est une estimation illustrative et non un devis. Nous avons supposé une fourchette d'effort pour chaque type d'application (nos hypothèses, présentées afin que vous puissiez échanger les vôtres) et l'avons multipliée par les trois fourchettes de taux publiées par Clutch pour les entreprises offshore, nearshore et américaines.",
+        "Un outil interne est une application de back-office pour votre propre personnel, comme un système d'approbations ou un tableau de bord des opérations. Un portail client permet aux clients de se connecter pour consulter les commandes, les documents ou les factures. Un MVP SaaS ajoute l'inscription, la facturation des abonnements et un panneau d'administration autour d'un flux de travail principal. Une place de marché compte au moins deux types d'utilisateurs, tels que les acheteurs et les vendeurs, ainsi que les paiements, les paiements, la recherche et la modération.",
+        "Votre nombre réel dépend du nombre de rôles, de flux de travail et d'intégrations dont dispose votre périmètre. Pour lire le tableau en livres, divisez par environ 1,33 ; en euros, divisez par environ 1,14."
+      ]
+    },
+    {
+      "heading": "Qu’est-ce qui détermine les heures passées dans une application Web ?",
+      "definition": "Cinq éléments déterminent la plupart des heures : les rôles des utilisateurs, les flux de travail, les intégrations, le reporting et la sécurité.",
+      "bullets": [
+        "Rôles et autorisations des utilisateurs : chaque rôle a besoin de ses propres écrans, règles et tests. Le contrôle d'accès brisé figure en premier dans le [OWASP Top 10:2025](https://top10.owasp.org/2025), ce n'est donc pas un endroit pour gagner des heures.",
+        "Workflows : les approbations, les changements de statut et les notifications multiplient les cas extrêmes. Cartographiez chacun d’eux sur une page avant d’estimer.",
+        "Intégrations : les fournisseurs de paiement, les CRM, les outils de comptabilité et les API de courrier électronique ou SMS nécessitent chacun une configuration, une gestion des erreurs et une surveillance.",
+        "Reporting : les tableaux de bord et les filtres personnalisés sont lents à créer. Expédiez d’abord une exportation CSV, puis créez les rapports que les utilisateurs ouvrent réellement.",
+        "Sécurité et conformité : authentification, journaux d'audit, cryptage et obligations RGPD ou RGPD britannique si vous manipulez des données personnelles de personnes au Royaume-Uni ou dans l'UE."
+      ],
+      "paragraphs": [
+        "Un site Web affiche principalement des informations. Une application Web permet aux utilisateurs de travailler : créer des enregistrements, approuver des demandes, télécharger des fichiers, payer des factures. Chaque action nécessite des modèles de données, des règles métier, des autorisations, une gestion des erreurs et des tests, et chacun interagit avec les autres.",
+        "Lorsque deux estimations pour la même application diffèrent beaucoup, l’une de ces cinq en est généralement la raison. Demandez à chaque fournisseur combien d'heures il lui a attribué et remettez en question toute ligne qui semble mince."
+      ],
+      "subsections": [
+        {
+          "heading": "Deux lignes manquent souvent dans les estimations bon marché",
+          "paragraphs": [
+            "L’assurance qualité et la gestion de projet sont les lignes les plus souvent laissées de côté. Ils ne disparaissent pas lorsqu’ils ne sont pas tarifés ; les tests ont lieu en production et la coordination vous incombe. Si une estimation ne comporte aucune heure pour l’un ou l’autre, demandez qui effectue ce travail et quand."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Comment définir un MVP sans casser le produit ?",
+      "definition": "Un MVP est la plus petite version qui permet aux utilisateurs réels d'effectuer le travail principal de bout en bout, donc de réduire l'étendue et non le flux principal.",
+      "bullets": [
+        "Un type d’utilisateur principal au lancement. Ajoutez le deuxième rôle lorsque le premier fonctionne.",
+        "Un workflow de base, construit de bout en bout avec une validation et des messages d'erreur clairs.",
+        "Administration manuelle pour les cas rares. Si quelque chose se produit une fois par mois, une personne peut d’abord le gérer manuellement.",
+        "Services prêts à l'emploi pour l'authentification, les paiements et la messagerie électronique au lieu de versions personnalisées.",
+        "Exportez au format CSV au lieu de rapports personnalisés jusqu'à ce que vous sachiez quels numéros les gens vérifient.",
+        "Un panneau d'administration simple pour votre propre équipe. Vous en aurez besoin la première semaine."
+      ],
+      "paragraphs": [
+        "Les fondateurs coupent souvent les mauvaises choses. Ils conservent le tableau de bord, le mode sombre et trois types d'utilisateurs, et suppriment les outils de gestion des erreurs et d'administration qui leur permettent d'assister les clients. Ensuite, les dix premiers utilisateurs se retrouvent dans un cas limite et personne ne peut réparer leurs données sans un développeur.",
+        "Portée depuis le travail principal vers l'arrière. Notez la seule chose qu'un utilisateur doit être capable de faire pour que le produit vaille la peine d'être payé et construisez complètement ce chemin, y compris les cas d'échec. Tout le reste figure sur une liste ultérieure."
+      ]
+    },
+    {
+      "heading": "Combien coûte l’exécution d’une application Web après son lancement ?",
+      "bullets": [
+        "Hébergement cloud : serveurs ou fonctions sans serveur, base de données, stockage de fichiers et bande passante.",
+        "Surveillance et suivi des erreurs, afin que vous soyez informé des échecs avant les clients.",
+        "Des sauvegardes et un processus de restauration que vous avez réellement testé.",
+        "Frais d'API tiers : envoi d'e-mails, SMS, cartes, traitement des paiements, modèles d'IA.",
+        "Maintenance : correctifs de sécurité, mises à jour des dépendances et mises à niveau du framework.",
+        "Assistance et petites améliorations, généralement sous forme d’honoraires mensuels ou de blocs d’heures."
+      ],
+      "paragraphs": [
+        "Le lancement correspond au début des coûts de fonctionnement. Les fournisseurs de cloud facturent à l'utilisation. AWS, par exemple, décrit ses tarifs comme étant payants et propose des plans d'épargne qui réduisent les tarifs en échange d'un engagement d'utilisation d'un ou trois ans. Cela signifie que votre facture d'hébergement dépend des choix de trafic, de données et d'architecture, et non d'un forfait fixe.",
+        "Demandez à votre fournisseur une estimation mensuelle des coûts de fonctionnement pour trois niveaux d'utilisation : lancement, 10 fois le trafic de lancement et 100 fois. Le problème n’est pas la précision. Il s’agit de repérer un service dont le coût augmente plus vite que vos revenus."
+      ],
+      "subsections": [
+        {
+          "heading": "Faire de la maintenance un élément de campagne nommé",
+          "paragraphs": [
+            "Les frameworks, bibliothèques et services cloud changent sous votre application même si personne ne touche au code. Les défaillances de la chaîne d'approvisionnement logicielle occupent la troisième place du Top 10 : 2025 de l'OWASP, rappelant que les dépendances obsolètes sont un problème de sécurité et non un problème d'ordre.",
+            "Convenez dès le départ de qui met à jour les dépendances, à quelle fréquence et à quelle vitesse les correctifs de sécurité sont publiés. Insérez-le dans le contrat sous forme d'acompte ou de bloc d'heures pour que cela se produise réellement."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prix ​​fixe ou délais et matériaux ?",
+      "table": {
+        "caption": "Prix fixe par rapport au temps et aux matériaux",
+        "headers": ["", "Prix fixe", "Temps et matériaux"],
+        "rows": [
+          [
+            "Idéal pour",
+            "Portées petites, stables et entièrement écrites",
+            "MVP et produits toujours en cours de conception"
+          ],
+          [
+            "Qui supporte le risque estimé",
+            "Fournisseur (tarifé dans le devis)",
+            "Vous (contrôlé par des plafonds et des rapports)"
+          ],
+          [
+            "Gérer le changement",
+            "Demandes de modifications et nouveaux devis",
+            "Redéfinir les priorités du backlog à chaque sprint"
+          ],
+          [
+            "Sur quoi insister",
+            "Critères d'acceptation détaillés",
+            "Rapport hebdomadaire des heures et plafond mensuel"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "De l'atelier",
+        "body": "Nous demandons une courte découverte payante avant de citer toute construction supérieure à quelques écrans. Le résultat est quelque chose que le client conserve quoi qu'il décide : des flux d'utilisateurs, un prototype cliquable et un backlog avec une estimation par fonctionnalité. Cela transforme une supposition en un nombre et permet au client de présenter ce pack à n'importe quelle autre équipe pour un devis concurrent."
+      },
+      "paragraphs": [
+        "Le forfait fonctionne lorsque le périmètre est petit, stable et écrit en détail. Vous connaissez le total et le vendeur assume le risque de sa propre estimation. Le problème est que chaque modification devient une demande de modification et que les fournisseurs remplissent des devis fixes pour couvrir les inconnues.",
+        "Le temps et le matériel fonctionnent lorsque vous prévoyez d'apprendre et de vous ajuster au fur et à mesure, ce qui décrit la plupart des MVP. Vous payez les heures travaillées, avec un rapport hebdomadaire et un plafond par sprint ou par mois. Le problème, c'est que vous devez gérer l'arriéré et lire les rapports.",
+        "Une voie médiane courante est une phase de découverte à prix fixe qui produit un prototype cliquable, un backlog hiérarchisé et une estimation, suivis du temps et des matériaux avec un plafond mensuel. Cela fonctionne aussi bien à terre qu’en mer."
+      ]
+    },
+    {
+      "heading": "Comment obtenir une estimation fiable ?",
+      "bullets": [
+        "Un énoncé du problème en un paragraphe : qui utilise l'application et quel travail elle fait pour eux.",
+        "Rôles d'utilisateur, avec ce que chaque rôle peut voir et faire.",
+        "Les flux de travail principaux, dessinés sous forme de listes d'étapes ou de cases et de flèches.",
+        "Intégrations, avec des liens vers la documentation API de chaque service.",
+        "Rapports et exportations dont votre équipe a besoin dès le premier jour.",
+        "Besoins non fonctionnels : utilisateurs attendus, sensibilité des données, région d'hébergement (États-Unis, Royaume-Uni ou UE), disponibilité.",
+        "Ce qui existe déjà : feuilles de calcul, anciens systèmes, designs, directives de marque.",
+        "Votre fourchette budgétaire et votre date de lancement cible.",
+        "Pour toute équipe externe, une liste d'équipe nommée et une confirmation écrite que vous possédez le code et les comptes."
+      ],
+      "paragraphs": [
+        "La qualité d’une estimation dépend de la qualité du brief. Envoyez à chaque équipe présélectionnée le même dossier de cadrage, puis comparez la façon dont elles répartissent les heures. Notre guide de [comparaison des devis de développement](/blog/compare-website-development-quotes) montre ce qu'il faut rechercher ligne par ligne."
+      ],
+      "subsections": [
+        {
+          "heading": "Où Pixel2Tech s’intègre",
+          "paragraphs": [
+            "Nous concevons et construisons des portails, des outils internes et des MVP pour des clients aux États-Unis, au Royaume-Uni et en Europe, en commençant par une découverte payante afin que l'estimation repose sur une portée réelle. Nous proposons un prix fixe pour la découverte et donnons ensuite un devis écrit pour la construction ; nous ne publions pas de liste de prix. Notre [service de plateformes et d'applications personnalisées](/services/custom-platforms-and-apps) explique comment nous travaillons."
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech est un studio de conception et de développement basé à Lahore, au Pakistan, qui travaille avec des clients aux États-Unis, au Royaume-Uni et en Europe, et crée les plates-formes personnalisées et les applications Web décrites ici.",
+  "keyTakeaways": [
+    "Une application Web personnalisée est tarifée en fonction de l'effort : heures de découverte, de conception, de développement, d'assurance qualité et de gestion de projet, multipliées par le tarif de l'équipe, plus les coûts de fonctionnement après le lancement.",
+    "En septembre 2026, Clutch répertorie les sociétés de développement Web américaines entre 100 et 149 dollars de l'heure, la Pologne entre 50 et 99 dollars et l'Espagne, l'Ukraine, le Mexique et les Philippines entre 25 et 49 dollars.",
+    "Les entrepreneurs développeurs de logiciels britanniques avaient un taux journalier médian de 525 £ au cours des six mois précédant le 28 septembre 2026 (ITJobsWatch) ; Les développeurs indépendants DACH gagnaient en moyenne 91 € de l'heure (freelancermap).",
+    "Les budgets indicatifs vont d'environ 7 500 dollars pour un petit outil interne construit à l'étranger à plus de 400 000 dollars pour un grand marché construit par une entreprise américaine. La portée déplace le nombre plus que l'emplacement.",
+    "Réduisez un MVP en un seul flux de travail principal et un seul type d'utilisateur principal, budgétisez mensuellement pour l'hébergement et la maintenance, et payez pour une courte découverte avant de vous engager dans une version complète."
+  ],
+  "faqs": [
+    {
+      "q": "Combien coûte une application Web personnalisée aux États-Unis ?",
+      "a": "Cela dépend des heures, pas des pages. Depuis septembre 2026, Clutch répertorie les entreprises américaines de développement Web entre 100 et 149 dollars de l'heure. A titre d'illustration, un petit outil interne de 300 à 600 heures coûte entre 30 000 et 89 400 dollars à ces tarifs, et un MVP SaaS de 800 à 1 500 heures entre 80 000 et 223 500 dollars. Obtenez une estimation précise avant de budgétiser."
+    },
+    {
+      "q": "Que facturent les développeurs de logiciels au Royaume-Uni ?",
+      "a": "ITJobsWatch rapporte un taux contractuel médian de 525 £ par jour pour les développeurs de logiciels britanniques au cours des six mois précédant le 28 septembre 2026, la plupart des taux étant compris entre 366 £ et 606 £. Les agences facturent généralement plus qu'un seul entrepreneur, car leur prix couvre la conception, l'assurance qualité, la gestion de projet et la gestion des comptes. Demandez à chaque agence britannique son tarif journalier et le nombre de jours par rôle."
+    },
+    {
+      "q": "Est-il moins cher d'embaucher une équipe offshore ou nearshore ?",
+      "a": "Habituellement, oui, uniquement sur le tarif. Clutch répertorie les entreprises du Mexique, d'Ukraine, d'Espagne et des Philippines entre 25 et 49 dollars de l'heure, celles en Pologne entre 50 et 99 dollars et les entreprises de développement Web américaines entre 100 et 149 dollars. Les économies sont réalisables lorsque vous fournissez une portée claire, révisez le travail chaque semaine et conservez quelques heures de chevauchement chaque jour. Les mémoires vagues l’effacent en les retravaillant."
+    },
+    {
+      "q": "Combien de temps faut-il pour créer un MVP ?",
+      "a": "Divisez les heures estimées par la capacité hebdomadaire réelle de l'équipe. À titre d'illustration, un MVP de 800 heures avec trois personnes fournissant chacune environ 35 heures productives par semaine prend environ huit semaines de temps de construction, avant la découverte, les cycles de retour d'information et la préparation du lancement. Les commentaires lents des clients et les modifications tardives de la portée allongent davantage les délais que la vitesse de codage."
+    },
+    {
+      "q": "Quels sont les coûts permanents liés à l’exécution d’une application Web ?",
+      "a": "Attendez-vous à un hébergement cloud basé sur l'utilisation, à la surveillance et au suivi des erreurs, aux sauvegardes, aux frais d'API tiers pour les e-mails, les SMS, les cartes ou les paiements, ainsi qu'à la maintenance des correctifs de sécurité et des mises à jour du framework. Demandez à votre fournisseur une estimation mensuelle du trafic au lancement et à dix et cent fois celui-ci, afin que vous puissiez voir quels coûts augmentent le plus rapidement."
+    },
+    {
+      "q": "Dois-je choisir un prix fixe ou un délai et des matériaux ?",
+      "a": "Choisissez un prix fixe pour des périmètres petits, stables et entièrement documentés. Choisissez du temps et du matériel pour les MVP et les produits pour lesquels vous comptez apprendre et changer de direction, avec des rapports hebdomadaires et un plafond mensuel. De nombreuses équipes les combinent : une phase de découverte à prix fixe d'abord, puis du temps et du matériel une fois le retard et les priorités clairement définis."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Coût de développement du site Web",
+      "to": "/blog/website-development-cost"
+    },
+    {
+      "label": "Comment comparer les devis de développement",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    {
+      "label": "Externalisation du développement Web au Pakistan",
+      "to": "/blog/how-to-outsource-web-development"
+    },
+    {
+      "label": "Liste de contrôle pour la propriété d'un site Web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Service de plateformes et d'applications personnalisées",
+      "to": "/services/custom-platforms-and-apps"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Bureau of Labor Statistics des États-Unis : développeurs de logiciels, analystes d'assurance qualité et testeurs",
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+    },
+    {
+      "label": "Clutch : Guide de tarification du développement de logiciels",
+      "href": "https://clutch.co/developers/pricing"
+    },
+    {
+      "label": "Clutch : guide de tarification du développement Web",
+      "href": "https://clutch.co/web-developers/pricing"
+    },
+    {
+      "label": "ITJobsWatch : Tarifs des contrats de développement de logiciels, Royaume-Uni",
+      "href": "https://www.itjobswatch.co.uk/contracts/uk/software%20developer.do"
+    },
+    {
+      "label": "freelancermap : étude de marché des freelances informatiques (DACH)",
+      "href": "https://www.freelancermap.com/blog/freelance-market-study-germany/"
+    },
+    {
+      "label": "Banque centrale européenne : taux de change de référence de l'euro",
+      "href": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "cta": {
+    "title": "Vous avez une liste de fonctionnalités mais pas de numéro fiable ?",
+    "body": "Envoyez-nous votre dossier de cadrage ou une liste approximative d'écrans. Nous vous dirons quelles parties déterminent le coût, ce qu'un MVP pourrait laisser de côté et si une découverte payante a du sens avant toute construction."
+  },
+  "keywords": [
+    "coût de développement d'une application Web personnalisée",
+    "coût de développement d'une application Web",
+    "combien coûte une application web",
+    "Coût de développement MVP",
+    "Coût de développement SaaS",
+    "tarifs des développeurs de logiciels au Royaume-Uni",
+    "taux horaire développeur web USA",
+    "tarifs de développement offshore"
+  ],
+  "translationMethod": "machine"
+}

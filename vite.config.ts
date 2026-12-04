@@ -63,6 +63,9 @@ export default defineConfig(({ command, mode }): UserConfig => {
         // copies cost ~13 MB of the 256 MB deploy limit.
         compressPublicAssets: { gzip: true, brotli: true, zstd: false },
         routeRules: {
+          "/i18n/articles/**": {
+            headers: { "cache-control": "public, max-age=31536000, immutable" },
+          },
           // Self-hosted media lives in UUID folders that never change, so cache it for a year.
           "/media/**": { headers: { "cache-control": "public, max-age=31536000, immutable" } },
           // These keep their file names when the content changes (not content-hashed), so

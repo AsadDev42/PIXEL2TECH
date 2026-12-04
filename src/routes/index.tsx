@@ -74,7 +74,7 @@ const HOME_FAQS: FaqItem[] = [
   },
   {
     q: "How long does a typical project take?",
-    a: "Branding takes 2-3 weeks, websites 3-6 weeks, and custom software depends on scope. We share a clear timeline before starting.",
+    a: "Branding takes 2–3 weeks, websites 3–6 weeks, and custom software depends on scope. We share a clear timeline before starting.",
   },
   {
     q: "How much does a project cost?",
@@ -383,7 +383,7 @@ function WhatWeMake() {
             {w.video ? (
               <AutoVideo
                 src={w.img}
-                title={`${w.title} - service showcase`}
+                title={`${w.title} — service showcase`}
                 poster={w.poster}
                 className="pointer-events-none h-full w-full opacity-90 transition duration-700 group-hover:scale-110"
               />
@@ -394,7 +394,7 @@ function WhatWeMake() {
                 src={w.img}
                 width={640}
                 height={853}
-                alt={`${w.title} - service showcase`}
+                alt={`${w.title} — service showcase`}
                 draggable={false}
                 className="pointer-events-none h-full w-full object-cover opacity-90 transition duration-700 group-hover:scale-110"
               />

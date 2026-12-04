@@ -1,0 +1,286 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-theme-customization-vs-custom-theme",
+  "nav": "Shopify Theme-Anpassung vs. benutzerdefiniertes Theme: Was Sie wählen sollten",
+  "title": "Shopify Theme-Anpassung vs. benutzerdefiniertes Theme: So wählen Sie aus",
+  "description": "Ein Premium-Shopify-Theme anpassen oder ein benutzerdefiniertes erstellen? Ein Entscheidungsrahmen für Marke, Katalog, Geschwindigkeit, Wartung, Kostentreiber und Figma-Übergabe.",
+  "heading": "Shopify Theme-Anpassung vs. benutzerdefiniertes Theme: Was Sie wählen sollten",
+  "intro": "Konfigurieren, erweitern oder erstellen: ein Entscheidungsrahmen für Shopify-Themes, der Marke, Katalog, Geschwindigkeit, Theme-Updates, Kostentreiber und Figma-Übergabe umfasst.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Sollten Sie ein Shopify-Theme anpassen oder ein benutzerdefiniertes erstellen?",
+      "definition": "Passen Sie ein Premium-Theme an, wenn Ihre Marke und Ihr Katalog zu den Vorlagen passen und Sie niedrigere Kosten und Anbieter-Updates wünschen. Erstellen Sie ein benutzerdefiniertes Theme, wenn Ihr Markenerlebnis, Ihre Produktstruktur oder Ihre Funktionen ohne umfangreiche Code-Änderungen nicht in ein Theme passen. Viele Marken landen dazwischen: ein Premium-Theme, das um benutzerdefinierte Abschnitte erweitert wird.",
+      "paragraphs": [
+        "Die Frage wird normalerweise als „billig“ oder „teuer“ formuliert. Ein sinnvollerer Rahmen: Wie sehr unterscheidet sich Ihr Shop von dem, was ein gutes Theme bereits bewirkt? Wenn die Antwort „der Homepage-Held und ein paar Produktseitenblöcke“ lautet, ist ein benutzerdefiniertes Theme eine Investition in die Neugestaltung von Dingen, die bereits funktionieren.",
+        "Wenn die Antwort lautet: „Die Art und Weise, wie Kunden Produkte auswählen, die Art und Weise, wie wir die Geschichte erzählen und die Daten hinter dem Katalog“, dann wird es im Laufe der Zeit mehr kosten, sich mit der Struktur eines Themas auseinanderzusetzen, als ein eigenes zu erstellen."
+      ]
+    },
+    {
+      "heading": "Die drei Pfade: Konfigurieren, Erweitern oder Erstellen",
+      "table": {
+        "caption": "Drei Möglichkeiten, eine Shopify-Storefront zu erhalten",
+        "headers": ["Pfad", "Was es bedeutet", "Theme-Updates", "Am besten für"],
+        "rows": [
+          [
+            "Konfigurieren",
+            "Verwenden Sie die themeneigenen Abschnitte, Einstellungen und Blöcke im Theme-Editor",
+            "Unkompliziert; Editor-Anpassungen werden übernommen",
+            "Neue Geschäfte, kleine Kataloge, schnelle Markteinführungen"
+          ],
+          [
+            "Verlängern",
+            "Fügen Sie benutzerdefinierte Abschnitte, Blöcke und Vorlagen zu einem Premium-Theme hinzu",
+            "Codeänderungen werden nur übernommen, wenn sie nicht in Konflikt stehen",
+            "Wachsende Marken, die ein paar Unterscheidungsmerkmale benötigen"
+          ],
+          [
+            "Bauen",
+            "Entwerfen und entwickeln Sie ein für Ihre Marke spezifisches Thema",
+            "Keine Herstelleraktualisierungen; Sie oder Ihr Entwickler pflegen es",
+            "Ungewöhnliche Kataloge, individuelle Kaufabläufe, starke Markenerlebnisse"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Online Store 2.0 machte die mittlere Option praktisch. Shopifys [Dokumentation zur Theme-Architektur](https://shopify.dev/docs/storefronts/themes/architecture) beschreibt JSON-Vorlagen als Wrapper für Abschnitte, die Händler im Theme-Editor hinzufügen, entfernen und neu anordnen können. Das bedeutet, dass ein Entwickler neue Abschnitte zu einem gekauften Theme hinzufügen kann und Ihr Team sie auf jeder Seite platzieren kann, ohne den Code zu berühren.",
+        "Gekaufte Themes werden pro Shop lizenziert. Laut [Hilfeseite zur Lizenzierung von Shopify](https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes) wird ein Theme Store-Kauf nur für den Shop lizenziert, für den er gekauft wurde. An dem Tag, an dem wir im September 2026 nachschauten, kostete die erste Seite mit kostenpflichtigen Themes im [Shopify Theme Store](https://themes.shopify.com/) zwischen 100 und 420 US-Dollar, und der Shop gibt an, dass seine Themes mit Entwicklerunterstützung und kostenlosen Updates ausgestattet sind.",
+        "Ein benutzerdefinierter Build muss nicht in einem leeren Ordner beginnen. Viele Entwickler beginnen mit einem gut strukturierten Basisthema und schreiben die Vorlagen und Abschnitte rund um Ihr Design neu. Fragen Sie, welche Basis sie verwenden, was sie davon behalten und ob Sie künftige Updates erhalten oder die Wartung selbst übernehmen."
+      ]
+    },
+    {
+      "heading": "Ein Entscheidungsrahmen: Marke, Katalog, Funktionen, Budget, Team",
+      "definition": "Bewerten Sie Ihr Geschäft anhand von fünf Faktoren; Wenn die meisten in der rechten Spalte landen, ist ein benutzerdefinierter Aufbau wahrscheinlich gerechtfertigt.",
+      "table": {
+        "caption": "Entscheidungsmatrix: Passen Sie ein Theme an oder erstellen Sie ein individuelles Design",
+        "headers": [
+          "Faktor",
+          "Neigt dazu, ein Thema anzupassen",
+          "Neigt zu einer benutzerdefinierten Konstruktion"
+        ],
+        "rows": [
+          [
+            "Marke",
+            "Markenpräsentation durch Typografie, Farbe und Fotografie",
+            "Die Marke hängt von Layouts und Interaktionen ab, die kein Thema bietet"
+          ],
+          [
+            "Katalog",
+            "Standardprodukte mit einigen Varianten",
+            "Bundles, konfigurierbare Produkte oder in Metaobjekten gespeicherte Produktdaten"
+          ],
+          [
+            "Funktionen",
+            "Bedürfnisse werden durch das Theme und gut gebaute Apps abgedeckt",
+            "Kernfunktionen würden umfangreiche Änderungen am Theme-Code erfordern"
+          ],
+          [
+            "Budget",
+            "Das Budget umfasst die Einrichtung und einige benutzerdefinierte Abschnitte",
+            "Das Budget deckt Design, Bau und laufende Wartung ab"
+          ],
+          [
+            "Team",
+            "Das Marketing bearbeitet die Seiten wöchentlich im Theme-Editor",
+            "Monatlich steht ein Entwickler für Änderungen und Korrekturen zur Verfügung"
+          ],
+          [
+            "Zeitleiste",
+            "Der Starttermin steht kurz bevor und steht fest",
+            "Zeit für Design-, Bau- und Testrunden"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Kein einzelner Faktor entscheidet darüber. Eine Marke mit einer starken visuellen Identität, aber einem einfachen Katalog kann oft mit einem Premium-Thema und einer Handvoll benutzerdefinierter Abschnitte dorthin gelangen. Eine schlicht aussehende Marke mit einem komplexen Katalog benötigt möglicherweise eher benutzerdefinierte Vorlagen als benutzerdefiniertes Design."
+      ]
+    },
+    {
+      "heading": "Der mittlere Weg: Premium-Theme plus benutzerdefinierte Abschnitte",
+      "bullets": [
+        "Fügen Sie benutzerdefinierte Arbeiten in neue Abschnitts- und Snippet-Dateien mit einem eindeutigen Präfix ein.",
+        "Geben Sie jedem Abschnitt Voreinstellungen, damit Ihr Team ihn über den Editor hinzufügen kann.",
+        "Machen Sie die Einstellungen sichtbar, die Ihr Team tatsächlich ändern wird, und verbergen Sie den Rest.",
+        "Führen Sie ein Änderungsprotokoll über alle Änderungen an den Originaldateien des Themes.",
+        "Testen Sie jeden benutzerdefinierten Abschnitt auf Mobilgeräten mit langen Inhalten und fehlenden Bildern."
+      ],
+      "paragraphs": [
+        "Für die meisten wachsenden Marken liegt hier der Wert. Sie behalten die Aktualisierungen, Barrierefreiheitsarbeiten und den Support des Anbieters für den Großteil des Shops bei und geben Ihr individuelles Budget nur dort aus, wo Ihre Marke es benötigt: einen Produktvergleichsblock, einen Größenratgeber, einen Bundle-Builder, ein Lookbook.",
+        "Abschnitte haben Grenzen, die Sie kennen sollten, bevor Sie Seiten planen. In der [Abschnittsdokumentation](https://shopify.dev/docs/storefronts/themes/architecture/sections) von Shopify  heißt es, dass JSON-Vorlagen und Abschnittsgruppen bis zu 25 Abschnitte rendern können und jeder Abschnitt bis zu 50 Blöcke haben kann. Abschnitte benötigen außerdem Voreinstellungen in ihrem Schema, die über den Design-Editor hinzugefügt werden müssen. Ohne sie muss ein Entwickler den Abschnitt manuell zur Vorlagendatei hinzufügen.",
+        "Erstellen Sie benutzerdefinierte Abschnitte als separate Dateien, anstatt die eigenen Abschnitte des Themas zu bearbeiten. Dadurch bleibt Ihre Arbeit leicht auffindbar und es werden Konflikte reduziert, wenn der Theme-Entwickler ein Update veröffentlicht."
+      ]
+    },
+    {
+      "heading": "Was beeinflusst Kosten und Zeitaufwand?",
+      "bullets": [
+        "Anzahl eindeutiger Vorlagen, z. B. separate Produktvorlagen für Bundles und Einzelartikel.",
+        "Anzahl der benutzerdefinierten Abschnitte und wie konfigurierbar jeder einzelne sein muss.",
+        "Wie vollständig das Design ist: fertige Figma-Dateien oder nur ein Moodboard.",
+        "Integrationen mit Bewertungen, Abonnements, Such-, ERP- oder Treuetools.",
+        "Inhaltsarbeit: Schreiben, Fotografieren und Migration bestehender Seiten.",
+        "Zugänglichkeits- und Leistungsziele in Akzeptanzkriterien verankert."
+      ],
+      "paragraphs": [
+        "Wir geben hier keine allgemeingültige Preisspanne an, da die veröffentlichten sehr unterschiedliche Umfänge vermischen. Was die Zahl bewegt, ist zählbar, was bedeutet, dass Sie es selbst schätzen können, bevor Sie nach Angeboten fragen.",
+        "Um die Optionen anschaulich zu vergleichen: Listen Sie jede Vorlage auf, die Sie benötigen (Startseite, Sammlung, Produkt, Seiten, Blog, Warenkorb), dann jeden benutzerdefinierten Abschnitt und dann jede Integration. Ein reines Konfigurationsprojekt berührt die erste Liste nur geringfügig. Ein Erweiterungsprojekt fügt die zweite Liste hinzu. Ein maßgeschneiderter Build entwirft und entwickelt alle drei von Grund auf und fügt dann geräteübergreifende Tests hinzu. Unser Leitfaden zu [Shopify-Entwicklertarifen](/blog/shopify-developer-rates) erklärt, wie verschiedene Anbieter die Preise dafür festlegen.",
+        "Budget auch für die Jahre nach dem Start. Bei einem Premium-Theme entstehen wiederkehrende Kosten durch die Anwendung von Anbieteraktualisierungen und das erneute Testen Ihrer benutzerdefinierten Abschnitte anhand dieser. Bei einem benutzerdefinierten Theme sind es Fehlerbehebungen, neue Funktionen und das Mithalten bei Änderungen an der Shopify-Plattform – alles wird Ihrem Entwickler in Rechnung gestellt, da es keinen Anbieter gibt, der diese Arbeit für Sie erledigt."
+      ]
+    },
+    {
+      "heading": "Kompromisse zwischen Leistung und Wartung",
+      "paragraphs": [
+        "Benutzerdefiniert bedeutet nicht automatisch schneller. Googles [Core Web Vitals](https://web.dev/articles/vitals) legen einen guten Schwellenwert von 2,5 Sekunden für den größten Contentful Paint, 200 Millisekunden für die Interaktion mit dem nächsten Paint und 0,1 für die kumulative Layoutverschiebung fest, gemessen am 75. Perzentil der Seitenladevorgänge. Sowohl ein Premium-Theme als auch ein benutzerdefinierter Build können diese Zahlen je nach Bildern, Apps und Skripten bestehen oder nicht bestehen. Wenn Interaktionsverzögerungen Ihr Problem sind, geht unser Leitfaden zu [Shopify INP und Core Web Vitals](/blog/shopify-inp-core-web-vitals) auf die üblichen Ursachen ein.",
+        "Bei der Wartung trennen sich die Wege wirklich. Im [Theme-Update-Leitfaden](https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes) von Shopify  heißt es, dass im Theme-Editor vorgenommene Anpassungen in das aktualisierte Theme kopiert werden und Codeänderungen nur dann enthalten sind, wenn sie nicht im Widerspruch zum Update stehen. Wenn es zu Konflikten kommt, fügt Shopify das Theme mit der Meldung hinzu, dass Codeänderungen nicht berücksichtigt werden konnten, und empfiehlt, vor der Aktualisierung eine Kopie des benutzerdefinierten Codes zu speichern.",
+        "Apps fügen eine weitere Ebene hinzu. Apps, die Code in Theme-Dateien einfügen, können diesen zurücklassen, nachdem Sie sie deinstalliert haben. Dies ist einer der Gründe, warum wir Apps bevorzugen, die auf Theme-App-Erweiterungen basieren. Lesen Sie [So entfernen Sie übrig gebliebenen Shopify-App-Code](/blog/remove-leftover-shopify-app-code), wenn Ihr Theme mehrere Apps durchlaufen hat.",
+        "Bevor Sie dem Theme die Schuld für einen langsamen Laden geben, testen Sie es. Duplizieren Sie das Live-Theme, deaktivieren Sie die App-Einbettungen einzeln im Theme-Editor und vergleichen Sie die Laborergebnisse für dieselbe Produktseite. Wenn die Seite bei deaktivierten Apps viel schneller wird, kann ein neues Theme das Problem nicht beheben; Weniger oder bessere Apps werden es tun."
+      ]
+    },
+    {
+      "heading": "Zeichen dafür, dass Sie einem Premium-Thema entwachsen sind",
+      "bullets": [
+        "Die meisten Originalabschnitte Ihres Themes wurden bearbeitet, sodass Aktualisierungen fehlschlagen oder übersprungen werden.",
+        "Ihr Team vermeidet den Themeneditor, da sich die Pausenlayouts ändern.",
+        "Wichtige Produktseiten basieren auf mehreren zusammengefügten Apps, um eine Funktion anzuzeigen.",
+        "Ihre Katalogdaten wie Materialien, Größe oder Kompatibilität befinden sich in Metafeldern, die das Thema nicht gut anzeigen kann.",
+        "Designer erstellen weiterhin Layouts, die die Themenabschnitte ohne neuen Code nicht ausdrücken können."
+      ],
+      "paragraphs": [
+        "Premium-Themen decken einen weiten Bereich ab, aber einige Geschäfte dehnen sie über den Punkt hinaus aus, an dem eine Erweiterung noch sinnvoll ist. Wenn Ihnen mehrere davon bekannt vorkommen, bewerten Sie neben der Erweiterungsoption auch den Preis für eine Sonderanfertigung und vergleichen Sie sie über zwei oder drei Jahre, nicht nur bei der Markteinführung."
+      ]
+    },
+    {
+      "heading": "Checkliste für die Übergabe von Figma an Shopify",
+      "definition": "Eine gute Übergabe teilt dem Entwickler mit, wie jedes Element in jedem Zustand aussieht, was Ihr Team bearbeiten können muss und wie sich Inhalte bei längster und kürzester Zeit verhalten.",
+      "bullets": [
+        "Desktop- und mobile Frames für jede Vorlage, nicht nur für die Homepage.",
+        "Status für jede Komponente: schweben, Fokus, ausverkauft, im Angebot, Fehler und leer.",
+        "Welche Elemente im Theme-Editor bearbeitet werden können und welche Einstellungen jeweils erforderlich sind.",
+        "Inhaltsgrenzen: der längste Produkttitel, die meisten Varianten, ein Produkt mit einem Bild.",
+        "Bildseitenverhältnisse für Produkt-, Kollektions- und Heldenbilder.",
+        "Schriftarten mit Weblizenzen und voller Schriftskala.",
+        "Verhalten der Variantenauswahl, einschließlich nicht verfügbarer Kombinationen.",
+        "Wo Apps erscheinen: Rezensionen, Abonnements, Upsells.",
+        "Hinweise zur Barrierefreiheit: Farbkontrast, Fokusreihenfolge und Alternativtextregeln."
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Wenn ein Kunde eine Figma-Datei sendet, kennzeichnen wir jedes Element als fest, Themeneinstellung, Abschnittseinstellung oder Block, bevor wir eine Schätzung vornehmen. Dieser einzelne Durchgang verändert den Umfang normalerweise mehr als jeder andere Schritt, weil er zeigt, welche Designs wirklich ein wiederverwendbarer Abschnitt mit unterschiedlichem Inhalt sind und welche wirklich neue Vorlagen sind. Die gemeinsame Überprüfung dieses Markups vor Beginn des Builds ist der günstigste Weg, den Umfang zu ändern."
+      },
+      "paragraphs": [
+        "Die meisten Build-Verzögerungen beginnen mit einer Designdatei, die einen perfekten Zustand jeder Seite zeigt. Shopify-Seiten werden aus echten Produktdaten zusammengestellt, daher muss das Design auch die unübersichtlichen Fälle abdecken."
+      ]
+    },
+    {
+      "heading": "So informieren und bewerten Sie einen Shopify-Entwickler",
+      "bullets": [
+        "Teilen Sie den Namen und die Version des Themes mit oder sagen Sie, dass Sie einen benutzerdefinierten Build wünschen.",
+        "Hängen Sie die Figma-Datei und die Liste der bearbeitbaren Elemente an.",
+        "Fragen Sie, wo benutzerdefinierter Code gespeichert wird und wie er Theme-Updates übersteht.",
+        "Fragen Sie, wie sie die Barrierefreiheit testen: Tastaturnavigation, Fokuszustände, Beschriftungen und Farbkontrast in jedem benutzerdefinierten Abschnitt.",
+        "Fragen Sie in den Akzeptanzkriterien nach Core Web Vitals-Zielen.",
+        "Bestätigen Sie, dass das Theme unter Ihrer Lizenz in Ihrem Shop gekauft wurde."
+      ],
+      "paragraphs": [
+        "Welchen Weg Sie auch wählen, der Auftrag zählt mehr als der Preis. Senden Sie jedem Entwickler dasselbe Dokument und fragen Sie, wie er die Arbeit zwischen Designeinstellungen, benutzerdefinierten Abschnitten und benutzerdefinierten Vorlagen aufteilen würde. Eine gute Antwort benennt bestimmte Abschnitte und erklärt, warum."
+      ]
+    },
+    {
+      "heading": "Welcher Weg passt? Drei Beispielszenarien",
+      "paragraphs": [
+        "Hierbei handelt es sich um illustrative Szenarien und nicht um Kundenfallstudien, um zu zeigen, wie das Framework funktioniert.",
+        "Eine neue Bekleidungsmarke mit einem kleinen Katalog und einer Markteinführung in sechs Wochen: Konfigurieren Sie ein Premium-Thema, geben Sie Geld für Fotografie aus und fügen Sie nach der Markteinführung benutzerdefinierte Abschnitte hinzu, sobald Sie wissen, wonach Kunden fragen. Eine wachsende Marke, die Bundles, ein Quiz und redaktionelle Landingpages anbietet: Erweitern Sie ein Premium-Theme mit benutzerdefinierten Abschnitten und einer Bundle-Produktvorlage. Eine Marke, deren Produkt vom Kunden zusammengestellt wird, beispielsweise maßgefertigte Möbel mit vielen Optionen: Ein individuelles Thema oder individuelle Vorlagen sind wahrscheinlich gerechtfertigt, denn der Kaufprozess ist das Produkterlebnis.",
+        "Bei Pixel2Tech entwerfen und bauen wir auf allen drei Wegen, einschließlich benutzerdefinierter Abschnitte für Premium-Themen und vollständig benutzerdefinierter Builds. Wenn Sie Hilfe bei der Auswahl benötigen, beginnen Sie mit unseren [WordPress- und Shopify-Diensten](/services/wordpress-and-shopify)."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Es gibt drei Wege, nicht zwei: Konfigurieren Sie ein Theme, erweitern Sie es mit benutzerdefinierten Abschnitten und Blöcken oder erstellen Sie ein vollständig benutzerdefiniertes Theme.",
+    "Die meisten wachsenden Marken kommen mit dem Mittelweg am weitesten: einem Premium-Onlineshop 2.0-Theme plus benutzerdefinierten Abschnitten, die ihr Team im Theme-Editor bearbeiten kann.",
+    "Ein vollständig benutzerdefiniertes Theme zahlt sich aus, wenn Ihr Markenerlebnis, Ihre Katalogstruktur oder Ihre Funktionen ohne umfangreiche Code-Änderungen nicht in die Templates eines Themes passen.",
+    "Jede Codeänderung an einem gekauften Theme erschwert Aktualisierungen. Shopify überträgt Codeänderungen nur dann in ein Theme-Update, wenn sie nicht damit in Konflikt stehen.",
+    "Die Geschwindigkeit hängt davon ab, was an den Browser gesendet wird, z. B. Apps, Skripte und Bilder, und nicht davon, ob das Design benutzerdefiniert ist. Messen Sie LCP, INP und CLS in beide Richtungen."
+  ],
+  "faqs": [
+    {
+      "q": "Lohnt sich ein benutzerdefiniertes Shopify-Theme?",
+      "a": "Es lohnt sich, wenn Ihr Markenerlebnis, Ihre Katalogstruktur oder Ihr Kaufablauf ohne umfangreiche Code-Änderungen nicht in ein Premium-Theme passen und wenn Sie einen Entwickler für die laufende Wartung zur Verfügung haben. Wenn Ihre Unterschiede hauptsächlich visueller Natur sind, bietet ein Premium-Theme plus ein paar benutzerdefinierte Abschnitte in der Regel den größten Nutzen, hält Anbieter-Updates aufrecht und lässt mehr Budget für Fotografie und Marketing übrig."
+    },
+    {
+      "q": "Kann ich ein Premium-Theme nach der Anpassung noch aktualisieren?",
+      "a": "Ja, mit Grenzen. Shopify kopiert im Theme-Editor vorgenommene Anpassungen in das aktualisierte Theme. Codeänderungen werden nur berücksichtigt, wenn sie nicht im Widerspruch zum Update stehen. Andernfalls fügt Shopify die neue Version mit der Meldung hinzu, dass Codeänderungen nicht berücksichtigt werden konnten. Bewahren Sie benutzerdefinierten Code in separaten Abschnittsdateien auf und speichern Sie vor der Aktualisierung eine Kopie."
+    },
+    {
+      "q": "Wie lange dauert die Erstellung eines benutzerdefinierten Shopify-Themes?",
+      "a": "Dies hängt von der Anzahl der eindeutigen Vorlagen, benutzerdefinierten Abschnitte und Integrationen ab und davon, ob das Design vor Beginn der Entwicklung abgeschlossen ist. Bei einem benutzerdefinierten Build werden Design, Entwicklung, Laden von Inhalten und Tests als separate Phasen ausgeführt, jeweils mit Überprüfungsrunden. Bitten Sie jeden Entwickler um einen Phase-für-Phase-Zeitplan, der auf Ihrer Vorlage und Abschnittsliste basiert, und nicht auf einer einzelnen Zahl."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen einem Abschnitt und einem Thema?",
+      "a": "Ein Thema ist die gesamte Storefront: Layout, Vorlagen, Abschnitte, Snippets, Stile und Einstellungen. Ein Abschnitt ist ein wiederverwendbares Modul innerhalb eines Themas, beispielsweise ein Hero-Banner oder ein Produktvergleichsblock. Bei Online Store 2.0-Themes können Händler im Theme-Editor Abschnitte zu JSON-Vorlagen hinzufügen, entfernen und neu anordnen, bis zu 25 Abschnitte pro Vorlage."
+    },
+    {
+      "q": "Werden benutzerdefinierte Themes schneller geladen als Premium-Themes?",
+      "a": "Nicht automatisch. Die Geschwindigkeit hängt davon ab, was den Browser erreicht: Bildgrößen, App-Skripte, Schriftarten und JavaScript. Ein schlankes benutzerdefiniertes Theme kann schneller sein als ein funktionsreiches Premium-Theme, aber ein benutzerdefinierter Build mit zu vielen Skripten kann langsamer sein. Messen Sie LCP, INP und CLS anhand der Google-Schwellenwerte von 2,5 Sekunden, 200 Millisekunden und 0,1."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Preise für Shopify-Entwickler",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Shopify INP und Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Shopify ADA-Compliance-Checkliste",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Entfernen Sie den übrig gebliebenen Shopify-App-Code",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "WordPress- und Shopify-Dienste",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify.dev – Theme-Architektur",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture"
+    },
+    {
+      "label": "Shopify.dev – Abschnitte",
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture/sections"
+    },
+    {
+      "label": "Shopify-Hilfecenter – Themes aktualisieren",
+      "href": "https://help.shopify.com/manual/online-store/themes/managing-themes/updating-themes"
+    },
+    {
+      "label": "Shopify-Hilfecenter – Theme-Lizenzierung",
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/unlicensed-themes"
+    },
+    {
+      "label": "Shopify Theme Store",
+      "href": "https://themes.shopify.com/"
+    },
+    {
+      "label": "web.dev – Web Vitals",
+      "href": "https://web.dev/articles/vitals"
+    }
+  ],
+  "cta": {
+    "title": "Sie sind sich nicht sicher, wie weit Ihr Thema reichen kann?",
+    "body": "Senden Sie uns Ihren Themennamen und Ihr Design oder Ihre Funktionsliste. Wir sagen Ihnen, welche Teile als benutzerdefinierte Abschnitte passen, welche neue Vorlagen benötigen und ob eine vollständige benutzerdefinierte Erstellung gerechtfertigt ist."
+  },
+  "keywords": [
+    "Shopify-Theme-Anpassung vs. benutzerdefiniertes Theme",
+    "Kosten für benutzerdefiniertes Shopify-Theme",
+    "Premium-Shopify-Theme",
+    "Benutzerdefinierte Shopify-Bereiche",
+    "Anpassung des Online-Shops 2.0",
+    "Figma zum Shopify"
+  ],
+  "translationMethod": "machine"
+}

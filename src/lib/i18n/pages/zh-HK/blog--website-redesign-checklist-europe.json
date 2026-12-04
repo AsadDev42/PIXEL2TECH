@@ -1,0 +1,260 @@
+{
+  "kind": "article",
+  "path": "/blog/website-redesign-checklist-europe",
+  "nav": "歐洲企業網站重新設計清單：GDPR、Cookie、速度與 SEO",
+  "title": "歐洲網站重新設計清單：GDPR、Cookie、SEO",
+  "description": "歐洲企業網站重新設計清單。在發布日之前重建 cookie 同意、更新隱私權聲明、設定速度目標並保護 SEO。",
+  "heading": "歐洲企業網站重新設計清單：GDPR、Cookie、速度與 SEO",
+  "intro": "在歐洲網站重新設計上線之前，重建 cookie 同意、更新隱私權聲明、設定核心 Web Vitals 目標和地圖重定向。",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "歐洲的網站重新設計清單應涵蓋哪些內容？",
+      "definition": "歐洲企業的網站重新設計清單列出了新網站上線之前必須通過的法律、技術和搜尋檢查，因此新設計不會違反同意、隱私、速度或排名。",
+      "paragraphs": [
+        "歐洲網站重新設計清單應涵蓋設計本身以外的四件事。重建 cookie 同意，使其適用於新頁面，更新每個新工具的隱私權聲明，在簡報中設定速度目標，並規劃重定向，以便搜尋排名得以延續。",
+        "大多數重新設計簡報都會討論佈局、顏色和頁面。後來花錢的問題就埋在下面了。新的聊天小工具會在任何人同意之前設定 cookie。新表單將資料傳送到隱私權聲明中未列出的工具。較重的主頁在手機上載入速度較慢。舊的 URL 停止運作，流量隨之消失。",
+        "本指南適用於規劃階段。如果您仍在計算預算，請閱讀我們的[網站重新設計成本指南](/blog/website-redesign-cost-small-business)。如果新網站已經上線且流量下降，我們的[流量下降恢復清單](/blog/website-traffic-drop-after-redesign) 是更好的起點。"
+      ]
+    },
+    {
+      "heading": "首先審核舊網站收集的內容",
+      "bullets": [
+        "每個表格，它要求哪些欄位以及條目發送到哪裡。",
+        "每個 cookie 和追蹤腳本，以及它是在同意之前還是之後加載。",
+        "嵌入式工具，例如聊天、地圖、視訊播放器、預訂小部件和評論徽章。",
+        "分析和廣告像素，以及誰有權限存取帳戶。",
+        "時事通訊註冊及其背後的電子郵件平台。",
+        "網站的託管位置以及它呼叫哪些外部服務。"
+      ],
+      "paragraphs": [
+        "在任何人開啟設計文件之前，請列出目前網站對個人資料的處理方式。在您了解這一點之前，您無法撰寫新的隱私權聲明或設定同意。該清單還顯示了新版本需要保留的內容。",
+        "在私人瀏覽器視窗中開啟網站，並在單擊任何內容之前檢查已載入的內容。然後檢查每個表單和每個嵌入式工具。記下資料的去向以及誰運行該服務。"
+      ]
+    },
+    {
+      "heading": "使用新設計重建 cookie 同意",
+      "bullets": [
+        "在第一層給予接受和拒絕相同的視覺權重。",
+        "預設情況下，不勾選每個可選類別。",
+        "阻止分析、廣告像素和嵌入，直到訪客同意為止，並在私人視窗中進行測試。",
+        "在頁腳中新增一個鏈接，以重新開啟同意設定。根據 [GDPR 第 7(3) 條](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679)，撤回同意必須與給予同意一樣簡單。",
+        "僅將真正重要的 cookie 標記為必需的。 EDP​​ 報告也標記了錯誤分類的基本 Cookie。"
+      ],
+      "paragraphs": [
+        "歐盟的 Cookie 規則來自電子隱私指令。 [第 5(3) 條](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219) 僅允許在明確資訊並徵得同意的情況下在讀取者的設備上儲存或資訊。此例外情況涵蓋了提供訪客要求的服務所必需的內容。每個國家/地區都將其寫入自己的法律，因此請檢查您銷售所在地的國家/地區規則。",
+        "在 Planet49 案件中，[歐盟法院](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) 裁定，使用者必須取消勾選的預先勾選的複選框不是對 cookie 的有效同意。 2023 年，歐洲資料保護委員會發布了一份 [cookie 橫幅工作小組報告](https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf)。該小組中的大多數權威人士都認為，任何層上帶有接受按鈕但沒有拒絕選項的橫幅違反了規則。該報告還列出了隱藏在文字和按鈕顏色中的拒絕鏈接，這些鏈接促使人們接受。",
+        "這是設計工作，所以屬於重新設計。發布後貼上的橫幅通常會與新佈局發生衝突，並且過早設定 cookie。"
+      ]
+    },
+    {
+      "heading": "更新隱私權聲明和處理者合約",
+      "paragraphs": [
+        "重新設計通常會增加工具。新的預訂系統、新的表單產生器或新的電子郵件平台都改變了隱私權聲明必須說明的內容。 [GDPR 第 13 條](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) 列出了您在收集資料時必須告訴人們的內容。這包括您是誰、處理資料的原因、法律依據、誰接收資料以及資料是否離開歐盟。",
+        "第28條增加了第二項任務。當外部服務為您處理個人資料時，該工作必須包含在合約中，並且您只能使用提供充分保證的處理者。大多數大型工具都提供標準資料處理協定。找到它，接受它並與您的啟動文件一起保留一份副本。"
+      ],
+      "subsections": [
+        {
+          "heading": "要檢查的國家頁面",
+          "paragraphs": [
+            "一些國家添加了自己的頁面要求。根據[德國數位服務法第 5 條](https://www.gesetze-im-internet.de/ddg/__5.html)，針對德國的商業網站需要一個供應商識別頁面，通常稱為 Impressum。如果您在多個國家/地區進行銷售，請詢問您的律師您的新頁腳需要哪些本地頁面，並從一開始就將連結建置到設計中。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "設計開放時規劃可近性",
+      "paragraphs": [
+        "《歐洲無障礙法案》涵蓋電子商務服務以及其他產品和服務。根據 [2019/882 號指令第 31 條](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882)，歐盟國家自 2025 年 6 月 28 日起適用其規則。提供服務的微型企業除外。該指令將微型企業定義為員工少於 10 人、年營業額或資產負債表不超過 200 萬歐元的企業。",
+        "即使您獲得豁免，重新設計也是獲得正確的顏色對比、鍵盤使用、表單標籤和標題順序的最便宜的時間。稍後修復它們意味著重新打開您剛剛付費的模板。請您的設計師檢查設計文件中的對比度，並要求您的開發人員在啟動前測試鍵盤導航。"
+      ]
+    },
+    {
+      "heading": "在簡報中設定速度目標",
+      "bullets": [
+        "在重新設計開始之前記錄主頁類型的當前分數。",
+        "同意新頁面必須匹配或超過行動裝置上的分數。",
+        "Limit the number of font files and compress every image.",
+        "Load chat, video and map embeds only when they are needed, which also helps with consent.",
+        "在中端手机上测试暂存站点，而不仅仅是在快速办公笔记本电脑上。"
+      ],
+      "paragraphs": [
+        "Speed is easier to protect than to fix. Large hero videos, many fonts and several tracking tools all slow a page down, and each one looks small on its own. Put measurable targets in the brin the signal the briage the signal.",
+        "Google's [Core Web Vitals](https://web.dev/articles/vitals) give you those numbers.當「最大內容繪製」為 2.5 秒或更短、與下一個繪製的交互為 200 毫秒或更短且累積佈局偏移為 0.1 或更短時，頁面算作「良好」。 Google measures these at the 75th percentile of page loads, on mobile and desktop separately."
+      ]
+    },
+    {
+      "heading": "Protect search rankings before launch",
+      "bullets": [
+        "Export the list of pages that bring in search traffic and links before the redesign starts.",
+        "Keep the same URL wherever the page still exists, and redirect only the ones that change.",
+        "將每個重定向指向最接近的匹配頁面，而不是主頁。",
+        "Remove any noindex tag or password protection left over from the staging site.",
+        "在啟動後的頭幾天檢查 Search Console 是否有抓取錯誤。"
+      ],
+      "paragraphs": [
+        "Search traffic is tied to URLs. When the redesign changes page addresses, Google has to learn the new ones.它的[網站隨網址更改而移動](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) 建議使用永久指南308，這是一個將每個舊網址與其新匹配項配對的映射，並儘可能長時間地保留重定向，通常至少一年。 Submit a sitemap with the new URLs in Search Console.",
+        "歐洲網站通常以多種語言運作。 If yours does, set up hreflang links. Google 的[本地化版本指南](https://developers.google.com/search/docs/specialty/international/localized-versions) 表示，每種語言版本必須列出自己和所有其他語言版本。不互相指向的頁面的標籤將被忽略。 Use codes such as en-GB or de-DE, not UK, which Google does not accept as a region code.",
+        "Keep the page titles, headings and copy that already rank unless you have a reason to change them.重新設計是改進薄弱頁面的好時機，但是在移動它們的同時重寫最好的頁面會讓人很難看出是什麼導致了下降。"
+      ]
+    },
+    {
+      "heading": "The pre-launch checklist in one table",
+      "table": {
+        "caption": "Website redesign checklist for European businesses",
+        "headers": ["面積", "啟動前檢查", "平常主人"],
+        "rows": [
+          [
+            "Cookie 同意",
+            "Reject is as visible as accept, nothing optional loads before consent, footer link reopens settings",
+            "Developer, with the designer"
+          ],
+          [
+            "隱私權聲明",
+            "Lists every new tool, purpose, legal basis, recipient and any transfer outside the EU",
+            "Business owner, with legal advice"
+          ],
+          ["處理者合約", "為處理個人資料的每個新工具制定資料處理協議", "企業主"],
+          [
+            "國家/地區頁面",
+            "每個頁面都連結所需的本地頁面，例如 German Impressum",
+            "Business owner, with legal advice"
+          ],
+          ["無障礙", "測試對比、鍵盤使用、表單標籤和標題順序", "設計師和開發人員"],
+          ["速度", "主要頁面類型滿足行動裝置上商定的 Core Web Vitals 目標", "開發商"],
+          ["重定向", "每個舊 URL 都會傳回一個永久重新導向到最近的新頁面", "開發人員或 SEO 主管"],
+          ["語言", "每種語言版本上的 hreflang 鏈接，包含有效代碼和返回鏈接", "開發人員或 SEO 主管"],
+          ["搜尋控制台", "已提交新網站地圖，從即時網站中刪除了暫存區塊", "搜尋引擎優化領先"]
+        ]
+      },
+      "paragraphs": [
+        "在發布前的最後一次審查會議中使用此表。為每條線路指定一個所有者，並在暫存站點上勾選它，然後在啟動後一小時內再次在實時站點上勾選。"
+      ]
+    },
+    {
+      "heading": "誰應該擁有清單的每個部分？",
+      "callout": {
+        "title": "實用技巧",
+        "body": "在關閉任何內容之前，請匯出舊網站的完整 URL 清單及其 cookie 掃描。一旦舊伺服器消失，您就無法重建重定向映射或證明舊網站載入的內容。第一天將這兩個檔案保存在專案資料夾中。"
+      },
+      "paragraphs": [
+        "重新設計需要幾個人參與，清單上的項目會從他們之間的間隙中掉下來。設計師認為開發商已徵得同意。開發商認為客戶撰寫了隱私權聲明。在上表中每行指定一名所有者，並在專案計畫中達成協議。",
+        "也將帳戶保留在您自己的名下。您的網域、主機、分析、搜尋控制台和同意工具應屬於您的企業，並將代理商新增為使用者。我們的[網站所有權清單](/blog/website-ownership-checklist) 列出了最終付款前需要檢查的內容。"
+      ]
+    },
+    {
+      "heading": "Pixel2Tech 適合的地方",
+      "paragraphs": [
+        "我們的[網站重新設計服務](/website-redesign-services) 涵蓋設計、建置和啟動，包括舊 URL 到新 URL 的映射，並在啟動時檢查重定向。對於新建而不是重新設計，請參閱我們的[網站開發服務](/services/website-development)。我們的[定價頁面](/pricing) 解釋了我們如何報價，您可以透過您目前的網站和您銷售的國家/地區[聯絡我們](/contact)。",
+        "我們不是律師事務所。對於您的隱私權聲明和任何特定國家/地區的頁面，請與了解您銷售產品的市場的律師合作。"
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech 是一家位於巴基斯坦拉合爾的工作室，與世界各地的客戶合作，包括美國、英國、加拿大和歐盟，並提供此處討論的網站重新設計服務。本文是一般訊息，並非法律建議。",
+  "keyTakeaways": [
+    "欧洲网站重新设计清单有四个部分，而设计简介经常会忽略这些部分。這些是同意、隱私權聲明、速度目標和重定向計劃。",
+    "使用新設計重建 cookie 橫幅。預先勾選的方塊不算同意，歐盟監管機構已經標記了沒有拒絕選項和強制按鈕顏色的橫幅。",
+    "列出重新設計新增的每個新表單、腳本和工具，然後在發布前更新隱私權聲明和處理器合約。",
+    "將核心 Web Vitals 目標寫入簡報中。 Google 將 LCP 定為 2.5 秒或更短，INP 定為 200 毫秒或更短，CLS 定為 0.1 或更短為良好。",
+    "將每個舊 URL 對應到具有永久重定向的新 URL，保留至少一年，如果網站有多種語言，請設定 hreflang 連結。"
+  ],
+  "faqs": [
+    {
+      "q": "欧洲企业的网站重新设计清单上有哪些内容？",
+      "a": "在通常的設計檢查中添加四個區域。重建 cookie 同意，以便在訪客同意之前不會載入任何可選內容。更新每個新工具的隱私權聲明和處理器合約。在簡報中設定核心 Web Vitals 目標。透過永久重定向將舊 URL 對應到新 URL，如果網站有多種語言，則會新增 hreflang 連結。"
+    },
+    {
+      "q": "重新設計網站時是否需要新的 Cookie 橫幅？",
+      "a": "通常，是的。重新設計會更改載入的腳本和嵌入內容，因此舊橫幅可能不再阻止正確的內容。新設計還需要一個橫幅，讓拒絕和接受一樣容易被發現。在私人視窗中測試新網站，並檢查分析和廣告像素是否等待同意。"
+    },
+    {
+      "q": "《欧洲无障碍法案》是否适用于我的网站重新设计？",
+      "a": "自 2025 年 6 月 28 日起，它已適用於某些產品和服務，包括電子商務。提供服務的微型企業（即員工人數少於 10 人且營業額或資產負債表不超過 200 萬歐元）可豁免。即使您獲得豁免，重新設計也是修復對比度、鍵盤使用和表單標籤的最便宜的時機。"
+    },
+    {
+      "q": "重新設計後我應該保留重定向多久？",
+      "a": "Google 建議盡可能長時間保留重定向，通常至少一年。使用伺服器端永久重定向，例如 301 或 308。將每個舊網址對應到最近的新頁面，而不是將所有內容傳送到主頁，並在啟動後在 Search Console 中提交包含新網址的網站地圖。"
+    },
+    {
+      "q": "誰負責重新設計期間的 GDPR 合規性？",
+      "a": "經營該網站的企業對其隱私權聲明及其處理個人資料的方式負責。您的機構建立同意設定和表格，但您決定哪些工具收集資料以及為什麼。同意專案計畫中每項合規任務的所有者，並就隱私權聲明的措辭獲取法律建議。"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "網站改版服務",
+      "to": "/website-redesign-services"
+    },
+    {
+      "label": "網站開發服務",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "網站重新設計成本指南",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "重新設計後流量下降",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "網站所有權清單",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "定價",
+      "to": "/pricing"
+    }
+  ],
+  "sources": [
+    {
+      "label": "EUR-Lex：指令 2002/58/EC（電子隱私），合併文本",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219"
+    },
+    {
+      "label": "EUR-Lex：法規 (EU) 2016/679 (GDPR)",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    },
+    {
+      "label": "歐盟法院：新聞稿 125/19，Planet49",
+      "href": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf"
+    },
+    {
+      "label": "EDPB：Cookie 橫幅工作小組所進行的工作報告",
+      "href": "https://www.edpb.europa.eu/system/files/2023-01/edpb_20230118_report_cookie_banner_taskforce_en.pdf"
+    },
+    {
+      "label": "EUR-Lex：指令 (EU) 2019/882（歐洲無障礙法案）",
+      "href": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+    },
+    {
+      "label": "web.dev：網路生命",
+      "href": "https://web.dev/articles/vitals"
+    },
+    {
+      "label": "Google 搜尋中心：網站隨網址變更而移動",
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    {
+      "label": "Google 搜尋中心：網頁的在地化版本",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "互聯網法：§ 5 DDG",
+      "href": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+  ],
+  "cta": {
+    "title": "規劃通過啟動檢查的重新設計",
+    "body": "將您目前的網站和您銷售產品的國家/地區發送給我們。我們將查看您的同意設定、速度和 URL，然後發送重新設計和重定向計劃的書面報價。"
+  },
+  "keywords": [
+    "網站重新設計清單",
+    "歐洲網站重新設計清單",
+    "GDPR 網站重新設計",
+    "cookie 同意重新設計",
+    "重新設計搜尋引擎優化清單",
+    "核心網路生命力重新設計"
+  ],
+  "translationMethod": "machine"
+}

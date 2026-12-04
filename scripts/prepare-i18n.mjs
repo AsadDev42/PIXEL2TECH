@@ -108,7 +108,10 @@ export async function prepareI18n() {
         });
         if (document.path.startsWith("/blog/")) {
           if (document.kind !== "article") throw new Error(`Missing article kind: ${code}/${file}`);
-          articles.push({ code, file, document });
+          const compressed = gzipSync(JSON.stringify(document), { level: 9 });
+          const articleHash = hash(compressed).slice(0, 16);
+          translated.at(-1).articleHash = articleHash;
+          articles.push({ code, file: `${key}.${articleHash}.bin`, compressed });
         }
       }
     }
@@ -139,6 +142,7 @@ export async function prepareI18n() {
               translatedAt: entry.translatedAt,
               title: entry.title,
               description: entry.description,
+              articleHash: entry.articleHash,
             },
           ]),
         ),
@@ -163,7 +167,7 @@ export async function prepareI18n() {
     const sortKeys = (object) =>
       Object.fromEntries(Object.entries(object).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
     const { mkdir, rm } = await import("node:fs/promises");
-    const articleDir = path.join(directory, "article-data");
+    const articleDir = path.join(root, "public/i18n/articles");
     await mkdir(articleDir, { recursive: true });
     const expectedArticles = new Set(articles.map(({ code, file }) => `${code}/${file}`));
     for (const code of await readdir(articleDir)) {
@@ -171,10 +175,9 @@ export async function prepareI18n() {
         if (!expectedArticles.has(`${code}/${file}`)) await rm(path.join(articleDir, code, file));
       }
     }
-    for (const { code, file, document } of articles) {
+    for (const { code, file, compressed } of articles) {
       await mkdir(path.join(articleDir, code), { recursive: true });
-      const compressed = gzipSync(JSON.stringify(document), { level: 9 }).toString("base64");
-      await writeFile(path.join(articleDir, code, file), JSON.stringify(compressed) + "\n");
+      await writeFile(path.join(articleDir, code, file), compressed);
     }
     await rm(path.join(stringsDir, "pages"), { recursive: true, force: true });
     for (const locale of i18n.LOCALES.filter((item) => item.code !== "en")) {
