@@ -1,18 +1,20 @@
 import { MediaImage } from "@/components/media-image";
-import { useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 
 /* ------------------------------------------------------------------------ *
- * Shared carousel primitives, used by Coverflow3D, VideoSpotlight and
- * BookCarousel so all three behave the same way:
+ * Shared carousel primitives, used by Coverflow3D, HomeSelectedWork,
+ * VideoSpotlight and BookCarousel so all behave the same way:
  *  - arrow keys only act while focus is inside that carousel (never window-wide)
- *  - horizontal swipe with touch or mouse; vertical page scroll still works
+ *  - horizontal swipe with touch, mouse or trackpad; vertical page scroll still works
  *  - slide changes are announced politely, and silenced while auto-advancing
  *  - 44px prev/next/pause buttons; 24px dot targets on tablets and up, and a
  *    compact "3 / 12" counter on phones where a long dot row would not fit
  * ------------------------------------------------------------------------ */
 
 const SWIPE_THRESHOLD_PX = 40;
+const WHEEL_COOLDOWN_MS = 400;
+const WHEEL_IDLE_RESET_MS = 150;
 
 export function CarouselShell({
   label,
@@ -36,15 +38,74 @@ export function CarouselShell({
   className?: string;
   children: ReactNode;
 }) {
+  const rootRef = useRef<HTMLDivElement>(null);
   const startX = useRef<number | null>(null);
   const swiped = useRef(false);
+  const onStepRef = useRef(onStep);
+
+  useEffect(() => {
+    onStepRef.current = onStep;
+  }, [onStep]);
+
+  useEffect(() => {
+    const el = rootRef.current;
+    if (!el) return;
+
+    let delta = 0;
+    let lockUntil = 0;
+    let resetTimer: number | null = null;
+
+    const handleWheel = (e: WheelEvent) => {
+      const factor = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1;
+      const rawX = e.deltaX !== 0 ? e.deltaX : e.shiftKey ? e.deltaY : 0;
+      const rawY = e.deltaX !== 0 ? e.deltaY : e.shiftKey ? 0 : e.deltaY;
+      const dx = rawX * factor;
+      const dy = rawY * factor;
+
+      if (dx === 0 || Math.abs(dx) <= Math.abs(dy)) return;
+
+      // Prevent browser horizontal back/forward history swipe while scrolling the carousel.
+      e.preventDefault();
+
+      const now = performance.now();
+      if (now < lockUntil) {
+        delta = 0;
+        return;
+      }
+
+      if (resetTimer !== null) window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        delta = 0;
+        resetTimer = null;
+      }, WHEEL_IDLE_RESET_MS);
+
+      if (delta !== 0 && Math.sign(dx) !== Math.sign(delta)) {
+        delta = 0;
+      }
+
+      delta += dx;
+      if (Math.abs(delta) >= SWIPE_THRESHOLD_PX) {
+        const dir: -1 | 1 = delta > 0 ? 1 : -1;
+        delta = 0;
+        lockUntil = now + WHEEL_COOLDOWN_MS;
+        onStepRef.current(dir);
+      }
+    };
+
+    el.addEventListener("wheel", handleWheel, { passive: false });
+    return () => {
+      el.removeEventListener("wheel", handleWheel);
+      if (resetTimer !== null) window.clearTimeout(resetTimer);
+    };
+  }, []);
 
   return (
     <div
+      ref={rootRef}
       role="group"
       aria-roledescription="carousel"
       aria-label={label}
-      className={`touch-pan-y select-none ${className}`}
+      className={`touch-pan-y overscroll-x-contain select-none ${className}`}
       onKeyDown={(e) => {
         if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
         e.preventDefault();
