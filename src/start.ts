@@ -38,6 +38,18 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
   if (!isLocal && (isHttp || isWww)) {
     url.protocol = "https:";
     if (isWww) url.hostname = url.hostname.slice(4);
+    // Resolve the page at the same time as the host. Otherwise a www legacy
+    // slug or trailing slash redirects twice before reaching its final page.
+    const asset = legacyAssetTarget(url.pathname);
+    const legacy = classifyLegacyPath(url.pathname);
+    if (asset) {
+      url.pathname = asset;
+      url.search = "";
+    } else if (legacy?.type === "redirect") {
+      url.pathname = legacy.target;
+    } else if (!legacy && url.pathname !== "/" && url.pathname.endsWith("/")) {
+      url.pathname = `/${url.pathname.replace(/^\/+|\/+$/g, "")}`;
+    }
     return new Response(null, {
       status: 301,
       headers: { location: url.toString(), "cache-control": "public, max-age=86400" },
