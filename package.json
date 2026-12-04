@@ -6,6 +6,7 @@
   "scripts": {
     "i18n:prepare": "node scripts/prepare-i18n.mjs",
     "test:i18n": "node --test scripts/verify-i18n.mjs",
+    "pretest:i18n": "npm run i18n:prepare",
     "prebuild": "npm run i18n:prepare",
     "dev": "vite dev",
     "build": "vite build",

@@ -69,7 +69,9 @@ const MANIFEST = manifest as Record<
 >;
 // Only article bodies are rendered (pages render the English components with
 // string tables, see runtime.ts), so only those ship as chunks.
-const BODIES = import.meta.glob<LocalizedPage>("./pages/*/blog--*.json", { import: "default" });
+// Store compressed article data, rather than full JSON in both the browser
+// and server bundles. This leaves room for the complete multilingual archive.
+const BODIES = import.meta.glob<string>("./article-data/*/blog--*.json", { import: "default" });
 
 export function pageKey(sourcePath: string) {
   return sourcePath === "/" ? "home" : sourcePath.replace(/^\//, "").replaceAll("/", "--");
@@ -80,7 +82,8 @@ function keyToPath(key: string) {
 }
 
 const idOf = (code: string, sourcePath: string) => `${code}/${pageKey(sourcePath)}`;
-const fileOf = (code: string, sourcePath: string) => `./pages/${idOf(code, sourcePath)}.json`;
+const fileOf = (code: string, sourcePath: string) =>
+  `./article-data/${idOf(code, sourcePath)}.json`;
 
 /** Every published translation, as { locale, path, nav, translatedAt }. */
 export const TRANSLATIONS = Object.entries(MANIFEST).flatMap(([id, entry]) => {
@@ -144,7 +147,10 @@ export async function loadLocalizedPage(
   sourcePath: string,
 ): Promise<LocalizedPage | undefined> {
   const load = locale.code === "en" ? undefined : BODIES[fileOf(locale.code, sourcePath)];
-  return load ? load() : undefined;
+  if (!load) return undefined;
+  const compressed = Uint8Array.from(atob(await load()), (char) => char.charCodeAt(0));
+  const stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return (await new Response(stream).json()) as LocalizedPage;
 }
 
 /** Published translations are complete pages and are indexable. */

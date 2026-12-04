@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
 import { createServer } from "vite";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
@@ -42,7 +43,7 @@ export async function prepareI18n() {
   const server = await createServer({
     root,
     configFile: false,
-    server: { middlewareMode: true },
+    server: { middlewareMode: true, hmr: false, watch: null, ws: false },
     resolve: { alias: { "@": path.join(root, "src") } },
     logLevel: "error",
   });
@@ -62,6 +63,7 @@ export async function prepareI18n() {
     // Published translations: src/lib/i18n/pages/<locale>/<key>.json. A file
     // that exists is a finished page, so it must be complete and valid.
     const translated = [];
+    const articles = [];
     const pagesDir = path.join(directory, "pages");
     const codes = await readdir(pagesDir).catch(() => []);
     for (const code of codes) {
@@ -104,6 +106,10 @@ export async function prepareI18n() {
           title: document.title,
           description: document.description,
         });
+        if (document.path.startsWith("/blog/")) {
+          if (document.kind !== "article") throw new Error(`Missing article kind: ${code}/${file}`);
+          articles.push({ code, file, document });
+        }
       }
     }
     const coverage = i18n.LOCALES.filter((locale) => locale.code !== "en").map((locale) => {
@@ -157,6 +163,19 @@ export async function prepareI18n() {
     const sortKeys = (object) =>
       Object.fromEntries(Object.entries(object).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
     const { mkdir, rm } = await import("node:fs/promises");
+    const articleDir = path.join(directory, "article-data");
+    await mkdir(articleDir, { recursive: true });
+    const expectedArticles = new Set(articles.map(({ code, file }) => `${code}/${file}`));
+    for (const code of await readdir(articleDir)) {
+      for (const file of await readdir(path.join(articleDir, code))) {
+        if (!expectedArticles.has(`${code}/${file}`)) await rm(path.join(articleDir, code, file));
+      }
+    }
+    for (const { code, file, document } of articles) {
+      await mkdir(path.join(articleDir, code), { recursive: true });
+      const compressed = gzipSync(JSON.stringify(document), { level: 9 }).toString("base64");
+      await writeFile(path.join(articleDir, code, file), JSON.stringify(compressed) + "\n");
+    }
     await rm(path.join(stringsDir, "pages"), { recursive: true, force: true });
     for (const locale of i18n.LOCALES.filter((item) => item.code !== "en")) {
       const core = {};
@@ -199,10 +218,17 @@ export async function prepareI18n() {
     // Add the string-table pages to the manifest written above.
     const manifestFile = path.join(directory, "manifest.json");
     const manifest = JSON.parse(await readFile(manifestFile, "utf8"));
-    await writeFile(
-      manifestFile,
-      JSON.stringify(sortKeys({ ...manifest, ...pageEntries }), null, 2) + "\n",
-    );
+    const completeManifest = sortKeys({ ...manifest, ...pageEntries });
+    await writeFile(manifestFile, JSON.stringify(completeManifest, null, 2) + "\n");
+    // Include string-table pages as well as article/document files. The old
+    // report counted only documents and incorrectly marked finished pages missing.
+    for (const locale of coverage) {
+      locale.translated = pages
+        .filter((page) => `${locale.locale}/${i18n.pageKey(page.path)}` in completeManifest)
+        .map((page) => page.path);
+      locale.missing = pages.filter((page) => !locale.translated.includes(page.path));
+      locale.englishOnly = locale.missing.length;
+    }
     await writeFile(
       path.join(root, "docs/i18n-coverage.json"),
       JSON.stringify(

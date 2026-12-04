@@ -9,7 +9,7 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const server = await createServer({
   root,
   configFile: false,
-  server: { middlewareMode: true },
+  server: { middlewareMode: true, hmr: false, watch: null, ws: false },
   resolve: { alias: { "@": path.join(root, "src") } },
   logLevel: "error",
 });
@@ -129,4 +129,53 @@ test("every language has a string table covering the same English keys", async (
     const missing = reference.filter((key) => !table[key]);
     assert.deepEqual(missing.slice(0, 5), [], `${locale.code} misses ${missing.length} strings`);
   }
+});
+
+test("compressed article payloads preserve every translated field", async () => {
+  const { readdir } = await import("node:fs/promises");
+  const dir = new URL("../src/lib/i18n/pages/", import.meta.url);
+  let checked = 0;
+  for (const code of await readdir(dir)) {
+    const locale = i18n.LOCALES.find((item) => item.code === code);
+    for (const file of await readdir(new URL(`${code}/`, dir))) {
+      if (!file.startsWith("blog--") || !file.endsWith(".json")) continue;
+      const original = JSON.parse(await readFile(new URL(`${code}/${file}`, dir), "utf8"));
+      assert.deepEqual(await i18n.loadLocalizedPage(locale, original.path), original);
+      checked++;
+    }
+  }
+  assert.ok(checked > 0);
+});
+
+test("coverage counts all published pages and identifies the exact remaining URLs", async () => {
+  const report = JSON.parse(
+    await readFile(new URL("../docs/i18n-coverage.json", import.meta.url), "utf8"),
+  );
+  assert.equal(report.sourcePages, inventory.pages.length);
+  for (const entry of report.locales) {
+    const locale = i18n.LOCALES.find((item) => item.code === entry.locale);
+    const done = inventory.pages.filter((page) => i18n.hasLocalizedPage(locale, page.path));
+    const missing = inventory.pages.filter((page) => !i18n.hasLocalizedPage(locale, page.path));
+    assert.deepEqual(
+      entry.translated,
+      done.map((page) => page.path),
+    );
+    assert.deepEqual(entry.missing, missing);
+    assert.equal(entry.englishOnly, missing.length);
+  }
+});
+
+test("article anchors retain Arabic, Japanese, Chinese and Cyrillic headings", async () => {
+  const { headingId } = await server.ssrLoadModule("/src/lib/blog-types.ts");
+  for (const headings of [
+    ["مقدمة", "الخطوات التالية"],
+    ["はじめに", "次のステップ"],
+    ["簡介", "下一步"],
+    ["Введение", "Следующие шаги"],
+  ]) {
+    const ids = headings.map(headingId);
+    assert.ok(ids.every(Boolean));
+    assert.equal(new Set(ids).size, headings.length);
+  }
+  assert.equal(headingId("What To Build First"), "what-to-build-first");
 });

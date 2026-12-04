@@ -26,10 +26,11 @@ de, fr, nl, it, es and ru; Japan posts in ja; Hong Kong posts in zh-HK;
 Dubai/Qatar posts in ar). Other blog posts stay English only. A language
 prefix on a page with no translation redirects (301) to English.
 
-Deploy size: the build must stay under Prisma Compute's 256 MB. Each blog
-translation adds roughly 0.1 MB to the build (client chunk, server chunk and
-their .br/.gz copies), so translating every post into every language would
-not fit without moving the article bodies out of the bundle.
+Deploy size: the build must stay under Prisma Compute's 256 MB. Article
+documents are compressed during `i18n:prepare` into deterministic gzip/base64
+payloads under `src/lib/i18n/article-data/`. The browser and server load and
+decompress only the requested article. This keeps the original article fields
+and template while reducing the space needed for the multilingual archive.
 
 A page is published in a language only when every string, its title and its
 description are translated, so a visitor never sees a half-English page.
@@ -70,7 +71,9 @@ Every language shows the exact English page. Only the words change.
   language. `node scripts/collect-i18n-literals.mjs <out.json>` lists every static
   JSX text, including text that only appears after interaction.
 - **Blogs.** Translated articles live in `pages/<code>/blog--<slug>.json`; the
-  English blog template renders them (`src/lib/i18n/article.ts`).
+  English blog template renders them (`src/lib/i18n/article.ts`). Preparation
+  generates the ignored compressed article payloads before builds and i18n
+  tests. The tests compare every decoded payload with its source.
 - **Head tags.** Every route's head passes through `src/lib/i18n/head.ts`:
   localized title and description (from `pages/<code>/<key>.json`, kept in
   `manifest.json`), self canonical, `og:locale`. The root adds the hreflang
@@ -81,7 +84,8 @@ Every language shows the exact English page. Only the words change.
 ## Checks
 
 - `npm run test:i18n`: locales, round trips, indexability, reciprocity,
-  sitemap, and that the manifest matches the files on disk.
+  sitemap, manifest/file parity, lossless article payloads, coverage and
+  non-Latin heading anchors.
 - `node scripts/verify-i18n-http.mjs http://127.0.0.1:5173`: fetches every
   localized URL and its English page from a running server.
 

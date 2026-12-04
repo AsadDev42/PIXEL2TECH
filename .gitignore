@@ -42,6 +42,7 @@ dist-ssr
 /output/
 /public/portfolio/previews/
 /scratch_*
+/src/lib/i18n/article-data/
 
 # Bun owns the root lockfile; deploy/prisma/package-lock.json remains tracked.
 /package-lock.json
