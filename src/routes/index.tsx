@@ -257,7 +257,7 @@ function Hero() {
 /* ------------------------------------------------------------------------ */
 /* Brands                                                                    */
 
-const BRANDS: { name: string; src: string; darkSrc?: string }[] = [
+const BRANDS: { name: string; src: string; darkSrc?: string; imageClassName?: string }[] = [
   { name: "MANILAI", src: "/images/clients/manilai.svg" },
   {
     name: "BatchBox",
@@ -274,6 +274,7 @@ const BRANDS: { name: string; src: string; darkSrc?: string }[] = [
   {
     name: "SMA7 Shops",
     src: "https://sma7shops.com/cdn/shop/files/SMA7_Shops_Logo_Dark_Transparent-1.png?height=160&v=1791251732",
+    imageClassName: "h-10 invert sm:h-12 dark:invert-0",
   },
   { name: "VA Hub PRO", src: indVahub.url },
   { name: "Swishtag", src: indSwishtag.url },
@@ -312,14 +313,14 @@ function Brands() {
         className="mt-10 sm:mt-12"
         ariaLabel="Brands we've worked with"
         renderItem={(b) => (
-          <div className="flex h-6 w-20 shrink-0 items-center justify-center sm:h-8 sm:w-28">
+          <div className="flex h-10 w-20 shrink-0 items-center justify-center sm:h-12 sm:w-28">
             <MediaImage
               loading="lazy"
               decoding="async"
               src={b.src}
               alt={b.name}
               draggable={false}
-              className={`pointer-events-none h-6 max-w-full object-contain opacity-80 transition hover:opacity-100 sm:h-8 ${b.darkSrc ? "dark:hidden" : "dark:invert"}`}
+              className={`pointer-events-none max-w-full object-contain opacity-80 transition hover:opacity-100 ${b.imageClassName ?? `h-6 sm:h-8 ${b.darkSrc ? "dark:hidden" : "dark:invert"}`}`}
             />
             {b.darkSrc ? (
               <MediaImage
