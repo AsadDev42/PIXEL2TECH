@@ -70,6 +70,10 @@ const GONE_EXACT = new Set([
   "wishlist",
   "coming-soon",
   "maintenance",
+  // Retired demo projects still reported as 404 in Search Console (Dec 2026).
+  // Neither has a replacement case study; explicitly retire these exact URLs.
+  "portfolio/custom-platforms-web-apps-client-dashboard",
+  "portfolio/video-editing-long-form-vlog-cuts",
 ]);
 
 const DATED_POST = /^\d{4}\/\d{1,2}\/\d{1,2}\/([a-z0-9-]+)$/;
