@@ -74,7 +74,7 @@ const HOME_FAQS: FaqItem[] = [
   },
   {
     q: "How long does a typical project take?",
-    a: "Branding takes 2–3 weeks, websites 3–6 weeks, and custom software depends on scope. We share a clear timeline before starting.",
+    a: "Branding takes 2-3 weeks, websites 3-6 weeks, and custom software depends on scope. We share a clear timeline before starting.",
   },
   {
     q: "How much does a project cost?",
@@ -258,6 +258,23 @@ function Hero() {
 /* Brands                                                                    */
 
 const BRANDS: { name: string; src: string; darkSrc?: string }[] = [
+  { name: "MANILAI", src: "/images/clients/manilai.svg" },
+  {
+    name: "BatchBox",
+    src: "/images/clients/batchbox.png",
+  },
+  {
+    name: "Jared Kahn Photography",
+    src: "https://images.squarespace-cdn.com/content/v1/6760e0cab3327620cffa0f88/e8914ef7-971a-424f-a9d4-94295e196d45/JaredKahnPhoto_Logo+Handwritten_New_Email+Header.png?format=500w",
+  },
+  {
+    name: "Joulax",
+    src: "https://www.joulax.com/cdn/shop/files/logo.png?v=1688911811&width=390",
+  },
+  {
+    name: "SMA7 Shops",
+    src: "https://sma7shops.com/cdn/shop/files/SMA7_Shops_Logo_Dark_Transparent-1.png?height=160&v=1791251732",
+  },
   { name: "VA Hub PRO", src: indVahub.url },
   { name: "Swishtag", src: indSwishtag.url },
   { name: "Biscuit's Backyard", src: indBiscuits.url },
@@ -365,7 +382,7 @@ function WhatWeMake() {
             {w.video ? (
               <AutoVideo
                 src={w.img}
-                title={`${w.title} — service showcase`}
+                title={`${w.title} - service showcase`}
                 poster={w.poster}
                 className="pointer-events-none h-full w-full opacity-90 transition duration-700 group-hover:scale-110"
               />
@@ -376,7 +393,7 @@ function WhatWeMake() {
                 src={w.img}
                 width={640}
                 height={853}
-                alt={`${w.title} — service showcase`}
+                alt={`${w.title} - service showcase`}
                 draggable={false}
                 className="pointer-events-none h-full w-full object-cover opacity-90 transition duration-700 group-hover:scale-110"
               />
