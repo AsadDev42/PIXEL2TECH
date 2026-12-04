@@ -1,0 +1,249 @@
+{
+  "kind": "article",
+  "path": "/blog/bilingual-website-hong-kong",
+  "nav": "Conception de sites web bilingues pour les entreprises de Hong Kong : anglais et chinois traditionnel",
+  "title": "Conception de sites web bilingues à Hong Kong : anglais et chinois",
+  "description": "Créer un site web bilingue de confiance pour les clients de Hong Kong. Configurer les URL en anglais et en chinois traditionnel, les balises de langue, les polices, les mises en page et le processus de traduction.",
+  "heading": "Conception de sites web bilingues pour les entreprises de Hong Kong : anglais et chinois traditionnel",
+  "intro": "Comment concevoir un site web bilingue (anglais et chinois traditionnel) pour Hong Kong, avec les URL, balises de langue, polices, formulaires et processus de traduction appropriés ?",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "De quoi un site web bilingue a-t-il besoin à Hong Kong ?",
+      "definition": "Un site web bilingue à Hong Kong publie des versions complètes en anglais et en chinois traditionnel de chaque page, chacune sur sa propre URL, avec les balises de langue appropriées, un sélecteur de langue visible et des mises en page adaptées aux deux systèmes d’écriture.",
+      "paragraphs": [
+        "Il lui faut deux versions complètes de chaque page, une en anglais et une en chinois traditionnel, chacune sur sa propre URL. Il lui faut également un sélecteur de langue sur chaque page, des balises de langue appropriées pour les moteurs de recherche et les lecteurs d’écran, ainsi que des polices et des mises en page compatibles avec les deux systèmes d’écriture.",
+        "Les deux langues ont un statut officiel. L'article 9 de la Loi fondamentale stipule que l'anglais peut être utilisé comme langue officielle, en plus du chinois, par les pouvoirs exécutif, législatif et judiciaire. Pour une entreprise, l'aspect pratique est simple : vos clients, partenaires et employés peuvent lire l'une ou l'autre langue, et un site web bilingue auquel les visiteurs de Hong Kong font confiance présente les deux versions comme étant de premier ordre, et non un site principal avec une traduction superficielle."
+      ]
+    },
+    {
+      "heading": "Quel chinois utiliser ?",
+      "paragraphs": [
+        "Hong Kong utilise les caractères chinois traditionnels. C'est l'écriture que vos pages en chinois doivent utiliser, et cela influe sur les polices, la ponctuation et les balises de langue que vous définissez.",
+        "Au sein du chinois traditionnel, il existe une autre option. La plupart des écrits professionnels formels utilisent le chinois standard, tandis que certaines marques utilisent un cantonais familier dans les titres, les publications sur les réseaux sociaux et les pages de campagne. Déterminez le style de chaque type de page, intégrez-le à votre guide de style et informez-en votre traducteur. Mélanger les deux au hasard paraît négligent.",
+        "Si vous souhaitez également toucher les lecteurs de Chine continentale, ajoutez le chinois simplifié comme troisième version plutôt que de remplacer le chinois traditionnel. Ne vous fiez pas à la conversion automatique des caractères. Les transcriptions ne sont pas parfaitement équivalentes. Un seul caractère simplifié peut représenter plusieurs caractères traditionnels, comme 发 pour 發 et 髮. Par conséquent, le texte converti peut contenir des erreurs de caractères et de formulation, tout en conservant une apparence de chinois continental."
+      ]
+    },
+    {
+      "heading": "Comment structurer les URL et les balises de langue ?",
+      "bullets": [
+        "Chaque version linguistique doit s’afficher elle-même ainsi que toutes les autres versions ; sinon, Google ignorera les balises.",
+        "Ajoutez une entrée x-default pour une page adaptée aux visiteurs dont la langue ne correspond pas, comme un sélecteur de langue ou votre page d’accueil en anglais.",
+        "Définissez l'attribut lang sur chaque page. Google détermine la langue à partir du texte visible, mais les lecteurs d'écran et les navigateurs utilisent cet attribut pour choisir la voix, les polices et les règles de saut de ligne.",
+        "Ne redirigez pas automatiquement les visiteurs en fonction de leur localisation ou de la langue de leur navigateur. Google propose plutôt des liens vers chaque version, afin que les utilisateurs puissent choisir."
+      ],
+      "table": {
+        "caption": "Options d'URL pour un site web en anglais et en chinois traditionnel",
+        "headers": [
+          "Option",
+          "Exemple",
+          "Avantage",
+          "Inconvénients"
+        ],
+        "rows": [
+          [
+            "Sous-dossiers",
+            "example.com.hk/en/ et /zh-hk/",
+            "Facile à configurer, un seul domaine à gérer",
+            "Les deux versions partagent le même serveur"
+          ],
+          [
+            "Sous-domaines",
+            "en.example.com.hk",
+            "Peut être hébergé sur des serveurs distincts",
+            "Les visiteurs peuvent ne pas savoir si le code correspond à une langue ou à une autre. Pays"
+          ],
+          [
+            "Domaines distincts",
+            "Deux domaines différents",
+            "Séparation complète des deux sites",
+            "Deux domaines à renouveler, sécuriser et pour lesquels renforcer l'autorité"
+          ],
+          [
+            "Une URL qui bascule par cookie",
+            "example.com.hk",
+            "Aucun pour le référencement",
+            "Google le déconseille, car les moteurs de recherche pourraient ne voir qu'une seule langue"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Google recommande une URL distincte pour chaque version linguistique et déconseille de changer la langue sur une seule URL via les cookies ou les paramètres du navigateur. Pour la plupart des entreprises de Hong Kong, l'utilisation de sous-dossiers sur un même domaine est la solution la plus simple, par exemple example.com.hk/en/ et example.com.hk/zh-hk/.",
+        "Les règles hreflang de Google acceptent un code de langue ISO 639-1 avec un code de région ISO 3166-1 optionnel. Cela indique que l'écriture est dérivée du pays ; ainsi, zh-HK indique à Google que la page est en chinois traditionnel de Hong Kong. Vous pouvez également spécifier directement l'écriture, par exemple zh-Hant-HK. Utilisez en-HK ou simplement en pour les pages en anglais."
+      ]
+    },
+    {
+      "heading": "Concevoir des mises en page compatibles avec les deux écritures",
+      "bullets": [
+        "Choisissez une police de caractères chinoise traditionnelle pour les titres et le corps du texte, comme Noto Sans TC ou une alternative sous licence, et testez-la avec votre police anglaise.",
+        "Les polices web chinoises sont volumineuses car elles contiennent des milliers de caractères. Utilisez des polices système, des sous-ensembles ou un service de polices qui ne charge que les caractères nécessaires à la page.",
+        "Ajustez la taille et l'interligne du texte chinois pour que les caractères complexes restent lisibles sur les téléphones.",
+        "Évitez l'italique pour le texte chinois. Le document de travail du W3C recommande l'utilisation de points de soulignement et de caractères Hei plus gras pour mettre en valeur un texte.",
+        "Faites en sorte que les boutons soient suffisamment larges pour afficher leur libellé anglais complet et vérifiez que la version chinoise n'apparaît pas vide.",
+        "Vérifiez les sauts de ligne pour éviter qu'un signe de ponctuation ne crée une nouvelle ligne."
+      ],
+      "paragraphs": [
+        "Le projet de normes du W3C pour la mise en page du texte chinois explique que les caractères Han et la ponctuation chinoise sont conçus comme des carrés et disposés dans une grille. Il précise également qu'à Taïwan et à Hong Kong, la ponctuation est généralement placée au centre du carré du caractère, tandis qu'en Chine continentale, elle est placée après le caractère. Une mise en page basée uniquement sur la longueur des mots anglais peut paraître déséquilibrée une fois le texte chinois intégré.",
+        "Avant de valider chaque modèle, intégrez un texte réel dans les deux langues. Les pages chinoises utilisent souvent moins de caractères pour un même message ; un titre occupant deux lignes en anglais peut n'en occuper qu'une en chinois. Prévoyez un espacement harmonieux dans les deux langues, plutôt que d'étirer une langue pour qu'elle corresponde à l'autre."
+      ]
+    },
+    {
+      "heading": "Noms, coordonnées et formulaires",
+      "bullets": [
+        "Traduisez chaque étiquette de formulaire, texte d'espace réservé, message d'erreur et courriel de confirmation, et pas seulement la page visible.",
+        "Affichez les numéros de téléphone avec l'indicatif +852 pour les visiteurs internationaux.",
+        "Assurez-vous que vos outils CRM et de messagerie stockent et affichent correctement les caractères chinois avant le lancement."
+      ],
+      "paragraphs": [
+        "Les formulaires sont souvent l'élément qui donne une impression de désorientation aux sites bilingues. Le guide du W3C sur les noms de personnes indique que, dans les noms chinois, le nom de famille précède le prénom. Il précise également que de nombreux Chinois qui interagissent avec des anglophones utilisent un prénom anglais supplémentaire. À Hong Kong, il est possible qu'un formulaire soit rempli avec un nom anglais, un nom chinois, ou les deux.",
+        "Si possible, demandez le nom complet dans un seul champ et utilisez la même formulation dans les deux langues. Si vous avez besoin d'un nom anglais et d'un nom chinois, par exemple pour des factures ou des certificats, prévoyez deux champs clairement identifiés. Acceptez les adresses dans les deux langues et n'imposez pas systématiquement le format occidental (rue, ville, code postal) à tous les visiteurs."
+      ]
+    },
+    {
+      "heading": "Comment gérer la traduction sans que les deux versions ne divergent ?",
+      "bullets": [
+        "Ne publiez rien tant que les deux versions linguistiques ne sont pas prêtes et relues.",
+        "Utilisez un CMS qui lie chaque page à sa traduction, afin que les rédacteurs puissent voir quand une version est obsolète.",
+        "Traduisez les titres des pages, les méta-descriptions, les textes alternatifs des images et les noms des fichiers téléchargeables.",
+        "Relisez la version chinoise sur un téléphone, car de nombreux visiteurs la consulteront d'abord sur cet appareil."
+      ],
+      "callout": {
+        "title": "Depuis le studio",
+        "body": "Nous demandons à nos clients de Hong Kong d'approuver une page finalisée dans les deux langues avant de créer les autres. Cela permet de définir rapidement les polices, l'espacement, le ton et la conception du sélecteur, et chaque page suivante suit le même modèle."
+      },
+      "paragraphs": [
+        "La plupart des sites bilingues démarrent bien, puis se désynchronisent. Une nouvelle page de service est mise en ligne uniquement en anglais, ou un prix change sur une version et pas sur l'autre. Les visiteurs qui changent de langue se retrouvent alors avec des pages manquantes ou des informations contradictoires.",
+        "Choisissez une langue source pour chaque contenu et traduisez à partir de celle-ci, plutôt que de rédiger les deux versions séparément. Faites appel à un traducteur qui vit à Hong Kong ou qui écrit pour Hong Kong, car le vocabulaire diffère de celui de Taïwan et de la Chine continentale. Conservez un glossaire de vos termes de marque, noms de services et expressions courantes dans les deux langues."
+      ]
+    },
+    {
+      "heading": "Images, vidéos et documents dans les deux langues.",
+      "paragraphs": [
+        "Il est facile d'oublier le texte intégré aux images. Une bannière contenant du texte en anglais reste en anglais sur la page chinoise, et aucun outil de traduction ne la détectera. Utilisez du texte superposé aux images lorsque c'est possible, ou créez une image distincte pour chaque langue.",
+        "Traitez les autres médias de la même manière. Ajoutez des sous-titres en chinois traditionnel aux vidéos, traduisez les brochures PDF et les listes de prix, et rédigez le texte alternatif dans la langue de la page. Les captures d'écran de logiciels ou de formulaires doivent correspondre à la langue de lecture du visiteur."
+      ]
+    },
+    {
+      "heading": "Recherche en deux langues",
+      "paragraphs": [
+        "Google détermine la langue d'une page à partir de son contenu visible. Une URL chinoise avec un texte de produit en anglais ne sera pas référencée pour les recherches chinoises. Traduisez l'intégralité de la page et effectuez une recherche de mots-clés distincte dans chaque langue, car les internautes peuvent rechercher le même service avec des termes différents en anglais et en chinois.",
+        "Considérez chaque version comme une page distincte pour la recherche. Rédigez un titre et une description méta distincts dans chaque langue et créez des liens entre les pages de la même langue afin que chaque version possède son propre réseau de liens internes."
+      ]
+    },
+    {
+      "heading": "Liste de vérification pour le lancement d'un site web bilingue à Hong Kong",
+      "bullets": [
+        "Chaque page existe en anglais et en chinois traditionnel, chacune avec sa propre URL.",
+        "Les balises hreflang listent les deux versions, ainsi que l'attribut x-default, et chaque page possède l'attribut lang approprié.",
+        "Un bouton de sélection de la langue est présent dans l'en-tête de chaque page et renvoie vers la page correspondante, et non vers la page d'accueil.",
+        "Les polices se chargent rapidement sur mobile et s'affichent correctement en chinois traditionnel.",
+        "Les formulaires, les messages d'erreur et les e-mails fonctionnent dans les deux langues.",
+        "Le glossaire et le guide de style ont été validés, notamment le choix entre le chinois écrit standard et le cantonais familier."
+      ],
+      "paragraphs": [
+        "Parcourez cette liste en ouvrant les deux versions linguistiques côte à côte."
+      ]
+    },
+    {
+      "heading": "Où Pixel2Tech s'intègre-t-il ?",
+      "paragraphs": [
+        "Nous concevons et développons des sites web bilingues pour les entreprises vendant à Hong Kong et à l'international. Notre service de [développement web](/services/website-development) couvre la création de nouveaux sites bilingues, notre service de [refonte de site web](/website-redesign-services) couvre l'ajout d'une deuxième langue à un site existant, et notre agence de développement [Shopify](/shopify-development-agency) gère les boutiques en ligne bilingues. Si vous souhaitez également moderniser votre identité visuelle, notre équipe de [branding et design](/services/branding-and-design) peut définir les règles typographiques et de logo pour les deux langues. Pour planifier le développement, consultez notre [guide de présentation de projet web](/blog/website-project-brief-for-service-business) ou [contactez-nous](/contact)."
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech est un studio basé à Lahore, au Pakistan, qui travaille avec des clients du monde entier, notamment aux États-Unis, au Royaume-Uni, au Canada et dans l'Union européenne, et propose les services web mentionnés ici.",
+  "keyTakeaways": [
+    "Un site web bilingue pour Hong Kong nécessite une version anglaise complète et une version en chinois traditionnel complète, chacune avec sa propre URL et un bouton de bascule visible sur chaque page.",
+    "Les pages en chinois de Hong Kong doivent être balisées avec les mentions « zh-HK » ou « zh-Hant-HK ». Google utilise l'écriture traditionnelle à partir du code régional de Hong Kong, et chaque version linguistique doit indiquer les autres.",
+    "Concevez les deux mises en page dès le départ. Les caractères chinois sont disposés sur une grille carrée, la ponctuation est généralement centrée à Hong Kong, et les polices web chinoises sont des fichiers volumineux.",
+    "Ne convertissez pas automatiquement le chinois simplifié en chinois traditionnel et ne considérez pas cela comme terminé. Les transcriptions ne sont pas parfaitement identiques, et les lecteurs hongkongais remarquent les différences de formulation.",
+    "Assurez la cohérence des deux langues grâce à un glossaire commun, une langue source unique et la règle de ne rien publier tant que les deux versions ne sont pas prêtes."
+  ],
+  "faqs": [
+    {
+      "q": "Un site web bilingue auquel font confiance les clients hongkongais a-t-il réellement besoin de l'anglais et du chinois traditionnel ?",
+      "a": "La plupart des entreprises ciblant la clientèle hongkongaise ont intérêt à utiliser les deux langues, car elles sont officielles et de nombreux visiteurs les lisent. Le choix du bon langage dépend de votre clientèle. Une entreprise s'adressant principalement à des sociétés internationales peut privilégier l'anglais, tandis qu'une marque grand public peut privilégier le chinois. Quel que soit votre choix, assurez-vous que la seconde version soit complète et non un simple résumé."
+    },
+    {
+      "q": "Quel code hreflang les pages en chinois de Hong Kong doivent-elles utiliser ?",
+      "a": "Utilisez zh-HK ou zh-Hant-HK. La documentation de Google indique que l'écriture est dérivée du pays ; zh-HK désigne donc le chinois traditionnel de Hong Kong, et vous pouvez également l'indiquer directement avec zh-Hant. Associez-le à en-HK ou en pour les pages en anglais, ajoutez x-default et assurez-vous que chaque version se mentionne elle-même ainsi que les autres."
+    },
+    {
+      "q": "Puis-je convertir automatiquement mon site en chinois simplifié vers le chinois traditionnel ?",
+      "a": "Vous pouvez utiliser la conversion comme brouillon, mais pas comme version finale du site. Les caractères simplifiés et traditionnels ne correspondent pas exactement ; la conversion automatique peut donc produire des erreurs. Le vocabulaire diffère également entre Hong Kong et la Chine continentale. Faites relire le texte converti par un traducteur hongkongais avant publication."
+    },
+    {
+      "q": "Mon site web doit-il changer automatiquement de langue pour les visiteurs de Hong Kong ?",
+      "a": "Non. Google déconseille la redirection automatique des visiteurs en fonction de la langue qu'il suggère, car les visiteurs et les moteurs de recherche risquent de ne jamais voir l'autre version. Placez plutôt un bouton de changement de langue clair dans l'en-tête de chaque page. Faites en sorte que chaque lien pointe vers la même page dans l'autre langue et mémorisez le choix du visiteur pour sa prochaine visite."
+    },
+    {
+      "q": "Quelles polices conviennent à un site web en chinois traditionnel ?",
+      "a": "Utilisez une police conçue pour le chinois traditionnel, comme Noto Sans TC, ou une police commerciale sous licence, et testez-la à côté de votre police anglaise. Les polices chinoises étant volumineuses, utilisez des polices système, des sous-ensembles ou un service qui ne charge que les caractères nécessaires à chaque page. Vérifiez la taille et l’interligne sur les téléphones, où les caractères complexes nécessitent plus d’espace."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Développement de site web",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Services de refonte de site web",
+      "to": "/website-redesign-services"
+    },
+    {
+      "label": "Agence de développement Shopify",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "Identité visuelle et design",
+      "to": "/services/branding-and-design"
+    },
+    {
+      "label": "Cahier des charges du projet de site web",
+      "to": "/blog/website-project-brief-for-service-business"
+    },
+    {
+      "label": "Coût du développement du site web",
+      "to": "/blog/website-development-cost"
+    },
+    {
+      "label": "Contact",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Loi fondamentale de la RAS de Hong Kong : Chapitre I (Article 9)",
+      "href": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html"
+    },
+    {
+      "label": "Google Search Central : Informez Google des versions localisées de votre page",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Google Search Central : Gestion des sites multirégionaux et multilingues",
+      "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "label": "W3C : Exigences relatives à la mise en page du texte chinois (projet)",
+      "href": "https://www.w3.org/TR/clreq/"
+    },
+    {
+      "label": "Internationalisation W3C : Noms de personnes dans le monde",
+      "href": "https://www.w3.org/International/questions/qa-personal-names"
+    }
+  ],
+  "cta": {
+    "title": "Concevez simultanément votre site en anglais et en chinois",
+    "body": "Envoyez-nous votre site actuel ou un bref descriptif. Nous établirons la structure des pages pour les deux langues, proposerons des URL, des polices et un processus de traduction, et vous fournirons un devis pour la conception et le développement."
+  },
+  "keywords": [
+    "Site web bilingue Hong Kong",
+    "Conception de site web en chinois traditionnel",
+    "Site web anglais-chinois Hong Kong",
+    "hreflang zh-hk",
+    "Conception web Hong Kong",
+    "Traduction de site web Hong Kong"
+  ],
+  "translationMethod": "machine"
+}

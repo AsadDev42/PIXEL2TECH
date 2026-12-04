@@ -1,0 +1,249 @@
+{
+  "kind": "article",
+  "path": "/blog/bilingual-website-hong-kong",
+  "nav": "Zweisprachiges Webdesign für Unternehmen in Hongkong: Englisch und traditionelles Chinesisch",
+  "title": "Zweisprachiges Webdesign in Hongkong: Englisch und Chinesisch",
+  "description": "Planen Sie eine zweisprachige Website, der Kunden in Hongkong vertrauen. Wir richten englische und traditionelle chinesische URLs, Sprachkennzeichnungen, Schriftarten, Layouts und einen Übersetzungs-Workflow ein.",
+  "heading": "Zweisprachiges Webdesign für Unternehmen in Hongkong: Englisch und traditionelles Chinesisch",
+  "intro": "Wie plant man eine englisch- und traditionellchinesische Website für Hongkong mit den richtigen URLs, Sprachkennzeichnungen, Schriftarten, Formularen und dem passenden Übersetzungsworkflow?",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Was benötigt eine zweisprachige Website in Hongkong?",
+      "definition": "Eine zweisprachige Website in Hongkong veröffentlicht vollständige Versionen jeder Seite in Englisch und in traditionellem Chinesisch, jeweils unter einer eigenen URL, mit korrekten Sprachkennzeichnungen, einem gut sichtbaren Sprachumschalter und Layouts, die für beide Schriftsysteme optimiert sind.",
+      "paragraphs": [
+        "Sie benötigt zwei vollständige Versionen jeder Seite: eine in Englisch und eine in traditionellem Chinesisch, jeweils unter einer eigenen URL. Außerdem benötigt sie einen Sprachumschalter auf jeder Seite, korrekte Sprachkennzeichnungen für Suchmaschinen und Screenreader sowie Schriftarten und Layouts, die in beiden Schriftsystemen funktionieren.",
+        "Beide Sprachen haben offiziellen Status. Artikel 9 des Grundgesetzes besagt, dass Englisch neben Chinesisch von Exekutive, Legislative und Judikative als Amtssprache verwendet werden kann. Für Unternehmen ist der praktische Vorteil einfach: Ihre Kunden, Partner und Mitarbeiter können beide Sprachen lesen. Eine zweisprachige Website, der Besucher in Hongkong vertrauen, behandelt beide Sprachen als gleichwertige Versionen und nicht nur eine Hauptseite mit einer oberflächlichen Übersetzung."
+      ]
+    },
+    {
+      "heading": "Welches Chinesisch sollten Sie verwenden?",
+      "paragraphs": [
+        "In Hongkong werden traditionelle chinesische Schriftzeichen verwendet. Diese Schrift sollte auf Ihren chinesischen Seiten verwendet werden und beeinflusst Schriftarten, Zeichensetzung und die von Ihnen festgelegten Sprachkennzeichnungen.",
+        "Innerhalb des traditionellen Chinesisch gibt es eine zweite Möglichkeit. Die meisten formellen Geschäftskorrespondenzen verwenden Standardchinesisch, während einige Marken in Überschriften, Social-Media-Posts und Kampagnenseiten umgangssprachliches Kantonesisch verwenden. Legen Sie fest, welcher Stil für die jeweilige Seitenart verwendet wird, tragen Sie dies in Ihren Styleguide ein und informieren Sie Ihren Übersetzer darüber. Die beiden willkürlich zu vermischen, wirkt unachtsam.",
+        "Wenn Sie auch Leser in Festlandchina erreichen möchten, fügen Sie vereinfachtes Chinesisch als dritte Version hinzu, anstatt die traditionelle Version zu ersetzen. Verlassen Sie sich nicht auf die automatische Zeichenkonvertierung. Die Schriftsysteme sind nicht eins zu eins kompatibel. Ein einzelnes vereinfachtes Zeichen kann für mehrere traditionelle Zeichen stehen, wie z. B. 发 für 發 und 髮. Konvertierter Text kann daher falsche Zeichen und Formulierungen enthalten, die noch nach Festlandchina klingen."
+      ]
+    },
+    {
+      "heading": "Wie sollten Sie URLs und Sprachkennzeichnungen strukturieren?",
+      "bullets": [
+        "Jede Sprachversion muss sich selbst und alle anderen Versionen auflisten, andernfalls ignoriert Google die Kennzeichnungen.",
+        "Fügen Sie einen x-default-Eintrag für eine Seite hinzu, die für Besucher geeignet ist, deren Sprache nicht übereinstimmt, z. B. eine Sprachauswahl oder Ihre englische Hauptseite.",
+        "Setzen Sie das Attribut „lang“ auf jeder Seite. Google ermittelt die Sprache anhand des sichtbaren Textes, aber Bildschirmleseprogramme und Browser verwenden das Attribut „lang“, um Stimmen, Schriftarten und Zeilenumbruchregeln auszuwählen.",
+        "Besucher sollten nicht automatisch basierend auf ihrem Standort oder ihrer Browsersprache weitergeleitet werden. Google empfiehlt stattdessen Links zu den jeweiligen Versionen, damit die Nutzer selbst entscheiden können."
+      ],
+      "table": {
+        "caption": "URL-Optionen für eine englische und eine traditionell chinesische Website",
+        "headers": [
+          "Option",
+          "Beispiel",
+          "Stärke",
+          "Abwägung"
+        ],
+        "rows": [
+          [
+            "Unterverzeichnisse",
+            "example.com.hk/en/ und /zh-hk/",
+            "Einfache Einrichtung, nur eine Domain zu verwalten",
+            "Beide Versionen teilen sich einen Server"
+          ],
+          [
+            "Subdomains",
+            "en.example.com.hk",
+            "Kann auf separatem Hosting betrieben werden",
+            "Besucher wissen möglicherweise nicht, ob der Code eine Sprache oder eine andere Bezeichnung ist Land"
+          ],
+          [
+            "Separate Domains",
+            "Zwei verschiedene Domains",
+            "Vollständige Trennung der beiden Websites",
+            "Zwei Domains, die verlängert, gesichert und deren Autorität aufgebaut werden muss"
+          ],
+          [
+            "Eine URL, die per Cookie umgeschaltet wird",
+            "example.com.hk",
+            "Keine für die Suche",
+            "Google rät davon ab, da Suchmaschinen möglicherweise nur eine Sprache erkennen"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Google empfiehlt eine separate URL für jede Sprachversion und rät davon ab, die Sprache auf einer URL per Cookies oder Browsereinstellungen umzuschalten. Für die meisten Unternehmen in Hongkong sind Unterverzeichnisse auf einer Domain die einfachste Lösung, z. B. example.com.hk/en/ und example.com.hk/zh-hk/.",
+        "Die hreflang-Regeln von Google akzeptieren einen ISO-639-1-Sprachcode mit einem optionalen ISO-3166-1-Regionscode. Sie geben an, dass die Schrift vom Land abgeleitet ist. zh-HK signalisiert Google also, dass die Seite Chinesisch für Hongkong in traditioneller Schrift darstellt. Sie können die Schrift auch direkt als zh-Hant-HK angeben. Verwenden Sie en-HK oder einfach en für die englischen Seiten."
+      ]
+    },
+    {
+      "heading": "Layouts gestalten, die in beiden Schriftsystemen funktionieren",
+      "bullets": [
+        "Wählen Sie für Überschriften und Fließtext eine Schriftart in traditionellem Chinesisch, z. B. Noto Sans TC oder eine lizenzierte Alternative, und testen Sie diese zusammen mit Ihrer englischen Schriftart.",
+        "Chinesische Webfonts sind groß, da sie Tausende von Zeichen enthalten. Verwenden Sie Systemfonts, Teilmengen oder einen Font-Dienst, der nur die benötigten Zeichen lädt.",
+        "Geben Sie chinesischem Fließtext ausreichend Größe und Zeilenhöhe, damit auch komplexe Zeichen auf Smartphones lesbar bleiben.",
+        "Vermeiden Sie Kursivschrift für chinesischen Text. Der W3C-Entwurf beschreibt Hervorhebungspunkte und fettgedruckte Hei-Zeichen als übliche Methoden zur Hervorhebung.",
+        "Halten Sie Schaltflächen breit genug für die längere englische Beschriftung und achten Sie darauf, dass die chinesische Version im selben Bereich nicht leer wirkt.",
+        "Achten Sie auf Zeilenumbrüche, sodass Satzzeichen niemals eine neue Zeile einleiten."
+      ],
+      "paragraphs": [
+        "Der Entwurf der W3C-Anforderungen für chinesisches Textlayout erklärt, dass Han-Schriftzeichen und chinesische Satzzeichen als Quadrate gestaltet und in einem Raster angeordnet werden. Er weist außerdem darauf hin, dass Satzzeichen in Taiwan und Hongkong üblicherweise in der Mitte des Zeichenquadrats stehen, während sie in Festlandchina hinter dem Zeichen platziert werden. Ein Layout, das ausschließlich auf englischen Wortlängen basiert, kann ungleichmäßig wirken, sobald chinesischer Text eingefügt wird.",
+        "Entwerfen Sie jede Vorlage mit echtem Text in beiden Sprachen, bevor Sie sie freigeben. Chinesische Seiten verwenden oft weniger Zeichen für dieselbe Aussage, sodass eine Überschrift, die im Englischen zwei Zeilen füllt, im Chinesischen nur eine Zeile benötigt. Planen Sie die Abstände so, dass sie in beiden Fällen stimmig aussehen, anstatt eine Sprache an die andere anzupassen."
+      ]
+    },
+    {
+      "heading": "Namen, Kontaktdaten und Formulare",
+      "bullets": [
+        "Übersetzen Sie alle Formularbeschriftungen, Platzhalter, Fehlermeldungen und Bestätigungs-E-Mails, nicht nur die sichtbare Seite.",
+        "Zeigen Sie Telefonnummern mit der Landesvorwahl +852 für internationale Besucher an.",
+        "Stellen Sie vor dem Start sicher, dass Ihre CRM- und E-Mail-Tools chinesische Schriftzeichen korrekt speichern und anzeigen."
+      ],
+      "paragraphs": [
+        "Formulare sind der Bereich, in dem zweisprachige Websites oft ungewohnt wirken. Der W3C-Leitfaden für Personennamen weist darauf hin, dass bei chinesischen Namen der Familienname an erster Stelle steht. Er weist auch darauf hin, dass viele Chinesen, die mit Englischsprachigen zu tun haben, zusätzlich einen englischen Vornamen verwenden. In Hongkong kann es vorkommen, dass ein Formular mit einem englischen, einem chinesischen oder beiden Namen ausgefüllt wird.",
+        "Fragen Sie nach Möglichkeit in einem Feld nach dem vollständigen Namen und verwenden Sie in beiden Sprachen dieselbe Bezeichnung. Wenn Sie sowohl einen englischen als auch einen chinesischen Namen benötigen, beispielsweise für Rechnungen oder Zertifikate, stellen Sie zwei deutlich gekennzeichnete Felder bereit. Akzeptieren Sie Adressen in beiden Sprachen und erzwingen Sie nicht für jeden Besucher das westliche Format mit Straße, Ort und Postleitzahl."
+      ]
+    },
+    {
+      "heading": "Wie man Übersetzungen durchführt, ohne dass sich die beiden Versionen auseinanderentwickeln",
+      "bullets": [
+        "Veröffentlichen Sie nichts, bis beide Sprachversionen fertig und geprüft sind.",
+        "Verwenden Sie ein CMS, das jede Seite mit ihrer Übersetzung verknüpft, damit Redakteure sehen, wenn eine Seite veraltet ist.",
+        "Übersetzen Sie Seitentitel, Meta-Beschreibungen, Bild-Alt-Texte und Dateinamen für Downloads.",
+        "Prüfen Sie die chinesische Version auf einem Smartphone, da viele Besucher sie dort zuerst sehen."
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Wir bitten unsere Kunden in Hongkong, eine fertige Seite in beiden Sprachen freizugeben, bevor wir die restlichen Seiten erstellen. So werden Schriftarten, Zeilenabstand, Tonfall und das Design des Sprachumschalters frühzeitig festgelegt, und alle weiteren Seiten folgen demselben Muster."
+      },
+      "paragraphs": [
+        "Die meisten zweisprachigen Websites starten gut, geraten aber mit der Zeit aus dem Gleichgewicht. Eine neue Serviceseite wird beispielsweise nur auf Englisch veröffentlicht, oder ein Preis ändert sich in einer Version, nicht aber in der anderen. Besucher, die die Sprache wechseln, finden dann fehlende Seiten oder widersprüchliche Informationen vor.",
+        "Wählen Sie für jeden Inhalt eine Ausgangssprache und übersetzen Sie von dort aus, anstatt beide Versionen separat zu erstellen. Beauftragen Sie einen Übersetzer, der in Hongkong lebt oder für Hongkong schreibt, da sich der Wortschatz von dem in Taiwan und auf dem chinesischen Festland unterscheidet. Führen Sie ein Glossar mit Ihren Markenbegriffen, Servicenamen und festen Formulierungen in beiden Sprachen."
+      ]
+    },
+    {
+      "heading": "Bilder, Videos und Dokumente in beiden Sprachen",
+      "paragraphs": [
+        "Text in Bildern wird leicht übersehen. Ein Banner mit eingebettetem englischen Text bleibt auf der chinesischen Seite auf Englisch, und kein Übersetzungstool erkennt dies. Verwenden Sie nach Möglichkeit dynamischen Text über Bildern oder erstellen Sie für jede Sprache ein separates Bild.",
+        "Behandeln Sie andere Medien auf dieselbe Weise. Fügen Sie Videos traditionelle chinesische Untertitel hinzu, übersetzen Sie PDF-Broschüren und Preislisten und verfassen Sie Alternativtexte in der Sprache der Seite. Screenshots von Software oder Formularen sollten der Sprache des Besuchers entsprechen."
+      ]
+    },
+    {
+      "heading": "Suchen Sie in zwei Sprachen.",
+      "paragraphs": [
+        "Google bestimmt die Sprache einer Seite anhand ihres sichtbaren Inhalts. Eine chinesische URL mit englischem Produkttext wird bei chinesischen Suchanfragen nicht gelistet. Übersetzen Sie die gesamte Seite und recherchieren Sie Keywords separat in jeder Sprache, da Nutzer im Englischen und Chinesischen mit unterschiedlichen Begriffen nach demselben Service suchen.",
+        "Behandeln Sie jede Version als eigenständige Seite für die Suche. Verfassen Sie in jeder Sprache einen separaten Meta-Titel und eine separate Meta-Beschreibung und verlinken Sie zwischen Seiten in derselben Sprache, sodass jede Version ihre eigenen internen Links aufbaut."
+      ]
+    },
+    {
+      "heading": "Checkliste für den Start einer zweisprachigen Website in Hongkong",
+      "bullets": [
+        "Jede Seite ist in Englisch und traditionellem Chinesisch verfügbar, jeweils mit eigener URL.",
+        "Die hreflang-Tags listen beide Versionen sowie x-default auf, und jede Seite verfügt über das korrekte lang-Attribut.",
+        "Ein Sprachumschalter befindet sich im Header jeder Seite und verlinkt zur entsprechenden Seite, nicht zur Startseite.",
+        "Die Schriftarten laden schnell auf Mobilgeräten und stellen traditionelles Chinesisch korrekt dar.",
+        "Formulare, Fehlermeldungen und E-Mails funktionieren in beiden Sprachen.",
+        "Glossar und Styleguide wurden abgestimmt, einschließlich der Wahlmöglichkeit zwischen Standardchinesisch und Kantonesisch."
+      ],
+      "paragraphs": [
+        "Arbeiten Sie diese Liste mit beiden Sprachversionen nebeneinander durch."
+      ]
+    },
+    {
+      "heading": "Wo Pixel2Tech passt",
+      "paragraphs": [
+        "Wir gestalten und entwickeln zweisprachige Websites für Unternehmen, die in Hongkong und international verkaufen. Unsere [Website-Entwicklung](/services/website-development) umfasst die Erstellung neuer zweisprachiger Websites, unsere [Website-Relaunch](/website-redesign-services) die Integration einer zweiten Sprache in eine bestehende Website und unsere [Shopify-Entwicklungsagentur](/shopify-development-agency) betreut zweisprachige Online-Shops. Wenn Sie auch Ihre Corporate Identity aktualisieren möchten, kann unser [Branding & Design](/services/branding-and-design)-Team die Typografie- und Logoregeln für beide Schriftsysteme festlegen. Zur Planung Ihres Projekts lesen Sie bitte unsere [Website-Projektbeschreibung](/blog/website-project-brief-for-service-business) oder kontaktieren Sie uns über [contact](/contact)."
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das mit Kunden weltweit zusammenarbeitet, darunter in den USA, Großbritannien, Kanada und der EU, und die hier genannten Webseitendienstleistungen anbietet.",
+  "keyTakeaways": [
+    "Eine zweisprachige Webseite für Hongkong benötigt eine vollständige englische und eine vollständige Version in traditionellem Chinesisch, jeweils mit eigener URL und einem sichtbaren Umschalter auf jeder Seite.",
+    "Kennzeichnen Sie die Hongkong-chinesischen Seiten mit zh-HK oder zh-Hant-HK. Google leitet die traditionelle Schrift vom Hongkong-Regionalcode ab, und jede Sprachversion muss die anderen auflisten.",
+    "Gestalten Sie beide Layouts von Anfang an. Chinesische Schriftzeichen werden in einem quadratischen Raster angeordnet, die Interpunktion ist in Hongkong üblicherweise zentriert, und chinesische Webfonts sind große Dateien.",
+    "Konvertieren Sie vereinfachtes Chinesisch nicht automatisch in traditionelles Chinesisch und betrachten Sie dies als erledigt. Die Schriftsysteme sind nicht eins zu eins kompatibel, und Leser in Hongkong bemerken die Unterschiede in der Formulierung.",
+    "Halten Sie beide Sprachen synchron, indem Sie ein gemeinsames Glossar verwenden, eine Ausgangssprache festlegen und die Regel einführen, dass erst dann etwas veröffentlicht wird, wenn beide Versionen fertig sind."
+  ],
+  "faqs": [
+    {
+      "q": "Benötigt eine zweisprachige Website, der Kunden in Hongkong vertrauen, sowohl Englisch als auch traditionelles Chinesisch?",
+      "a": "Die meisten Unternehmen, die Kunden in Hongkong bedienen, profitieren von beiden Sprachen, da beide offiziell anerkannt sind und viele Besucher beide lesen. Die richtige Mischung hängt von Ihren Kunden ab. Ein Unternehmen, das hauptsächlich internationale Firmen bedient, kann Englisch als erste Sprache verwenden, während eine Marke für Endverbraucher eher Chinesisch als erste Sprache verwenden kann. Unabhängig davon, welche Sprache Sie wählen, sollte die zweite Version vollständig und nicht nur eine kurze Zusammenfassung sein."
+    },
+    {
+      "q": "Welchen hreflang-Code sollten chinesische Seiten für Hongkong verwenden?",
+      "a": "Verwenden Sie zh-HK oder zh-Hant-HK. Laut Dokumentation von Google leitet sich die Schrift vom Land ab. Daher kennzeichnet zh-HK traditionelles Chinesisch für Hongkong. Sie können die traditionelle Schrift auch direkt mit zh-Hant angeben. Kombinieren Sie dies mit en-HK oder en für die englischen Seiten, fügen Sie x-default hinzu und stellen Sie sicher, dass jede Version sich selbst und die anderen auflistet."
+    },
+    {
+      "q": "Kann ich meine Website von vereinfachtem Chinesisch automatisch in traditionelles Chinesisch umwandeln?",
+      "a": "Sie können die Umwandlung als Entwurf nutzen, aber nicht für die fertige Website. Vereinfachte und traditionelle Schriftzeichen entsprechen nicht eins zu eins, daher führt die automatische Umwandlung bei manchen Wörtern zu falschen Zeichen. Auch der Wortschatz unterscheidet sich zwischen Hongkong und dem chinesischen Festland. Lassen Sie den umgewandelten Text von einem Übersetzer aus Hongkong überprüfen, bevor Sie ihn veröffentlichen."
+    },
+    {
+      "q": "Sollte meine Website die Sprache für Besucher aus Hongkong automatisch wechseln?",
+      "a": "Nein. Google rät davon ab, Besucher automatisch basierend auf der vermuteten Sprache umzuleiten, da Besucher und Suchmaschinen die andere Version möglicherweise nie sehen. Fügen Sie stattdessen einen deutlichen Sprachumschalter in die Kopfzeile jeder Seite ein. Verlinken Sie mit jedem Umschalter auf dieselbe Seite in der anderen Sprache und speichern Sie die Sprachauswahl des Besuchers für seinen nächsten Besuch."
+    },
+    {
+      "q": "Welche Schriftarten eignen sich für eine Website mit traditionellem Chinesisch?",
+      "a": "Verwenden Sie eine speziell für traditionelles Chinesisch entwickelte Schriftart, wie z. B. Noto Sans TC, oder eine lizenzierte kommerzielle Schriftart und testen Sie diese neben Ihrer englischen Schriftart. Chinesische Schriftarten sind große Dateien. Verwenden Sie daher Systemschriftarten, Teilmengen oder einen Dienst, der nur die für jede Seite benötigten Zeichen lädt. Überprüfen Sie Größe und Zeilenhöhe auf Smartphones, da komplexe Zeichen dort mehr Platz benötigen."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Website-Entwicklung",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Website-Relaunch-Services",
+      "to": "/website-redesign-services"
+    },
+    {
+      "label": "Shopify Entwicklungsagentur",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "Branding und Design",
+      "to": "/services/branding-and-design"
+    },
+    {
+      "label": "Projektbeschreibung Website",
+      "to": "/blog/website-project-brief-for-service-business"
+    },
+    {
+      "label": "Kosten der Website-Entwicklung",
+      "to": "/blog/website-development-cost"
+    },
+    {
+      "label": "Kontakt",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Grundgesetz der Sonderverwaltungszone Hongkong: Kapitel I (Artikel 9)",
+      "href": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html"
+    },
+    {
+      "label": "Google Search Central: Lokalisierte Versionen Ihrer Seite für Google",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Google Suchzentrale: Verwaltung von mehrsprachigen und regionalen Websites",
+      "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "label": "W3C: Anforderungen an das chinesische Textlayout (Entwurf)",
+      "href": "https://www.w3.org/TR/clreq/"
+    },
+    {
+      "label": "W3C Internationalisierung: Personennamen weltweit",
+      "href": "https://www.w3.org/International/questions/qa-personal-names"
+    }
+  ],
+  "cta": {
+    "title": "Gemeinsame Planung Ihrer englischen und chinesischen Website",
+    "body": "Senden Sie uns Ihre aktuelle Website oder eine kurze Projektbeschreibung. Wir erstellen eine Übersicht der Seiten für beide Sprachen, schlagen URLs, Schriftarten und einen Übersetzungs-Workflow vor und erstellen Ihnen ein Angebot für Design und Entwicklung."
+  },
+  "keywords": [
+    "Zweisprachige Website Hongkong",
+    "Traditionelles chinesisches Webdesign",
+    "Englisch-chinesische Website Hongkong",
+    "hreflang zh-hk",
+    "Webdesign Hongkong",
+    "Website-Übersetzung Hongkong"
+  ],
+  "translationMethod": "machine"
+}

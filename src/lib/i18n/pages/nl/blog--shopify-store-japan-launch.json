@@ -1,0 +1,281 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-store-japan-launch",
+  "nav": "Shopify Japan Lanceringshandleiding: Betalingen, taal en vertrouwenssignalen",
+  "title": "Shopify Japan Lancering: Betalingen, taal en vertrouwenssignalen",
+  "description": "Een Shopify Japan lanceringshandleiding. Bekijk welke betaalmethoden Shopify Payments accepteert, wat er in de juridische disclaimer moet staan, hoe u prijzen moet weergeven en welke details vertrouwen wekken.",
+  "heading": "Shopify Japan Lanceringshandleiding: Betalingen, taal en vertrouwenssignalen",
+  "intro": "Wat Shopify Payments in Japan accepteert, waar de juridische disclaimer moet komen, hoe u prijzen moet weergeven en welke details Japanse kopers helpen u te vertrouwen.",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Wat heeft u nodig voor een lancering van Shopify in Japan?",
+      "definition": "De Wet op de Specifieke Commerciële Transacties is de Japanse wet die bepaalt wat postorderbedrijven, inclusief webwinkels, in hun advertenties moeten vermelden.",
+      "paragraphs": [
+        "Voor een succesvolle lancering van Shopify Japan zijn drie dingen nodig. Je hebt betaalmethoden nodig die je kopers herkennen, met JCB ingeschakeld in Shopify Payments, een gepubliceerde wettelijke kennisgeving conform de Wet op de Specifieke Commerciële Transacties, en winkelteksten, beleid en prijzen die zijn afgestemd op Japanse klanten. Als je die zaken op orde hebt, volgt de rest van de winkel de gebruikelijke Shopify-configuratie.",
+        "Deze handleiding beschrijft welke documenten Shopify momenteel voor Japan vereist en wat de wet van je vraagt. Het behandelt geen volledige meertalige winkelopbouw. ​​Het richt zich op de onderdelen die bepalen of een Japanse koper je afrekenproces vertrouwt."
+      ]
+    },
+    {
+      "heading": "Welke betaalmethoden biedt Shopify Payments aan in Japan?",
+      "table": {
+        "caption": "Betaalmethoden met Shopify Payments in Japan, zoals vermeld door Shopify in november 2026",
+        "headers": [
+          "Methode",
+          "Wat Shopify zegt",
+          "Wat te controleren"
+        ],
+        "rows": [
+          [
+            "Visa, Mastercard, American Express",
+            "Ingeschakeld met Shopify Payments",
+            "Test een betaling en een terugbetaling vóór de lancering"
+          ],
+          [
+            "JCB",
+            "Accepteert ook Discover en Diners Club, en verwerkt alleen JPY",
+            "JCB beoordeelt elke aanvraag en de activering kan tot 3 weken duren"
+          ],
+          [
+            "Apple Pay, Google Pay, Shop Pay",
+            "Beschikbaar als versnelde activering Afrekenen",
+            "Controleer welke knoppen op mobiel worden weergegeven"
+          ],
+          [
+            "Bancontact, iDEAL | Wero, MB WAY",
+            "Alleen zichtbaar voor kopers in België, Nederland en Portugal",
+            "iDEAL | Wero heeft eerst 100 Shopify Payments-bestellingen nodig"
+          ]
+        ]
+      },
+      "bullets": [
+        "Vraag JCB vroegtijdig aan. Als de status langer dan 3 weken 'In behandeling' is, vraagt ​​Shopify u contact op te nemen met de Shopify-ondersteuning.",
+        "Shopify Payments in Japan is alleen voor online verkoop. Voor fysieke verkoop met Shopify POS is een externe kaartterminal en een andere processor nodig.",
+        "Shopify wil niet dat u rechtstreeks contact opneemt met JCB over JCB-problemen. Shopify Support behandelt deze."
+      ],
+      "paragraphs": [
+        "Kaartbetalingen worden geactiveerd zodra u Shopify Payments activeert. Shopify biedt een lijst met vier kaartmerken voor Japan, drie versnelde afrekenmethoden en een korte lijst met lokale betaalmethoden voor kopers in Europa."
+      ],
+      "subsections": [
+        {
+          "heading": "Betalen aan Shopify in yen",
+          "paragraphs": [
+            "In de Summer 2024 Editions van Shopify staat dat verkopers in Japan kunnen betalen voor het Basic-, Shopify- of Advanced-abonnement in Japanse yen. Hierdoor blijft uw abonnement in dezelfde valuta als uw verkopen en uitbetalingen, waardoor de maandelijkse kosten gemakkelijker te plannen zijn."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wie kan Shopify Payments in Japan gebruiken?",
+      "paragraphs": [
+        "Shopify Payments in Japan is bedoeld voor bedrijven gevestigd in Japan. Particulieren moeten in Japan wonen. Bedrijven en non-profitorganisaties moeten in Japan geregistreerd zijn, een Japans zakelijk adres hebben en een accountmanager aanwijzen met een door de Japanse overheid uitgegeven identiteitsbewijs met foto.",
+        "Uitbetalingen gaan naar een Futsu-rekening bij een bank in Japan, in JPY. Shopify ondersteunt geen spaarrekeningen, rekeningen in meerdere valuta of geldoverboekingsdiensten voor uitbetalingen. Wettelijke namen moeten zowel in Kanji als Kana worden ingevoerd, en bank- en filiaalnamen in volledige Kanji. Zorg er dus voor dat u deze gegevens bij de hand hebt voordat u begint.",
+        "Een merk dat buiten Japan gevestigd is en aan Japanse kopers verkoopt, gebruikt Shopify Payments in eigen land, indien dit daar wordt ondersteund, en voegt Japan toe als markt. De juridische en vertrouwenspunten in deze handleiding blijven nuttig, maar vraag lokaal advies over welke Japanse regels op u van toepassing zijn."
+      ]
+    },
+    {
+      "heading": "Hoe zit het met betalingen via konbini en bankoverschrijving?",
+      "paragraphs": [
+        "Shopify kondigde in de zomeredities van 2024 eenvoudigere betalingen via konbini en QR-code aan voor Japan. De huidige Shopify-betaalpagina voor Japan, gecontroleerd in november 2026, vermeldt geen betalingen via konbini, bankoverschrijving of QR-code. Controleer de sectie 'Betalingen' in uw eigen beheerderspaneel, want wat u daar ziet, is wat uw winkel kan inschakelen.",
+        "Als uw klanten een betaalmethode verwachten die Shopify Payments niet toont, kijk dan naar externe aanbieders. Shopify filtert de lijst met aanbieders op het winkeladres in Instellingen, vervolgens Algemeen, dus een aanbieder kan ontbreken omdat het adres niet overeenkomt met het land waarin deze actief is. Sommige aanbieders, inclusief regionale betaalmethoden, worden toegevoegd in de sectie 'Aanvullende betaalmethoden' in plaats van in de aanbiederskiezer.",
+        "Vraag elke aanbieder welke betaalmethoden hij ondersteunt voor Japanse kopers, hoe onbetaalde bestellingen verlopen en hoe terugbetalingen werken voor contante betalingen. Test elk van deze methoden vóór de lancering."
+      ]
+    },
+    {
+      "heading": "Wat moet uw wettelijke kennisgeving volgens de Wet op de Specifieke Commerciële Transacties vermelden?",
+      "bullets": [
+        "De prijs van de goederen en de verzendkosten indien deze niet in de prijs zijn inbegrepen.",
+        "Wanneer en hoe de koper betaalt.",
+        "Wanneer de goederen worden geleverd.",
+        "Eventuele tijdslimieten voor de aanbieding en de details daarvan.",
+        "De regels voor het intrekken van een bestelling of het annuleren van een verkoop, inclusief uw eigen retourvoorwaarden.",
+        "Alle andere details die in het bevel van het bevoegde ministerie zijn vastgelegd."
+      ],
+      "callout": {
+        "title": "Beschrijf uw retourvoorwaarden duidelijk.",
+        "body": "Artikel 15-3 geeft een koper het recht een bestelling te herroepen of de verkoop te annuleren tot acht dagen na levering, tenzij uw advertentie uw eigen speciale retourvoorwaarden vermeldt. In dat geval betaalt de koper de kosten voor het terugsturen van de goederen. Als u andere voorwaarden wilt, vermeld deze dan duidelijk en vraag lokaal advies over hoe u deze kunt weergeven."
+      },
+      "paragraphs": [
+        "Shopify stelt dat elke handelaar die Shopify Payments in Japan gebruikt, een wettelijke kennisgeving moet hebben voor de Wet op de Specifieke Commerciële Transacties, zelfs als ze niet binnen Japan verzenden. Voeg deze toe in het gedeelte 'Juridische kennisgeving' van Instellingen, vervolgens Beleid, niet als een normale pagina. Shopify biedt daar een Japans sjabloon aan en de kennisgeving moet op de webwinkel en bij het afrekenen verschijnen. Opgeslagen beleidsregels worden automatisch gekoppeld in de voettekst van de checkout.",
+        "Artikel 11 van de wet somt op wat een advertentie voor een postorderbedrijf moet tonen. In eenvoudige bewoordingen omvat de lijst de volgende punten."
+      ]
+    },
+    {
+      "heading": "Hoe moet u omgaan met taal en prijzen?",
+      "bullets": [
+        "Schrijf de juridische disclaimer, het retourbeleid, het verzendbeleid en het privacybeleid in het Japans.",
+        "Vertaal de tekst van de checkout, orderbevestigingen en verzendnotities, niet alleen de productpagina's.",
+        "Toon overal waar een prijs verschijnt prijzen inclusief btw.",
+        "Laat een moedertaalspreker de webshop lezen vóór de lancering. Machinevertaling mist de juiste toon."
+      ],
+      "paragraphs": [
+        "De sjablonen voor winkelbeleid van Shopify zijn alleen in het Engels beschikbaar, dus u moet zelf Japanse beleidsregels schrijven of een vertaler inschakelen. Shopify raadt de Translate and Adapt-app aan voor Japanse versies van beleidsregels en afrekenteksten als Japans niet uw standaardtaal is.",
+        "Prijzen zijn ook een belangrijk punt van vertrouwen. Shopify geeft aan dat het besteloverzicht bij het afrekenen standaard inclusief btw is en vraagt ​​verkopers in Japan om de btw-inning in te stellen onder 'Belastingen en invoerrechten' en te bevestigen dat prijzen en verzendkosten inclusief btw zijn. Controleer of de prijs op de productpagina overeenkomt met de prijs bij het afrekenen, zodat er geen verrassingen zijn.",
+        "De checklist voor Japan van Shopify beveelt het gratis Rise-thema aan voor Japan, en de Summer 2024 Editions van Shopify vermelden dat verkopers in Japan het nieuwe standaardthema met 17 Japanse lettertypen kunnen gebruiken. Welk thema je ook kiest, controleer hoe het Japanse tekst op mobiele apparaten weergeeft, inclusief regeleinden in producttitels en knoppen."
+      ]
+    },
+    {
+      "heading": "Welke vertrouwenssignalen helpen een nieuwe Japanse webwinkel?",
+      "bullets": [
+        "Een juridische disclaimer die gemakkelijk te vinden is in de footer en bij het afrekenen, met actuele bedrijfsgegevens.",
+        "Levertijdinformatie op productpagina's en in het winkelmandje, niet alleen in het beleid.",
+        "Betaallogo's alleen voor de methoden die je hebt ingeschakeld, met JCB als je deze accepteert.",
+        "Genoemde lokale vervoerders. Shopify zegt dat apps winkels kunnen verbinden met Japan Post, Sagawa Express en Yamato Transport.",
+        "Een duidelijke retour- en annuleringsregeling die overeenkomt met de wettelijke bepalingen.",
+        "Echte contactgegevens en een reactietijd die je kunt nakomen."
+      ],
+      "paragraphs": [
+        "Veel vertrouwenssignalen zijn dezelfde antwoorden die de wet al vereist. Een koper die binnen enkele seconden de gegevens van de verkoper, de volledige prijs, de leverdatum en de retourvoorwaarden kan zien, heeft minder redenen om weg te gaan. De handleiding met vragen voor het afrekenen in ons [Shopify-bericht over vragen voor het afrekenen](/blog/shopify-checkout-questions-before-buy) laat zien waar je elke vraag op de pagina kunt beantwoorden."
+      ],
+      "subsections": [
+        {
+          "heading": "Verzending binnen Japan",
+          "paragraphs": [
+            "In de Japanse verzendgids van Shopify wordt Plus Shipping genoemd als een app die verbinding maakt met lokale vervoerders. Afhankelijk van de app kun je binnenlandse en internationale verzendlabels aanmaken, trackingnummers naar klanten sturen en de orderstatus volgen. Stel eerst je verzendzones en tarieven in het beheerderspaneel in en voeg vervolgens de app toe."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Welke fouten moet je bij de lancering vermijden?",
+      "bullets": [
+        "De juridische disclaimer toevoegen als een normale pagina in plaats van in het gedeelte Juridische disclaimer, waardoor deze niet wordt weergegeven bij het afrekenen.",
+        "Betaallogo's weergeven voor methoden die niet zijn ingeschakeld.",
+        "Productpagina's vertalen, maar orderbevestigingen en verzendnotificaties in het Engels laten.",
+        "Prijzen zonder btw weergeven op productpagina's en met btw bij het afrekenen.",
+        "De JCB-aanvraag uitstellen tot de lanceringsweek.",
+        "Een retourvoorwaarde in het retourbeleid opnemen die niet overeenkomt met de juridische kennisgeving."
+      ],
+      "paragraphs": [
+        "Dit zijn kleine opstartproblemen, geen strategiefouten, en elk ervan vloeit voort uit de bovenstaande stappen. Elk probleem is gemakkelijk op te lossen vóór de lancering en lastig op te lossen nadat de eerste bestellingen binnenkomen."
+      ]
+    },
+    {
+      "heading": "Een checklist voor de lancering van uw Shopify Japan-winkel",
+      "bullets": [
+        "Shopify Payments activeren en JCB vroegtijdig aanvragen.",
+        "Beslissen of u konbini of bankoverschrijving nodig hebt en elke externe provider die u toevoegt testen.",
+        "Publiceer de juridische kennisgeving in Instellingen, vervolgens Beleid, en controleer of deze wordt weergegeven bij het afrekenen.",
+        "Schrijf het Japanse beleid en vertaal de tekst en meldingen bij het afrekenen.",
+        "Bevestig dat de prijzen voor producten en verzending inclusief btw zijn.",
+        "Installeer een app van een vervoerder en test een verzendlabel.",
+        "Test succesvolle en mislukte betalingen, terugbetalingen, annuleringen en volledige en gedeeltelijke leveringen.",
+        "Controleer uw instellingen voor fraudebestrijding, bekijk vervolgens een voorbeeld van de winkel en verwijder het wachtwoord."
+      ],
+      "paragraphs": [
+        "De eigen checklist van Shopify voor Japan eindigt met een reeks tests voordat u het winkelwachtwoord verwijdert. Voer ze allemaal uit met elke betaalmethode die u hebt ingeschakeld."
+      ],
+      "subsections": [
+        {
+          "heading": "Waar Pixel2Tech past",
+          "paragraphs": [
+            "Wij bouwen en configureren Shopify-webshops voor merken die internationaal verkopen, inclusief betaalmethoden, beleid en apps van vervoerders. Zie onze pagina [Shopify-ontwikkelingsbureau](/shopify-development-agency), onze [WordPress- en Shopify-service](/services/wordpress-and-shopify) of [neem contact met ons op](/contact). Voor verkoop in Japan vanuit het buitenland, behandelt onze handleiding [internationaal verkopen op Shopify](/blog/sell-internationally-on-shopify) markten en invoerrechten."
+          ]
+        }
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech is een studio in Lahore, Pakistan, die samenwerkt met klanten wereldwijd, waaronder de VS, het VK, Canada en de EU. Wij bouwen Shopify-webshops, dus wij zijn geen neutrale partij. Deze handleiding bevat algemene informatie en is geen juridisch advies. De onderstaande functies van Shopify zijn in november 2026 gecontroleerd op de help-pagina's van Shopify.",
+  "keyTakeaways": [
+    "Shopify Payments in Japan accepteert Visa, Mastercard, American Express en JCB, plus Apple Pay, Google Pay en Shop Pay. JCB verwerkt alleen betalingen in JPY.",
+    "De huidige pagina met betaalmethoden voor Japan van Shopify vermeldt geen konbini of bankoverschrijving. Controleer daarom de externe aanbieders in uw beheerderspaneel als uw klanten deze verwachten.",
+    "Shopify vereist dat elke handelaar die Shopify Payments in Japan gebruikt, een juridische kennisgeving publiceert voor de Wet op de Specifieke Commerciële Transacties. Deze kennisgeving is te vinden in het gedeelte Juridische kennisgeving van Instellingen, vervolgens Beleid.",
+    "De beleidssjablonen van Shopify zijn alleen in het Engels, dus Japanse beleidsregels moeten door u of een vertaler worden opgesteld.",
+    "De juridische kennisgeving beantwoordt al de meest gestelde vragen van kopers, zoals prijs, verzendkosten, betalingstermijn, levertijd en retourbeleid, waardoor deze gemakkelijk te vinden is."
+  ],
+  "faqs": [
+    {
+      "q": "Welke kaarten accepteert een Shopify Japan-winkel met Shopify Payments?",
+      "a": "Shopify accepteert Visa, Mastercard, American Express en JCB voor Shopify Payments in Japan. Door JCB te accepteren, kunt u ook Discover en Diners Club accepteren. JCB beoordeelt elke aanvraag, dus de activering kan tot drie weken duren. JCB verwerkt alleen betalingen in JPY. Kopers die in andere valuta betalen, moeten een van de andere kaartmerken gebruiken."
+    },
+    {
+      "q": "Ondersteunt Shopify Payments in Japan konbini-betalingen?",
+      "a": "Shopify kondigde in 2024 eenvoudigere konbini-betalingen voor Japan aan, maar de huidige Shopify Payments-pagina voor Japan, gecontroleerd in november 2026, vermeldt konbini niet. Kijk in het gedeelte Betalingen van je beheerderspaneel om te zien wat je winkel kan inschakelen. Als konbini er niet tussen staat, vraag dan aan externe betalingsproviders of ze het ondersteunen en hoe onbetaalde bestellingen verlopen."
+    },
+    {
+      "q": "Waar voeg ik de juridische kennisgeving over tokushoho toe in Shopify?",
+      "a": "Voeg deze toe in het gedeelte Juridische kennisgeving van Instellingen, vervolgens Beleid, niet als een gewone pagina. Shopify biedt daar een sjabloon voor Japan aan. De kennisgeving moet zichtbaar zijn in uw webwinkel en bij het afrekenen. Opgeslagen beleidsregels worden automatisch gekoppeld in de voettekst van het afrekenproces. Shopify zegt dat elke verkoper op Shopify Payments in Japan deze kennisgeving moet weergeven, zelfs als er geen verzending binnen Japan plaatsvindt."
+    },
+    {
+      "q": "Moet ik mijn winkelbeleid in het Japans schrijven?",
+      "a": "Als u aan Japanse kopers verkoopt, ja. De beleidssjablonen van Shopify zijn alleen beschikbaar in het Engels, dus u moet zelf Japanse beleidsregels opstellen. Shopify raadt de app Translate and Adapt aan voor Japanse versies van beleidsregels en tekst voor het afrekenproces. Laat een moedertaalspreker het resultaat controleren, omdat de juridische en retourvoorwaarden duidelijk en correct moeten zijn."
+    },
+    {
+      "q": "Wat gebeurt er met retouren als mijn juridische kennisgeving daar niets over zegt?",
+      "a": "Volgens artikel 15-3 van de Wet op de Gespecificeerde Commerciële Transacties kan een koper een bestelling herroepen of de verkoop annuleren tot acht dagen na levering, tenzij in uw advertentie speciale retourvoorwaarden zijn opgenomen. De kosten voor het retourneren van de goederen zijn voor rekening van de koper. Vermeld uw retourvoorwaarden duidelijk in de juridische kennisgeving en het retourbeleid en win lokaal advies in."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify ontwikkelingsbureau",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "WordPress en Shopify service",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Hoe internationaal te verkopen met Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Vragen van klanten over het afrekenen bij Shopify",
+      "to": "/blog/shopify-checkout-questions-before-buy"
+    },
+    {
+      "label": "Betaalmethoden van Shopify",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Contact",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Helpcentrum Shopify: Betaalmethoden voor klanten met Shopify Payments in Japan",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/japan/payment-methods"
+    },
+    {
+      "label": "Helpcentrum Shopify: Vereisten voor Shopify Payments in Japan",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/japan/requirements"
+    },
+    {
+      "label": "Helpcentrum Shopify: Winkelbeleid weergeven bij het afrekenen in Japan",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-checkout-page"
+    },
+    {
+      "label": "Helpcentrum Shopify: Algemene checklist voor verkopen in Japan",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-getting-started-to-do"
+    },
+    {
+      "label": "Helpcentrum Shopify: Verzending in Japan",
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/sell-in-japan/japan-shipping"
+    },
+    {
+      "label": "Shopify Helpcentrum: Betalingsproviders van derden configureren",
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers"
+    },
+    {
+      "label": "Uitgaven Shopify zomer 2024",
+      "href": "https://www.shopify.com/editions/summer2024"
+    },
+    {
+      "label": "Vertaling van de Japanse wet: Wet op specifieke commerciële transacties Transacties",
+      "href": "https://www.japaneselawtranslation.go.jp/en/laws/view/4646/en"
+    }
+  ],
+  "cta": {
+    "title": "Laat uw Japanse webwinkel controleren vóór de lancering",
+    "body": "Stuur ons de URL van uw webwinkel. We beoordelen uw betaalmethoden, de plaatsing van uw juridische kennisgeving, uw Japanse beleid en de tekst op het afrekenproces, en geven aan wat er moet worden aangepast voordat u uw webwinkel voor kopers in Japan opent."
+  },
+  "keywords": [
+    "Shopify Japan",
+    "Shopify Payments Japan",
+    "Shopify-winkel starten in Japan",
+    "Tokushoho juridische kennisgeving Shopify",
+    "Wet op specifieke commerciële transacties",
+    "JCB Shopify"
+  ],
+  "translationMethod": "machine"
+}

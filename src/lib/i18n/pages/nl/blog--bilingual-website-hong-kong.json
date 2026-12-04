@@ -1,0 +1,249 @@
+{
+  "kind": "article",
+  "path": "/blog/bilingual-website-hong-kong",
+  "nav": "Tweetalig websiteontwerp voor bedrijven in Hong Kong: Engels en traditioneel Chinees",
+  "title": "Tweetalig websiteontwerp in Hong Kong: Engels en Chinees",
+  "description": "Plan een tweetalige website die klanten in Hong Kong vertrouwen. Stel Engelse en traditionele Chinese URL's, taaltags, lettertypen, lay-outs en een vertaalworkflow in.",
+  "heading": "Tweetalig websiteontwerp voor bedrijven in Hong Kong: Engels en traditioneel Chinees",
+  "intro": "Hoe plan je een Engelstalige en traditioneel Chinese website voor Hongkong, met de juiste URL's, taaltags, lettertypen, formulieren en vertaalworkflow?",
+  "translatedAt": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Wat heeft een tweetalige website in Hongkong nodig?",
+      "definition": "Een tweetalige website in Hongkong publiceert complete Engelstalige en traditioneel Chinese versies van elke pagina, elk op een eigen URL, met de juiste taaltags, een zichtbare taalschakelaar en lay-outs die voor beide schriften zijn ontworpen.",
+      "paragraphs": [
+        "Er zijn twee complete versies van elke pagina nodig, één in het Engels en één in traditioneel Chinees, elk op een eigen URL. Ook is er een taalschakelaar op elke pagina nodig, de juiste taaltags voor zoekmachines en schermlezers, en lettertypen en lay-outs die in beide schriften werken.",
+        "Beide talen hebben een officiële status. Artikel 9 van de Basiswet stelt dat Engels, naast Chinees, ook als officiële taal mag worden gebruikt door de uitvoerende macht, de wetgevende macht en de rechterlijke macht. Voor een bedrijf is het praktische nut eenvoudig. Uw klanten, partners en medewerkers kunnen beide talen lezen, en een tweetalige website die bezoekers in Hongkong vertrouwen, behandelt beide talen als volwaardige versies, niet als één hoofdsite met een gebrekkige vertaling."
+      ]
+    },
+    {
+      "heading": "Welk Chinees moet u gebruiken?",
+      "paragraphs": [
+        "In Hongkong worden traditionele Chinese karakters gebruikt. Dat is het schrift dat uw Chinese pagina's moeten gebruiken, en het heeft invloed op lettertypen, interpunctie en de taaltags die u instelt.",
+        "Binnen het traditionele Chinees is er een tweede keuze. De meeste formele zakelijke teksten gebruiken standaard geschreven Chinees, terwijl sommige merken informeel Kantonees gebruiken in koppen, berichten op sociale media en campagnepagina's. Bepaal welke stijl elk paginatype gebruikt, neem dit op in uw stijlgids en bespreek dit met uw vertaler. Het willekeurig mengen van de twee komt onzorgvuldig over.",
+        "Als u ook lezers in het vasteland van China wilt bereiken, voeg dan Vereenvoudigd Chinees toe als een derde versie in plaats van de Traditionele versie te vervangen. Vertrouw niet op automatische karakterconversie. De schriften komen niet één op één overeen. Een enkel Vereenvoudigd karakter kan voor meer dan één Traditioneel karakter staan, zoals 发 voor 發 en 髮, waardoor geconverteerde tekst verkeerde karakters en formuleringen kan bevatten die nog steeds klinken als Chinees taalgebruik."
+      ]
+    },
+    {
+      "heading": "Hoe moet u URL's en taaltags structureren?",
+      "bullets": [
+        "Elke taalversie moet zichzelf en elke andere versie vermelden, anders negeert Google de tags.",
+        "Voeg een x-default-item toe voor een pagina die geschikt is voor bezoekers van wie de taal niet overeenkomt, zoals een taalkiezer of uw Engelstalige hoofdpagina.",
+        "Stel het lang-attribuut in op elke pagina. Google bepaalt de taal aan de hand van de zichtbare tekst, maar schermlezers en browsers gebruiken het lang-attribuut om stemmen, lettertypen en regeleinden te kiezen.",
+        "Leid bezoekers niet automatisch door op basis van hun locatie of browsertaal. Google adviseert in plaats daarvan links naar elke versie, zodat mensen kunnen kiezen."
+      ],
+      "table": {
+        "caption": "URL-opties voor een Engelstalige en traditioneel Chinese website",
+        "headers": [
+          "Optie",
+          "Voorbeeld",
+          "Sterke punten",
+          "Afweging"
+        ],
+        "rows": [
+          [
+            "Submappen",
+            "example.com.hk/en/ en /zh-hk/",
+            "Eenvoudig in te stellen, één domein om te onderhouden",
+            "Beide versies delen één serverlocatie"
+          ],
+          [
+            "Subdomeinen",
+            "en.example.com.hk",
+            "Kan op aparte hosting draaien",
+            "Bezoekers weten mogelijk niet of de code een taal of een land"
+          ],
+          [
+            "Aparte domeinen",
+            "Twee verschillende domeinen",
+            "Volledige scheiding van de twee sites",
+            "Twee domeinen om te vernieuwen, te beveiligen en autoriteit voor op te bouwen"
+          ],
+          [
+            "Eén URL die wisselt via een cookie",
+            "example.com.hk",
+            "Geen voor zoekmachines",
+            "Google raadt het af, omdat zoekmachines mogelijk maar één taal zien"
+          ]
+        ]
+      },
+      "paragraphs": [
+        "Google raadt een aparte URL aan voor elke taalversie en raadt af om de taal op één URL te wijzigen met cookies of browserinstellingen. Voor de meeste bedrijven in Hongkong zijn submappen op één domein de eenvoudigste optie, bijvoorbeeld example.com.hk/en/ en example.com.hk/zh-hk/.",
+        "De hreflang-regels van Google accepteren een ISO 639-1-taalcode met een optionele ISO 3166-1-regiocode. Er staat dat het schrift is afgeleid van het land, dus zh-HK vertelt Google dat de pagina Chinees is voor Hongkong in traditioneel schrift. Je kunt het schrift ook direct benoemen als zh-Hant-HK. Gebruik en-HK of gewoon en voor de Engelstalige pagina's."
+      ]
+    },
+    {
+      "heading": "Lay-outs ontwerpen die in beide schriften werken",
+      "bullets": [
+        "Kies een traditioneel Chinees lettertype voor koppen en de hoofdtekst, zoals Noto Sans TC of een gelicentieerd alternatief, en test het met je Engelse lettertype ernaast.",
+        "Chinese weblettertypen zijn groot omdat ze duizenden tekens bevatten. Gebruik systeemlettertypen, subsets of een lettertypeservice die alleen de tekens laadt die een pagina nodig heeft.",
+        "Geef Chinese tekst voldoende ruimte en regelafstand zodat complexe tekens leesbaar blijven op telefoons.",
+        "Vermijd cursief voor Chinese tekst. Het W3C-ontwerp beschrijft accenttekens en vettere Hei-stijl tekens als de gebruikelijke manieren om accenten toe te voegen.",
+        "Zorg dat knoppen breed genoeg zijn voor het langere Engelse label en controleer of de Chinese versie er niet leeg uitziet in dezelfde ruimte.",
+        "Controleer de regeleinden zodat een leesteken nooit een nieuwe regel begint."
+      ],
+      "paragraphs": [
+        "De conceptvereisten voor Chinese tekstindeling van het W3C leggen uit dat Han-tekens en Chinese leestekens worden ontworpen als vierkanten en in een raster worden geplaatst. Er wordt ook opgemerkt dat leestekens in Taiwan en Hongkong meestal in het midden van het tekenvierkant worden geplaatst, terwijl ze in het vasteland van China na het teken worden geplaatst. Een lay-out die alleen is gebaseerd op de lengte van Engelse woorden kan er onevenwichtig uitzien zodra de Chinese tekst wordt toegevoegd.",
+        "Ontwerp elke sjabloon met echte tekst in beide talen voordat u deze goedkeurt. Chinese pagina's gebruiken vaak minder tekens voor dezelfde boodschap, dus een kop die in het Engels twee regels vult, kan in het Chinees één regel in beslag nemen. Plan de afstand die er in beide gevallen goed uitziet in plaats van de ene taal aan te passen aan de andere."
+      ]
+    },
+    {
+      "heading": "Namen, contactgegevens en formulieren",
+      "bullets": [
+        "Vertaal elk formulierlabel, placeholder, foutmelding en bevestigingsmail, niet alleen de zichtbare pagina.",
+        "Toon telefoonnummerformaten met de landcode +852 voor internationale bezoekers.",
+        "Zorg ervoor dat uw CRM- en e-mailtools Chinese karakters correct opslaan en weergeven vóór de lancering."
+      ],
+      "paragraphs": [
+        "Formulieren zijn vaak het onderdeel van tweetalige websites dat onnatuurlijk aanvoelt. De W3C-richtlijn voor persoonsnamen vermeldt dat bij Chinese namen de achternaam eerst komt. Er wordt ook opgemerkt dat veel Chinezen die met Engelstaligen te maken hebben, een extra Engelse voornaam gebruiken. In Hongkong kan het voorkomen dat een formulier wordt ingevuld met een Engelse naam, een Chinese naam of beide.",
+        "Vraag waar mogelijk om de volledige naam in één veld en label dit veld op dezelfde manier in beide talen. Als u zowel een Engelse als een Chinese naam nodig hebt, bijvoorbeeld voor facturen of certificaten, zorg dan voor twee duidelijk gelabelde velden. Accepteer adressen in beide talen en dwing niet elke bezoeker om een ​​westerse indeling met straatnaam, plaatsnaam en postcode te gebruiken."
+      ]
+    },
+    {
+      "heading": "Hoe je vertalingen kunt uitvoeren zonder dat de twee versies uit elkaar lopen",
+      "bullets": [
+        "Publiceer niets totdat beide taalversies klaar en gecontroleerd zijn.",
+        "Gebruik een CMS dat elke pagina koppelt aan de bijbehorende vertaling, zodat redacteuren kunnen zien wanneer een van beide versies verouderd is.",
+        "Vertaal paginatitels, meta-beschrijvingen, alt-tekst voor afbeeldingen en bestandsnamen voor downloads.",
+        "Controleer de Chinese versie op een telefoon, aangezien veel bezoekers deze daar als eerste zullen zien."
+      ],
+      "callout": {
+        "title": "Vanuit de studio",
+        "body": "We vragen klanten in Hong Kong om één voltooide pagina in beide talen goed te keuren voordat we de rest maken. Dit zorgt ervoor dat lettertypen, spatiëring, toon en het ontwerp van de taalschakelaar vroegtijdig worden vastgelegd, en elke volgende pagina volgt hetzelfde patroon."
+      },
+      "paragraphs": [
+        "De meeste tweetalige websites beginnen goed, maar raken vervolgens uit de pas. Een nieuwe servicepagina wordt alleen in het Engels online gezet, of een prijs verandert in de ene versie en niet in de andere. Bezoekers die van taal wisselen, stuiten dan op ontbrekende pagina's of tegenstrijdige informatie.",
+        "Kies één brontaal voor elk stuk content en vertaal vanuit die taal, in plaats van beide versies apart te schrijven. Gebruik een vertaler die in Hongkong woont of voor Hongkong schrijft, omdat de woordenschat verschilt van die in Taiwan en het vasteland van China. Houd een woordenlijst bij van uw merktermen, servicenamen en vaste uitdrukkingen in beide talen."
+      ]
+    },
+    {
+      "heading": "Afbeeldingen, video's en documenten in beide talen",
+      "paragraphs": [
+        "Tekst in afbeeldingen wordt gemakkelijk vergeten. Een banner met Engelse woorden in de afbeelding blijft Engels op de Chinese pagina en geen enkele vertaaltool zal dit herkennen. Gebruik waar mogelijk live tekst over afbeeldingen, of maak een aparte afbeelding voor elke taal.",
+        "Behandel andere media op dezelfde manier. Voeg ondertitels in traditioneel Chinees toe aan video's, vertaal PDF-brochures en prijslijsten en schrijf alt-tekst in de taal van de pagina. Screenshots van software of formulieren moeten overeenkomen met de taal die de bezoeker leest."
+      ]
+    },
+    {
+      "heading": "Zoeken in twee talen",
+      "paragraphs": [
+        "Google bepaalt de taal van een pagina op basis van de zichtbare inhoud. Een Chinese URL met Engelse producttekst zal niet ranken voor Chinese zoekopdrachten. Vertaal de hele pagina en onderzoek zoekwoorden afzonderlijk in elke taal, omdat mensen voor dezelfde dienst zoeken met verschillende woorden in het Engels en Chinees.",
+        "Behandel elke versie als een aparte pagina voor zoekmachines. Schrijf een aparte metatitel en -beschrijving in elke taal en link tussen pagina's in dezelfde taal, zodat elke versie zijn eigen set interne links opbouwt."
+      ]
+    },
+    {
+      "heading": "Checklist voor de lancering van de tweetalige website in Hong Kong",
+      "bullets": [
+        "Elke pagina is beschikbaar in het Engels en traditioneel Chinees, elk met een eigen URL.",
+        "De hreflang-tags tonen beide versies plus x-default, en elke pagina heeft het juiste lang-attribuut.",
+        "In de header van elke pagina bevindt zich een taalschakelaar die naar de betreffende pagina linkt, niet naar de homepage.",
+        "Lettertypen laden snel op mobiele apparaten en geven traditioneel Chinees correct weer.",
+        "Formulieren, foutmeldingen en e-mails werken in beide talen.",
+        "Woordenlijst en stijlgids zijn overeengekomen, inclusief de keuze tussen standaard geschreven Chinees en informeel Kantonees."
+      ],
+      "paragraphs": [
+        "Werk deze lijst door met beide taalversies naast elkaar geopend."
+      ]
+    },
+    {
+      "heading": "Waar Pixel2Tech past",
+      "paragraphs": [
+        "Wij ontwerpen en bouwen tweetalige websites voor bedrijven die in Hong Kong en daarbuiten verkopen. Onze [websiteontwikkeling](/services/website-development) service omvat nieuwe tweetalige websites, onze [website-herontwerpservices](/website-redesign-services) omvat het toevoegen van een tweede taal aan een bestaande website, en ons [Shopify-ontwikkelingsbureau](/shopify-development-agency) beheert tweetalige webwinkels. Als u ook uw huisstijl wilt vernieuwen, kan ons [branding- en design](/services/branding-and-design) team de lettertype- en logo-regels voor beide talen instellen. Lees voor het plannen van de website onze [handleiding voor websiteprojecten](/blog/website-project-brief-for-service-business) of [neem contact met ons op](/contact)."
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech is een studio in Lahore, Pakistan, die samenwerkt met klanten wereldwijd, waaronder de VS, het VK, Canada en de EU, en de hierboven genoemde websitediensten aanbiedt.",
+  "keyTakeaways": [
+    "Een tweetalige website voor Hongkong heeft een volledige Engelse versie en een volledige versie in traditioneel Chinees nodig, elk met een eigen URL en een zichtbare schakelaar op elke pagina.",
+    "Tag pagina's in Hongkong-Chinees als zh-HK of zh-Hant-HK. Google leidt het traditionele schrift af van de regiocode van Hongkong, en elke taalversie moet de andere versies vermelden.",
+    "Ontwerp beide lay-outs vanaf het begin. Chinese karakters staan ​​in een vierkant raster, leestekens zijn in Hongkong meestal gecentreerd en Chinese webfonts zijn grote bestanden.",
+    "Converteer Vereenvoudigd Chinees niet automatisch naar Traditioneel Chinees en beschouw het als afgerond. De schriften komen niet één op één overeen en lezers in Hongkong merken het verschil in woordgebruik.",
+    "Houd beide talen gelijk met een gedeelde woordenlijst, één brontaal en de regel dat niets wordt gepubliceerd voordat beide versies gereed zijn."
+  ],
+  "faqs": [
+    {
+      "q": "Heeft een tweetalige website die klanten in Hongkong vertrouwen, zowel Engels als Traditioneel Chinees nodig?",
+      "a": "De meeste bedrijven die klanten in Hongkong bedienen, profiteren van beide talen, aangezien beide talen een officiële status hebben en veel bezoekers beide talen lezen. De juiste mix hangt af van uw klanten. Een bedrijf dat zich voornamelijk richt op internationale bedrijven kan Engels als eerste taal gebruiken, terwijl een consumentenmerk Chinees als eerste taal kan gebruiken. Welke taal u ook als eerste taal kiest, zorg ervoor dat de tweede versie volledig is en geen korte samenvatting."
+    },
+    {
+      "q": "Welke hreflang-code moeten pagina's in Hongkong-Chinees gebruiken?",
+      "a": "Gebruik zh-HK of zh-Hant-HK. De documentatie van Google geeft aan dat het schrift is afgeleid van het land, dus zh-HK staat voor Traditioneel Chinees voor Hongkong, en u kunt het Traditionele schrift ook direct benoemen met zh-Hant. Combineer dit met en-HK of en voor de Engelstalige pagina's, voeg x-default toe en zorg ervoor dat elke versie zichzelf en de andere versies vermeldt."
+    },
+    {
+      "q": "Kan ik mijn website in vereenvoudigd Chinees automatisch omzetten naar traditioneel Chinees?",
+      "a": "U kunt de conversie gebruiken als een conceptversie, maar niet als de definitieve website. Vereenvoudigde en traditionele Chinese karakters komen niet één op één overeen, dus automatische conversie produceert in sommige woorden verkeerde karakters. Ook de woordenschat verschilt tussen Hongkong en het vasteland van China. Laat een vertaler uit Hongkong de geconverteerde tekst controleren voordat u deze publiceert."
+    },
+    {
+      "q": "Moet mijn website automatisch van taal wisselen voor bezoekers uit Hongkong?",
+      "a": "Nee. Google raadt af om bezoekers automatisch door te sturen op basis van de taal die het systeem voor hen vermoedt, omdat bezoekers en zoekmachines de andere versie mogelijk nooit te zien krijgen. Plaats in plaats daarvan een duidelijke taalschakelaar in de header van elke pagina. Zorg ervoor dat elke schakelaar naar dezelfde pagina in de andere taal linkt en onthoud de keuze van de bezoeker voor een volgend bezoek."
+    },
+    {
+      "q": "Welke lettertypen zijn geschikt voor een website in traditioneel Chinees?",
+      "a": "Gebruik een lettertype dat speciaal is ontworpen voor traditioneel Chinees, zoals Noto Sans TC, of ​​een commercieel lettertype met licentie, en test het naast je Engelse lettertype. Chinese lettertypen zijn grote bestanden, dus gebruik systeemlettertypen, subsetting of een service die alleen de tekens laadt die elke pagina nodig heeft. Controleer de grootte en regelafstand op telefoons, waar complexe tekens meer ruimte nodig hebben."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Website development",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Website redesign services",
+      "to": "/website-redesign-services"
+    },
+    {
+      "label": "Shopify ontwikkelingsbureau",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "Branding en ontwerp",
+      "to": "/services/branding-and-design"
+    },
+    {
+      "label": "Projectomschrijving website",
+      "to": "/blog/website-project-brief-for-service-business"
+    },
+    {
+      "label": "Kosten websiteontwikkeling",
+      "to": "/blog/website-development-cost"
+    },
+    {
+      "label": "Contact",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Basiswet van de Speciale Administratieve Regio Hongkong: Hoofdstuk I (Artikel 9)",
+      "href": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html"
+    },
+    {
+      "label": "Google Search Central: Meld gelokaliseerde versies van uw pagina aan Google",
+      "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "label": "Zoekcentrum van Google: Het beheren van multiregionale en meertalige sites",
+      "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "label": "W3C: Vereisten voor Chinese tekstlay-out (concept)",
+      "href": "https://www.w3.org/TR/clreq/"
+    },
+    {
+      "label": "W3C Internationalisatie: Persoonsnamen wereldwijd",
+      "href": "https://www.w3.org/International/questions/qa-personal-names"
+    }
+  ],
+  "cta": {
+    "title": "Plan uw Engelstalige en Chinese website samen",
+    "body": "Stuur ons uw huidige website of een korte beschrijving. Wij brengen de pagina's in kaart voor beide talen, stellen URL's, lettertypen en een vertaalworkflow voor en maken een offerte voor het ontwerp en de bouw."
+  },
+  "keywords": [
+    "Tweetalige website Hong Kong",
+    "Websiteontwerp in traditioneel Chinees",
+    "Engels-Chinese website Hong Kong",
+    "Hreflang ZHK",
+    "Webdesign Hong Kong",
+    "Websitevertaling Hong Kong"
+  ],
+  "translationMethod": "machine"
+}
