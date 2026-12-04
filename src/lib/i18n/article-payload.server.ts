@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { gunzipSync } from "node:zlib";
 import locales from "./locales.json";
 import type { LocalizedPage } from "./index";
@@ -16,8 +17,10 @@ export async function readArticleFile(
   )
     throw new Error("Invalid translated article identifier");
   const relative = path.join("i18n", "articles", code, `${key}.${version}.bin`);
-  // Compute runs from .output; development and local previews run from the repo.
+  // Resolve the built public directory from the server chunk as well as cwd.
+  // A process manager may launch Nitro from outside .output or the repo.
   for (const publicDir of [
+    fileURLToPath(new URL("../../public/", import.meta.url)),
     path.join(process.cwd(), "public"),
     path.join(process.cwd(), ".output/public"),
   ]) {
