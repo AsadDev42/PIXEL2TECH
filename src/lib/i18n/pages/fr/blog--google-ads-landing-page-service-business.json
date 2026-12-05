@@ -1,0 +1,306 @@
+{
+  "cta": {
+    "body": "Envoyez-nous une campagne et la page vers laquelle elle pointe. Nous marquerons où le message casse, ce qui ralentit la page et quels appels et formulaires ne sont pas comptés.",
+    "title": "Vos publicités et vos pages de destination disent-elles la même chose ?"
+  },
+  "description": "Votre page d'accueil oblige les visiteurs Google Ads à chercher. Construisez une page de destination par service et par zone, adaptez-la à la publicité et suivez les appels et les formulaires comme des conversions.",
+  "faqs": [
+    {
+      "a": "Une page de destination, dans presque tous les cas. Les propres directives de Google consistent à envoyer les gens vers une page qui correspond étroitement à la publicité et aux mots-clés et qui reflète l'appel à l'action de la publicité. Une page d'accueil sert tous les types de visiteurs, elle correspond donc rarement à une seule recherche. Utilisez une page construite pour un service, une zone et une action, avec le numéro de téléphone et le formulaire sur le premier écran.",
+      "q": "Google Ads doit-il aller vers ma page d'accueil ou une page de destination ?"
+    },
+    {
+      "a": "Une pour chaque combinaison de service et de zone qui a son propre groupe d'annonces et un contenu réellement différent, comme une offre, un prix, une licence ou une équipe différents. Si seul le nom de la ville changerait, utilisez une page qui liste toutes les zones que vous servez et nommez la ville dans la publicité à la place. Les pages de villes quasi identiques ajoutent de la maintenance et peuvent ressembler à des pages satellites (doorway pages).",
+      "q": "Combien de pages de destination ai-je besoin pour Google Ads ?"
+    },
+    {
+      "a": "Un premier écran qui nomme le service et la zone, montre un point de preuve fort comme une note d'avis ou une licence, et propose un bouton d'appel tactile et un court formulaire. En dessous, expliquez comment fonctionnent les prix ou les estimations, ce qui se passe après un appel, et votre zone de service. Elle doit se charger vite sur les données mobiles et suivre à la fois les appels et les formulaires.",
+      "q": "Qu'est-ce qui fait une bonne page de destination pour une entreprise de services à domicile ?"
+    },
+    {
+      "a": "Souvent oui, avec des limites. La règle modèle 7.1 de l'ABA interdit les communications fausses ou trompeuses, et son commentaire avertit que les résultats passés peuvent créer des attentes injustifiées. Les États ajoutent leurs propres règles sur les témoignages, les avertissements et l'examen de la publicité, et elles varient. Les témoignages doivent aussi être authentiques selon la règle de la FTC. Faites vérifier les règles du barreau de votre État par l'avocat responsable avant de publier. Ceci n'est pas un conseil juridique.",
+      "q": "Les cabinets d'avocats peuvent-ils utiliser des témoignages sur les pages de destination ?"
+    },
+    {
+      "a": "Utilisez les conversions d'appels Google Ads pour les appels depuis le site web, qui affichent un numéro de transfert Google sur votre page et comptent un appel comme une conversion lorsqu'il dure plus qu'une durée minimale que vous définissez. Suivez séparément les appels provenant des éléments d'appel. Pour de meilleures données, enregistrez chaque appel comme un lead dans votre CRM, marquez-le qualifié ou non, et importez ce résultat dans Google Ads.",
+      "q": "Comment suivre les appels téléphoniques depuis une page de destination Google Ads ?"
+    }
+  ],
+  "heading": "Pages de destination Google Ads pour les entreprises de services : construire et tester",
+  "internalLinks": [
+    {
+      "label": "Votre site web ne génère pas de leads ? Un diagnostic",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Suivi des conversions hors ligne pour les entreprises de services",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Pages de zone de service pour les artisans",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    {
+      "label": "Coût des vidéos explicatives pour cabinets d'avocats",
+      "to": "/blog/law-firm-explainer-video-cost"
+    },
+    { "label": "Développement de sites web", "to": "/services/website-development" }
+  ],
+  "intro": "Pourquoi votre page d'accueil est une faible destination publicitaire, combien de pages de destination construire, ce qui va au-dessus de la ligne de flottaison sur mobile, et comment suivre les appels et les formulaires.",
+  "keyTakeaways": [
+    "Envoyez les clics Google Ads vers une page construite pour un service, une zone et une action. Le propre conseil de Google est de choisir une page de destination qui correspond étroitement à la publicité et aux mots-clés et qui reflète l'appel à l'action de la publicité.",
+    "Ne construisez des pages séparées que lorsque le service, l'offre ou le lieu diffère réellement. Les pages de villes quasi identiques peuvent relever de la politique d'abus de pages satellites (doorway abuse) de Google si elles finissent dans la recherche organique.",
+    "Sur mobile, le premier écran a besoin du service et de la zone, d'une ligne de preuve, d'un bouton d'appel tactile et d'un court formulaire.",
+    "Suivez les soumissions de formulaires et les appels comme des conversions, puis importez les leads qualifiés afin que les enchères apprennent des clients, pas des clics.",
+    "Chaque annonceur est couvert par la règle de la FTC sur les témoignages. Les cabinets d'avocats répondent aussi aux règles des États basées sur la règle modèle 7.1 de l'ABA, donc pas de promesses de résultats."
+  ],
+  "keywords": [
+    "page de destination google ads pour entreprise de services",
+    "page de destination ppc pour artisans",
+    "page de destination services à domicile",
+    "page de destination cabinet d'avocats",
+    "page de destination vs page d'accueil pour google ads",
+    "expérience de page de destination google ads"
+  ],
+  "kind": "article",
+  "nav": "Pages de destination Google Ads pour les entreprises de services",
+  "path": "/blog/google-ads-landing-page-service-business",
+  "sections": [
+    {
+      "definition": "Envoyez le trafic Google Ads vers une page de destination construite pour un service, une zone et une action, pas vers votre page d'accueil. La directive de Google est de choisir une page qui correspond étroitement à la publicité et aux mots-clés et qui reflète l'appel à l'action de la publicité. Une page d'accueil sert chaque visiteur, elle correspond donc rarement à une seule recherche.",
+      "heading": "Google Ads doit-il aller vers votre page d'accueil ou une page de destination ?",
+      "paragraphs": [
+        "Une page d'accueil doit servir tout le monde : les anciens clients qui cherchent un numéro de téléphone, les chercheurs d'emploi et les personnes qui comparent les cinq services que vous proposez. Quelqu'un qui a cherché une réparation d'urgence de climatisation à Phoenix veut la preuve que vous faites ce travail, dans cette ville, bientôt. Chaque choix supplémentaire sur une page d'accueil est une chance de plus de partir.",
+        "Google le dit dans ses [conseils sur l'optimisation des publicités et des pages de destination](https://support.google.com/google-ads/answer/6238826?hl=en) : choisissez une page de destination qui correspond étroitement à votre publicité et à vos mots-clés, et reflétez l'appel à l'action de la publicité sur la page. Si la publicité propose une estimation gratuite, le formulaire d'estimation doit être la première chose que le visiteur voit.",
+        "La page affecte aussi la façon dont Google note vos publicités. L'expérience de la page de destination est l'un des trois composants du [Quality Score](https://support.google.com/google-ads/answer/2404197?hl=en), aux côtés du taux de clics attendu et de la pertinence de l'annonce. Google décrit le Quality Score comme un outil de diagnostic et dit qu'il n'est pas une entrée dans l'enchère publicitaire, alors traitez une mauvaise note de page de destination comme un symptôme à enquêter, pas comme un chiffre à manipuler.",
+        "Vous verrez des affirmations en ligne selon lesquelles les pages de destination convertissent un certain nombre de fois mieux que les pages d'accueil. Nous n'avons pas pu retracer un multiplicateur précis jusqu'à une source primaire, nous n'en citerons donc aucun. La comparaison est peu coûteuse à mener dans votre propre compte, et votre propre résultat est celui qui compte."
+      ]
+    },
+    {
+      "definition": "Construisez une page de destination pour chaque combinaison de service et de zone qui a son propre groupe d'annonces et une vraie différence d'offre ou de contenu. Plus de pages n'aide que si chacune est plus utile à la personne qui a cliqué.",
+      "heading": "Un service, une zone, une action : combien de pages vous faut-il",
+      "paragraphs": [
+        "Pour une entreprise de services à domicile, cela peut signifier des pages séparées pour la réparation de chauffe-eau, le débouchage et le remplacement de canalisation d'égout, parce que l'acheteur, l'urgence et le prix diffèrent. Cela ne signifie généralement pas 40 copies de la page de débouchage avec le nom de la ville échangé.",
+        "Les politiques anti-spam de Google définissent l'[abus de pages satellites](https://developers.google.com/search/docs/essentials/spam-policies) comme des pages créées pour se classer sur des requêtes similaires qui conduisent les gens vers des pages intermédiaires moins utiles que la destination finale. L'un des exemples de Google est un ensemble de pages visant des villes ou régions précises qui acheminent les visiteurs vers une seule page. Cette politique concerne la recherche organique, mais les pages réservées aux publicités sont souvent indexées quand même. Beaucoup d'annonceurs définissent les variantes publicitaires en noindex afin qu'elles ne concurrencent pas dans les résultats organiques. Dans tous les cas, chaque page doit valoir la peine d'y atterrir.",
+        "Là où le lieu compte vraiment, faites en sorte que la page le mérite : la zone de service et des délais de réponse réalistes, des photos de projets locaux, des avis locaux, les licences pour cet État ou cette ville, et le stationnement ou les directions si les clients se déplacent. Pour les pages organiques construites pour se classer localement, consultez notre guide sur les [pages de zone de service pour les artisans](/blog/service-area-pages-for-contractors)."
+      ],
+      "table": {
+        "caption": "Combien de pages de destination construire",
+        "headers": ["Situation", "Pages à construire", "Pourquoi"],
+        "rows": [
+          [
+            "Un service central dans une zone métropolitaine",
+            "Une page de destination",
+            "Une seule page bien adaptée peut servir tout le groupe d'annonces"
+          ],
+          [
+            "Plusieurs services avec des acheteurs ou des prix différents",
+            "Une page par service",
+            "Le titre, la preuve et l'offre changent avec le service"
+          ],
+          [
+            "Un service dans plusieurs villes avec la même offre",
+            "Une page listant chaque zone servie, avec la ville nommée dans chaque publicité",
+            "Les copies par ville seraient quasi identiques"
+          ],
+          [
+            "Un service dans des villes avec des licences, des prix ou des équipes différents",
+            "Une page par ville",
+            "Le contenu diffère réellement"
+          ],
+          [
+            "Versions d'urgence et programmées du même service",
+            "Des pages séparées",
+            "Les pages d'urgence mènent avec le téléphone ; les pages programmées mènent avec la réservation"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Correspondance du message : reflétez le mot-clé, l'offre et le lieu de la publicité",
+      "paragraphs": [
+        "La correspondance du message signifie que la page de destination répète ce qui a fait cliquer quelqu'un. La page d'aide de Google donne un exemple de vente au détail : si votre publicité promet des chaussures à -20 %, les acheteurs doivent pouvoir trouver et acheter ces chaussures à ce prix sur la page. Pour une entreprise de services, les éléments équivalents sont le service nommé dans le mot-clé, l'offre dans la publicité et le lieu.",
+        "Voici un exemple travaillé pour un cabinet hypothétique de dommages corporels à Houston. Le groupe d'annonces cible les recherches d'avocat en accident de voiture à Houston. Le titre de la publicité dit « Houston Car Accident Lawyers » et la description propose un examen gratuit du dossier. Le titre de la page de destination doit donc dire avocats en accident de voiture à Houston, le premier écran doit proposer l'examen gratuit du dossier avec un court formulaire et un numéro de téléphone, et la preuve doit concerner les clients d'accidents de voiture plutôt que lister chaque domaine de pratique.",
+        "Groupez les mots-clés par thème afin que chaque groupe d'annonces corresponde à une page. Google recommande de grouper les mots-clés par thème ou par produit plutôt que de les mettre tous dans un seul groupe d'annonces, pour la même raison : plus le mot-clé, la publicité et la page sont proches, plus l'ensemble de l'expérience est pertinent."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Le service du mot-clé apparaît dans le titre de la page",
+            "L'offre de la publicité apparaît sur le premier écran, avec la même formulation et les mêmes conditions",
+            "Le lieu dans la publicité correspond à la zone de service sur la page",
+            "Le numéro de téléphone correspond à l'élément d'appel de la publicité ou au numéro suivi",
+            "Les offres expirées sont retirées des publicités et des pages le même jour"
+          ],
+          "heading": "Une version services à domicile du même contrôle",
+          "paragraphs": [
+            "Prenez une entreprise hypothétique de CVC qui gère un groupe d'annonces pour la réparation de chaudières à Denver, avec une publicité qui mentionne des rendez-vous le jour même et des prix fixés à l'avance. Une page adaptée s'ouvre avec « Réparation de chaudières à Denver », énonce la fenêtre du jour même en termes simples, explique comment le prix fixé à l'avance est établi, et place le bouton d'appel à côté.",
+            "Puis lisez la page comme un client sceptique. Quelque chose sur le premier écran contredit-il la publicité, comme un numéro de téléphone différent, une ligne « nous servons tout le Colorado », ou une offre expirée ? Ces petits décalages sont ce qui pousse les gens à appuyer sur le bouton retour et à cliquer sur la publicité suivante."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Un titre nommant le service et la zone, correspondant à la publicité",
+        "Une ligne sur le résultat et à qui cela s'adresse : propriétaires, conducteurs blessés, petits cabinets",
+        "Un seul point de preuve, comme une note d'avis avec son nombre, les années de licence ou une certification reconnue",
+        "Un bouton d'appel tactile utilisant votre numéro suivi",
+        "Un court formulaire ou un bouton de réservation, avec une note sur le moment où vous répondrez",
+        "Pas de menu de navigation complet en concurrence avec l'appel à l'action",
+        "Les horaires, ou une note « disponible maintenant » si vous prenez les appels urgents"
+      ],
+      "definition": "Sur un téléphone, le premier écran doit répondre à quatre questions : quel service, où, pourquoi vous faire confiance, et comment vous joindre tout de suite.",
+      "heading": "Que doit-il y avoir au-dessus de la ligne de flottaison sur mobile ?",
+      "paragraphs": [
+        "L'aide de Google note que beaucoup de vos clients visiteront sur un appareil mobile, où il est plus difficile de trouver les choses, alors concevez le premier écran mobile avant la version bureau. Sa checklist pour les pages mobiles commence par rendre facile le contact avec vous et la navigation.",
+        "Sous la ligne de flottaison, répondez aux objections que votre équipe entend à chaque appel : comment fonctionnent les prix ou les estimations, ce qui se passe après un contact, la zone de service, toute garantie que vous offrez réellement, et de courtes FAQ. Gardez la navigation légère. Retirer le menu complet du site garde l'attention sur l'action, mais un lien du logo vers l'accueil et un pied de page avec votre adresse et vos politiques aident toujours la confiance."
+      ]
+    },
+    {
+      "heading": "Confiance et conformité : avis, licences et règles de publicité légale",
+      "paragraphs": [
+        "Utilisez de vrais avis, attribués et précis, et affichez les numéros de licence là où votre métier ou votre État l'exige. Les photos de votre vraie équipe et de votre vrai travail battent les images de stock.",
+        "Chaque annonceur américain est couvert par la [règle de la FTC sur les avis et témoignages des consommateurs](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers), en vigueur depuis le 21 octobre 2024. Elle interdit les témoignages faux ou mensongers, les avis non divulgués de personnes internes, les incitations aux avis qui exigent un sentiment particulier, et la suppression d'avis. La FTC note aussi que les témoignages sur votre propre site web sont les vôtres : vous les diffusez, vous ne faites pas que les héberger.",
+        "Les cabinets d'avocats portent une couche supplémentaire. La règle modèle 7.1 de l'ABA dit qu'un avocat ne doit pas faire de communication fausse ou trompeuse sur lui-même ou ses services, et son commentaire avertit que des résultats rapportés honnêtement peuvent quand même tromper s'ils suggèrent que le même résultat est probable sans tenir compte des faits de chaque cas. Un avertissement peut aider. Les règles des États diffèrent, parfois beaucoup : le [commentaire Louisiana Legal Ethics sur la règle 7.1](https://lalegalethics.org/louisiana-rules-of-professional-conduct/article-7-information-about-legal-services/rule-7-1-communications-concerning-a-lawyers-services/) note que les règles de publicité de la Louisiane diffèrent sensiblement du modèle de l'ABA. Faites approuver chaque page de destination par l'avocat responsable et vérifiez les règles du barreau de votre État sur les témoignages, les résultats passés et toute exigence de dépôt ou d'examen.",
+        "Nous avons produit des vidéos explicatives légales et des créations publicitaires pour Affinity Law, et le principe que nous appliquerions à toute page de destination de cabinet d'avocats est le même : expliquer le processus (ce qui se passe après un accident, ce que couvre une consultation) plutôt que promettre des résultats. Cela garde la page utile et dans les règles. Notre guide sur les coûts des vidéos explicatives pour cabinets d'avocats couvre la budgétisation de ce type de contenu. Cette section est une information générale, pas un conseil juridique."
+      ]
+    },
+    {
+      "heading": "Vitesse et expérience de page de destination de Google",
+      "paragraphs": [
+        "L'aide de Google sur le Quality Score décrit l'expérience de la page de destination comme la pertinence et l'utilité de votre page pour les personnes qui cliquent sur votre publicité. La vitesse fait partie de l'utilité. Une page qui prend plusieurs secondes pour afficher le numéro de téléphone sur les données mobiles perd des personnes qui étaient sur le point d'appeler.",
+        "Les pages de destination sont plus faciles à rendre rapides que la plupart des sites, car elles font moins de choses. Utilisez une image principale compressée au lieu d'un carrousel ou d'une vidéo de fond. Chargez les widgets de chat et les outils de heatmap après que la page est interactive, ou supprimez-les. Gardez les scripts tiers à ceux que quelqu'un utilise réellement. Puis vérifiez la page par rapport aux cibles Core Web Vitals de Google, que nous listons dans notre [diagnostic de leads pour les sites de services](/blog/website-not-generating-leads), en utilisant les données de terrain lorsqu'elles existent.",
+        "Testez sur un vrai téléphone de milieu de gamme en données mobiles, pas seulement sur le Wi-Fi du bureau. Surveillez les décalages de mise en page qui déplacent le bouton d'appel pendant le chargement de la page, et les formulaires qui ouvrent le mauvais clavier pour les numéros de téléphone."
+      ]
+    },
+    {
+      "definition": "Suivez trois choses : les soumissions de formulaires, les appels provenant de la publicité elle-même et les appels provenant de la page de destination. Puis renvoyez les leads qualifiés à Google Ads afin que les enchères apprennent quels clics sont devenus des clients.",
+      "heading": "Comment suivre les appels et les formulaires comme des conversions ?",
+      "paragraphs": [
+        "Les soumissions de formulaires sont la partie facile. Déclenchez la conversion lorsque la soumission réussit, sur l'état de remerciement, pas sur le clic du bouton, afin que les soumissions échouées ou invalides ne comptent pas.",
+        "Pour les appels, Google Ads peut [suivre les appels vers un numéro de téléphone sur votre site web](https://support.google.com/google-ads/answer/6095883) en affichant un numéro de transfert Google à la place du vôtre. Les appels peuvent alors être liés aux mots-clés, publicités et campagnes qui les ont générés, et comptés comme des conversions seulement lorsqu'ils durent plus qu'une durée minimale que vous définissez. Les appels provenant des éléments d'appel dans la publicité elle-même sont suivis séparément. Si vous utilisez un outil de suivi d'appels séparé, confirmez qu'il peut envoyer les appels à Google Ads comme des conversions avant de vous engager.",
+        "Un clic sur un numéro de téléphone n'est pas un appel. Comptez-le tout au plus comme un signal secondaire, sinon vous récompenserez des pages qui obtiennent des touches de personnes qui raccrochent.",
+        "L'étape suivante compte plus qu'elle n'en a l'air : marquer dans votre CRM quels leads étaient qualifiés et lesquels sont devenus des clients, puis importer ces résultats dans Google Ads. Nous couvrons la configuration dans le [suivi des conversions hors ligne pour les entreprises de services](/blog/offline-conversion-tracking-service-business)."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Nous écrivons le texte de la publicité et le premier écran de la page de destination dans le même document, côte à côte, avant le début de tout design. Si le titre de la page ne répète pas la promesse de la publicité, cela se voit à l'examen plutôt qu'après la dépense du budget. C'est une petite habitude qui garde l'équipe publicitaire et l'équipe web au travail à partir du même message.",
+        "title": "Côté studio"
+      },
+      "heading": "Que devez-vous tester en A/B en premier ?",
+      "paragraphs": [
+        "La plupart des comptes d'entreprises de services n'ont pas le volume pour des tests fins. Si une page obtient, disons, 30 leads par mois, un test de couleur de bouton devrait durer bien plus longtemps que quiconque ne voudra attendre une réponse fiable. Testez de grandes différences, une à la fois, et menez chacune sur des semaines entières afin que les motifs de semaine et de week-end s'équilibrent.",
+        "Jugez les tests sur les leads qualifiés, pas sur les formulaires bruts remplis. Une offre qui double les soumissions mais remplit le pipeline de personnes hors de votre zone est une perte."
+      ],
+      "table": {
+        "caption": "Un ordre de test sensé pour les pages de destination de services",
+        "headers": ["Test", "Exemple", "Mesurer"],
+        "rows": [
+          [
+            "Offre",
+            "Estimation gratuite vs réduction sur la première visite vs réservation dans la semaine",
+            "Leads qualifiés, pas seulement les formulaires remplis"
+          ],
+          [
+            "Action principale",
+            "Mise en page appel d'abord vs formulaire d'abord",
+            "Appels plus formulaires, répartis par appareil"
+          ],
+          [
+            "Titre",
+            "Service et zone vs titre axé sur le résultat",
+            "Taux de leads et sorties précoces du premier écran"
+          ],
+          [
+            "Preuve",
+            "Extrait d'avis vs licences et garanties vs courte vidéo",
+            "Taux de leads et qualité des leads"
+          ],
+          [
+            "Longueur du formulaire",
+            "Trois champs vs cinq avec une question de qualification",
+            "Taux de complétion et part de leads qualifiés"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Construction sur mesure vs constructeur de pages de destination : quand chacun a du sens",
+      "paragraphs": [
+        "Un constructeur de pages de destination est un bon moyen de tester des offres avant de s'engager dans un design. Une fois que vous savez quelles pages de services et quelles offres fonctionnent, les reconstruire sur votre site principal vous donne le contrôle sur la vitesse, le suivi et la cohérence de la marque.",
+        "Pixel2Tech conçoit et construit des pages de destination et des sites de services complets pour les entreprises américaines. Si vous voulez des pages construites selon cette spécification, avec les appels et les formulaires suivis dès le premier jour, consultez notre [service de développement de sites web](/services/website-development)."
+      ],
+      "table": {
+        "caption": "Constructeur de pages de destination vs pages sur mesure sur votre site",
+        "headers": [
+          "Facteur",
+          "Constructeur de pages de destination",
+          "Construction sur mesure sur votre site"
+        ],
+        "rows": [
+          [
+            "Délai de lancement",
+            "Quelques jours, avec des modèles",
+            "Plus long ; nécessite design et développement"
+          ],
+          [
+            "Structure de coût",
+            "Abonnement continu",
+            "Construction initiale, puis votre hébergement et votre entretien normaux"
+          ],
+          [
+            "Vitesse de la page",
+            "Dépend des modèles et des scripts du constructeur",
+            "Entièrement sous votre contrôle"
+          ],
+          [
+            "Suivi et CRM",
+            "Intégrations intégrées ; les scripts sur mesure peuvent être limités",
+            "Toute configuration dont vous avez besoin, y compris le suivi côté serveur"
+          ],
+          [
+            "Cohérence de la marque",
+            "Facile de s'éloigner du site principal",
+            "Partage le design system de votre site"
+          ],
+          [
+            "Idéal pour",
+            "Tester des offres vite, sans développeur",
+            "Beaucoup de services ou de zones, ou des besoins stricts de vitesse et de conformité"
+          ]
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://support.google.com/google-ads/answer/6238826?hl=en",
+      "label": "Aide Google Ads : Optimisez vos publicités et vos pages de destination"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/2404197?hl=en",
+      "label": "Aide Google Ads : À propos du Quality Score pour les campagnes du Réseau de Recherche"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/6095883",
+      "label": "Aide Google Ads : Suivre les appels vers un numéro de téléphone sur un site web"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "label": "Google Search Central : Politiques anti-spam (abus de pages satellites)"
+    },
+    {
+      "href": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+      "label": "FTC : Règle sur les avis et témoignages des consommateurs, questions et réponses"
+    },
+    {
+      "href": "https://lalegalethics.org/louisiana-rules-of-professional-conduct/article-7-information-about-legal-services/rule-7-1-communications-concerning-a-lawyers-services/",
+      "label": "Louisiana Legal Ethics : Texte et commentaire de la règle 7.1, avec le modèle de l'ABA"
+    }
+  ],
+  "title": "Page de destination Google Ads pour les entreprises de services : comment la construire",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,219 @@
+{
+  "cta": {
+    "body": "Een duidelijk eerste gebruiksgeval, een klein prototype en doordachte technische keuzes kunnen je helpen van verkenning naar een nuttige applicatie te gaan.",
+    "title": "Verander een AI-idee in een praktisch product"
+  },
+  "description": "Verken 15 gratis GitHub-repositories om AI te leren, van Gemini en TensorFlow tot JAX, AI-agents, computer vision en reinforcement learning.",
+  "faqs": [
+    {
+      "a": "Begin met een bron die past bij je doel. Probeer voor generatieve AI het Gemini API Cookbook. Verken voor de basis van machine learning TensorFlow-tutorials of de educatieve bronnen van DeepMind. Begin met één kort voorbeeld en zorg dat je kunt uitleggen wat het doet voordat je verdergaat.",
+      "q": "Welke GitHub-repository is het beste om AI te leren als beginner?"
+    },
+    {
+      "a": "Je kunt inleidende concepten verkennen zonder Python, maar veel praktische AI-repositories gebruiken het. Basis-Python, functies, lijsten en dictionaries maken het veel makkelijker om voorbeelden te draaien en aan te passen. Leer die fundamenten naast een klein project, in plaats van te wachten tot je je expert voelt.",
+      "q": "Moet ik Python kennen voordat ik AI leer?"
+    },
+    {
+      "a": "De hier vermelde repositories zijn openbaar toegankelijk, maar hun softwarelicenties en servicevereisten verschillen. Sommige API-voorbeelden vereisen betaald gebruik of een cloudaccount, en sommige gehoste diensten kunnen kosten met zich meebrengen. Lees de licentie en de installatie-instructies voordat je code gebruikt of cloudresources aanmaakt.",
+      "q": "Zijn GitHub-AI-repositories gratis te gebruiken?"
+    },
+    {
+      "a": "Kies op basis van je doel en huidige ervaring. TensorFlow heeft een breed ecosysteem en leermateriaal. JAX is vooral relevant voor high-performance numeriek rekenen en onderzoeksworkflows. Beginners kunnen beginnen met het framework dat de duidelijkste tutorial heeft voor hun eerste project; je hoeft ze niet allebei tegelijk te leren.",
+      "q": "Moet ik eerst TensorFlow of JAX leren?"
+    },
+    {
+      "a": "Controleer de README, recente releases of commits, openstaande issues, ondersteunde softwareversies en links naar actuele documentatie. Een repository kan nog steeds waardevol zijn om van te leren, ook als hij niet meer actief wordt onderhouden, maar je moet dat weten voordat je erop vertrouwt voor een nieuw product.",
+      "q": "Hoe kan ik zien of een GitHub-repository nog actueel is?"
+    },
+    {
+      "a": "Mogelijk, maar controleer de licentie voor elke repository en elk model, elke dataset of dienst die hij gebruikt. API-voorwaarden, modelvoorwaarden, afhankelijkheden van derden en cloudkosten kunnen apart gelden. Is het beoogde gebruik belangrijk, vraag dan passend juridisch of technisch advies vóór de lancering.",
+      "q": "Kan ik deze repositories gebruiken voor commerciële projecten?"
+    }
+  ],
+  "heading": "Wil je AI beheersen? Begin met deze 15 GitHub-repositories",
+  "internalLinks": [
+    { "label": "Kan AI developers vervangen?", "to": "/blog/can-ai-replace-developers" },
+    { "label": "Onze developmentdiensten", "to": "/services" }
+  ],
+  "intro": "Een praktische gids voor 15 gratis GitHub-repositories om generatieve AI, machine learning, AI-agents, computer vision en reinforcement learning te leren.",
+  "keyTakeaways": [
+    "Kies één repository die past bij je huidige niveau en interesses, in plaats van alles tegelijk te proberen te bestuderen.",
+    "Gebruik uitvoerbare voorbeelden om AI-concepten te verbinden met praktische code.",
+    "Controleer de README van elke repository voor actuele installatiestappen, vereisten en projectstatus."
+  ],
+  "kind": "article",
+  "nav": "15 GitHub-repositories om AI te leren",
+  "path": "/blog/github-repositories-to-learn-ai",
+  "sections": [
+    {
+      "heading": "Je kunt veel AI leren door te bouwen in openbare code",
+      "paragraphs": [
+        "AI beweegt snel. Er verschijnen constant nieuwe modellen, frameworks en tutorials, en het kan moeilijk zijn te zien welke bronnen nuttig zijn voor een beginner en welke jaren ervaring veronderstellen. Het goede nieuws is dat veel AI-teams hun code, leermateriaal en voorbeeldprojecten gratis publiceren. Met GitHub kun je van die bronnen leren door de documentatie te lezen, voorbeelden te draaien en de code zelf te veranderen.",
+        "Het meest effectieve startpunt is geen enorme leeslijst. Het is één praktische vraag die je wilt beantwoorden: Hoe roep ik een generatief AI-model aan? Wat maakt een agent anders dan een chatbot? Hoe leert een neuraal netwerk? De repositories hieronder geven je plekken om die vragen te verkennen, van inleidende notebooks tot onderzoekstools. Sommige zijn beginnersvriendelijk; andere zijn logischer nadat je de basis van Python en machine learning kent."
+      ]
+    },
+    {
+      "heading": "Begin met generatieve AI en open modellen",
+      "paragraphs": [
+        "Wil je applicaties bouwen met taal- en multimodale modellen, begin dan met voorbeelden die het volledige verzoek en antwoord laten zien. Deze bronnen helpen je verder te gaan dan experimenteren met prompts en te begrijpen hoe een applicatie verbindt met een model."
+      ],
+      "subsections": [
+        {
+          "heading": "1. Gemini API Cookbook",
+          "paragraphs": [
+            "Het [Gemini API Cookbook](https://github.com/google-gemini/cookbook) is een verzameling praktische gidsen en voorbeelden voor de Gemini API van Google. Verken prompting, embeddings, function calling, multimodale invoer en andere API-workflows. Draai eerst een quickstart en pas hem daarna aan naar een kleine taak van jezelf."
+          ]
+        },
+        {
+          "heading": "2. Gemma Cookbook",
+          "paragraphs": [
+            "Het [Gemma Cookbook](https://github.com/google-gemma/cookbook) richt zich op de open Gemma-modellen van Google. De voorbeelden kunnen je helpen modelgebruik, aanpassing en implementatie te verkennen. Controleer de README van de repository voor de nieuwste voorbeelden en ondersteunde workflows, want modeltooling kan snel veranderen."
+          ]
+        },
+        {
+          "heading": "3. Generative AI on Google Cloud",
+          "paragraphs": [
+            "De [Generative AI on Google Cloud-repository](https://github.com/GoogleCloudPlatform/generative-ai) brengt notebooks, voorbeeldcode en applicaties samen. Hij is nuttig als je wilt begrijpen hoe generatieve AI-functies binnen cloudworkflows kunnen worden ontwikkeld en beheerd. Sommige voorbeelden vereisen mogelijk een cloudproject of inloggegevens, dus bekijk de installatie-instructies voordat je ze draait."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verken AI-agents en praktische patronen",
+      "paragraphs": [
+        "Een AI-agent combineert een model met instructies, tools of een workflow, zodat hij stappen kan zetten richting een taak. Agentprojecten zijn makkelijker te begrijpen als je begint met een klein voorbeeld en nagaat wat elk onderdeel doet."
+      ],
+      "subsections": [
+        {
+          "heading": "4. Agent Development Kit for Python",
+          "paragraphs": [
+            "De [Agent Development Kit for Python](https://github.com/google/adk-python) is een open-source toolkit voor het bouwen, evalueren en deployen van AI-agents. De documentatie en voorbeelden kunnen Python-developers helpen te leren hoe ze agents definiëren, tools verbinden en resultaten inspecteren. Begin met een voorbeeld met één agent voordat je multi-agentworkflows verkent."
+          ]
+        },
+        {
+          "heading": "5. ADK Recipes",
+          "paragraphs": [
+            "De [ADK Recipes-repository](https://github.com/google/adk-recipes) bevat praktische voorbeelden gebouwd met de Agent Development Kit. Gebruik een recept om te zien hoe een agentproject is georganiseerd, en volg daarna de onderdelen terug naar de relevante frameworkdocumentatie. Behandel voorbeeldcode als een leerstartpunt en bevestig de vereisten voordat je hem aanpast voor productie."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Bouw je basis in machine learning",
+      "paragraphs": [
+        "Frameworks maken het mogelijk nuttige systemen te bouwen, maar een basis in machine learning helpt je te begrijpen waarom die systemen zich gedragen zoals ze doen. Deze bronnen omvatten educatief materiaal, gevestigde frameworks en modelimplementaties."
+      ],
+      "subsections": [
+        {
+          "heading": "6. DeepMind Educational Resources",
+          "paragraphs": [
+            "De [educatieve repository van Google DeepMind](https://github.com/google-deepmind/educational) biedt leerbronnen voor mensen die AI en machine learning verkennen. Gebruik hem om de ideeën achter de code die je elders tegenkomt te versterken, en werk het materiaal door in een tempo waarin je elk concept in je eigen woorden kunt uitleggen."
+          ]
+        },
+        {
+          "heading": "7. TensorFlow",
+          "paragraphs": [
+            "De [TensorFlow-repository](https://github.com/tensorflow/tensorflow) is het thuis van het TensorFlow-framework en een toegangspoort tot de leerbronnen ervan. Ben je nieuw in machine learning, begin dan met een tutorial met een compleet, uitvoerbaar voorbeeld, in plaats van het hele framework in één keer te proberen te begrijpen."
+          ]
+        },
+        {
+          "heading": "8. TensorFlow Models",
+          "paragraphs": [
+            "[TensorFlow Models](https://github.com/tensorflow/models) bevat implementaties en voorbeelden voor machine learning-taken zoals computer vision en taalverwerking. Hij is vooral nuttig zodra je basis-modelcode kunt lezen en wilt bestuderen hoe een oplossing is gestructureerd. Volg de documentatie voor elk model, omdat installatie en afhankelijkheden kunnen verschillen."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ga dieper in JAX en modeltraining",
+      "paragraphs": [
+        "Ben je vertrouwd met Python, arrays en basis-machine learning, dan biedt het JAX-ecosysteem tools voor numeriek rekenen en onderzoek naar neurale netwerken. Deze projecten zijn technischer, maar ze kunnen je helpen de mechanica achter training en optimalisatie te begrijpen."
+      ],
+      "subsections": [
+        {
+          "heading": "9. JAX",
+          "paragraphs": [
+            "[JAX](https://github.com/jax-ml/jax) biedt tools voor high-performance numeriek rekenen, inclusief automatische differentiatie en transformaties die functies kunnen compileren of vectoriseren. Werk een inleidend voorbeeld door voordat je het voor een groter model gebruikt, zodat je begrijpt hoe de bewerkingen verschillen van een standaard NumPy-workflow."
+          ]
+        },
+        {
+          "heading": "10. Flax",
+          "paragraphs": [
+            "[Flax](https://github.com/google/flax) biedt bibliotheken en tools voor neurale netwerken binnen het JAX-ecosysteem. De voorbeelden kunnen je helpen te zien hoe modellen worden gedefinieerd en getraind. Leer eerst de basisstructuur van een neuraal netwerk, en gebruik daarna een Flax-voorbeeld om die concepten te verbinden met de implementatie."
+          ]
+        },
+        {
+          "heading": "11. Optax",
+          "paragraphs": [
+            "[Optax](https://github.com/google-deepmind/optax) is een bibliotheek voor gradiëntverwerking en optimalisatie voor JAX. Optimizers beïnvloeden hoe de parameters van een model tijdens de training veranderen, dus deze repository is het nuttigst zodra je de basis van lossfuncties, gradiënten en trainingsloops begrijpt."
+          ]
+        },
+        {
+          "heading": "12. Deep Learning Tuning Playbook",
+          "paragraphs": [
+            "Het [Deep Learning Tuning Playbook](https://github.com/google-research/tuning_playbook) legt een systematische aanpak uit om deep learning-experimenten te verbeteren. De praktische richtlijnen kunnen je helpen te plannen wat je verandert, runs te vergelijken en te vermijden dat je conclusies trekt uit slecht gecontroleerde experimenten. Het proces is nuttig over frameworks heen, niet alleen in één codebase."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Oefen met cloud, vision en reinforcement learning",
+      "paragraphs": [
+        "Heb je een paar fundamenten verkend, kies dan een projectgebied dat je motiveert. Cloudworkflows, interactieve computer vision en reinforcement learning bieden elk een andere manier om toe te passen wat je hebt geleerd."
+      ],
+      "subsections": [
+        {
+          "heading": "13. Vertex AI Samples",
+          "paragraphs": [
+            "[Vertex AI Samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) biedt codevoorbeelden en notebooks voor machine learning-workflows op Google Cloud. Blader op taak en kies één voorbeeld met duidelijke installatiestappen. Sommige notebooks gebruiken mogelijk factureerbare cloudresources, dus controleer de vermelde vereisten en kosten voordat je diensten start."
+          ]
+        },
+        {
+          "heading": "14. MediaPipe",
+          "paragraphs": [
+            "[MediaPipe](https://github.com/google-ai-edge/mediapipe) biedt aanpasbare machine learning-oplossingen voor live en streaming media. Het is een sterke optie als je iets interactiefs wilt bouwen met vision-, audio- of andere media-invoer. Begin met een taakvoorbeeld dat draait op een apparaat of platform dat je al gebruikt."
+          ]
+        },
+        {
+          "heading": "15. Dopamine",
+          "paragraphs": [
+            "[Dopamine](https://github.com/google/dopamine) is een onderzoeksframework voor reinforcement learning. Reinforcement learning bestudeert hoe een agent beslissingen kan leren door interactie en feedback. Dit onderwerp heeft een steilere leercurve, dus het helpt om basis-machine learning en leren op basis van beloningen te begrijpen voordat je in de experimenten duikt."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Begin met één voorbeeld en één leerdoel.",
+        "Controleer licenties, installatievereisten en of de repository actief wordt onderhouden.",
+        "Vermijd het toevoegen van inloggegevens of privégegevens aan openbare notebooks en repositories.",
+        "Maak één verandering tegelijk, zodat je het resultaat kunt interpreteren."
+      ],
+      "heading": "Een eenvoudige manier om van een GitHub-project te leren",
+      "paragraphs": [
+        "Kies één repository die past bij je doel. Lees de README, bevestig de installatiestappen en draai daarna één voorbeeld precies zoals gedocumenteerd. Zodra het werkt, verander je één invoer, prompt of configuratie tegelijk en observeer je het resultaat. Dit verandert bladeren in een experiment en maakt het makkelijker te begrijpen wat een verandering veroorzaakte.",
+        "Houd een kort leerlogboek bij: wat je probeerde, wat er gebeurde en wat je nog steeds niet begrijpt. Bouw als je er klaar voor bent een klein project dat een echt probleem voor je oplost. Een afgemaakt, bescheiden project leert meer dan een map vol halfgelezen notebooks — en het geeft je een concrete manier om te laten zien wat je hebt geleerd."
+      ]
+    },
+    {
+      "heading": "Veelgestelde vragen",
+      "paragraphs": [
+        "Een paar praktische antwoorden kunnen je helpen te kiezen waar je begint en wat je van deze bronnen kunt verwachten."
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://github.com/google-gemini/cookbook", "label": "Google Gemini API Cookbook" },
+    {
+      "href": "https://github.com/google-deepmind/educational",
+      "label": "Google DeepMind educatieve bronnen"
+    },
+    {
+      "href": "https://github.com/google/adk-python",
+      "label": "Google Agent Development Kit for Python"
+    }
+  ],
+  "title": "15 GitHub-repositories om AI te leren (gratis bronnen)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

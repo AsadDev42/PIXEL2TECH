@@ -1,0 +1,174 @@
+{
+  "cta": {
+    "body": "由顧客問題入手，描繪工作流程，並選擇適合將使用它的人的技術。",
+    "title": "正在為你的企業建立 AI 產品？"
+  },
+  "description": "認識 10 間在保安、車隊安全、衛星、金融等領域工作的都柏林 AI 初創企業，融資數字已與已發布來源核對。",
+  "disclosure": "公司和融資資料於 2026 年 10 月 30 日核對。融資數字是經四捨五入的公開報告和數據庫估計，並非經審核的帳目。部分指累計融資，部分指某次已披露的融資輪次；相關分別已在適當處指出。這是一份精選名單，並非都柏林融資最多的十間 AI 公司的排名。",
+  "faqs": [
+    {
+      "a": "不是。這是一份涵蓋數個 AI 類別的十間公司精選名單，並非嚴格的融資排名。Dealroom 的都柏林 AI 名單包括其他報告總額更大的公司，其分類和數字會隨檔案更新而改變。",
+      "q": "這是都柏林融資最多的十間 AI 初創企業嗎？"
+    },
+    {
+      "a": "公開數字由數百萬美元或歐元到數億不等。Tines 報告已籌集約 2.72 億美元，而本文其他公司披露的總額或具體輪次較小。數字經四捨五入並使用不同的報告方法，所以不應把它們相加作為經審核的生態系統總額。",
+      "q": "這些都柏林 AI 初創企業籌集了多少資金？"
+    },
+    {
+      "a": "名單專注於以都柏林為基地或在都柏林創立的公司，但團隊地點和公司結構可以演變。請查看每間公司目前的網站，了解其最新的辦公室和營運足跡。",
+      "q": "十間公司的總部都在都柏林嗎？"
+    },
+    {
+      "a": "Bronto 從事可觀測性和日誌數據，TensorX 從事 AI 推理基礎設施，Jentic 則把 AI 代理連接到 API 和軟件系統。Dubsof 也專注於把 AI 整合到商業工作流程的基礎設施。",
+      "q": "哪些都柏林 AI 初創企業專注於 AI 基礎設施？"
+    },
+    {
+      "a": "Dealroom 維護一份不斷變化的都柏林人工智能初創企業目錄。它的分類和融資估計是有用的探索工具，但當你需要確認某個具體數字時，請核對公司公告和其他來源。",
+      "q": "在哪裏可以找到更多都柏林 AI 初創企業？"
+    },
+    {
+      "a": "本文專注於與都柏林有關的公司。愛爾蘭在其他城市和地區也有 AI 和技術公司，所以一份全國指南會包括更廣泛的初創企業和以研究為主導的企業。",
+      "q": "這份名單只限都柏林，還是涵蓋整個愛爾蘭？"
+    }
+  ],
+  "heading": "10 間值得認識的都柏林 AI 初創企業（及其報告融資）",
+  "internalLinks": [
+    { "label": "探索更多 AI 文章", "to": "/blog" },
+    { "label": "我們的開發服務", "to": "/services" }
+  ],
+  "intro": "認識 10 間在保安、車隊安全、衛星、金融、可觀測性等領域工作的都柏林 AI 初創企業——融資數字已與已發布來源核對。",
+  "keyTakeaways": [
+    "都柏林的 AI 初創企業版圖涵蓋保安、工作場所安全、太空、金融、軟件基礎設施和消費者研究。",
+    "公開融資總額在不同來源之間有差異；報告數字應被視為快照，而不是精確排名。",
+    "這些公司中有數間正在為具體行業建立基礎設施和應用 AI 產品，而不是通用聊天機械人。"
+  ],
+  "kind": "article",
+  "nav": "都柏林 AI 初創企業",
+  "path": "/blog/dublin-ai-startups-funding",
+  "sections": [
+    {
+      "heading": "都柏林的 AI 版圖比聊天機械人更廣",
+      "paragraphs": [
+        "當人們談論 AI 初創企業時，對話往往直接去到聊天機械人和大型語言模型。都柏林的初創企業生態系統講述了一個更廣的故事。公司正把機器學習應用於保安工作流程、車隊營運、工作場所安全、衛星影像、財務管理、軟件基礎設施和市場研究。",
+        "以下是十間以都柏林為基地或在都柏林創立、值得認識的公司。這份選擇旨在作為不同種類應用 AI 的快照，並非權威排名。融資數字由 2026 年 10 月 30 日核對的公開公司公告和初創企業數據庫四捨五入而來。不同來源對已披露輪次的計算方式可能不同，部分總額包括增長投資，所以請把每個數字視為有用的指引，而不是經審核的數字。"
+      ]
+    },
+    {
+      "heading": "10 間值得認識的都柏林 AI 初創企業",
+      "paragraphs": [
+        "這些公司在不同的市場工作，但它們共同專注於在具體的營運環境中讓 AI 發揮作用。在下面探索它們的產品和融資說明。"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Tines — 為保安和 IT 而設的 AI 工作流程",
+          "paragraphs": [
+            "[Tines](https://www.tines.com/) 幫助團隊為保安和 IT 營運建立和運行工作流程。其平台把自動化與 AI 功能結合，為技術團隊提供一種在其工具之間協調重複工作的方法。Tines 在 2025 年宣布 1.25 億美元 C 輪融資，令其報告的已籌集資本總額達到約 2.72 億美元。[融資公告](https://www.prnewswire.com/news-releases/tines-secures-125m-in-series-c-financing-bringing-total-valuation-to-1-125b-302372726.html)。"
+          ]
+        },
+        {
+          "heading": "2. CameraMatics — AI 車隊安全",
+          "paragraphs": [
+            "[CameraMatics](https://www.cameramatics.com/) 使用視像遙測和車隊智能，幫助營運商改善車輛安全和日常車隊管理。該公司在 2026 年 6 月宣布高達 4,900 萬歐元的增長投資。公開數據庫報告其總融資約為 6,700 萬至 7,200 萬美元，視來源和換算而定。[公司公告](https://www.cameramatics.com/resources/cameramatics-secures-up-to-e49m-investment/)。"
+          ]
+        },
+        {
+          "heading": "3. Protex AI — 為工作場所安全而設的電腦視覺",
+          "paragraphs": [
+            "[Protex AI](https://www.protex.ai/) 分析現有攝影機的視像，幫助工作場所安全團隊識別風險並了解事故模式。該公司形容其產品為 AI 安全平台，並報告至今已籌集約 5,400 萬美元。這令它成為這個精選組別中較大的融資故事之一。[公司資料](https://www.protex.ai/company)。"
+          ]
+        },
+        {
+          "heading": "4. Ubotica Technologies — 太空邊緣 AI",
+          "paragraphs": [
+            "[Ubotica Technologies](https://www.ubotica.com/) 為衛星開發機載 AI，幫助在更接近收集地點處理地球觀測數據。在 2026 年 6 月，這間愛爾蘭太空技術公司宣布 1,100 萬美元融資輪次，以擴展其實時衛星智能工作。Dealroom 追蹤其總融資約為 1,500 萬美元。[最新輪次公告](https://www.ubotica.com/news/orbital-ai-pioneer-ubotica-raises-11-million-to-scale-real-time-maritime-intelligence-from-space)。"
+          ]
+        },
+        {
+          "heading": "5. Bronto — AI 原生可觀測性和日誌數據",
+          "paragraphs": [
+            "[Bronto](https://bronto.io/) 正在建立一個大規模可觀測性的日誌數據平台。它的焦點是工程團隊用來調查其軟件正在做甚麼的基礎設施，包括在 AI 時代。這間在都柏林創立的公司在 2025 年宣布 1,400 萬美元種子輪融資。[Bronto 的融資公告](https://bronto.io/blog/announcing-our-14m-seed-fundraising)。"
+          ]
+        },
+        {
+          "heading": "6. Seapoint — 為初創企業而設的 AI 原生財務之家",
+          "paragraphs": [
+            "[Seapoint](https://www.seapoint.co/) 為初創企業把財務自動化、報告和財務產品結合在一起。該公司表示至今已籌集 1,000 萬歐元，包括 750 萬歐元種子輪。其產品連接財務資訊，讓創辦人能更清晰地了解其業務並採取行動。[關於 Seapoint](https://www.seapoint.co/about-us)。"
+          ]
+        },
+        {
+          "heading": "7. TensorX — 為 AI 推理而設的專用基礎設施",
+          "paragraphs": [
+            "[TensorX](https://tensorx.ai/) 正在專用的歐洲 GPU 容量上開發 AI 推理基礎設施。它的賣點集中於效能和數據主權：機構可以在歐盟為基地的基礎設施環境內運行 AI 工作負載。Dealroom 列出約 1,000 萬美元融資，是經四捨五入的數據庫估計。[關於 TensorX](https://tensorx.ai/about/)。"
+          ]
+        },
+        {
+          "heading": "8. Dubsof — 自訂 AI 工作流程和軟件基礎設施",
+          "paragraphs": [
+            "[Dubsof](https://www.dubsof.com/) 幫助機構建立專門的軟件基礎設施，把 AI 整合到現有流程中。這間都柏林初創企業在 2026 年 10 月宣布 650 萬美元種子輪融資。它的故事反映企業面對的一個實際挑戰：有用的 AI 往往需要與團隊已在使用的系統和工作流程連接。[The Irish Times 的融資報道](https://www.irishtimes.com/business/2026/10/13/dublin-ai-start-up-dubsof-raises-more-than-5m-in-round-led-by-blueyard-capital/)。"
+          ]
+        },
+        {
+          "heading": "9. Bounce Insights — AI 消費者研究",
+          "paragraphs": [
+            "[Bounce Insights](https://www.bounceinsights.com/) 幫助品牌研究消費者行為、測試想法，並了解人們對產品和推廣活動的反應。該公司在問卷設計和分析中使用 AI，配合消費者小組和研究專業知識。都柏林聖三一學院報告，Bounce 自 2019 年以來已籌集超過 650 萬歐元。[Trinity Innovation 檔案](https://www.tcd.ie/innovation/news-and-events/stories-and-impacts/launchbox-alumni-bounce-insights/)。"
+          ]
+        },
+        {
+          "heading": "10. Jentic — 把 AI 代理連接到 API",
+          "paragraphs": [
+            "[Jentic](https://jentic.com/) 正在建立一個整合層，幫助 AI 代理連接到軟件和 API。目標是讓代理透過一個更有結構和受管治的層面與商業系統互動。Jentic 在 2024 年底宣布 400 萬歐元 pre-seed 輪次；之後的公司資料形容其 pre-seed 融資約為 450 萬美元。[Jentic 新聞資料](https://jentic.com/blog/press)。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "這些公司揭示了都柏林的 AI 機會甚麼",
+      "paragraphs": [
+        "這個組別指出三個有用的模式。第一，AI 正被應用於已有清晰負責人和可量度成本的工作：保安營運、車隊事故、財務管理和消費者研究。第二，底層基礎設施很重要。Bronto、TensorX 和 Jentic 等公司正在從事幫助 AI 產品運作、擴展或連接到其他軟件的系統。第三，愛爾蘭創立的團隊正在處理專門領域，由衛星數據到工作場所安全，領域知識與模型選擇同樣重要。",
+        "融資總額吸引注意，但它們只講述一間公司故事的一部分。一輪融資可以支持招聘、產品開發或擴張；它本身並不證明產品與市場契合或長期成功。如需更清晰的圖像，請看一間公司銷售甚麼、誰使用它、它解決甚麼問題，以及它如何隨 AI 能力改變而調整其產品。"
+      ]
+    },
+    {
+      "heading": "關於融資數字的說明",
+      "paragraphs": [
+        "本文的數字來自公司公告、已發布報道和初創企業數據庫。不同來源並不總是使用相同的總融資定義：部分包括債務或增長投資，其他則只顯示已披露的創投輪次。貨幣換算也會隨時間改變。因此，我們把數字標示為報告金額，避免把它們呈現為精確的排行榜，並連結到可用的來源，讓讀者能核對背後的背景。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://dealroom.co/lists/artificial-intelligence-startups-dublin/",
+      "label": "Dealroom：都柏林人工智能初創企業（2026 年 10 月 22 日更新）"
+    },
+    {
+      "href": "https://www.prnewswire.com/news-releases/tines-secures-125m-in-series-c-financing-bringing-total-valuation-to-1-125b-302372726.html",
+      "label": "Tines：1.25 億美元 C 輪融資和已籌集資本總額"
+    },
+    {
+      "href": "https://www.cameramatics.com/resources/cameramatics-secures-up-to-e49m-investment/",
+      "label": "CameraMatics：高達 4,900 萬歐元增長投資"
+    },
+    { "href": "https://www.protex.ai/company", "label": "Protex AI：公司概覽和至今融資" },
+    {
+      "href": "https://www.ubotica.com/news/orbital-ai-pioneer-ubotica-raises-11-million-to-scale-real-time-maritime-intelligence-from-space",
+      "label": "Ubotica：1,100 萬美元融資輪次"
+    },
+    {
+      "href": "https://bronto.io/blog/announcing-our-14m-seed-fundraising",
+      "label": "Bronto：1,400 萬美元種子輪融資"
+    },
+    { "href": "https://www.seapoint.co/about-us", "label": "Seapoint：融資和產品概覽" },
+    {
+      "href": "https://www.irishtimes.com/business/2026/10/13/dublin-ai-start-up-dubsof-raises-more-than-5m-in-round-led-by-blueyard-capital/",
+      "label": "Dubsof：The Irish Times 的融資報道"
+    },
+    {
+      "href": "https://www.tcd.ie/innovation/news-and-events/stories-and-impacts/launchbox-alumni-bounce-insights/",
+      "label": "Bounce Insights：Trinity Innovation 檔案"
+    },
+    { "href": "https://jentic.com/blog/press", "label": "Jentic：公司新聞資料" }
+  ],
+  "title": "10 間值得認識的都柏林 AI 初創企業（融資與業務）",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

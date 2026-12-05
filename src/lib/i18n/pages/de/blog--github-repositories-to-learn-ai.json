@@ -1,0 +1,219 @@
+{
+  "cta": {
+    "body": "Ein klarer erster Anwendungsfall, ein kleiner Prototyp und durchdachte technische Entscheidungen können Ihnen helfen, von der Erkundung zu einer nützlichen Anwendung zu gelangen.",
+    "title": "Verwandeln Sie eine KI-Idee in ein praktisches Produkt"
+  },
+  "description": "Entdecken Sie 15 kostenlose GitHub-Repositories zum Lernen von KI, von Gemini und TensorFlow bis JAX, KI-Agenten, Computer Vision und Reinforcement Learning.",
+  "faqs": [
+    {
+      "a": "Beginnen Sie mit einer Ressource, die zu Ihrem Ziel passt. Für generative KI versuchen Sie das Gemini API Cookbook. Für Grundlagen des maschinellen Lernens entdecken Sie TensorFlow-Tutorials oder DeepMinds Bildungsressourcen. Beginnen Sie mit einem kurzen Beispiel und stellen Sie sicher, dass Sie erklären können, was es tut, bevor Sie weitermachen.",
+      "q": "Welches GitHub-Repository ist am besten, um als Anfänger KI zu lernen?"
+    },
+    {
+      "a": "Sie können einführende Konzepte ohne Python erkunden, aber viele praktische KI-Repositories verwenden es. Grundlegendes Python, Funktionen, Listen und Dictionaries werden es viel einfacher machen, Beispiele auszuführen und anzupassen. Lernen Sie diese Grundlagen neben einem kleinen Projekt, statt zu warten, bis Sie sich als Experte fühlen.",
+      "q": "Muss ich Python kennen, bevor ich KI lerne?"
+    },
+    {
+      "a": "Die hier aufgelisteten Repositories sind öffentlich zugänglich, aber ihre Softwarelizenzen und Service-Anforderungen unterscheiden sich. Einige API-Beispiele brauchen bezahlte Nutzung oder ein Cloud-Konto, und einige gehostete Dienste können Kosten verursachen. Lesen Sie die Lizenz und die Setup-Anweisungen, bevor Sie Code verwenden oder Cloud-Ressourcen erstellen.",
+      "q": "Sind GitHub-KI-Repositories kostenlos nutzbar?"
+    },
+    {
+      "a": "Wählen Sie basierend auf Ihrem Ziel und Ihrer aktuellen Erfahrung. TensorFlow hat ein breites Ökosystem und Lernmaterialien. JAX ist besonders relevant für Hochleistungs-numerisches Rechnen und Forschungs-Workflows. Anfänger können mit dem Framework beginnen, das das klarste Tutorial für ihr erstes Projekt hat; Sie müssen nicht beide zugleich lernen.",
+      "q": "Sollte ich zuerst TensorFlow oder JAX lernen?"
+    },
+    {
+      "a": "Prüfen Sie seine README, jüngste Releases oder Commits, offene Issues, unterstützte Softwareversionen und Links zu aktueller Dokumentation. Ein Repository kann für das Lernen weiterhin wertvoll sein, auch wenn es nicht mehr aktiv gepflegt wird, aber Sie sollten das wissen, bevor Sie sich für ein neues Produkt darauf verlassen.",
+      "q": "Wie erkenne ich, ob ein GitHub-Repository noch aktuell ist?"
+    },
+    {
+      "a": "Möglicherweise, aber prüfen Sie die Lizenz für jedes Repository und jedes Modell, jeden Datensatz oder Dienst, den es nutzt. API-Bedingungen, Modellbedingungen, Drittanbieter-Abhängigkeiten und Cloud-Kosten können separat gelten. Wenn der beabsichtigte Einsatz wichtig ist, holen Sie vor dem Launch geeigneten rechtlichen oder technischen Rat ein.",
+      "q": "Kann ich diese Repositories für kommerzielle Projekte nutzen?"
+    }
+  ],
+  "heading": "KI beherrschen? Beginnen Sie mit diesen 15 GitHub-Repositories",
+  "internalLinks": [
+    { "label": "Kann KI Entwickler ersetzen?", "to": "/blog/can-ai-replace-developers" },
+    { "label": "Unsere Entwicklungsleistungen", "to": "/services" }
+  ],
+  "intro": "Ein praktischer Leitfaden zu 15 kostenlosen GitHub-Repositories zum Lernen von generativer KI, maschinellem Lernen, KI-Agenten, Computer Vision und Reinforcement Learning.",
+  "keyTakeaways": [
+    "Wählen Sie ein Repository, das zu Ihrem aktuellen Niveau und Ihren Interessen passt, statt zu versuchen, alles auf einmal zu studieren.",
+    "Verwenden Sie lauffähige Beispiele, um KI-Konzepte mit praktischem Code zu verbinden.",
+    "Prüfen Sie die README jedes Repositorys für aktuelle Setup-Schritte, Anforderungen und Projektstatus."
+  ],
+  "kind": "article",
+  "nav": "GitHub-Repositories zum KI-Lernen",
+  "path": "/blog/github-repositories-to-learn-ai",
+  "sections": [
+    {
+      "heading": "Sie können viel KI lernen, indem Sie in öffentlichem Code bauen",
+      "paragraphs": [
+        "KI bewegt sich schnell. Neue Modelle, Frameworks und Tutorials erscheinen ständig, und es kann schwer sein zu erkennen, welche Ressourcen für einen Anfänger nützlich sind und welche Jahre an Erfahrung voraussetzen. Die gute Nachricht ist, dass viele KI-Teams ihren Code, ihre Lernmaterialien und Beispielprojekte kostenlos veröffentlichen. GitHub lässt Sie aus diesen Ressourcen lernen, indem Sie die Dokumentation lesen, Beispiele ausführen und den Code selbst ändern.",
+        "Der effektivste Ausgangspunkt ist keine riesige Leseliste. Er ist eine praktische Frage, die Sie beantworten möchten: Wie rufe ich ein generatives KI-Modell auf? Was unterscheidet einen Agenten von einem Chatbot? Wie lernt ein neuronales Netz? Die Repositories unten geben Ihnen Orte, diese Fragen zu erkunden, von einführenden Notebooks bis zu Forschungs-Tools. Einige sind anfängerfreundlich; andere ergeben mehr Sinn, nachdem Sie die Grundlagen von Python und maschinellem Lernen kennen."
+      ]
+    },
+    {
+      "heading": "Beginnen Sie mit generativer KI und offenen Modellen",
+      "paragraphs": [
+        "Wenn Sie Anwendungen mit Sprach- und multimodalen Modellen bauen möchten, beginnen Sie mit Beispielen, die die vollständige Anfrage und Antwort zeigen. Diese Ressourcen helfen Ihnen, über Prompt-Experimente hinauszugehen und zu verstehen, wie sich eine Anwendung mit einem Modell verbindet."
+      ],
+      "subsections": [
+        {
+          "heading": "1. Gemini API Cookbook",
+          "paragraphs": [
+            "Das [Gemini API Cookbook](https://github.com/google-gemini/cookbook) ist eine Sammlung praktischer Leitfäden und Beispiele für Googles Gemini API. Entdecken Sie Prompting, Embeddings, Function Calling, multimodale Eingaben und andere API-Workflows. Führen Sie zuerst einen Quickstart aus und passen Sie ihn dann an eine kleine eigene Aufgabe an."
+          ]
+        },
+        {
+          "heading": "2. Gemma Cookbook",
+          "paragraphs": [
+            "Das [Gemma Cookbook](https://github.com/google-gemma/cookbook) konzentriert sich auf Googles offene Gemma-Modelle. Seine Beispiele können Ihnen helfen, Modellnutzung, Anpassung und Implementierung zu erkunden. Prüfen Sie die README des Repositorys für die neuesten Beispiele und unterstützten Workflows, da sich Modell-Tooling schnell ändern kann."
+          ]
+        },
+        {
+          "heading": "3. Generative AI on Google Cloud",
+          "paragraphs": [
+            "Das [Repository Generative AI on Google Cloud](https://github.com/GoogleCloudPlatform/generative-ai) bringt Notebooks, Beispielcode und Anwendungen zusammen. Es ist nützlich, wenn Sie verstehen möchten, wie generative KI-Funktionen innerhalb von Cloud-Workflows entwickelt und verwaltet werden können. Einige Beispiele können ein Cloud-Projekt oder Zugangsdaten erfordern, also überprüfen Sie die Setup-Anweisungen, bevor Sie sie ausführen."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Entdecken Sie KI-Agenten und praktische Muster",
+      "paragraphs": [
+        "Ein KI-Agent kombiniert ein Modell mit Anweisungen, Tools oder einem Workflow, damit er Schritte auf eine Aufgabe zu unternehmen kann. Agenten-Projekte sind leichter zu verstehen, wenn Sie mit einem kleinen Beispiel beginnen und nachverfolgen, was jede Komponente tut."
+      ],
+      "subsections": [
+        {
+          "heading": "4. Agent Development Kit for Python",
+          "paragraphs": [
+            "Das [Agent Development Kit for Python](https://github.com/google/adk-python) ist ein Open-Source-Toolkit zum Bauen, Bewerten und Bereitstellen von KI-Agenten. Seine Dokumentation und Beispiele können Python-Entwicklern helfen zu lernen, wie man Agenten definiert, Tools verbindet und Ergebnisse prüft. Beginnen Sie mit einem Einzel-Agenten-Beispiel, bevor Sie Multi-Agenten-Workflows erkunden."
+          ]
+        },
+        {
+          "heading": "5. ADK Recipes",
+          "paragraphs": [
+            "Das [Repository ADK Recipes](https://github.com/google/adk-recipes) enthält praktische Beispiele, die mit dem Agent Development Kit gebaut wurden. Verwenden Sie ein Rezept, um zu sehen, wie ein Agenten-Projekt organisiert ist, und folgen Sie dann seinen Komponenten zurück zur relevanten Framework-Dokumentation. Behandeln Sie Beispielcode als Lern-Ausgangspunkt und bestätigen Sie seine Anforderungen, bevor Sie ihn für die Produktion anpassen."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Bauen Sie Ihre Grundlagen des maschinellen Lernens",
+      "paragraphs": [
+        "Frameworks machen es möglich, nützliche Systeme zu bauen, aber ein Fundament im maschinellen Lernen hilft Ihnen zu verstehen, warum sich diese Systeme so verhalten, wie sie es tun. Diese Ressourcen umfassen Bildungsmaterial, etablierte Frameworks und Modellimplementierungen."
+      ],
+      "subsections": [
+        {
+          "heading": "6. DeepMind Educational Resources",
+          "paragraphs": [
+            "[Google DeepMinds Bildungs-Repository](https://github.com/google-deepmind/educational) bietet Lernressourcen für Menschen, die KI und maschinelles Lernen erkunden. Verwenden Sie es, um die Ideen hinter dem Code zu stärken, dem Sie anderswo begegnen, und arbeiten Sie das Material in einem Tempo durch, das Ihnen erlaubt, jedes Konzept in Ihren eigenen Worten zu erklären."
+          ]
+        },
+        {
+          "heading": "7. TensorFlow",
+          "paragraphs": [
+            "Das [TensorFlow-Repository](https://github.com/tensorflow/tensorflow) ist das Zuhause des TensorFlow-Frameworks und ein Tor zu seinen Lernressourcen. Wenn Sie neu im maschinellen Lernen sind, beginnen Sie mit einem Tutorial, das ein vollständiges, lauffähiges Beispiel enthält, statt zu versuchen, das gesamte Framework auf einmal zu verstehen."
+          ]
+        },
+        {
+          "heading": "8. TensorFlow Models",
+          "paragraphs": [
+            "[TensorFlow Models](https://github.com/tensorflow/models) umfasst Implementierungen und Beispiele für Aufgaben des maschinellen Lernens wie Computer Vision und Sprachverarbeitung. Es ist besonders nützlich, sobald Sie grundlegenden Modellcode lesen können und studieren möchten, wie eine Lösung strukturiert ist. Folgen Sie der Dokumentation für jedes Modell, da Setup und Abhängigkeiten differieren können."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Gehen Sie tiefer in JAX und Modelltraining",
+      "paragraphs": [
+        "Wenn Sie sich mit Python, Arrays und grundlegendem maschinellem Lernen wohlfühlen, bietet das JAX-Ökosystem Tools für numerisches Rechnen und neuronale Netzforschung. Diese Projekte sind technischer, aber sie können Ihnen helfen, die Mechanik hinter Training und Optimierung zu verstehen."
+      ],
+      "subsections": [
+        {
+          "heading": "9. JAX",
+          "paragraphs": [
+            "[JAX](https://github.com/jax-ml/jax) bietet Tools für Hochleistungs-numerisches Rechnen, einschließlich automatischer Differenzierung und Transformationen, die Funktionen kompilieren oder vektorisieren können. Arbeiten Sie ein einführendes Beispiel durch, bevor Sie es für ein größeres Modell verwenden, damit Sie verstehen, wie sich seine Operationen von einem Standard-NumPy-Workflow unterscheiden."
+          ]
+        },
+        {
+          "heading": "10. Flax",
+          "paragraphs": [
+            "[Flax](https://github.com/google/flax) bietet neuronale Netz-Bibliotheken und Tools innerhalb des JAX-Ökosystems. Seine Beispiele können Ihnen helfen zu sehen, wie Modelle definiert und trainiert werden. Lernen Sie zuerst die Grundstruktur eines neuronalen Netzes und verwenden Sie dann ein Flax-Beispiel, um diese Konzepte mit der Implementierung zu verbinden."
+          ]
+        },
+        {
+          "heading": "11. Optax",
+          "paragraphs": [
+            "[Optax](https://github.com/google-deepmind/optax) ist eine Bibliothek für Gradientenverarbeitung und Optimierung für JAX. Optimierer beeinflussen, wie sich die Parameter eines Modells während des Trainings ändern, also ist dieses Repository am nützlichsten, sobald Sie die Grundlagen von Verlustfunktionen, Gradienten und Trainingsschleifen verstehen."
+          ]
+        },
+        {
+          "heading": "12. Deep Learning Tuning Playbook",
+          "paragraphs": [
+            "Das [Deep Learning Tuning Playbook](https://github.com/google-research/tuning_playbook) erklärt einen systematischen Ansatz zur Verbesserung von Deep-Learning-Experimenten. Seine praktische Anleitung kann Ihnen helfen zu planen, was Sie ändern, Läufe zu vergleichen und zu vermeiden, Schlüsse aus schlecht kontrollierten Experimenten zu ziehen. Der Prozess ist über Frameworks hinweg nützlich, nicht nur in einer Codebasis."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Üben Sie mit Cloud, Vision und Reinforcement Learning",
+      "paragraphs": [
+        "Sobald Sie einige Grundlagen erkundet haben, wählen Sie einen Projektbereich, der Sie motiviert. Cloud-Workflows, interaktive Computer Vision und Reinforcement Learning bieten jeweils eine andere Weise, das Gelernte anzuwenden."
+      ],
+      "subsections": [
+        {
+          "heading": "13. Vertex AI Samples",
+          "paragraphs": [
+            "[Vertex AI Samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) bietet Codebeispiele und Notebooks für Machine-Learning-Workflows auf Google Cloud. Stöbern Sie nach Aufgabe und wählen Sie ein Beispiel mit klaren Setup-Schritten. Einige Notebooks können kostenpflichtige Cloud-Ressourcen nutzen, also prüfen Sie die aufgeführten Anforderungen und Kosten, bevor Sie Dienste starten."
+          ]
+        },
+        {
+          "heading": "14. MediaPipe",
+          "paragraphs": [
+            "[MediaPipe](https://github.com/google-ai-edge/mediapipe) bietet anpassbare Machine-Learning-Lösungen für Live- und Streaming-Medien. Es ist eine starke Option, wenn Sie etwas Interaktives mit Vision-, Audio- oder anderen Medieneingaben bauen möchten. Beginnen Sie mit einem Aufgabenbeispiel, das auf einem Gerät oder einer Plattform läuft, die Sie bereits nutzen."
+          ]
+        },
+        {
+          "heading": "15. Dopamine",
+          "paragraphs": [
+            "[Dopamine](https://github.com/google/dopamine) ist ein Forschungs-Framework für Reinforcement Learning. Reinforcement Learning untersucht, wie ein Agent Entscheidungen durch Interaktion und Feedback lernen kann. Dieses Thema hat eine steilere Lernkurve, also hilft es, grundlegendes maschinelles Lernen und belohnungsbasiertes Lernen zu verstehen, bevor Sie in die Experimente eintauchen."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Beginnen Sie mit einem Beispiel und einem Lernziel.",
+        "Prüfen Sie Lizenzen, Setup-Anforderungen und ob das Repository aktiv gepflegt wird.",
+        "Vermeiden Sie es, Zugangsdaten oder private Daten zu öffentlichen Notebooks und Repositories hinzuzufügen.",
+        "Machen Sie eine Änderung nach der anderen, damit Sie das Ergebnis interpretieren können."
+      ],
+      "heading": "Ein einfacher Weg, aus einem GitHub-Projekt zu lernen",
+      "paragraphs": [
+        "Wählen Sie ein Repository, das zu Ihrem Ziel passt. Lesen Sie die README, bestätigen Sie die Setup-Schritte und führen Sie dann ein Beispiel genau wie dokumentiert aus. Sobald es funktioniert, ändern Sie eine Eingabe, einen Prompt oder eine Konfiguration nach der anderen und beobachten Sie das Ergebnis. Das verwandelt Stöbern in ein Experiment und macht es leichter zu verstehen, was eine Änderung verursacht hat.",
+        "Führen Sie ein kurzes Lernprotokoll: was Sie versucht haben, was passiert ist und was Sie noch nicht verstehen. Wenn Sie bereit sind, bauen Sie ein kleines Projekt, das ein echtes Problem für Sie löst. Ein fertiges, bescheidenes Projekt lehrt mehr als ein Ordner voller halb gelesener Notebooks — und es gibt Ihnen eine konkrete Weise zu zeigen, was Sie gelernt haben."
+      ]
+    },
+    {
+      "heading": "Häufig gestellte Fragen",
+      "paragraphs": [
+        "Einige praktische Antworten können Ihnen helfen zu wählen, wo Sie beginnen und was Sie von diesen Ressourcen erwarten können."
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://github.com/google-gemini/cookbook", "label": "Google Gemini API Cookbook" },
+    {
+      "href": "https://github.com/google-deepmind/educational",
+      "label": "Google DeepMind educational resources"
+    },
+    {
+      "href": "https://github.com/google/adk-python",
+      "label": "Google Agent Development Kit for Python"
+    }
+  ],
+  "title": "15 GitHub-Repositories zum Lernen von KI (Kostenlose Ressourcen)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

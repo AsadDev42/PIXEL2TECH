@@ -1,0 +1,301 @@
+{
+  "kind": "article",
+  "path": "/blog/google-ads-landing-page-service-business",
+  "nav": "Landing page Google Ads per servizi",
+  "title": "Landing page Google Ads per aziende di servizi: come costruirla",
+  "description": "La tua homepage fa cercare i visitatori di Google Ads. Costruisci una landing page per servizio e zona, abbinala all'annuncio e traccia chiamate e moduli come conversioni.",
+  "heading": "Landing page Google Ads per aziende di servizi: costruzione e test",
+  "intro": "Perché la tua homepage è una destinazione debole per gli annunci, quante landing page costruire, cosa va sopra la piega su mobile e come tracciare chiamate e moduli.",
+  "keywords": [
+    "landing page google ads per azienda di servizi",
+    "landing page ppc per artigiani",
+    "landing page servizi per la casa",
+    "landing page studio legale",
+    "landing page vs homepage per google ads",
+    "esperienza landing page google ads"
+  ],
+  "keyTakeaways": [
+    "Manda i clic di Google Ads a una pagina costruita per un servizio, una zona e un'azione. Il consiglio di Google è scegliere una landing page che corrisponda strettamente all'annuncio e alle parole chiave e che rispecchi la call to action dell'annuncio.",
+    "Costruisci pagine separate solo dove servizio, offerta o località differiscono davvero. Pagine cittadine quasi identiche possono rientrare nella policy di Google sull'abuso di pagine doorway se finiscono nella ricerca organica.",
+    "Su mobile, la prima schermata ha bisogno di servizio e zona, una riga di prova, un pulsante tap-to-call e un modulo breve.",
+    "Traccia invii di moduli e chiamate come conversioni, poi importa i lead qualificati così le offerte imparano dai clienti, non dai clic.",
+    "Ogni inserzionista è coperto dalla regola sulle testimonianze della FTC. Gli studi legali rispondono anche alle regole statali basate sulla ABA Model Rule 7.1, quindi niente promesse di risultati."
+  ],
+  "sections": [
+    {
+      "heading": "Google Ads dovrebbe andare alla tua homepage o a una landing page?",
+      "definition": "Manda il traffico di Google Ads a una landing page costruita per un servizio, una zona e un'azione, non alla tua homepage. La guida di Google è scegliere una pagina che corrisponda strettamente all'annuncio e alle parole chiave e che rispecchi la call to action dell'annuncio. Una homepage serve ogni visitatore, quindi raramente corrisponde a una singola ricerca.",
+      "paragraphs": [
+        "Una homepage deve servire tutti: clienti passati che cercano un numero di telefono, persone in cerca di lavoro e persone che confrontano i cinque servizi che offri. Qualcuno che ha cercato riparazione urgente di condizionatori a Phoenix vuole la prova che fai quel lavoro, in quella città, presto. Ogni scelta extra su una homepage è un'altra occasione per andarsene.",
+        "Google lo dice nei suoi [consigli sull'ottimizzazione di annunci e landing page](https://support.google.com/google-ads/answer/6238826?hl=en): scegli una landing page che corrisponda strettamente al tuo annuncio e alle tue parole chiave, e rispecchia la call to action dell'annuncio sulla pagina. Se l'annuncio offre un preventivo gratuito, il modulo del preventivo dovrebbe essere la prima cosa che il visitatore vede.",
+        "La pagina influisce anche su come Google valuta i tuoi annunci. L'esperienza sulla landing page è uno dei tre componenti del [Quality Score](https://support.google.com/google-ads/answer/2404197?hl=en), insieme a tasso di clic atteso e pertinenza dell'annuncio. Google descrive il Quality Score come uno strumento diagnostico e dice che non è un input nell'asta degli annunci, quindi tratta una valutazione scarsa della landing page come un sintomo da indagare, non un numero da manipolare.",
+        "Vedrai affermazioni online secondo cui le landing page convertono un certo numero di volte meglio delle homepage. Non siamo riusciti a ricondurre un moltiplicatore specifico a una fonte primaria, quindi non ne citeremo uno. Il confronto è economico da eseguire nel tuo account, e il tuo risultato è quello che conta."
+      ]
+    },
+    {
+      "heading": "Un servizio, una zona, un'azione: quante pagine ti servono",
+      "definition": "Costruisci una landing page per ogni combinazione di servizio e zona che ha il suo gruppo di annunci e una vera differenza di offerta o contenuto. Più pagine aiutano solo se ciascuna è più utile per la persona che ha cliccato.",
+      "paragraphs": [
+        "Per un'azienda di servizi per la casa, potrebbe significare pagine separate per riparazione scaldabagni, pulizia scarichi e sostituzione fognature, perché acquirente, urgenza e prezzo differiscono. Di solito non significa 40 copie della pagina sulla pulizia scarichi con il nome della città sostituito.",
+        "Le policy antispam di Google definiscono l'[abuso di pagine doorway](https://developers.google.com/search/docs/essentials/spam-policies) come pagine create per posizionarsi per query simili che portano le persone a pagine intermedie meno utili della destinazione finale. Uno degli esempi di Google è un insieme di pagine mirate a città o regioni specifiche che incanalano i visitatori verso una pagina. Quella policy riguarda la ricerca organica, ma le pagine solo per annunci spesso vengono indicizzate comunque. Molti inserzionisti impostano le varianti per annunci come noindex così non competono nei risultati organici. In ogni caso, ogni pagina dovrebbe meritare di essere una destinazione.",
+        "Dove la località conta davvero, fai in modo che la pagina se lo guadagni: l'area di servizio e tempi di risposta realistici, foto di progetti locali, recensioni locali, licenze per quello stato o città, e parcheggio o indicazioni se i clienti visitano. Per pagine organiche costruite per posizionarsi localmente, vedi la nostra guida alle [pagine di area di servizio per artigiani](/blog/service-area-pages-for-contractors)."
+      ],
+      "table": {
+        "caption": "Quante landing page costruire",
+        "headers": ["Situazione", "Pagine da costruire", "Perché"],
+        "rows": [
+          [
+            "Un servizio centrale in un'area metropolitana",
+            "Una landing page",
+            "Una singola pagina ben abbinata può servire l'intero gruppo di annunci"
+          ],
+          [
+            "Diversi servizi con acquirenti o prezzi diversi",
+            "Una pagina per servizio",
+            "Titolo, prova e offerta cambiano con il servizio"
+          ],
+          [
+            "Un servizio in diverse città con la stessa offerta",
+            "Una pagina che elenca ogni area servita, con la città nominata in ogni annuncio",
+            "Le copie per città sarebbero quasi duplicate"
+          ],
+          [
+            "Un servizio in città con licenze, prezzi o team diversi",
+            "Una pagina per città",
+            "Il contenuto differisce davvero"
+          ],
+          [
+            "Versioni di emergenza e programmate dello stesso servizio",
+            "Pagine separate",
+            "Le pagine di emergenza mettono in testa il telefono; quelle programmate la prenotazione"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Corrispondenza del messaggio: rispecchia parola chiave, offerta e località dell'annuncio",
+      "paragraphs": [
+        "Corrispondenza del messaggio significa che la landing page ripete ciò che ha fatto cliccare qualcuno. La pagina di aiuto di Google dà un esempio retail: se il tuo annuncio promette scarpe con il 20% di sconto, gli acquirenti dovrebbero poter trovare e comprare quelle scarpe a quel prezzo sulla pagina. Per un'azienda di servizi, gli elementi equivalenti sono il servizio nominato nella parola chiave, l'offerta nell'annuncio e la località.",
+        "Ecco un esempio pratico per un ipotetico studio di lesioni personali a Houston. Il gruppo di annunci mira alle ricerche di avvocati per incidenti stradali a Houston. Il titolo dell'annuncio recita «Houston Car Accident Lawyers» e la descrizione offre una revisione gratuita del caso. Quindi il titolo della landing page dovrebbe dire avvocati per incidenti stradali a Houston, la prima schermata dovrebbe offrire la revisione gratuita del caso con un modulo breve e un numero di telefono, e la prova dovrebbe riguardare clienti di incidenti stradali invece di elencare ogni area di pratica.",
+        "Raggruppa le parole chiave per tema così ogni gruppo di annunci mappa a una pagina. Google raccomanda di raggruppare le parole chiave per tema o prodotto invece di metterle tutte in un gruppo di annunci, per lo stesso motivo: più parola chiave, annuncio e pagina sono vicini, più pertinente è l'intera esperienza."
+      ],
+      "subsections": [
+        {
+          "heading": "Una versione per servizi per la casa dello stesso controllo",
+          "paragraphs": [
+            "Prendi un'ipotetica azienda HVAC che gestisce un gruppo di annunci per la riparazione di caldaie a Denver, con un annuncio che menziona appuntamenti in giornata e prezzi anticipati. Una pagina abbinata si apre con «Riparazione caldaie a Denver», dichiara la finestra in giornata in termini chiari, spiega come viene fissato il prezzo anticipato e mette il pulsante di chiamata accanto.",
+            "Poi leggi la pagina come un cliente scettico. Qualcosa sulla prima schermata contraddice l'annuncio, come un numero di telefono diverso, una riga «serviamo tutto il Colorado» o un'offerta scaduta? Quelle piccole incongruenze sono ciò che fa premere il pulsante indietro alle persone e cliccare l'annuncio successivo."
+          ],
+          "bullets": [
+            "Il servizio della parola chiave appare nel titolo della pagina",
+            "L'offerta dell'annuncio appare sulla prima schermata, con la stessa formulazione e le stesse condizioni",
+            "La località nell'annuncio corrisponde all'area di servizio sulla pagina",
+            "Il numero di telefono corrisponde all'asset di chiamata dell'annuncio o al numero tracciato",
+            "Le offerte scadute vengono rimosse da annunci e pagine lo stesso giorno"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cosa dovrebbe andare sopra la piega su mobile?",
+      "definition": "Su un telefono, la prima schermata dovrebbe rispondere a quattro domande: quale servizio, dove, perché fidarsi di te e come raggiungerti subito.",
+      "paragraphs": [
+        "La guida di Google nota che molti dei tuoi clienti visiteranno da un dispositivo mobile, dove è più difficile trovare le cose, quindi progetta la prima schermata mobile prima della versione desktop. La sua checklist per le pagine mobile inizia con il rendere facile contattarti e facile navigare.",
+        "Sotto la piega, rispondi alle obiezioni che il tuo team sente a ogni chiamata: come funzionano prezzi o preventivi, cosa succede dopo che qualcuno si mette in contatto, l'area di servizio, qualsiasi garanzia che offri davvero e brevi FAQ. Mantieni la navigazione leggera. Rimuovere il menu completo del sito mantiene l'attenzione sull'azione, ma un link del logo alla home e un footer con indirizzo e policy aiutano comunque la fiducia."
+      ],
+      "bullets": [
+        "Un titolo che nomina il servizio e la zona, abbinato all'annuncio",
+        "Una riga sul risultato e per chi è: proprietari di casa, conducenti feriti, piccoli studi",
+        "Un singolo punto di prova, come una valutazione da recensioni con il suo conteggio, anni di licenza o una certificazione riconosciuta",
+        "Un pulsante tap-to-call che usa il tuo numero tracciato",
+        "Un modulo breve o un pulsante di prenotazione, con una nota su quando risponderai",
+        "Nessun menu di navigazione completo in competizione con la call to action",
+        "Orari, o una nota «disponibile ora» se accetti chiamate urgenti"
+      ]
+    },
+    {
+      "heading": "Fiducia e conformità: recensioni, licenze e regole sulla pubblicità legale",
+      "paragraphs": [
+        "Usa recensioni reali, attribuite e specifiche, e mostra i numeri di licenza dove il tuo settore o stato li richiede. Le foto del tuo vero team e del tuo vero lavoro battono le immagini stock.",
+        "Ogni inserzionista statunitense è coperto dalla [Consumer Reviews and Testimonials Rule](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) della FTC, in vigore dal 21 ottobre 2024. Vieta testimonianze false o ingannevoli, recensioni non dichiarate di insider, incentivi alle recensioni che richiedono un sentimento particolare e la soppressione delle recensioni. La FTC nota anche che le testimonianze sul tuo sito web sono tue: le stai diffondendo, non solo ospitando.",
+        "Gli studi legali hanno un livello extra. La ABA Model Rule 7.1 dice che un avvocato non deve fare comunicazioni false o fuorvianti sull'avvocato o sui suoi servizi, e il suo commento avverte che risultati riportati in modo veritiero possono comunque fuorviare se suggeriscono che lo stesso risultato è probabile senza riguardo ai fatti di ogni caso. Una clausola di esclusione può aiutare. Le regole statali differiscono, a volte molto: il [commento Louisiana Legal Ethics sulla Rule 7.1](https://lalegalethics.org/louisiana-rules-of-professional-conduct/article-7-information-about-legal-services/rule-7-1-communications-concerning-a-lawyers-services/) nota che le regole pubblicitarie della Louisiana differiscono nettamente dal modello ABA. Fai approvare ogni landing page dall'avvocato responsabile e controlla le regole del tuo ordine statale su testimonianze, risultati passati ed eventuali requisiti di deposito o revisione.",
+        "Abbiamo prodotto video esplicativi legali e creatività pubblicitarie per Affinity Law, e il principio che applicheremmo a qualsiasi landing page di studio legale è lo stesso: spiega il processo (cosa succede dopo un incidente, cosa copre una consulenza) invece di promettere risultati. Mantiene la pagina utile e dentro le regole. La nostra guida ai costi dei video esplicativi per studi legali copre il budget per quel tipo di contenuto. Questa sezione è informazione generale, non consulenza legale."
+      ]
+    },
+    {
+      "heading": "Velocità ed esperienza sulla landing page di Google",
+      "paragraphs": [
+        "La guida sul Quality Score di Google descrive l'esperienza sulla landing page come quanto la tua pagina è pertinente e utile per le persone che cliccano il tuo annuncio. La velocità è parte dell'utilità. Una pagina che impiega diversi secondi per mostrare il numero di telefono su dati mobili perde persone che stavano per chiamare.",
+        "Le landing page sono più facili da rendere veloci della maggior parte dei siti perché fanno meno. Usa un'immagine hero compressa invece di uno slider o un video di sfondo. Carica widget di chat e strumenti heatmap dopo che la pagina è interattiva, o eliminali. Mantieni gli script di terze parti a quelli che qualcuno usa davvero. Poi controlla la pagina rispetto agli obiettivi Core Web Vitals di Google, che elenchiamo nella nostra [diagnosi per i siti che non generano lead](/blog/website-not-generating-leads), usando i dati sul campo dove esistono.",
+        "Testa su un vero telefono di fascia media su dati mobili, non solo sul Wi-Fi dell'ufficio. Osserva i layout shift che spostano il pulsante di chiamata mentre la pagina si carica, e i moduli che aprono la tastiera sbagliata per i numeri di telefono."
+      ]
+    },
+    {
+      "heading": "Come tracci chiamate e moduli come conversioni?",
+      "definition": "Traccia tre cose: invii di moduli, chiamate dall'annuncio stesso e chiamate dalla landing page. Poi rimanda i lead qualificati a Google Ads così le offerte imparano quali clic sono diventati clienti.",
+      "paragraphs": [
+        "Gli invii di moduli sono la parte facile. Attiva la conversione quando l'invio riesce, sullo stato di ringraziamento, non sul clic del pulsante, così gli invii falliti o non validi non contano.",
+        "Per le chiamate, Google Ads può [tracciare le chiamate a un numero di telefono sul tuo sito web](https://support.google.com/google-ads/answer/6095883) mostrando un numero di inoltro Google al posto del tuo. Le chiamate possono poi essere legate alle parole chiave, agli annunci e alle campagne che le hanno generate, e contate come conversioni solo quando durano più di una lunghezza minima che imposti. Le chiamate dagli asset di chiamata nell'annuncio stesso sono tracciate separatamente. Se usi uno strumento separato di tracciamento chiamate, conferma che può inviare le chiamate a Google Ads come conversioni prima di impegnarti.",
+        "Un clic su un numero di telefono non è una chiamata. Contalo al massimo come un segnale secondario, o premierai pagine che ottengono tocchi da persone che riattaccano.",
+        "Il passo successivo conta più di quanto sembri: segnare nel tuo CRM quali lead erano qualificati e quali sono diventati clienti, poi importare quegli esiti in Google Ads. Copriamo la configurazione nel [tracciamento delle conversioni offline per aziende di servizi](/blog/offline-conversion-tracking-service-business)."
+      ]
+    },
+    {
+      "heading": "Cosa dovresti testare per primo con A/B test?",
+      "paragraphs": [
+        "La maggior parte degli account di aziende di servizi non ha il volume per test granulari. Se una pagina ottiene, diciamo, 30 lead al mese, un test sul colore del pulsante dovrebbe durare molto più a lungo di quanto chiunque aspetterà per una risposta affidabile. Testa grandi differenze, una alla volta, e fai durare ciascuna per settimane intere così i pattern di giorni feriali e weekend si bilanciano.",
+        "Giudica i test sui lead qualificati, non sui moduli grezzi. Un'offerta che raddoppia gli invii ma riempie la pipeline di persone fuori dalla tua zona è una perdita."
+      ],
+      "table": {
+        "caption": "Un ordine di test sensato per le landing page di servizi",
+        "headers": ["Test", "Esempio", "Misura"],
+        "rows": [
+          [
+            "Offerta",
+            "Preventivo gratuito vs. uno sconto sulla prima visita vs. prenotazione nella stessa settimana",
+            "Lead qualificati, non solo invii di moduli"
+          ],
+          [
+            "Azione principale",
+            "Layout prima chiamata vs. layout prima modulo",
+            "Chiamate più moduli, divisi per dispositivo"
+          ],
+          [
+            "Titolo",
+            "Servizio e zona vs. un titolo guidato dal risultato",
+            "Tasso di lead e uscite precoci dalla prima schermata"
+          ],
+          [
+            "Prova",
+            "Estratto di recensione vs. licenze e garanzie vs. un breve video",
+            "Tasso di lead e qualità dei lead"
+          ],
+          [
+            "Lunghezza del modulo",
+            "Tre campi vs. cinque con una domanda di qualificazione",
+            "Tasso di completamento e quota di lead qualificati"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Scriviamo il copy dell'annuncio e la prima schermata della landing page nello stesso documento, fianco a fianco, prima che inizi qualsiasi design. Se il titolo della pagina non ripete la promessa nell'annuncio, viene intercettato in revisione invece che dopo che il budget è stato speso. È una piccola abitudine che mantiene il team ads e il team web al lavoro sullo stesso messaggio."
+      }
+    },
+    {
+      "heading": "Build su misura vs builder di landing page: quando ha senso ciascuno",
+      "paragraphs": [
+        "Un builder di landing page è un buon modo per testare offerte prima di impegnarsi in un design. Una volta che sai quali pagine di servizio e offerte funzionano, ricostruirle sul tuo sito principale ti dà controllo su velocità, tracciamento e coerenza di brand.",
+        "Pixel2Tech progetta e costruisce landing page e siti di servizi completi per aziende statunitensi. Se vuoi pagine costruite secondo questa specifica, con chiamate e moduli tracciati dal primo giorno, vedi il nostro [servizio di sviluppo siti web](/services/website-development)."
+      ],
+      "table": {
+        "caption": "Builder di landing page vs. pagine su misura sul tuo sito",
+        "headers": ["Fattore", "Builder di landing page", "Build su misura sul tuo sito"],
+        "rows": [
+          ["Tempo di lancio", "Giorni, usando template", "Più lungo; richiede design e sviluppo"],
+          [
+            "Struttura dei costi",
+            "Abbonamento continuativo",
+            "Build iniziale, poi la tua normale hosting e manutenzione"
+          ],
+          [
+            "Velocità della pagina",
+            "Dipende dai template e dagli script del builder",
+            "Completamente sotto il tuo controllo"
+          ],
+          [
+            "Tracciamento e CRM",
+            "Integrazioni integrate; gli script personalizzati possono essere limitati",
+            "Qualsiasi configurazione ti serva, incluso il tracciamento lato server"
+          ],
+          [
+            "Coerenza di brand",
+            "Facile derivare dal sito principale",
+            "Condivide il design system del tuo sito"
+          ],
+          [
+            "Ideale per",
+            "Testare offerte rapidamente senza uno sviluppatore",
+            "Molti servizi o zone, o esigenze rigorose di velocità e conformità"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Google Ads dovrebbe andare alla mia homepage o a una landing page?",
+      "a": "A una landing page, in quasi ogni caso. La guida di Google è mandare le persone a una pagina che corrisponda strettamente all'annuncio e alle parole chiave e che rispecchi la call to action dell'annuncio. Una homepage serve ogni tipo di visitatore, quindi raramente corrisponde a una singola ricerca. Usa una pagina costruita per un servizio, una zona e un'azione, con numero di telefono e modulo sulla prima schermata."
+    },
+    {
+      "q": "Quante landing page mi servono per Google Ads?",
+      "a": "Una per ogni combinazione di servizio e zona che ha il suo gruppo di annunci e contenuti genuinamente diversi, come un'offerta, un prezzo, una licenza o un team diversi. Se cambierebbe solo il nome della città, usa una pagina che elenca ogni area che servi e nomina invece la città nell'annuncio. Pagine cittadine quasi duplicate aggiungono manutenzione e possono sembrare pagine doorway."
+    },
+    {
+      "q": "Cosa rende una buona landing page per un'azienda di servizi per la casa?",
+      "a": "Una prima schermata che nomina il servizio e la zona, mostra un punto di prova forte come una valutazione da recensioni o una licenza, e offre un pulsante tap-to-call e un modulo breve. Sotto, spiega come funzionano prezzi o preventivi, cosa succede dopo che qualcuno chiama, e la tua area di servizio. Dovrebbe caricarsi rapidamente su dati mobili e tracciare sia chiamate sia moduli."
+    },
+    {
+      "q": "Gli studi legali possono usare testimonianze sulle landing page?",
+      "a": "Spesso sì, con limiti. La ABA Model Rule 7.1 vieta comunicazioni false o fuorvianti, e il suo commento avverte che i risultati passati possono creare aspettative ingiustificate. Gli stati aggiungono le proprie regole su testimonianze, clausole di esclusione e revisione pubblicitaria, e variano. Le testimonianze devono anche essere genuine secondo la regola della FTC. Fai controllare le regole del tuo ordine statale dall'avvocato responsabile prima di pubblicare. Questa non è consulenza legale."
+    },
+    {
+      "q": "Come traccio le chiamate telefoniche da una landing page Google Ads?",
+      "a": "Usa le conversioni di chiamata di Google Ads per le chiamate dal sito web, che mostrano un numero di inoltro Google sulla tua pagina e contano una chiamata come conversione quando dura più di una lunghezza minima che imposti. Traccia separatamente le chiamate dagli asset di chiamata. Per dati migliori, registra ogni chiamata come lead nel tuo CRM, segnala se è qualificata o no, e importa quell'esito in Google Ads."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Ads Help: ottimizza i tuoi annunci e le landing page",
+      "href": "https://support.google.com/google-ads/answer/6238826?hl=en"
+    },
+    {
+      "label": "Google Ads Help: informazioni sul Quality Score per le campagne Search",
+      "href": "https://support.google.com/google-ads/answer/2404197?hl=en"
+    },
+    {
+      "label": "Google Ads Help: tracciare le chiamate a un numero di telefono su un sito web",
+      "href": "https://support.google.com/google-ads/answer/6095883"
+    },
+    {
+      "label": "Google Search Central: policy antispam (abuso di pagine doorway)",
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "label": "FTC: Consumer Reviews and Testimonials Rule, domande e risposte",
+      "href": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers"
+    },
+    {
+      "label": "Louisiana Legal Ethics: testo e commento della Rule 7.1, con il modello ABA",
+      "href": "https://lalegalethics.org/louisiana-rules-of-professional-conduct/article-7-information-about-legal-services/rule-7-1-communications-concerning-a-lawyers-services/"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Il sito non genera lead? Una diagnosi",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Tracciamento delle conversioni offline per aziende di servizi",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Pagine di area di servizio per artigiani",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    {
+      "label": "Costo dei video esplicativi per studi legali",
+      "to": "/blog/law-firm-explainer-video-cost"
+    },
+    {
+      "label": "Sviluppo siti web",
+      "to": "/services/website-development"
+    }
+  ],
+  "cta": {
+    "title": "I tuoi annunci e le tue landing page dicono la stessa cosa?",
+    "body": "Inviaci una campagna e la pagina a cui punta. Segneremo dove il messaggio si rompe, cosa sta rallentando la pagina e quali chiamate e moduli non vengono contati."
+  },
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

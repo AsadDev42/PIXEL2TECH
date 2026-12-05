@@ -1,0 +1,217 @@
+{
+  "cta": {
+    "body": "一個清晰的首個使用案例、一個小型原型和周到的技術選擇，可以幫助你由探索走向有用的應用程式。",
+    "title": "把 AI 想法變成實用產品"
+  },
+  "description": "探索 15 個免費 GitHub 儲存庫來學習 AI，由 Gemini 和 TensorFlow 到 JAX、AI 代理、電腦視覺和強化學習。",
+  "faqs": [
+    {
+      "a": "由配合你目標的資源入手。對於生成式 AI，試 Gemini API Cookbook。對於機器學習基礎，探索 TensorFlow 教學或 DeepMind 的教育資源。由一個簡短例子開始，並確保你能解釋它的作用才繼續。",
+      "q": "哪個 GitHub 儲存庫最適合初學者學習 AI？"
+    },
+    {
+      "a": "你可以在沒有 Python 的情況下探索入門概念，但許多實用的 AI 儲存庫都使用它。基本 Python、函數、列表和字典會令運行和改編例子容易得多。把這些基礎與一個小型項目一起學習，而不是等到覺得自己是專家才開始。",
+      "q": "學習 AI 前需要懂 Python 嗎？"
+    },
+    {
+      "a": "本文列出的儲存庫可公開存取，但它們的軟件授權和服務要求各有不同。部分 API 例子需要付費用量或雲端帳戶，部分託管服務可能產生費用。在使用程式碼或建立雲端資源前，請閱讀授權和設置說明。",
+      "q": "GitHub AI 儲存庫可免費使用嗎？"
+    },
+    {
+      "a": "按你的目標和目前經驗選擇。TensorFlow 有廣泛的生態系統和學習材料。JAX 對高效能數值運算和研究工作流程尤其相關。初學者可以由對其首個項目有最清晰教學的框架入手；你不需要同時學習兩者。",
+      "q": "應先學 TensorFlow 還是 JAX？"
+    },
+    {
+      "a": "查看它的 README、最近的發布或提交、未解決的問題、支援的軟件版本，以及連到目前文件的連結。一個儲存庫即使不再積極維護，仍可能對學習有價值，但你在依賴它建立新產品前應知道這一點。",
+      "q": "如何判斷一個 GitHub 儲存庫是否仍然最新？"
+    },
+    {
+      "a": "有可能，但請查看每個儲存庫的授權，以及它使用的任何模型、數據集或服務。API 條款、模型條款、第三方相依性和雲端費用可能分開適用。當預期用途重要時，在推出前尋求適當的法律或技術意見。",
+      "q": "可以把這些儲存庫用於商業項目嗎？"
+    }
+  ],
+  "heading": "想掌握 AI？由這 15 個 GitHub 儲存庫入手",
+  "internalLinks": [
+    { "label": "AI 能取代開發人員嗎？", "to": "/blog/can-ai-replace-developers" },
+    { "label": "我們的開發服務", "to": "/services" }
+  ],
+  "intro": "一份實用指南，介紹 15 個免費 GitHub 儲存庫，用於學習生成式 AI、機器學習、AI 代理、電腦視覺和強化學習。",
+  "keyTakeaways": [
+    "選擇一個配合你目前程度和興趣的儲存庫，而不是試圖一次學習所有東西。",
+    "使用可運行的例子，把 AI 概念與實用程式碼連接起來。",
+    "查看每個儲存庫的 README，了解目前的設置步驟、要求和項目狀態。"
+  ],
+  "kind": "article",
+  "nav": "15 個學習 AI 的 GitHub 儲存庫",
+  "path": "/blog/github-repositories-to-learn-ai",
+  "sections": [
+    {
+      "heading": "你可以透過在公開程式碼中建構來學習很多 AI",
+      "paragraphs": [
+        "AI 發展迅速。新的模型、框架和教學不斷出現，很難分辨哪些資源對初學者有用，哪些假設了多年經驗。好消息是，許多 AI 團隊免費發布其程式碼、學習材料和範例項目。GitHub 讓你透過閱讀文件、運行例子和親自修改程式碼，從這些資源中學習。",
+        "最有效的起點不是一份龐大的閱讀清單。而是你想回答的一個實用問題：我如何呼叫生成式 AI 模型？甚麼令代理與聊天機械人不同？神經網絡如何學習？下面的儲存庫為你提供探索這些問題的地方，由入門筆記本到研究工具。部分適合初學者；其他則在你了解 Python 和機器學習基礎後更合理。"
+      ]
+    },
+    {
+      "heading": "由生成式 AI 和開放模型入手",
+      "paragraphs": [
+        "如果你想以語言和多模態模型建立應用程式，由展示完整請求和回應的例子入手。這些資源幫助你超越提示實驗，並了解應用程式如何連接到模型。"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Gemini API Cookbook",
+          "paragraphs": [
+            "[Gemini API Cookbook](https://github.com/google-gemini/cookbook) 是 Google Gemini API 的實用指南和例子集合。探索提示、嵌入、函數呼叫、多模態輸入和其他 API 工作流程。先運行一個快速入門，然後把它改編到你自己的一個小任務。"
+          ]
+        },
+        {
+          "heading": "2. Gemma Cookbook",
+          "paragraphs": [
+            "[Gemma Cookbook](https://github.com/google-gemma/cookbook) 專注於 Google 的 Gemma 開放模型。它的例子可以幫助你探索模型使用、自訂和實施。查看儲存庫的 README 了解最新的例子和支援的工作流程，因為模型工具可以迅速改變。"
+          ]
+        },
+        {
+          "heading": "3. Google Cloud 上的生成式 AI",
+          "paragraphs": [
+            "[Generative AI on Google Cloud 儲存庫](https://github.com/GoogleCloudPlatform/generative-ai) 匯集筆記本、範例程式碼和應用程式。當你想了解生成式 AI 功能如何在雲端工作流程中開發和管理時，它很有用。部分例子可能需要雲端項目或憑證，所以在運行前請檢視設置說明。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "探索 AI 代理和實用模式",
+      "paragraphs": [
+        "AI 代理把模型與指示、工具或工作流程結合，讓它能朝著一個任務採取步驟。當你由一個小例子入手，並追蹤每個組件的作用時，代理項目更容易理解。"
+      ],
+      "subsections": [
+        {
+          "heading": "4. Python 版 Agent Development Kit",
+          "paragraphs": [
+            "[Python 版 Agent Development Kit](https://github.com/google/adk-python) 是一個開源工具包，用於建立、評估和部署 AI 代理。它的文件和範例可以幫助 Python 開發人員學習如何定義代理、連接工具和檢查結果。由單一代理例子入手，然後才探索多代理工作流程。"
+          ]
+        },
+        {
+          "heading": "5. ADK Recipes",
+          "paragraphs": [
+            "[ADK Recipes 儲存庫](https://github.com/google/adk-recipes) 包含以 Agent Development Kit 建立的實用例子。使用一個食譜來了解代理項目如何組織，然後把其組件追溯到相關的框架文件。把範例程式碼視為學習起點，並在把它改編用於生產前確認其要求。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "建立你的機器學習基礎",
+      "paragraphs": [
+        "框架令建立有用系統成為可能，但機器學習基礎幫助你了解這些系統為何如此運作。這些資源涵蓋教育材料、成熟框架和模型實施。"
+      ],
+      "subsections": [
+        {
+          "heading": "6. DeepMind 教育資源",
+          "paragraphs": [
+            "[Google DeepMind 的教育儲存庫](https://github.com/google-deepmind/educational) 為探索 AI 和機器學習的人提供學習資源。用它來加強你在其他地方遇到的程式碼背後的概念，並以能讓你以自己的話解釋每個概念的步伐研讀材料。"
+          ]
+        },
+        {
+          "heading": "7. TensorFlow",
+          "paragraphs": [
+            "[TensorFlow 儲存庫](https://github.com/tensorflow/tensorflow) 是 TensorFlow 框架的家，也是其學習資源的門戶。如果你是機器學習新手，由包含完整、可運行例子的教學入手，而不是試圖一次了解整個框架。"
+          ]
+        },
+        {
+          "heading": "8. TensorFlow Models",
+          "paragraphs": [
+            "[TensorFlow Models](https://github.com/tensorflow/models) 包括機器學習任務的實施和例子，例如電腦視覺和語言處理。當你能閱讀基本模型程式碼，並想研究一個解決方案如何組織時，它尤其有用。遵循每個模型的文件，因為設置和相依性可能不同。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "深入 JAX 和模型訓練",
+      "paragraphs": [
+        "如果你熟悉 Python、陣列和基本機器學習，JAX 生態系統提供數值運算和神經網絡研究的工具。這些項目較技術性，但它們可以幫助你了解訓練和優化背後的機制。"
+      ],
+      "subsections": [
+        {
+          "heading": "9. JAX",
+          "paragraphs": [
+            "[JAX](https://github.com/jax-ml/jax) 提供高效能數值運算工具，包括自動微分和可以編譯或向量化函數的轉換。在把它用於較大模型前，先研讀一個入門例子，讓你了解其運算與標準 NumPy 工作流程有何不同。"
+          ]
+        },
+        {
+          "heading": "10. Flax",
+          "paragraphs": [
+            "[Flax](https://github.com/google/flax) 在 JAX 生態系統內提供神經網絡庫和工具。它的例子可以幫助你了解模型如何定義和訓練。先學習神經網絡的基本結構，然後使用 Flax 例子把這些概念連接到實施。"
+          ]
+        },
+        {
+          "heading": "11. Optax",
+          "paragraphs": [
+            "[Optax](https://github.com/google-deepmind/optax) 是 JAX 的梯度處理和優化庫。優化器影響模型參數在訓練期間如何改變，所以當你了解損失函數、梯度和訓練迴圈的基礎後，這個儲存庫最有用。"
+          ]
+        },
+        {
+          "heading": "12. 深度學習調校手冊",
+          "paragraphs": [
+            "[Deep Learning Tuning Playbook](https://github.com/google-research/tuning_playbook) 解釋改善深度學習實驗的系統方法。它的實用指引可以幫助你規劃要改變甚麼、比較運行，並避免從控制不佳的實驗得出結論。這個流程適用於各個框架，而不只是一個程式碼庫。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "以雲端、視覺和強化學習練習",
+      "paragraphs": [
+        "當你探索了數個基礎後，選擇一個能激勵你的項目領域。雲端工作流程、互動電腦視覺和強化學習各提供一種不同的方式應用你所學的。"
+      ],
+      "subsections": [
+        {
+          "heading": "13. Vertex AI Samples",
+          "paragraphs": [
+            "[Vertex AI Samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) 提供 Google Cloud 上機器學習工作流程的程式碼例子和筆記本。按任務瀏覽並選一個設置步驟清晰的例子。部分筆記本可能使用可計費的雲端資源，所以在啟動服務前請查看列出的要求和費用。"
+          ]
+        },
+        {
+          "heading": "14. MediaPipe",
+          "paragraphs": [
+            "[MediaPipe](https://github.com/google-ai-edge/mediapipe) 為即時和串流媒體提供可自訂的機器學習解決方案。如果你想以視覺、音訊或其他媒體輸入建立互動的東西，它是一個強大的選項。由一個能在你已使用的裝置或平台上運行的任務例子入手。"
+          ]
+        },
+        {
+          "heading": "15. Dopamine",
+          "paragraphs": [
+            "[Dopamine](https://github.com/google/dopamine) 是強化學習的研究框架。強化學習研究代理如何透過互動和回饋學習決定。這個主題的學習曲線較陡，所以在深入實驗前，先了解基本機器學習和基於獎勵的學習會有幫助。"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "由一個例子和一個學習目標入手。",
+        "查看授權、設置要求，以及儲存庫是否積極維護。",
+        "避免把憑證或私人數據加入公開筆記本和儲存庫。",
+        "一次改變一件事，讓你能解讀結果。"
+      ],
+      "heading": "由 GitHub 項目學習的簡單方法",
+      "paragraphs": [
+        "選擇一個配合你目標的儲存庫。閱讀 README，確認設置步驟，然後完全按文件運行一個例子。當它運作後，一次改變一個輸入、提示或設定，並觀察結果。這把瀏覽變成實驗，並令了解甚麼引致改變更容易。",
+        "保存一份簡短的學習紀錄：你試了甚麼、發生了甚麼，以及你仍不了解甚麼。當你準備好時，建立一個為你解決真正問題的小型項目。一個完成的小型項目，比一整個資料夾半讀的筆記本教曉你更多——而且它為你提供一種具體的方式展示你所學的。"
+      ]
+    },
+    {
+      "heading": "常見問題",
+      "paragraphs": ["數個實用的答案可以幫助你選擇從哪裏開始，以及對這些資源有甚麼期望。"]
+    }
+  ],
+  "sources": [
+    { "href": "https://github.com/google-gemini/cookbook", "label": "Google Gemini API Cookbook" },
+    {
+      "href": "https://github.com/google-deepmind/educational",
+      "label": "Google DeepMind 教育資源"
+    },
+    {
+      "href": "https://github.com/google/adk-python",
+      "label": "Google Python 版 Agent Development Kit"
+    }
+  ],
+  "title": "15 個學習 AI 的 GitHub 儲存庫（免費資源）",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

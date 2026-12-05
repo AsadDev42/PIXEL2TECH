@@ -1,0 +1,309 @@
+{
+  "kind": "article",
+  "path": "/blog/google-ads-landing-page-service-business",
+  "nav": "Páginas de destino de Google Ads para empresas de servicios",
+  "title": "Página de destino de Google Ads para empresas de servicios: cómo construirla",
+  "description": "Tu página principal hace que los visitantes de Google Ads tengan que buscar. Construye una página de destino por servicio y zona, hazla coincidir con el anuncio y registra llamadas y formularios como conversiones.",
+  "heading": "Páginas de destino de Google Ads para empresas de servicios: construir y probar",
+  "intro": "Por qué tu página principal es un destino débil para los anuncios, cuántas páginas de destino construir, qué va por encima del pliegue en móvil y cómo registrar llamadas y formularios.",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine",
+  "sections": [
+    {
+      "heading": "¿Debería ir Google Ads a tu página principal o a una página de destino?",
+      "definition": "Envía el tráfico de Google Ads a una página de destino construida para un servicio, una zona y una acción, no a tu página principal. La guía de Google es elegir una página que coincida estrechamente con el anuncio y las palabras clave y que refleje la llamada a la acción del anuncio. Una página principal sirve a cada visitante, así que rara vez coincide con una sola búsqueda.",
+      "paragraphs": [
+        "Una página principal tiene que servir a todo el mundo: clientes anteriores que buscan un número de teléfono, personas que buscan empleo y personas que comparan los cinco servicios que ofreces. Alguien que buscó reparación urgente de aire acondicionado en Phoenix quiere una prueba de que haces ese trabajo, en esa ciudad, pronto. Cada elección extra en una página principal es otra oportunidad de irse.",
+        "Google lo dice en sus [consejos sobre cómo optimizar anuncios y páginas de destino](https://support.google.com/google-ads/answer/6238826?hl=en): elige una página de destino que coincida estrechamente con tu anuncio y tus palabras clave, y refleja la llamada a la acción del anuncio en la página. Si el anuncio ofrece una estimación gratuita, el formulario de estimación debería ser lo primero que ve el visitante.",
+        "La página también afecta a cómo Google valora tus anuncios. La experiencia de la página de destino es uno de los tres componentes del [Nivel de calidad](https://support.google.com/google-ads/answer/2404197?hl=en), junto con la tasa de clics esperada y la relevancia del anuncio. Google describe el Nivel de calidad como una herramienta de diagnóstico y dice que no es una entrada en la subasta de anuncios, así que trata una mala valoración de la página de destino como un síntoma que investigar, no como una cifra con la que jugar.",
+        "Verás afirmaciones en línea de que las páginas de destino convierten un cierto número de veces mejor que las páginas principales. No pudimos rastrear un multiplicador específico hasta una fuente primaria, así que no citaremos ninguno. La comparación es barata de ejecutar en tu propia cuenta, y tu propio resultado es el que importa."
+      ]
+    },
+    {
+      "heading": "Un servicio, una zona, una acción: cuántas páginas necesitas",
+      "definition": "Construye una página de destino para cada combinación de servicio y zona que tenga su propio grupo de anuncios y una diferencia real en la oferta o el contenido. Más páginas solo ayudan si cada una es más útil para la persona que hizo clic.",
+      "paragraphs": [
+        "Para una empresa de servicios para el hogar, eso podría significar páginas separadas para reparación de calentadores de agua, desatasco de desagües y sustitución de líneas de alcantarillado, porque el comprador, la urgencia y el precio difieren. No suele significar 40 copias de la página de desatasco de desagües con el nombre de la ciudad intercambiado.",
+        "Las políticas de spam de Google definen el [abuso de páginas puerta](https://developers.google.com/search/docs/essentials/spam-policies) como páginas creadas para posicionar para consultas similares que llevan a la gente a páginas intermedias menos útiles que el destino final. Uno de los ejemplos de Google es un conjunto de páginas dirigidas a ciudades o regiones específicas que canalizan a los visitantes a una página. Esa política trata de la búsqueda orgánica, pero las páginas solo para anuncios a menudo se indexan de todos modos. Muchos anunciantes establecen las variantes de anuncios como noindex para que no compitan en los resultados orgánicos. En cualquier caso, cada página debería merecer que se aterrice en ella.",
+        "Donde la ubicación importa de verdad, haz que la página se lo gane: el área de servicio y los tiempos de respuesta realistas, fotos de proyectos locales, reseñas locales, licencias para ese estado o ciudad, y aparcamiento o indicaciones si los clientes visitan. Para las páginas orgánicas construidas para posicionar localmente, consulta nuestra guía de [páginas de área de servicio para contratistas](/blog/service-area-pages-for-contractors)."
+      ],
+      "table": {
+        "caption": "Cuántas páginas de destino construir",
+        "headers": ["Situación", "Páginas a construir", "Por qué"],
+        "rows": [
+          [
+            "Un servicio principal en una zona metropolitana",
+            "Una página de destino",
+            "Una sola página, bien coincidente, puede servir a todo el grupo de anuncios"
+          ],
+          [
+            "Varios servicios con compradores o precios diferentes",
+            "Una página por servicio",
+            "El titular, la prueba y la oferta cambian con el servicio"
+          ],
+          [
+            "Un servicio en varias ciudades con la misma oferta",
+            "Una página que enumere cada zona atendida, con la ciudad nombrada en cada anuncio",
+            "Las copias por ciudad serían casi duplicados"
+          ],
+          [
+            "Un servicio en ciudades con licencias, precios o equipos diferentes",
+            "Una página por ciudad",
+            "El contenido difiere de verdad"
+          ],
+          [
+            "Versiones urgente y programada del mismo servicio",
+            "Páginas separadas",
+            "Las páginas urgentes empiezan con el teléfono; las programadas empiezan con la reserva"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Coincidencia del mensaje: refleja la palabra clave, la oferta y la ubicación del anuncio",
+      "paragraphs": [
+        "La coincidencia del mensaje significa que la página de destino repite lo que hizo que alguien hiciera clic. La página de ayuda de Google da un ejemplo minorista: si tu anuncio promete zapatos con un 20 % de descuento, los compradores deberían poder encontrar y comprar esos zapatos a ese precio en la página. Para una empresa de servicios, los elementos equivalentes son el servicio nombrado en la palabra clave, la oferta del anuncio y la ubicación.",
+        "Aquí hay un ejemplo trabajado para un bufete hipotético de lesiones personales en Houston. El grupo de anuncios se dirige a búsquedas de abogados de accidentes de coche en Houston. El titular del anuncio dice «Houston Car Accident Lawyers» y la descripción ofrece una revisión gratuita del caso. Así que el titular de la página de destino debería decir abogados de accidentes de coche en Houston, la primera pantalla debería ofrecer la revisión gratuita del caso con un formulario corto y un número de teléfono, y la prueba debería relacionarse con clientes de accidentes de coche en lugar de enumerar cada área de práctica.",
+        "Agrupa las palabras clave por tema para que cada grupo de anuncios se asigne a una página. Google recomienda agrupar las palabras clave por tema o producto en lugar de ponerlas todas en un grupo de anuncios, por la misma razón: cuanto más cerca estén la palabra clave, el anuncio y la página, más relevante será toda la experiencia."
+      ],
+      "subsections": [
+        {
+          "heading": "Una versión de servicios para el hogar de la misma comprobación",
+          "paragraphs": [
+            "Toma una empresa hipotética de climatización que ejecuta un grupo de anuncios para reparación de calderas en Denver, con un anuncio que menciona citas el mismo día y precios por adelantado. Una página coincidente abre con «Reparación de calderas en Denver», indica la ventana del mismo día en términos sencillos, explica cómo se establece el precio por adelantado y pone el botón de llamada junto a ello.",
+            "Después lee la página como un cliente escéptico. ¿Contradice algo de la primera pantalla al anuncio, como un número de teléfono diferente, una línea de «atendemos todo Colorado» o una oferta que ha caducado? Esas pequeñas incoincidencias son lo que hace que la gente pulse el botón de atrás y haga clic en el siguiente anuncio."
+          ],
+          "bullets": [
+            "El servicio de la palabra clave aparece en el titular de la página",
+            "La oferta del anuncio aparece en la primera pantalla, con la misma redacción y condiciones",
+            "La ubicación del anuncio coincide con el área de servicio de la página",
+            "El número de teléfono coincide con el recurso de llamada del anuncio o el número registrado",
+            "Las ofertas caducadas se eliminan de los anuncios y las páginas el mismo día"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Qué debería ir por encima del pliegue en móvil?",
+      "definition": "En un teléfono, la primera pantalla debería responder a cuatro preguntas: qué servicio, dónde, por qué confiar en ti y cómo contactarte ahora mismo.",
+      "paragraphs": [
+        "La ayuda de Google señala que muchos de tus clientes visitarán en un dispositivo móvil, donde es más difícil encontrar las cosas, así que diseña primero la primera pantalla móvil antes que la versión de escritorio. Su checklist para páginas móviles empieza por hacer que sea fácil contactarte y fácil navegar.",
+        "Por debajo del pliegue, responde a las objeciones que tu equipo oye en cada llamada: cómo funcionan los precios o las estimaciones, qué pasa después de que alguien se ponga en contacto, el área de servicio, cualquier garantía que ofrezcas de verdad, y preguntas frecuentes cortas. Mantén la navegación ligera. Eliminar el menú completo del sitio mantiene la atención en la acción, pero un enlace del logotipo a la página principal y un pie de página con tu dirección y tus políticas siguen ayudando a la confianza."
+      ],
+      "bullets": [
+        "Un titular que nombra el servicio y la zona, coincidiendo con el anuncio",
+        "Una línea sobre el resultado y para quién es: propietarios, conductores lesionados, prácticas pequeñas",
+        "Un solo punto de prueba, como una valoración de reseñas con su recuento, años con licencia o una certificación reconocida",
+        "Un botón de tocar para llamar usando tu número registrado",
+        "Un formulario corto o un botón de reserva, con una nota sobre cuándo responderás",
+        "Sin un menú de navegación completo compitiendo con la llamada a la acción",
+        "Horarios, o una nota de «disponible ahora» si atiendes llamadas urgentes"
+      ]
+    },
+    {
+      "heading": "Confianza y cumplimiento: reseñas, licencias y normas de publicidad legal",
+      "paragraphs": [
+        "Usa reseñas reales, atribuidas y específicas, y muestra los números de licencia donde tu sector o tu estado los requiera. Las fotos de tu equipo y tu trabajo reales superan a las imágenes de stock.",
+        "Todo anunciante de EE. UU. está cubierto por la [Regla de Reseñas y Testimonios de Consumidores](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) de la FTC, en vigor desde el 21 de octubre de 2024. Prohíbe los testimonios falsos o engañosos, las reseñas no divulgadas de personas internas, los incentivos de reseñas que requieren un sentimiento concreto y la supresión de reseñas. La FTC también señala que los testimonios en tu propio sitio web son tuyos: los estás difundiendo, no solo alojando.",
+        "Los bufetes llevan una capa extra. La Regla Modelo 7.1 de la ABA dice que un abogado no hará una comunicación falsa o engañosa sobre el abogado o los servicios del abogado, y su comentario advierte de que los resultados reportados con veracidad pueden seguir engañando si sugieren que es probable el mismo resultado sin tener en cuenta los hechos de cada caso. Un descargo de responsabilidad puede ayudar. Las normas estatales difieren, a veces mucho: el [comentario de Ética Legal de Luisiana sobre la Regla 7.1](https://lalegalethics.org/louisiana-rules-of-professional-conduct/article-7-information-about-legal-services/rule-7-1-communications-concerning-a-lawyers-services/) señala que las normas de publicidad de Luisiana difieren notablemente del modelo de la ABA. Haz que el abogado responsable apruebe cada página de destino y comprueba las normas de tu colegio de abogados estatal sobre testimonios, resultados pasados y cualquier requisito de presentación o revisión.",
+        "Hemos producido vídeos explicativos legales y creatividad publicitaria para Affinity Law, y el principio que aplicaríamos a cualquier página de destino de un bufete es el mismo: explicar el proceso (qué pasa después de un accidente, qué cubre una consulta) en lugar de prometer resultados. Mantiene la página útil y dentro de las normas. Nuestra guía de costes de vídeos explicativos para bufetes cubre el presupuesto para ese tipo de contenido. Esta sección es información general, no asesoramiento legal."
+      ]
+    },
+    {
+      "heading": "Velocidad y la experiencia de la página de destino de Google",
+      "paragraphs": [
+        "La ayuda sobre el Nivel de calidad de Google describe la experiencia de la página de destino como lo relevante y útil que es tu página para las personas que hacen clic en tu anuncio. La velocidad es parte de lo útil. Una página que tarda varios segundos en mostrar el número de teléfono con datos móviles pierde a personas que estaban a punto de llamar.",
+        "Las páginas de destino son más fáciles de hacer rápidas que la mayoría de los sitios porque hacen menos. Usa una imagen principal comprimida en lugar de un slider o un vídeo de fondo. Carga los widgets de chat y las herramientas de mapas de calor después de que la página sea interactiva, o elimínalos. Mantén los scripts de terceros en los que alguien usa de verdad. Después comprueba la página frente a los objetivos de Core Web Vitals de Google, que enumeramos en nuestro [diagnóstico de leads para webs de servicios](/blog/website-not-generating-leads), usando datos de campo donde existan.",
+        "Prueba en un teléfono real de gama media con datos móviles, no solo con el Wi-Fi de la oficina. Vigila los cambios de diseño que mueven el botón de llamada mientras la página carga, y los formularios que abren el teclado equivocado para los números de teléfono."
+      ]
+    },
+    {
+      "heading": "¿Cómo registras llamadas y formularios como conversiones?",
+      "definition": "Registra tres cosas: envíos de formularios, llamadas desde el propio anuncio y llamadas desde la página de destino. Después envía los leads cualificados de vuelta a Google Ads para que las pujas aprendan de los clientes, no de los clics.",
+      "paragraphs": [
+        "Los envíos de formularios son la parte fácil. Activa la conversión cuando el envío tiene éxito, en el estado de agradecimiento, no en el clic del botón, para que los envíos fallidos o no válidos no cuenten.",
+        "Para las llamadas, Google Ads puede [registrar llamadas a un número de teléfono de tu sitio web](https://support.google.com/google-ads/answer/6095883) mostrando un número de reenvío de Google en lugar del tuyo. Las llamadas pueden vincularse entonces a las palabras clave, los anuncios y las campañas que las generaron, y contarse como conversiones solo cuando duran más de una duración mínima que estableces. Las llamadas desde los recursos de llamada del propio anuncio se registran por separado. Si usas una herramienta separada de seguimiento de llamadas, confirma que puede enviar llamadas a Google Ads como conversiones antes de comprometerte.",
+        "Un clic en un número de teléfono no es una llamada. Cuéntalo como una señal secundaria como máximo, o recompensarás a las páginas que consiguen toques de personas que cuelgan.",
+        "El paso siguiente importa más de lo que parece: marcar en tu CRM qué leads fueron cualificados y cuáles se convirtieron en clientes, y después importar esos resultados a Google Ads. Cubrimos la configuración en [seguimiento de conversiones offline para empresas de servicios](/blog/offline-conversion-tracking-service-business)."
+      ]
+    },
+    {
+      "heading": "¿Qué deberías probar con A/B primero?",
+      "paragraphs": [
+        "La mayoría de las cuentas de empresas de servicios no tienen el volumen para pruebas detalladas. Si una página consigue, digamos, 30 leads al mes, una prueba de color de botón necesitaría ejecutarse mucho más tiempo del que nadie esperará para obtener una respuesta fiable. Prueba diferencias grandes, una cada vez, y ejecuta cada una durante semanas completas para que los patrones de entre semana y de fin de semana se equilibren.",
+        "Juzga las pruebas por los leads cualificados, no por los envíos de formularios en bruto. Una oferta que duplica los envíos pero llena el pipeline con personas fuera de tu zona es una pérdida."
+      ],
+      "table": {
+        "caption": "Un orden de pruebas sensato para páginas de destino de servicios",
+        "headers": ["Prueba", "Ejemplo", "Medir"],
+        "rows": [
+          [
+            "Oferta",
+            "Estimación gratuita frente a un descuento en la primera visita frente a reserva en la misma semana",
+            "Leads cualificados, no solo envíos de formularios"
+          ],
+          [
+            "Acción principal",
+            "Diseño primero llamada frente a diseño primero formulario",
+            "Llamadas más formularios, divididos por dispositivo"
+          ],
+          [
+            "Titular",
+            "Servicio y zona frente a un titular orientado al resultado",
+            "Tasa de leads y salidas tempranas desde la primera pantalla"
+          ],
+          [
+            "Prueba",
+            "Fragmento de reseña frente a licencias y garantías frente a un vídeo corto",
+            "Tasa de leads y calidad de los leads"
+          ],
+          [
+            "Longitud del formulario",
+            "Tres campos frente a cinco con una pregunta de cualificación",
+            "Tasa de finalización y proporción de leads cualificados"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Escribimos el texto del anuncio y la primera pantalla de la página de destino en el mismo documento, lado a lado, antes de que empiece ningún diseño. Si el titular de la página no repite la promesa del anuncio, se detecta en la revisión en lugar de después de gastar el presupuesto. Es un hábito pequeño que mantiene al equipo de anuncios y al equipo web trabajando desde el mismo mensaje."
+      }
+    },
+    {
+      "heading": "Construcción a medida frente a constructor de páginas de destino: cuándo tiene sentido cada uno",
+      "paragraphs": [
+        "Un constructor de páginas de destino es una buena forma de probar ofertas antes de comprometerte con un diseño. Una vez que sabes qué páginas de servicios y ofertas funcionan, reconstruirlas en tu sitio principal te da control sobre la velocidad, el seguimiento y la coherencia de marca.",
+        "Pixel2Tech diseña y construye páginas de destino y sitios de servicios completos para empresas de EE. UU. Si quieres páginas construidas según esta especificación, con llamadas y formularios registrados desde el primer día, consulta nuestro [servicio de desarrollo web](/services/website-development)."
+      ],
+      "table": {
+        "caption": "Constructor de páginas de destino frente a páginas a medida en tu sitio",
+        "headers": [
+          "Factor",
+          "Constructor de páginas de destino",
+          "Construcción a medida en tu sitio"
+        ],
+        "rows": [
+          [
+            "Tiempo de lanzamiento",
+            "Días, usando plantillas",
+            "Más largo; necesita diseño y desarrollo"
+          ],
+          [
+            "Estructura de coste",
+            "Suscripción continua",
+            "Construcción inicial, después tu alojamiento y mantenimiento normales"
+          ],
+          [
+            "Velocidad de la página",
+            "Depende de las plantillas y scripts del constructor",
+            "Totalmente bajo tu control"
+          ],
+          [
+            "Seguimiento y CRM",
+            "Integraciones integradas; los scripts a medida pueden ser limitados",
+            "Cualquier configuración que necesites, incluido el seguimiento del lado del servidor"
+          ],
+          [
+            "Coherencia de marca",
+            "Fácil desviarse del sitio principal",
+            "Comparte el sistema de diseño de tu sitio"
+          ],
+          [
+            "Mejor para",
+            "Probar ofertas rápido sin un desarrollador",
+            "Muchos servicios o zonas, o necesidades estrictas de velocidad y cumplimiento"
+          ]
+        ]
+      }
+    }
+  ],
+  "keyTakeaways": [
+    "Envía los clics de Google Ads a una página construida para un servicio, una zona y una acción. El propio consejo de Google es elegir una página de destino que coincida estrechamente con el anuncio y las palabras clave y que refleje la llamada a la acción del anuncio.",
+    "Construye páginas separadas solo donde el servicio, la oferta o la ubicación difieran de verdad. Las páginas de ciudades casi idénticas pueden caer bajo la política de abuso de páginas puerta de Google si acaban en la búsqueda orgánica.",
+    "En móvil, la primera pantalla necesita el servicio y la zona, una línea de prueba, un botón de tocar para llamar y un formulario corto.",
+    "Registra los envíos de formularios y las llamadas como conversiones, y después importa los leads cualificados para que las pujas aprendan de los clientes, no de los clics.",
+    "Todo anunciante está cubierto por la regla de testimonios de la FTC. Los bufetes también responden ante normas estatales basadas en la Regla Modelo 7.1 de la ABA, así que nada de promesas de resultados."
+  ],
+  "faqs": [
+    {
+      "q": "¿Debería ir Google Ads a mi página principal o a una página de destino?",
+      "a": "A una página de destino, en casi todos los casos. La propia guía de Google es enviar a la gente a una página que coincida estrechamente con el anuncio y las palabras clave y que refleje la llamada a la acción del anuncio. Una página principal sirve a cada tipo de visitante, así que rara vez coincide con una sola búsqueda. Usa una página construida para un servicio, una zona y una acción, con el número de teléfono y el formulario en la primera pantalla."
+    },
+    {
+      "q": "¿Cuántas páginas de destino necesito para Google Ads?",
+      "a": "Una para cada combinación de servicio y zona que tenga su propio grupo de anuncios y un contenido genuinamente diferente, como una oferta, un precio, una licencia o un equipo diferentes. Si solo cambiaría el nombre de la ciudad, usa una página que enumere cada zona que atiendes y nombra la ciudad en el anuncio en su lugar. Las páginas de ciudades casi duplicadas añaden mantenimiento y pueden parecer páginas puerta."
+    },
+    {
+      "q": "¿Qué hace que una página de destino sea buena para una empresa de servicios para el hogar?",
+      "a": "Una primera pantalla que nombra el servicio y la zona, muestra un punto de prueba sólido como una valoración de reseñas o una licencia, y ofrece un botón de tocar para llamar y un formulario corto. Debajo, explica cómo funcionan los precios o las estimaciones, qué pasa después de que alguien llame, y tu área de servicio. Debería cargar rápido con datos móviles y registrar tanto llamadas como formularios."
+    },
+    {
+      "q": "¿Pueden los bufetes usar testimonios en las páginas de destino?",
+      "a": "A menudo sí, con límites. La Regla Modelo 7.1 de la ABA prohíbe las comunicaciones falsas o engañosas, y su comentario advierte de que los resultados pasados pueden crear expectativas injustificadas. Los estados añaden sus propias normas sobre testimonios, descargos de responsabilidad y revisión de publicidad, y varían. Los testimonios también deben ser genuinos según la regla de la FTC. Haz que el abogado responsable compruebe las normas de tu colegio de abogados estatal antes de publicar. Esto no es asesoramiento legal."
+    },
+    {
+      "q": "¿Cómo registro las llamadas telefónicas desde una página de destino de Google Ads?",
+      "a": "Usa las conversiones de llamada de Google Ads para las llamadas web, que muestran un número de reenvío de Google en tu página y cuentan una llamada como conversión cuando dura más de una duración mínima que estableces. Registra las llamadas desde los recursos de llamada por separado. Para obtener mejores datos, registra cada llamada como un lead en tu CRM, márcala como cualificada o no, e importa ese resultado a Google Ads."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "¿Tu web no genera leads? Un diagnóstico",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Seguimiento de conversiones offline para empresas de servicios",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Páginas de área de servicio para contratistas",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    {
+      "label": "Coste de vídeos explicativos para bufetes",
+      "to": "/blog/law-firm-explainer-video-cost"
+    },
+    {
+      "label": "Desarrollo web",
+      "to": "/services/website-development"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Ads Help: Optimize your ads and landing pages",
+      "href": "https://support.google.com/google-ads/answer/6238826?hl=en"
+    },
+    {
+      "label": "Google Ads Help: About Quality Score for Search campaigns",
+      "href": "https://support.google.com/google-ads/answer/2404197?hl=en"
+    },
+    {
+      "label": "Google Ads Help: Tracking calls to a phone number on a website",
+      "href": "https://support.google.com/google-ads/answer/6095883"
+    },
+    {
+      "label": "Google Search Central: Spam policies (doorway abuse)",
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "label": "FTC: Consumer Reviews and Testimonials Rule, questions and answers",
+      "href": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers"
+    },
+    {
+      "label": "Louisiana Legal Ethics: Rule 7.1 text and commentary, with the ABA model",
+      "href": "https://lalegalethics.org/louisiana-rules-of-professional-conduct/article-7-information-about-legal-services/rule-7-1-communications-concerning-a-lawyers-services/"
+    }
+  ],
+  "cta": {
+    "title": "¿Dicen tus anuncios y tus páginas de destino lo mismo?",
+    "body": "Envíanos una campaña y la página a la que apunta. Marcaremos dónde se rompe el mensaje, qué está ralentizando la página y qué llamadas y formularios no se están contando."
+  },
+  "keywords": [
+    "página de destino de google ads para empresa de servicios",
+    "página de destino ppc para contratistas",
+    "página de destino de servicios para el hogar",
+    "página de destino para bufetes",
+    "página de destino frente a página principal para google ads",
+    "experiencia de la página de destino de google ads"
+  ]
+}

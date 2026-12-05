@@ -1,0 +1,283 @@
+{
+  "cta": {
+    "body": "把你的商店網址發給我們。Pixel2Tech 會描繪哪些產品依賴追加銷售、套裝或訂閱，檢查你的 Merchant Center feed，並設置伺服器端追蹤，讓 Google 介面的訂單出現在你的報告中。",
+    "title": "找出 AI Mode 結帳正令你損失哪些 SKU"
+  },
+  "description": "Google 為美國 Shopify 商店開啟了 AI Mode 和 Gemini 結帳。甚麼會失效（GA4、像素、追加銷售、套裝）、誰應退出，以及現在要修復甚麼。",
+  "faqs": [
+    {
+      "a": "不是透過分開的登記。Google 在 2026 年 9 月 18 日開始為合資格的美國 Shopify 商店啟用原生結帳，因為 Shopify 的整合支援 Universal Commerce Protocol。Shopify 表示，直接結帳對合資格商店預設啟用，在你的店面發布並在 Merchant Center 提供的產品會自動包括在內。",
+      "q": "我同意了 Shopify 商店的 Google AI Mode 結帳嗎？"
+    },
+    {
+      "a": "不會。Shopify 表示，當直接結帳關閉時，產品在 Google AI Mode 和 Gemini 中仍可被發現。點擊購買的購物者會被重新導向到你的網上商店完成購買，所以你自己的結帳、追加銷售和追蹤適用。",
+      "q": "如果我關閉直接結帳，我的產品會從 AI Mode 消失嗎？"
+    },
+    {
+      "a": "Google Analytics 和自訂像素不會在 Google AI Mode 和 Gemini 的直接結帳中觸發。Shopify 表示，它只為結帳開始和結帳完成觸發伺服器至伺服器事件。要在分析中看到這些訂單，使用 Shopify 訂單數據從你的伺服器發送購買事件。",
+      "q": "為何 AI Mode 訂單沒有出現在 GA4？"
+    },
+    {
+      "a": "Google 的 native_commerce 屬性有一個 checkout_eligibility 值；把它設定為 false 會令產品保持為沒有購買按鈕的標準名單，Google 建議為此使用補充 feed。先在數個 Shopify 同步的 SKU 上測試。避免把產品設定為 Unlisted，那也會把它們從搜尋引擎和你的商店搜尋中移除。",
+      "q": "可以把個別產品從 Google 的購買按鈕移除嗎？"
+    },
+    {
+      "a": "Shopify 表示，透過 Google AI Mode 和 Gemini 的直接結帳銷售，除了你標準的付款處理費用外，沒有費用。要留意的成本是間接的：你自己的結帳本可獲得的追加銷售、訂閱和行銷同意的損失。",
+      "q": "Shopify 或 Google 會就 AI Mode 結帳訂單收費嗎？"
+    }
+  ],
+  "heading": "Shopify 上的 AI Mode 結帳：保持開啟還是退出？",
+  "internalLinks": [
+    { "label": "WordPress 和 Shopify 服務", "to": "/services/wordpress-and-shopify" },
+    { "label": "自動化和 CRM 服務", "to": "/services/automation-and-crm" },
+    { "label": "SEO 和搜尋增長服務", "to": "/services/seo-and-search-growth" },
+    {
+      "label": "Shopify 附加腳本被移除：修復 GA4 和 Meta 追蹤",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    { "label": "常見 Shopify 問題及修復方法", "to": "/blog/shopify-issues-and-how-to-fix-them" }
+  ],
+  "intro": "Google 在 2026 年 9 月 18 日為美國 Shopify 商店自動啟用了 AI Mode 和 Gemini 結帳。甚麼會失效、哪些 SKU 應退出，以及如何修復追蹤。",
+  "keyTakeaways": [
+    "Google 在 2026 年 9 月 18 日星期五開始為合資格的美國 Shopify 商店開啟 AI Mode 和 Gemini 中的原生結帳，並在 9 月 22 日前後向商戶發電郵。無需設置：與 Merchant Center 配對的商店自動包括在內。",
+    "在那裏下的訂單永遠不會載入你的店面。Shopify 表示 Google Analytics 和自訂像素不會觸發；只有伺服器至伺服器的開始和完成事件會觸發，而大部分結帳區塊，例如追加銷售、忠誠計劃和同意收集，都會被跳過。",
+    "訂閱、套裝、可自訂產品和只供 B2B 的產品不受支援，本地送貨、店內取貨或取貨點也不受支援。",
+    "退出不會把你從 AI Mode 移除。關閉直接結帳後，產品仍可被發現，購物者會被送到你的商店購買。開關在 Sales channels > Agentic > Google AI Mode and Gemini。",
+    "正確的答案通常是按 SKU 決定：保持簡單、高流量的產品開啟，保持利潤依賴結帳附加項目或訂閱的產品關閉，並在判斷廣告表現前修復報告。"
+  ],
+  "keywords": [
+    "google ai mode 結帳 shopify",
+    "shopify google ai mode 和 gemini 直接結帳",
+    "退出 google 原生結帳 shopify",
+    "shopify agentic storefronts google",
+    "native_commerce checkout_eligibility merchant center",
+    "ga4 未追蹤 ai mode 訂單 shopify"
+  ],
+  "kind": "article",
+  "nav": "Shopify AI Mode 結帳",
+  "path": "/blog/google-ai-mode-checkout-shopify-opt-out",
+  "sections": [
+    {
+      "definition": "由 2026 年 9 月 18 日星期五開始，Google 為合資格的美國 Shopify 商店在 Google Search 的 AI Mode 和 Gemini 中啟用了原生結帳。購物者可以點擊 Buy 並付款，無需瀏覽你的網站。與 Merchant Center 配對的商店自動登記，而關閉它是在 Shopify 管理介面中的人手步驟。",
+      "heading": "Google 在 2026 年 9 月為 Shopify 商店開啟了甚麼？",
+      "paragraphs": [
+        "大部分商戶從一封電郵得知。正如 [Search Engine Roundtable 在 2026 年 9 月 22 日報道](https://www.seroundtable.com/google-native-checkout-emails-42140.html)，Google 告訴支援 Universal Commerce Protocol (UCP) 平台上的 Merchant Center 用戶，他們的產品現在符合原生結帳資格，顧客可以在 Google Search 的 AI Mode、Gemini 和其他 Google 介面購買它們。",
+        "設置歷史很重要，因為它解釋了驚訝。Google 在 2026 年 1 月 11 日宣布 UCP。在 3 月，根據 [PPC Land 的時間線](https://ppc.land/google-switched-on-ai-mode-checkout-for-shopify-stores-without-asking/)，參與意味著為你的 feed 加入 native_commerce 屬性、接受 Google Pay 代幣並填寫興趣表格。對 Shopify 商店而言，那個自願參與步驟消失了。Shopify 內置 UCP，所以在你的店面發布並在 Merchant Center 提供的產品預設包括在內。",
+        "Shopify 自己的文件把這稱為 Google AI Mode and Gemini 渠道，是它所稱 agentic storefronts 的一部分，並形容直接結帳對合資格商店預設啟用。它只向位於美國的購物者顯示，而 Shopify 表示除了你正常的付款處理外沒有額外費用。"
+      ]
+    },
+    {
+      "definition": "你得到一張訂單，卻沒有一個工作階段。購物者在 Google 介面內完成由 Shopify 驅動的結帳，所以你的店面甚麼都不會載入，你大部分的客戶端追蹤和結帳自訂永遠不會運行。",
+      "heading": "一張永遠不接觸你網站的訂單會怎樣？",
+      "paragraphs": [
+        "Shopify 的 [Google AI Mode and Gemini 說明頁面](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google)對此直言不諱。Google Analytics 和自訂像素不會在這個結帳中觸發。它只為結帳開始和結帳完成觸發伺服器至伺服器像素，所以標準或自訂的客戶端像素都不會運行。",
+        "實際上那意味著三件事。GA4 不會記錄購買，所以電子商務報告低估收入。安裝為自訂像素的 Meta、TikTok 和其他像素不會看到轉換，所以它們的優化失去一個訊號。而你為提高訂單價值而建立的任何結帳體驗都不會出現。",
+        "最後一點是花錢的一點。Shopify 表示，直接結帳只載入完成購買必需的結帳區塊。改變顧客購買內容的區塊，例如附加項目或數量改變、忠誠和獎勵區塊，以及信任徽章等資訊區塊，都不會顯示。區塊只有在其設定中啟用了結帳封鎖才符合資格，即使如此，Shopify 表示顯示不獲保證。",
+        "如果你經歷過 checkout.liquid 和附加腳本遷移，這會感覺熟悉。我們的[修復 Shopify 移除附加腳本後追蹤](/blog/shopify-additional-scripts-removed-tracking-fix)指南涵蓋同一原則：當瀏覽器不是你的，數據必須來自伺服器。"
+      ]
+    },
+    {
+      "bullets": [
+        "訂閱、產品套裝、可自訂產品和只供 B2B 的產品。",
+        "本地送貨、店內取貨和取貨點作為送貨方法。",
+        "Google Analytics 和自訂像素。",
+        "要求顧客在結帳前登入。",
+        "大部分結帳自訂區塊，包括自訂欄位、追加銷售、忠誠計劃和地址自動完成。",
+        "收集數據使用或行銷訊息同意的結帳區塊。",
+        "部分加速結帳選項。"
+      ],
+      "definition": "Shopify 列出四種產品類型和數項結帳功能，是 Google AI Mode 和 Gemini 的直接結帳不支援的。不受支援的產品仍可被發現；它們只是不能在 Google 內購買。",
+      "heading": "直接結帳會跳過哪些產品和功能？",
+      "paragraphs": ["根據 Shopify 說明中心，直接結帳不支援："],
+      "subsections": [
+        {
+          "heading": "甚麼仍然運作",
+          "paragraphs": [
+            "自動折扣和折扣碼受支援，當你使用附有自動運送同步開啟的 Google & YouTube 渠道時，運送設定會同步到 Merchant Center。根據 Shopify，付款透過 Pay now 按鈕以信用卡或扣帳卡進行。Search Engine Roundtable 關於推出的報道形容 Google 的原生結帳使用 Google Pay。",
+            "只供 B2B 的產品在 Shopify 能識別它們時自動被排除，例如透過分配給公司的 B2B 目錄或受密碼保護的店面。你同時向批發和零售買家銷售的產品只以 D2C 定價出現。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "為利潤不依賴結帳附加項目或訂閱的簡單產品保持開啟。在 Google 獲得的訂單價值低於你自己的結帳本可產生的訂單之處，關閉它，或移除具體 SKU。",
+      "heading": "應保持 AI Mode 結帳開啟還是退出？",
+      "paragraphs": [
+        "問題不是 agentic commerce 是否好。而是某個具體產品在 Google 介面上失去的是否多於它獲得的。一位在 AI Mode 購買 40 美元補充裝的購物者，可能是你永遠不會看到的銷售。一位購買你通常以訂閱銷售產品的一次性版本的購物者，可能是你剛失去的訂閱者。",
+        "以這個矩陣為起點，然後以你自己的訂單數據核對它。"
+      ],
+      "table": {
+        "caption": "保持或退出，按商店和產品類型",
+        "headers": ["商店或產品類型", "你在 Google 結帳上失去甚麼", "起步決定"],
+        "rows": [
+          [
+            "單一主打產品或簡單目錄，款式少",
+            "只有 GA4 和像素數據；訂單價值接近網站內",
+            "保持開啟，修復量度"
+          ],
+          [
+            "以結帳附加項目、保養或禮品選項銷售的高 AOV 產品",
+            "結帳追加銷售和附加項目區塊不載入",
+            "在數個 SKU 上測試或退出那些 SKU"
+          ],
+          [
+            "以套裝主導 AOV 的套裝主導商店",
+            "套裝不受支援；購物者可能單獨購買一個組件",
+            "把套裝保留在網站；檢視組件是否應可在 Google 購買"
+          ],
+          ["訂閱品牌", "訂閱不受支援；一次性購買可能取代訂閱", "退出訂閱優先產品，或整個渠道"],
+          [
+            "個人化、雕刻或按訂單製造的產品",
+            "可自訂產品不受支援",
+            "在 Google 沒有可買的；確保名單導向你的商店"
+          ],
+          [
+            "批發和零售混合目錄",
+            "共用產品只顯示 D2C 定價",
+            "檢查只供批發的項目設置，讓 Shopify 排除它們"
+          ],
+          ["依賴本地送貨或取貨的商店", "那些送貨方法不提供", "只為你寄送的產品保持開啟"],
+          [
+            "名單增長依賴結帳 SMS 或電郵自願參與的品牌",
+            "同意收集區塊不顯示",
+            "權衡名單增長與額外訂單；購買後跟進需要另一條路線"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "在 Shopify 管理介面中為整個商店關閉直接結帳，或使用 Merchant Center 的結帳資格屬性逐個產品控制它。",
+      "heading": "如何退出或讓具體 SKU 遠離購買按鈕？",
+      "paragraphs": [
+        "退出沒有聽起來那麼激烈。Shopify 表示，當直接結帳關閉時，你的產品在 AI Mode 和 Gemini 中仍可被發現，購物者會被重新導向到你的網上商店完成購買。你放棄的是在 Google 內購買，而不是曝光度。"
+      ],
+      "subsections": [
+        {
+          "heading": "全商店：Shopify 開關",
+          "paragraphs": [
+            "在 Shopify 管理介面中，前往 Sales channels > Agentic。Shopify 的指示表示，先停用 Allow Shopify to manage for me，然後選擇 Google AI Mode and Gemini 並關閉 Direct checkout。如果你改變主意，以同樣方式重新開啟。"
+          ]
+        },
+        {
+          "heading": "逐個產品：Merchant Center 中的 checkout_eligibility",
+          "paragraphs": [
+            "Google 的 [native_commerce 屬性文件](https://support.google.com/merchants/answer/17251586)形容一個 checkout_eligibility 子屬性。把它設定為 true，購買按鈕可以在支援的 Google 介面上顯示；把它設定為 false，名單保持為標準產品名單。Google 強烈建議透過補充 feed 應用它，讓你不擾亂廣告運行的主要 feed。",
+            "因為 Shopify 商店是透過 Shopify 的整合而非這個屬性登記的，在兩至三個 SKU 上測試它，並確認購買按鈕消失，然後才在整個目錄依賴它。"
+          ]
+        },
+        {
+          "heading": "要避免的選項",
+          "paragraphs": [
+            "把產品設定為 Unlisted 會把它從 AI 渠道隱藏，但 Shopify 指出它也會把產品從網站地圖、Google 等搜尋引擎和你自己的商店搜尋中移除。為了控制一個結帳介面，這是沉重的代價。"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "標題說明產品是甚麼，包括買家關心的尺寸、物料或數量，而不只是一個品牌風格名稱。",
+        "每個款式有自己的價格、圖像和供應情況，讓購物者得到他們選擇的尺寸和顏色。",
+        "Merchant Center 中的運費和送貨時間與你的結帳相符，沒有過時的免運費門檻。",
+        "你的退貨和退款政策、服務條款和私隱政策在 Shopify 中完整；Shopify 把三者列為渠道的要求。",
+        "缺貨和已停產的產品在 feed 中確實顯示為不可用。",
+        "Merchant Center 診斷沒有價格不符和供應情況警告。"
+      ],
+      "definition": "在 AI Mode 中，你的 Merchant Center 數據就是產品頁面。標題、款式、價格、運送和退貨條款按你提供的顯示，所以以往花一個點擊的 feed 錯誤，現在可能花一次退貨。",
+      "heading": "如果你留下，你的 feed 準備好成為產品頁面嗎？",
+      "paragraphs": [
+        "Shopify 把標題、描述、選項、圖像、價格和供應情況同步到 AI 渠道。它建議在 Google & YouTube 渠道中保持自動產品和運送同步開啟，讓 Merchant Center 與你的商店相符，如果關鍵產品數據在 metafields、metaobjects 或標籤前綴中，使用 Shopify Catalog Mapping。",
+        "在你讓渠道保持開啟前，在你的暢銷產品上檢查每一項："
+      ],
+      "subsections": [
+        {
+          "heading": "為何這也是搜尋問題",
+          "paragraphs": [
+            "同一個 feed 驅動 Shopping 名單和免費名單，所以清理它在 AI Mode 之外也有幫助。如果你的產品頁面有自己的索引問題，我們的[常見 Shopify 問題指南](/blog/shopify-issues-and-how-to-fix-them)涵蓋常見元兇，而我們的 [SEO 和搜尋增長](/services/seo-and-search-growth) 工作把 feed 和產品頁面視為一個項目。"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "標記訂單。使用 Shopify Flow 或 webhook 為渠道加入訂單標籤，讓每個報告、匯出和 CRM 同步都能無需猜測地篩選它們。",
+        "伺服器端發送購買。由 Shopify 訂單建立伺服器端購買事件，例如透過 Measurement Protocol 送到 GA4，讓收入報告保持完整。把渠道保留為維度，讓你仍能分開它。",
+        "修復廣告報告。如果 Google Ads 轉換來自 GA4 或瀏覽器標籤，這些訂單不會被計算。在削減一個看起來比實際弱的推廣活動前，以混合視圖比較 ROAS，即總 Shopify 收入對總廣告開支。"
+      ],
+      "callout": {
+        "body": "在更改任何開關前，匯出 90 天訂單並標記每張包括結帳追加銷售、套裝、訂閱或取貨方法的訂單。那份清單告訴你哪些 SKU 在 Google 結帳上損失最大。然後為同一時期截取 GA4 和廣告平台轉換的快照，讓改變後你是在比較同類，而不是對無法解釋的下跌作出反應。",
+        "title": "來自工作室"
+      },
+      "definition": "把 Shopify 訂單視為真相來源，按渠道標記 Google 介面訂單，並伺服器端發送轉換。當這個渠道開啟時，不要只以 GA4 收入判斷 Shopping 或 Performance Max 推廣活動。",
+      "heading": "如何量度在 Google 介面上下的訂單？",
+      "paragraphs": [
+        "Shopify 表示，來自 AI 渠道的訂單在管理介面中帶有渠道或 referrer 歸因，所以你可以看到訂單來自哪裏。由那裏入手。拉取 Google AI Mode and Gemini 渠道的每週數量和收入，放在你的 GA4 購買總額旁邊。差距大概是你的分析看不到的收入。",
+        "然後以三個步驟縮小差距："
+      ],
+      "subsections": [
+        {
+          "heading": "自動化對帳",
+          "paragraphs": [
+            "需要有人記得的每週對帳到 11 月便會停止發生。我們的[自動化和 CRM](/services/automation-and-crm)團隊通常把它建立為排程工作，按渠道拉取 Shopify 訂單，把它們與 GA4 和廣告平台轉換比較，並把差異發布到團隊已在查看的地方。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "30 天清單，以及何時引入 Shopify 合作夥伴",
+      "paragraphs": ["你不需要在本星期決定一切。你確實需要知道你的商店已在發生甚麼。"],
+      "subsections": [
+        {
+          "heading": "何時值得尋求外部幫助",
+          "paragraphs": [
+            "如果你的目錄有數百個 SKU、訂閱和一次性產品混合，或廣告開支以 GA4 或平台 ROAS 決定，審核和量度重建值得在黑色星期五前妥善完成。Pixel2Tech 的 [WordPress 和 Shopify](/services/wordpress-and-shopify) 團隊審核哪些 SKU 受影響，清理 Merchant Center feed，並為在你網站外發生的訂單重建歸因。"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "已登記 AI Mode 結帳的 Shopify 商店 30 天計劃",
+        "headers": ["何時", "任務"],
+        "rows": [
+          [
+            "第 1-3 天",
+            "查看 Sales channels > Agentic，確認直接結帳是否開啟，並拉取已歸因於 Google AI Mode and Gemini 渠道的任何訂單。"
+          ],
+          ["第 4-7 天", "匯出 90 天訂單；標記依賴追加銷售、套裝、訂閱、自訂或取貨的 SKU。"],
+          [
+            "第 8-12 天",
+            "按產品群組決定保持或退出；如果你需要逐個產品控制，在數個 SKU 上測試 checkout_eligibility。"
+          ],
+          [
+            "第 13-20 天",
+            "為暢銷產品清理 feed：標題、款式、運送、政策、供應情況；清除 Merchant Center 警告。"
+          ],
+          ["第 21-30 天", "標記渠道訂單，加入伺服器端購買事件，並在假期季節前設置每週收入對帳。"]
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-native-checkout-emails-42140.html",
+      "label": "Search Engine Roundtable：Google 向商戶發送原生結帳電郵（2026 年 9 月 22 日）"
+    },
+    {
+      "href": "https://ppc.land/google-switched-on-ai-mode-checkout-for-shopify-stores-without-asking/",
+      "label": "PPC Land：Google 為 Shopify 商店開啟 AI Mode 結帳（2026 年 9 月 23 日）"
+    },
+    {
+      "href": "https://support.google.com/merchants/answer/17251586",
+      "label": "Google Merchant Center 說明：原生商務 [native_commerce]"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google",
+      "label": "Shopify 說明中心：在 Google AI Mode 和 Gemini 上銷售"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products",
+      "label": "Shopify 說明中心：Agentic storefronts 的 Shopify Catalog 和產品探索"
+    }
+  ],
+  "title": "Shopify 上的 AI Mode 結帳：保持開啟還是退出？",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

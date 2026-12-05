@@ -1,0 +1,308 @@
+{
+  "cta": {
+    "body": "Stuur ons de URL van je winkel. Pixel2Tech brengt in kaart welke producten leunen op upsells, bundels of abonnementen, controleert je Merchant Center-feed en zet server-side tracking op zodat bestellingen via Google-oppervlakken in je rapporten verschijnen.",
+    "title": "Ontdek welke SKU's AI Mode-checkout je kost"
+  },
+  "description": "Google schakelde AI Mode- en Gemini-checkout in voor Amerikaanse Shopify-winkels. Wat er breekt (GA4, pixels, upsells, bundels), wie zich moet afmelden en wat je nu moet repareren.",
+  "faqs": [
+    {
+      "a": "Niet via een aparte aanmelding. Google begon op 18 september 2026 native checkout in te schakelen voor in aanmerking komende Amerikaanse Shopify-winkels, omdat de integratie van Shopify het Universal Commerce Protocol ondersteunt. Shopify zegt dat direct checkout standaard actief is voor in aanmerking komende winkels, en producten die op je storefront zijn gepubliceerd en beschikbaar zijn in Merchant Center worden automatisch opgenomen.",
+      "q": "Heb ik ingestemd met Google AI Mode-checkout op mijn Shopify-winkel?"
+    },
+    {
+      "a": "Nee. Shopify zegt dat producten vindbaar blijven in Google AI Mode en Gemini wanneer direct checkout uit staat. Shoppers die klikken om te kopen worden doorgestuurd naar je online winkel om de aankoop te voltooien, zodat je eigen checkout, upsells en tracking gelden.",
+      "q": "Verdwijnen mijn producten uit AI Mode als ik direct checkout uitzet?"
+    },
+    {
+      "a": "Google Analytics en custom pixels worden niet geactiveerd in de direct checkout van Google AI Mode en Gemini. Shopify zegt dat het alleen server-to-server-events activeert voor checkout started en checkout completed. Stuur, om deze bestellingen in analytics te zien, aankoopevents vanaf je server met de bestelgegevens van Shopify.",
+      "q": "Waarom verschijnen bestellingen uit AI Mode niet in GA4?"
+    },
+    {
+      "a": "Het native_commerce-attribuut van Google heeft een waarde checkout_eligibility; hem op false zetten houdt een product als een standaardvermelding zonder de Buy-knop, en Google raadt hiervoor een aanvullende feed aan. Test hem eerst op een paar door Shopify gesynchroniseerde SKU's. Vermijd producten op Unlisted zetten, wat ze ook verwijdert uit zoekmachines en de zoekfunctie van je winkel.",
+      "q": "Kan ik losse producten verwijderen van de Buy-knop van Google?"
+    },
+    {
+      "a": "Shopify zegt dat er geen kosten zijn voor verkopen via de direct checkout van Google AI Mode en Gemini, bovenop je standaard kosten voor betalingsverwerking. De kosten om in de gaten te houden zijn indirect: verloren upsells, abonnementen en marketingtoestemming die je eigen checkout zou hebben vastgelegd.",
+      "q": "Rekent Shopify of Google een vergoeding voor bestellingen via AI Mode-checkout?"
+    }
+  ],
+  "heading": "AI Mode-checkout op Shopify: aan laten staan of afmelden?",
+  "internalLinks": [
+    { "label": "Diensten voor WordPress en Shopify", "to": "/services/wordpress-and-shopify" },
+    { "label": "Diensten voor automatisering en CRM", "to": "/services/automation-and-crm" },
+    { "label": "Diensten voor SEO en zoekgroei", "to": "/services/seo-and-search-growth" },
+    {
+      "label": "Shopify additional scripts verwijderd: repareer GA4- en Meta-tracking",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Veelvoorkomende Shopify-problemen en hoe je ze oplost",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    }
+  ],
+  "intro": "Google schakelde op 18 september 2026 automatisch AI Mode- en Gemini-checkout in voor Amerikaanse Shopify-winkels. Wat er breekt, welke SKU's je moet afmelden en hoe je tracking repareert.",
+  "keyTakeaways": [
+    "Google begon op vrijdag 18 september 2026 native checkout in AI Mode en Gemini in te schakelen voor in aanmerking komende Amerikaanse Shopify-winkels, en mailde handelaren rond 22 september. Er was geen opzet nodig: winkels die aan Merchant Center waren gekoppeld, werden automatisch opgenomen.",
+    "Bestellingen die daar worden geplaatst, laden je storefront nooit. Shopify zegt dat Google Analytics en custom pixels niet worden geactiveerd; alleen server-to-server-events voor started en completed doen dat, en de meeste checkoutblokken zoals upsells, loyaliteit en het vastleggen van toestemming worden overgeslagen.",
+    "Abonnementen, bundels, aanpasbare producten en B2B-only-producten worden niet ondersteund, en ook lokale bezorging, ophalen in de winkel of ophaalpunten niet.",
+    "Afmelden verwijdert je niet uit AI Mode. Met direct checkout uit blijven producten vindbaar en worden shoppers naar je winkel gestuurd om te kopen. De schakelaar staat in Sales channels > Agentic > Google AI Mode and Gemini.",
+    "Het juiste antwoord is meestal per SKU: houd eenvoudige producten met hoge omloopsnelheid aan, houd producten waarvan de marge afhangt van checkout-add-ons of abonnementen uit, en repareer de rapportage voordat je advertentieprestaties beoordeelt."
+  ],
+  "keywords": [
+    "google ai mode checkout shopify",
+    "shopify google ai mode en gemini direct checkout",
+    "afmelden voor google native checkout shopify",
+    "shopify agentic storefronts google",
+    "native_commerce checkout_eligibility merchant center",
+    "ga4 volgt ai mode-bestellingen shopify niet"
+  ],
+  "kind": "article",
+  "nav": "AI Mode-checkout op Shopify: aan of uit?",
+  "path": "/blog/google-ai-mode-checkout-shopify-opt-out",
+  "sections": [
+    {
+      "definition": "Vanaf vrijdag 18 september 2026 schakelde Google native checkout in AI Mode op Google Search en in Gemini in voor in aanmerking komende Amerikaanse Shopify-winkels. Shoppers kunnen op Buy klikken en betalen zonder je site te bezoeken. Winkels die aan Merchant Center waren gekoppeld, werden automatisch ingeschreven, en het uitzetten is een handmatige stap in de Shopify-admin.",
+      "heading": "Wat schakelde Google in september 2026 in voor Shopify-winkels?",
+      "paragraphs": [
+        "De meeste handelaren hoorden het van een e-mail. Zoals [Search Engine Roundtable rapporteerde op 22 september 2026](https://www.seroundtable.com/google-native-checkout-emails-42140.html), vertelde Google gebruikers van Merchant Center op platforms die het Universal Commerce Protocol (UCP) ondersteunen dat hun producten nu in aanmerking kwamen voor native checkout, en dat klanten ze konden kopen in AI Mode op Google Search, Gemini en andere Google-oppervlakken.",
+        "De geschiedenis van de opzet is belangrijk omdat hij de verrassing verklaart. Google kondigde UCP aan op 11 januari 2026. In maart betekende deelnemen, volgens [de tijdlijn van PPC Land](https://ppc.land/google-switched-on-ai-mode-checkout-for-shopify-stores-without-asking/), een native_commerce-attribuut toevoegen aan je feed, Google Pay-tokens accepteren en een interesseformulier invullen. Voor Shopify-winkels verdween die opt-in-stap. Shopify heeft UCP ingebouwd, dus producten die op je storefront zijn gepubliceerd en beschikbaar zijn in Merchant Center worden standaard opgenomen.",
+        "De eigen documentatie van Shopify noemt dit het kanaal Google AI Mode and Gemini, onderdeel van wat het agentic storefronts noemt, en beschrijft direct checkout als standaard actief voor in aanmerking komende winkels. Het wordt alleen getoond aan shoppers in de VS, en Shopify zegt dat er geen extra kosten zijn bovenop je normale betalingsverwerking."
+      ]
+    },
+    {
+      "definition": "Je krijgt een bestelling maar geen sessie. De shopper voltooit een door Shopify aangedreven checkout binnen de interface van Google, dus er laadt niets op je storefront en het grootste deel van je client-side tracking en checkoutaanpassing draait nooit.",
+      "heading": "Wat gebeurt er met een bestelling die je site nooit raakt?",
+      "paragraphs": [
+        "De [helppagina van Shopify over Google AI Mode and Gemini](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google) is hier bot over. Google Analytics en custom pixels worden in deze checkout niet geactiveerd. Hij activeert alleen server-to-server-pixels voor checkout started en checkout completed, dus geen van de standaard of custom client-side pixels draait.",
+        "In de praktijk betekent dat drie dingen. GA4 registreert de aankoop niet, dus e-commercerapporten ondertellen de omzet. Meta-, TikTok- en andere pixels die als custom pixels zijn geïnstalleerd, zien de conversie niet, dus hun optimalisatie verliest een signaal. En elke checkoutervaring die je bouwde om de bestelwaarde te verhogen, verschijnt niet.",
+        "Dat laatste punt kost geld. Shopify zegt dat de direct checkout alleen de checkoutblokken laadt die essentieel zijn om de aankoop te voltooien. Blokken die veranderen wat de klant koopt, zoals add-ons of hoeveelheidsveranderingen, loyaliteits- en beloningsblokken, en informatieve blokken zoals vertrouwensbadges worden niet getoond. Een blok komt alleen in aanmerking als checkout blocking in de instellingen is ingeschakeld, en zelfs dan zegt Shopify dat weergave niet gegarandeerd is.",
+        "Ging je door de migratie van checkout.liquid en additional scripts, dan voelt dit vertrouwd. Onze gids over [tracking repareren nadat Shopify additional scripts verwijderde](/blog/shopify-additional-scripts-removed-tracking-fix) behandelt hetzelfde principe: wanneer de browser niet van jou is, moeten de gegevens van de server komen."
+      ]
+    },
+    {
+      "bullets": [
+        "Abonnementen, productbundels, aanpasbare producten en B2B-only-producten.",
+        "Lokale bezorging, ophalen in de winkel en ophaalpunten als bezorgmethoden.",
+        "Google Analytics en custom pixels.",
+        "Klanten verplichten in te loggen vóór checkout.",
+        "De meeste aanpassingsblokken voor checkout, inclusief custom velden, upsells, loyaliteitsprogramma's en adres-autocomplete.",
+        "Checkoutblokken die toestemming verzamelen voor datagebruik of marketingberichten.",
+        "Sommige versnelde checkoutopties."
+      ],
+      "definition": "Shopify vermeldt vier producttypes en verschillende checkoutfuncties die de direct checkout van Google AI Mode en Gemini niet ondersteunt. Niet-ondersteunde producten kunnen nog steeds worden ontdekt; ze kunnen alleen niet binnen Google worden gekocht.",
+      "heading": "Welke producten en functies slaat direct checkout over?",
+      "paragraphs": [
+        "Volgens het helpcentrum van Shopify ondersteunt de direct checkout het volgende niet:"
+      ],
+      "subsections": [
+        {
+          "heading": "Wat nog wel werkt",
+          "paragraphs": [
+            "Automatische kortingen en kortingscodes worden ondersteund, en verzendinstellingen synchroniseren naar Merchant Center wanneer je het kanaal Google & YouTube gebruikt met automatische verzendsynchronisatie aan. Betaling is per credit- of debitcard via een Pay now-knop, volgens Shopify. Het rapport van Search Engine Roundtable over de uitrol beschrijft de native checkout van Google als gebruikmakend van Google Pay.",
+            "B2B-only-producten worden automatisch uitgesloten wanneer Shopify ze kan identificeren, bijvoorbeeld via B2B-catalogi toegewezen aan bedrijven of met een wachtwoord beveiligde storefronts. Producten die je verkoopt aan zowel groothandel- als retailkopers verschijnen alleen met D2C-prijzen."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Houd hem aan voor eenvoudige producten waarvan de marge niet afhangt van checkout-add-ons of een abonnement. Zet hem uit, of verwijder specifieke SKU's, waar de bestelling die Google vastlegt minder waard is dan de bestelling die je eigen checkout zou hebben geproduceerd.",
+      "heading": "Moet je AI Mode-checkout aan laten staan of je afmelden?",
+      "paragraphs": [
+        "De vraag is niet of agentic commerce goed is. Het is of een bepaald product meer verliest op het oppervlak van Google dan het wint. Een shopper die een navulling van $40 koopt in AI Mode kan een verkoop zijn die je nooit had gezien. Een shopper die de eenmalige versie koopt van een product dat je normaal op abonnement verkoopt, kan een abonnee zijn die je net verloor.",
+        "Gebruik deze matrix als startpunt, en controleer hem daarna aan de hand van je eigen bestelgegevens."
+      ],
+      "table": {
+        "caption": "Aan houden of afmelden, per winkel- en producttype",
+        "headers": [
+          "Winkel- of producttype",
+          "Wat je verliest op de checkout van Google",
+          "Startadvies"
+        ],
+        "rows": [
+          [
+            "Eén heldenproduct of eenvoudige catalogus, weinig varianten",
+            "Alleen GA4- en pixeldata; bestelwaarde ligt dicht bij on-site",
+            "Aan houden, meting repareren"
+          ],
+          [
+            "Producten met hoge AOV verkocht met add-ons, garanties of cadeauopties bij checkout",
+            "Checkout-upsells en add-onblokken laden niet",
+            "Test op een paar SKU's of meld die SKU's af"
+          ],
+          [
+            "Winkels geleid door bundels, waar bundels de AOV drijven",
+            "Bundels worden niet ondersteund; shoppers kunnen een component los kopen",
+            "Houd bundels on-site; bekijk of componenten koopbaar moeten zijn in Google"
+          ],
+          [
+            "Abonnementsmerken",
+            "Abonnementen worden niet ondersteund; een eenmalige aankoop kan een abonnement vervangen",
+            "Meld abonnementsproducten af, of het hele kanaal"
+          ],
+          [
+            "Gepersonaliseerde, gegraveerde of op bestelling gemaakte producten",
+            "Aanpasbare producten worden niet ondersteund",
+            "Niets te kopen in Google; zorg dat vermeldingen naar je winkel routeren"
+          ],
+          [
+            "Gemengde catalogus voor groothandel en retail",
+            "Gedeelde producten tonen alleen D2C-prijzen",
+            "Controleer dat items alleen voor groothandel zo zijn opgezet dat Shopify ze uitsluit"
+          ],
+          [
+            "Winkels die leunen op lokale bezorging of ophalen",
+            "Die bezorgmethoden worden niet aangeboden",
+            "Alleen aan houden voor producten die je verzendt"
+          ],
+          [
+            "Merken waarvan de lijstgroei afhangt van sms- of e-mailopt-in bij checkout",
+            "Blokken voor het vastleggen van toestemming worden niet getoond",
+            "Weeg lijstgroei af tegen extra bestellingen; opvolging na aankoop heeft een andere route nodig"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Zet direct checkout uit voor de hele winkel in de Shopify-admin, of gebruik het attribuut checkout eligibility van Merchant Center om het product voor product te beheren.",
+      "heading": "Hoe meld je je af of houd je specifieke SKU's van de Buy-knop?",
+      "paragraphs": [
+        "Afmelden is minder drastisch dan het klinkt. Shopify zegt dat je producten, wanneer direct checkout uit staat, vindbaar blijven in AI Mode en Gemini en shoppers worden doorgestuurd naar je online winkel om het kopen af te ronden. Je geeft de aankoop binnen Google op, niet de zichtbaarheid."
+      ],
+      "subsections": [
+        {
+          "heading": "Voor de hele winkel: de Shopify-schakelaar",
+          "paragraphs": [
+            "Ga in de Shopify-admin naar Sales channels > Agentic. De instructies van Shopify zeggen dat je eerst Allow Shopify to manage for me moet deactiveren, daarna Google AI Mode and Gemini selecteert en Direct checkout uitzet. Zet hem op dezelfde manier weer aan als je van gedachten verandert."
+          ]
+        },
+        {
+          "heading": "Per product: checkout_eligibility in Merchant Center",
+          "paragraphs": [
+            "De [documentatie over het attribuut native_commerce](https://support.google.com/merchants/answer/17251586) van Google beschrijft een subattribuut checkout_eligibility. Zet het op true en de Buy-knop kan verschijnen op ondersteunde Google-oppervlakken; zet het op false en de vermelding blijft een standaard productvermelding. Google raadt sterk aan het toe te passen via een aanvullende feed, zodat je de primaire feed waar je advertenties op draaien niet verstoort.",
+            "Omdat Shopify-winkels werden ingeschreven via de integratie van Shopify in plaats van via dit attribuut, test je het op twee of drie SKU's en bevestig je dat de Buy-knop verdwijnt voordat je er voor de hele catalogus op vertrouwt."
+          ]
+        },
+        {
+          "heading": "De optie om te vermijden",
+          "paragraphs": [
+            "Een product op Unlisted zetten verbergt het voor AI-kanalen, maar Shopify merkt op dat het het product ook verwijdert uit sitemaps, uit zoekmachines zoals Google en uit de zoekfunctie van je eigen winkel. Dat is een zware prijs om één checkoutoppervlak te beheren."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Titels zeggen wat het product is, inclusief maat, materiaal of aantal waar kopers om geven, niet alleen een merkachtige naam.",
+        "Elke variant heeft zijn eigen prijs, afbeelding en beschikbaarheid, zodat de shopper de maat en kleur krijgt die hij koos.",
+        "Verzendtarieven en levertijden in Merchant Center komen overeen met je checkout, zonder verouderde drempels voor gratis verzending.",
+        "Je retour- en terugbetalingsbeleid, servicevoorwaarden en privacybeleid zijn compleet in Shopify; Shopify vermeldt alle drie als vereisten voor het kanaal.",
+        "Producten die niet op voorraad of stopgezet zijn, tonen echt als niet beschikbaar in de feed.",
+        "De diagnostiek van Merchant Center is vrij van waarschuwingen over prijsmismatch en beschikbaarheid."
+      ],
+      "definition": "In AI Mode zijn je gegevens in Merchant Center de productpagina. Titels, varianten, prijzen, verzending en retourvoorwaarden worden getoond zoals je ze aanleverde, dus feedfouten die vroeger een klik kostten, kunnen nu een retour kosten.",
+      "heading": "Als je erin blijft, is je feed er klaar voor om de productpagina te zijn?",
+      "paragraphs": [
+        "Shopify syndiceert titel, beschrijving, opties, afbeeldingen, prijs en beschikbaarheid naar AI-kanalen. Het raadt aan de automatische product- en verzendsynchronisatie aan te houden in het kanaal Google & YouTube, zodat Merchant Center overeenkomt met je winkel, en Shopify Catalog Mapping te gebruiken als belangrijke productdata in metafields, metaobjects of tagprefixen leeft.",
+        "Controleer, voordat je het kanaal aan laat staan, elk van deze op je bestsellers:"
+      ],
+      "subsections": [
+        {
+          "heading": "Waarom dit ook een zoekprobleem is",
+          "paragraphs": [
+            "Dezelfde feed drijft Shopping-vermeldingen en gratis vermeldingen aan, dus hem opschonen helpt verder dan AI Mode. Hebben je productpagina's hun eigen indexeringsproblemen, dan behandelt onze [gids over veelvoorkomende Shopify-problemen](/blog/shopify-issues-and-how-to-fix-them) de gebruikelijke boosdoeners, en ons werk aan [SEO en zoekgroei](/services/seo-and-search-growth) behandelt de feed en de productpagina's als één project."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Tag de bestellingen. Gebruik een Shopify Flow of webhook om een besteltag voor het kanaal toe te voegen, zodat elk rapport, elke export en elke CRM-sync ze kan filteren zonder giswerk.",
+        "Stuur aankopen server-side. Bouw een server-side aankoopevent op basis van de Shopify-bestelling, bijvoorbeeld naar GA4 via het Measurement Protocol, zodat omzetrapporten compleet blijven. Houd het kanaal als dimensie, zodat je het nog steeds kunt scheiden.",
+        "Repareer advertentierapportage. Komen Google Ads-conversies uit GA4 of een browsertag, dan worden deze bestellingen niet geteld. Vergelijk ROAS met een gemengde weergave, totale Shopify-omzet tegen totale advertentie-uitgaven, voordat je een campagne stopt die zwakker lijkt dan hij is."
+      ],
+      "callout": {
+        "body": "Exporteer, voordat je een schakelaar verandert, 90 dagen aan bestellingen en markeer elke bestelling die een checkout-upsell, een bundel, een abonnement of een ophaalmethode bevatte. Die lijst vertelt je welke SKU's het meest te verliezen hebben op de checkout van Google. Maak daarna een snapshot van GA4- en advertentieplatformconversies voor dezelfde periode, zodat je na de verandering appels met appels vergelijkt in plaats van te reageren op een dip die je niet kunt verklaren.",
+        "title": "Uit de studio"
+      },
+      "definition": "Behandel Shopify-bestellingen als de bron van waarheid, tag bestellingen via Google-oppervlakken op kanaal en stuur conversies server-side. Beoordeel Shopping- of Performance Max-campagnes niet alleen op GA4-omzet zolang dit kanaal aan staat.",
+      "heading": "Hoe meet je bestellingen die op het oppervlak van Google zijn geplaatst?",
+      "paragraphs": [
+        "Shopify zegt dat bestellingen uit AI-kanalen kanaal- of verwijzerattributie dragen in de admin, zodat je kunt zien waar een bestelling vandaan kwam. Begin daar. Trek een wekelijkse telling en omzet voor het kanaal Google AI Mode and Gemini naast je GA4-aankooptotalen. Het gat is grofweg de omzet die je analytics niet kan zien.",
+        "Sluit het gat daarna in drie stappen:"
+      ],
+      "subsections": [
+        {
+          "heading": "Automatiseer de afstemming",
+          "paragraphs": [
+            "Een wekelijkse afstemming die iemand moet onthouden, stopt in november met gebeuren. Ons team voor [automatisering en CRM](/services/automation-and-crm) bouwt hem meestal als een geplande taak die Shopify-bestellingen per kanaal ophaalt, ze vergelijkt met GA4- en advertentieplatformconversies, en het verschil post waar het team al kijkt."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Een checklist van 30 dagen, en wanneer je een Shopify-partner inschakelt",
+      "paragraphs": [
+        "Je hoeft deze week niet alles te beslissen. Je moet wel weten wat er al gebeurt in je winkel."
+      ],
+      "subsections": [
+        {
+          "heading": "Wanneer hulp van buitenaf de moeite waard is",
+          "paragraphs": [
+            "Heeft je catalogus honderden SKU's, een mix van abonnementen en eenmalige producten, of advertentie-uitgaven die worden beslist op GA4- of platform-ROAS, dan zijn de audit en de herbouw van de meting het waard om goed te doen vóór Black Friday. Het team voor [WordPress en Shopify](/services/wordpress-and-shopify) van Pixel2Tech audit welke SKU's zijn blootgesteld, schoont de Merchant Center-feed op en bouwt de attributie opnieuw voor bestellingen die buiten je site gebeuren."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Plan van 30 dagen voor Shopify-winkels ingeschreven in AI Mode-checkout",
+        "headers": ["Wanneer", "Taak"],
+        "rows": [
+          [
+            "Dagen 1-3",
+            "Controleer Sales channels > Agentic om te bevestigen of direct checkout aan staat, en trek alle bestellingen die al zijn toegeschreven aan het kanaal Google AI Mode and Gemini."
+          ],
+          [
+            "Dagen 4-7",
+            "Exporteer 90 dagen aan bestellingen; markeer SKU's die leunen op upsells, bundels, abonnementen, aanpassing of ophalen."
+          ],
+          [
+            "Dagen 8-12",
+            "Beslis per productgroep aan houden of afmelden; test checkout_eligibility op een paar SKU's als je controle per product nodig hebt."
+          ],
+          [
+            "Dagen 13-20",
+            "Schoon de feed op voor bestsellers: titels, varianten, verzending, beleid, beschikbaarheid; wis waarschuwingen van Merchant Center."
+          ],
+          [
+            "Dagen 21-30",
+            "Tag kanaalbestellingen, voeg server-side aankoopevents toe en zet een wekelijkse omzetafstemming op vóór het feestdagenseizoen."
+          ]
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-native-checkout-emails-42140.html",
+      "label": "Search Engine Roundtable: Google native checkout e-mails aan handelaren (22 september 2026)"
+    },
+    {
+      "href": "https://ppc.land/google-switched-on-ai-mode-checkout-for-shopify-stores-without-asking/",
+      "label": "PPC Land: Google schakelde AI Mode-checkout in voor Shopify-winkels (23 september 2026)"
+    },
+    {
+      "href": "https://support.google.com/merchants/answer/17251586",
+      "label": "Google Merchant Center Help: Native commerce [native_commerce]"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google",
+      "label": "Shopify Help Center: Verkopen op Google AI Mode en Gemini"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products",
+      "label": "Shopify Help Center: Shopify Catalog en productontdekking voor agentic storefronts"
+    }
+  ],
+  "title": "AI Mode-checkout op Shopify: aan laten staan of afmelden?",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,315 @@
+{
+  "kind": "article",
+  "path": "/blog/google-ai-mode-checkout-shopify-opt-out",
+  "nav": "Checkout AI Mode su Shopify",
+  "title": "Checkout AI Mode su Shopify: tenerlo attivo o disattivarlo?",
+  "description": "Google ha attivato il checkout AI Mode e Gemini per i negozi Shopify statunitensi. Cosa si rompe (GA4, pixel, upsell, bundle), chi dovrebbe disattivarlo e cosa sistemare ora.",
+  "heading": "Checkout AI Mode su Shopify: tenerlo attivo o disattivarlo?",
+  "intro": "Google ha attivato automaticamente il checkout AI Mode e Gemini per i negozi Shopify statunitensi il 18 settembre 2026. Cosa si rompe, quali SKU disattivare e come sistemare il tracciamento.",
+  "keywords": [
+    "checkout google ai mode shopify",
+    "shopify google ai mode e gemini checkout diretto",
+    "disattivare il checkout nativo google shopify",
+    "shopify agentic storefronts google",
+    "native_commerce checkout_eligibility merchant center",
+    "ga4 non traccia gli ordini ai mode shopify"
+  ],
+  "keyTakeaways": [
+    "Google ha iniziato ad attivare il checkout nativo in AI Mode e Gemini per i negozi Shopify statunitensi idonei venerdì 18 settembre 2026, e ha scritto ai merchant intorno al 22 settembre. Non serviva alcuna configurazione: i negozi abbinati a Merchant Center sono stati inclusi automaticamente.",
+    "Gli ordini effettuati lì non caricano mai il tuo storefront. Shopify dice che Google Analytics e i pixel personalizzati non si attiveranno; solo gli eventi server-to-server di checkout iniziato e completato sì, e la maggior parte dei blocchi di checkout come upsell, loyalty e raccolta consensi viene saltata.",
+    "Abbonamenti, bundle, prodotti personalizzabili e prodotti solo B2B non sono supportati, e nemmeno consegna locale, ritiro in negozio o punti di ritiro.",
+    "Disattivarlo non ti rimuove da AI Mode. Con il checkout diretto disattivato, i prodotti restano scopribili e gli acquirenti vengono mandati al tuo negozio per comprare. L'interruttore è in Sales channels > Agentic > Google AI Mode and Gemini.",
+    "La risposta giusta di solito è per SKU: tieni attivi i prodotti semplici e ad alta velocità, tieni disattivati i prodotti il cui margine dipende da add-on al checkout o abbonamenti, e sistema il reporting prima di giudicare le prestazioni degli annunci."
+  ],
+  "sections": [
+    {
+      "heading": "Cosa ha attivato Google per i negozi Shopify a settembre 2026?",
+      "definition": "A partire da venerdì 18 settembre 2026, Google ha abilitato il checkout nativo in AI Mode su Google Search e in Gemini per i negozi Shopify statunitensi idonei. Gli acquirenti possono cliccare Compra e pagare senza visitare il tuo sito. I negozi abbinati a Merchant Center sono stati iscritti automaticamente, e disattivarlo è un passo manuale nell'admin Shopify.",
+      "paragraphs": [
+        "La maggior parte dei merchant lo ha scoperto da un'email. Come [Search Engine Roundtable ha riportato il 22 settembre 2026](https://www.seroundtable.com/google-native-checkout-emails-42140.html), Google ha detto agli utenti Merchant Center su piattaforme che supportano l'Universal Commerce Protocol (UCP) che i loro prodotti erano ora idonei al checkout nativo, e che i clienti potevano comprarli in AI Mode su Google Search, Gemini e altre superfici Google.",
+        "La storia della configurazione conta perché spiega la sorpresa. Google ha annunciato UCP l'11 gennaio 2026. A marzo, secondo la [timeline di PPC Land](https://ppc.land/google-switched-on-ai-mode-checkout-for-shopify-stores-without-asking/), partecipare significava aggiungere un attributo native_commerce al feed, accettare token Google Pay e compilare un modulo di interesse. Per i negozi Shopify, quel passo di opt-in è sparito. Shopify ha UCP integrato, quindi i prodotti pubblicati sul tuo storefront e disponibili in Merchant Center sono inclusi per impostazione predefinita.",
+        "La documentazione di Shopify chiama questo il canale Google AI Mode and Gemini, parte di ciò che chiama agentic storefronts, e descrive il checkout diretto come attivo per impostazione predefinita per i negozi idonei. Viene mostrato solo agli acquirenti basati negli USA, e Shopify dice che non ci sono costi extra oltre la tua normale elaborazione dei pagamenti."
+      ]
+    },
+    {
+      "heading": "Cosa succede a un ordine che non tocca mai il tuo sito?",
+      "definition": "Ottieni un ordine ma nessuna sessione. L'acquirente completa un checkout basato su Shopify dentro l'interfaccia di Google, quindi nulla sul tuo storefront si carica e la maggior parte del tuo tracciamento lato client e delle personalizzazioni del checkout non gira mai.",
+      "paragraphs": [
+        "La [pagina di aiuto di Shopify su Google AI Mode and Gemini](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google) è diretta su questo. Google Analytics e i pixel personalizzati non si attiveranno in questo checkout. Attiva solo pixel server-to-server per checkout iniziato e checkout completato, quindi nessuno dei pixel lato client standard o personalizzati gira.",
+        "In pratica significa tre cose. GA4 non registrerà l'acquisto, quindi i report e-commerce sottostimano i ricavi. Meta, TikTok e altri pixel installati come pixel personalizzati non vedranno la conversione, quindi la loro ottimizzazione perde un segnale. E qualsiasi esperienza di checkout che hai costruito per aumentare il valore dell'ordine non apparirà.",
+        "L'ultimo punto è quello che costa denaro. Shopify dice che il checkout diretto carica solo i blocchi di checkout essenziali per completare l'acquisto. I blocchi che cambiano ciò che il cliente sta comprando, come add-on o modifiche di quantità, i blocchi loyalty e premi, e i blocchi informativi come i badge di fiducia non appaiono. Un blocco si qualifica solo se il blocco del checkout è abilitato nelle sue impostazioni, e anche allora Shopify dice che la visualizzazione non è garantita.",
+        "Se hai passato la migrazione da checkout.liquid e script aggiuntivi, questo ti sembrerà familiare. La nostra guida per [sistemare il tracciamento dopo che Shopify ha rimosso gli script aggiuntivi](/blog/shopify-additional-scripts-removed-tracking-fix) copre lo stesso principio: quando il browser non è tuo, i dati devono venire dal server."
+      ]
+    },
+    {
+      "heading": "Quali prodotti e funzioni salta il checkout diretto?",
+      "definition": "Shopify elenca quattro tipi di prodotto e diverse funzioni di checkout che il checkout diretto di Google AI Mode e Gemini non supporta. I prodotti non supportati possono ancora essere scoperti; semplicemente non possono essere comprati dentro Google.",
+      "paragraphs": ["Secondo il centro assistenza di Shopify, il checkout diretto non supporta:"],
+      "bullets": [
+        "Abbonamenti, bundle di prodotti, prodotti personalizzabili e prodotti solo B2B.",
+        "Consegna locale, ritiro in negozio e punti di ritiro come metodi di consegna.",
+        "Google Analytics e pixel personalizzati.",
+        "Richiedere ai clienti di accedere prima del checkout.",
+        "La maggior parte dei blocchi di personalizzazione del checkout, inclusi campi personalizzati, upsell, programmi loyalty e completamento automatico dell'indirizzo.",
+        "Blocchi di checkout che raccolgono il consenso per l'uso dei dati o i messaggi di marketing.",
+        "Alcune opzioni di checkout accelerato."
+      ],
+      "subsections": [
+        {
+          "heading": "Cosa funziona ancora",
+          "paragraphs": [
+            "Sconti automatici e codici sconto sono supportati, e le impostazioni di spedizione si sincronizzano con Merchant Center quando usi il canale Google & YouTube con la sincronizzazione automatica delle spedizioni attivata. Il pagamento avviene con carta di credito o debito tramite un pulsante Pay now, secondo Shopify. Il report di Search Engine Roundtable sul rollout descrive il checkout nativo di Google come basato su Google Pay.",
+            "I prodotti solo B2B vengono esclusi automaticamente quando Shopify può identificarli, per esempio tramite cataloghi B2B assegnati alle aziende o storefront protetti da password. I prodotti che vendi sia a clienti wholesale sia retail appaiono solo con prezzi D2C."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dovresti tenere attivo il checkout AI Mode o disattivarlo?",
+      "definition": "Tienilo attivo per prodotti semplici il cui margine non dipende da add-on al checkout o da un abbonamento. Disattivalo, o rimuovi SKU specifici, dove l'ordine che Google cattura vale meno dell'ordine che il tuo checkout avrebbe prodotto.",
+      "paragraphs": [
+        "La domanda non è se il commercio agentico sia buono. È se un particolare prodotto perde di più sulla superficie di Google di quanto guadagna. Un acquirente che compra una ricarica da 40 $ in AI Mode può essere una vendita che non avresti mai visto. Un acquirente che compra la versione una tantum di un prodotto che normalmente vendi in abbonamento può essere un abbonato che hai appena perso.",
+        "Usa questa matrice come punto di partenza, poi verificala rispetto ai tuoi dati sugli ordini."
+      ],
+      "table": {
+        "caption": "Tenere o disattivare, per tipo di negozio e prodotto",
+        "headers": [
+          "Tipo di negozio o prodotto",
+          "Cosa perdi sul checkout di Google",
+          "Scelta di partenza"
+        ],
+        "rows": [
+          [
+            "Singolo prodotto hero o catalogo semplice, poche varianti",
+            "Solo dati GA4 e pixel; il valore dell'ordine è vicino a quello sul sito",
+            "Tieni attivo, sistema la misurazione"
+          ],
+          [
+            "Prodotti ad alto AOV venduti con add-on, garanzie o opzioni regalo al checkout",
+            "Upsell e blocchi add-on al checkout non si caricano",
+            "Testa su alcuni SKU o disattiva quegli SKU"
+          ],
+          [
+            "Negozi guidati dai bundle dove i bundle guidano l'AOV",
+            "I bundle non sono supportati; gli acquirenti possono comprare un componente da solo",
+            "Tieni i bundle sul sito; valuta se i componenti dovrebbero essere acquistabili in Google"
+          ],
+          [
+            "Brand in abbonamento",
+            "Gli abbonamenti non sono supportati; un acquisto una tantum può sostituire un abbonamento",
+            "Disattiva i prodotti subscription-first, o l'intero canale"
+          ],
+          [
+            "Prodotti personalizzati, incisi o su ordinazione",
+            "I prodotti personalizzabili non sono supportati",
+            "Nulla da comprare in Google; assicurati che le schede indirizzino al tuo negozio"
+          ],
+          [
+            "Catalogo misto wholesale e retail",
+            "I prodotti condivisi mostrano solo prezzi D2C",
+            "Verifica che gli articoli solo wholesale siano configurati così che Shopify li escluda"
+          ],
+          [
+            "Negozi che dipendono da consegna locale o ritiro",
+            "Quei metodi di consegna non vengono offerti",
+            "Tieni attivo solo per i prodotti che spedisci"
+          ],
+          [
+            "Brand la cui crescita della lista dipende da opt-in SMS o email al checkout",
+            "I blocchi di raccolta consensi non appaiono",
+            "Valuta la crescita della lista rispetto agli ordini extra; il follow-up post-acquisto ha bisogno di un'altra via"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Come disattivi o tieni SKU specifici lontani dal pulsante Compra?",
+      "definition": "Disattiva il checkout diretto per l'intero negozio nell'admin Shopify, o usa l'attributo di idoneità al checkout di Merchant Center per controllarlo prodotto per prodotto.",
+      "paragraphs": [
+        "Disattivare è meno drastico di quanto sembri. Shopify dice che quando il checkout diretto è disattivato, i tuoi prodotti restano scopribili in AI Mode e Gemini e gli acquirenti vengono reindirizzati al tuo negozio online per finire l'acquisto. Rinunci all'acquisto dentro Google, non alla visibilità."
+      ],
+      "subsections": [
+        {
+          "heading": "Per l'intero negozio: l'interruttore Shopify",
+          "paragraphs": [
+            "Nell'admin Shopify, vai a Sales channels > Agentic. Le istruzioni di Shopify dicono di disattivare prima Allow Shopify to manage for me, poi selezionare Google AI Mode and Gemini e disattivare Direct checkout. Riattivalo allo stesso modo se cambi idea."
+          ]
+        },
+        {
+          "heading": "Per prodotto: checkout_eligibility in Merchant Center",
+          "paragraphs": [
+            "La [documentazione sull'attributo native_commerce](https://support.google.com/merchants/answer/17251586) di Google descrive un sotto-attributo checkout_eligibility. Impostalo su true e il pulsante Compra può apparire sulle superfici Google supportate; impostalo su false e la scheda resta una scheda prodotto standard. Google raccomanda fortemente di applicarlo tramite un feed supplementare così da non disturbare il feed primario su cui girano i tuoi annunci.",
+            "Dato che i negozi Shopify sono stati iscritti tramite l'integrazione di Shopify invece che tramite questo attributo, testalo su due o tre SKU e conferma che il pulsante Compra sparisca prima di affidartici per l'intero catalogo."
+          ]
+        },
+        {
+          "heading": "L'opzione da evitare",
+          "paragraphs": [
+            "Impostare un prodotto su Unlisted lo nasconde dai canali IA, ma Shopify nota che rimuove anche il prodotto dalle sitemap, dai motori di ricerca come Google e dalla ricerca del tuo stesso negozio. È un prezzo pesante per controllare una superficie di checkout."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Se resti dentro, il tuo feed è pronto a essere la pagina prodotto?",
+      "definition": "In AI Mode i tuoi dati Merchant Center sono la pagina prodotto. Titoli, varianti, prezzi, spedizione e condizioni di reso vengono mostrati come li hai forniti, quindi errori del feed che prima costavano un clic ora possono costare un reso.",
+      "paragraphs": [
+        "Shopify distribuisce titolo, descrizione, opzioni, immagini, prezzo e disponibilità ai canali IA. Raccomanda di mantenere attiva la sincronizzazione automatica di prodotti e spedizioni nel canale Google & YouTube così Merchant Center corrisponde al tuo negozio, e di usare Shopify Catalog Mapping se dati chiave dei prodotti vivono in metafield, metaobject o prefissi di tag.",
+        "Prima di lasciare il canale attivo, controlla ciascuno di questi sui tuoi best seller:"
+      ],
+      "bullets": [
+        "I titoli dicono cos'è il prodotto, inclusi taglia, materiale o conteggio dove importa agli acquirenti, non solo un nome in stile brand.",
+        "Ogni variante ha il suo prezzo, immagine e disponibilità, così l'acquirente ottiene la taglia e il colore che ha scelto.",
+        "Tariffe di spedizione e tempi di consegna in Merchant Center corrispondono al tuo checkout, senza soglie di spedizione gratuita obsolete.",
+        "La tua policy di reso e rimborso, i termini di servizio e la privacy policy sono completi in Shopify; Shopify elenca tutti e tre come requisiti per il canale.",
+        "I prodotti esauriti e dismessi appaiono davvero come non disponibili nel feed.",
+        "La diagnostica di Merchant Center è priva di avvisi su incongruenze di prezzo e disponibilità."
+      ],
+      "subsections": [
+        {
+          "heading": "Perché questo è anche un problema di ricerca",
+          "paragraphs": [
+            "Lo stesso feed alimenta le schede Shopping e le schede gratuite, quindi pulirlo aiuta oltre AI Mode. Se le tue pagine prodotto hanno i loro problemi di indicizzazione, la nostra [guida ai problemi comuni di Shopify](/blog/shopify-issues-and-how-to-fix-them) copre i soliti colpevoli, e il nostro lavoro su [SEO e crescita nella ricerca](/services/seo-and-search-growth) tratta il feed e le pagine prodotto come un unico progetto."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Come misuri gli ordini effettuati sulla superficie di Google?",
+      "definition": "Tratta gli ordini Shopify come fonte di verità, etichetta gli ordini dalla superficie Google per canale e invia le conversioni lato server. Non giudicare le campagne Shopping o Performance Max solo sui ricavi GA4 mentre questo canale è attivo.",
+      "paragraphs": [
+        "Shopify dice che gli ordini dai canali IA portano l'attribuzione di canale o referrer nell'admin, così puoi vedere da dove è arrivato un ordine. Parti da lì. Estrai un conteggio settimanale e i ricavi per il canale Google AI Mode and Gemini accanto ai tuoi totali di acquisto GA4. Il divario è all'incirca il ricavo che le tue analytics non possono vedere.",
+        "Poi chiudi il divario in tre passi:"
+      ],
+      "bullets": [
+        "Etichetta gli ordini. Usa un Shopify Flow o un webhook per aggiungere un tag ordine per il canale, così ogni report, export e sincronizzazione CRM può filtrarli senza congetture.",
+        "Invia gli acquisti lato server. Costruisci un evento di acquisto lato server dall'ordine Shopify, per esempio verso GA4 tramite il Measurement Protocol, così i report sui ricavi restano completi. Mantieni il canale come dimensione così puoi ancora separarlo.",
+        "Sistema il reporting degli annunci. Se le conversioni di Google Ads vengono da GA4 o da un tag browser, questi ordini non verranno contati. Confronta il ROAS con una vista combinata, ricavi totali Shopify contro spesa pubblicitaria totale, prima di tagliare una campagna che sembra più debole di quanto è."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Prima di cambiare qualsiasi interruttore, esporta 90 giorni di ordini e segna ogni ordine che includeva un upsell al checkout, un bundle, un abbonamento o un metodo di ritiro. Quell'elenco ti dice quali SKU hanno più da perdere sul checkout di Google. Poi fai uno snapshot delle conversioni GA4 e delle piattaforme ads per lo stesso periodo, così dopo il cambiamento confronti cose comparabili invece di reagire a un calo che non sai spiegare."
+      },
+      "subsections": [
+        {
+          "heading": "Automatizza la riconciliazione",
+          "paragraphs": [
+            "Una riconciliazione settimanale che qualcuno deve ricordarsi di fare smetterà di accadere entro novembre. Il nostro team di [automazione e CRM](/services/automation-and-crm) di solito la costruisce come un job programmato che estrae gli ordini Shopify per canale, li confronta con le conversioni GA4 e delle piattaforme ads, e pubblica la differenza dove il team guarda già."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Una checklist di 30 giorni, e quando coinvolgere un partner Shopify",
+      "paragraphs": [
+        "Non devi decidere tutto questa settimana. Devi sapere cosa sta già succedendo nel tuo negozio."
+      ],
+      "table": {
+        "caption": "Piano di 30 giorni per i negozi Shopify iscritti al checkout AI Mode",
+        "headers": ["Quando", "Compito"],
+        "rows": [
+          [
+            "Giorni 1-3",
+            "Controlla Sales channels > Agentic per confermare se il checkout diretto è attivo, ed estrai gli ordini già attribuiti al canale Google AI Mode and Gemini."
+          ],
+          [
+            "Giorni 4-7",
+            "Esporta 90 giorni di ordini; segnala gli SKU che dipendono da upsell, bundle, abbonamenti, personalizzazione o ritiro."
+          ],
+          [
+            "Giorni 8-12",
+            "Decidi tenere o disattivare per gruppo di prodotti; testa checkout_eligibility su alcuni SKU se ti serve il controllo per prodotto."
+          ],
+          [
+            "Giorni 13-20",
+            "Pulisci il feed per i best seller: titoli, varianti, spedizione, policy, disponibilità; elimina gli avvisi di Merchant Center."
+          ],
+          [
+            "Giorni 21-30",
+            "Etichetta gli ordini del canale, aggiungi eventi di acquisto lato server e imposta una riconciliazione settimanale dei ricavi prima della stagione festiva."
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Quando vale la pena un aiuto esterno",
+          "paragraphs": [
+            "Se il tuo catalogo ha centinaia di SKU, un mix di abbonamenti e prodotti una tantum, o una spesa pubblicitaria decisa su GA4 o sul ROAS delle piattaforme, l'audit e la ricostruzione della misurazione vale la pena farli bene prima del Black Friday. Il team [WordPress e Shopify](/services/wordpress-and-shopify) di Pixel2Tech verifica quali SKU sono esposti, pulisce il feed Merchant Center e ricostruisce l'attribuzione per gli ordini che avvengono fuori dal tuo sito."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Ho accettato il checkout Google AI Mode sul mio negozio Shopify?",
+      "a": "Non tramite un'iscrizione separata. Google ha iniziato ad abilitare il checkout nativo per i negozi Shopify statunitensi idonei il 18 settembre 2026, perché l'integrazione di Shopify supporta l'Universal Commerce Protocol. Shopify dice che il checkout diretto è attivo per impostazione predefinita per i negozi idonei, e i prodotti pubblicati sul tuo storefront e disponibili in Merchant Center sono inclusi automaticamente."
+    },
+    {
+      "q": "Se disattivo il checkout diretto, i miei prodotti spariranno da AI Mode?",
+      "a": "No. Shopify dice che i prodotti restano scopribili in Google AI Mode e Gemini quando il checkout diretto è disattivato. Gli acquirenti che cliccano per comprare vengono reindirizzati al tuo negozio online per completare l'acquisto, quindi si applicano il tuo checkout, i tuoi upsell e il tuo tracciamento."
+    },
+    {
+      "q": "Perché gli ordini AI Mode non appaiono in GA4?",
+      "a": "Google Analytics e i pixel personalizzati non si attivano nel checkout diretto di Google AI Mode e Gemini. Shopify dice che attiva solo eventi server-to-server per checkout iniziato e completato. Per vedere questi ordini nelle analytics, invia eventi di acquisto dal tuo server usando i dati dell'ordine Shopify."
+    },
+    {
+      "q": "Posso rimuovere singoli prodotti dal pulsante Compra di Google?",
+      "a": "L'attributo native_commerce di Google ha un valore checkout_eligibility; impostarlo su false mantiene un prodotto come scheda standard senza il pulsante Compra, e Google raccomanda un feed supplementare per questo. Testalo prima su alcuni SKU sincronizzati da Shopify. Evita di impostare i prodotti su Unlisted, che li rimuove anche dai motori di ricerca e dalla ricerca del tuo negozio."
+    },
+    {
+      "q": "Shopify o Google addebitano un costo per gli ordini con checkout AI Mode?",
+      "a": "Shopify dice che non ci sono costi per vendere tramite il checkout diretto di Google AI Mode e Gemini oltre le tue normali commissioni di elaborazione dei pagamenti. Il costo da osservare è indiretto: upsell, abbonamenti e consensi di marketing persi che il tuo checkout avrebbe catturato."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Search Engine Roundtable: email di Google sul checkout nativo ai merchant (22 settembre 2026)",
+      "href": "https://www.seroundtable.com/google-native-checkout-emails-42140.html"
+    },
+    {
+      "label": "PPC Land: Google ha attivato il checkout AI Mode per i negozi Shopify (23 settembre 2026)",
+      "href": "https://ppc.land/google-switched-on-ai-mode-checkout-for-shopify-stores-without-asking/"
+    },
+    {
+      "label": "Google Merchant Center Help: Native commerce [native_commerce]",
+      "href": "https://support.google.com/merchants/answer/17251586"
+    },
+    {
+      "label": "Shopify Help Center: vendere su Google AI Mode e Gemini",
+      "href": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google"
+    },
+    {
+      "label": "Shopify Help Center: Shopify Catalog e scoperta dei prodotti per gli agentic storefronts",
+      "href": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Servizi WordPress e Shopify",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Servizi di automazione e CRM",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "Servizi SEO e crescita nella ricerca",
+      "to": "/services/seo-and-search-growth"
+    },
+    {
+      "label": "Script aggiuntivi Shopify rimossi: sistema il tracciamento GA4 e Meta",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Problemi comuni di Shopify e come risolverli",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    }
+  ],
+  "cta": {
+    "title": "Scopri quali SKU ti sta costando il checkout AI Mode",
+    "body": "Inviaci l'URL del tuo negozio. Pixel2Tech mapperà quali prodotti dipendono da upsell, bundle o abbonamenti, controllerà il tuo feed Merchant Center e imposterà il tracciamento lato server così gli ordini dalla superficie Google appaiono nei tuoi report."
+  },
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

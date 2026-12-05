@@ -1,0 +1,334 @@
+{
+  "kind": "article",
+  "path": "/blog/google-business-profile-suggested-edits",
+  "nav": "Modifiche suggerite GBP",
+  "title": "Modifiche suggerite del Google Business Profile: la nuova regola dei 4 giorni",
+  "description": "Google dà ai proprietari 4 giorni per rifiutare le modifiche suggerite prima che possano andare online. Come instradare gli avvisi e far sì che il tuo sito web sostenga orari e telefono giusti.",
+  "heading": "Modifiche suggerite del Google Business Profile: la nuova regola dei 4 giorni",
+  "intro": "Google dà ai proprietari 4 giorni per rifiutare le modifiche suggerite prima che possano andare online. Come instradare gli avvisi e far sì che il tuo sito web sostenga gli orari e il telefono giusti.",
+  "keywords": [
+    "modifiche suggerite google business profile",
+    "google business profile 4 giorni per rifiutare le modifiche",
+    "aggiornamenti google sul business profile",
+    "impedire a google di cambiare gli orari aziendali",
+    "configurazione notifiche google business profile",
+    "schema localbusiness orari e telefono",
+    "checklist audit google business profile"
+  ],
+  "keyTakeaways": [
+    "Il documento di aiuto di Google ora dice che una volta che ti viene notificata una modifica suggerita, hai 4 giorni per accettarla o rifiutarla. Search Engine Roundtable ha riportato l'aggiornamento il 23 settembre 2026.",
+    "Se non rispondi, Google può pubblicare la modifica automaticamente quando altre informazioni pubbliche, come il tuo sito web aziendale, la sostengono. Il tuo sito è la prova che Google controlla.",
+    "Google dice anche che può applicare alcune modifiche degli utenti senza revisione preventiva, quindi una configurazione di notifiche da sola non basta. Controlla il profilo per le informazioni mostrate in blu, che segnano i cambiamenti fatti da Google.",
+    "Le modifiche costose sono orari, categoria primaria, numero di telefono, URL del sito web e stato di chiusura. Ognuna dovrebbe corrispondere esattamente al tuo sito web, al tuo schema LocalBusiness e al tuo Business Profile.",
+    "Nomina una persona per scheda che agisca sugli avvisi entro 4 giorni, instrada le notifiche a una casella condivisa o a un CRM, ed esegui un breve audit ogni mese."
+  ],
+  "sections": [
+    {
+      "heading": "Cosa è cambiato il 23 settembre 2026?",
+      "definition": "Le modifiche suggerite del Google Business Profile sono cambiamenti che utenti o Google propongono alla tua scheda. Secondo il documento di aiuto aggiornato di Google, riportato il 23 settembre 2026, un proprietario notificato ha 4 giorni per accettare o rifiutare un suggerimento. Dopo, Google può pubblicarlo se altre informazioni pubbliche, come il tuo sito web, lo sostengono.",
+      "paragraphs": [
+        "Barry Schwartz di [Search Engine Roundtable](https://www.seroundtable.com/google-business-profiles-4-days-42139.html) ha individuato il cambiamento il 23 settembre 2026. La pagina di aiuto di Google, intitolata «Understand Google updates on your Business Profile», ora mette un numero su un processo che prima era vago.",
+        "La pagina dice che se una modifica suggerita richiede la tua revisione, puoi ricevere un'email o una notifica nel prodotto. Una volta notificato, hai 4 giorni. Se non rispondi, Google può pubblicare automaticamente l'aggiornamento se è sostenuto da altre informazioni pubblicamente disponibili, e nomina il tuo sito web aziendale come esempio.",
+        "Altre due righe sulla stessa pagina contano. Google dice che può applicare le modifiche suggerite dagli utenti senza revisione preventiva quando quelle modifiche soddisfano le sue linee guida sulle policy. E dentro l'editor del profilo, le informazioni cambiate da Google sono mostrate in blu. Quindi alcune modifiche non raggiungeranno mai la tua casella di posta, e l'unico posto in cui le vedrai è il profilo stesso.",
+        "Il documento di aiuto non dice «giorni lavorativi». Finché Google non dice il contrario, pianifica come se una notifica che arriva un venerdì pomeriggio scadesse martedì."
+      ]
+    },
+    {
+      "heading": "Perché il tuo sito web è ora l'elemento decisivo?",
+      "definition": "Quando nessuno risponde a una modifica suggerita, Google cerca informazioni pubbliche che la sostengano. Il tuo sito web è la fonte che nomina, quindi qualsiasi cosa dica il tuo sito può confermare una modifica sbagliata tanto facilmente quanto una giusta.",
+      "paragraphs": [
+        "La pagina di aiuto di Google elenca da dove provengono i suoi aggiornamenti: segnalazioni degli utenti, contenuti con licenza, il tuo sito web aziendale e altre informazioni pubblicamente disponibili. La nuova formulazione rende il sito web l'elemento decisivo quando resti in silenzio.",
+        "Va bene quando il tuo sito è accurato. È un problema quando non lo è, e i dettagli obsoleti sono facili da perdere su un sito modificato per anni. Esempi comuni sui siti di studi legali, dentistici e di servizi per la casa:"
+      ],
+      "bullets": [
+        "Il footer elenca ancora gli orari dell'anno scorso mentre la pagina contatti mostra quelli nuovi.",
+        "Un vecchio numero di tracciamento o la linea diretta di un ex receptionist si trova su una landing page di una campagna pubblicitaria passata.",
+        "Una pagina di sede per un ufficio che hai chiuso è ancora pubblicata e indicizzata.",
+        "Un banner festivo con orari ridotti non è mai stato rimosso.",
+        "Il markup schema nell'header del sito ha ancora il numero di telefono e gli orari della build originale."
+      ],
+      "subsections": [
+        {
+          "heading": "Come viene confermata una modifica sbagliata",
+          "paragraphs": [
+            "Supponi che un paziente suggerisca su Maps che il tuo studio dentistico chiude alle 16 il venerdì. Il tuo profilo dice 17. La tua pagina contatti dice 17, ma il footer, residuo di un orario più vecchio, dice 16. Nessuno risponde alla notifica. Dopo 4 giorni Google cerca un sostegno, trova le 16 sul tuo stesso sito, e può pubblicarlo. Ora la scheda è sbagliata, e il tuo sito web ha aiutato a renderla sbagliata."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quali modifiche suggerite costano di più?",
+      "definition": "Le modifiche che fanno più male sono quelle che impediscono a un cliente di raggiungerti: orari, categoria primaria, numero di telefono, URL del sito web, indirizzo e stato di chiusura.",
+      "paragraphs": [
+        "Non ogni suggerimento conta allo stesso modo. Un attributo sbagliato è fastidioso. Un numero di telefono sbagliato significa che le chiamate vanno altrove. Ecco come si classificano, e cosa il tuo sito web deve mostrare così che le prove puntino nella direzione giusta."
+      ],
+      "table": {
+        "caption": "Modifiche suggerite ad alto rischio e le prove sul sito web che contano",
+        "headers": [
+          "Campo",
+          "Come va storto",
+          "Cosa costa",
+          "Cosa dovrebbe mostrare il tuo sito web"
+        ],
+        "rows": [
+          [
+            "Orari",
+            "Un cliente arriva dopo una chiusura anticipata o in un giorno festivo e segnala orari diversi",
+            "Le persone ti vedono chiuso durante orari in cui sei aperto, o si presentano quando sei chiuso",
+            "Un unico insieme di orari, identico su ogni pagina e in openingHoursSpecification"
+          ],
+          [
+            "Categoria primaria",
+            "Un utente suggerisce una categoria più ampia o diversa, come una categoria generale invece di un'area di pratica specifica",
+            "Potresti smettere di apparire per le ricerche che portano i tuoi casi o pazienti migliori",
+            "Pagine di servizio e titoli che dichiarano chiaramente cos'è l'azienda"
+          ],
+          [
+            "Numero di telefono",
+            "Viene suggerito un vecchio numero, un numero di tracciamento chiamate o la linea di un singolo professionista",
+            "Le chiamate vanno a una linea morta, all'ufficio sbagliato o a nessuno",
+            "Lo stesso numero locale sulla pagina contatti, header, footer e proprietà telephone"
+          ],
+          [
+            "URL del sito web",
+            "Il link viene cambiato in un profilo di directory, un vecchio dominio o la pagina di un'altra sede",
+            "I clic lasciano il tuo sito, e il tuo tracciamento delle conversioni li perde",
+            "Una pagina di sede funzionante all'URL che usi sul profilo"
+          ],
+          [
+            "Chiuso definitivamente",
+            "Qualcuno ti segnala come chiuso dopo un trasloco, una ristrutturazione o una sede che condivide il tuo nome",
+            "La tua scheda può smettere del tutto di generare chiamate finché non viene sistemata",
+            "Indirizzo attuale, orari e contenuti recenti che mostrano che l'azienda è operativa"
+          ],
+          [
+            "Indirizzo",
+            "Un numero interno viene perso o un vecchio indirizzo viene suggerito dopo un trasloco",
+            "Le indicazioni portano alla porta sbagliata o al vecchio ufficio",
+            "L'indirizzo completo, interno incluso, scritto allo stesso modo ovunque"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Come ti assicuri che qualcuno risponda entro 4 giorni?",
+      "definition": "Attiva le notifiche che coprono i cambiamenti del profilo, mandale a una casella che più di una persona controlla, e nomina un responsabile per scheda con un sostituto per weekend e vacanze.",
+      "paragraphs": [
+        "La [pagina di aiuto sulle notifiche](https://support.google.com/business/answer/7198436?hl=en) di Google elenca cinque tipi: aggiornamenti dell'account, funzioni e consigli, attività dei clienti, avvisi sulle informazioni aziendali, e prenotazioni e richieste. Su un computer, apri il tuo Business Profile, scegli Altro, poi Notifiche, e attiva o disattiva i tipi. Nell'app Google Maps, tocca Azienda, poi l'icona delle notifiche.",
+        "Mantieni attivi aggiornamenti dell'account e avvisi sulle informazioni aziendali. Gli aggiornamenti dell'account coprono i cambiamenti al tuo Business Profile, e gli avvisi sulle informazioni aziendali ti ricordano di mantenere i dettagli aggiornati. Google nota che anche se disattivi alcune notifiche, puoi comunque ricevere aggiornamenti importanti.",
+        "Il punto debole di solito è dove atterrano quelle email. Spesso vanno alla Gmail personale di chi ha creato il profilo anni fa. Sistema l'instradamento:"
+      ],
+      "bullets": [
+        "Dai a ogni persona che gestisce la scheda il proprio Google Account. La [pagina su proprietari e manager](https://support.google.com/business/answer/3403100) di Google dice che ogni utente ha bisogno del proprio account, e i Google Groups non possono essere aggiunti come proprietari o manager.",
+        "Imposta un filtro email su ciascuno di quegli account che inoltra le email del Business Profile a una casella condivisa, come un indirizzo listings@ che il responsabile d'ufficio e il responsabile marketing controllano entrambi.",
+        "Se usi un CRM o un help desk, fai in modo che quell'inoltro crei un task con scadenza a 3 giorni. Questo lascia un giorno di margine dentro la finestra di 4 giorni di Google.",
+        "Assegna un responsabile sostituto per weekend e vacanze, e scrivi entrambi i nomi dove il team può trovarli.",
+        "Aggiungi un controllo settimanale sul calendario del profilo stesso per il testo blu, perché le modifiche che Google applica senza revisione non aspetteranno la tua risposta."
+      ],
+      "subsections": [
+        {
+          "heading": "Cosa significa «agire»",
+          "paragraphs": [
+            "Se il suggerimento è giusto, accettalo e aggiorna il tuo sito web lo stesso giorno così i due concordano. Se è sbagliato, rifiutalo, poi controlla il sito per qualsiasi cosa sostenga la versione sbagliata e sistema anche quella. La pagina di Google dice che puoi sempre aggiornare direttamente il tuo Business Profile, quindi se una modifica sbagliata è già andata online, correggi il campo e pulisci le prove sul sito web dietro di essa."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Come allinei il tuo sito web con il tuo profilo?",
+      "definition": "Scegli una versione di nome, indirizzo, telefono, orari e URL per ogni sede, poi fai in modo che il testo del sito web, lo schema LocalBusiness e il Business Profile dicano esattamente quello.",
+      "paragraphs": [
+        "Le [linee guida di Google per rappresentare la tua azienda](https://support.google.com/business/answer/3038177) dicono che il tuo nome dovrebbe riflettere il tuo nome reale, come usato in modo coerente su insegna, sito web, cancelleria e come conosciuto dai clienti. Chiedono anche orari regolari a contatto con i clienti e un numero di telefono locale invece di un numero di call center centrale quando possibile. Costruisci il sito web intorno agli stessi fatti.",
+        "Poi marca quei fatti. La [documentazione sui dati strutturati LocalBusiness](https://developers.google.com/search/docs/appearance/structured-data/local-business) di Google richiede nome e indirizzo, e raccomanda telephone, url e openingHoursSpecification tra gli altri. Alcuni dettagli di quella pagina vale la pena farli bene:"
+      ],
+      "bullets": [
+        "Il telephone dovrebbe essere il numero principale che i clienti chiamano, con prefisso internazionale e prefisso locale.",
+        "L'url dovrebbe essere l'URL completo e funzionante della pagina di quella specifica sede, non solo la homepage quando hai più uffici.",
+        "Per un giorno in cui sei chiuso, imposta sia opens sia closes a 00:00. Per il servizio 24 ore, usa da 00:00 a 23:59.",
+        "Per gli orari stagionali, aggiungi date validFrom e validThrough così i vecchi orari non restano nel markup.",
+        "Per i reparti con le proprie schede, annidali con la proprietà department e nominali nel formato {nome negozio} {nome reparto}."
+      ],
+      "table": {
+        "caption": "Prima e dopo: una sede, tre fonti di verità",
+        "headers": ["Elemento", "Prima (in conflitto)", "Dopo (allineato)"],
+        "rows": [
+          [
+            "Orari",
+            "Pagina contatti da 8 a 17; footer da 8 a 16; schema da 9 a 17",
+            "Da 8 a 17 in tutti e tre i posti, con orari festivi in validFrom e validThrough"
+          ],
+          [
+            "Telefono",
+            "L'header ha un numero di tracciamento chiamate; lo schema ha la linea principale",
+            "Un numero locale nel testo e nella proprietà telephone; il tracciamento gestito separatamente"
+          ],
+          [
+            "Indirizzo",
+            "«Ste 200» su una pagina, interno mancante su un'altra",
+            "Indirizzo completo con interno, scritto in modo identico ovunque"
+          ],
+          [
+            "URL",
+            "Il profilo linka alla homepage; la pagina di sede esiste ma non viene usata",
+            "L'URL del profilo e dello schema puntano entrambi alla pagina di sede funzionante"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Aziende con area di servizio",
+          "paragraphs": [
+            "Le linee guida di Google dicono che un'azienda con area di servizio dovrebbe nascondere il suo indirizzo ai clienti. Se sei un idraulico o un coperturista che lavora a casa dei clienti, il tuo sito web non dovrebbe pubblicare un indirizzo stradale che il profilo nasconde, e le città che elenchi come servite dovrebbero corrispondere all'area di servizio sul profilo. La nostra guida alle [pagine di area di servizio per artigiani](/blog/service-area-pages-for-contractors) copre come costruire quelle pagine senza creare pagine doorway."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Tieni un foglio di calcolo con una riga per sede: nome, indirizzo, telefono, orari, orari festivi, URL del profilo, URL della pagina di sede e la persona responsabile. Quando qualcosa cambia, aggiorna prima il sito web e lo schema, poi il Business Profile, lo stesso giorno. Quell'ordine significa che se un suggerimento arriva nel frattempo, le prove pubbliche mostrano già la nuova versione. Prima di ogni festività, aggiorna insieme foglio, sito e profilo."
+      }
+    },
+    {
+      "heading": "Chi dovrebbe possedere quale scheda in una pratica multi-sede?",
+      "definition": "Ogni scheda ha bisogno di un proprietario nominato che controlla l'accesso e di un responsabile nominato che agisce sugli avvisi. Nelle aziende multi-sede e multi-professionista sono spesso persone diverse.",
+      "paragraphs": [
+        "I ruoli di Google sono semplici. C'è un proprietario primario. I proprietari possono aggiungere o rimuovere utenti, gestire le informazioni del profilo ed eliminare il profilo. I manager hanno quasi lo stesso accesso ma non possono aggiungere o rimuovere utenti o rimuovere il profilo. I nuovi proprietari e manager aspettano anche 7 giorni prima di poter eliminare un profilo, rimuovere altri utenti o trasferire la proprietà primaria, quindi aggiungi le persone prima che ti servano.",
+        "Studi legali e pratiche mediche o dentistiche aggiungono un livello: singoli avvocati, dentisti e medici possono avere le proprie schede da professionista. Le modifiche suggerite possono arrivare anche su quelle, e il professionista raramente è la persona che le controlla. La nostra guida alle [schede per professionisti per studi legali e dentistici](/blog/google-business-profile-practitioner-listings) spiega chi si qualifica e come nominarle. Per le modifiche suggerite, la regola è più semplice: ogni scheda di professionista ha bisogno di un responsabile dal lato dello studio, non solo del professionista."
+      ],
+      "table": {
+        "caption": "Mappa di proprietà per una tipica pratica multi-sede",
+        "headers": [
+          "Scheda",
+          "Proprietario primario",
+          "Responsabile quotidiano",
+          "Pagina del sito web a cui deve corrispondere"
+        ],
+        "rows": [
+          [
+            "Ufficio principale",
+            "Account dello studio o della pratica controllato da un socio o titolare",
+            "Responsabile d'ufficio, con un sostituto marketing",
+            "Pagina della sede principale"
+          ],
+          [
+            "Ogni ufficio aggiuntivo",
+            "Stesso account dello studio",
+            "Il manager di quell'ufficio",
+            "La pagina di sede di quell'ufficio"
+          ],
+          [
+            "Schede dei professionisti",
+            "Account dello studio, con il professionista aggiunto come manager se vuole l'accesso",
+            "Responsabile d'ufficio per la sede di quel professionista",
+            "La pagina bio del professionista"
+          ],
+          [
+            "Schede dei reparti",
+            "Account dello studio",
+            "Responsabile del reparto",
+            "La pagina del reparto, chiamata {nome pratica} {nome reparto}"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cosa dovrebbe includere un audit mensile del profilo?",
+      "definition": "Un audit mensile è un breve controllo di ogni scheda rispetto al tuo sito web e al tuo foglio fonte di verità, alla ricerca di aggiornamenti di Google, derive e notifiche perse.",
+      "paragraphs": [
+        "Mettilo in calendario per la prima settimana di ogni mese e dallo alla stessa persona ogni volta. Controlla ogni scheda per:"
+      ],
+      "bullets": [
+        "Qualsiasi informazione mostrata in blu nell'editor del profilo, che segna i cambiamenti fatti da Google.",
+        "Orari, inclusi eventuali orari speciali o festivi in arrivo nei prossimi 30 giorni.",
+        "Categorie primaria e aggiuntive, confrontate con ciò che hai impostato il mese scorso.",
+        "Numero di telefono e URL del sito web, e se l'URL carica la pagina di sede corretta.",
+        "Indirizzo, numero interno e, per le aziende con area di servizio, l'area di servizio.",
+        "Il sito web: header, footer, pagina contatti, pagine di sede e markup schema, controllati rispetto allo stesso foglio.",
+        "Persone e accesso: rimuovi ex personale e conferma che il responsabile sostituto ha ancora accesso.",
+        "Impostazioni di notifica sull'account di ogni responsabile, e un test che la regola di inoltro funziona ancora."
+      ]
+    },
+    {
+      "heading": "Quando dovresti affidare il monitoraggio GBP a un team SEO locale?",
+      "paragraphs": [
+        "Se hai una sede e un responsabile d'ufficio a cui piace possedere questo, la routine qui sopra basta. Vale la pena affidarlo quando hai più sedi o schede di professionisti, quando nessuno sa dire chi ha creato il profilo, quando il sito web ha più di un paio di dettagli in conflitto, o quando le chiamate sono già calate dopo una modifica sbagliata. Un problema di scheda spesso appare prima come meno chiamate, e la nostra guida sul [perché un sito web non genera lead](/blog/website-not-generating-leads) copre le altre cause che vale la pena escludere.",
+        "Il team [SEO e crescita nella ricerca](/services/seo-and-search-growth) di Pixel2Tech gestisce i Business Profile, allinea pagine di sede e schema LocalBusiness con ogni scheda, ed esegue l'audit mensile. Il nostro team di [automazione e CRM](/services/automation-and-crm) può instradare le notifiche del profilo nel tuo CRM o help desk come task con date di scadenza, così una modifica suggerita ottiene un responsabile il giorno in cui arriva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quanto tempo ho per rifiutare una modifica suggerita sul Google Business Profile?",
+      "a": "Il documento di aiuto di Google dice che una volta che ti viene notificata una modifica suggerita, hai 4 giorni per accettarla o rifiutarla. Se non rispondi, Google può pubblicare automaticamente l'aggiornamento se altre informazioni pubblicamente disponibili, come il tuo sito web aziendale, lo sostengono. Search Engine Roundtable ha riportato la formulazione aggiornata il 23 settembre 2026."
+    },
+    {
+      "q": "Google può cambiare il mio Business Profile senza dirmelo?",
+      "a": "Sì. La pagina di aiuto di Google dice che può applicare le modifiche suggerite dagli utenti alle informazioni della tua azienda senza revisione preventiva nei casi in cui le modifiche soddisfano le sue linee guida sulle policy. I cambiamenti fatti da Google appaiono in blu nell'editor del profilo, quindi controlla il tuo profilo regolarmente invece di affidarti solo alle notifiche email."
+    },
+    {
+      "q": "Perché il mio sito web conta per le modifiche del Google Business Profile?",
+      "a": "Google nomina il tuo sito web aziendale come esempio delle informazioni pubbliche che usa per sostenere una modifica suggerita senza risposta. Se il tuo sito mostra vecchi orari, un vecchio numero di telefono o un ufficio chiuso, quel contenuto può sostenere una modifica sbagliata. Mantieni il testo del sito web e lo schema LocalBusiness identici al profilo."
+    },
+    {
+      "q": "Chi riceve le notifiche del Google Business Profile?",
+      "a": "Gli utenti sul profilo possono ricevere notifiche via email, Search o Maps, e ogni utente controlla le proprie impostazioni sotto Altro, poi Notifiche. I Google Groups non possono essere aggiunti come proprietari o manager, quindi aggiungi Google Account nominati e inoltra le loro email del Business Profile a una casella condivisa o a un CRM."
+    },
+    {
+      "q": "Cosa dovrei fare se una modifica suggerita sbagliata è già andata online?",
+      "a": "Correggi il campo direttamente nel tuo Business Profile; la pagina di aiuto di Google dice che puoi sempre aggiornare il tuo profilo per mantenerlo accurato. Poi trova qualsiasi cosa sul tuo sito web sostenga la versione sbagliata, come un vecchio footer, markup schema o una pagina di sede obsoleta, e sistemala così che le prove pubbliche corrispondano."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Search Engine Roundtable: i Google Business Profile hanno 4 giorni per rifiutare le modifiche (23 settembre 2026)",
+      "href": "https://www.seroundtable.com/google-business-profiles-4-days-42139.html"
+    },
+    {
+      "label": "Google Business Profile Help: Understand Google updates on your Business Profile",
+      "href": "https://support.google.com/business/answer/3480441"
+    },
+    {
+      "label": "Google Business Profile Help: gestisci le tue notifiche",
+      "href": "https://support.google.com/business/answer/7198436?hl=en"
+    },
+    {
+      "label": "Google Business Profile Help: gestisci proprietari e manager del tuo Business Profile",
+      "href": "https://support.google.com/business/answer/3403100"
+    },
+    {
+      "label": "Google Business Profile Help: linee guida per rappresentare la tua azienda su Google",
+      "href": "https://support.google.com/business/answer/3038177"
+    },
+    {
+      "label": "Google Search Central: dati strutturati per aziende locali (LocalBusiness)",
+      "href": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Servizi SEO e crescita nella ricerca",
+      "to": "/services/seo-and-search-growth"
+    },
+    {
+      "label": "Servizi di automazione e CRM",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "Schede Google Business Profile per professionisti per studi legali e dentistici",
+      "to": "/blog/google-business-profile-practitioner-listings"
+    },
+    {
+      "label": "Perché il tuo sito web non genera lead",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Pagine di area di servizio per artigiani",
+      "to": "/blog/service-area-pages-for-contractors"
+    }
+  ],
+  "cta": {
+    "title": "Scopri cosa sta dicendo il tuo sito web a Google sui tuoi orari",
+    "body": "Inviaci il tuo sito web e i link del tuo Business Profile. Confronteremo nome, indirizzo, telefono, orari e schema di ogni sede con la scheda, segnaleremo ogni conflitto su cui una modifica suggerita potrebbe appoggiarsi, e imposteremo l'instradamento degli avvisi così qualcuno risponde entro 4 giorni."
+  },
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
