@@ -5,19 +5,19 @@
 There are 579 English source URLs: 338 non-blog URLs and 241 articles.
 English plus 9 translated languages are configured. The original 20-language objective is not complete: 10 further languages still need to be selected, configured and translated.
 
-Across the nine configured translation languages, 3411/5211 page-language combinations are present (65.5%); 1800 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
+Across the nine configured translation languages, 3429/5211 page-language combinations are present (65.8%); 1782 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
 
 | Language                    | Non-blog ready | Blog ready | Total ready | Missing |
 | --------------------------- | -------------: | ---------: | ----------: | ------: |
-| Spanish (es)                |        338/338 |     41/241 |         379 |     200 |
-| German (de)                 |        338/338 |     41/241 |         379 |     200 |
-| French (fr)                 |        338/338 |     41/241 |         379 |     200 |
-| Italian (it)                |        338/338 |     41/241 |         379 |     200 |
-| Dutch (nl)                  |        338/338 |     41/241 |         379 |     200 |
-| Japanese (ja)               |        338/338 |     41/241 |         379 |     200 |
-| Chinese (Hong Kong) (zh-HK) |        338/338 |     41/241 |         379 |     200 |
-| Russian (ru)                |        338/338 |     41/241 |         379 |     200 |
-| Arabic (ar)                 |        338/338 |     41/241 |         379 |     200 |
+| Spanish (es)                |        338/338 |     43/241 |         381 |     198 |
+| German (de)                 |        338/338 |     43/241 |         381 |     198 |
+| French (fr)                 |        338/338 |     43/241 |         381 |     198 |
+| Italian (it)                |        338/338 |     43/241 |         381 |     198 |
+| Dutch (nl)                  |        338/338 |     43/241 |         381 |     198 |
+| Japanese (ja)               |        338/338 |     43/241 |         381 |     198 |
+| Chinese (Hong Kong) (zh-HK) |        338/338 |     43/241 |         381 |     198 |
+| Russian (ru)                |        338/338 |     43/241 |         381 |     198 |
+| Arabic (ar)                 |        338/338 |     43/241 |         381 |     198 |
 
 ## Current batch: 41 articles per language
 
