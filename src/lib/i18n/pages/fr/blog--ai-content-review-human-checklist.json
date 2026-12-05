@@ -1,0 +1,88 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-content-review-human-checklist",
+  "nav": "Relecture de contenu IA : liste de contrôle humaine",
+  "title": "Relecture de contenu IA : liste de contrôle humaine avant publication",
+  "description": "L'IA peut rédiger du contenu rapidement, mais elle peut aussi inventer des faits, aplatir votre voix et passer à côté du sujet. Une courte liste de contrôle humaine qui détecte ces problèmes avant toute mise en ligne.",
+  "heading": "Relecture de contenu IA : une liste de contrôle humaine avant toute mise en ligne",
+  "intro": "L'IA peut rédiger du contenu rapidement, mais sans relecture humaine, elle peut aussi publier des faits inventés, des affirmations génériques et un ton qui ne ressemble pas à votre entreprise. Cette courte liste de contrôle détecte ces problèmes en quelques minutes.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Décidez ce que l'IA peut rédiger et ce qu'elle ne peut pas",
+      "paragraphs": [
+        "Les brouillons d'IA sont rapides, et cette rapidité est tentante. Mais un brouillon mis en ligne sans relecture humaine peut contenir des faits inventés, un ton qui ressemble à celui de n'importe quelle autre entreprise et des affirmations que l'entreprise ne peut pas assumer. La solution n'est pas d'arrêter d'utiliser l'IA. C'est une relecture courte et systématique par laquelle passe chaque contenu rédigé par IA avant sa publication. Ce guide présente cette liste de contrôle.",
+        "Tout contenu ne se prête pas à la rédaction par IA. Les descriptions de produits courantes, les premiers brouillons d'articles de blog et les résumés de documents existants sont de bons candidats. Les pages de tarifs, les textes juridiques, les affirmations propres à un client et tout ce qui énonce un résultat ne le sont pas. Écrivez cette répartition, pour que l'équipe n'ait pas à la décider à nouveau pour chaque contenu.",
+        "La règle devrait nommer la personne qui décide lorsqu'un contenu est limite. Si la réponse n'est pas claire, c'est un humain qui l'écrit. Cette règle simple évite le problème le plus courant : un contenu d'IA qui semble terminé et qui est publié sans que personne ne soit responsable des faits qu'il contient. Pour un aperçu plus large des domaines où l'IA aide et de ceux où elle crée du travail en plus, lisez [Outils d'IA pour le contenu des petites entreprises](/blog/ai-tools-small-business-content-time-rework)."
+      ]
+    },
+    {
+      "heading": "Vérifiez les faits avant le style",
+      "paragraphs": [
+        "La première vérification concerne toujours les faits. Lisez chaque chiffre, date, nom et affirmation du brouillon, et vérifiez chacun d'eux à partir d'une source à laquelle l'entreprise fait confiance. Les outils d'IA inventent avec assurance des détails qui semblent plausibles, et ces inventions sont les plus difficiles à repérer dans un brouillon par ailleurs bien écrit. Un mauvais prix, une mauvaise date ou un service que l'entreprise ne propose pas nuira bien plus à la confiance qu'une phrase maladroite.",
+        "Gardez une courte liste des faits qui reviennent souvent, comme les prix, les noms des services, les lieux et les informations sur l'équipe, et comparez le brouillon à cette liste. Si un fait ne peut pas être vérifié en une minute, retirez-le ou signalez-le à la personne qui peut le vérifier. Un brouillon comportant une affirmation non vérifiée ne devrait pas être mis en ligne tant que cette affirmation reste en suspens."
+      ]
+    },
+    {
+      "heading": "Lisez-le comme le ferait le client",
+      "paragraphs": [
+        "Après les faits, lisez le brouillon en tant que client. Répond-il à la question que le client a réellement posée ? Ressemble-t-il à cette entreprise, ou à n'importe quelle entreprise ? Les brouillons d'IA tendent vers un langage prudent et générique : « solutions de pointe », « qualité inégalée », « un engagement envers l'excellence ». Aucune de ces formules ne dit au client quelque chose qu'il peut vérifier.",
+        "Supprimez chaque phrase qui ne fait que vanter l'entreprise et remplacez-la par un fait lorsqu'il en existe un. Vérifiez que les exemples sont réels, que les étapes sont dans le bon ordre et que l'appel à l'action correspond à la page. Si le brouillon semble pouvoir appartenir à un concurrent, il a besoin d'une réécriture humaine de l'introduction et des exemples, pas seulement d'un polissage."
+      ]
+    },
+    {
+      "heading": "Gardez une courte liste de contrôle humaine pour chaque contenu",
+      "paragraphs": [
+        "Une liste de contrôle ne fonctionne que si elle est assez courte pour être utilisée à chaque fois. Cinq points suffisent : faits vérifiés, voix conforme à la marque, affirmations vérifiables, question du client traitée et prochaine étape claire. Imprimez-la, affichez-la ou placez-la dans l'outil de publication, pour que le relecteur la voie avant d'appuyer sur Publier.",
+        "Attribuez un relecteur à chaque contenu et faites de la relecture une étape nommée, pas une faveur facultative. Le relecteur devrait être quelqu'un qui connaît l'entreprise, pas seulement quelqu'un qui sait écrire. Une relecture de cinq minutes par la bonne personne détecte plus de choses qu'une heure de correction par quelqu'un qui ne sait pas ce que l'entreprise fait réellement."
+      ]
+    },
+    {
+      "heading": "Notez ce que la relecture a détecté et améliorez l'instruction",
+      "paragraphs": [
+        "Chaque relecture détecte quelque chose. Notez-le : le fait inventé, la formule générique, le détail manquant. Après quelques semaines, la liste fait apparaître un schéma, et ce schéma vous dit quoi corriger dans l'instruction. Si l'IA invente sans cesse des prix, l'instruction devrait dire de ne jamais indiquer de prix. Si elle utilise toujours les mêmes formules fatiguées, l'instruction devrait les lister comme interdites.",
+        "C'est ainsi que la relecture devient plus rapide avec le temps. De meilleures instructions signifient moins de corrections, et moins de corrections signifient que le contrôle humain prend quelques minutes. L'objectif n'est pas de relire plus durement. C'est d'améliorer le premier brouillon, pour que la relecture ait moins de choses à détecter."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Décidez à l'avance ce que l'IA peut rédiger et ce qu'elle ne peut pas, et écrivez la règle.",
+    "Vérifiez les faits avant le style. Une phrase bien écrite avec un fait erroné est pire qu'une phrase maladroite mais vraie.",
+    "Lisez le brouillon comme le ferait le client, et supprimez tout ce qui semble générique ou invérifiable.",
+    "Gardez une courte liste de contrôle humaine et utilisez-la pour chaque contenu, pour que la relecture prenne des minutes, pas des heures.",
+    "Notez ce que la relecture détecte et servez-vous-en pour améliorer l'instruction la fois suivante."
+  ],
+  "faqs": [
+    {
+      "q": "Le contenu créé par IA doit-il comporter une mention ?",
+      "a": "Cela dépend de la plateforme et du contenu. Certaines plateformes demandent de signaler le contenu généré par IA, et certains clients s'y attendent. En cas de doute, dites-le clairement. L'honnêteté sur la façon dont le contenu a été créé inspire plus de confiance qu'elle n'en coûte."
+    },
+    {
+      "q": "Combien de temps devrait prendre une relecture humaine ?",
+      "a": "Cinq à quinze minutes pour un article de blog ou une page typiques, une fois la liste de contrôle devenue une routine. Si une relecture prend régulièrement plus de temps, l'instruction ou le brief doit être retravaillé, car le brouillon arrive trop brut."
+    },
+    {
+      "q": "Qui devrait relire le contenu rédigé par IA ?",
+      "a": "Quelqu'un qui connaît l'entreprise et le client. Un expert du sujet repère les faits erronés. Un commercial repère le mauvais ton. Le meilleur relecteur est souvent la personne qui aurait écrit l'article sans IA."
+    },
+    {
+      "q": "Et si l'IA fait toujours la même erreur ?",
+      "a": "Corrigez l'instruction, pas le brouillon. Ajoutez la correction comme une règle dans l'instruction, avec un exemple de l'erreur et de la correction. Si la même erreur apparaît encore trois fois après cela, le sujet ne se prête peut-être pas du tout à la rédaction par IA."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Outils d'IA pour le contenu des petites entreprises : où ils font gagner du temps et où ils créent du travail en plus",
+      "to": "/blog/ai-tools-small-business-content-time-rework"
+    },
+    {
+      "label": "Comment être cité par la recherche IA : un guide pratique pour les sites de services",
+      "to": "/blog/get-cited-ai-search-service-websites"
+    }
+  ],
+  "cta": {
+    "title": "Utilisez la rapidité de l'IA avec un contrôle qualité humain",
+    "body": "Pixel2Tech aide les entreprises de services à utiliser l'IA de manière pratique, de la rédaction à la relecture, pour que la rapidité soit réelle et que la qualité reste humaine. Si votre équipe publie des brouillons d'IA et s'inquiète de ce qui pourrait passer entre les mailles, un dispositif de relecture de contenu est un point de départ pratique."
+  },
+  "translationMethod": "machine"
+}

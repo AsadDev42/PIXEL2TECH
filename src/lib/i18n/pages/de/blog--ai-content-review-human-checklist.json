@@ -1,0 +1,88 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-content-review-human-checklist",
+  "nav": "KI-Inhalte prüfen: menschliche Checkliste",
+  "title": "KI-Inhalte prüfen: menschliche Checkliste vor der Veröffentlichung",
+  "description": "KI kann Inhalte schnell entwerfen, aber sie kann auch Fakten erfinden, Ihre Stimme verwässern und das Ziel verfehlen. Eine kurze menschliche Checkliste, die diese Probleme erkennt, bevor etwas online geht.",
+  "heading": "KI-Inhalte prüfen: eine menschliche Checkliste, bevor etwas online geht",
+  "intro": "KI kann Inhalte schnell entwerfen, doch ohne menschliche Prüfung kann sie auch erfundene Fakten, austauschbare Behauptungen und einen Ton veröffentlichen, der nicht nach Ihrem Unternehmen klingt. Diese kurze Checkliste erkennt solche Probleme in wenigen Minuten.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Legen Sie fest, was KI entwerfen darf und was nicht",
+      "paragraphs": [
+        "KI-Entwürfe sind schnell, und diese Geschwindigkeit ist verlockend. Doch ein Entwurf, der ohne menschliche Prüfung online geht, kann erfundene Fakten, einen Ton wie bei jedem anderen Unternehmen und Behauptungen enthalten, hinter denen das Unternehmen nicht stehen kann. Die Lösung ist nicht, auf KI zu verzichten. Es ist eine kurze, konsequente Prüfung, die jeder von KI entworfene Beitrag vor der Veröffentlichung durchläuft. Dieser Leitfaden stellt diese Checkliste vor.",
+        "Nicht jeder Inhalt eignet sich für KI-Entwürfe. Routinemäßige Produktbeschreibungen, erste Entwürfe von Blogbeiträgen und Zusammenfassungen vorhandenen Materials sind gute Kandidaten. Preisseiten, juristische Formulierungen, kundenspezifische Behauptungen und alles, was ein Ergebnis behauptet, sind es nicht. Schreiben Sie diese Aufteilung auf, damit das Team sie nicht bei jedem Beitrag neu entscheiden muss.",
+        "Die Regel sollte die Person benennen, die entscheidet, wenn ein Beitrag ein Grenzfall ist. Ist die Antwort unklar, schreibt ein Mensch ihn. Diese einfache Regel verhindert das häufigste Problem: KI-Inhalte, die fertig aussehen und veröffentlicht werden, ohne dass jemand für die darin enthaltenen Fakten verantwortlich ist. Einen breiteren Überblick darüber, wo KI hilft und wo sie Nacharbeit verursacht, finden Sie unter [KI-Tools für Inhalte kleiner Unternehmen](/blog/ai-tools-small-business-content-time-rework)."
+      ]
+    },
+    {
+      "heading": "Prüfen Sie Fakten vor dem Stil",
+      "paragraphs": [
+        "Die erste Prüfung gilt immer den Fakten. Lesen Sie jede Zahl, jedes Datum, jeden Namen und jede Behauptung im Entwurf und überprüfen Sie jeden Punkt anhand einer Quelle, der das Unternehmen vertraut. KI-Tools erfinden plausibel klingende Details mit großer Sicherheit, und diese Erfindungen sind in einem ansonsten gut lesbaren Entwurf am schwersten zu erkennen. Ein falscher Preis, ein falsches Datum oder eine Leistung, die das Unternehmen nicht anbietet, schaden dem Vertrauen weit mehr als ein holpriger Satz.",
+        "Führen Sie eine kurze Liste der Fakten, die häufig vorkommen, etwa Preise, Leistungsnamen, Standorte und Teamdetails, und gleichen Sie den Entwurf damit ab. Lässt sich ein Fakt nicht innerhalb einer Minute überprüfen, entfernen Sie ihn oder markieren Sie ihn für die Person, die ihn überprüfen kann. Ein Entwurf mit einer ungeprüften Behauptung sollte nicht online gehen, solange diese Behauptung noch offen ist."
+      ]
+    },
+    {
+      "heading": "Lesen Sie ihn so, wie der Kunde ihn lesen würde",
+      "paragraphs": [
+        "Lesen Sie den Entwurf nach den Fakten als Kunde. Beantwortet er die Frage, die der Kunde tatsächlich gestellt hat? Klingt er nach diesem Unternehmen oder nach irgendeinem Unternehmen? KI-Entwürfe neigen zu sicherer, austauschbarer Sprache: „modernste Lösungen“, „unübertroffene Qualität“, „ein Bekenntnis zu Spitzenleistungen“. Keine dieser Formulierungen sagt einem Kunden etwas, das er überprüfen könnte.",
+        "Streichen Sie jeden Satz, der das Unternehmen nur lobt, und ersetzen Sie ihn durch einen Fakt, wo einer vorhanden ist. Prüfen Sie, ob die Beispiele echt sind, die Schritte in der richtigen Reihenfolge stehen und die Handlungsaufforderung zur Seite passt. Liest sich der Entwurf so, als könnte er von einem Wettbewerber stammen, braucht er eine menschliche Überarbeitung der Einleitung und der Beispiele, nicht nur einen Feinschliff."
+      ]
+    },
+    {
+      "heading": "Verwenden Sie bei jedem Beitrag eine kurze menschliche Checkliste",
+      "paragraphs": [
+        "Eine Checkliste funktioniert nur, wenn sie kurz genug ist, um sie jedes Mal zu verwenden. Fünf Punkte genügen: Fakten überprüft, Stimme entspricht der Marke, Behauptungen sind belegbar, die Kundenfrage ist beantwortet und der nächste Schritt ist klar. Drucken Sie sie aus, hängen Sie sie auf oder legen Sie sie im Veröffentlichungstool ab, damit die prüfende Person sie sieht, bevor sie auf „Veröffentlichen“ klickt.",
+        "Weisen Sie jedem Beitrag eine prüfende Person zu und machen Sie die Prüfung zu einem benannten Schritt, nicht zu einem optionalen Gefallen. Die prüfende Person sollte jemanden sein, der das Unternehmen kennt, nicht nur jemanden, der gut schreiben kann. Eine fünfminütige Prüfung durch die richtige Person erkennt mehr als eine Stunde Bearbeitung durch jemanden, der nicht weiß, was das Unternehmen tatsächlich tut."
+      ]
+    },
+    {
+      "heading": "Halten Sie fest, was die Prüfung gefunden hat, und verbessern Sie den Prompt",
+      "paragraphs": [
+        "Jede Prüfung findet etwas. Schreiben Sie es auf: den erfundenen Fakt, die austauschbare Formulierung, das fehlende Detail. Nach ein paar Wochen zeigt die Liste ein Muster, und dieses Muster sagt Ihnen, was Sie am Prompt korrigieren müssen. Erfindet die KI immer wieder Preise, sollte der Prompt sagen, dass sie niemals Preise nennen darf. Verwendet sie immer wieder dieselben abgenutzten Formulierungen, sollte der Prompt sie als verboten auflisten.",
+        "So wird die Prüfung mit der Zeit schneller. Bessere Prompts bedeuten weniger Korrekturen, und weniger Korrekturen bedeuten, dass die menschliche Prüfung nur Minuten dauert. Das Ziel ist nicht, härter zu prüfen. Es ist, den ersten Entwurf besser zu machen, damit die Prüfung weniger zu finden hat."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Legen Sie im Voraus fest, was KI entwerfen darf und was nicht, und schreiben Sie die Regel auf.",
+    "Prüfen Sie Fakten vor dem Stil. Ein gut geschriebener Satz mit einem falschen Fakt ist schlimmer als ein holpriger, der stimmt.",
+    "Lesen Sie den Entwurf so, wie der Kunde ihn lesen würde, und streichen Sie alles, was austauschbar klingt oder nicht belegbar ist.",
+    "Behalten Sie eine kurze menschliche Checkliste und verwenden Sie sie bei jedem Beitrag, damit die Prüfung Minuten dauert, nicht Stunden.",
+    "Halten Sie fest, was die Prüfung findet, und nutzen Sie es, um den Prompt beim nächsten Mal zu verbessern."
+  ],
+  "faqs": [
+    {
+      "q": "Brauchen KI-Inhalte einen Hinweis?",
+      "a": "Das hängt von der Plattform und dem Inhalt ab. Manche Plattformen verlangen die Offenlegung von KI-generiertem Material, und manche Kunden erwarten sie. Sagen Sie es im Zweifel offen. Ehrlichkeit darüber, wie Inhalte entstanden sind, schafft mehr Vertrauen, als sie kostet."
+    },
+    {
+      "q": "Wie lange sollte eine menschliche Prüfung dauern?",
+      "a": "Fünf bis fünfzehn Minuten für einen typischen Blogbeitrag oder eine typische Seite, sobald die Checkliste Routine ist. Dauert eine Prüfung regelmäßig länger, muss am Prompt oder am Briefing gearbeitet werden, weil der Entwurf zu roh ankommt."
+    },
+    {
+      "q": "Wer sollte von KI entworfene Inhalte prüfen?",
+      "a": "Jemand, der das Unternehmen und den Kunden kennt. Ein Fachexperte erkennt falsche Fakten. Eine Person aus dem Vertrieb erkennt den falschen Ton. Die beste prüfende Person ist oft diejenige, die den Beitrag ohne KI geschrieben hätte."
+    },
+    {
+      "q": "Was, wenn die KI immer denselben Fehler macht?",
+      "a": "Korrigieren Sie den Prompt, nicht den Entwurf. Fügen Sie die Korrektur als Regel in den Prompt ein, mit einem Beispiel für den Fehler und die Korrektur. Tritt derselbe Fehler danach noch dreimal auf, eignet sich das Thema möglicherweise überhaupt nicht für KI-Entwürfe."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "KI-Tools für Inhalte kleiner Unternehmen: Wo sie Zeit sparen und wo sie Nacharbeit verursachen",
+      "to": "/blog/ai-tools-small-business-content-time-rework"
+    },
+    {
+      "label": "So werden Sie von der KI-Suche zitiert: ein praktischer Leitfaden für Dienstleistungswebsites",
+      "to": "/blog/get-cited-ai-search-service-websites"
+    }
+  ],
+  "cta": {
+    "title": "Nutzen Sie die Geschwindigkeit der KI mit einer menschlichen Qualitätsprüfung",
+    "body": "Pixel2Tech hilft Dienstleistungsunternehmen, KI praktisch einzusetzen, vom Entwurf bis zur Prüfung, damit die Geschwindigkeit echt ist und die Qualität menschlich bleibt. Wenn Ihr Team KI-Entwürfe veröffentlicht und sich sorgt, was durchrutschen könnte, ist ein Prüfprozess für Inhalte ein praktischer Ausgangspunkt."
+  },
+  "translationMethod": "machine"
+}

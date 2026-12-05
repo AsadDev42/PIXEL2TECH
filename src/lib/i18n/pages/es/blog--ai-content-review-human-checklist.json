@@ -1,0 +1,95 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-content-review-human-checklist",
+  "nav": "Revisión de contenido con IA: lista de verificación humana",
+  "title": "Revisión de contenido con IA: lista de verificación humana antes de publicar",
+  "description": "La IA puede redactar contenido rápido, pero también puede inventar datos, aplanar tu voz y perder el objetivo. Una breve lista de verificación humana que detecta esos problemas antes de que nada se publique.",
+  "heading": "Revisión de contenido con IA: una lista de verificación humana antes de que nada se publique",
+  "intro": "La IA puede redactar contenido rápido, pero sin una revisión humana también puede publicar datos inventados, afirmaciones genéricas y un tono que no suena a tu empresa. Esta breve lista de verificación detecta esos problemas en minutos.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Decide qué puede redactar la IA y qué no",
+      "paragraphs": [
+        "Los borradores con IA son rápidos, y esa velocidad es tentadora. Pero un borrador que se publica sin una revisión humana puede contener datos inventados, un tono que suena como el de cualquier otra empresa y afirmaciones que la empresa no puede respaldar. La solución no es dejar de usar la IA. Es una revisión breve y constante por la que pasa cada pieza redactada con IA antes de publicarse. Esta guía presenta esa lista de verificación.",
+        "No todo el contenido es adecuado para redactarlo con IA. Las descripciones rutinarias de productos, los primeros borradores de artículos de blog y los resúmenes de material existente son buenos candidatos. Las páginas de precios, los textos legales, las afirmaciones específicas de clientes y todo lo que afirme un resultado no lo son. Escribe esa división, para que el equipo no tenga que decidirla de nuevo con cada pieza.",
+        "La norma debería indicar quién decide cuando una pieza está en el límite. Si la respuesta no está clara, la escribe una persona. Esa sencilla norma evita el problema más común: contenido de IA que parece terminado y se publica sin que nadie se haga responsable de los datos que contiene. Para una visión más amplia de dónde ayuda la IA y dónde crea retrabajo, lee [Herramientas de IA para el contenido de pymes](/blog/ai-tools-small-business-content-time-rework)."
+      ]
+    },
+    {
+      "heading": "Comprueba los datos antes que el estilo",
+      "paragraphs": [
+        "La primera comprobación es siempre la de los datos. Lee cada cifra, fecha, nombre y afirmación del borrador y verifica cada uno frente a una fuente en la que la empresa confíe. Las herramientas de IA inventan detalles que suenan plausibles con total seguridad, y esos inventos son más difíciles de detectar en un borrador que por lo demás se lee bien. Un precio equivocado, una fecha equivocada o un servicio que la empresa no ofrece dañarán la confianza mucho más que una frase torpe.",
+        "Mantén una breve lista de los datos que aparecen a menudo, como precios, nombres de servicios, ubicaciones y datos del equipo, y compara el borrador con ella. Si un dato no se puede verificar en un minuto, elimínalo o márcalo para la persona que pueda verificarlo. Un borrador con una afirmación sin verificar no debería publicarse mientras esa afirmación siga pendiente."
+      ]
+    },
+    {
+      "heading": "Léelo como lo haría el cliente",
+      "paragraphs": [
+        "Después de los datos, lee el borrador como un cliente. ¿Responde a la pregunta que el cliente realmente hizo? ¿Suena a esta empresa o a cualquier empresa? Los borradores de IA tienden a derivar hacia un lenguaje seguro y genérico: «soluciones de vanguardia», «calidad inigualable», «un compromiso con la excelencia». Ninguna de esas frases dice al cliente nada que pueda comprobar.",
+        "Elimina cada frase que solo elogie a la empresa y sustitúyela por un dato cuando exista uno. Comprueba que los ejemplos sean reales, que los pasos estén en el orden correcto y que la llamada a la acción coincida con la página. Si el borrador parece que podría pertenecer a un competidor, necesita una reescritura humana de la introducción y los ejemplos, no solo un pulido."
+      ]
+    },
+    {
+      "heading": "Mantén una breve lista de verificación humana en cada pieza",
+      "paragraphs": [
+        "Una lista de verificación solo funciona si es lo bastante breve para usarla cada vez. Cinco puntos bastan: datos verificados, voz acorde con la marca, afirmaciones demostrables, la pregunta del cliente respondida y el siguiente paso claro. Imprímela, fíjala o ponla en la herramienta de publicación, para que el revisor la vea antes de pulsar publicar.",
+        "Asigna un revisor por pieza y convierte la revisión en un paso con nombre, no en un favor opcional. El revisor debería ser alguien que conozca la empresa, no solo alguien que sepa escribir bien. Una revisión de cinco minutos por la persona adecuada detecta más que una hora de edición de alguien que no sabe lo que la empresa hace en realidad."
+      ]
+    },
+    {
+      "heading": "Registra lo que detectó la revisión y mejora la instrucción",
+      "paragraphs": [
+        "Toda revisión detecta algo. Escríbelo: el dato inventado, la frase genérica, el detalle que faltaba. Después de unas semanas, la lista muestra un patrón, y ese patrón te dice qué corregir en la instrucción. Si la IA sigue inventando precios, la instrucción debería decir que nunca indique precios. Si sigue usando las mismas frases gastadas, la instrucción debería enumerarlas como prohibidas.",
+        "Así es como la revisión se hace más rápida con el tiempo. Mejores instrucciones significan menos correcciones, y menos correcciones significan que la revisión humana lleva minutos. El objetivo no es revisar con más esfuerzo. Es mejorar el primer borrador, para que la revisión tenga menos que detectar."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Decide de antemano qué puede redactar la IA y qué no, y escribe la norma.",
+    "Comprueba los datos antes que el estilo. Una frase bien escrita con un dato equivocado es peor que una tosca que sea cierta.",
+    "Lee el borrador como lo haría el cliente y elimina todo lo que suene genérico o no se pueda demostrar.",
+    "Mantén una breve lista de verificación humana y úsala en cada pieza, para que la revisión lleve minutos, no horas.",
+    "Registra lo que detecta la revisión y úsalo para mejorar la instrucción la próxima vez."
+  ],
+  "faqs": [
+    {
+      "a": "Depende de la plataforma y del contenido. Algunas plataformas piden que se declare el material generado por IA, y algunos clientes lo esperan. En caso de duda, dilo con claridad. La honestidad sobre cómo se creó el contenido genera más confianza de la que cuesta.",
+      "q": "¿El contenido con IA necesita un aviso de transparencia?"
+    },
+    {
+      "a": "De cinco a quince minutos para un artículo de blog o una página típicos, una vez que la lista de verificación es rutinaria. Si una revisión lleva habitualmente más tiempo, la instrucción o el encargo necesitan trabajo, porque el borrador llega demasiado tosco.",
+      "q": "¿Cuánto debería durar una revisión humana?"
+    },
+    {
+      "a": "Alguien que conozca la empresa y al cliente. Un experto en la materia detecta los datos equivocados. Una persona de ventas detecta el tono equivocado. El mejor revisor suele ser la persona que habría escrito la pieza sin IA.",
+      "q": "¿Quién debería revisar el contenido redactado por IA?"
+    },
+    {
+      "a": "Corrige la instrucción, no el borrador. Añade la corrección como una norma en la instrucción, con un ejemplo del error y de la corrección. Si el mismo error aparece tres veces después de eso, puede que el tema no sea adecuado para redactarlo con IA.",
+      "q": "¿Y si la IA sigue cometiendo el mismo error?"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Herramientas de IA para el contenido de pymes: dónde ahorran tiempo y dónde crean retrabajo",
+      "to": "/blog/ai-tools-small-business-content-time-rework"
+    },
+    {
+      "label": "Cómo conseguir que la búsqueda con IA te cite: una guía práctica para webs de servicios",
+      "to": "/blog/get-cited-ai-search-service-websites"
+    }
+  ],
+  "cta": {
+    "body": "Pixel2Tech ayuda a las empresas de servicios a usar la IA de forma práctica, desde la redacción hasta la revisión, para que la velocidad sea real y la calidad siga siendo humana. Si tu equipo publica borradores de IA y te preocupa lo que se pueda escapar, un sistema de revisión de contenido es un punto de partida práctico.",
+    "title": "Usa la velocidad de la IA con un control de calidad humano"
+  },
+  "keywords": [
+    "lista de verificación para revisar contenido con IA",
+    "revisión humana de contenido con IA",
+    "revisar borradores de IA antes de publicar",
+    "control de calidad de contenido con IA",
+    "soluciones de IA de Pixel2Tech"
+  ],
+  "translationMethod": "machine"
+}

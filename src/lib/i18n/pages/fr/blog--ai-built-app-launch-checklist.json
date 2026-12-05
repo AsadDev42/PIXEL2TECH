@@ -1,0 +1,343 @@
+{
+  "cta": {
+    "body": "Envoyez-nous le lien et dites-nous quelles données elle contient. Pixel2Tech vérifiera les règles de la base de données, les clés, les connexions, les sauvegardes et la propriété des comptes, et vous dira clairement si elle a besoin de quelques corrections, d’un vrai travail de durcissement ou de rien du tout.",
+    "title": "Sur le point de confier de vrais clients à une application créée par IA ?"
+  },
+  "description": "Utilisez cette checklist post-lancement Lovable pour vérifier l’accès à la base de données, les clés secrètes, les connexions, les sauvegardes, les formulaires, le SEO et la propriété avant que vos clients ne dépendent de votre application.",
+  "faqs": [
+    {
+      "a": "Oui. Vérifiez l’accès à la base de données, la gestion des secrets, les autorisations des utilisateurs, les sauvegardes, les formulaires, la visibilité dans la recherche et la propriété de l’application déployée avant que les clients ne dépendent d’elle. Répétez les vérifications pertinentes après des changements importants. Une publication réussie confirme le déploiement, et non que chaque flux ou autorisation est correct. Utilisez des comptes de test autorisés et obtenez un examen professionnel lorsque des données sensibles ou des intégrations complexes l’exigent.",
+      "q": "Dois-je vérifier une application Lovable après sa publication ?"
+    },
+    {
+      "a": "Commencez par les données. Lancez l’analyse de sécurité de votre constructeur ou le Security Advisor de Supabase, confirmez que la sécurité au niveau des lignes est activée pour chaque table avec de vraies politiques, et testez avec deux comptes utilisateur si l’un peut voir les enregistrements de l’autre. Recherchez ensuite des clés secrètes dans le code de votre site en ligne et confirmez que les pages d’administration rejettent les utilisateurs ordinaires. Pour les applications contenant des données sensibles, obtenez un examen professionnel.",
+      "q": "Comment vérifier si mon application vibe-codée est sécurisée ?"
+    },
+    {
+      "a": "Oui, la clé publiable (anon dans les anciens projets) est conçue pour être livrée dans les pages web, mais uniquement parce que la sécurité au niveau des lignes limite ce qu’elle peut faire. Si la RLS est désactivée ou si une politique laisse passer tout le monde, cette clé publique peut lire et modifier vos données. La clé secrète ou service_role ne doit jamais apparaître dans le navigateur.",
+      "q": "La clé anon de Supabase est-elle sûre dans mon frontend ?"
+    },
+    {
+      "a": "La CVE décrit des politiques RLS manquantes ou insuffisantes dans les applications Lovable jusqu’au 15 avril 2025, et Lovable la conteste au motif que les clients sont responsables de la protection des données de leur application. Quel que soit le libellé, le risque sous-jacent s’applique à toute application appuyée sur Supabase avec des politiques faibles, alors vérifiez vos propres tables plutôt que de vous fier à la date.",
+      "q": "CVE-2025-48757 représente-t-elle encore un risque pour mon application Lovable ?"
+    },
+    {
+      "a": "Les conditions produit de Lovable indiquent que le client est propriétaire des applications qu’il crée et des résultats d’IA générés pour lui, sous réserve des droits de tiers. Vérifiez les conditions actuelles de votre propre constructeur. En pratique, la propriété dépend aussi des comptes qui détiennent l’espace de travail, la base de données, le dépôt et le domaine, alors assurez-vous qu’ils sont au nom de votre entreprise.",
+      "q": "À qui appartient une application créée avec Lovable ou Bolt ?"
+    },
+    {
+      "a": "Oui, mais la qualité dépend du rendu. Lovable indique que les applications créées à partir du 13 mai 2026 utilisent le rendu côté serveur, tandis que les applications plus anciennes reçoivent un HTML pré-rendu servi aux robots vérifiés. D’autres constructeurs peuvent produire des applications côté client. Vérifiez les pages clés avec l’outil d’inspection d’URL de la Google Search Console et assurez-vous que chacune a son propre titre, sa propre description et sa propre entrée dans le sitemap.",
+      "q": "Google peut-il indexer un site créé avec Lovable ou Bolt ?"
+    },
+    {
+      "a": "En général, non. La plupart des applications peuvent être durcies en corrigeant les politiques de la base de données, en déplaçant les secrets côté serveur, en ajoutant des sauvegardes et un environnement de staging, et en transférant les comptes sous la propriété de l’entreprise. Une reconstruction mérite d’être envisagée lorsque le modèle de données ne correspond pas à l’entreprise ou que les changements ne cessent de casser des fonctionnalités sans rapport.",
+      "q": "Dois-je reconstruire mon application créée par IA avant le lancement ?"
+    }
+  ],
+  "heading": "Checklist post-lancement Lovable : 9 vérifications pour une application créée par IA",
+  "internalLinks": [
+    {
+      "label": "Plateformes et applications sur mesure",
+      "to": "/services/custom-platforms-and-apps"
+    },
+    { "label": "Services de développement web", "to": "/services/website-development" },
+    {
+      "label": "Checklist de propriété de votre site web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Coût de développement d’une application web sur mesure",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    {
+      "label": "Les bots plus nombreux que les humains en ligne : ce que cela signifie pour la sécurité web",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "Conformité ADA des sites web pour les petites entreprises",
+      "to": "/blog/ada-website-compliance-small-business"
+    }
+  ],
+  "intro": "Publier un écran qui fonctionne est le début de l’examen, et non la preuve que l’application complète est prête pour les clients. Utilisez ces neuf vérifications pour passer en revue l’accès aux données, les secrets, les connexions, les sauvegardes, la visibilité dans la recherche et la propriété des comptes avant l’arrivée de vrais clients.",
+  "keyTakeaways": [
+    "Les constructeurs d’IA comme Lovable et Bolt peuvent produire rapidement une application fonctionnelle, mais la sécurité de vos données dépend de la façon dont les règles de la base de données, les clés et les connexions ont été configurées, et la documentation de Lovable elle-même indique que cette responsabilité vous incombe.",
+    "La vérification la plus importante pour une application appuyée sur Supabase est la sécurité au niveau des lignes : Supabase indique qu’une table dans un schéma exposé sans elle peut être lue et modifiée par tout rôle disposant d’un droit sur elle.",
+    "Seules les clés publiables ont leur place dans le navigateur. Les clés secrètes Supabase (service_role) et les clés secrètes Stripe contournent les protections et doivent rester sur le serveur.",
+    "Revenir à une version précédente dans Lovable ou Bolt restaure le code, pas les données, et le plan Free de Supabase n’inclut pas de sauvegardes téléchargeables, alors mettez en place vos propres exports de données avant le lancement.",
+    "Avant l’arrivée des clients, assurez-vous que votre entreprise détient le domaine, l’hébergement, la base de données et les comptes de code, et que Google peut lire vos pages comme du vrai HTML."
+  ],
+  "keywords": [
+    "mon application Lovable est-elle sécurisée",
+    "checklist de sécurité des applications vibe-codées",
+    "site créé par IA prêt pour la production",
+    "sécurité au niveau des lignes Supabase",
+    "seo des sites générés par IA",
+    "à qui appartient une application créée par IA",
+    "checklist de lancement d’application Lovable"
+  ],
+  "kind": "article",
+  "nav": "Checklist post-lancement Lovable : 9 vérifications pour une application créée par IA",
+  "path": "/blog/ai-built-app-launch-checklist",
+  "sections": [
+    {
+      "bullets": [
+        "Testez qu’un compte ordinaire ne peut pas accéder aux enregistrements ni aux actions d’administration d’un autre compte.",
+        "Vérifiez que les identifiants secrets restent sur le serveur et que la propriété des comptes est documentée.",
+        "Vérifiez les sauvegardes et la restauration, puis contrôlez les formulaires, les liens importants et les états de confirmation.",
+        "Inspectez les pages publiées, les URL canoniques et le sitemap, et utilisez la Search Console pour vérifier la décision d’indexation de Google."
+      ],
+      "definition": "Une checklist post-lancement Lovable vérifie l’accès aux données de l’application publiée, la gestion des secrets, les autorisations des utilisateurs, les sauvegardes, les parcours principaux, la visibilité dans la recherche et la propriété des comptes. Publier un écran qui fonctionne est le début de cet examen, et non la preuve que l’application complète est prête pour les clients.",
+      "heading": "Que doit inclure une checklist post-lancement Lovable ?",
+      "paragraphs": [
+        "Utilisez les vérifications ci-dessous après une première publication et avant que de vrais clients ne dépendent de l’application. Répétez les vérifications pertinentes après des changements apportés aux politiques de la base de données, aux flux de connexion, aux intégrations ou à l’hébergement. Utilisez des comptes et des données de test contrôlés, notez le résultat de chaque vérification et attribuez un responsable aux problèmes non résolus.",
+        "Si l’application est déjà utilisée, planifiez les tests de façon à ne pas exposer les enregistrements des clients ni interrompre les flux en production. Limitez l’accès aux personnes autorisées à examiner l’application. Pour les données sensibles ou les intégrations complexes, prévoyez un examen professionnel ; cette checklist n’est pas une certification de sécurité."
+      ]
+    },
+    {
+      "definition": "C’est possible, mais le constructeur ne peut pas le promettre. La sécurité d’une application créée avec Lovable, Bolt, v0, Replit ou Cursor dépend de ses règles d’accès à la base de données, de l’endroit où vivent ses clés et de la façon dont les connexions limitent ce que chaque utilisateur voit. La documentation de Lovable indique que vous êtes responsable de vous assurer que votre application répond aux exigences de sécurité de son cas d’usage.",
+      "heading": "Mon application Lovable est-elle sécurisée ?",
+      "paragraphs": [
+        "Les constructeurs d’applications d’IA sont réellement utiles. Un chef d’entreprise peut faire fonctionner un portail client, un outil de réservation ou un tableau de bord interne en un après-midi, et beaucoup de ces projets se lancent et font leur travail. Le risque est l’écart entre une application qui fonctionne quand on clique dessus et une application sûre une fois que les clients et leurs données arrivent.",
+        "C’est cet écart que les gens ne cessent d’interroger. Au cours du mois dernier, l’une des questions les plus répétées sur le r/nocode de Reddit a été une version de : comment vérifier si mon application vibe-codée est sécurisée, aux côtés de discussions sur ce que signifie vraiment être prêt pour la production et sur la propriété d’un outil interne créé avec l’IA. Un fondateur a résumé une expérience courante : le site était terminé, mais le mettre en ligne était un autre travail.",
+        "Lovable est transparent à ce sujet. Sa [documentation sur la sécurité](https://docs.lovable.dev/features/security) décrit des analyses de sécurité automatiques et à la demande, puis indique clairement que ces outils aident à trouver les problèmes courants mais ne peuvent pas garantir une sécurité complète, et elle recommande un examen professionnel pour les applications qui traitent des données sensibles. C’est une description juste de tous les constructeurs d’IA du marché."
+      ],
+      "subsections": [
+        {
+          "heading": "Qu’était CVE-2025-48757 ?",
+          "paragraphs": [
+            "En mai 2025, un enregistrement de vulnérabilité, [CVE-2025-48757](https://nvd.nist.gov/vuln/detail/CVE-2025-48757), a été publié, décrivant des politiques de sécurité au niveau des lignes (Row Level Security) insuffisantes dans la base de données de Lovable jusqu’au 15 avril 2025, qui permettaient à des attaquants distants non authentifiés de lire ou d’écrire dans les tables de base de données des sites générés. Il porte un score critique de 9,3 attribué par MITRE, l’autorité de numérotation CVE qui l’a assigné.",
+            "L’enregistrement est marqué comme contesté. La position de Lovable, telle qu’elle figure dans la CVE elle-même, est que chaque client accepte la responsabilité de protéger les données de sa propre application. Les deux lectures mènent à la même leçon pratique pour les propriétaires : la plateforme qui génère votre application et les règles qui protègent vos données sont deux choses distinctes, et quelqu’un doit vérifier la seconde."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Dans Lovable, lancez l’analyse de sécurité et lisez l’examen de la base de données. Lovable indique qu’il signale les tables sans contrôle d’accès par enregistrement et les règles qui laissent passer tout le monde, et vous pouvez voir les politiques sous More > Cloud > Database > RLS policies.",
+        "Si vous avez votre propre projet Supabase, ouvrez le Security Advisor dans le tableau de bord Supabase et corrigez chaque avertissement RLS avant le lancement.",
+        "Créez deux comptes de test. Connectez-vous avec le premier, ajoutez un enregistrement, puis connectez-vous avec le second et voyez si vous pouvez le trouver, y compris en changeant un ID dans l’adresse de la page.",
+        "Listez chaque table contenant des noms de clients, des e-mails, des numéros de téléphone, des factures ou des fichiers. Pour chacune, écrivez en langage simple qui devrait pouvoir voir une ligne. Si vous ne le pouvez pas, l’IA ne le pouvait pas non plus."
+      ],
+      "definition": "La plupart des applications Lovable et beaucoup d’applications Bolt stockent leurs données dans Supabase, une base de données Postgres hébergée. La sécurité au niveau des lignes (RLS) est l’ensemble de règles au sein de cette base de données qui décide quel utilisateur peut voir ou modifier quelles lignes. Sans elle, les données peuvent être ouvertes à quiconque possède la clé publique de votre application, et cette clé se trouve dans le code de votre site web.",
+      "heading": "Vérification 1 : des inconnus peuvent-ils lire ou modifier votre base de données ?",
+      "paragraphs": [
+        "Le [guide RLS](https://supabase.com/docs/guides/database/postgres/row-level-security) de Supabase lui-même est direct : une table dans un schéma exposé sans RLS peut être lue et modifiée par tout rôle disposant d’un droit sur elle. Sur les projets qui accordent encore par défaut l’accès au rôle anonyme, cela signifie des requêtes non authentifiées. Sa [checklist de production](https://supabase.com/docs/guides/deployment/going-into-prod) vous demande d’activer la RLS sur chaque table et d’examiner le Security Advisor avant la mise en production.",
+        "Activer la RLS n’est que la moitié du travail. Avec la RLS activée et aucune politique, rien n’est lisible via la clé publique, ce qui casse souvent l’application. La correction tentante, qu’elle vienne de vous ou de l’IA, est une politique qui laisse passer tout le monde. Cela refait fonctionner l’application et vous ramène au point de départ."
+      ]
+    },
+    {
+      "bullets": [
+        "Ouvrez votre site en ligne, faites un clic droit et choisissez Afficher le code source de la page ou ouvrez les outils de développement du navigateur, et recherchez dans les fichiers chargés `sb_secret_`, `service_role`, `sk_live_` et `sk_test_`.",
+        "Recherchez les mêmes chaînes dans votre dépôt GitHub, y compris les anciens commits, car une clé supprimée plus tard figure toujours dans l’historique.",
+        "Si vous trouvez une clé secrète dans un endroit public, faites-la d’abord tourner dans le tableau de bord du fournisseur, puis corrigez le code. La supprimer uniquement du code ne la rend pas à nouveau secrète.",
+        "Ne collez jamais de clés réelles dans le chat de l’IA. Utilisez la fonction de secrets du constructeur, que Lovable indique vous inviter à utiliser si vous en collez une."
+      ],
+      "definition": "Tout ce qui est livré au navigateur peut être lu par quiconque ouvre votre site. Les clés publiables sont conçues pour cela. Les clés secrètes ne le sont pas, et une clé secrète dans le code frontend donne à celui qui la trouve le même pouvoir que votre serveur.",
+      "heading": "Vérification 2 : des clés secrètes se trouvent-elles dans le code de votre site web ?",
+      "paragraphs": [
+        "La [documentation sur les clés d’API](https://supabase.com/docs/guides/api/api-keys) de Supabase divise les clés en deux types. La clé publiable (appelée anon dans les anciens projets) est sûre dans les pages web parce que la sécurité au niveau des lignes continue de s’y appliquer. La clé secrète (l’ancienne clé service_role) contourne toutes les politiques RLS, et Supabase indique de ne jamais en placer une dans un navigateur, une application livrée ou un contrôle de code source. Supabase note également que ses anciennes clés anon et service_role seront abandonnées d’ici fin 2026, donc les anciens projets devront passer au nouveau format de clé.",
+        "Les paiements suivent le même schéma. Le [guide des clés d’API](https://docs.stripe.com/keys) de Stripe indique que seules les clés publiables, qui commencent par `pk_live_` ou `pk_test_`, peuvent être exposées en sécurité ; les clés commençant par `sk_` ou `rk_` appartiennent au serveur. La documentation de Lovable fait le même point pour chaque service tiers : les secrets ne peuvent pas être stockés en sécurité dans du code côté client, ils appartiennent donc à son magasin Secrets et doivent être utilisés depuis des fonctions côté serveur."
+      ]
+    },
+    {
+      "bullets": [
+        "Connectez-vous en tant qu’utilisateur ordinaire et essayez directement les adresses des pages d’administration. Vous devriez être refusé, et non voir une page vide qui charge quand même des données.",
+        "Vérifiez que les nouvelles inscriptions doivent confirmer leur e-mail si votre application est sur invitation uniquement ou contient des données personnelles ; Supabase inclut la confirmation par e-mail dans sa checklist de production.",
+        "Décidez si quelqu’un devrait pouvoir s’inscrire. Beaucoup d’outils internes ne devraient autoriser que les comptes invités.",
+        "Activez l’authentification multifacteur pour chaque compte qui contrôle l’application : le constructeur, Supabase, GitHub, l’hébergement et le bureau d’enregistrement du domaine."
+      ],
+      "definition": "L’authentification prouve qui est quelqu’un. L’autorisation décide ce qu’il a le droit de faire. Les applications créées par IA réussissent souvent la première et ne traitent la seconde qu’en surface, en masquant un bouton d’administration sans empêcher un utilisateur ordinaire d’appeler la même action.",
+      "heading": "Vérification 3 : les connexions et les rôles limitent-ils vraiment ce que les gens voient ?",
+      "paragraphs": [
+        "Un portail client où chaque client peut voir les fichiers de tous les autres clients est l’échec classique. Il se produit généralement parce que la règle vit dans la conception de la page (n’afficher le menu d’administration qu’aux administrateurs) plutôt que dans la base de données ou le serveur (n’autoriser que les administrateurs à exécuter cette requête)."
+      ]
+    },
+    {
+      "definition": "Une application repose sur plusieurs comptes distincts : l’espace de travail du constructeur d’IA, la base de données, le dépôt de code, l’hébergement, le domaine et tout service de paiement ou d’e-mail. Chacun devrait être au nom de votre entreprise, avec au moins deux personnes capables de se connecter.",
+      "heading": "Vérification 4 : qui détient les comptes, le domaine et l’hébergement ?",
+      "paragraphs": [
+        "Les questions de propriété surgissent surtout lorsqu’un freelance, un employé ou une agence a créé l’application dans son propre espace de travail. Cela fonctionne jusqu’à ce qu’ils partent, cessent de répondre ou qu’une carte de facturation expire. La checklist de Supabase recommande plus d’un propriétaire d’organisation pour exactement cette raison : pour qu’une connexion perdue ne bloque pas l’entreprise à l’extérieur.",
+        "Enregistrez le domaine auprès d’un bureau d’enregistrement dans le compte de votre entreprise, puis connectez-le au constructeur. Notre [checklist de propriété de votre site web](/blog/website-ownership-checklist) passe en revue chaque compte et la façon de reprendre le contrôle d’un compte que vous ne détenez pas."
+      ],
+      "table": {
+        "caption": "Les comptes derrière une application typique créée par IA",
+        "headers": ["Compte", "Ce qu’il contrôle", "Bonne réponse"],
+        "rows": [
+          [
+            "Espace de travail du constructeur d’IA (Lovable, Bolt, v0, Replit)",
+            "Édition, publication, historique des versions",
+            "Espace de travail de l’entreprise, deux administrateurs, plan payant au nom de l’entreprise"
+          ],
+          [
+            "Base de données (Supabase ou Lovable Cloud)",
+            "Toutes les données clients, connexions, fichiers",
+            "Organisation de l’entreprise, MFA activé, plus d’un propriétaire"
+          ],
+          [
+            "Dépôt de code (GitHub)",
+            "Une copie du code que vous pouvez emporter ailleurs",
+            "Organisation GitHub de l’entreprise, dépôt privé"
+          ],
+          [
+            "Bureau d’enregistrement du domaine",
+            "Votre adresse web et le routage des e-mails",
+            "Enregistré au nom de l’entreprise, renouvellement automatique activé"
+          ],
+          [
+            "Paiements et e-mail (Stripe, fournisseur d’e-mail)",
+            "L’argent et les messages aux clients",
+            "Comptes professionnels, clés stockées uniquement dans des secrets côté serveur"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Confirmez le plan de votre base de données et les sauvegardes qu’il inclut.",
+        "Programmez un export régulier de la base de données et des fichiers téléversés vers un stockage que votre entreprise contrôle.",
+        "Restaurez une sauvegarde dans un projet de test avant le lancement, pour savoir qu’elle fonctionne."
+      ],
+      "definition": "L’historique des versions d’un constructeur d’IA enregistre le code de votre application. Il n’enregistre pas les données créées par vos clients. Vous avez besoin d’une sauvegarde séparée et testée de la base de données et de tous les fichiers téléversés.",
+      "heading": "Vérification 5 : avez-vous des sauvegardes des données, et pas seulement du code ?",
+      "paragraphs": [
+        "C’est ce qui piège les gens. La [documentation sur l’historique des versions](https://docs.lovable.dev/features/projects/history) de Lovable indique que revenir en arrière restaure uniquement le code de votre projet et ne restaure pas les données de la base de données. La [page sur les sauvegardes et la restauration](https://support.bolt.new/building/using-bolt/rollback-backup) de Bolt dit la même chose pour les bases de données Bolt et Supabase. Donc si un mauvais prompt supprime une table, revenir à une version antérieure ne ramènera pas les lignes.",
+        "La [documentation sur les sauvegardes](https://supabase.com/docs/guides/platform/backups) de Supabase indique que les projets Pro bénéficient de sauvegardes quotidiennes conservées sept jours, et recommande aux projets du plan Free d’exporter régulièrement leurs propres données ; sa checklist de production ajoute que les sauvegardes du plan Free ne peuvent pas être téléchargées. Les sauvegardes de la base de données n’incluent pas non plus les fichiers stockés via Supabase Storage, donc les documents téléversés ont besoin de leur propre plan. Si vous utilisez Lovable Cloud, sa [documentation Cloud](https://docs.lovable.dev/integrations/cloud) inclut une option pour exporter vos données et avertit que la suppression de Cloud supprime définitivement l’instance."
+      ]
+    },
+    {
+      "definition": "Une fois que de vraies personnes utilisent l’application, chaque nouveau prompt est un changement apporté à un système en production. Vous avez besoin d’un moyen d’essayer les changements loin des clients, et vous devez savoir si cet espace de test partage vos données réelles.",
+      "heading": "Vérification 6 : pouvez-vous tester les changements avant que les clients ne les voient ?",
+      "paragraphs": [
+        "Les [brouillons (drafts)](https://docs.lovable.dev/features/drafts) de Lovable vous permettent de créer des changements dans une copie et de les prévisualiser avant qu’ils n’atteignent votre projet, et la publication reste une étape distincte. Le piège figure dans sa propre documentation : un brouillon n’a pas son propre backend et utilise les données réelles de votre projet, donc tout ce que vous ajoutez ou modifiez pendant les tests est réel. Lovable suggère de créer vos propres enregistrements de test plutôt que de modifier ceux qui existent.",
+        "Pour tout ce qui va au-delà de petites modifications, mettez en place un environnement de staging : une seconde base de données avec des données de test, une adresse de prévisualisation distincte et une courte liste de flux à parcourir avant chaque mise en production (inscription, connexion, formulaire principal, paiement et e-mail de suivi)."
+      ]
+    },
+    {
+      "bullets": [
+        "Donnez à chaque page importante son propre titre et sa propre méta-description, et non un seul titre partagé dans toute l’application.",
+        "Assurez-vous que le site dispose d’un sitemap précis et d’un fichier robots.txt qui ne bloque pas les pages que vous voulez voir trouvées, puis soumettez le sitemap dans la Google Search Console.",
+        "Passez vos pages clés dans l’outil d’inspection d’URL de la Search Console pour confirmer que Google peut les récupérer et les indexer.",
+        "Vérifiez qu’une adresse mal saisie affiche une page introuvable plutôt que votre page d’accueil ; Google appelle la mauvaise version une erreur 404 douce (soft 404).",
+        "Si votre application est un portail avec connexion, gardez les pages privées entièrement hors de l’index."
+      ],
+      "definition": "Beaucoup de sites créés par IA sont des applications monopages : le serveur envoie une page presque vide et JavaScript construit le contenu dans le navigateur. Google peut rendre le JavaScript, mais il le fait dans une étape séparée, et tous les robots ne le peuvent pas.",
+      "heading": "Vérification 7 : Google peut-il lire vos pages ?",
+      "paragraphs": [
+        "Les [bases du SEO JavaScript](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) de Google expliquent que les pages sont explorées, mises en file d’attente pour le rendu puis indexées, et que le rendu côté serveur ou le pré-rendu reste une très bonne idée car tous les bots ne peuvent pas exécuter JavaScript. Google demande aussi de vrais liens `<a href>`, l’API History plutôt que des fragments `#` pour les routes, et des titres et descriptions uniques sur chaque page.",
+        "Lovable a traité une partie de ce point. Son [guide SEO](https://docs.lovable.dev/tips-tricks/seo-geo) indique que les applications créées à partir du 13 mai 2026 utilisent TanStack Start avec rendu côté serveur. Les applications React et Vite plus anciennes bénéficient d’un pré-rendu à la demande servi uniquement aux robots vérifiés comme Google, Bing, les bots d’aperçu social et les moteurs d’IA. Les scanners SEO tiers voient toujours l’application monopage nue, et les aperçus sociaux dépendent de balises Open Graph correctes pour chaque page. Les autres constructeurs diffèrent, alors vérifiez le vôtre."
+      ]
+    },
+    {
+      "definition": "L’accessibilité signifie que les personnes utilisant des lecteurs d’écran, des claviers, le zoom ou des réglages de contraste élevé peuvent accomplir les mêmes tâches que tout le monde. Les interfaces générées par IA semblent souvent soignées tout en manquant d’étiquettes, d’états de focus et de contraste.",
+      "heading": "Vérification 8 : tout le monde peut-il l’utiliser ?",
+      "paragraphs": [
+        "Les [vérifications simples (Easy Checks)](https://www.w3.org/WAI/test-evaluate/easy-checks/) du W3C sont un bon début au niveau du propriétaire : titres de page, texte alternatif des images, titres de section, contraste des couleurs, focus clavier visible, zoom, et étiquettes de formulaire et champs obligatoires. Le W3C indique que ces vérifications sont rapides plutôt qu’exhaustives, et qu’une page peut les réussir tout en comportant encore des obstacles.",
+        "Essayez votre flux principal en utilisant uniquement les touches Tab et Entrée. Si vous ne pouvez pas atteindre un bouton ou voir où vous êtes sur la page, un utilisateur au clavier ne le peut pas non plus. Pour l’aspect juridique aux États-Unis, consultez notre guide sur la [conformité ADA des sites web pour les petites entreprises](/blog/ada-website-compliance-small-business)."
+      ]
+    },
+    {
+      "definition": "Posséder une application créée par IA signifie deux choses : les conditions du constructeur vous donnent des droits sur ce que vous avez créé, et vous détenez une copie fonctionnelle du code et des données en dehors du constructeur.",
+      "heading": "Vérification 9 : le code vous appartient-il, et pouvez-vous l’emporter avec vous ?",
+      "paragraphs": [
+        "Les [conditions produit](https://lovable.dev/product-terms) de Lovable (section 4.5, en vigueur depuis février 2026) indiquent que le client est propriétaire des applications, sites web et projets qu’il crée et de tout résultat d’IA généré pour lui, sous réserve des droits de tiers sur les modèles sous-jacents, les données d’entraînement ou les résultats. Lisez vous-même les conditions actuelles du constructeur que vous utilisez, et demandez à un avocat si la propriété compte pour une vente, un investissement ou un contrat client.",
+        "Les droits sur le papier comptent moins si vous ne pouvez pas extraire le code. L’[intégration GitHub](https://docs.lovable.dev/integrations/github) de Lovable synchronise un projet avec un dépôt, privé par défaut. La [documentation des projets](https://support.bolt.new/building/using-bolt/projects-files) de Bolt décrit Export > Download pour obtenir un zip du projet et une synchronisation GitHub distincte. Connectez le dépôt à l’organisation GitHub de votre entreprise, et non au compte personnel d’un prestataire, et faites confirmer par un développeur que le code exporté se construit et fonctionne seul."
+      ]
+    },
+    {
+      "heading": "Trois croyances qui mettent les applications créées par IA en difficulté",
+      "paragraphs": [
+        "La plupart des problèmes de lancement dont nous entendons parler remontent à l’une de ces suppositions, et non à l’outil d’IA lui-même."
+      ],
+      "subsections": [
+        {
+          "heading": "La plateforme s’occupe de la sécurité",
+          "paragraphs": [
+            "La plateforme sécurise ses propres systèmes et vous fournit des outils. Vos tables, politiques, clés et rôles d’utilisateur sont la configuration de votre application. La documentation de Lovable et la note de contestation sur CVE-2025-48757 placent toutes deux cette responsabilité chez le client."
+          ]
+        },
+        {
+          "heading": "Coller une longue checklist de sécurité dans l’IA règle le problème",
+          "paragraphs": [
+            "Demander à l’IA de rendre l’application sécurisée, ou coller une checklist de 50 points, produit souvent des changements assurés que vous ne pouvez pas vérifier. L’IA peut ajouter une politique qui existe techniquement mais laisse quand même tout le monde lire la table. Utilisez les checklists pour trouver des questions, puis confirmez chaque réponse vous-même avec les tests ci-dessus ou avec quelqu’un qui sait lire les politiques."
+          ]
+        },
+        {
+          "heading": "Si cela semble terminé, c’est prêt à lancer",
+          "paragraphs": [
+            "Un design terminé ne dit rien des sauvegardes, de la propriété des comptes, de l’explorabilité ou de la question de savoir si l’utilisateur A peut voir les factures de l’utilisateur B. Ces parties sont invisibles jusqu’à ce que quelque chose tourne mal. Le trafic automatisé trouvera rapidement une application publique ; notre article sur [les bots plus nombreux que les humains en ligne](/blog/bots-outnumber-humans-online-2026-website-security) explique pourquoi une adresse obscure n’est pas une protection."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Lorsque nous examinons une application créée par IA, nous commençons par les données, pas par le code. Nous listons chaque table, écrivons une phrase sur qui devrait voir chaque ligne, puis nous nous connectons en tant que deux utilisateurs de test différents et essayons de casser cette phrase. Ce seul exercice révèle la plupart des problèmes graves, et c’est quelque chose qu’un propriétaire peut suivre et comprendre.",
+        "title": "Le mot du studio"
+      },
+      "definition": "Faites appel à un développeur avant le lancement si l’application stocke des données personnelles, financières ou de santé, accepte des paiements ou sert plus d’une entreprise cliente. La plupart des applications créées par IA peuvent être durcies plutôt que reconstruites.",
+      "heading": "Quand avez-vous besoin d’un développeur : durcir ou reconstruire ?",
+      "paragraphs": [
+        "Durcir signifie garder votre application et corriger ce qui se trouve en dessous : écrire et tester les politiques RLS table par table, déplacer les clés et les appels tiers côté serveur, ajouter une base de données de staging, mettre en place des sauvegardes et une surveillance, et transférer les comptes sous la propriété de l’entreprise. Pour un petit portail ou un outil interne, cela représente généralement des jours de travail, et non des mois.",
+        "Une reconstruction a du sens lorsque le modèle de données est inadapté à l’entreprise, lorsque personne ne peut expliquer ce que fait le code généré et que les changements ne cessent de casser d’autres parties, ou lorsque vous avez besoin d’intégrations, de journaux d’audit ou de performances que le constructeur ne peut pas prendre en charge. Notre guide sur les [coûts de développement d’applications web sur mesure](/blog/custom-web-app-development-cost) couvre ce que ce parcours implique généralement.",
+        "Dans tous les cas, demandez une liste écrite de ce qui a été vérifié, de ce qui a changé et de ce qui reste un risque connu.",
+        "Si vous souhaitez un second regard, l’équipe [plateformes et applications sur mesure](/services/custom-platforms-and-apps) de Pixel2Tech examine les applications créées par IA avant leur lancement et les durcit ou les reconstruit, et notre équipe de [développement web](/services/website-development) s’occupe du SEO et de l’accessibilité pour les sites marketing créés de la même manière."
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://nvd.nist.gov/vuln/detail/CVE-2025-48757", "label": "NVD : CVE-2025-48757" },
+    {
+      "href": "https://docs.lovable.dev/features/security",
+      "label": "Documentation Lovable : Sécurité"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+      "label": "Documentation Supabase : Sécurité au niveau des lignes"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/api/api-keys",
+      "label": "Documentation Supabase : Comprendre les clés d’API"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/deployment/going-into-prod",
+      "label": "Documentation Supabase : Checklist de production"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/platform/backups",
+      "label": "Documentation Supabase : Sauvegardes de la base de données"
+    },
+    { "href": "https://docs.stripe.com/keys", "label": "Documentation Stripe : Clés d’API" },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "label": "Google Search Central : Comprendre les bases du SEO JavaScript"
+    },
+    {
+      "href": "https://docs.lovable.dev/tips-tricks/seo-geo",
+      "label": "Documentation Lovable : Optimisez votre application pour le SEO et la recherche par IA"
+    },
+    {
+      "href": "https://docs.lovable.dev/features/projects/history",
+      "label": "Documentation Lovable : Historique des versions"
+    },
+    {
+      "href": "https://docs.lovable.dev/features/drafts",
+      "label": "Documentation Lovable : Brouillons"
+    },
+    {
+      "href": "https://docs.lovable.dev/integrations/github",
+      "label": "Documentation Lovable : Intégration GitHub"
+    },
+    { "href": "https://lovable.dev/product-terms", "label": "Lovable : Conditions produit" },
+    {
+      "href": "https://support.bolt.new/building/using-bolt/rollback-backup",
+      "label": "Centre d’aide Bolt : Sauvegardes, restauration et historique des versions"
+    },
+    {
+      "href": "https://www.w3.org/WAI/test-evaluate/easy-checks/",
+      "label": "W3C WAI : Vérifications simples, un premier examen de l’accessibilité web"
+    }
+  ],
+  "title": "Checklist post-lancement Lovable : sécurité, SEO et propriété",
+  "translatedAt": "2026-12-05",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,355 @@
+{
+  "cta": {
+    "body": "Stuur ons de link en vertel ons welke gegevens de app bevat. Pixel2Tech controleert de databaseregels, sleutels, inloggegevens, back-ups en het accounteigendom, en vertelt u duidelijk of de app een paar herstellingen, een grondige versterkingsronde of helemaal niets nodig heeft.",
+    "title": "Gaat u echte klanten op een AI-gebouwde app zetten?"
+  },
+  "description": "Gebruik deze checklist na de lancering voor Lovable om databasetoegang, geheime sleutels, inloggegevens, back-ups, formulieren, SEO en eigendom te controleren voordat klanten op uw app vertrouwen.",
+  "faqs": [
+    {
+      "a": "Ja. Beoordeel de databasetoegang, de omgang met geheimen, gebruikersrechten, back-ups, formulieren, vindbaarheid in zoekmachines en het eigendom van de uitgerolde app voordat klanten erop vertrouwen. Herhaal relevante controles na belangrijke wijzigingen. Een geslaagde publicatie bevestigt de uitrol, niet dat elke workflow of elk recht correct is. Gebruik geautoriseerde testaccounts en schakel een professionele beoordeling in waar gevoelige gegevens of complexe integraties dat vereisen.",
+      "q": "Moet ik een Lovable-app controleren nadat ik deze heb gepubliceerd?"
+    },
+    {
+      "a": "Begin met de gegevens. Voer de beveiligingsscan van uw builder of de Security Advisor van Supabase uit, bevestig dat Row Level Security voor elke tabel is ingeschakeld met echt beleid, en test met twee gebruikersaccounts om te zien of de een de records van de ander kan bekijken. Zoek vervolgens in de code van uw live site naar geheime sleutels en bevestig dat beheerderspagina's gewone gebruikers weigeren. Schakel voor apps met gevoelige gegevens een professionele beoordeling in.",
+      "q": "Hoe controleer ik of mijn vibe-coded app veilig is?"
+    },
+    {
+      "a": "Ja, de publiceerbare sleutel (anon in oudere projecten) is ontworpen om in webpagina's te worden geleverd, maar alleen omdat Row Level Security beperkt wat deze kan doen. Als RLS is uitgeschakeld of een beleid iedereen doorlaat, kan die openbare sleutel uw gegevens lezen en wijzigen. De geheime of service_role-sleutel mag nooit in de browser verschijnen.",
+      "q": "Is de anon-sleutel van Supabase veilig in mijn frontend?"
+    },
+    {
+      "a": "De CVE beschrijft ontbrekend of onvoldoende RLS-beleid in Lovable-apps tot en met 15 april 2025, en Lovable betwist deze op basis van het feit dat klanten verantwoordelijk zijn voor de gegevensbescherming van hun app. Wat het label ook is, het onderliggende risico geldt voor elke app met Supabase als backend en zwak beleid, dus controleer uw eigen tabellen in plaats van op de datum te vertrouwen.",
+      "q": "Is CVE-2025-48757 nog steeds een risico voor mijn Lovable-app?"
+    },
+    {
+      "a": "De productvoorwaarden van Lovable zeggen dat de klant eigenaar is van de apps die hij bouwt en van de AI-output die voor hem wordt gegenereerd, onder voorbehoud van rechten van derden. Controleer de huidige voorwaarden van uw eigen builder. In de praktijk hangt eigendom ook af van wiens accounts de werkruimte, database, repository en het domein bezitten, dus zorg ervoor dat deze op naam van uw bedrijf staan.",
+      "q": "Wie is eigenaar van een app die is gebouwd met Lovable of Bolt?"
+    },
+    {
+      "a": "Ja, maar hoe goed hangt af van de rendering. Lovable zegt dat apps die vanaf 13 mei 2026 zijn gemaakt server-side rendering gebruiken, terwijl oudere apps vooraf gerenderde HTML krijgen die aan geverifieerde crawlers wordt geserveerd. Andere builders kunnen client-side apps produceren. Controleer belangrijke pagina's met de URL-inspectietool van Google Search Console en zorg ervoor dat elke pagina een eigen titel, beschrijving en sitemapvermelding heeft.",
+      "q": "Kan Google een website indexeren die is gebouwd met Lovable of Bolt?"
+    },
+    {
+      "a": "Meestal niet. De meeste apps kunnen worden versterkt door databasebeleid te herstellen, geheimen naar de server te verplaatsen, back-ups en staging toe te voegen, en accounts naar bedrijfseigendom te verplaatsen. Opnieuw bouwen is het overwegen waard wanneer het datamodel niet bij het bedrijf past of wijzigingen niet-gerelateerde functies blijven breken.",
+      "q": "Moet ik mijn AI-gebouwde app vóór de lancering opnieuw bouwen?"
+    }
+  ],
+  "heading": "Checklist na de lancering voor Lovable: 9 controles voor een AI-gebouwde app",
+  "internalLinks": [
+    {
+      "label": "Maatwerkplatforms en -apps",
+      "to": "/services/custom-platforms-and-apps"
+    },
+    {
+      "label": "Diensten voor websiteontwikkeling",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Checklist voor website-eigendom",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Kosten van maatwerk webapp-ontwikkeling",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    {
+      "label": "Bots overtreffen mensen online in aantal: wat dit betekent voor websitebeveiliging",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "ADA-websiteconformiteit voor kleine bedrijven",
+      "to": "/blog/ada-website-compliance-small-business"
+    }
+  ],
+  "intro": "Een werkend scherm publiceren is slechts het begin. Gebruik deze 9 controles om datatoegang, geheime sleutels, gebruikersrechten, back-ups, kerntrajecten, vindbaarheid in zoekmachines en accounteigendom te controleren voordat klanten op uw app vertrouwen.",
+  "keyTakeaways": [
+    "AI-builders zoals Lovable en Bolt kunnen snel een werkende app opleveren, maar de beveiliging van uw gegevens hangt af van hoe de databaseregels, sleutels en inloggegevens zijn ingesteld, en de eigen documentatie van Lovable zegt dat die verantwoordelijkheid bij u ligt.",
+    "De belangrijkste controle voor een app met Supabase als backend is Row Level Security: Supabase zegt dat een tabel in een blootgesteld schema zonder RLS leesbaar en schrijfbaar is voor elke rol die daar een grant op heeft.",
+    "Alleen publiceerbare sleutels horen in de browser thuis. Geheime sleutels van Supabase (service_role) en geheime sleutels van Stripe omzeilen beveiligingen en moeten op de server blijven.",
+    "Een versie terugzetten in Lovable of Bolt herstelt code, geen gegevens, en het Free-plan van Supabase bevat geen downloadbare back-ups, dus stel vóór de lancering uw eigen gegevensexports in.",
+    "Zorg er vóór de komst van klanten voor dat uw bedrijf het domein, de hosting, de database en de codeaccounts in handen heeft, en dat Google uw pagina's als echte HTML kan lezen."
+  ],
+  "keywords": [
+    "is mijn lovable-app veilig",
+    "beveiligingschecklist voor vibe-coded apps",
+    "ai-gebouwde website productieklaar",
+    "supabase row level security",
+    "seo voor ai-gegenereerde websites",
+    "wie is eigenaar van een ai-gebouwde app",
+    "lanceringschecklist voor lovable-apps"
+  ],
+  "kind": "article",
+  "nav": "Checklist na de lancering voor Lovable: 9 controles voor een AI-gebouwde app",
+  "path": "/blog/ai-built-app-launch-checklist",
+  "sections": [
+    {
+      "bullets": [
+        "Test dat één gewoon account geen toegang heeft tot de records van een ander account of tot beheerdersacties.",
+        "Controleer dat geheime inloggegevens op de server blijven en dat het accounteigendom is gedocumenteerd.",
+        "Verifieer back-ups en herstel, en controleer daarna formulieren, belangrijke links en bevestigingsstatussen.",
+        "Inspecteer de gepubliceerde pagina's, canonieke URL's en de sitemap, en gebruik Search Console om het indexeringsbesluit van Google te controleren."
+      ],
+      "definition": "Een checklist na de lancering voor Lovable controleert de datatoegang, de omgang met geheimen, gebruikersrechten, back-ups, kerntrajecten, vindbaarheid in zoekmachines en het accounteigendom van de gepubliceerde app. Een werkend scherm publiceren is het begin van die controle, geen bewijs dat de volledige applicatie klaar is voor klanten.",
+      "heading": "Wat moet een checklist na de lancering voor Lovable bevatten?",
+      "paragraphs": [
+        "Gebruik de onderstaande controles na een eerste publicatie en voordat echte klanten op de app vertrouwen. Herhaal de relevante controles na wijzigingen in databasebeleid, inlogstromen, integraties of hosting. Gebruik gecontroleerde testaccounts en -gegevens, leg het resultaat van elke controle vast en wijs een eigenaar toe aan onopgeloste problemen.",
+        "Als de app al in gebruik is, plan de tests dan zo dat klantrecords niet worden blootgesteld en live workflows niet worden onderbroken. Beperk de toegang tot mensen die bevoegd zijn om de app te beoordelen. Schaal voor gevoelige gegevens of complexe integraties een professionele beoordeling in; deze checklist is geen beveiligingscertificering."
+      ]
+    },
+    {
+      "definition": "Misschien, maar de builder kan het niet beloven. Of een app die is gemaakt met Lovable, Bolt, v0, Replit of Cursor veilig is, hangt af van de regels voor databasetoegang, van waar de sleutels staan en van hoe inloggegevens beperken wat elke gebruiker ziet. De documentatie van Lovable zegt dat u verantwoordelijk bent om ervoor te zorgen dat uw app voldoet aan de beveiligingseisen voor haar gebruikssituatie.",
+      "heading": "Is mijn Lovable-app veilig?",
+      "paragraphs": [
+        "AI-appbuilders zijn echt nuttig. Een bedrijfseigenaar kan in één middag een klantenportaal, boekingstool of intern dashboard werkend krijgen, en veel van die projecten worden gelanceerd en doen hun werk. Het risico is de kloof tussen een app die werkt wanneer u erdoorheen klikt en een app die veilig is zodra klanten en hun gegevens verschijnen.",
+        "Die kloof is waar mensen naar blijven vragen. In de afgelopen maand was een van de meest herhaalde vragen op r/nocode van Reddit een versie van hoe controleer ik of mijn vibe-coded app veilig is, naast threads over wat productieklaar eigenlijk betekent en wie eigenaar is van een interne tool die iemand met AI heeft gebouwd. Eén oprichter vatte een veelvoorkomende ervaring samen: de site was af, maar hem live krijgen was een andere klus.",
+        "Lovable is hier open over. De [beveiligingsdocumentatie](https://docs.lovable.dev/features/security) beschrijft automatische en op aanvraag uitgevoerde beveiligingsscans, en stelt vervolgens duidelijk dat deze tools helpen om veelvoorkomende problemen te vinden, maar geen volledige beveiliging kunnen garanderen, en raadt een professionele beoordeling aan voor apps die gevoelige gegevens verwerken. Dat is een eerlijke beschrijving van elke AI-builder op de markt."
+      ],
+      "subsections": [
+        {
+          "heading": "Wat was CVE-2025-48757?",
+          "paragraphs": [
+            "In mei 2025 werd een kwetsbaarheidsrecord gepubliceerd, [CVE-2025-48757](https://nvd.nist.gov/vuln/detail/CVE-2025-48757), dat onvoldoende Row Level Security-beleid in de database in Lovable tot en met 15 april 2025 beschreef, waardoor externe, niet-geauthenticeerde aanvallers databasetabellen van gegenereerde sites konden lezen of schrijven. Het heeft een kritieke score van 9,3 van MITRE, de CVE-nummeringsautoriteit die het heeft toegewezen.",
+            "Het record is gemarkeerd als betwist. Het standpunt van Lovable, zoals vastgelegd in de CVE zelf, is dat elke klant de verantwoordelijkheid accepteert om de gegevens van zijn eigen applicatie te beschermen. Beide lezingen wijzen op dezelfde praktische les voor eigenaren: het platform dat uw app genereert en de regels die uw gegevens beschermen zijn twee verschillende dingen, en iemand moet het tweede controleren."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Voer in Lovable de beveiligingsscan uit en lees de databasebeoordeling. Lovable zegt dat het tabellen zonder toegangscontrole per record en regels die iedereen doorlaten markeert, en u kunt het beleid zien onder More > Cloud > Database > RLS policies.",
+        "Als u een eigen Supabase-project heeft, open dan de Security Advisor in het Supabase-dashboard en herstel elke RLS-waarschuwing vóór de lancering.",
+        "Maak twee testaccounts aan. Log in als de eerste, voeg een record toe, log daarna in als de tweede en kijk of u het kunt vinden, ook door een ID in het pagina-adres te wijzigen.",
+        "Som elke tabel op die klantnamen, e-mailadressen, telefoonnummers, facturen of bestanden bevat. Schrijf voor elke tabel in gewone taal op wie een rij zou moeten kunnen zien. Als u dat niet kunt, kon de AI dat ook niet."
+      ],
+      "definition": "De meeste Lovable-apps en veel Bolt-apps slaan gegevens op in Supabase, een gehoste Postgres-database. Row Level Security (RLS) is de set regels in die database die bepaalt welke gebruiker welke rijen kan zien of wijzigen. Zonder RLS kunnen de gegevens openstaan voor iedereen die de openbare sleutel van uw app heeft, en die sleutel staat in de code van uw website.",
+      "heading": "Controle 1: Kunnen vreemden uw database lezen of wijzigen?",
+      "paragraphs": [
+        "De eigen [RLS-gids](https://supabase.com/docs/guides/database/postgres/row-level-security) van Supabase is bot: een tabel in een blootgesteld schema zonder RLS is leesbaar en schrijfbaar voor elke rol die daar een grant op heeft. Bij projecten die de anonieme rol standaard nog toegang geven, betekent dat niet-geauthenticeerde verzoeken. De [productiechecklist](https://supabase.com/docs/guides/deployment/going-into-prod) vraagt u om RLS op elke tabel in te schakelen en de Security Advisor te beoordelen voordat u live gaat.",
+        "RLS inschakelen is slechts de helft van het werk. Met RLS ingeschakeld en zonder beleid is er niets leesbaar via de openbare sleutel, wat de app vaak breekt. De verleidelijke oplossing, of die nu van u of van de AI komt, is een beleid dat iedereen doorlaat. Dat laat de app weer werken en brengt u terug bij af."
+      ]
+    },
+    {
+      "bullets": [
+        "Open uw live site, klik met de rechtermuisknop en kies Paginabron weergeven of open de ontwikkelaarstools van de browser, en zoek in de geladen bestanden naar `sb_secret_`, `service_role`, `sk_live_` en `sk_test_`.",
+        "Zoek in uw GitHub-repository naar dezelfde strings, inclusief oude commits, omdat een sleutel die later is verwijderd nog steeds in de geschiedenis staat.",
+        "Als u ergens publiek een geheime sleutel vindt, roteer deze dan eerst in het dashboard van de provider en herstel daarna de code. Hem alleen uit de code verwijderen maakt hem niet opnieuw geheim.",
+        "Plak nooit live sleutels in de AI-chat. Gebruik de geheimenfunctie van de builder, waarvan Lovable zegt dat deze u zal vragen dit te doen als u er een plakt."
+      ],
+      "definition": "Alles wat naar de browser wordt gestuurd, kan worden gelezen door iedereen die uw site opent. Publiceerbare sleutels zijn daarvoor ontworpen. Geheime sleutels niet, en een geheime sleutel in frontendcode geeft wie hem vindt dezelfde macht als uw server.",
+      "heading": "Controle 2: Staan er geheime sleutels in de code van uw website?",
+      "paragraphs": [
+        "De [documentatie over API-sleutels](https://supabase.com/docs/guides/api/api-keys) van Supabase splitst sleutels in twee soorten. De publiceerbare sleutel (in oudere projecten anon genoemd) is veilig op webpagina's, omdat Row Level Security daarop van toepassing blijft. De geheime sleutel (de legacy service_role-sleutel) omzeilt elk RLS-beleid, en Supabase zegt dat u er nooit een in een browser, een geleverde applicatie of broncodebeheer moet plaatsen. Supabase merkt ook op dat de legacy anon- en service_role-sleutels eind 2026 worden afgeschaft, dus oudere projecten moeten overstappen op het nieuwe sleutelformaat.",
+        "Betalingen volgen hetzelfde patroon. De [gids over API-sleutels](https://docs.stripe.com/keys) van Stripe zegt dat alleen publiceerbare sleutels, die beginnen met `pk_live_` of `pk_test_`, veilig zijn om bloot te stellen; sleutels die beginnen met `sk_` of `rk_` horen op de server thuis. De documentatie van Lovable maakt hetzelfde punt voor elke externe dienst: geheimen kunnen niet veilig worden opgeslagen in client-side code, dus horen ze in de Secrets-opslag thuis en moeten ze vanuit server-side functies worden gebruikt."
+      ]
+    },
+    {
+      "bullets": [
+        "Log in als een gewone gebruiker en probeer de adressen van beheerderspagina's rechtstreeks. U moet worden weggestuurd, niet een lege pagina te zien krijgen die toch gegevens laadt.",
+        "Controleer dat nieuwe aanmeldingen hun e-mail moeten bevestigen als uw app alleen op uitnodiging is of persoonlijke gegevens bevat; Supabase vermeldt e-mailbevestiging in de productiechecklist.",
+        "Beslis of iemand zich überhaupt moet kunnen aanmelden. Veel interne tools zouden alleen uitgenodigde accounts moeten toestaan.",
+        "Schakel multifactorauthenticatie in voor elk account dat de app beheert: de builder, Supabase, GitHub, hosting en de domeinregistrar."
+      ],
+      "definition": "Authenticatie bewijst wie iemand is. Autorisatie bepaalt wat die persoon mag doen. AI-gebouwde apps doen het eerste vaak goed en het tweede alleen aan de oppervlakte, door een beheerdersknop te verbergen zonder te voorkomen dat een gewone gebruiker dezelfde actie aanroept.",
+      "heading": "Controle 3: Beperken inloggegevens en rollen echt wat mensen zien?",
+      "paragraphs": [
+        "Een klantenportaal waar elke klant de bestanden van elke andere klant kan zien, is de klassieke mislukking. Dit gebeurt meestal omdat de regel in het paginaontwerp leeft (toon het beheerdersmenu alleen aan beheerders) in plaats van in de database of server (laat alleen beheerders deze query uitvoeren)."
+      ]
+    },
+    {
+      "definition": "Achter een app staan verschillende afzonderlijke accounts: de werkruimte van de AI-builder, de database, de coderepository, de hosting, het domein en eventuele betaal- of e-maildiensten. Elk account moet op naam van uw bedrijf staan, met ten minste twee mensen die kunnen inloggen.",
+      "heading": "Controle 4: Wie bezit de accounts, het domein en de hosting?",
+      "paragraphs": [
+        "Vragen over eigendom komen het meest voor wanneer een freelancer, medewerker of bureau de app in hun eigen werkruimte heeft gebouwd. Dat werkt totdat ze vertrekken, niet meer reageren of een betaalkaart verloopt. De checklist van Supabase raadt om precies deze reden meer dan één organisatie-eigenaar aan: zodat één verloren inlog het bedrijf niet buitensluit.",
+        "Registreer het domein bij een registrar in het account van uw bedrijf en koppel het vervolgens aan de builder. Onze [checklist voor website-eigendom](/blog/website-ownership-checklist) behandelt elk account en hoe u de controle terugkrijgt over een account dat u niet bezit."
+      ],
+      "table": {
+        "caption": "Accounts achter een typische AI-gebouwde app",
+        "headers": ["Account", "Wat het beheert", "Goed antwoord"],
+        "rows": [
+          [
+            "Werkruimte van de AI-builder (Lovable, Bolt, v0, Replit)",
+            "Bewerken, publiceren, versiegeschiedenis",
+            "Bedrijfswerkruimte, twee beheerders, betaald plan op naam van het bedrijf"
+          ],
+          [
+            "Database (Supabase of Lovable Cloud)",
+            "Alle klantgegevens, inloggegevens, bestanden",
+            "Bedrijfsorganisatie, MFA ingeschakeld, meer dan één eigenaar"
+          ],
+          [
+            "Coderepository (GitHub)",
+            "Een kopie van de code die u elders mee naartoe kunt nemen",
+            "GitHub-organisatie van het bedrijf, privé-repository"
+          ],
+          [
+            "Domeinregistrar",
+            "Uw webadres en e-mailroutering",
+            "Geregistreerd op naam van het bedrijf, automatisch verlengen ingeschakeld"
+          ],
+          [
+            "Betalingen en e-mail (Stripe, e-mailprovider)",
+            "Geld en klantberichten",
+            "Zakelijke accounts, sleutels alleen opgeslagen in server-side geheimen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Bevestig op welk plan uw database staat en welke back-ups dat plan bevat.",
+        "Plan een regelmatige export van de database en geüploade bestanden naar opslag die uw bedrijf beheert.",
+        "Herstel vóór de lancering één back-up in een testproject, zodat u weet dat het werkt."
+      ],
+      "definition": "Versiegeschiedenis in een AI-builder slaat de code van uw app op. Het slaat niet de records op die uw klanten hebben aangemaakt. U heeft een afzonderlijke, geteste back-up nodig van de database en eventuele geüploade bestanden.",
+      "heading": "Controle 5: Heeft u back-ups van de gegevens, niet alleen van de code?",
+      "paragraphs": [
+        "Dit verrast mensen. De [documentatie over versiegeschiedenis](https://docs.lovable.dev/features/projects/history) van Lovable zegt dat terugzetten alleen de code van uw project herstelt en databasegegevens niet terugdraait. De [pagina over back-up en herstel](https://support.bolt.new/building/using-bolt/rollback-backup) van Bolt zegt hetzelfde over Bolt- en Supabase-databases. Dus als een slechte prompt een tabel verwijdert, brengt teruggaan naar een eerdere versie de rijen niet terug.",
+        "De [documentatie over back-ups](https://supabase.com/docs/guides/platform/backups) van Supabase zegt dat Pro-projecten dagelijkse back-ups krijgen die zeven dagen worden bewaard, en raadt Free-planprojecten aan om regelmatig hun eigen gegevens te exporteren; de productiechecklist voegt daaraan toe dat back-ups van het Free-plan niet kunnen worden gedownload. Databaseback-ups bevatten ook geen bestanden die via Supabase Storage zijn opgeslagen, dus geüploade documenten hebben een eigen plan nodig. Als u Lovable Cloud gebruikt, bevat de [Cloud-documentatie](https://docs.lovable.dev/integrations/cloud) een optie om uw gegevens te exporteren, en waarschuwt dat het verwijderen van Cloud de instantie permanent verwijdert."
+      ]
+    },
+    {
+      "definition": "Zodra echte mensen de app gebruiken, is elke nieuwe prompt een wijziging aan een live systeem. U heeft een manier nodig om wijzigingen uit de buurt van klanten te proberen, en u moet weten of die testruimte uw echte gegevens deelt.",
+      "heading": "Controle 6: Kunt u wijzigingen testen voordat klanten ze zien?",
+      "paragraphs": [
+        "Met de [concepten](https://docs.lovable.dev/features/drafts) van Lovable kunt u wijzigingen in een kopie bouwen en ze bekijken voordat ze uw project bereiken, en publiceren blijft een afzonderlijke stap. De adder onder het gras staat in de eigen documentatie: een concept heeft geen eigen backend en gebruikt de echte gegevens van uw project, dus alles wat u tijdens het testen toevoegt of wijzigt, is echt. Lovable stelt voor om uw eigen testrecords aan te maken in plaats van bestaande te bewerken.",
+        "Stel voor alles wat verder gaat dan kleine bewerkingen staging in: een tweede database met testgegevens, een afzonderlijk previewadres en een korte lijst met stromen die u vóór elke release doorloopt (aanmelden, inloggen, het hoofdformulier, betaling en de opvolgingsmail)."
+      ]
+    },
+    {
+      "bullets": [
+        "Geef elke belangrijke pagina een eigen titel en metabeschrijving, niet één gedeelde titel voor de hele app.",
+        "Zorg ervoor dat de site een nauwkeurige sitemap heeft en een robots.txt-bestand dat de pagina's die u gevonden wilt hebben niet blokkeert, en dien de sitemap vervolgens in Google Search Console in.",
+        "Haal uw belangrijkste pagina's door de URL-inspectietool van Search Console om te bevestigen dat Google ze kan ophalen en indexeren.",
+        "Controleer dat een verkeerd getypt adres een niet-gevonden-pagina toont in plaats van uw homepage; Google noemt de verkeerde versie een soft 404.",
+        "Als uw app een portaal met inlog is, houd privé-pagina's dan volledig uit de index."
+      ],
+      "definition": "Veel AI-gebouwde sites zijn single-page apps: de server stuurt een bijna lege pagina en JavaScript bouwt de inhoud in de browser. Google kan JavaScript renderen, maar doet dat in een afzonderlijke stap, en niet elke crawler kan dat.",
+      "heading": "Controle 7: Kan Google uw pagina's lezen?",
+      "paragraphs": [
+        "De [basisprincipes van JavaScript-SEO](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) van Google leggen uit dat pagina's worden gecrawld, in de wachtrij worden geplaatst voor rendering en vervolgens worden geïndexeerd, en dat server-side rendering of pre-rendering nog steeds een goed idee is, omdat niet alle bots JavaScript kunnen uitvoeren. Google vraagt ook om echte `<a href>`-links, de History API in plaats van `#`-fragmenten voor routes, en unieke titels en beschrijvingen op elke pagina.",
+        "Lovable heeft een deel hiervan aangepakt. De [SEO-gids](https://docs.lovable.dev/tips-tricks/seo-geo) zegt dat apps die vanaf 13 mei 2026 zijn gemaakt TanStack Start met server-side rendering gebruiken. Oudere React- en Vite-apps krijgen pre-rendering op aanvraag die alleen wordt geserveerd aan geverifieerde crawlers zoals Google, Bing, social-previewbots en AI-engines. Externe SEO-scanners zien nog steeds de kale single-page app, en social previews zijn afhankelijk van correcte Open Graph-tags voor elke pagina. Andere builders verschillen, dus controleer die van u."
+      ]
+    },
+    {
+      "definition": "Toegankelijkheid betekent dat mensen die schermlezers, toetsenborden, zoom of instellingen met hoog contrast gebruiken dezelfde taken kunnen voltooien als iedereen. Door AI gegenereerde interfaces zien er vaak gepolijst uit, terwijl labels, focusstatussen en contrast ontbreken.",
+      "heading": "Controle 8: Kan iedereen de app gebruiken?",
+      "paragraphs": [
+        "De [Easy Checks](https://www.w3.org/WAI/test-evaluate/easy-checks/) van het W3C zijn een goed startpunt op eigenaarsniveau: paginatitels, alt-tekst van afbeeldingen, koppen, kleurcontrast, zichtbare toetsenbordfocus, zoom, en formulierlabels en verplichte velden. Het W3C zegt dat deze controles snel zijn in plaats van uitputtend, en dat een pagina ze kan doorstaan en toch barrières kan hebben.",
+        "Probeer uw hoofdstroom alleen met de Tab- en Enter-toetsen. Als u een knop niet kunt bereiken of niet kunt zien waar u zich op de pagina bevindt, kan een toetsenbordgebruiker dat ook niet. Zie voor de juridische kant in de VS onze gids over [ADA-websiteconformiteit voor kleine bedrijven](/blog/ada-website-compliance-small-business)."
+      ]
+    },
+    {
+      "definition": "Een AI-gebouwde app bezitten betekent twee dingen: de voorwaarden van de builder geven u rechten op wat u heeft gemaakt, en u bezit een werkende kopie van de code en gegevens buiten de builder.",
+      "heading": "Controle 9: Bezit u de code, en kunt u deze meenemen?",
+      "paragraphs": [
+        "De [productvoorwaarden](https://lovable.dev/product-terms) van Lovable (sectie 4.5, van kracht vanaf februari 2026) zeggen dat de klant eigenaar is van de applicaties, websites en projecten die hij bouwt en van alle AI-output die voor hem wordt gegenereerd, onder voorbehoud van rechten van derden op de onderliggende modellen, trainingsgegevens of outputs. Lees zelf de huidige voorwaarden van de builder die u gebruikt, en vraag een advocaat als eigendom belangrijk is voor een verkoop, investering of klantcontract.",
+        "Rechten op papier betekenen minder als u de code er niet uit kunt krijgen. De [GitHub-integratie](https://docs.lovable.dev/integrations/github) van Lovable synchroniseert een project met een repository, standaard privé. De [projectdocumentatie](https://support.bolt.new/building/using-bolt/projects-files) van Bolt beschrijft Export > Download voor een zip van het project en een afzonderlijke GitHub-synchronisatie. Koppel de repository aan de GitHub-organisatie van uw bedrijf, niet aan het persoonlijke account van een opdrachtnemer, en laat een ontwikkelaar bevestigen dat de geëxporteerde code zelfstandig bouwt en draait."
+      ]
+    },
+    {
+      "heading": "Drie overtuigingen die AI-gebouwde apps in de problemen brengen",
+      "paragraphs": [
+        "De meeste lanceringsproblemen waarover wij horen, zijn terug te voeren op een van deze aannames, niet op de AI-tool zelf."
+      ],
+      "subsections": [
+        {
+          "heading": "Het platform regelt de beveiliging",
+          "paragraphs": [
+            "Het platform beveiligt zijn eigen systemen en geeft u tools. Uw tabellen, beleid, sleutels en gebruikersrollen zijn de configuratie van uw app. Zowel de documentatie van Lovable als de betwistingsnotitie bij CVE-2025-48757 leggen die verantwoordelijkheid bij de klant."
+          ]
+        },
+        {
+          "heading": "Een lange beveiligingschecklist in de AI plakken lost het op",
+          "paragraphs": [
+            "De AI vragen om de app veilig te maken, of een checklist van 50 punten plakken, levert vaak zelfverzekerde wijzigingen op die u niet kunt verifiëren. De AI kan een beleid toevoegen dat technisch bestaat, maar iedereen toch de tabel laat lezen. Gebruik checklists om vragen te vinden en bevestig elk antwoord vervolgens zelf met de bovenstaande tests of met iemand die het beleid kan lezen."
+          ]
+        },
+        {
+          "heading": "Als het er af uitziet, is het klaar om te lanceren",
+          "paragraphs": [
+            "Een afgewerkt ontwerp zegt niets over back-ups, accounteigendom, crawlbaarheid of of gebruiker A de facturen van gebruiker B kan zien. Die onderdelen zijn onzichtbaar totdat er iets misgaat. Geautomatiseerd verkeer zal een openbare app snel vinden; ons artikel over [bots die mensen online in aantal overtreffen](/blog/bots-outnumber-humans-online-2026-website-security) legt uit waarom een obscuur adres geen bescherming is."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Wanneer wij een AI-gebouwde app beoordelen, beginnen we met de gegevens, niet met de code. We sommen elke tabel op, schrijven één zin over wie elke rij zou moeten zien, loggen vervolgens in als twee verschillende testgebruikers en proberen die zin te breken. Die ene oefening vindt de meeste ernstige problemen, en het is iets waar een eigenaar bij kan zitten en het kan begrijpen.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Schakel vóór de lancering een ontwikkelaar in als de app persoonlijke, financiële of gezondheidsgegevens opslaat, betalingen accepteert of meer dan één klantbedrijf bedient. De meeste AI-gebouwde apps kunnen worden versterkt in plaats van opnieuw gebouwd.",
+      "heading": "Wanneer heeft u een ontwikkelaar nodig: versterken of opnieuw bouwen?",
+      "paragraphs": [
+        "Versterken betekent dat u uw app behoudt en herstelt wat eronder zit: RLS-beleid per tabel schrijven en testen, sleutels en aanroepen van derden naar de server verplaatsen, een stagingdatabase toevoegen, back-ups en monitoring instellen, en accounts naar bedrijfseigendom verplaatsen. Voor een klein portaal of een interne tool is dat meestal dagen werk, geen maanden.",
+        "Opnieuw bouwen is zinvol wanneer het datamodel verkeerd is voor het bedrijf, wanneer niemand kan uitleggen wat de gegenereerde code doet en wijzigingen andere onderdelen blijven breken, of wanneer u integraties, audittrails of prestaties nodig heeft die de builder niet kan ondersteunen. Onze gids over [kosten van maatwerk webapp-ontwikkeling](/blog/custom-web-app-development-cost) behandelt wat dat traject doorgaans inhoudt.",
+        "Vraag in beide gevallen om een schriftelijke lijst van wat is gecontroleerd, wat is gewijzigd en wat nog een bekend risico is.",
+        "Als u een extra paar ogen wilt, beoordeelt het [team voor maatwerkplatforms en -apps](/services/custom-platforms-and-apps) van Pixel2Tech AI-gebouwde apps vóór de lancering en versterkt of bouwt ze opnieuw, en ons team voor [websiteontwikkeling](/services/website-development) behandelt de SEO- en toegankelijkheidskant voor marketingsites die op dezelfde manier zijn gebouwd."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://nvd.nist.gov/vuln/detail/CVE-2025-48757",
+      "label": "NVD: CVE-2025-48757"
+    },
+    {
+      "href": "https://docs.lovable.dev/features/security",
+      "label": "Lovable-documentatie: Beveiliging"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+      "label": "Supabase-documentatie: Row Level Security"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/api/api-keys",
+      "label": "Supabase-documentatie: API-sleutels begrijpen"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/deployment/going-into-prod",
+      "label": "Supabase-documentatie: Productiechecklist"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/platform/backups",
+      "label": "Supabase-documentatie: Databaseback-ups"
+    },
+    {
+      "href": "https://docs.stripe.com/keys",
+      "label": "Stripe-documentatie: API-sleutels"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "label": "Google Search Central: Basisprincipes van JavaScript-SEO begrijpen"
+    },
+    {
+      "href": "https://docs.lovable.dev/tips-tricks/seo-geo",
+      "label": "Lovable-documentatie: Optimaliseer uw app voor SEO en AI-zoeken"
+    },
+    {
+      "href": "https://docs.lovable.dev/features/projects/history",
+      "label": "Lovable-documentatie: Versiegeschiedenis"
+    },
+    {
+      "href": "https://docs.lovable.dev/features/drafts",
+      "label": "Lovable-documentatie: Concepten"
+    },
+    {
+      "href": "https://docs.lovable.dev/integrations/github",
+      "label": "Lovable-documentatie: GitHub-integratie"
+    },
+    {
+      "href": "https://lovable.dev/product-terms",
+      "label": "Lovable: Productvoorwaarden"
+    },
+    {
+      "href": "https://support.bolt.new/building/using-bolt/rollback-backup",
+      "label": "Bolt Help Center: Back-ups, herstel en versiegeschiedenis"
+    },
+    {
+      "href": "https://www.w3.org/WAI/test-evaluate/easy-checks/",
+      "label": "W3C WAI: Easy Checks, een eerste beoordeling van webtoegankelijkheid"
+    }
+  ],
+  "title": "Checklist na de lancering voor Lovable: beveiliging, SEO en eigendom",
+  "translatedAt": "2026-12-05",
+  "translationMethod": "machine"
+}

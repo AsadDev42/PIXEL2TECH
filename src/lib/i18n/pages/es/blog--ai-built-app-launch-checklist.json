@@ -1,0 +1,337 @@
+{
+  "cta": {
+    "body": "Envíanos el enlace y dinos qué datos guarda. Pixel2Tech comprobará las reglas de la base de datos, las claves, los inicios de sesión, las copias de seguridad y la propiedad de las cuentas, y te dirá con claridad si necesita unos pocos arreglos, un refuerzo en condiciones o nada en absoluto.",
+    "title": "¿A punto de poner clientes reales en una app creada con IA?"
+  },
+  "description": "Usa esta checklist posterior al lanzamiento de Lovable para revisar el acceso a la base de datos, las claves secretas, los inicios de sesión, las copias de seguridad, los formularios, el SEO y la propiedad antes de que los clientes dependan de tu app.",
+  "faqs": [
+    {
+      "a": "Sí. Revisa el acceso a la base de datos, la gestión de secretos, los permisos de los usuarios, las copias de seguridad, los formularios, la visibilidad en buscadores y la propiedad de la app desplegada antes de que los clientes dependan de ella. Repite las comprobaciones pertinentes después de cambios importantes. Una publicación correcta confirma el despliegue, no que todos los flujos o permisos sean correctos. Usa cuentas de prueba autorizadas y obtén una revisión profesional cuando los datos sensibles o las integraciones complejas la requieran.",
+      "q": "¿Necesito comprobar una app de Lovable después de publicarla?"
+    },
+    {
+      "a": "Empieza por los datos. Ejecuta el análisis de seguridad de tu creador o el Security Advisor de Supabase, confirma que la seguridad a nivel de fila está activada en todas las tablas con políticas reales, y prueba con dos cuentas de usuario si una puede ver los registros de la otra. Después busca claves secretas en el código de tu sitio en producción y confirma que las páginas de administración rechazan a los usuarios normales. Para las apps que guardan datos sensibles, obtén una revisión profesional.",
+      "q": "¿Cómo compruebo si mi app creada con vibe coding es segura?"
+    },
+    {
+      "a": "Sí, la clave publicable (anon en los proyectos más antiguos) está diseñada para ir en las páginas web, pero solo porque la seguridad a nivel de fila limita lo que puede hacer. Si RLS está desactivado o una política deja pasar a todo el mundo, esa clave pública puede leer y cambiar tus datos. La clave secreta o service_role nunca debe aparecer en el navegador.",
+      "q": "¿Es seguro tener la clave anon de Supabase en mi frontend?"
+    },
+    {
+      "a": "El CVE describe políticas de RLS ausentes o insuficientes en las apps de Lovable hasta el 15 de abril de 2025, y Lovable lo disputa basándose en que los clientes son responsables de la protección de los datos de su app. Sea cual sea la etiqueta, el riesgo subyacente se aplica a cualquier app respaldada por Supabase con políticas débiles, así que comprueba tus propias tablas en lugar de fiarte de la fecha.",
+      "q": "¿Sigue siendo CVE-2025-48757 un riesgo para mi app de Lovable?"
+    },
+    {
+      "a": "Las condiciones del producto de Lovable dicen que el cliente es propietario de las apps que crea y del resultado de IA generado para él, con sujeción a los derechos de terceros. Comprueba las condiciones vigentes de tu propio creador. En la práctica, la propiedad también depende de a nombre de quién estén las cuentas del espacio de trabajo, la base de datos, el repositorio y el dominio, así que asegúrate de que estén a nombre de tu empresa.",
+      "q": "¿Quién es el propietario de una app creada con Lovable o Bolt?"
+    },
+    {
+      "a": "Sí, pero lo bien que lo haga depende del renderizado. Lovable dice que las apps creadas a partir del 13 de mayo de 2026 usan renderizado del lado del servidor, mientras que las apps más antiguas reciben HTML prerenderizado que se sirve a los rastreadores verificados. Otros creadores pueden producir apps del lado del cliente. Comprueba las páginas clave con la herramienta de inspección de URL de Google Search Console y asegúrate de que cada una tenga su propio título, descripción y entrada en el sitemap.",
+      "q": "¿Puede Google indexar una web creada con Lovable o Bolt?"
+    },
+    {
+      "a": "Normalmente no. La mayoría de las apps se pueden reforzar corrigiendo las políticas de la base de datos, moviendo los secretos al lado del servidor, añadiendo copias de seguridad y staging, y trasladando las cuentas a la propiedad de la empresa. Vale la pena considerar una reconstrucción cuando el modelo de datos no encaja con la empresa o los cambios no dejan de romper funciones no relacionadas.",
+      "q": "¿Necesito reconstruir mi app creada con IA antes del lanzamiento?"
+    }
+  ],
+  "heading": "Checklist posterior al lanzamiento de Lovable: 9 comprobaciones para una app creada con IA",
+  "internalLinks": [
+    { "label": "Plataformas y apps a medida", "to": "/services/custom-platforms-and-apps" },
+    { "label": "Servicios de desarrollo web", "to": "/services/website-development" },
+    { "label": "Checklist de propiedad de tu web", "to": "/blog/website-ownership-checklist" },
+    {
+      "label": "Coste de desarrollo de una app web a medida",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    {
+      "label": "Los bots superan en número a los humanos en internet: qué significa para la seguridad web",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "Cumplimiento de la ADA en webs para pequeñas empresas",
+      "to": "/blog/ada-website-compliance-small-business"
+    }
+  ],
+  "intro": "Publicar una pantalla que funciona es el inicio de la revisión, no la prueba de que la aplicación completa está lista para los clientes. Usa estas nueve comprobaciones para revisar el acceso a los datos, los secretos, los inicios de sesión, las copias de seguridad, la visibilidad en buscadores y la propiedad de las cuentas antes de que lleguen clientes reales.",
+  "keyTakeaways": [
+    "Los creadores con IA como Lovable y Bolt pueden producir una app funcional rápidamente, pero la seguridad de tus datos depende de cómo se configuraron las reglas de la base de datos, las claves y los inicios de sesión, y la propia documentación de Lovable dice que esa responsabilidad recae en ti.",
+    "La comprobación más importante para una app respaldada por Supabase es la seguridad a nivel de fila: Supabase dice que una tabla en un esquema expuesto sin ella puede ser leída y escrita por cualquier rol que tenga un permiso sobre ella.",
+    "Solo las claves publicables pertenecen al navegador. Las claves secretas de Supabase (service_role) y las claves secretas de Stripe se saltan las protecciones y deben permanecer en el servidor.",
+    "Revertir una versión en Lovable o Bolt restaura el código, no los datos, y el plan Free de Supabase no incluye copias de seguridad descargables, así que configura tus propias exportaciones de datos antes del lanzamiento.",
+    "Antes de que lleguen los clientes, asegúrate de que tu empresa tenga el dominio, el alojamiento, la base de datos y las cuentas de código, y de que Google pueda leer tus páginas como HTML real."
+  ],
+  "keywords": [
+    "¿es segura mi app de Lovable?",
+    "checklist de seguridad de apps creadas con vibe coding",
+    "web creada con IA lista para producción",
+    "seguridad a nivel de fila de Supabase",
+    "seo de webs generadas por IA",
+    "quién es el propietario de una app creada con IA",
+    "checklist de lanzamiento de apps de Lovable"
+  ],
+  "kind": "article",
+  "nav": "Checklist posterior al lanzamiento de Lovable: 9 comprobaciones para una app creada con IA",
+  "path": "/blog/ai-built-app-launch-checklist",
+  "sections": [
+    {
+      "bullets": [
+        "Comprueba que una cuenta ordinaria no pueda acceder a los registros ni a las acciones de administración de otra cuenta.",
+        "Comprueba que las credenciales secretas permanezcan en el servidor y que la propiedad de las cuentas esté documentada.",
+        "Verifica las copias de seguridad y la recuperación, y después comprueba los formularios, los enlaces importantes y los estados de confirmación.",
+        "Inspecciona las páginas publicadas, las URL canónicas y el sitemap, y usa Search Console para comprobar la decisión de indexación de Google."
+      ],
+      "definition": "Una checklist posterior al lanzamiento de Lovable comprueba el acceso a los datos de la app publicada, la gestión de secretos, los permisos de los usuarios, las copias de seguridad, los recorridos principales, la visibilidad en buscadores y la propiedad de las cuentas. Publicar una pantalla que funciona es el inicio de esa revisión, no la prueba de que la aplicación completa está lista para los clientes.",
+      "heading": "¿Qué debería incluir una checklist posterior al lanzamiento de Lovable?",
+      "paragraphs": [
+        "Usa las comprobaciones siguientes después de una primera publicación y antes de que clientes reales dependan de la app. Repite las comprobaciones pertinentes después de cambios en las políticas de la base de datos, los flujos de inicio de sesión, las integraciones o el alojamiento. Usa cuentas y datos de prueba controlados, registra el resultado de cada comprobación y asigna un responsable a los problemas sin resolver.",
+        "Si la app ya está en uso, planifica las pruebas de modo que no expongan registros de clientes ni interrumpan flujos de trabajo en producción. Limita el acceso a las personas autorizadas a revisar la app. Para datos sensibles o integraciones complejas, define el alcance de una revisión profesional; esta checklist no es una certificación de seguridad."
+      ]
+    },
+    {
+      "definition": "Puede que sí, pero el creador no puede prometerlo. Que una app creada con Lovable, Bolt, v0, Replit o Cursor sea segura depende de sus reglas de acceso a la base de datos, de dónde estén sus claves y de cómo los inicios de sesión limiten lo que ve cada usuario. La documentación de Lovable dice que tú eres responsable de asegurarte de que tu app cumpla los requisitos de seguridad para su caso de uso.",
+      "heading": "¿Es segura mi app de Lovable?",
+      "paragraphs": [
+        "Los creadores de apps con IA son realmente útiles. El dueño de una empresa puede tener funcionando en una tarde un portal de clientes, una herramienta de reservas o un panel interno, y muchos de esos proyectos se lanzan y cumplen su función. El riesgo está en la brecha entre una app que funciona cuando haces clic en ella y una que es segura cuando llegan los clientes y sus datos.",
+        "Esa brecha es lo que la gente no deja de preguntar. Durante el último mes, una de las preguntas más repetidas en r/nocode de Reddit ha sido alguna versión de cómo compruebo si mi app creada con vibe coding es segura, junto con hilos sobre qué significa realmente estar lista para producción y quién es el propietario de una herramienta interna que alguien creó con IA. Un fundador resumió una experiencia común: el sitio estaba terminado, pero ponerlo en marcha era otro trabajo distinto.",
+        "Lovable es transparente en esto. Su [documentación de seguridad](https://docs.lovable.dev/features/security) describe análisis de seguridad automáticos y bajo demanda, y después afirma con claridad que estas herramientas ayudan a encontrar problemas comunes pero no pueden garantizar una seguridad completa, y recomienda una revisión profesional para las apps que manejan datos sensibles. Es una descripción justa de todos los creadores con IA del mercado."
+      ],
+      "subsections": [
+        {
+          "heading": "¿Qué fue CVE-2025-48757?",
+          "paragraphs": [
+            "En mayo de 2025 se publicó un registro de vulnerabilidad, [CVE-2025-48757](https://nvd.nist.gov/vuln/detail/CVE-2025-48757), que describía políticas de seguridad a nivel de fila (Row Level Security) insuficientes en la base de datos de Lovable hasta el 15 de abril de 2025, que permitían a atacantes remotos no autenticados leer o escribir en las tablas de la base de datos de los sitios generados. Tiene una puntuación crítica de 9,3 de MITRE, la autoridad de numeración CVE que lo asignó.",
+            "El registro está marcado como disputado. La posición de Lovable, tal como consta en el propio CVE, es que cada cliente acepta la responsabilidad de proteger los datos de su propia aplicación. Ambas lecturas apuntan a la misma lección práctica para los propietarios: la plataforma que genera tu app y las reglas que protegen tus datos son cosas distintas, y alguien tiene que comprobar lo segundo."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "En Lovable, ejecuta el análisis de seguridad y lee la revisión de la base de datos. Lovable dice que señala las tablas sin control de acceso por registro y las reglas que dejan pasar a todo el mundo, y puedes ver las políticas en More > Cloud > Database > RLS policies.",
+        "Si tienes tu propio proyecto de Supabase, abre el Security Advisor en el panel de Supabase y corrige todas las advertencias de RLS antes del lanzamiento.",
+        "Crea dos cuentas de prueba. Inicia sesión con la primera, añade un registro, después inicia sesión con la segunda y comprueba si puedes encontrarlo, incluso cambiando un ID en la dirección de la página.",
+        "Enumera todas las tablas que contengan nombres de clientes, correos electrónicos, números de teléfono, facturas o archivos. Para cada una, escribe en lenguaje sencillo quién debería poder ver una fila. Si tú no puedes, la IA tampoco pudo."
+      ],
+      "definition": "La mayoría de las apps de Lovable y muchas de Bolt guardan los datos en Supabase, una base de datos Postgres alojada. La seguridad a nivel de fila (RLS) es el conjunto de reglas dentro de esa base de datos que decide qué usuario puede ver o cambiar qué filas. Sin ella, los datos pueden estar abiertos a cualquiera que tenga la clave pública de tu app, y esa clave está en el código de tu web.",
+      "heading": "Comprobación 1: ¿pueden personas desconocidas leer o cambiar tu base de datos?",
+      "paragraphs": [
+        "La propia [guía de RLS](https://supabase.com/docs/guides/database/postgres/row-level-security) de Supabase es contundente: una tabla en un esquema expuesto sin RLS puede ser leída y escrita por cualquier rol que tenga un permiso sobre ella. En los proyectos que aún conceden por defecto acceso al rol anónimo, eso significa solicitudes no autenticadas. Su [checklist de producción](https://supabase.com/docs/guides/deployment/going-into-prod) te pide que actives RLS en todas las tablas y que revises el Security Advisor antes de salir a producción.",
+        "Activar RLS es solo la mitad del trabajo. Con RLS activado y sin políticas, nada se puede leer con la clave pública, lo que a menudo rompe la app. La solución tentadora, venga de ti o de la IA, es una política que deje pasar a todo el mundo. Eso hace que la app vuelva a funcionar y te devuelve al punto de partida."
+      ]
+    },
+    {
+      "bullets": [
+        "Abre tu sitio en producción, haz clic con el botón derecho y elige Ver código fuente de la página o abre las herramientas de desarrollo del navegador, y busca en los archivos cargados `sb_secret_`, `service_role`, `sk_live_` y `sk_test_`.",
+        "Busca las mismas cadenas en tu repositorio de GitHub, incluidos los commits antiguos, ya que una clave que se eliminó después sigue estando en el historial.",
+        "Si encuentras una clave secreta en cualquier lugar público, rótala primero en el panel del proveedor y después corrige el código. Borrarla solo del código no la vuelve secreta otra vez.",
+        "Nunca pegues claves reales en el chat de la IA. Usa la función de secretos del creador, que Lovable dice que te pedirá que uses si pegas una."
+      ],
+      "definition": "Todo lo que se envía al navegador puede leerlo cualquiera que abra tu sitio. Las claves publicables están diseñadas para eso. Las claves secretas no, y una clave secreta en el código del frontend da a quien la encuentre el mismo poder que a tu servidor.",
+      "heading": "Comprobación 2: ¿hay claves secretas en el código de tu web?",
+      "paragraphs": [
+        "La [documentación de claves de API](https://supabase.com/docs/guides/api/api-keys) de Supabase divide las claves en dos tipos. La clave publicable (llamada anon en los proyectos más antiguos) es segura en las páginas web porque la seguridad a nivel de fila sigue aplicándose a ella. La clave secreta (la antigua clave service_role) se salta todas las políticas de RLS, y Supabase dice que nunca pongas una en un navegador, una aplicación distribuida o un control de código fuente. Supabase también señala que sus antiguas claves anon y service_role dejarán de usarse a finales de 2026, así que los proyectos más antiguos tendrán que pasar al nuevo formato de clave.",
+        "Los pagos siguen el mismo patrón. La [guía de claves de API](https://docs.stripe.com/keys) de Stripe dice que solo las claves publicables, que empiezan por `pk_live_` o `pk_test_`, son seguras de exponer; las claves que empiezan por `sk_` o `rk_` pertenecen al servidor. La documentación de Lovable dice lo mismo de todos los servicios de terceros: los secretos no se pueden guardar de forma segura en el código del lado del cliente, así que pertenecen a su almacén de Secrets y deberían usarse desde funciones del lado del servidor."
+      ]
+    },
+    {
+      "bullets": [
+        "Inicia sesión como un usuario ordinario y prueba directamente las direcciones de las páginas de administración. Deberían rechazarte, no mostrarte una página vacía que aun así carga datos.",
+        "Comprueba que los nuevos registros deban confirmar su correo electrónico si tu app es solo por invitación o guarda datos personales; Supabase incluye la confirmación por correo electrónico en su checklist de producción.",
+        "Decide si alguien debería poder registrarse. Muchas herramientas internas deberían permitir solo cuentas invitadas.",
+        "Activa la autenticación multifactor en todas las cuentas que controlan la app: el creador, Supabase, GitHub, el alojamiento y el registrador del dominio."
+      ],
+      "definition": "La autenticación demuestra quién es alguien. La autorización decide qué se le permite hacer. Las apps creadas con IA a menudo aciertan en lo primero y solo en la superficie en lo segundo, ocultando un botón de administración sin impedir que un usuario normal invoque la misma acción.",
+      "heading": "Comprobación 3: ¿limitan realmente los inicios de sesión y los roles lo que ve la gente?",
+      "paragraphs": [
+        "Un portal de clientes en el que cada cliente puede ver los archivos de todos los demás es el fallo clásico. Suele ocurrir porque la regla vive en el diseño de la página (mostrar el menú de administración solo a los administradores) en lugar de en la base de datos o el servidor (permitir solo a los administradores ejecutar esta consulta)."
+      ]
+    },
+    {
+      "definition": "Una app tiene varias cuentas separadas detrás: el espacio de trabajo del creador con IA, la base de datos, el repositorio de código, el alojamiento, el dominio y cualquier servicio de pago o de correo electrónico. Cada una debería estar a nombre de tu empresa, con al menos dos personas capaces de iniciar sesión.",
+      "heading": "Comprobación 4: ¿quién tiene las cuentas, el dominio y el alojamiento?",
+      "paragraphs": [
+        "Las preguntas sobre la propiedad surgen sobre todo cuando un freelance, un empleado o una agencia creó la app en su propio espacio de trabajo. Eso funciona hasta que se marchan, dejan de responder o caduca una tarjeta de facturación. La checklist de Supabase recomienda más de un propietario de la organización precisamente por este motivo: para que un inicio de sesión perdido no deje a la empresa fuera.",
+        "Registra el dominio con un registrador en la cuenta de tu empresa y después conéctalo al creador. Nuestra [checklist de propiedad de tu web](/blog/website-ownership-checklist) repasa cada cuenta y cómo recuperar el control de una que no tienes."
+      ],
+      "table": {
+        "caption": "Cuentas detrás de una app típica creada con IA",
+        "headers": ["Cuenta", "Qué controla", "Buena respuesta"],
+        "rows": [
+          [
+            "Espacio de trabajo del creador con IA (Lovable, Bolt, v0, Replit)",
+            "Edición, publicación, historial de versiones",
+            "Espacio de trabajo de la empresa, dos administradores, plan de pago a nombre de la empresa"
+          ],
+          [
+            "Base de datos (Supabase o Lovable Cloud)",
+            "Todos los datos de clientes, inicios de sesión, archivos",
+            "Organización de la empresa, MFA activado, más de un propietario"
+          ],
+          [
+            "Repositorio de código (GitHub)",
+            "Una copia del código que puedes llevarte a otro sitio",
+            "Organización de GitHub de la empresa, repositorio privado"
+          ],
+          [
+            "Registrador del dominio",
+            "Tu dirección web y el enrutamiento del correo electrónico",
+            "Registrado a nombre de la empresa, renovación automática activada"
+          ],
+          [
+            "Pagos y correo electrónico (Stripe, proveedor de correo)",
+            "El dinero y los mensajes a los clientes",
+            "Cuentas de la empresa, claves guardadas solo en secretos del lado del servidor"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Confirma en qué plan está tu base de datos y qué copias de seguridad incluye ese plan.",
+        "Programa una exportación regular de la base de datos y de los archivos subidos a un almacenamiento que controle tu empresa.",
+        "Restaura una copia de seguridad en un proyecto de prueba antes del lanzamiento, para saber que funciona."
+      ],
+      "definition": "El historial de versiones de un creador con IA guarda el código de tu app. No guarda los registros que crearon tus clientes. Necesitas una copia de seguridad separada y probada de la base de datos y de cualquier archivo subido.",
+      "heading": "Comprobación 5: ¿tienes copias de seguridad de los datos, no solo del código?",
+      "paragraphs": [
+        "Esto pilla a la gente por sorpresa. La [documentación del historial de versiones](https://docs.lovable.dev/features/projects/history) de Lovable dice que revertir restaura solo el código de tu proyecto y no revierte los datos de la base de datos. La [página de copias de seguridad y restauración](https://support.bolt.new/building/using-bolt/rollback-backup) de Bolt dice lo mismo de las bases de datos de Bolt y Supabase. Así que si un prompt erróneo borra una tabla, volver a una versión anterior no recuperará las filas.",
+        "La [documentación de copias de seguridad](https://supabase.com/docs/guides/platform/backups) de Supabase dice que los proyectos Pro tienen copias diarias que se conservan siete días, y recomienda que los proyectos del plan Free exporten sus propios datos con regularidad; su checklist de producción añade que las copias del plan Free no se pueden descargar. Las copias de la base de datos tampoco incluyen los archivos guardados mediante Supabase Storage, así que los documentos subidos necesitan su propio plan. Si usas Lovable Cloud, su [documentación de Cloud](https://docs.lovable.dev/integrations/cloud) incluye una opción para exportar tus datos, y advierte de que eliminar Cloud borra la instancia de forma permanente."
+      ]
+    },
+    {
+      "definition": "Cuando personas reales usan la app, cada nuevo prompt es un cambio en un sistema en producción. Necesitas una forma de probar los cambios lejos de los clientes, y necesitas saber si ese espacio de pruebas comparte tus datos reales.",
+      "heading": "Comprobación 6: ¿puedes probar los cambios antes de que los vean los clientes?",
+      "paragraphs": [
+        "Los [borradores (drafts)](https://docs.lovable.dev/features/drafts) de Lovable te permiten crear cambios en una copia y previsualizarlos antes de que lleguen a tu proyecto, y la publicación sigue siendo un paso separado. El inconveniente está en su propia documentación: un borrador no tiene su propio backend y usa los datos reales de tu proyecto, así que todo lo que añadas o cambies mientras pruebas es real. Lovable sugiere crear tus propios registros de prueba en lugar de editar los existentes.",
+        "Para cualquier cosa que vaya más allá de ediciones pequeñas, configura un entorno de staging: una segunda base de datos con datos de prueba, una dirección de previsualización separada y una lista corta de flujos que recorrer antes de cada lanzamiento (registro, inicio de sesión, el formulario principal, el pago y el correo electrónico de seguimiento)."
+      ]
+    },
+    {
+      "bullets": [
+        "Da a cada página importante su propio título y su propia meta descripción, no un único título compartido en toda la app.",
+        "Asegúrate de que el sitio tenga un sitemap preciso y un archivo robots.txt que no bloquee las páginas que quieres que se encuentren, y después envía el sitemap en Google Search Console.",
+        "Pasa tus páginas clave por la herramienta de inspección de URL de Search Console para confirmar que Google puede obtenerlas e indexarlas.",
+        "Comprueba que una dirección mal escrita muestre una página de no encontrado en lugar de tu página de inicio; Google llama a la versión incorrecta un error 404 blando (soft 404).",
+        "Si tu app es un portal con inicio de sesión, mantén las páginas privadas totalmente fuera del índice."
+      ],
+      "definition": "Muchos sitios creados con IA son aplicaciones de una sola página: el servidor envía una página casi vacía y JavaScript construye el contenido en el navegador. Google puede renderizar JavaScript, pero lo hace en un paso separado, y no todos los rastreadores pueden.",
+      "heading": "Comprobación 7: ¿puede Google leer tus páginas?",
+      "paragraphs": [
+        "Los [conceptos básicos de SEO con JavaScript](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) de Google explican que las páginas se rastrean, se ponen en cola para su renderizado y después se indexan, y que el renderizado del lado del servidor o el prerenderizado sigue siendo una gran idea porque no todos los bots pueden ejecutar JavaScript. Google también pide enlaces `<a href>` reales, la API History en lugar de fragmentos `#` para las rutas, y títulos y descripciones únicos en cada página.",
+        "Lovable ha abordado parte de esto. Su [guía de SEO](https://docs.lovable.dev/tips-tricks/seo-geo) dice que las apps creadas a partir del 13 de mayo de 2026 usan TanStack Start con renderizado del lado del servidor. Las apps más antiguas de React y Vite reciben un prerenderizado bajo demanda que se sirve solo a rastreadores verificados como Google, Bing, los bots de previsualización social y los motores de IA. Los escáneres de SEO de terceros siguen viendo la aplicación de una sola página vacía, y las previsualizaciones sociales dependen de etiquetas Open Graph correctas en cada página. Otros creadores difieren, así que comprueba el tuyo."
+      ]
+    },
+    {
+      "definition": "La accesibilidad significa que las personas que usan lectores de pantalla, teclados, zoom o ajustes de alto contraste pueden completar las mismas tareas que todos los demás. Las interfaces generadas por IA a menudo parecen pulidas pero les faltan etiquetas, estados de foco y contraste.",
+      "heading": "Comprobación 8: ¿puede usarla todo el mundo?",
+      "paragraphs": [
+        "Las [comprobaciones sencillas (Easy Checks)](https://www.w3.org/WAI/test-evaluate/easy-checks/) del W3C son un buen inicio a nivel de propietario: títulos de página, texto alternativo de las imágenes, encabezados, contraste de color, foco visible del teclado, zoom, y etiquetas de formulario y campos obligatorios. El W3C dice que estas comprobaciones son rápidas más que exhaustivas, y que una página puede superarlas y seguir teniendo barreras.",
+        "Prueba tu flujo principal usando solo las teclas Tab e Intro. Si no puedes llegar a un botón o no puedes ver dónde estás en la página, un usuario de teclado tampoco puede. Para la parte legal en EE. UU., consulta nuestra guía sobre [cumplimiento de la ADA en webs para pequeñas empresas](/blog/ada-website-compliance-small-business)."
+      ]
+    },
+    {
+      "definition": "Ser propietario de una app creada con IA significa dos cosas: que las condiciones del creador te dan derechos sobre lo que creaste, y que tienes una copia funcional del código y de los datos fuera del creador.",
+      "heading": "Comprobación 9: ¿eres el propietario del código y puedes llevártelo contigo?",
+      "paragraphs": [
+        "Las [condiciones del producto](https://lovable.dev/product-terms) de Lovable (sección 4.5, en vigor desde febrero de 2026) dicen que el cliente es propietario de las aplicaciones, webs y proyectos que crea y de cualquier resultado de IA generado para él, con sujeción a los derechos de terceros sobre los modelos subyacentes, los datos de entrenamiento o los resultados. Lee tú mismo las condiciones vigentes del creador que uses, y pregunta a un abogado si la propiedad importa para una venta, una inversión o un contrato con un cliente.",
+        "Los derechos sobre el papel importan menos si no puedes sacar el código. La [integración con GitHub](https://docs.lovable.dev/integrations/github) de Lovable sincroniza un proyecto con un repositorio, privado por defecto. La [documentación de proyectos](https://support.bolt.new/building/using-bolt/projects-files) de Bolt describe Export > Download para obtener un zip del proyecto y una sincronización con GitHub separada. Conecta el repositorio con la organización de GitHub de tu empresa, no con la cuenta personal de un contratista, y haz que un desarrollador confirme que el código exportado se compila y funciona por sí solo."
+      ]
+    },
+    {
+      "heading": "Tres creencias que meten en problemas a las apps creadas con IA",
+      "paragraphs": [
+        "La mayoría de los problemas de lanzamiento de los que oímos hablar se remontan a una de estas suposiciones, no a la propia herramienta de IA."
+      ],
+      "subsections": [
+        {
+          "heading": "La plataforma se encarga de la seguridad",
+          "paragraphs": [
+            "La plataforma protege sus propios sistemas y te da herramientas. Tus tablas, políticas, claves y roles de usuario son la configuración de tu app. La documentación de Lovable y la nota de disputa sobre CVE-2025-48757 ponen ambas esa responsabilidad en el cliente."
+          ]
+        },
+        {
+          "heading": "Pegar una larga checklist de seguridad en la IA lo arregla",
+          "paragraphs": [
+            "Pedir a la IA que haga la app segura, o pegar una checklist de 50 puntos, a menudo produce cambios con mucha confianza que no puedes verificar. La IA puede añadir una política que técnicamente existe pero que aun así deja que todo el mundo lea la tabla. Usa las checklists para encontrar preguntas, y después confirma cada respuesta tú mismo con las pruebas anteriores o con alguien que pueda leer las políticas."
+          ]
+        },
+        {
+          "heading": "Si parece terminada, está lista para lanzarse",
+          "paragraphs": [
+            "Un diseño terminado no dice nada sobre las copias de seguridad, la propiedad de las cuentas, la rastreabilidad o si el usuario A puede ver las facturas del usuario B. Esas partes son invisibles hasta que algo sale mal. El tráfico automatizado encontrará una app pública rápidamente; nuestro artículo sobre [los bots que superan en número a los humanos en internet](/blog/bots-outnumber-humans-online-2026-website-security) explica por qué una dirección poco conocida no es una protección."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Cuando revisamos una app creada con IA, empezamos por los datos, no por el código. Enumeramos todas las tablas, escribimos una frase sobre quién debería ver cada fila, y después iniciamos sesión como dos usuarios de prueba distintos e intentamos romper esa frase. Ese único ejercicio encuentra la mayoría de los problemas graves, y es algo que un propietario puede presenciar y entender.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Contrata a un desarrollador antes del lanzamiento si la app guarda datos personales, financieros o de salud, acepta pagos o presta servicio a más de una empresa cliente. La mayoría de las apps creadas con IA se pueden reforzar en lugar de reconstruir.",
+      "heading": "¿Cuándo necesitas un desarrollador: reforzar o reconstruir?",
+      "paragraphs": [
+        "Reforzar significa conservar tu app y corregir lo que hay debajo: escribir y probar las políticas de RLS tabla a tabla, mover las claves y las llamadas a terceros al lado del servidor, añadir una base de datos de staging, configurar copias de seguridad y supervisión, y trasladar las cuentas a la propiedad de la empresa. Para un portal pequeño o una herramienta interna, eso suele ser cuestión de días de trabajo, no de meses.",
+        "Una reconstrucción tiene sentido cuando el modelo de datos es incorrecto para la empresa, cuando nadie puede explicar qué hace el código generado y los cambios no dejan de romper otras partes, o cuando necesitas integraciones, registros de auditoría o un rendimiento que el creador no puede soportar. Nuestra guía sobre [costes de desarrollo de apps web a medida](/blog/custom-web-app-development-cost) cubre lo que suele implicar ese camino.",
+        "En cualquier caso, pide una lista escrita de lo que se comprobó, lo que cambió y lo que sigue siendo un riesgo conocido.",
+        "Si quieres una segunda opinión, el equipo de [plataformas y apps a medida](/services/custom-platforms-and-apps) de Pixel2Tech revisa apps creadas con IA antes del lanzamiento y las refuerza o las reconstruye, y nuestro equipo de [desarrollo web](/services/website-development) se encarga de la parte de SEO y accesibilidad para los sitios de marketing creados de la misma manera."
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://nvd.nist.gov/vuln/detail/CVE-2025-48757", "label": "NVD: CVE-2025-48757" },
+    {
+      "href": "https://docs.lovable.dev/features/security",
+      "label": "Documentación de Lovable: Seguridad"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+      "label": "Documentación de Supabase: Seguridad a nivel de fila"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/api/api-keys",
+      "label": "Documentación de Supabase: Cómo entender las claves de API"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/deployment/going-into-prod",
+      "label": "Documentación de Supabase: Checklist de producción"
+    },
+    {
+      "href": "https://supabase.com/docs/guides/platform/backups",
+      "label": "Documentación de Supabase: Copias de seguridad de la base de datos"
+    },
+    { "href": "https://docs.stripe.com/keys", "label": "Documentación de Stripe: Claves de API" },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "label": "Google Search Central: Cómo entender los conceptos básicos de SEO con JavaScript"
+    },
+    {
+      "href": "https://docs.lovable.dev/tips-tricks/seo-geo",
+      "label": "Documentación de Lovable: Optimiza tu app para SEO y búsqueda con IA"
+    },
+    {
+      "href": "https://docs.lovable.dev/features/projects/history",
+      "label": "Documentación de Lovable: Historial de versiones"
+    },
+    {
+      "href": "https://docs.lovable.dev/features/drafts",
+      "label": "Documentación de Lovable: Borradores"
+    },
+    {
+      "href": "https://docs.lovable.dev/integrations/github",
+      "label": "Documentación de Lovable: Integración con GitHub"
+    },
+    { "href": "https://lovable.dev/product-terms", "label": "Lovable: Condiciones del producto" },
+    {
+      "href": "https://support.bolt.new/building/using-bolt/rollback-backup",
+      "label": "Centro de ayuda de Bolt: Copias de seguridad, restauración e historial de versiones"
+    },
+    {
+      "href": "https://www.w3.org/WAI/test-evaluate/easy-checks/",
+      "label": "W3C WAI: Comprobaciones sencillas, una primera revisión de la accesibilidad web"
+    }
+  ],
+  "title": "Checklist posterior al lanzamiento de Lovable: seguridad, SEO y propiedad",
+  "translatedAt": "2026-12-05",
+  "translationMethod": "machine"
+}

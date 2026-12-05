@@ -1,0 +1,95 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-content-review-human-checklist",
+  "nav": "AI-content beoordelen: menselijke checklist",
+  "title": "AI-content beoordelen: menselijke checklist vóór publicatie",
+  "description": "AI kan snel content opstellen, maar kan ook feiten verzinnen, je stem afvlakken en de kern missen. Een korte menselijke checklist die die problemen opspoort voordat er iets live gaat.",
+  "heading": "AI-content beoordelen: een menselijke checklist voordat er iets live gaat",
+  "intro": "AI kan snel content opstellen, maar zonder menselijke beoordeling kan het ook verzonnen feiten, algemene claims en een toon publiceren die niet als jouw bedrijf klinkt. Deze korte checklist spoort die problemen binnen enkele minuten op.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Beslis wat AI wel en niet mag opstellen",
+      "paragraphs": [
+        "AI-concepten zijn snel, en die snelheid is verleidelijk. Maar een concept dat live gaat zonder menselijke controle kan verzonnen feiten bevatten, een toon die klinkt als elk ander bedrijf, en claims waar het bedrijf niet achter kan staan. De oplossing is niet stoppen met AI. Het is een korte, consequente beoordeling die elk door AI opgesteld stuk doorloopt voordat het wordt gepubliceerd. Deze gids beschrijft die checklist.",
+        "Niet alle content is geschikt om met AI op te stellen. Routinematige productbeschrijvingen, eerste concepten van blogposts en samenvattingen van bestaand materiaal zijn goede kandidaten. Prijspagina's, juridische teksten, klantspecifieke claims en alles wat een resultaat vermeldt, zijn dat niet. Schrijf die verdeling op, zodat het team die niet bij elk stuk opnieuw hoeft te beslissen.",
+        "De regel moet benoemen wie beslist wanneer een stuk een grensgeval is. Als het antwoord onduidelijk is, schrijft een mens het. Die eenvoudige regel voorkomt het meest voorkomende probleem: AI-content die af lijkt en wordt gepubliceerd zonder dat iemand eigenaar is van de feiten erin. Lees voor een breder beeld van waar AI helpt en waar het herwerk veroorzaakt [AI-tools voor content van kleine bedrijven](/blog/ai-tools-small-business-content-time-rework)."
+      ]
+    },
+    {
+      "heading": "Controleer feiten vóór stijl",
+      "paragraphs": [
+        "De eerste controle is altijd de feiten. Lees elk getal, elke datum, naam en claim in het concept en controleer elk daarvan aan de hand van een bron die het bedrijf vertrouwt. AI-tools verzinnen met zelfvertrouwen plausibel klinkende details, en die verzinsels zijn het moeilijkst te herkennen in een concept dat verder goed leest. Een verkeerde prijs, een verkeerde datum of een dienst die het bedrijf niet aanbiedt, schaadt het vertrouwen veel meer dan een onhandige zin.",
+        "Houd een korte lijst bij van feiten die vaak voorkomen, zoals prijzen, dienstnamen, locaties en teamgegevens, en vergelijk het concept daarmee. Als een feit niet binnen een minuut te controleren is, verwijder het of markeer het voor degene die het kan controleren. Een concept met één niet-gecontroleerde claim zou niet live moeten gaan zolang die claim nog openstaat."
+      ]
+    },
+    {
+      "heading": "Lees het zoals de klant dat zou doen",
+      "paragraphs": [
+        "Lees het concept na de feiten als klant. Beantwoordt het de vraag die de klant echt stelde? Klinkt het als dit bedrijf, of als elk bedrijf? AI-concepten neigen naar veilige, algemene taal: 'baanbrekende oplossingen', 'ongeëvenaarde kwaliteit', 'een toewijding aan uitmuntendheid'. Geen van die zinnen vertelt een klant iets wat hij kan controleren.",
+        "Schrap elke zin die het bedrijf alleen maar prijst en vervang die door een feit, als dat er is. Controleer of de voorbeelden echt zijn, de stappen in de juiste volgorde staan en de call-to-action bij de pagina past. Als het concept leest alsof het van een concurrent zou kunnen zijn, heeft het een menselijke herschrijving van de opening en de voorbeelden nodig, niet alleen een poetsbeurt."
+      ]
+    },
+    {
+      "heading": "Houd voor elk stuk een korte menselijke checklist aan",
+      "paragraphs": [
+        "Een checklist werkt alleen als die kort genoeg is om elke keer te gebruiken. Vijf punten zijn genoeg: feiten gecontroleerd, stem past bij het merk, claims zijn te bewijzen, de klantvraag is beantwoord en de volgende stap is duidelijk. Print hem, hang hem op of zet hem in de publicatietool, zodat de beoordelaar hem ziet voordat hij op publiceren drukt.",
+        "Wijs per stuk één beoordelaar aan en maak de beoordeling een benoemde stap, geen optionele gunst. De beoordelaar moet iemand zijn die het bedrijf kent, niet alleen iemand die kan schrijven. Een beoordeling van vijf minuten door de juiste persoon spoort meer op dan een uur redigeren door iemand die niet weet wat het bedrijf echt doet."
+      ]
+    },
+    {
+      "heading": "Noteer wat de beoordeling heeft opgespoord en verbeter de prompt",
+      "paragraphs": [
+        "Elke beoordeling spoort iets op. Schrijf het op: het verzonnen feit, de algemene zin, het ontbrekende detail. Na een paar weken laat de lijst een patroon zien, en dat patroon vertelt je wat je in de prompt moet corrigeren. Als de AI prijzen blijft verzinnen, moet de prompt zeggen dat hij nooit prijzen mag vermelden. Als hij steeds dezelfde versleten zinnen gebruikt, moet de prompt die als verboden vermelden.",
+        "Zo wordt de beoordeling na verloop van tijd sneller. Betere prompts betekenen minder correcties, en minder correcties betekenen dat de menselijke controle minuten duurt. Het doel is niet harder beoordelen. Het is het eerste concept beter maken, zodat de beoordeling minder heeft op te sporen."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Beslis vooraf wat AI wel en niet mag opstellen, en schrijf de regel op.",
+    "Controleer feiten vóór stijl. Een goed geschreven zin met een verkeerd feit is erger dan een ruwe zin die klopt.",
+    "Lees het concept zoals de klant dat zou doen, en schrap alles wat algemeen klinkt of niet te bewijzen is.",
+    "Houd één korte menselijke checklist aan en gebruik die voor elk stuk, zodat de beoordeling minuten duurt, geen uren.",
+    "Noteer wat de beoordeling opspoort en gebruik dat om de prompt de volgende keer te verbeteren."
+  ],
+  "faqs": [
+    {
+      "a": "Dat hangt af van het platform en de content. Sommige platforms vragen om vermelding van AI-gegenereerd materiaal, en sommige klanten verwachten het. Zeg het bij twijfel gewoon duidelijk. Eerlijkheid over hoe content is gemaakt, levert meer vertrouwen op dan het kost.",
+      "q": "Heeft AI-content een vermelding nodig?"
+    },
+    {
+      "a": "Vijf tot vijftien minuten voor een typische blogpost of pagina, zodra de checklist routine is. Als een beoordeling regelmatig langer duurt, moet de prompt of de briefing worden bijgewerkt, omdat het concept te ruw binnenkomt.",
+      "q": "Hoe lang zou een menselijke beoordeling moeten duren?"
+    },
+    {
+      "a": "Iemand die het bedrijf en de klant kent. Een vakexpert spoort verkeerde feiten op. Een verkoper spoort de verkeerde toon op. De beste beoordelaar is vaak degene die het stuk zonder AI zou hebben geschreven.",
+      "q": "Wie zou door AI opgestelde content moeten beoordelen?"
+    },
+    {
+      "a": "Corrigeer de prompt, niet het concept. Voeg de correctie als regel toe aan de prompt, met een voorbeeld van de fout en de correctie. Als dezelfde fout daarna nog drie keer voorkomt, is het onderwerp misschien helemaal niet geschikt voor opstellen met AI.",
+      "q": "Wat als AI steeds dezelfde fout maakt?"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "AI-tools voor content van kleine bedrijven: waar ze tijd besparen en waar ze herwerk veroorzaken",
+      "to": "/blog/ai-tools-small-business-content-time-rework"
+    },
+    {
+      "label": "Hoe je geciteerd wordt door AI-zoeken: een praktische gids voor dienstenwebsites",
+      "to": "/blog/get-cited-ai-search-service-websites"
+    }
+  ],
+  "cta": {
+    "body": "Pixel2Tech helpt dienstverlenende bedrijven om AI praktisch te gebruiken, van concept tot beoordeling, zodat de snelheid echt is en de kwaliteit menselijk blijft. Als je team AI-concepten publiceert en je je zorgen maakt over wat erdoor glipt, is een beoordelingsproces voor content een praktische plek om te beginnen.",
+    "title": "Gebruik de snelheid van AI met een menselijke kwaliteitscontrole"
+  },
+  "keywords": [
+    "checklist voor beoordeling van AI-content",
+    "menselijke beoordeling van AI-content",
+    "AI-concepten beoordelen vóór publicatie",
+    "kwaliteitscontrole van AI-content",
+    "AI-oplossingen van Pixel2Tech"
+  ],
+  "translationMethod": "machine"
+}
