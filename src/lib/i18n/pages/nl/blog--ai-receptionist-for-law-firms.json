@@ -1,0 +1,330 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-receptionist-for-law-firms",
+  "nav": "AI-receptionist voor advocatenkantoren",
+  "title": "AI-receptionist voor advocatenkantoren: intake-opzet en ethiek",
+  "description": "Hoe Amerikaanse advocatenkantoren een AI-receptionist kunnen gebruiken voor intake buiten kantooruren zonder ethische problemen: ABA Opinion 512, vertrouwelijkheid, toestemming en CRM-overdracht.",
+  "heading": "AI-receptionist voor advocatenkantoren: intake-opzet en ethiek",
+  "intro": "Hoe Amerikaanse advocatenkantoren een AI-receptionist kunnen gebruiken voor intake buiten kantooruren zonder ethische problemen: ABA Opinion 512, vertrouwelijkheid, toestemming en CRM-overdracht.",
+  "disclosure": "Pixel2Tech is een ontwerp- en ontwikkelstudio in Lahore, Pakistan, en bouwt het soort AI-intakesystemen dat hier wordt besproken.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Wat kan een AI-receptionist doen voor een advocatenkantoor?",
+      "definition": "Een AI-receptionist voor een advocatenkantoor is een stem- of chatagent die gesprekken beantwoordt, intakedetails verzamelt, conflicten en urgentie signaleert, consulten boekt en een schoon dossier doorgeeft aan uw intakesysteem. Hij kan gesprekken buiten kantooruren en overloop dekken, maar mag geen juridisch advies geven, een zaak waarderen of vertegenwoordiging aanvaarden.",
+      "paragraphs": [
+        "Het nuttige werk is smal en repetitief: antwoorden bij de eerste beltoon om 23.00 uur, telkens dezelfde intakevragen stellen en de beller op de agenda van een advocaat krijgen. Dat zijn de taken die een vermoeid persoon aan het einde van een lange dienst het snelst afraffelt.",
+        "De grens die hij niet mag overschrijden, is alles wat klinkt als juridisch oordeel. 'Heb ik een zaak?', 'Wat is het waard?' en 'Moet ik met de schade-expert praten?' krijgen allemaal hetzelfde antwoord: een advocaat zal uw informatie beoordelen en u terugbellen op een genoemd tijdstip.",
+        "Dit artikel is algemene informatie, geen juridisch advies. De regels voor professioneel gedrag en ethische adviezen van uw staat zijn leidend, en die verschillen."
+      ]
+    },
+    {
+      "heading": "Wat betekent ABA Formal Opinion 512 voor AI-intake?",
+      "definition": "ABA Formal Opinion 512, uitgegeven op 29 juli 2024, zegt dat advocaten die generatieve AI gebruiken hun plichten van bekwaamheid, vertrouwelijkheid, communicatie, supervisie, oprechtheid en redelijke honoraria moeten overwegen. Het behandelt generatieve AI in het algemeen, niet specifiek telefoonintake, maar de secties over vertrouwelijkheid en supervisie sluiten rechtstreeks aan op een AI-receptionist.",
+      "paragraphs": [
+        "Bekwaamheid (Rule 1.1). [Opinion 512](https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf) zegt dat advocaten geen AI-experts hoeven te worden, maar redelijkerwijs moeten begrijpen wat een tool wel en niet kan. Voor intake betekent dat weten hoe het systeem beslist om te escaleren en hoe vaak het namen, datums en plaatsen verkeerd verstaat.",
+        "Vertrouwelijkheid (Rule 1.6, waarbij Rule 1.18(b) vergelijkbare bescherming uitbreidt naar potentiële cliënten). Voordat informatie in een generatieve AI-tool gaat, moet de advocaat het risico van openbaarmaking binnen en buiten het kantoor afwegen. Voor zelflerende tools concludeert het advies dat geïnformeerde toestemming van de cliënt vereist is voordat informatie over een vertegenwoordiging wordt ingevoerd, en dat standaardtoestemming in een opdrachtbrief niet genoeg is. Dat maakt 'Traint de leverancier modellen op de gegevens van onze bellers?' de eerste zorgvuldigheidsvraag, niet de laatste.",
+        "Supervisie (Rules 5.1 en 5.3). Leidinggevende advocaten moeten duidelijk beleid opstellen over toegestaan AI-gebruik en medewerkers trainen. Voor externe aanbieders verwijst het advies terug naar eerdere richtlijnen over cloud en uitbesteding: controleer de voorwaarden van de leverancier over beveiliging, bewaring en aansprakelijkheid, en zorg ervoor dat u op de hoogte zou worden gesteld van een inbreuk.",
+        "De voetnoten van het advies verwijzen ook naar Florida Bar Ethics Opinion 24-1, dat chatbots bespreekt onder de Florida-regels tegen misleidende of onnodig manipulatieve reclame. Kantoren in Florida moeten de twee samen lezen."
+      ]
+    },
+    {
+      "heading": "Hoe moet een intakegespreksstroom voor letselschade werken?",
+      "definition": "Een goede intakestroom verzamelt net genoeg om een conflictencontrole uit te voeren en te beslissen of er wordt teruggebeld, signaleert alles wat tijdsgevoelig is voor een persoon, en boekt de volgende stap. Hij probeert de zaak niet te beoordelen.",
+      "paragraphs": [
+        "[Model Rule 1.18](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_18_duties_of_prospective_client/) behandelt iedereen die een advocaat raadpleegt over het mogelijk vormen van een cliënt-advocaatrelatie als een potentiële cliënt, en verbiedt de advocaat om te gebruiken of te onthullen wat hij heeft vernomen, zelfs als er geen vertegenwoordiging volgt. De toelichting bij de regel adviseert het eerste consult te beperken tot wat redelijkerwijs nodig lijkt om te beslissen of de zaak wordt aangenomen. Een AI-stroom moet dezelfde discipline volgen.",
+        "De toelichting zegt ook dat een consult waarschijnlijker is wanneer een advocaat om informatie vraagt zonder duidelijke waarschuwingen die de verplichtingen van de advocaat beperken. Een korte, duidelijke verklaring aan het begin van het gesprek doet echt werk.",
+        "Let op wat de onderstaande stroom weglaat: gedetailleerde beschrijvingen van letsel, wie er schuld had, details over behandeling en wat de andere bestuurder zei. Die horen in het consult thuis, nadat conflicten zijn uitgesloten. Ze eerder verzamelen voegt risico toe op grond van Rule 1.18 zonder de terugbelbeslissing te verbeteren."
+      ],
+      "table": {
+        "caption": "Een intakestroom voor letselschade voor een AI-receptionist",
+        "headers": ["Stap", "Wat de AI doet", "Overdragen aan een persoon wanneer"],
+        "rows": [
+          [
+            "1. Begroeting en meldingen",
+            "Noemt het kantoor, zegt dat het een geautomatiseerde assistent is, zegt dat het gesprek kan worden opgenomen en dat hij geen juridisch advies kan geven",
+            "De beller vraagt om een persoon of maakt bezwaar tegen opname"
+          ],
+          [
+            "2. Reden van bellen",
+            "Sorteert de zaak: auto-ongeluk, vrachtwagen, uitglijden en vallen, arbeidsongeval, overig",
+            "De zaak valt buiten uw praktijkgebieden"
+          ],
+          [
+            "3. Contactgegevens",
+            "Naam, terugbelnummer, voorkeurstaal en beste tijd om te bellen",
+            "De beller kan nu niet veilig praten"
+          ],
+          [
+            "4. Velden voor conflictencontrole",
+            "Namen van andere betrokken personen, bedrijven en verzekeraars, voor zover de beller die kent",
+            "De beller noemt een bestaande cliënt of het kantoor zelf"
+          ],
+          [
+            "5. Minimale feiten over het incident",
+            "Datum, stad en staat van het incident, en of ze al een advocaat hebben",
+            "De datum is oud genoeg dat een deadline dichtbij kan zijn, of de beller wordt al vertegenwoordigd"
+          ],
+          [
+            "6. Urgentiesignalen",
+            "Vraagt of er nog iemand in het ziekenhuis ligt en of een verzekeraar contact met hen heeft opgenomen",
+            "Bij elk ja, of elk teken van nood of gevaar"
+          ],
+          [
+            "7. Boeking",
+            "Biedt consultslots aan uit de agenda van de advocaat",
+            "Geen slot past binnen uw terugbelbelofte"
+          ],
+          [
+            "8. Bevestiging",
+            "Leest details en terugbeltijd terug; stuurt alleen een sms als de beller akkoord gaat",
+            "De beller betwist een detail"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Scripting van richtlijnen: meldingen, geen advies, escalatie",
+      "definition": "Richtlijnen zijn de exacte zinnen die de assistent gebruikt op riskante momenten, plus de triggers die een gesprek naar een persoon leiden. Schrijf ze op, test ze en laat een advocaat ze goedkeuren.",
+      "paragraphs": [
+        "Gebruik dit als een startchecklist. Pas de bewoording aan aan de regels van uw staat en de stem van uw kantoor, en houd de goedgekeurde versie onder wijzigingsbeheer, zodat niemand de prompt terloops bewerkt."
+      ],
+      "bullets": [
+        "Opening: 'Bedankt voor het bellen naar [FIRM NAME]. Ik ben een geautomatiseerde assistent en dit gesprek kan worden opgenomen. Ik kan uw gegevens noteren en een tijd met ons team boeken, maar ik kan geen juridisch advies geven.'",
+        "Scopebeperking: 'Om te zien of we kunnen helpen, heb ik voorlopig slechts een paar basisgegevens nodig. Een advocaat zal de rest met u doornemen.'",
+        "Advies afwijzen: 'Ik kan u niet vertellen of u een zaak hebt of wat die waard kan zijn. Een advocaat zal uw informatie beoordelen en u terugbellen vóór [TIME].'",
+        "Noodgeval: 'Als u of iemand anders in gevaar is of nu medische hulp nodig heeft, hang dan op en bel 911.'",
+        "Escalatietriggers: de beller vraagt twee keer om een persoon, noemt een deadline of een rechtszittingsdatum, heeft al een advocaat, is een verzekeraar of tegenpartij, klinkt overstuur, of het systeem heeft weinig vertrouwen in wat het heeft gehoord.",
+        "Afsluiting: lees de naam, het nummer, het type zaak en de terugbeltijd terug, en beloof alleen een terugbelvenster dat het kantoor betrouwbaar haalt."
+      ],
+      "subsections": [
+        {
+          "heading": "Hoe een goed gesprek klinkt",
+          "paragraphs": [
+            "Een kort illustratief gesprek, geschreven zoals wij testcases scripten. Het punt is de vorm: erkennen, de juridische vraag afwijzen, het minimum verzamelen, urgentie signaleren, bevestigen."
+          ],
+          "bullets": [
+            "Beller: 'Ik ben vorige week van achteren aangereden en de verzekering van de andere bestuurder blijft me bellen. Heb ik een zaak?'",
+            "Assistent: 'Het spijt me dat dat is gebeurd. Ik kan u niet vertellen of u een zaak hebt, maar ik kan u in contact brengen met een advocaat die dat wel kan. Wat is uw naam en het beste nummer waarop we u kunnen bereiken?'",
+            "De assistent vraagt daarna naar de naam en verzekeraar van de andere bestuurder, indien bekend, de datum en stad van het ongeluk, en of de beller al een advocaat heeft.",
+            "Assistent: 'Ligt er nog iemand in het ziekenhuis, en heeft een verzekeringsmaatschappij u gevraagd om een opgenomen verklaring?' Volgens de regels van het kantoor in dit voorbeeld markeert een ja op een van beide de lead voor een terugbelafspraak op dezelfde dag.",
+            "De assistent leest de details terug, bevestigt het terugbelvenster en vraagt toestemming voordat hij een sms-bevestiging stuurt."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Gespreksopname en toestemming: wat de wet vereist",
+      "definition": "De federale wet staat het opnemen van een gesprek toe wanneer één partij toestemt, maar sommige staten vereisen de toestemming van elke partij, en uitgaande AI-stemgesprekken hebben voorafgaande uitdrukkelijke toestemming nodig op grond van de TCPA. Aan het begin van elk inkomend gesprek openbaar maken is de eenvoudigste manier om aan de strengste regel te voldoen.",
+      "paragraphs": [
+        "De federale afluisterwet, [18 U.S.C. 2511(2)(d)](https://www.law.cornell.edu/uscode/text/18/2511), maakt opnemen rechtmatig wanneer de persoon die opneemt partij is bij het gesprek of één partij heeft toegestemd, tenzij het doel crimineel of onrechtmatig is.",
+        "Sommige staten zijn strenger. [California Penal Code 632](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=632) verbiedt het opnemen van een vertrouwelijk gesprek zonder de toestemming van alle partijen. Bellers met letselschade beschrijven routinematig medische details waarvan ze verwachten dat ze privé blijven, dus behandel intakegesprekken als vertrouwelijk en vertel elke beller vooraf over de opname.",
+        "Uitgaande gesprekken zijn een aparte kwestie. In een verklarende uitspraak van februari 2024 [bevestigde de FCC](https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf) dat de beperkingen van de Telephone Consumer Protection Act op gesprekken met een 'kunstmatige of vooraf opgenomen stem' gelden voor huidige AI-technologieën die menselijke stemmen genereren. Die gesprekken hebben de voorafgaande uitdrukkelijke toestemming van de gebelde partij nodig, tenzij een uitzondering van toepassing is. Als uw systeem terugbel- of herinneringsgesprekken plaatst, vraag dan tijdens het inkomende gesprek om die toestemming en leg het antwoord vast."
+      ]
+    },
+    {
+      "heading": "Zorgvuldigheid bij leveranciers: wat u moet vragen voordat u tekent",
+      "paragraphs": [
+        "Opinion 512 ontleent zijn leverancierschecklist aan eerdere richtlijnen over cloudcomputing en uitbesteding. Zet hem om in schriftelijke vragen en bewaar de antwoorden in het dossier. Dat dossier maakt deel uit van het aantonen van redelijke supervisie als er iets misgaat.",
+        "Test de antwoorden daarna. Vraag om een sandboxnummer, bel het met uw eigen testscript, vraag de opname en het transcript op, verwijder ze en vraag om bevestiging dat ze ook uit back-ups verdwenen zijn. Hoe een leverancier met dat verzoek omgaat, vertelt u meer dan zijn verkooppresentatie."
+      ],
+      "table": {
+        "caption": "Zorgvuldigheidsvragen voor een leverancier van een AI-receptionist",
+        "headers": ["Vraag", "Waarom het ertoe doet"],
+        "rows": [
+          [
+            "Traint of verfijnt u modellen op onze gespreksgegevens?",
+            "Opinion 512 koppelt zijn conclusie over geïnformeerde toestemming aan zelflerende tools"
+          ],
+          [
+            "Hoe lang worden opnames en transcripten bewaard, en kunnen wij dat instellen?",
+            "512 zegt te controleren of een aanbieder informatie bewaart vóór en na het einde van de dienst"
+          ],
+          [
+            "Claimt u rechten op onze gegevens?",
+            "512 signaleert aanbieders die eigendomsrechten claimen op ingediende informatie"
+          ],
+          [
+            "Wie bij uw bedrijf heeft toegang tot opnames, en wordt toegang gelogd?",
+            "Vertrouwelijkheid hangt af van wie de gegevens kan zien, niet alleen van versleuteling"
+          ],
+          [
+            "Stelt u ons op de hoogte van een inbreuk of een dagvaarding voor onze gegevens?",
+            "512 noemt kennisgeving van een inbreuk of betekening van processtukken onder zijn controles"
+          ],
+          [
+            "Wat is uw aansprakelijkheidslimiet?",
+            "512 zegt de beperkingen op de aansprakelijkheid van de aanbieder te onderzoeken"
+          ],
+          [
+            "Waar worden gegevens opgeslagen en verwerkt?",
+            "Beïnvloedt uw beveiligingsbeoordeling en eventuele cliëntspecifieke beperkingen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Integraties: agenda, intake-CRM en opvolging",
+      "definition": "Een AI-receptionist is slechts zo nuttig als het dossier dat hij achterlaat. Koppel elke intakevraag aan een veld in uw CRM voordat u live gaat.",
+      "paragraphs": [
+        "Veel letselschadekantoren draaien intake al via een juridisch CRM zoals Clio Grow of Lawmatics, of een algemeen platform zoals GoHighLevel. De receptionist moet daar een lead aanmaken of bijwerken, het transcript en de opname bijvoegen, het type zaak en de signalen instellen en de terugbelafspraak toewijzen aan een met naam genoemde persoon. Agendaboekingen hebben hun eigen grenzen nodig: alleen slots die advocaten hebben geopend voor consulten, buffertijd na elk gesprek en geen dubbele boekingen.",
+        "Opvolging is waar de meeste intakesystemen lekken. Onze gids over [leadopvolging automatiseren](/blog/automate-lead-follow-up) behandelt de sms- en e-mailreeksen die na het gesprek draaien, en [offline conversietracking](/blog/offline-conversion-tracking-service-business) laat zien hoe u uitkomsten van getekende zaken terugstuurt naar uw advertentieplatforms, zodat u kunt zien welke campagnes cliënten opleveren en niet alleen gesprekken.",
+        "Velden die vanaf dag één de moeite waard zijn om te koppelen:"
+      ],
+      "bullets": [
+        "Naam van de beller, terugbelnummer en voorkeurstaal",
+        "Type zaak en datum van het incident",
+        "Tegenpartijen en verzekeraars voor de conflictencontrole",
+        "Signalen: elders vertegenwoordigd, mogelijke deadline, ziekenhuisopname, nood",
+        "Toestemmingsstatus voor opname, sms'en en eventuele AI-stem-terugbelgesprekken",
+        "Transcript, opnamelink en de samenvatting van de assistent, gelabeld als AI-gegenereerd, wat Opinion 512 suggereert als trainingspraktijk voor opgeslagen GAI-output"
+      ]
+    },
+    {
+      "heading": "Wat moet u meten na de lancering?",
+      "definition": "Meet of de assistent gekwalificeerde mensen sneller bij een advocaat krijgt, niet hoeveel gesprekken hij beantwoordt.",
+      "paragraphs": [
+        "Stel eerst een basislijn vast. Haal een maand gesprekslogboeken op van vóór de lancering, zodat het antwoordpercentage per uur en de tijd tot terugbellen iets hebben om mee te vergelijken; zonder dat is elke verbetering een gok.",
+        "Beoordeel de eerste maand elke week een steekproef van transcripten. U zoekt naar twee soorten fouten: gesprekken die hij had moeten escaleren en niet deed, en momenten waarop hij naar advies afdreef. Corrigeer de prompt of de stroom en test opnieuw voordat de wijziging live gaat."
+      ],
+      "bullets": [
+        "Antwoordpercentage per uur van de dag, vóór en na de lancering",
+        "Aandeel geëscaleerde gesprekken, en of elke escalatie gerechtvaardigd was",
+        "Gekwalificeerde consulten die per week worden geboekt",
+        "Tijd van eerste gesprek tot terugbellen door een advocaat",
+        "Intakefouten die in menselijke controle worden gevangen: verkeerde namen, datums of typen zaken",
+        "Klachten van bellers en verzoeken om met een persoon te spreken"
+      ]
+    },
+    {
+      "heading": "Moet u een AI-receptionist bouwen of kopen?",
+      "definition": "Koop een juridisch specifiek product wanneer uw intake standaard is en u snel wilt lanceren. Bouw of pas aan wanneer u uw eigen gespreksstroom, uw eigen CRM-velden en controle over waar gegevens naartoe gaan nodig hebt.",
+      "paragraphs": [
+        "Voor een idee van wat conversational AI op maat kost om te bouwen en te draaien, zie onze uitsplitsing van [kosten van een AI-chatbot voor kleine bedrijven](/blog/ai-chatbot-cost-small-business). Als u hulp wilt bij het ontwerpen van de stroom of het bouwen op uw eigen stack, is dat het werk dat ons [AI-oplossingenteam](/services/ai-solutions) doet."
+      ],
+      "table": {
+        "caption": "Bouwen of kopen: een AI-receptionist voor een advocatenkantoor",
+        "headers": ["Factor", "Een kant-en-klaar product kopen", "Bouwen of aanpassen"],
+        "rows": [
+          ["Tijd tot lancering", "Sneller", "Langzamer; heeft ontwerp en testen nodig"],
+          [
+            "Controle over gespreksstroom",
+            "Beperkt tot de opties van de leverancier",
+            "Volledige controle over vragen en escalatie"
+          ],
+          [
+            "Gegevensverwerking",
+            "Voorwaarden van de leverancier, vaak moeilijk te onderhandelen",
+            "U kiest aanbieders, bewaring en opslag"
+          ],
+          [
+            "CRM-integratie",
+            "Vooraf gebouwd voor populaire tools",
+            "Gekoppeld aan uw exacte velden"
+          ],
+          [
+            "Doorlopende kosten",
+            "Abonnement bepaald door de leverancier",
+            "Hosting, modelgebruik en onderhoud"
+          ],
+          [
+            "Wie problemen oplost",
+            "Supportwachtrij van de leverancier",
+            "Uw ontwikkelaar of studio"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Vanuit de studio",
+        "body": "Voordat een AI-intakelijn live gaat, schrijven wij een reeks testgesprekken die zijn ontworpen om hem te breken: een beller die al een advocaat heeft, een die vraagt wat zijn zaak waard is, een die een noodgeval beschrijft, een die alleen Spaans spreekt, en een die de verzekeraar blijkt te zijn. Een advocaat beluistert de opnames en keurt goed voordat echte bellers hem bereiken."
+      }
+    }
+  ],
+  "keyTakeaways": [
+    "Een AI-receptionist kan antwoorden, triëren en boeken, maar mag geen juridisch advies geven, een zaak waarderen of vertegenwoordiging beloven. Leid alles wat deadlinegevoelig is door naar een persoon.",
+    "ABA Formal Opinion 512 (29 juli 2024) past de plichten van bekwaamheid, vertrouwelijkheid, communicatie en supervisie toe op generatieve AI. Lees de voorwaarden en het privacybeleid van de leverancier voordat informatie van bellers erin gaat.",
+    "Bellers zijn potentiële cliënten op grond van Model Rule 1.18, dus verzamel alleen wat u nodig hebt om conflicten te controleren en te beslissen of u de zaak aanneemt.",
+    "Toestemming voor opname varieert. De federale wet staat toestemming door één partij toe, maar Californië vereist de toestemming van elke partij om vertrouwelijke communicatie op te nemen. Meld opname aan het begin van elk gesprek.",
+    "Uitgaande AI-stemgesprekken vallen onder de TCPA. De FCC bevestigde in februari 2024 dat AI-gegenereerde stemmen gelden als kunstmatige stemmen die voorafgaande uitdrukkelijke toestemming nodig hebben."
+  ],
+  "faqs": [
+    {
+      "a": "Dat kan, als het kantoor voldoet aan de plichten die gelden voor elke medewerker of leverancier. ABA Formal Opinion 512 zegt dat advocaten die generatieve AI gebruiken de tool moeten begrijpen, vertrouwelijke informatie moeten beschermen, het gebruik ervan moeten superviseren en de voorwaarden van de leverancier moeten lezen. Voor intake betekent dat: beperken wat de assistent verzamelt, hem weghouden van juridisch advies en zijn werk controleren. Controleer ook de ethische adviezen van uw staat.",
+      "q": "Is het ethisch voor een advocatenkantoor om een AI-receptionist te gebruiken?"
+    },
+    {
+      "a": "Dat zou hij niet moeten doen. Advies vereist juridisch oordeel, en een receptionist, menselijk of AI, is niet in de positie om dat te geven. Script de assistent zo dat hij vragen over de waarde van een zaak, schuld of strategie afwijst en een terugbelafspraak door een advocaat op een genoemd tijdstip belooft. Test die afwijzingen met de bewoordingen die bellers echt gebruiken, zoals 'Heb ik een zaak?' of 'Moet ik dit tekenen?'",
+      "q": "Kan een AI-receptionist juridisch advies geven?"
+    },
+    {
+      "a": "Wij vonden geen enkele nationale regel voor inkomende gesprekken, en de regels per staat verschillen, dus behandel openbaarmaking als de standaard. ABA Model Rule 7.1 verbiedt misleidende communicatie over de diensten van een advocaat, en een beller die denkt dat hij met een juridisch medewerker sprak terwijl hij met software sprak, kan zich misleid voelen. Voor uitgaande AI-stemgesprekken heeft de FCC bevestigd dat de TCPA voorafgaande uitdrukkelijke toestemming vereist.",
+      "q": "Moet bellers worden verteld dat ze met AI spreken?"
+    },
+    {
+      "a": "Hij verzamelt de namen van de andere betrokken personen, bedrijven en verzekeraars en geeft die door aan uw conflictenproces. Hij voert zelf geen conflictencheck uit. In navolging van de toelichting bij Model Rule 1.18 moet hij alleen verzamelen wat nodig is om conflicten te controleren en te beslissen of de zaak wordt aangenomen, zodat het kantoor geen diskwalificerende details opneemt van iemand die het niet kan vertegenwoordigen.",
+      "q": "Hoe gaat een AI-receptionist om met conflictencontroles?"
+    },
+    {
+      "a": "Daar moet hij niet voor worden opgezet. Hij verwerkt volume en uren: gesprekken buiten kantooruren, overloop en consistente eerste vragen. Mensen blijven escalaties, emotionele gesprekken, conflictenbeslissingen en het consult zelf afhandelen. Op grond van Model Rules 5.1 en 5.3 blijven advocaten verantwoordelijk voor het superviseren van het systeem en de medewerkers die ermee werken, dus iemand bij het kantoor moet eigenaar zijn van zijn prestaties.",
+      "q": "Zal een AI-receptionist mijn intaketeam vervangen?"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Kosten van een AI-chatbot voor kleine bedrijven",
+      "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "Leadopvolging automatiseren",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Offline conversietracking voor dienstverlenende bedrijven",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Kosten van een uitlegvideo voor een advocatenkantoor",
+      "to": "/blog/law-firm-explainer-video-cost"
+    },
+    {
+      "label": "AI-oplossingen",
+      "to": "/services/ai-solutions"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
+      "label": "ABA Standing Committee on Ethics: Formal Opinion 512, Generative Artificial Intelligence Tools (29 juli 2024)"
+    },
+    {
+      "href": "https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_18_duties_of_prospective_client/",
+      "label": "American Bar Association: Model Rule 1.18, Duties to Prospective Client"
+    },
+    {
+      "href": "https://www.law.cornell.edu/uscode/text/18/2511",
+      "label": "Cornell Law School LII: 18 U.S. Code 2511"
+    },
+    {
+      "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=632",
+      "label": "California Legislative Information: Penal Code Section 632"
+    },
+    {
+      "href": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+      "label": "FCC Declaratory Ruling FCC 24-17: AI-technologieën en de TCPA (februari 2024)"
+    }
+  ],
+  "cta": {
+    "body": "Stuur ons uw huidige intakevragen en uw opzet buiten kantooruren. Wij brengen een gespreksstroom in kaart met escalatieregels en de CRM-velden die deze moet vullen, welke tool u ook kiest.",
+    "title": "Wilt u uw intake-gespreksstroom laten beoordelen voordat u een leverancier kiest?"
+  },
+  "keywords": [
+    "AI-receptionist voor advocatenkantoren",
+    "AI juridische intake",
+    "AI-antwoordservice voor advocaten",
+    "ABA Formal Opinion 512 intake",
+    "virtuele receptionist voor advocatenkantoren",
+    "AI-intake voor letselschadekantoren",
+    "advocatenkantoor antwoordservice buiten kantooruren"
+  ],
+  "translationMethod": "machine"
+}

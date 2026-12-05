@@ -1,0 +1,330 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-receptionist-for-law-firms",
+  "nav": "Recepcionista con IA para bufetes",
+  "title": "Recepcionista con IA para bufetes: configuración de admisión y ética",
+  "description": "Cómo pueden los bufetes de EE. UU. usar un recepcionista con IA para la admisión fuera de horario sin problemas éticos: Opinión 512 de la ABA, confidencialidad, consentimiento y traspaso al CRM.",
+  "heading": "Recepcionista con IA para bufetes: configuración de admisión y ética",
+  "intro": "Cómo pueden los bufetes de EE. UU. usar un recepcionista con IA para la admisión fuera de horario sin problemas éticos: Opinión 512 de la ABA, confidencialidad, consentimiento y traspaso al CRM.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "¿Qué puede hacer un recepcionista con IA por un bufete?",
+      "definition": "Un recepcionista con IA para un bufete es un agente de voz o de chat que responde llamadas, recoge los datos de admisión, señala conflictos y urgencias, reserva consultas y pasa un registro limpio a tu sistema de admisión. Puede cubrir las llamadas fuera de horario y el desbordamiento, pero no debería dar asesoramiento jurídico, valorar un caso ni aceptar la representación.",
+      "paragraphs": [
+        "El trabajo útil es limitado y repetitivo: responder a la primera señal a las 11 de la noche, hacer las mismas preguntas de admisión cada vez y llevar al llamante a la agenda de un abogado. Esas son las tareas que una persona cansada tiene más probabilidades de apresurar al final de un turno largo.",
+        "La línea que no debe cruzar es todo lo que suene a criterio jurídico. «¿Tengo un caso?», «¿Cuánto vale?» y «¿Debería hablar con el perito?» reciben todas la misma respuesta: un abogado revisará tu información y te llamará en un plazo indicado.",
+        "Este artículo es información general, no asesoramiento jurídico. Controlan las normas de conducta profesional y las opiniones éticas de tu estado, y varían."
+      ]
+    },
+    {
+      "heading": "¿Qué significa la Opinión Formal 512 de la ABA para la admisión con IA?",
+      "definition": "La Opinión Formal 512 de la ABA, emitida el 29 de julio de 2024, dice que los abogados que utilizan IA generativa deben considerar sus deberes de competencia, confidencialidad, comunicación, supervisión, franqueza y honorarios razonables. Abarca la IA generativa en general, no la admisión telefónica en concreto, pero sus secciones de confidencialidad y supervisión se aplican directamente a un recepcionista con IA.",
+      "paragraphs": [
+        "Competencia (Regla 1.1). La [Opinión 512](https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf) dice que los abogados no necesitan convertirse en expertos en IA, pero deben entender razonablemente lo que una herramienta puede y no puede hacer. Para la admisión, eso significa saber cómo decide el sistema escalar y con qué frecuencia escucha mal nombres, fechas y lugares.",
+        "Confidencialidad (Regla 1.6, con la Regla 1.18(b) que extiende una protección similar a los clientes potenciales). Antes de que la información entre en una herramienta de IA generativa, el abogado debe sopesar el riesgo de revelación dentro y fuera del bufete. Para las herramientas de autoaprendizaje, la opinión concluye que se requiere el consentimiento informado del cliente antes de introducir información relativa a una representación, y que un consentimiento genérico en una carta de encargo no basta. Eso convierte «¿entrena el proveedor modelos con los datos de nuestros llamantes?» en la primera pregunta de diligencia, no en la última.",
+        "Supervisión (Reglas 5.1 y 5.3). Los abogados gestores deben establecer políticas claras sobre el uso permitido de la IA y formar al personal. Para los proveedores externos, la opinión remite a orientaciones anteriores sobre la nube y la externalización: comprueba las condiciones de seguridad, conservación y responsabilidad del proveedor, y asegúrate de que te avisarían de una brecha.",
+        "Las notas a pie de página de la opinión también citan la Opinión Ética 24-1 del Colegio de Abogados de Florida, que trata los chatbots según las normas de Florida contra la publicidad engañosa o indebidamente manipuladora. Los bufetes de Florida deberían leer ambas juntas."
+      ]
+    },
+    {
+      "heading": "¿Cómo debería funcionar un flujo de llamada de admisión por lesiones personales?",
+      "definition": "Un buen flujo de admisión recoge justo lo suficiente para hacer una comprobación de conflictos y decidir si devolver la llamada, señala a una persona todo lo sensible al tiempo y reserva el siguiente paso. No intenta evaluar el caso.",
+      "paragraphs": [
+        "La [Regla Modelo 1.18](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_18_duties_of_prospective_client/) trata a cualquiera que consulte a un abogado sobre la posibilidad de formar una relación cliente-abogado como cliente potencial, y prohíbe al abogado usar o revelar lo que aprendió aunque no siga ninguna representación. El comentario de la regla aconseja limitar la consulta inicial a lo que razonablemente parezca necesario para decidir si aceptar el asunto. Un flujo de IA debería seguir la misma disciplina.",
+        "El comentario también dice que una consulta es más probable cuando un abogado invita a dar información sin advertencias claras que limiten las obligaciones del abogado. Una declaración breve y sencilla al inicio de la llamada hace un trabajo real.",
+        "Fíjate en lo que el flujo siguiente deja fuera: descripciones detalladas de las lesiones, quién tuvo la culpa, detalles del tratamiento y lo que dijo el otro conductor. Eso pertenece a la consulta, después de resolver los conflictos. Recogerlo antes añade riesgo según la Regla 1.18 sin mejorar la decisión de devolución de llamada."
+      ],
+      "table": {
+        "caption": "Un flujo de admisión por lesiones personales para un recepcionista con IA",
+        "headers": ["Paso", "Qué hace la IA", "Traspasar a una persona cuando"],
+        "rows": [
+          [
+            "1. Saludo y revelaciones",
+            "Nombra el bufete, dice que es un asistente automatizado, dice que la llamada puede grabarse y que no puede dar asesoramiento jurídico",
+            "El llamante pide una persona u objeta a la grabación"
+          ],
+          [
+            "2. Motivo de la llamada",
+            "Clasifica el asunto: accidente de coche, camión, resbalón y caída, lesión laboral, otro",
+            "El asunto está fuera de tus áreas de práctica"
+          ],
+          [
+            "3. Datos de contacto",
+            "Nombre, número de devolución de llamada, idioma preferido y mejor hora para llamar",
+            "El llamante no puede hablar con seguridad ahora mismo"
+          ],
+          [
+            "4. Campos para la comprobación de conflictos",
+            "Nombres de las demás personas, empresas y aseguradoras implicadas, hasta donde sabe el llamante",
+            "El llamante nombra a un cliente actual o al propio bufete"
+          ],
+          [
+            "5. Hechos mínimos del incidente",
+            "Fecha, ciudad y estado del incidente, y si ya tiene abogado",
+            "La fecha es lo bastante antigua como para que un plazo pueda estar cerca, o el llamante ya está representado"
+          ],
+          [
+            "6. Señales de urgencia",
+            "Pregunta si alguien sigue en el hospital y si una aseguradora se ha puesto en contacto con ellos",
+            "Cualquier sí, o cualquier señal de angustia o peligro"
+          ],
+          [
+            "7. Reserva",
+            "Ofrece huecos de consulta de la agenda del abogado",
+            "Ningún hueco encaja dentro de tu promesa de devolución de llamada"
+          ],
+          [
+            "8. Confirmación",
+            "Lee en voz alta los detalles y la hora de devolución de llamada; envía un mensaje de texto solo si el llamante acepta",
+            "El llamante discute un detalle"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Guiones de barreras de protección: revelaciones, no asesoramiento, escalado",
+      "definition": "Las barreras de protección son las frases exactas que el asistente utiliza en los momentos de riesgo, además de los desencadenantes que derivan una llamada a una persona. Escríbelas, pruébalas y haz que un abogado las apruebe.",
+      "paragraphs": [
+        "Utiliza esto como lista de comprobación inicial. Ajusta la redacción a las normas de tu estado y a la voz de tu bufete, y mantén la versión aprobada bajo control de cambios para que nadie edite la instrucción a la ligera."
+      ],
+      "bullets": [
+        "Apertura: «Gracias por llamar a [NOMBRE DEL BUFETE]. Soy un asistente automatizado y esta llamada puede grabarse. Puedo tomar tus datos y reservar una hora con nuestro equipo, pero no puedo dar asesoramiento jurídico.»",
+        "Límite del alcance: «Para ver si podemos ayudarte, solo necesito unos datos básicos por ahora. Un abogado repasará el resto contigo.»",
+        "Desviación del asesoramiento: «No puedo decirte si tienes un caso ni cuánto puede valer. Un abogado revisará tu información y te llamará antes de las [HORA].»",
+        "Emergencia: «Si tú u otra persona estáis en peligro o necesitáis ayuda médica ahora mismo, cuelga y llama al 911.»",
+        "Desencadenantes de escalado: el llamante pide una persona dos veces, menciona un plazo o una fecha judicial, ya tiene abogado, es una aseguradora o la parte contraria, parece angustiado, o el sistema tiene poca confianza en lo que escuchó.",
+        "Cierre: lee en voz alta el nombre, el número, el tipo de asunto y la hora de devolución de llamada, y promete solo una ventana de devolución que el bufete cumpla de forma fiable."
+      ],
+      "subsections": [
+        {
+          "heading": "Cómo suena un buen intercambio",
+          "paragraphs": [
+            "Una llamada breve e ilustrativa, escrita tal como programamos los casos de prueba. El punto es la forma: reconocer, rechazar la pregunta jurídica, recoger lo mínimo, señalar la urgencia, confirmar."
+          ],
+          "bullets": [
+            "Llamante: «La semana pasada me chocaron por detrás y el seguro del otro conductor no deja de llamarme. ¿Tengo un caso?»",
+            "Asistente: «Siento que te haya pasado. No puedo decirte si tienes un caso, pero puedo ponerte en contacto con un abogado que sí pueda. ¿Cuál es tu nombre y el mejor número para localizarte?»",
+            "El asistente pide después el nombre y la aseguradora del otro conductor si se conocen, la fecha y la ciudad del accidente, y si el llamante ya tiene abogado.",
+            "Asistente: «¿Sigue alguien en el hospital, y te ha pedido una compañía de seguros una declaración grabada?» Según las normas del bufete en este ejemplo, un sí a cualquiera de las dos marca el lead para una devolución de llamada el mismo día.",
+            "El asistente lee en voz alta los detalles, confirma la ventana de devolución de llamada y pide permiso antes de enviar un mensaje de texto de confirmación."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Grabación de llamadas y consentimiento: lo que exige la ley",
+      "definition": "La ley federal permite grabar una llamada cuando una parte consiente, pero algunos estados exigen el consentimiento de todas las partes, y las llamadas salientes con voz de IA necesitan un consentimiento expreso previo según la TCPA. Revelarlo al inicio de cada llamada entrante es la forma más sencilla de cubrir la norma más estricta.",
+      "paragraphs": [
+        "La ley federal de escuchas, [18 U.S.C. 2511(2)(d)](https://www.law.cornell.edu/uscode/text/18/2511), hace lícita la grabación cuando la persona que graba es parte de la llamada o una parte ha consentido, a menos que el propósito sea delictivo o ilícito.",
+        "Algunos estados son más estrictos. El [Código Penal de California 632](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=632) prohíbe grabar una comunicación confidencial sin el consentimiento de todas las partes. Los llamantes por lesiones describen habitualmente detalles médicos que esperan que sigan siendo privados, así que trata las llamadas de admisión como confidenciales e informa a cada llamante sobre la grabación por adelantado.",
+        "Las llamadas salientes son una cuestión aparte. En una resolución declarativa de febrero de 2024, la [FCC confirmó](https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf) que las restricciones de la Ley de Protección al Consumidor Telefónico sobre las llamadas de «voz artificial o pregrabada» abarcan las tecnologías actuales de IA que generan voces humanas. Esas llamadas necesitan el consentimiento expreso previo de la persona llamada, a menos que se aplique una exención. Si tu sistema hace llamadas de devolución o de recordatorio, pide ese consentimiento durante la llamada entrante y registra la respuesta."
+      ]
+    },
+    {
+      "heading": "Diligencia debida con el proveedor: qué preguntar antes de firmar",
+      "paragraphs": [
+        "La Opinión 512 toma su lista de comprobación de proveedores de orientaciones anteriores sobre computación en la nube y externalización. Conviértela en preguntas escritas y conserva las respuestas en archivo. Ese registro forma parte de demostrar una supervisión razonable si algo sale mal.",
+        "Después pon a prueba las respuestas. Pide un número de pruebas, llámalo con tu propio guion de prueba, solicita la grabación y la transcripción, elimínalas y pide confirmación de que también han desaparecido de las copias de seguridad. Cómo gestiona un proveedor esa petición te dice más que su presentación comercial."
+      ],
+      "table": {
+        "caption": "Preguntas de diligencia debida para un proveedor de recepcionista con IA",
+        "headers": ["Pregunta", "Por qué importa"],
+        "rows": [
+          [
+            "¿Entrenáis o ajustáis modelos con los datos de nuestras llamadas?",
+            "La Opinión 512 vincula su conclusión sobre el consentimiento informado a las herramientas de autoaprendizaje"
+          ],
+          [
+            "¿Cuánto tiempo se conservan las grabaciones y las transcripciones, y podemos fijarlo nosotros?",
+            "La 512 dice que hay que comprobar si un proveedor conserva información antes y después de que termine el servicio"
+          ],
+          [
+            "¿Reclamáis algún derecho sobre nuestros datos?",
+            "La 512 señala a los proveedores que afirman derechos de propiedad sobre la información enviada"
+          ],
+          [
+            "¿Quién de tu empresa puede acceder a las grabaciones, y queda registrado el acceso?",
+            "La confidencialidad depende de quién puede ver los datos, no solo del cifrado"
+          ],
+          [
+            "¿Nos avisaréis de una brecha o de una citación por nuestros datos?",
+            "La 512 enumera el aviso de una brecha o de una notificación judicial entre sus comprobaciones"
+          ],
+          [
+            "¿Cuál es tu límite de responsabilidad?",
+            "La 512 dice que hay que investigar los límites de la responsabilidad del proveedor"
+          ],
+          [
+            "¿Dónde se almacenan y procesan los datos?",
+            "Afecta a tu revisión de seguridad y a cualquier restricción específica del cliente"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Integraciones: agenda, CRM de admisión y seguimiento",
+      "definition": "Un recepcionista con IA solo es tan útil como el registro que deja. Asigna cada pregunta de admisión a un campo de tu CRM antes de salir en directo.",
+      "paragraphs": [
+        "Muchos bufetes de lesiones personales ya gestionan la admisión mediante un CRM jurídico como Clio Grow o Lawmatics, o una plataforma general como GoHighLevel. El recepcionista debería crear o actualizar un lead allí, adjuntar la transcripción y la grabación, fijar el tipo de asunto y las señales, y asignar la devolución de llamada a una persona con nombre. La reserva de agenda necesita sus propios límites: solo los huecos que los abogados han abierto para consultas, un margen después de cada llamada y ninguna doble reserva.",
+        "El seguimiento es donde la mayoría de los sistemas de admisión tienen fugas. Nuestra guía para [automatizar el seguimiento de leads](/blog/automate-lead-follow-up) cubre las secuencias de mensajes de texto y correo que se ejecutan después de la llamada, y el [seguimiento de conversiones fuera de línea](/blog/offline-conversion-tracking-service-business) muestra cómo devolver los resultados de los casos firmados a tus plataformas publicitarias, para que puedas ver qué campañas producen clientes y no solo llamadas.",
+        "Campos que merece la pena asignar desde el primer día:"
+      ],
+      "bullets": [
+        "Nombre del llamante, número de devolución de llamada e idioma preferido",
+        "Tipo de asunto y fecha del incidente",
+        "Partes contrarias y aseguradoras para la comprobación de conflictos",
+        "Señales: representado en otro sitio, posible plazo, hospitalización, angustia",
+        "Estado del consentimiento para grabación, mensajes de texto y cualquier devolución de llamada con voz de IA",
+        "Transcripción, enlace a la grabación y el resumen del asistente, etiquetado como generado por IA, algo que la Opinión 512 sugiere como práctica de formación para el resultado de la IA generativa almacenado"
+      ]
+    },
+    {
+      "heading": "¿Qué deberías medir después del lanzamiento?",
+      "definition": "Mide si el asistente lleva a las personas cualificadas hasta un abogado más rápido, no cuántas llamadas responde.",
+      "paragraphs": [
+        "Establece primero una línea de base. Recupera un mes de registros de llamadas antes del lanzamiento para que la tasa de respuesta por hora y el tiempo hasta la devolución de llamada tengan algo con lo que compararse; sin eso, cada mejora es una suposición.",
+        "Revisa una muestra de transcripciones cada semana durante el primer mes. Buscas dos tipos de fallo: llamadas que debería haber escalado y no escaló, y momentos en los que se desvió hacia el asesoramiento. Arregla la instrucción o el flujo, y después vuelve a probar antes de que el cambio salga en directo."
+      ],
+      "bullets": [
+        "Tasa de respuesta por hora del día, antes y después del lanzamiento",
+        "Proporción de llamadas escaladas, y si cada escalado estaba justificado",
+        "Consultas cualificadas reservadas por semana",
+        "Tiempo desde la primera llamada hasta la devolución de llamada del abogado",
+        "Errores de admisión detectados en la revisión humana: nombres, fechas o tipos de asunto equivocados",
+        "Quejas de los llamantes y peticiones de hablar con una persona"
+      ]
+    },
+    {
+      "heading": "¿Deberías construir o comprar un recepcionista con IA?",
+      "definition": "Compra un producto específico para el sector jurídico cuando tu admisión sea estándar y quieras lanzar rápido. Construye o personaliza cuando necesites tu propio flujo de llamadas, tus propios campos de CRM y control sobre adónde van los datos.",
+      "paragraphs": [
+        "Para hacerte una idea de lo que cuesta construir y operar una IA conversacional a medida, consulta nuestro desglose de los [costes de un chatbot con IA para pequeñas empresas](/blog/ai-chatbot-cost-small-business). Si quieres ayuda para diseñar el flujo o construir sobre tu propia pila, ese es el trabajo que hace nuestro [equipo de soluciones de IA](/services/ai-solutions)."
+      ],
+      "table": {
+        "caption": "Construir o comprar: un recepcionista con IA para un bufete",
+        "headers": ["Factor", "Comprar un producto estándar", "Construir o personalizar"],
+        "rows": [
+          ["Tiempo de lanzamiento", "Más rápido", "Más lento; necesita diseño y pruebas"],
+          [
+            "Control del flujo de llamadas",
+            "Limitado a las opciones del proveedor",
+            "Control total sobre las preguntas y el escalado"
+          ],
+          [
+            "Tratamiento de datos",
+            "Condiciones del proveedor, a menudo difíciles de negociar",
+            "Tú eliges proveedores, conservación y almacenamiento"
+          ],
+          [
+            "Integración con el CRM",
+            "Preconstruida para herramientas populares",
+            "Asignada a tus campos exactos"
+          ],
+          [
+            "Coste continuo",
+            "Suscripción fijada por el proveedor",
+            "Alojamiento, uso del modelo y mantenimiento"
+          ],
+          [
+            "Quién arregla los problemas",
+            "Cola de soporte del proveedor",
+            "Tu desarrollador o estudio"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Antes de que cualquier línea de admisión con IA salga en directo, escribimos un conjunto de llamadas de prueba diseñadas para romperla: un llamante que ya tiene abogado, uno que pregunta cuánto vale su caso, uno que describe una emergencia, uno que solo habla español y uno que resulta ser la aseguradora. Un abogado escucha las grabaciones y da su aprobación antes de que lleguen llamantes reales."
+      }
+    }
+  ],
+  "disclosure": "Pixel2Tech es un estudio de diseño y desarrollo en Lahore, Pakistán, y construye el tipo de sistemas de admisión con IA que se tratan aquí.",
+  "keyTakeaways": [
+    "Un recepcionista con IA puede responder, clasificar y reservar, pero no debe dar asesoramiento jurídico, valorar un caso ni prometer representación. Deriva a una persona todo lo que sea sensible a los plazos.",
+    "La Opinión Formal 512 de la ABA (29 de julio de 2024) aplica los deberes de competencia, confidencialidad, comunicación y supervisión a la IA generativa. Lee las condiciones y la política de privacidad del proveedor antes de introducir la información de los llamantes.",
+    "Los llamantes son clientes potenciales según la Regla Modelo 1.18, así que recoge solo lo que necesitas para comprobar conflictos y decidir si aceptas el asunto.",
+    "El consentimiento para grabar varía. La ley federal permite el consentimiento de una parte, pero California exige el consentimiento de todas las partes para grabar comunicaciones confidenciales. Revela la grabación al inicio de cada llamada.",
+    "Las llamadas salientes con voz de IA están sujetas a la TCPA. La FCC confirmó en febrero de 2024 que las voces generadas por IA cuentan como voces artificiales que necesitan un consentimiento expreso previo."
+  ],
+  "faqs": [
+    {
+      "a": "Puede serlo, si el bufete cumple los deberes que se aplican a cualquier miembro del personal o proveedor. La Opinión Formal 512 de la ABA dice que los abogados que utilizan IA generativa deben entender la herramienta, proteger la información confidencial, supervisar su uso y leer las condiciones del proveedor. Para la admisión, eso significa limitar lo que el asistente recoge, mantenerlo alejado del asesoramiento jurídico y revisar su trabajo. Consulta también las opiniones éticas de tu estado.",
+      "q": "¿Es ético que un bufete utilice un recepcionista con IA?"
+    },
+    {
+      "a": "No debería. El asesoramiento requiere criterio jurídico, y un recepcionista, humano o de IA, no está en posición de darlo. Programa al asistente para que rechace preguntas sobre el valor del caso, la culpa o la estrategia y prometa una llamada de un abogado en un plazo indicado. Pon a prueba esas desviaciones con las frases que los llamantes utilizan de verdad, como «¿Tengo un caso?» o «¿Debería firmar esto?».",
+      "q": "¿Puede un recepcionista con IA dar asesoramiento jurídico?"
+    },
+    {
+      "a": "No encontramos una única norma nacional para las llamadas entrantes, y las normas estatales varían, así que trata la revelación como la opción por defecto. La Regla Modelo 7.1 de la ABA prohíbe las comunicaciones engañosas sobre los servicios de un abogado, y un llamante que cree que habló con un auxiliar jurídico cuando habló con un software puede sentirse engañado. Para las llamadas salientes con voz de IA, la FCC ha confirmado que la TCPA exige un consentimiento expreso previo.",
+      "q": "¿Hay que decir a los llamantes que están hablando con una IA?"
+    },
+    {
+      "a": "Recoge los nombres de las demás personas, empresas y aseguradoras implicadas y los pasa a tu proceso de conflictos. No resuelve los conflictos por sí mismo. Siguiendo el comentario a la Regla Modelo 1.18, debería recoger solo lo necesario para comprobar los conflictos y decidir si aceptar el asunto, para que el bufete no absorba información descalificante de alguien a quien no puede representar.",
+      "q": "¿Cómo gestiona un recepcionista con IA las comprobaciones de conflictos?"
+    },
+    {
+      "a": "No debería configurarse para eso. Gestiona el volumen y los horarios: llamadas fuera de horario, desbordamiento y primeras preguntas coherentes. Las personas siguen gestionando los escalados, las llamadas emotivas, las decisiones sobre conflictos y la propia consulta. Según las Reglas Modelo 5.1 y 5.3, los abogados siguen siendo responsables de supervisar el sistema y al personal que trabaja con él, así que alguien del bufete tiene que ser responsable de su rendimiento.",
+      "q": "¿Sustituirá un recepcionista con IA a mi equipo de admisión?"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Coste de un chatbot con IA para pequeñas empresas",
+      "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "Automatizar el seguimiento de leads",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Seguimiento de conversiones fuera de línea para empresas de servicios",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Coste de un vídeo explicativo para bufetes",
+      "to": "/blog/law-firm-explainer-video-cost"
+    },
+    {
+      "label": "Soluciones de IA",
+      "to": "/services/ai-solutions"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
+      "label": "Comité Permanente de Ética de la ABA: Opinión Formal 512, Herramientas de Inteligencia Artificial Generativa (29 de julio de 2024)"
+    },
+    {
+      "href": "https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_18_duties_of_prospective_client/",
+      "label": "American Bar Association: Regla Modelo 1.18, Deberes hacia el cliente potencial"
+    },
+    {
+      "href": "https://www.law.cornell.edu/uscode/text/18/2511",
+      "label": "Cornell Law School LII: 18 U.S. Code 2511"
+    },
+    {
+      "href": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=632",
+      "label": "California Legislative Information: Código Penal, Sección 632"
+    },
+    {
+      "href": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+      "label": "Resolución declarativa FCC 24-17: tecnologías de IA y la TCPA (febrero de 2024)"
+    }
+  ],
+  "cta": {
+    "body": "Envíanos tus preguntas actuales de admisión y tu configuración fuera de horario. Trazaremos un flujo de llamadas con reglas de escalado y los campos del CRM que debería rellenar, elijas la herramienta que elijas.",
+    "title": "¿Quieres que revisemos tu flujo de llamadas de admisión antes de elegir un proveedor?"
+  },
+  "keywords": [
+    "recepcionista con IA para bufetes",
+    "admisión jurídica con IA",
+    "servicio de contestador con IA para abogados",
+    "admisión según la Opinión Formal 512 de la ABA",
+    "recepcionista virtual para bufetes",
+    "admisión con IA para bufetes de lesiones personales",
+    "contestador fuera de horario para bufetes"
+  ],
+  "translationMethod": "machine"
+}

@@ -1,0 +1,159 @@
+{
+  "kind": "article",
+  "path": "/blog/ai-risks-digital-marketing-brand-protection",
+  "nav": "Riesgos de la IA en marketing y protección de la marca",
+  "title": "Lista de comprobación de marketing con IA: riesgos y protección de la marca",
+  "description": "Una lista de comprobación práctica para un marketing asistido por IA más seguro: protege los datos de los clientes, revisa los resultados, reduce el sesgo y establece controles de aprobación claros.",
+  "heading": "Lista de comprobación de marketing con IA: riesgos y protección de la marca",
+  "intro": "Una lista de comprobación práctica para un marketing asistido por IA más seguro: protege los datos de los clientes, revisa los resultados, reduce el sesgo y establece controles de aprobación claros.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "La IA puede acelerar el trabajo de marketing, pero sigue necesitando barreras de protección",
+      "paragraphs": [
+        "La IA puede ayudar a un equipo de marketing a resumir investigaciones, redactar variaciones de campañas, organizar los comentarios de los clientes y explorar direcciones creativas. También puede producir afirmaciones inexactas, exponer información sensible, repetir el sesgo de su material de origen o publicar textos que no suenan como la marca. El resultado puede parecer pulido y aun así ser erróneo, estar mal dirigido o no estar en sintonía con las expectativas del cliente.",
+        "La pregunta práctica no es si la IA tiene cabida en el marketing. Es qué tareas son apropiadas para ella, qué información puede utilizar, quién comprueba el resultado y qué ocurre si algo sale mal. Trata la IA como una parte de un flujo de trabajo de marketing, con criterio humano y una responsabilidad clara en los puntos donde importan la precisión, la privacidad y la confianza en la marca."
+      ]
+    },
+    {
+      "heading": "Traza el uso de la IA antes de añadir otra herramienta",
+      "paragraphs": [
+        "Empieza enumerando dónde ya interviene la IA. Un equipo puede utilizar un asistente de redacción, la optimización automatizada de una plataforma publicitaria, un chatbot, un generador de diseños o una función de gestión de relaciones con los clientes sin pensar en ellos como un sistema conectado. Para cada uso, registra la tarea, la herramienta, los datos que recibe, las personas que pueden acceder a ella y la persona responsable de revisar su resultado.",
+        "Este mapa ayuda a una empresa a detectar herramientas duplicadas, compartición de datos no aprobada y lagunas en la revisión. También da al equipo una base para decidir qué usos son de bajo riesgo y cuáles merecen controles más estrictos. El [Perfil de Gestión de Riesgos de la IA Generativa](https://www.nist.gov/itl/ai-risk-management-framework) del NIST ofrece un marco voluntario para identificar y gestionar los riesgos a lo largo del ciclo de vida de los sistemas de IA generativa."
+      ]
+    },
+    {
+      "heading": "Protege los datos de clientes y de campañas",
+      "paragraphs": [
+        "El trabajo de marketing puede implicar listas de clientes, conversaciones de soporte, ofertas no publicadas, rendimiento de campañas, planes de negocio y credenciales de cuentas. No pegues información sensible en una herramienta pública de IA solo porque haga más cómoda una instrucción. Comprueba las condiciones del proveedor, los ajustes de acceso, las opciones de conservación y las políticas de uso de datos antes de añadirla a un flujo de trabajo.",
+        "Utiliza la información mínima necesaria para la tarea. Sustituye los nombres y los identificadores directos por ejemplos o registros sintéticos cuando sea posible, y restringe el acceso a las cuentas a las personas que lo necesitan. La Oficina del Comisionado de Información del Reino Unido explica que la minimización de datos sigue aplicándose cuando las organizaciones utilizan IA: identifica el propósito y utiliza solo la información personal que sea adecuada, relevante y necesaria para él. [Guía de la ICO sobre IA y minimización de datos](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai)."
+      ],
+      "bullets": [
+        "Mantén los datos de clientes, las contraseñas y los detalles privados de las campañas fuera de las instrucciones no aprobadas.",
+        "Utiliza un acceso basado en roles y retira el acceso cuando termine la relación con un miembro del equipo o una agencia.",
+        "Documenta qué herramientas procesan información personal o confidencial y por qué."
+      ]
+    },
+    {
+      "heading": "Trata el contenido de IA como un borrador sin verificar",
+      "paragraphs": [
+        "Las herramientas generativas pueden producir textos plausibles que contienen detalles inventados, comparaciones engañosas o afirmaciones que la empresa no puede fundamentar. Antes de publicar, comprueba los nombres, los detalles de producto, los precios, las afirmaciones de rendimiento, los testimonios y cualquier declaración sobre los competidores. Verifica que las imágenes y otros recursos creativos sean adecuados para el uso previsto y que el equipo tenga los derechos o las licencias que necesita.",
+        "Una revisión útil asigna un responsable a cada afirmación significativa. Mantén una fuente junto a los hechos que necesitan pruebas, y asegúrate de que el texto final refleja la oferta real. No permitas que un modelo invente citas de clientes, resultados, avales o credenciales. Si el equipo no puede verificar una afirmación, elimínala o reescríbela con precisión."
+      ],
+      "bullets": [
+        "Comprueba las afirmaciones factuales, de precios y comparativas frente a una fuente autorizada.",
+        "Confirma que los testimonios y los ejemplos de clientes son reales y están aprobados para su uso.",
+        "Revisa las imágenes generadas en busca de detalles engañosos, estereotipos y coherencia con la marca."
+      ]
+    },
+    {
+      "heading": "Comprueba cómo afectan la segmentación y la automatización a las distintas personas",
+      "paragraphs": [
+        "La segmentación automatizada y la entrega de anuncios pueden determinar quién ve un mensaje, quién queda excluido y qué oferta recibe. Los datos históricos pueden reflejar lagunas pasadas o patrones injustos. Una campaña puede, por tanto, rendir bien en una métrica estrecha y a la vez llegar a las personas de forma desigual o reforzar suposiciones sobre un grupo.",
+        "Revisa las definiciones de público, las exclusiones, las variaciones creativas y los resultados de la campaña en los segmentos relevantes. Pregúntate si la segmentación es apropiada para el producto y si el equipo puede explicar por qué se incluye a una persona. Cuando un sistema automatizado toma una decisión significativa, mantén a una persona capaz de investigar y corregir los problemas. La [guía de la ICO sobre equidad en la IA](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/) ofrece consideraciones para las organizaciones que utilizan datos personales en sistemas de IA."
+      ]
+    },
+    {
+      "heading": "Protege las herramientas conectadas y los flujos de trabajo de IA",
+      "paragraphs": [
+        "Una función de IA conectada al correo electrónico, la analítica, las cuentas publicitarias o un CRM puede tener permiso para leer o cambiar información importante. Da a las integraciones solo el acceso que necesitan, separa las pruebas de las campañas reales y exige aprobación antes de acciones de alto impacto, como enviar un mensaje a un público amplio o cambiar un presupuesto sustancial.",
+        "La seguridad también incluye lo que el modelo lee de fuentes externas. Un documento, una página web o un mensaje de un cliente pueden contener instrucciones diseñadas para manipular un sistema de IA conectado. OWASP describe la inyección de instrucciones como un riesgo que puede conducir a acciones no deseadas o a una revelación, según el diseño y los permisos del sistema. Consulta la [guía de OWASP de 2025 sobre inyección de instrucciones](https://genai.owasp.org/llmrisk/llm01-prompt-injection/). No trates una instrucción que le dice al modelo que se comporte de forma segura como sustituto de los controles de acceso y las salvaguardas de la aplicación."
+      ],
+      "bullets": [
+        "Utiliza los permisos más limitados disponibles para las integraciones y las cuentas de servicio.",
+        "Exige que una persona apruebe las acciones externas que podrían afectar a los clientes o al gasto.",
+        "Prueba los flujos de trabajo con datos realistas pero no sensibles antes de conectar cuentas reales."
+      ]
+    },
+    {
+      "heading": "Mantén la voz de marca y la confianza del cliente en manos humanas",
+      "paragraphs": [
+        "Una marca es más que un conjunto de adjetivos en una instrucción. Incluye las promesas que hace una empresa, la forma en que gestiona una queja, lo que elige no decir y la coherencia con la que trata a las personas. La IA puede ayudar a generar opciones, pero una persona que entienda la marca debería elegir y editar el mensaje final.",
+        "Crea una guía breve con el lenguaje aprobado, los datos de producto, los públicos, ejemplos de tono y afirmaciones que evitar. Utilízala para revisar el trabajo asistido por IA en correos, publicaciones sociales, anuncios y respuestas de chatbot. Para la automatización orientada al cliente, deja claro cómo puede alguien llegar a una persona cuando el sistema no puede resolver la petición."
+      ]
+    },
+    {
+      "heading": "Prepara una respuesta para errores e incidentes",
+      "paragraphs": [
+        "Incluso un proceso de revisión bien diseñado puede pasar algo por alto. Decide de antemano quién puede pausar una campaña automatizada, desactivar una conexión, corregir una afirmación pública, avisar a los equipos afectados e investigar una posible exposición de datos. Mantén un registro de la herramienta, la instrucción o la versión del flujo de trabajo y de las aprobaciones necesarias para entender qué ocurrió.",
+        "Después de un incidente, arregla el problema inmediato y actualiza el proceso que lo permitió. Una publicación engañosa puede señalar un paso poco claro de aprobación de afirmaciones; un problema de compartición de datos puede señalar una falta de orientación sobre el proveedor o de controles de acceso. Trata estos eventos como retroalimentación para el sistema operativo que rodea a la IA, no solo como un error de contenido aislado."
+      ]
+    },
+    {
+      "heading": "Crea una rutina práctica de revisión de la IA",
+      "paragraphs": [
+        "Un equipo pequeño no necesita un gran departamento de gobernanza para utilizar la IA con más cuidado. Sí necesita reglas claras y proporcionadas al trabajo. Escribe qué herramientas están aprobadas, qué datos están prohibidos, quién revisa el contenido público y qué acciones requieren una segunda aprobación. Revisa las reglas cuando una herramienta añada nuevas funciones o el equipo cambie la forma de utilizar el sistema.",
+        "Empieza con un flujo de trabajo limitado, mide si mejora el trabajo y revisa tanto los beneficios como los errores. La IA debería hacer un proceso más útil para las personas a las que sirve. Si el equipo no puede explicar qué información entra, qué resultado sale y quién es el responsable, haz una pausa y aclara el flujo de trabajo antes de ampliarlo."
+      ]
+    }
+  ],
+  "disclosure": "Este artículo es orientación general de marketing y operativa, no asesoramiento jurídico, de privacidad ni de ciberseguridad. Los requisitos dependen de tu ubicación, tus datos y tu caso de uso; obtén asesoramiento cualificado cuando lo necesites.",
+  "keyTakeaways": [
+    "Trata el resultado de la IA como un borrador que necesita contexto, verificación y un aprobador humano responsable.",
+    "Comparte solo los datos que una tarea necesita, y comprueba cómo almacena y utiliza esos datos cada proveedor de IA.",
+    "Establece controles de acceso, aprobaciones, voz de marca, impacto en el público y respuesta a incidentes antes de ampliar el uso de la IA."
+  ],
+  "faqs": [
+    {
+      "a": "Entre los riesgos habituales están las afirmaciones inexactas, la exposición de datos personales o confidenciales, una segmentación injusta del público, integraciones inseguras, medios sintéticos engañosos y contenido que entra en conflicto con la marca. Qué riesgos importan más depende de la herramienta, los datos y la campaña.",
+      "q": "¿Cuáles son los principales riesgos de usar la IA en el marketing digital?"
+    },
+    {
+      "a": "Solo después de comprobar las condiciones de la herramienta, el tratamiento de datos, la conservación, los controles de acceso y las obligaciones del equipo. Utiliza la información mínima necesaria y evita enviar datos personales o confidenciales a herramientas que no hayan sido aprobadas para ese fin.",
+      "q": "¿Puede un equipo de marketing introducir datos de clientes en una herramienta de IA?"
+    },
+    {
+      "a": "Sí. Un revisor responsable debería verificar las afirmaciones factuales y de producto, evaluar el tono y el impacto en el público, y confirmar que el contenido final está aprobado para su publicación. Las afirmaciones o campañas de alto impacto pueden necesitar una revisión adicional.",
+      "q": "¿Debería una persona revisar el texto de marketing generado por IA?"
+    },
+    {
+      "a": "Revisa la configuración y los resultados del público en los grupos relevantes, cuestiona las exclusiones y los indicadores indirectos, y comprueba si la campaña puede explicarse y corregirse. No des por hecho que una herramienta es justa simplemente porque automatiza la segmentación.",
+      "q": "¿Cómo puede una empresa reducir el sesgo en la publicidad asistida por IA?"
+    },
+    {
+      "a": "Ninguna instrucción puede garantizar ese resultado. Utiliza controles de acceso a nivel de aplicación, minimiza los datos sensibles, limita las herramientas conectadas y exige aprobación para las acciones con consecuencias. La seguridad debería estar integrada en el sistema que lo rodea.",
+      "q": "¿Puede una instrucción a la IA evitar la inyección de instrucciones o las fugas de datos?"
+    },
+    {
+      "a": "Incluye las herramientas y los usos aprobados, los datos que no deben introducirse, la revisión de proveedores, las normas de acceso, los pasos de aprobación humana, la verificación de afirmaciones, los contactos para incidentes y un calendario para revisar la política. Adáptala a tus flujos de trabajo y a los requisitos aplicables.",
+      "q": "¿Qué debería incluir una política de marketing con IA?"
+    },
+    {
+      "a": "No. Ofrece orientación operativa general. Los requisitos varían según la jurisdicción, el tipo de datos y el caso de uso; consulta a profesionales cualificados en materia jurídica, de privacidad o de seguridad para asesoramiento sobre una campaña o un sistema concreto.",
+      "q": "¿Ofrece este artículo asesoramiento jurídico sobre IA o leyes de privacidad?"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Cómo cambia la IA el desarrollo de software",
+      "to": "/blog/can-ai-replace-developers"
+    },
+    {
+      "label": "Explora nuestros servicios de marketing digital",
+      "to": "/services"
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "label": "Marco de Gestión de Riesgos de IA del NIST y Perfil de IA Generativa"
+    },
+    {
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-should-we-assess-security-and-data-minimisation-in-ai",
+      "label": "Guía de la ICO del Reino Unido sobre seguridad de la IA y minimización de datos"
+    },
+    {
+      "href": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/how-do-we-ensure-fairness-in-ai/",
+      "label": "Guía de la ICO del Reino Unido sobre equidad en la IA"
+    },
+    {
+      "href": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "label": "Proyecto de Seguridad GenAI de OWASP: Inyección de instrucciones"
+    }
+  ],
+  "cta": {
+    "body": "Ayudamos a los equipos a conectar la estrategia, el contenido, el diseño y los sistemas digitales en torno a una experiencia de cliente clara.",
+    "title": "Haz que la IA sea útil sin perder la revisión humana"
+  },
+  "translationMethod": "machine"
+}
