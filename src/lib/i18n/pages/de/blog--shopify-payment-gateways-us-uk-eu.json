@@ -1,0 +1,276 @@
+{
+  "cta": {
+    "body": "Senden Sie uns das Land Ihres Shops, Ihren Shopify-Plan, Ihre Hauptmärkte und die Zahlungsmethoden, die Sie wollen. Wir empfehlen ein Setup, konfigurieren Shopify Payments, PayPal und BNPL und führen die Testbestellungen mit Ihnen durch, bevor Kunden es sehen.",
+    "title": "Lassen Sie Ihr Zahlungs-Setup vor dem Launch prüfen"
+  },
+  "description": "Shopify-Payments-Raten in USD, GBP und EUR, die zusätzliche Gebühr auf Gateways von Drittanbietern und wo PayPal, Klarna, Apple Pay, iDEAL und SCA für Ihren Shop passen.",
+  "disclosure": "Pixel2Tech ist ein Design- und Entwicklungsstudio in Lahore, Pakistan, das mit Kunden in den USA, Großbritannien und Europa arbeitet und die hier besprochenen Shopify-Setup-Dienste anbietet.",
+  "faqs": [
+    {
+      "a": "Für die meisten Shops ist es Shopify Payments, denn es vermeidet Shopifys Transaktionsgebühr für Drittanbieter, unterstützt Shop Pay und den Verkauf in mehreren Währungen und umfasst lokale europäische Methoden wie iDEAL und Bancontact. Fügen Sie PayPal und eine Buy-now-pay-later-Option hinzu. Verwenden Sie ein Karten-Gateway eines Drittanbieters nur, wenn Shopify Payments in Ihrem Land nicht verfügbar ist oder Ihr Geschäft nicht akzeptiert.",
+      "q": "Was ist das beste Zahlungs-Gateway für Shopify in den USA, Großbritannien und der EU?"
+    },
+    {
+      "a": "Stand September 2026 betragen die britischen Online-Raten für Standardkarten 2% + 25p auf Basic, 1,7% + 25p auf Grow, 1,5% + 25p auf Advanced und 1,3% + 25p auf Plus. American Express und internationale Karten kosten 3,1% + 25p auf Basic und fallen auf 2,3% + 25p auf Plus. Die Raten im Geschäft sind 1,7% bis 1,5% ohne Festgebühr.",
+      "q": "Wie viel berechnet Shopify Payments in Großbritannien?"
+    },
+    {
+      "a": "Ja. Bestellungen, die über ein Karten-Gateway eines Drittanbieters bezahlt werden, tragen eine Shopify-Transaktionsgebühr von 2% auf Basic, 1% auf Grow, 0,6% auf Advanced und 0,2% auf Plus, Stand September 2026, zusätzlich zur eigenen Gebühr des Gateways. Die Gebühr wird bei Rückerstattungen nicht zurückgegeben. Manuelle Methoden und PayPal Express Checkout, wenn Shopify Payments aktiv ist, sind ausgenommen.",
+      "q": "Berechnet Shopify eine Gebühr, wenn ich Shopify Payments nicht verwende?"
+    },
+    {
+      "a": "Nicht als separates Gateway in Ländern, in denen Shopify Payments verfügbar ist. Shopify Payments läuft auf Stripe, und Shopifys Hilfezentrum sagt, Stripe sei dort nicht separat gelistet, was die USA, Großbritannien und den größten Teil der EU abdeckt. In der Praxis gibt Ihnen die Aktivierung von Shopify Payments Stripes Verarbeitung innerhalb von Shopify, zu Shopifys Preisen.",
+      "q": "Kann ich Stripe direkt auf Shopify verwenden?"
+    },
+    {
+      "a": "Ja, aber nicht über Shopify Payments. Klarnas Shopify-Payments-Integration deckt Großbritannien und eine Liste europäischer Länder ab, nicht die USA. US-Shops installieren die Klarna-App aus dem Shopify App Store. Shopifys Klarna-Leitfaden vom August 2026 listet US-Gebühren von 3,29% bis 5,99% plus 30¢ pro Transaktion und $15 pro Streitfall.",
+      "q": "Können US-Shopify-Shops Klarna anbieten?"
+    },
+    {
+      "a": "Ja. Die starke Kundenauthentifizierung nach PSD2 gilt in der gesamten EEA und Großbritannien, und Online-Kartenzahlungen erfüllen sie über 3-D Secure. Shopify Payments wendet es automatisch an und nur, wenn die Bank des Kunden es verlangt. Wenn Sie ein Karten-Gateway eines Drittanbieters verwenden, bestätigen Sie, dass es 3-D Secure auf Shopify unterstützt, bevor Sie wechseln.",
+      "q": "Brauchen britische und EU-Shopify-Shops 3-D Secure?"
+    }
+  ],
+  "heading": "Die besten Shopify-Zahlungs-Gateways für Shops in den USA, Großbritannien & EU (2026)",
+  "internalLinks": [
+    {
+      "label": "WordPress- und Shopify-Dienste",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Wie viel ein Shopify-Shop kostet",
+      "to": "/blog/shopify-store-cost"
+    },
+    {
+      "label": "International auf Shopify verkaufen",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Shopify-Chargebacks und Betrug reduzieren",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    }
+  ],
+  "intro": "Shopify-Payments-Raten in USD, GBP und EUR, die zusätzliche Gebühr auf Gateways von Drittanbietern und wo PayPal, Klarna, Apple Pay, iDEAL und SCA für Ihren Shop passen.",
+  "keyTakeaways": [
+    "Für die meisten Shops in den USA, Großbritannien und der EU ist Shopify Payments das beste Haupt-Gateway: Es vermeidet Shopifys Transaktionsgebühr für Drittanbieter und gibt Ihnen Shop Pay, Verkauf in mehreren Währungen und lokale Zahlungsmethoden.",
+    "Stand September 2026 beginnen die Online-Kartenraten von Shopify Payments bei 2,9% + 30¢ auf Basic in den USA, 2% + 25p in Großbritannien und 2% + €0.25 (zzgl. MwSt.) in Irland und fallen auf höheren Plänen.",
+    "Wenn Sie stattdessen ein Karten-Gateway eines Drittanbieters verwenden, fügt Shopify 2% auf Basic, 1% auf Grow, 0,6% auf Advanced und 0,2% auf Plus hinzu, zusätzlich zur eigenen Gebühr des Gateways. Die Gebühr wird bei Rückerstattungen nicht zurückgegeben.",
+    "Fügen Sie PayPal und eine Buy-now-pay-later-Option zusätzlich zu Karten hinzu. Mit aktivem Shopify Payments trägt PayPal Express Checkout keine Shopify-Gebühr, aber PayPal berechnet weiterhin seine eigene Rate.",
+    "Britische und EU-Shops müssen 3-D Secure unter der starken Kundenauthentifizierung der PSD2 unterstützen. Shopify Payments handhabt dies automatisch; prüfen Sie es bei jedem Drittanbieter, bevor Sie wechseln."
+  ],
+  "keywords": [
+    "Shopify payment gateways",
+    "best payment gateway for Shopify",
+    "Shopify Payments fees UK",
+    "Shopify transaction fees",
+    "Shopify Payments rates Europe",
+    "Klarna Shopify",
+    "PayPal Shopify fees",
+    "Shopify iDEAL Bancontact"
+  ],
+  "kind": "article",
+  "nav": "Die besten Shopify-Zahlungs-Gateways für Shops in den USA, Großbritannien & EU (2026)",
+  "path": "/blog/shopify-payment-gateways-us-uk-eu",
+  "sections": [
+    {
+      "definition": "Für die meisten Shops in den USA, Großbritannien und der EU ist Shopify Payments das beste Shopify-Zahlungs-Gateway. Es vermeidet Shopifys Transaktionsgebühr für Drittanbieter von 2%, 1% oder 0,6% und gibt Ihnen Shop Pay, Verkauf in mehreren Währungen und lokale Methoden. Fügen Sie PayPal und eine Buy-now-pay-later-Option hinzu und verwenden Sie ein Karten-Gateway eines Drittanbieters nur, wenn Shopify Payments Ihr Geschäft nicht akzeptiert.",
+      "heading": "Welches Zahlungs-Gateway sollte ein Shopify-Shop in den USA, Großbritannien oder der EU verwenden?",
+      "paragraphs": [
+        "Shopify Payments ist in den USA, Großbritannien und den meisten EU-Ländern verfügbar, laut Shopifys [Liste unterstützter Länder](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) Stand September 2026. Die Slowakei ist die auffällige EU-Lücke, sodass Shops mit Sitz dort von Anfang an einen Drittanbieter brauchen.",
+        "Der Rest dieses Leitfadens behandelt, was jede Option pro Plan in Dollar, Pfund und Euro kostet, wo PayPal, Stripe und Klarna passen, welche lokalen europäischen Methoden Sie einschalten können und die britischen und EU-Regeln zur Kartenauthentifizierung, die den Checkout betreffen."
+      ]
+    },
+    {
+      "bullets": [
+        "Planpreise, monatlich abgerechnet: Basic $25, £25 oder €32; Grow $65, £65 oder €92; Advanced $399, £344 oder €384; Plus ab $2,300, £1,800 oder €2,100.",
+        "Jährlich abgerechnet kosten dieselben Pläne $19, $49 und $299 in den USA, £19, £49 und £259 in Großbritannien und €24, €69 und €289 in Irland pro Monat.",
+        "Die Kartenraten im Geschäft sind niedriger: 2,6% bis 2,4% + 10¢ in den USA, 1,7% bis 1,5% ohne Festgebühr in Großbritannien und Irland.",
+        "Ein grober Upgrade-Test: Auf britischen Standardkarten spart Grow 0,3 Punkte gegenüber Basic, oder £300 pro £100.000 Kartenumsatz, gegenüber £40 mehr pro Monat an Plangebühren bei monatlicher Abrechnung."
+      ],
+      "definition": "Shopify Payments berechnet einen Prozentsatz plus eine Festgebühr pro Online-Kartenzahlung, und die Rate sinkt, wenn Sie zu einem teureren Shopify-Plan wechseln.",
+      "heading": "Was kostet Shopify Payments auf jedem Plan?",
+      "paragraphs": [
+        "Die Raten unterscheiden sich je nach Markt. Die britischen und irischen Preisseiten veröffentlichen vollständige Ratentabellen, und wir verwenden Irland als EU-Beispiel, weil es in Euro und Englisch preist. Andere EU-Länder können leicht abweichen, also prüfen Sie die Preisseite Ihres eigenen Landes, bevor Sie budgetieren.",
+        "Shopifys US-Preisseite listet Planpreise auf, aber, als wir im September 2026 prüften, keine Kartenraten. Die US-Zahlen unten stammen aus Shopifys eigenem [Zahlungs-Gateway-Leitfaden vom Juni 2026](https://www.shopify.com/blog/ecommerce-payment-gateway). In den USA werden Geschäftskarten und alle American-Express-Karten als Premium-Karten bepreist, und Shopifys Hilfezentrum sagt, für internationale Karten gelte eine zusätzliche Gebühr."
+      ],
+      "table": {
+        "caption": "Online-Kartenraten von Shopify Payments nach Plan (Stand September 2026; Irland-Raten ohne MwSt.)",
+        "headers": [
+          "Plan",
+          "USA, Online-Karte",
+          "UK, Standardkarte",
+          "UK, Amex und international",
+          "Irland (EU), Standardkarte",
+          "Irland (EU), Amex und international"
+        ],
+        "rows": [
+          ["Basic", "2.9% + 30¢", "2% + 25p", "3.1% + 25p", "2% + €0.25", "3.1% + €0.25"],
+          ["Grow", "2.6% + 30¢", "1.7% + 25p", "2.7% + 25p", "1.7% + €0.25", "2.7% + €0.25"],
+          ["Advanced", "2.4% + 30¢", "1.5% + 25p", "2.5% + 25p", "1.5% + €0.25", "2.5% + €0.25"],
+          ["Plus", "Individuelle Raten", "1.3% + 25p", "2.3% + 25p", "1.4% + €0.25", "2.4% + €0.25"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Ausgenommen, wenn Sie Shopify Payments verwenden: Shopify Payments selbst, Shop Pay, Shop Pay Installments, PayPal Express Checkout und manuelle Methoden wie Banküberweisung oder Nachnahme.",
+        "Plus-Shops, die Shopify Payments als einzigen Anbieter verwenden, haben die Drittanbieter-Gebühren erlassen, auch auf Guthaben- und Geschenkkarten-Transaktionen.",
+        "Shopify Payments neben einem direkten Drittanbieter zu betreiben verändert die Rechnung. Shopifys [Gebührenseite](https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/cost-of-shopify-payments) sagt, Shop Pay und lokale Zahlungsmethoden werden dann zu Standardraten plus einem Aufschlag von 1,25% berechnet.",
+        "Der Verkauf in mehreren Währungen braucht Shopify Payments, sodass ein Karten-Gateway eines Drittanbieters meist bedeutet, internationale Käufer in Ihrer Shop-Währung zu belasten."
+      ],
+      "definition": "Shopify berechnet eine Transaktionsgebühr für Drittanbieter auf jede Bestellung, die über ein externes Karten-Gateway bezahlt wird, zusätzlich zu dem, was dieses Gateway berechnet.",
+      "heading": "Was passiert, wenn Sie ein Zahlungs-Gateway eines Drittanbieters verwenden?",
+      "paragraphs": [
+        "Die Rate ist in allen drei Märkten Stand September 2026 gleich: 2% auf Basic, 1% auf Grow, 0,6% auf Advanced und 0,2% auf Plus. Shopifys [Seite zur Transaktionsgebühr für Drittanbieter](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees) sagt auch, die Gebühr werde nicht zurückgegeben, wenn Sie eine Bestellung erstatten.",
+        "Hier ist eine beispielhafte $100-Bestellung auf dem US-Basic-Plan. Über Shopify Payments kostet sie $3.20 (2,9% + 30¢). Über ein hypothetisches externes Gateway, das dieselben 2,9% + 30¢ berechnet, kostet sie $5.20, weil Shopify $2.00 hinzufügt. Diese Lücke ist der Grund, warum ein Wechsel weg von Shopify Payments einen starken Grund braucht."
+      ]
+    },
+    {
+      "bullets": [
+        "US PayPal Checkout: 3,49% + $0.49 pro inländischer Transaktion, plus 1,5% auf internationale Transaktionen. PayPal Pay Later ist 4,99% + $0.49 (PayPal-US-Gebührenseite, aktualisiert am 1. September 2026).",
+        "UK PayPal: 2,9% + 30p inländisch, plus 1,29%, wenn der Käufer in der EEA ist, und 1,99% für andere internationale Käufer, laut [PayPals UK-Gebührenseite](https://www.paypal.com/uk/business/paypal-business-fees) Stand September 2026.",
+        "Irland PayPal: 3,40% + €0.35 inländisch, keine zusätzliche Gebühr für EEA-Käufer und 1,99% für andere internationale Käufer (PayPal-Irland-Gebührenseite, aktualisiert am 7. September 2026)."
+      ],
+      "heading": "Wo passen PayPal und Stripe hinein?",
+      "paragraphs": [
+        "Jeder neue Shopify-Shop erhält automatisch ein PayPal-Express-Checkout-Konto. Lassen Sie es eingeschaltet, es sei denn, Sie haben einen Grund dagegen, denn manche Käufer möchten keine Kartendaten in einen Shop eingeben, den sie nie verwendet haben. Mit aktivem Shopify Payments fügt Shopify seine Transaktionsgebühr nicht hinzu, aber PayPal berechnet seine eigene.",
+        "Stripe ist ein anderer Fall. Shopify Payments läuft auf Stripe, und Shopifys Hilfezentrum sagt, in Ländern, in denen Shopify Payments verfügbar ist, sei Stripe nicht als separates Gateway gelistet. Eigenständige [Stripe-Preise](https://stripe.com/pricing) (2,9% + 30¢ für US-Inlandskarten, 1,5% + 20p für britische Standardkarten, 1,5% + €0.25 für Standard-EEA-Karten in Irland) zählen nur für Zahlungen, die Sie außerhalb des Shopify-Checkouts entgegennehmen, etwa Anzahlungen in einem separaten Buchungstool."
+      ]
+    },
+    {
+      "definition": "Shop Pay Installments, Klarna und Afterpay (Clearpay in Großbritannien) sind die drei BNPL-Optionen, zwischen denen die meisten Shopify-Shops in den USA, Großbritannien und der EU wählen, und welche Sie verwenden können, hängt davon ab, wo Ihr Unternehmen registriert ist.",
+      "heading": "Welche Buy-now-pay-later-Optionen funktionieren auf Shopify?",
+      "paragraphs": [
+        "Beginnen Sie mit einer BNPL-Option, nicht mit drei. Jede fügt einen Button, einen Satz Regeln und einen weiteren Streitprozess hinzu, den Ihr Team lernen muss.",
+        "Klarna ist das klarste Beispiel für die Länderaufteilung. In Großbritannien und weiten Teilen Europas ist es eine [lokale Zahlungsmethode innerhalb von Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods/klarna) und bietet Zahlen in 30 Tagen, vollständig zahlen und Zahlen in 3. Die USA stehen nicht auf dieser Liste, sodass US-Shops Klarnas eigene App installieren und sie mit API-Zugangsdaten verbinden."
+      ],
+      "table": {
+        "caption": "Buy-now-pay-later auf Shopify nach Markt (Stand September 2026)",
+        "headers": ["Option", "Märkte", "Wie Sie sie hinzufügen", "Veröffentlichte Händlergebühr"],
+        "rows": [
+          [
+            "Shop Pay Installments",
+            "USA (USD, Bestellungen von $35 bis $30,000), UK (GBP, £50 bis £30,000), Kanada",
+            "Eingebaut; braucht Shopify Payments und Shop Pay",
+            "Nicht auf der von uns geprüften Hilfeseite; von der Drittanbieter-Gebühr ausgenommen"
+          ],
+          [
+            "Klarna über Shopify Payments",
+            "UK und eine Liste europäischer Länder",
+            "Lokale Zahlungsmethode in Shopify Payments",
+            "UK 4,99% + 30p (Plus 3,79% + 30p); Irland 4,99% + €0.35 zzgl. MwSt. (Plus 3,99%)"
+          ],
+          [
+            "Klarna-App",
+            "USA",
+            "Klarna-App aus dem Shopify App Store",
+            "3,29% bis 5,99% + 30¢ und $15 pro Streitfall (laut Shopifys Klarna-Leitfaden vom August 2026)"
+          ],
+          [
+            "Afterpay- / Clearpay-App",
+            "USA, UK, Frankreich, Spanien und andere",
+            "Afterpay- und Clearpay-App aus dem Shopify App Store",
+            "Von Afterpay/Clearpay festgelegt: eine jährliche Mindestgebühr plus volumenbasierte Gebühren"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Kosten Apple Pay, Google Pay und Shop Pay extra?",
+      "paragraphs": [
+        "Nein. Shopifys Hilfeseiten für Apple Pay und Google Pay sagen beide, Sie zahlen keine zusätzliche Gebühr für ihre Annahme; Sie zahlen die normale Verarbeitungsrate Ihres Zahlungsanbieters. Mit Shopify Payments erscheinen sie im Wallets-Bereich Ihrer Zahlungseinstellungen.",
+        "Zwei Bedingungen überraschen Shops. Apple Pay braucht SSL auf Ihrer Shop-Domain und die Einhaltung von Apples Richtlinien zur akzeptablen Nutzung. Google Pay funktioniert mit Shopify Payments in allen Regionen außer Frankreich, sodass französische Shops einen Drittanbieter brauchen, der es listet.",
+        "Shop Pay ist Shopifys eigener beschleunigter Checkout. Es ist von der Drittanbieter-Gebühr ausgenommen, wenn Sie Shopify Payments verwenden, und es ist das Tor zu Shop Pay Installments in den USA und Großbritannien."
+      ]
+    },
+    {
+      "bullets": [
+        "Niederlande: iDEAL | Wero.",
+        "Belgien: Bancontact.",
+        "Österreich: EPS, für Kunden, die in Euro zahlen.",
+        "Polen: BLIK und Przelewy24.",
+        "Portugal: MB WAY und Multibanco.",
+        "Nordics und Italien: MobilePay (Dänemark, Finnland), Swish (Schweden), Satispay (Italien)."
+      ],
+      "definition": "Shopify Payments unterstützt mehrere europäische lokale Methoden, darunter iDEAL | Wero in den Niederlanden, Bancontact in Belgien, EPS in Österreich, BLIK und Przelewy24 in Polen und Klarna in vielen Ländern.",
+      "heading": "Welche lokalen Zahlungsmethoden können EU-Shops anbieten?",
+      "paragraphs": [
+        "Jede Methode zeigt sich nur, wenn der Kunde in einem unterstützten Land ist und in einer berechtigten Währung zahlt. Wenn Sie zum Beispiel aus Deutschland in die Niederlande verkaufen, müssen die Niederlande als Markt eingerichtet sein, bevor iDEAL erscheint.",
+        "Irlands Raten Stand September 2026: iDEAL kostet 2,2% + €0.25 auf Basic, 1,9% auf Grow, 1,6% auf Advanced und 1,4% auf Plus, ohne MwSt. Bancontact ist gleich, außer Plus, das bei 1,6% bleibt. Britische Shops zahlen 2,2% + 20p für beide auf Basic.",
+        "SEPA-Lastschrift steht Stand September 2026 nicht auf Shopify Payments' [Liste lokaler Zahlungsmethoden](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods). Wenn Ihre EU-Käufer danach fragen, suchen Sie nach einem Anbieter, der sie in Ihrem Admin listet, und wägen Sie das gegen die oben beschriebenen Gebühren ab, einen Drittanbieter neben Shopify Payments zu betreiben."
+      ]
+    },
+    {
+      "definition": "Die starke Kundenauthentifizierung nach PSD2 gilt in der gesamten Europäischen Wirtschaftszone und Großbritannien, und Online-Kartenzahlungen erfüllen sie über 3-D Secure, eine zusätzliche Prüfung beim Kartenaussteller.",
+      "heading": "Wie beeinflussen SCA und 3-D Secure den Checkout in UK und EU?",
+      "paragraphs": [
+        "Shopifys [Leitfaden zu PSD2 und 3-D Secure](https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout) sagt, die Richtlinie trat am 14. September 2019 in Kraft. Shopify Payments verwendet automatisch einen 3-D-Secure-Checkout-Ablauf und ist so eingerichtet, ihn nur auszulösen, wenn die Bank des Kunden es verlangt.",
+        "Authentifizierte Zahlungen erhalten auch eine Haftungsverschiebung: Betrugs-Chargebacks gehen von Ihnen auf den Kartenaussteller über. Shopify merkt an, dass Kartennetzwerke dies widerrufen können, wenn Ihre Chargeback-Werte zu hoch laufen, sodass Authentifizierung das Betrugs-Screening nicht ersetzt. Unser Leitfaden zum [Reduzieren von Shopify-Chargebacks und Betrug](/blog/reduce-shopify-chargebacks-and-fraud) behandelt den Rest.",
+        "Wenn Sie einen britischen oder EU-Shop zu einem Karten-Gateway eines Drittanbieters wechseln, bestätigen Sie schriftlich, dass es 3-D Secure auf Shopify unterstützt, bevor Sie wechseln. US-Shops stehen nicht vor derselben gesetzlichen Anforderung."
+      ]
+    },
+    {
+      "bullets": [
+        "Ist Ihr Unternehmensstandort auf Shopifys Liste unterstützter Länder, und akzeptiert Shopify Payments, was Sie verkaufen?",
+        "Auf welchem Shopify-Plan sind Sie, und bei welchem monatlichen Kartenvolumen würde sich die niedrigere Rate des nächsten Plans selbst bezahlen?",
+        "Wo sind Ihre Kunden? Grenzüberschreitende Käufer zahlen die höhere internationale Rate, und mehrere Währungen brauchen Shopify Payments.",
+        "Welche eine BNPL-Option passt zu Ihren Märkten: Shop Pay Installments, Klarna oder Afterpay/Clearpay?",
+        "Welche lokalen Methoden erwarten Ihre Top-EU-Länder, und sind diese Länder als Märkte eingerichtet?",
+        "Ist PayPal an, und haben Sie seine Gebühr für Ihr Land und für internationale Käufer geprüft?",
+        "Unterstützt für britische und EU-Shops jeder Kartenweg 3-D Secure?",
+        "Wer handhabt Streitfälle, und was berechnet jeder Anbieter pro Streitfall?"
+      ],
+      "callout": {
+        "body": "Wenn wir Zahlungen für einen Shop einrichten, schalten wir zuerst Shopify Payments, PayPal und eine BNPL-Option ein und fügen dann lokale Methoden nur für die Länder hinzu, die bereits Bestellungen senden. Vor dem Launch platzieren wir eine Testbestellung für jede Methode auf einem iPhone und einem Android-Telefon, führen eine Rückerstattung durch und gleichen beide mit dem Auszahlungsbericht ab. Jede zusätzliche Methode ist eine weitere Sache zum Abstimmen, also fügen wir sie auf Belegen hinzu, nicht auf Vermutungen.",
+        "title": "Aus dem Studio"
+      },
+      "heading": "Wie Sie Ihren Zahlungs-Stack wählen",
+      "paragraphs": [
+        "Verwenden Sie diese Checkliste vor dem Launch oder vor einem Anbieterwechsel. Holen Sie Antworten schriftlich ein, wo ein Anbieter beteiligt ist."
+      ]
+    },
+    {
+      "bullets": [
+        "Eine erfolgreiche Zahlung pro Methode, über mobile Daten ebenso wie über WLAN.",
+        "Eine abgelehnte Karte und eine abgebrochene 3-D-Secure-Prüfung, um zu sehen, was dem Kunden gezeigt wird.",
+        "Eine Rückerstattung, dann bestätigen, wann sie im Auszahlungsbericht erscheint.",
+        "Bestellbestätigungs-E-Mails zeigen die richtige Zahlungsmethode und den richtigen Status.",
+        "Wallet-Buttons (Apple Pay, Google Pay, Shop Pay) erscheinen auf den Geräten und Browsern, wo sie sollten."
+      ],
+      "heading": "Den Checkout vor dem Livegang testen",
+      "paragraphs": [
+        "Shopifys [Leitfaden zu Testbestellungen](https://help.shopify.com/en/manual/checkout-settings/test-orders) bietet Shopifys Test-Zahlungs-Gateway, den Shopify-Payments-Testmodus oder eine echte Transaktion, die Sie stornieren und erstatten. Der letzte Weg kann Verarbeitungsgebühren kosten, und Kunden können keine Live-Bestellungen platzieren, während Ihre Anbieter im Testmodus sind, also planen Sie Tests außerhalb der Stoßzeiten.",
+        "Wenn Sie noch einen Plan wählen, zeigt unsere Aufschlüsselung, [was ein Shopify-Shop kostet](/blog/shopify-store-cost), wie Kartenraten und Planpreise zusammenwirken. Der grenzüberschreitende Verkauf fügt Fragen zu Währung, Zöllen und Steuern hinzu, behandelt in [wie man international auf Shopify verkauft](/blog/sell-internationally-on-shopify). Pixel2Techs [WordPress- und Shopify-Team](/services/wordpress-and-shopify) kann das gesamte Zahlungs-Setup mit Ihnen konfigurieren und testen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.shopify.com/uk/pricing",
+      "label": "Shopify UK — Preise (Shopify-Payments-Raten in GBP)"
+    },
+    {
+      "href": "https://www.shopify.com/ie/pricing",
+      "label": "Shopify Irland — Preise (Shopify-Payments-Raten in EUR)"
+    },
+    {
+      "href": "https://www.shopify.com/blog/ecommerce-payment-gateway",
+      "label": "Shopify Blog — Ein E-Commerce-Zahlungs-Gateway wählen (US-Raten, Juni 2026)"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "label": "Shopify Help Center — Transaktionsgebühren für Drittanbieter"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopify Help Center — PSD2 und 3D-Secure-Checkout verstehen"
+    },
+    {
+      "href": "https://www.paypal.com/us/business/paypal-business-fees",
+      "label": "PayPal US — Händlergebühren"
+    }
+  ],
+  "title": "Die besten Shopify-Zahlungs-Gateways für Shops in den USA, Großbritannien & EU (2026)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

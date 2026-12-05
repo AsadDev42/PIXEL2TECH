@@ -1,0 +1,335 @@
+{
+  "cta": {
+    "body": "Inviaci l'elenco dei tuoi prodotti e le pagine su cui vuoi il video. Suggeriremo un elenco di riprese, gli output da ricavarne e come aggiungerli senza rallentare le tue pagine prodotto.",
+    "title": "Stai pianificando una ripresa di prodotto per il tuo negozio Shopify?"
+  },
+  "description": "Pianifica video di prodotto che vendono su Shopify: quali tipi realizzare, specifiche video Shopify, posizionamento nella galleria, velocità delle pagine e riutilizzo delle riprese per annunci e Reels.",
+  "faqs": [
+    {
+      "a": "A settembre 2026, Shopify accetta video di prodotto caricati come file MP4, MOV o WebM, fino a 10 minuti di lunghezza, 1 GB di dimensione e risoluzione 4K. Shopify converte i caricamenti e li serve come MP4 o HLS. Puoi anche aggiungere link YouTube o Vimeo; altri URL video non sono supportati. Il tuo tema deve supportare il video.",
+      "q": "Quali formati video supporta Shopify?"
+    },
+    {
+      "a": "Può farlo. Per il video, Largest Contentful Paint usa l'immagine poster o il primo fotogramma, quello che si carica per primo, quindi un video o un poster pesante nella prima schermata può rallentare la pagina. Comprimi i file, usa un'immagine poster leggera, evita la riproduzione automatica di file grandi su mobile e carica i video più in basso nella pagina solo quando necessario.",
+      "q": "Il video rallenta un negozio Shopify?"
+    },
+    {
+      "a": "La guida ai video di prodotto di Shopify mette un tipico video di prodotto tra 15 secondi e due minuti, con 30-60 secondi come punto ideale. Tutorial e panoramiche approfondite possono durare fino a 10 minuti. Per la galleria dei prodotti, una demo da 15 a 45 secondi di solito risponde alla domanda principale senza chiedere troppo a un acquirente.",
+      "q": "Quanto dovrebbe durare un video di prodotto?"
+    },
+    {
+      "a": "Carica le demo brevi della galleria su Shopify, che le trasmette in streaming a una qualità adatta a ogni spettatore e mantiene gli acquirenti sulla tua pagina. Usa YouTube per tutorial più lunghi che vuoi anche far trovare lì; Google può indicizzare un video YouTube incorporato sia sulla tua pagina sia su YouTube. Molti negozi usano entrambi.",
+      "q": "Dovrei ospitare i video di prodotto su Shopify o YouTube?"
+    },
+    {
+      "a": "Sì, con due controlli. Rimonta il video senza il gancio in stile annuncio e il testo dell'offerta, poiché gli acquirenti della pagina prodotto hanno bisogno della demo, non del discorso di vendita. E conferma che il tuo accordo con qualsiasi creatore copra l'uso sul sito web oltre che negli annunci, perché i diritti d'uso sono spesso limitati a piattaforme e periodi di tempo specifici.",
+      "q": "Posso riutilizzare i video degli annunci sulle pagine prodotto?"
+    }
+  ],
+  "heading": "Video di prodotto Shopify: tipi, specifiche e dove posizionarli",
+  "internalLinks": [
+    {
+      "label": "Annunci UGC per i marchi Shopify",
+      "to": "/blog/ugc-ads-for-shopify-brands"
+    },
+    {
+      "label": "Test creativo degli annunci Meta con un budget ridotto",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "INP e Core Web Vitals su Shopify",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Checklist di conformità ADA su Shopify",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Montaggio video e annunci",
+      "to": "/services/video-editing-and-ads"
+    }
+  ],
+  "intro": "Pianifica video di prodotto che vendono su Shopify: quali tipi realizzare, specifiche video Shopify, posizionamento nella galleria, velocità delle pagine e riutilizzo delle riprese per annunci e Reels.",
+  "keyTakeaways": [
+    "Realizza prima una breve demo: il prodotto che funziona, in una ripresa chiara. Aggiungi un tutorial, una clip lifestyle e video dei clienti una volta che la demo è online.",
+    "A settembre 2026, Shopify accetta video di prodotto caricati fino a 10 minuti, 1 GB e 4K, in MP4, MOV o WebM, e li trasmette in streaming a 480p, 720p o 1080p a seconda della connessione dello spettatore.",
+    "Mantieni un'immagine a caricamento rapido come primo elemento della galleria e metti il video demo secondo o vicino al box di acquisto. Per i video, Largest Contentful Paint usa l'immagine poster o il primo fotogramma, quello che viene prima.",
+    "Un video sulla pagina prodotto è contenuto di supporto, quindi Google non lo tratterà come una pagina di visualizzazione. Può comunque mostrare un badge video nei risultati di testo e immagini; i tutorial chiave meritano la propria landing page.",
+    "Pianifica una ripresa per molti output: galleria dei prodotti, annunci Meta e TikTok in 9:16, Reels e brevi loop email."
+  ],
+  "keywords": [
+    "Shopify product video",
+    "product video for Shopify store",
+    "add video to Shopify product page",
+    "Shopify video specs",
+    "product demo video ideas",
+    "ecommerce product video types"
+  ],
+  "kind": "article",
+  "nav": "Video di prodotto Shopify: tipi, specifiche e dove posizionarli",
+  "path": "/blog/shopify-product-video-guide",
+  "sections": [
+    {
+      "definition": "Inizia con una breve demo che mostra il prodotto in funzione, poi aggiungi un tutorial, una clip lifestyle e video dei clienti. A settembre 2026, Shopify accetta caricamenti MP4, MOV o WebM fino a 10 minuti e 1 GB. Metti la demo nella galleria dei prodotti e assicurati che non rallenti la pagina.",
+      "heading": "Quali video di prodotto dovrebbe realizzare per primo un negozio Shopify?",
+      "paragraphs": [
+        "Il video di prodotto si guadagna il suo posto quando risponde a una domanda a cui una foto non può: come si muove, quanto è grande in una mano, come si indossa, che suono fa, come cade. Scegli il primo video chiedendo quale domanda il tuo team di assistenza clienti risponde più spesso.",
+        "La lunghezza dipende dal compito. La [guida ai video di prodotto](https://www.shopify.com/blog/product-video) di Shopify mette un tipico video di prodotto tra 15 secondi e due minuti, con 30-60 secondi come punto ideale, e consente tutorial più lunghi fino a 10 minuti."
+      ],
+      "table": {
+        "caption": "Tipi di video di prodotto, a cosa risponde ciascuno e dove va (le lunghezze sono le nostre stime di partenza, non regole della piattaforma)",
+        "headers": [
+          "Tipo",
+          "Domanda a cui risponde",
+          "Lunghezza tipica",
+          "Posizionamento migliore"
+        ],
+        "rows": [
+          [
+            "Demo",
+            "Funziona, e che aspetto ha in uso?",
+            "Da 15 a 45 secondi",
+            "Galleria dei prodotti, secondo slot"
+          ],
+          [
+            "Tutorial",
+            "È facile da usare o installare?",
+            "Da 1 a 3 minuti",
+            "Sotto la descrizione o una pagina tutorial"
+          ],
+          [
+            "Lifestyle",
+            "Si adatta al mio spazio, stile o routine?",
+            "Da 15 a 30 secondi",
+            "Galleria o una sezione più in basso nella pagina"
+          ],
+          [
+            "Video di clienti o creatori",
+            "Le persone come me lo usano davvero?",
+            "Da 15 a 60 secondi",
+            "Vicino alle recensioni"
+          ],
+          [
+            "Confronto",
+            "In cosa è diverso da ciò che uso ora?",
+            "Da 30 a 60 secondi",
+            "Sotto il box di acquisto o su una landing page"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Elenchi di riprese per categoria di prodotto",
+      "paragraphs": [
+        "Ogni categoria ha alcune riprese che gli acquirenti si aspettano. Mancarne una di solito significa un problema di resi in seguito, perché i clienti colmano il vuoto con la loro immaginazione."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Primo piano estremo del prodotto che va sulla pelle, in una ripresa.",
+            "La stessa tonalità su due o tre toni di pelle.",
+            "Confezione aperta, applicatore mostrato, dimensione in mano."
+          ],
+          "heading": "Bellezza",
+          "paragraphs": [
+            "Il video di bellezza vende su texture e tonalità, quindi luce e precisione del colore contano più della qualità della fotocamera."
+          ]
+        },
+        {
+          "bullets": [
+            "Una rotazione a 360 gradi su un modello, con altezza e taglia indossata indicate sullo schermo.",
+            "Movimento del tessuto: camminare, sedersi, allungarsi.",
+            "Primi piani di cuciture, fodera, chiusure ed etichetta di cura."
+          ],
+          "heading": "Abbigliamento",
+          "paragraphs": [
+            "Il video di abbigliamento dovrebbe rispondere a vestibilità e tessuto, le due cose che una foto piatta nasconde."
+          ]
+        },
+        {
+          "bullets": [
+            "Un lento passaggio che mostra il tappeto in una stanza reale, con mobili per la scala.",
+            "Primo piano di pelo e retro, inclusa una mano che vi preme dentro.",
+            "Il tappeto alla luce del giorno e alla luce calda della sera."
+          ],
+          "heading": "Tappeti e arredamento",
+          "paragraphs": [
+            "Scala e colore sono le parti difficili. Per Nayyer Carpets abbiamo costruito mockup realistici che posizionano ogni design di tappeto in una stanza ben illuminata e arredata, così gli acquirenti possono immaginarlo a casa, e le stesse immagini girano sul sito web e nei post social. Il video aggiunge ciò che le foto non possono: profondità del pelo e come il colore cambia con la luce."
+          ]
+        },
+        {
+          "bullets": [
+            "Dall'unboxing al primo uso, senza tagli che nascondono i passaggi di configurazione.",
+            "Ogni porta, pulsante e accessorio, etichettati sullo schermo.",
+            "Il prodotto che fa il suo lavoro principale in un ambiente reale."
+          ],
+          "heading": "Gadget e strumenti",
+          "paragraphs": [
+            "Per qualsiasi cosa con pulsanti, porte o parti mobili, mostra il lavoro svolto, dall'inizio alla fine."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Shopify accetta video di prodotto caricati fino a 10 minuti di lunghezza, 1 GB di dimensione e risoluzione 4K, come file MP4, MOV o WebM, e supporta anche link YouTube e Vimeo.",
+      "heading": "Specifiche video Shopify (a settembre 2026)",
+      "paragraphs": [
+        "La [pagina del Centro assistenza Shopify sui tipi di media di prodotto](https://help.shopify.com/en/manual/products/product-media/product-media-types) elenca i requisiti qui sotto. Shopify converte i caricamenti WebM e MOV e serve tutti i video come MP4 o HLS, in streaming a 480p, 720p o 1080p a seconda della connessione dello spettatore e della risoluzione caricata.",
+        "Il tuo tema deve supportare il video. Shopify afferma che tutti i temi Online Store 2.0 che costruisce e la famiglia Horizon supportano video e modelli 3D; per i temi di terze parti, controlla con lo sviluppatore."
+      ],
+      "table": {
+        "caption": "Specifiche dei media di prodotto Shopify dal Centro assistenza Shopify (a settembre 2026)",
+        "headers": ["Elemento", "Requisito"],
+        "rows": [
+          ["Lunghezza del video", "Fino a 10 minuti"],
+          ["Dimensione del file video", "Fino a 1 GB"],
+          ["Risoluzione del video", "Fino a 4K (4096 x 2160 px)"],
+          ["Tipi di file video", ".mp4, .mov o .webm (serviti come MP4 o HLS)"],
+          ["Video esterno", "Solo link YouTube o Vimeo"],
+          [
+            "Immagini (per fotogrammi poster e galleria)",
+            "Fino a 5000 x 5000 px o 25 megapixel, sotto 20 MB; 2048 x 2048 px funziona bene per le immagini quadrate"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Dovresti ospitare i video di prodotto su Shopify o YouTube?",
+      "paragraphs": [
+        "Per le pagine prodotto, caricare su Shopify è di solito l'impostazione predefinita migliore. Il video viene riprodotto nel lettore del tuo tema, in streaming a una qualità adatta alla connessione, e mantiene l'acquirente sulla tua pagina senza il marchio o i suggerimenti di un'altra piattaforma intorno.",
+        "YouTube e Vimeo hanno senso per tutorial più lunghi che vuoi anche far trovare alle persone su quelle piattaforme. La [documentazione SEO video](https://developers.google.com/search/docs/appearance/video) di Google nota che quando incorpori un lettore di terze parti, Google può indicizzare il video sia sulla tua pagina sia sulla pagina della piattaforma stessa.",
+        "Molti negozi fanno entrambe le cose: una breve demo ospitata su Shopify nella galleria, e un tutorial YouTube più lungo incorporato più in basso nella pagina o su una pagina tutorial separata."
+      ],
+      "table": {
+        "caption": "Opzioni di hosting per i video di prodotto Shopify",
+        "headers": ["Opzione", "Buono per", "A cosa fare attenzione"],
+        "rows": [
+          [
+            "Caricamento Shopify",
+            "Demo della galleria e clip brevi",
+            "Limiti di 10 minuti e 1 GB; gestisci tu la compressione"
+          ],
+          [
+            "Embed YouTube",
+            "Tutorial lunghi che vuoi far trovare su YouTube",
+            "Codice extra del lettore di terze parti, e i suggerimenti di YouTube dopo la riproduzione"
+          ],
+          [
+            "Embed Vimeo",
+            "Riproduzione pulita con marchio per video più lunghi",
+            "Il supporto del tema varia; controlla la versione del tuo tema"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Dove posizionare il video sulla pagina prodotto",
+      "paragraphs": [
+        "Il posizionamento è un compromesso tra visibilità e velocità. Il primo slot della galleria è il punto più visibile della pagina, ed è anche l'elemento più probabile a decidere quanto veloce sembra la pagina.",
+        "Uno schema affidabile: un'immagine hero a caricamento rapido per prima, il video demo secondo nella galleria, una sezione tutorial sotto la descrizione, e video dei clienti accanto alle recensioni. Su mobile, controlla che la miniatura del video sia visibile senza scorrere la galleria lateralmente più di una volta.",
+        "Aggiungi sottotitoli a ogni video di prodotto con parlato, e non riprodurre automaticamente con l'audio. I sottotitoli aiutano gli acquirenti che guardano in silenzio e fanno parte del rendere la pagina utilizzabile per tutti; la nostra [checklist di conformità ADA su Shopify](/blog/shopify-ada-compliance-checklist) copre l'accessibilità dei media in maggiore profondità."
+      ],
+      "subsections": [
+        {
+          "heading": "Come aggiungere un video a un prodotto Shopify",
+          "paragraphs": [
+            "Apri il prodotto nel tuo pannello di controllo Shopify, vai alla sezione Media, e carica il file video o aggiungi un link YouTube o Vimeo. Trascina i media nell'ordine che vuoi; il primo elemento è ciò che gli acquirenti vedono per primo sulla maggior parte dei temi, e spesso ciò che compare sulle pagine di collezione.",
+            "Poi visualizza l'anteprima della pagina prodotto su un telefono. Controlla che la miniatura del video sia chiara, che si riproduca senza audio per impostazione predefinita, e che la galleria si carichi ancora rapidamente su una connessione mobile."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Comprimi prima del caricamento; non affidarti al limite di 1 GB come obiettivo.",
+        "Usa un'immagine poster leggera e nitida piuttosto che un fotogramma a piena risoluzione.",
+        "Mantieni un'immagine fissa come primo elemento della galleria se la velocità della tua pagina è già al limite.",
+        "Non riprodurre automaticamente file grandi nella prima schermata su mobile.",
+        "Carica i video più in basso nella pagina solo quando entrano in vista.",
+        "Rimuovi vecchie app ed embed video che non usi più.",
+        "Testa la pagina prodotto su un telefono di fascia media dopo ogni modifica video."
+      ],
+      "definition": "Può farlo. Un video pesante o un'immagine poster nella prima schermata può ritardare Largest Contentful Paint, che le linee guida web.dev di Google dicono dovrebbe essere 2,5 secondi o meno per almeno il 75% dei caricamenti di pagina.",
+      "heading": "Il video rallenta un negozio Shopify?",
+      "paragraphs": [
+        "La [guida LCP](https://web.dev/articles/lcp) di web.dev spiega come conta il video: per un elemento video, LCP usa il tempo di caricamento dell'immagine poster o il tempo di presentazione del primo fotogramma, quello che è precedente. Un fotogramma poster grande e non compresso nel primo slot della galleria può diventare in silenzio il tuo elemento più lento.",
+        "Velocità e ricerca possono tirare in direzioni opposte. La documentazione video di Google dice di non affidarsi ad azioni dell'utente come il clic per caricare un video se vuoi che venga scoperto. Un segnaposto clicca-per-caricare va bene per un video tutorial secondario; per la demo principale, mantieni un vero elemento video nella pagina e rendi leggero il suo poster.",
+        "Segui questa checklist prima e dopo aver aggiunto un video a una pagina prodotto:"
+      ]
+    },
+    {
+      "heading": "Basi di SEO video per le pagine prodotto",
+      "paragraphs": [
+        "Google tratta un video sulla pagina prodotto come contenuto complementare. La sua documentazione elenca una pagina prodotto con un video a 360 come esempio di pagina che non è una pagina di visualizzazione, il che significa che di solito non otterrà risultati video completi. Una pagina non di visualizzazione può comunque comparire come risultato di testo e in Google Immagini con un badge video.",
+        "Se un video tutorial o di confronto merita di posizionarsi da solo, dagli una landing page video dedicata con un titolo e una descrizione unici. Per ogni video, Google chiede anche una miniatura valida a un URL stabile, un video non nascosto dietro altri elementi, e metadati tramite dati strutturati, una sitemap video o tag Open Graph.",
+        "La velocità conta ancora per posizionamenti e conversione. Se la pagina prodotto fatica già su mobile, leggi la nostra guida a [INP e Core Web Vitals su Shopify](/blog/shopify-inp-core-web-vitals) prima di aggiungere altri media."
+      ]
+    },
+    {
+      "bullets": [
+        "Galleria dei prodotti: demo da 15 a 45 secondi, senza sovrapposizioni pesanti di testo, sottotitoli attivi.",
+        "Annunci Meta e TikTok: 9:16, gancio per primo, zone di sicurezza rispettate, diverse versioni del gancio.",
+        "Reels e social organici: un montaggio più libero con ritmo in stile tendenza.",
+        "Email: un breve loop silenzioso esportato come GIF animata o WebP, collegato al prodotto.",
+        "Marketplace e presentazioni all'ingrosso: una demo pulita senza testo di prezzo o offerta."
+      ],
+      "callout": {
+        "body": "Prima di una ripresa di prodotto scriviamo prima l'elenco degli output (galleria, annuncio, Reel, email) e segniamo ogni ripresa con i formati che deve servire. Qualsiasi cosa debba funzionare in 9:16 viene inquadrata con il prodotto nel terzo centrale. È un passaggio di pianificazione di dieci minuti che risparmia una nuova ripresa quando il team degli annunci chiede una versione verticale.",
+        "title": "Dallo studio"
+      },
+      "heading": "Una ripresa, molti montaggi: pagina prodotto, annunci, Reels ed email",
+      "paragraphs": [
+        "La parte più costosa del video è il giorno della ripresa, non il montaggio. Pianifica ogni output prima che la fotocamera giri, e le stesse riprese possono alimentare il negozio, i tuoi annunci e le tue email per mesi.",
+        "I montaggi per annunci e i montaggi per pagina prodotto non sono lo stesso montaggio. Gli annunci hanno bisogno di un gancio nei primi secondi e di un invito all'azione; la pagina prodotto ha bisogno della demo senza il discorso di vendita. La nostra guida agli [annunci UGC per i marchi Shopify](/blog/ugc-ads-for-shopify-brands) copre il lato annunci, inclusi ganci, sottotitoli e test.",
+        "Le [specifiche degli annunci Reels](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) di Meta raccomandano 9:16 a 1440 x 2560 pixel e di lasciare circa il 14% in alto, il 35% in basso e il 6% su ogni lato liberi da testo ed elementi visivi chiave. Riprendi abbastanza largo da poter ritagliare un annuncio 9:16 e una versione per galleria 4:5 o quadrata dalla stessa ripresa. Gli output da pianificare da una ripresa:"
+      ]
+    },
+    {
+      "bullets": [
+        "La ripresa con telefono di solito basta: prodotti piccoli, demo, clip in stile UGC, tutorial.",
+        "Considera uno studio per: prodotti critici per il colore (cosmetici, tessuti, tappeti), articoli grandi che hanno bisogno di spazio e luce controllata, e cataloghi dove ogni video deve corrispondere.",
+        "Considera mockup o 3D per: prodotti mostrati in molte ambientazioni, o articoli troppo grandi da spostare tra i set.",
+        "Prevedi il montaggio separatamente: taglio, sottotitoli, abbinamento dei colori ed esportazioni spesso richiedono tanto tempo quanto la ripresa."
+      ],
+      "heading": "Budget: riprese con telefono vs produzione in studio",
+      "paragraphs": [
+        "Un telefono moderno, una finestra e un treppiede possono produrre una demo utilizzabile per molti prodotti. La produzione in studio conviene quando precisione del colore, scala o coerenza in un grande catalogo contano più della velocità.",
+        "Invece di partire da un prezzo, decidi quali di questi ti servono davvero. Ognuno aggiunge costo, e la maggior parte dei marchi ne ha bisogno solo di due o tre per il primo round:"
+      ],
+      "subsections": [
+        {
+          "heading": "Misura se il video sta funzionando",
+          "paragraphs": [
+            "Qualunque cosa tu spenda, misurala. Confronta tasso di conversione e tasso di aggiunta al carrello per il prodotto prima e dopo che il video va online, per lo stesso numero di settimane, e leggi i motivi dei resi e i ticket di assistenza per le domande a cui il video doveva rispondere. Se i resi «più piccolo del previsto» calano dopo aver aggiunto una ripresa in scala, il video sta facendo il suo lavoro.",
+            "Se hai le riprese ma non il tempo di montarle, il nostro [team di montaggio video e creatività pubblicitaria](/services/video-editing-and-ads) trasforma una ripresa in versioni per pagina prodotto, annunci e social."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/products/product-media/product-media-types",
+      "label": "Centro assistenza Shopify: Tipi di media di prodotto"
+    },
+    {
+      "href": "https://www.shopify.com/blog/product-video",
+      "label": "Blog Shopify: Video di prodotto, best practice ed esempi"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/appearance/video",
+      "label": "Google Search Central: Best practice SEO video"
+    },
+    {
+      "href": "https://web.dev/articles/lcp",
+      "label": "web.dev: Largest Contentful Paint (LCP)"
+    },
+    {
+      "href": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels",
+      "label": "Guida agli annunci Meta: Specifiche degli annunci video Instagram Reels"
+    }
+  ],
+  "title": "Video di prodotto Shopify: tipi, specifiche e dove posizionarli",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,298 @@
+{
+  "cta": {
+    "body": "Senden Sie uns eine Kopie Ihrer alten Additional Scripts und Zugang zu Customer Events. Wir ordnen jedes Tag seinem neuen Zuhause zu, entfernen Duplikate und bestätigen die Korrektur mit einer Testbestellung in GA4 und Meta.",
+    "title": "Kaufdaten nach der Checkout-Frist verloren?"
+  },
+  "description": "Shopifys Frist vom 26. August 2026 beendete Additional Scripts für Nicht-Plus-Shops. Finden Sie defektes GA4- und Meta-Kauf-Tracking und bauen Sie es mit Pixeln neu auf.",
+  "faqs": [
+    {
+      "a": "Wenn Ihr Shop auf einem Nicht-Plus-Plan ist, ist die wahrscheinlichste Ursache das Upgrade der Danke- und Bestellstatusseiten mit seiner Frist vom 26. August 2026. Das Upgrade ersetzt die alten Seiten und ihre Anpassungen, sodass Kauf-Tags, die in Additional Scripts lebten, nicht mehr laufen. Prüfen Sie Settings > Customer Events und Ihre Kanal-Apps und bauen Sie das Tracking dann mit App-Pixeln oder einem individuellen Pixel neu auf.",
+      "q": "Warum hat mein Shopify-Kauf-Tracking aufgehört zu funktionieren?"
+    },
+    {
+      "a": "Pixel und Blöcke. Das Tracking wechselt zu App-Pixeln, die von Apps wie den Kanälen Google & YouTube und Facebook & Instagram installiert werden, oder zu individuellen Pixeln, die Sie unter Settings > Customer Events hinzufügen. Sichtbare Inhalte auf der Danke-Seite, etwa Umfragen oder Nachrichten, wechseln zu Blöcken auf den neuen Danke- und Bestellstatusseiten, die meist von Apps bereitgestellt werden.",
+      "q": "Was ersetzte Additional Scripts auf Shopify?"
+    },
+    {
+      "a": "Nicht für Standard-GA4-E-Commerce-Tracking. Shopify empfiehlt seine eingebaute Google-Integration, denn sie handhabt E-Commerce-Daten bereits, und warnt, dass GA zusätzlich über Tag Manager hinzuzufügen Duplikate erzeugen kann. Tag Manager ist über ein individuelles Pixel weiterhin verfügbar, wenn Sie Tags brauchen, die die Kanal-Apps nicht bereitstellen, etwa kleinere Werbeplattformen oder individuelle Ereignisse.",
+      "q": "Brauche ich auf Shopify noch Google Tag Manager?"
+    },
+    {
+      "a": "Shopify zeichnet jede Bestellung auf, während GA4 nur Käufe aufzeichnet, die ein Browser meldet. Käufer, die Cookies ablehnen, Werbeblocker verwenden oder die Danke-Seite nie laden, tauchen nicht auf, und unterschiedliche Zeitzonen verschieben Bestellungen zwischen Tagen. POS- und manuelle Bestellungen erreichen GA4 nie. Verfolgen Sie das wöchentliche Verhältnis von GA4-Käufen zu Online-Shop-Bestellungen und untersuchen Sie plötzliche Änderungen.",
+      "q": "Warum stimmt GA4 nicht mit meinen Shopify-Bestellungen überein?"
+    },
+    {
+      "a": "Plus-Shops waren auf einem früheren Zeitplan. Shopify machte den Bereich Additional Scripts am 28. August 2025 nur-lesbar, und Skript-Tags hörten an demselben Tag auf, auf der Bestellstatusseite für Plus-Shops zu laufen. Wenn Sie auf Plus sind und weiterhin Lücken sehen, gilt dieselbe Diagnose: Finden Sie, wo jedes Tag feuert, und verlagern Sie das Tracking in Pixel.",
+      "q": "Betrifft diese Änderung Shopify-Plus-Shops?"
+    }
+  ],
+  "heading": "Shopify Additional Scripts entfernt: GA4- & Meta-Tracking beheben",
+  "internalLinks": [
+    {
+      "label": "Übrig gebliebenen Shopify-App-Code entfernen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Klaviyo-Flows lösen nicht aus",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "Meta-Werbung kreativ testen mit kleinem Budget",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "Shopify INP und Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "WordPress- & Shopify-Dienste",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "Shopifys Frist vom 26. August 2026 beendete Additional Scripts für Nicht-Plus-Shops. Finden Sie defektes GA4- und Meta-Kauf-Tracking und bauen Sie es mit Pixeln neu auf.",
+  "keyTakeaways": [
+    "Der 26. August 2026 war Shopifys Frist für Nicht-Plus-Shops, auf die neuen Danke- und Bestellstatusseiten zu wechseln. Das Upgrade ersetzt die alten Seiten und ihre Anpassungen, einschließlich Additional Scripts, und Shopify stellte an diesem Tag ein, Order-Status-Skript-Tags für Nicht-Plus-Shops auszuführen.",
+    "Kauf-Tracking gehört jetzt in Pixel, verwaltet unter Settings > Customer Events: zuerst App-Pixel aus den Kanälen Google & YouTube und Facebook & Instagram, individuelle Pixel nur, wenn keine App die Aufgabe erledigt.",
+    "Wenn Sie zu App-Pixeln wechseln, entfernen Sie den alten GA4- und Meta-Code aus Ihrem Theme und Tag Manager. Shopifys Migrationsleitfaden sagt, dasselbe Ereignis mehr als einmal zu verfolgen sei ein häufiges Problem.",
+    "GA4 wird nie exakt mit Shopify-Bestellungen übereinstimmen. Einwilligungsentscheidungen, Werbeblocker, Zeitzonen und Kunden, die die Danke-Seite nie laden, erzeugen alle Lücken, also beobachten Sie den Trend statt einzelner Tage.",
+    "Verifizieren Sie jede Korrektur mit einer echten Testbestellung in Shopifys Pixel Helper, GA4 DebugView und Meta Events Manager und führen Sie ein datiertes Änderungsprotokoll."
+  ],
+  "keywords": [
+    "Shopify additional scripts removed",
+    "Shopify purchase tracking not working",
+    "Shopify custom pixel GA4",
+    "Meta pixel Shopify checkout",
+    "GA4 not matching Shopify orders",
+    "Shopify customer events"
+  ],
+  "kind": "article",
+  "nav": "Shopify Additional Scripts entfernt: GA4- & Meta-Tracking beheben",
+  "path": "/blog/shopify-additional-scripts-removed-tracking-fix",
+  "sections": [
+    {
+      "definition": "Der 26. August 2026 war Shopifys Frist für Shops auf Nicht-Plus-Plänen, ihre Danke- und Bestellstatusseiten zu aktualisieren. Das Upgrade ersetzt die alten Seiten und alle Anpassungen darauf, einschließlich Code in der Box Additional Scripts, und Shopify stellte an diesem Tag ein, Skript-Tags auf der Bestellstatusseite für Nicht-Plus-Shops auszuführen.",
+      "heading": "Was änderte sich am 26. August 2026 für Nicht-Plus-Shops?",
+      "paragraphs": [
+        "Dies war der letzte Schritt einer Änderung, die Shopify eine Weile eingeführt hatte. Sein [Upgrade-Leitfaden](https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade) erklärt, dass beim Upgrade der Seiten die bestehenden Danke- und Bestellstatusseiten und ihre Anpassungen durch die neuen Versionen ersetzt werden. Anpassungen müssen mit Blöcken und Web-Pixeln neu aufgebaut werden, und das Tracking wechselt zu App-Pixeln.",
+        "Für viele Shops enthielt die Box Additional Scripts die Kauf-Tags für GA4, Google Ads und Meta, plus Affiliate-Postbacks und Umfrage-Skripte. Auf den neuen Seiten läuft dieser Code nicht, sodass alles, was nicht neu aufgebaut wurde, einfach aufhörte zu berichten. Shops auf dem Plan Pause and Build wurden automatisch aktualisiert, und Shopify merkt an, dass dieses Upgrade bestehen bleibt, nachdem der Shop wieder aktiviert wird.",
+        "Sie können sehen, was früher lief: Der Bereich Additional Scripts in Settings > Checkout ist seit dem 28. August 2025 nur-lesbar. Kopieren Sie ihn in ein Dokument, bevor Sie irgendetwas anderes tun. Es ist Ihr Inventar dessen, was ein neues Zuhause braucht."
+      ],
+      "table": {
+        "caption": "Shopifys Zeitplan für Danke- und Bestellstatus-Tracking (Daten aus Shopifys Dokumentation, Stand September 2026)",
+        "headers": ["Datum", "Was passierte"],
+        "rows": [
+          [
+            "1. Februar 2025",
+            "Apps konnten keine Skript-Tags mehr für die Bestellstatusseite erstellen"
+          ],
+          [
+            "28. August 2025",
+            "Additional Scripts wurden nur-lesbar; Skript-Tags hörten auf, auf der Bestellstatusseite für Plus-Shops zu laufen"
+          ],
+          [
+            "26. August 2026",
+            "Upgrade-Frist für Nicht-Plus-Shops; Skript-Tags hörten auf, auf der Bestellstatusseite für alle anderen Shops zu laufen"
+          ],
+          [
+            "1. Oktober 2026",
+            "Apps können keine Storefront-Skript-Tags mehr erstellen oder aktualisieren"
+          ],
+          [
+            "1. März 2027",
+            "Shopify plant, Storefront-Skript-Tags vollständig nicht mehr einzufügen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "GA4-Käufe fallen auf null oder nahe null, während Shopify-Bestellungen normal weiterlaufen.",
+        "Meta Events Manager zeigt, dass das Purchase-Ereignis an einem bestimmten Datum abfällt.",
+        "Der berichtete ROAS in Meta oder Google Ads fällt über Nacht ohne Änderung an Ausgaben oder Kreation.",
+        "Das umgekehrte Problem: zwei Kauf-Ereignisse pro Bestellung, weil sowohl ein altes Tag als auch ein neues Pixel feuern.",
+        "Ihr Affiliate-Netzwerk erhält keine Conversions mehr, oder Partner fragen, warum Provisionen versiegt sind.",
+        "Eine Umfrage nach dem Kauf, eine Bestellbestätigungs-Nachricht oder ein Verifizierungsschritt für Nachnahme verschwindet von der Danke-Seite."
+      ],
+      "heading": "Symptome: Wie defektes Shopify-Tracking aussieht",
+      "paragraphs": [
+        "Defektes Tracking kündigt sich selten an. Bestellungen kommen weiterhin in Shopify an, während die Werbeplattformen und Analytics leise driften. Dies sind die Zeichen, die wir nach einer Checkout-Änderung am häufigsten sehen."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Bevor wir das Tracking eines Shops anfassen, fügen wir die nur-lesbare Box Additional Scripts in ein datiertes Dokument ein und beschriften jeden Block: GA4, Google Ads, Meta, Affiliate, Umfrage oder unbekannt. Nichts wird neu aufgebaut, bis jedes „unbekannt“ einen Eigentümer hat, und wir notieren, welche Blöcke wir bewusst nicht neu aufbauen und warum. Dieses Dokument wird zum Änderungsprotokoll.",
+        "title": "Aus dem Studio"
+      },
+      "definition": "Listen Sie jeden Ort auf, an dem ein Tag feuern kann: Kanal-Apps, Customer-Events-Pixel, Theme-Code, Google Tag Manager und Apps von Drittanbietern. Fehlende Käufe bedeuten meist, dass einer dieser Orte entfernt wurde; überhöhte Zahlen bedeuten meist, dass zwei von ihnen dasselbe Ereignis feuern.",
+      "heading": "Schnelle Diagnose: Wo sind Ihre GA4- und Meta-Tags installiert?",
+      "paragraphs": [
+        "Arbeiten Sie die Orte unten durch und schreiben Sie für GA4 und für Meta getrennt auf, woher Page Views, In-den-Warenkorb und Kauf-Ereignisse heute kommen. Sie wollen genau eine Quelle pro Ereignis pro Plattform."
+      ],
+      "table": {
+        "caption": "Wo Shopify-Tracking leben kann und wonach zu suchen ist",
+        "headers": ["Wo zu suchen ist", "Wie zu prüfen ist", "Was Sie finden können"],
+        "rows": [
+          [
+            "Settings > Customer events",
+            "Prüfen Sie die Liste der App-Pixel und individuellen Pixel und ihren Status „Connected“",
+            "Ein individuelles GA4- oder Meta-Pixel von einer alten Agentur oder zwei Pixel, die dieselbe Aufgabe erledigen"
+          ],
+          [
+            "Vertriebskanäle: Google & YouTube, Facebook & Instagram",
+            "Bestätigen Sie die Kontoverbindung, die GA4-Property und die Meta-Datenfreigabeebene",
+            "Ein Kanal-Pixel, das bereits Käufe sendet, von dem Sie nichts wussten"
+          ],
+          [
+            "Theme-Code (theme.liquid und Snippets)",
+            "Durchsuchen Sie den Code-Editor nach gtag(, G-, fbq( und GTM-",
+            "Alte Tags, die jetzt die App-Pixel auf Storefront-Seiten duplizieren"
+          ],
+          [
+            "Google-Tag-Manager-Container",
+            "Listen Sie Tags auf, die auf Kauf- oder Danke-Seiten-Auslösern feuern",
+            "Ein GA4-Kauf-Tag, das auf eine Data Layer wartet, die nicht mehr existiert"
+          ],
+          [
+            "Settings > Checkout > Additional Scripts (nur-lesbar)",
+            "Kopieren Sie den alten Code und beschriften Sie jeden Block nach Eigentümer",
+            "Affiliate-, Umfrage- und Verifizierungsskripte, die noch niemand neu aufgebaut hat"
+          ],
+          [
+            "Andere Apps (Bewertungen, Affiliates, Umfragen)",
+            "Prüfen Sie die Einstellungen jeder App auf ein Pixel oder einen Danke-Seiten-Block",
+            "Eine aktualisierte Version der App, die Sie nicht eingeschaltet haben"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Beheben Sie es zuerst mit den offiziellen Kanal-Apps",
+      "paragraphs": [
+        "Shopifys Pixel-Dokumentation empfiehlt App-Pixel, wann immer möglich, denn sie sind sicherer und aktualisieren sich automatisch, und individuelle Pixel nur, wenn kein App-Pixel Ihre Bedürfnisse erfüllt. Für GA4 und Meta decken die offiziellen Kanäle die Standard-E-Commerce-Ereignisse ab.",
+        "Google: Öffnen Sie in Ihrem Admin Sales channels > Google & YouTube, verbinden Sie Ihr Google-Konto und wählen Sie Ihre GA4-Property. Shopify sagt, bestimmte E-Commerce-Ereignisse werden dann automatisch verfolgt. Seine Hilfeseite zu Google Tag Manager empfiehlt auch die eingebaute Integration für Google Analytics, denn sie enthält bereits die Logik für E-Commerce-Daten, und warnt, dass sie neben einer GA-Implementierung in Tag Manager laufen zu lassen doppelt zählen kann.",
+        "Meta: Der Kanal Facebook & Instagram bietet drei Datenfreigabeebenen. Laut Shopifys Hilfezentrum verwendet Standard nur das Meta-Pixel, das Browser-Werbeblocker stoppen können. Enhanced und Maximum fügen Metas Conversions API hinzu, die Ereignisse Server zu Server sendet, wo Browser-Werbeblocker sie nicht blockieren können.",
+        "Meta dedupliziert Browser- und Server-Ereignisse nur, wenn sie denselben Ereignisnamen und dieselbe Ereignis-ID teilen und nur innerhalb von 48 Stunden, laut [Metas Dokumentation zur Deduplizierung](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events). Ein Pixel, das Sie von Hand neben die Kanal-App setzen, teilt keine Ereignis-IDs mit den Server-Ereignissen der App, sodass Sie Käufe doppelt zählen. Wählen Sie ein Setup pro Plattform."
+      ]
+    },
+    {
+      "bullets": [
+        "Gehen Sie zu Settings > Customer events und fügen Sie ein individuelles Pixel mit klarem Namen hinzu, etwa „Affiliate-Netzwerk: Kauf“.",
+        "Abonnieren Sie nur die Ereignisse, die das Tool braucht, meist checkout_completed und manchmal page_viewed oder product_added_to_cart.",
+        "Senden Sie Bestell-ID, Gesamtbetrag und Währung aus den Ereignisdaten, nicht Werte, die von der Seite ausgelesen werden.",
+        "Entfernen Sie die alte Version desselben Tags aus Theme-Code und Tag Manager, wie Shopifys Migrationsleitfaden anweist.",
+        "Speichern Sie, verbinden Sie das Pixel und testen Sie es, bevor Sie sich darauf verlassen."
+      ],
+      "definition": "Ein individuelles Pixel ist JavaScript, das Sie unter Settings > Customer events hinzufügen und das Shopifys Standard-Ereignisse abonniert, etwa checkout_completed, und sie an ein Tool eines Drittanbieters weiterleitet. Verwenden Sie eines nur, wenn kein App-Pixel tut, was Sie brauchen.",
+      "heading": "Individuelle Pixel über Customer Events: wann und wie",
+      "paragraphs": [
+        "Individuelle Pixel laufen in dem, was Shopify eine laxe Sandbox nennt, entworfen, um Ihnen Kontrolle darüber zu geben, was Sie an Dritte senden. Shopify merkt an, dass nicht alle Pixel-Funktionen in der Sandbox funktionieren, dass das Hinzufügen und Verwenden individueller Pixel von Shopify nicht unterstützt wird und dass Konformität, Einwilligung, Code-Sicherheit und Updates Ihre Verantwortung sind.",
+        "Das Ereignis, das Ihnen am meisten zählt, ist checkout_completed. Shopifys Entwicklerdokumentation sagt, es feuere einmal pro Checkout, typischerweise auf der Danke-Seite. Wenn Sie ein Upsell nach dem Kauf verwenden, feuert es stattdessen auf der ersten Upsell-Seite und nicht erneut auf der Danke-Seite. Wenn die Seite, auf der es feuern sollte, nicht lädt, feuert es überhaupt nicht.",
+        "Ordnen Sie für GA4 checkout_completed einem Kauf-Ereignis zu und senden Sie die Shopify-Bestell-ID als transaction_id. Googles [E-Commerce-Dokumentation](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce) sagt, transaction_id sei für Käufe erforderlich und die Währung müsse gesetzt sein, wenn Sie einen Wert senden. Alte Additional-Scripts-Snippets wickelten Tags oft in eine first_time_accessed-Prüfung, um erneute Besuche nicht zu zählen; das Einmal-pro-Checkout-Verhalten des Pixel-Ereignisses erledigt das.",
+        "Shopify unterstützt auch Google Tag Manager über ein individuelles Pixel, wenn Sie Tags brauchen, die die Kanal-Apps nicht abdecken, etwa eine Nischen-Werbeplattform. Halten Sie GA4 selbst im Kanal Google & YouTube, um die Doppelzählung zu vermeiden, vor der Shopify warnt."
+      ]
+    },
+    {
+      "heading": "Andere Skripte verlagern: Affiliates, COD-Validierer und Umfragen nach dem Kauf",
+      "paragraphs": [
+        "Gehen Sie zurück zu Ihrer Kopie der alten Additional Scripts und behandeln Sie jeden Nicht-Analytics-Block. Shopifys Upgrade-Leitfaden sagt, Anpassungen können durch eingebaute Shopify-Funktionen, Apps aus dem Shopify App Store oder individuelle Apps ersetzt werden.",
+        "Affiliate- und Partner-Tracking: Prüfen Sie, ob das Netzwerk eine Shopify-App mit einem App-Pixel hat. Wenn nicht, kann ein individuelles Pixel auf checkout_completed die Bestell-ID und den Wert übergeben, die das Netzwerk braucht.",
+        "Umfragen nach dem Kauf und individueller Danke-Inhalt: Diese brauchen sichtbare Oberfläche, also wechseln sie zu Blöcken auf der neuen Danke-Seite, meist bereitgestellt von der Umfrage-App oder einer individuellen App. Ein Pixel kann nichts auf die Seite zeichnen.",
+        "Nachnahme-Verifizierung und Bestellnachrichten: Alles, was eine Bestellung bestätigt oder markiert, ist sicherer auf dem Server laufend, wenn eine Bestellung erstellt wird, als als Skript auf der Danke-Seite, denn die Seite lädt vielleicht nie. Eine App oder Automatisierung, die auf neue Bestellungen lauscht, funktioniert weiter, ob der Kunde den Bestätigungsbildschirm sieht oder nicht.",
+        "Wenn Ihr Theme noch Tracking-Code oder App-Snippets von Tools hat, die Sie ersetzt haben, räumen Sie sie auf einem duplizierten Theme aus; unser Leitfaden zum [Entfernen von übrig gebliebenem Shopify-App-Code](/blog/remove-leftover-shopify-app-code) behandelt den sicheren Weg. Klaviyos Bestell-Ereignisse kommen aus seiner eigenen Shopify-Integration, aber wenn Ihre E-Mail-Flows um dieselbe Zeit verstummt sind, siehe [warum Klaviyo-Flows auf Shopify aufhören auszulösen](/blog/klaviyo-flows-not-triggering-shopify)."
+      ]
+    },
+    {
+      "definition": "Shopify zählt jede Bestellung; GA4 zählt nur Käufe, die ein Browser erfolgreich gemeldet hat. Einwilligungsentscheidungen, Werbeblocker, Zeitzonenunterschiede, Bestellungen aus Kanälen ohne Web-Pixel und Kunden, die die Danke-Seite nie laden, vergrößern alle die Lücke.",
+      "heading": "Warum stimmt GA4 nicht mit Ihren Shopify-Bestellungen überein?",
+      "paragraphs": [
+        "Shopifys eigenes Hilfezentrum listet Gründe auf, warum seine Zahlen von Tools wie Google Analytics abweichen: Besucher, die Cookies oder JavaScript blockieren, Browsererweiterungen, die Tracking blockieren, unterschiedliche Berichts-Zeitzonen und unterschiedliche Tracking-Methoden. Seine Dokumentation zu Datenschutzeinstellungen fügt hinzu, dass dort, wo ein Cookie-Banner erforderlich ist, nicht wesentliche Daten erst nach Einwilligung gesammelt werden, was Sitzungen und Conversions in Analytics reduziert.",
+        "Es gibt keine offizielle „normale“ Lücke. Das nützliche Signal ist Veränderung: Verfolgen Sie jede Woche GA4-Käufe geteilt durch Online-Shop-Bestellungen in Shopify. Ein stabiles Verhältnis, das plötzlich fällt, deutet auf einen Tracking-Bruch; ein Verhältnis über 1 deutet auf Duplikate."
+      ],
+      "table": {
+        "caption": "Häufige Gründe, warum GA4- und Shopify-Bestellzahlen abweichen",
+        "headers": ["Ursache", "Warum sie eine Lücke erzeugt", "Was zu prüfen ist"],
+        "rows": [
+          [
+            "Einwilligung und Cookie-Banner",
+            "Wo Einwilligung erforderlich ist, wartet nicht wesentliches Tracking darauf",
+            "Vergleichen Sie die Lücke nach Land oder Region"
+          ],
+          [
+            "Werbe- und Tracking-Blocker",
+            "Browsererweiterungen können Google Analytics vollständig blockieren",
+            "Akzeptieren Sie etwas Verlust; für Meta helfen serverseitige Ereignisse über die Conversions API"
+          ],
+          [
+            "Zeitzonen",
+            "Bestellungen nahe Mitternacht landen auf unterschiedlichen Tagen",
+            "Stellen Sie die Zeitzone der GA4-Property so ein, dass sie zu Ihrem Shop passt"
+          ],
+          [
+            "Fehlende oder wiederholte transaction_id",
+            "GA4 kann Bestellungen ohne eindeutige ID nicht unterscheiden",
+            "Bestätigen Sie, dass jedes Kauf-Ereignis die Shopify-Bestell-ID trägt"
+          ],
+          [
+            "Danke-Seite nicht geladen",
+            "checkout_completed feuert nicht, wenn seine Seite nicht lädt",
+            "Erwarten Sie einen kleinen, stetigen Verlust; verlagern Sie kritische Aktionen auf den Server"
+          ],
+          [
+            "Währung",
+            "GA4 braucht eine Währung, wann immer ein Wert gesendet wird",
+            "Senden Sie den Währungscode des Checkouts mit jedem Kauf"
+          ],
+          [
+            "Bestellungen außerhalb des Online-Shops",
+            "POS- und manuell erstellte Bestellungen durchlaufen nie ein Web-Pixel",
+            "Vergleichen Sie GA4 nur mit Online-Shop-Bestellungen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Shopify Pixel Helper: Öffnen Sie in Settings > Customer events das Pixel und klicken Sie auf Test. Shopify sagt, ein grüner Punkt bedeute, das Ereignis sei abonniert worden und der Callback sei gelaufen. Das Ereignisprotokoll leert sich, wenn Sie zu einer neuen Seite navigieren.",
+        "GA4 DebugView: Gehen Sie in GA4 zu Admin > Data display > DebugView und aktivieren Sie den Debug-Modus oder Tag Assistant. Google merkt an, Ereignisse erscheinen nicht im Debug-Modus, wenn der Einwilligungsmodus an ist und keine Einwilligung gegeben wurde, also akzeptieren Sie in Ihrem Test das Cookie-Banner.",
+        "Meta Events Manager: Verwenden Sie das Test-Ereignisse-Tool, um einen Purchase pro Bestellung zu bestätigen, und prüfen Sie, dass Browser- und Server-Ereignisse dedupliziert werden.",
+        "Prüfen Sie die Werte: ein Kauf pro Bestellung, richtiger Gesamtbetrag und richtige Währung und die Bestell-ID im Transaktions- oder Ereignis-ID-Feld.",
+        "Schauen Sie ein oder zwei Tage später erneut in die Standardberichte, denn sie können hinter Echtzeit- und Debug-Ansichten hinterherhinken."
+      ],
+      "heading": "Die Korrektur verifizieren: Testbestellungen, DebugView und Events Manager",
+      "paragraphs": [
+        "Nennen Sie es nicht behoben, bis Sie eine echte Bestellung durch jedes Tool haben fließen sehen. Platzieren Sie eine echte Bestellung mit niedrigem Wert, die Sie erstatten können, oder verwenden Sie den Testmodus Ihres Zahlungsanbieters und prüfen Sie jeden Schritt unten.",
+        "Schreiben Sie das Ergebnis in Ihr Änderungsprotokoll: Datum, was sich geändert hat, wer die Änderung vorgenommen hat und die Testbestellnummer. Wenn sich der berichtete ROAS nächsten Monat bewegt, wissen Sie, ob sich das Tracking geändert hat oder die Leistung. Saubere Kaufdaten zählen am meisten, wenn Sie Budget-Entscheidungen treffen, etwa zu entscheiden, welche Werbung in [Meta-Kreativtests mit kleinem Budget](/blog/meta-ads-creative-testing-small-budget) zu skalieren ist.",
+        "Wenn Sie den Neuaufbau lieber jemand anderem überlassen, arbeitet das [WordPress- & Shopify-Team](/services/wordpress-and-shopify) bei Pixel2Tech aus demselben Inventar: jedes alte Skript beschriftet, jedes zu einem App-Pixel, individuellen Pixel oder App-Block verlagert und jedes mit einer Testbestellung verifiziert, bevor wir es abzeichnen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade",
+      "label": "Shopify Help Center: Danke- und Bestellstatusseiten aktualisieren"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels",
+      "label": "Shopify Help Center: Individuelle Pixel"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/web-pixels-api",
+      "label": "Shopify.dev: Web Pixels API"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/blocking-script-tags",
+      "label": "Shopify.dev: Einstellung des Skript-Tags für die Bestellstatusseite"
+    },
+    {
+      "href": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce",
+      "label": "Google Analytics: E-Commerce messen"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+      "label": "Meta for Developers: Pixel- und Server-Ereignisse deduplizieren"
+    }
+  ],
+  "title": "Shopify Additional Scripts entfernt: GA4- & Meta-Tracking beheben",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

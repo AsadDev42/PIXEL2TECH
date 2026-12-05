@@ -1,0 +1,303 @@
+{
+  "cta": {
+    "body": "Teilen Sie Ihre Designdateien oder Ihr aktuelles Theme, die Templates, die Sie brauchen, und Ihr Launch-Datum. Wir antworten mit einem umfangreichen Vorschlag, der Liefergegenstände, Annahmen und den Supportzeitraum auflistet.",
+    "title": "Senden Sie uns Ihr Theme-Briefing"
+  },
+  "description": "Beauftragen Sie eine Shopify-Theme-Entwicklungsagentur? Sehen Sie die zu erwartenden Liefergegenstände, die zu stellenden Fragen, wie Sie Vorschläge vergleichen und was der Vertrag abdecken sollte.",
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das mit Kunden weltweit arbeitet, einschließlich USA, Großbritannien, Kanada und der EU. Wir bauen Shopify-Themes, also sind wir eine der Agenturen, die ein Leser beauftragen könnte. Die Details zu Shopify-Tools unten wurden im November 2026 in Shopifys eigener Dokumentation geprüft.",
+  "faqs": [
+    {
+      "a": "Bitten Sie um den Theme-Code in einem GitHub-Repository, das Ihrem Unternehmen gehört, Abschnitte und Blöcke, die Ihr Team im Theme-Editor bearbeiten kann, globale Einstellungen für Farben und Schriften, Theme-Text in Übersetzungsdateien, Theme-Check-Ergebnisse, Testnotizen und einen kurzen Editor-Leitfaden. Schreiben Sie diese in den Vertrag, sodass die Übergabe Teil des Projekts ist und kein Extra.",
+      "q": "Was liefert eine Shopify-Theme-Entwicklungsagentur?"
+    },
+    {
+      "a": "Ja, wenn Sie ein Collaborator-Konto statt Ihres eigenen Logins verwenden. Sie geben der Agentur einen Anforderungscode, wählen die Berechtigungen, die sie braucht, und entfernen den Zugang, wenn die Arbeit endet. Shopify sagt, Collaborators zählen nicht zu Ihrem Nutzerlimit des Shops. Erzeugen Sie nach dem Projekt einen neuen Anforderungscode, sodass alte Codes aufhören zu funktionieren.",
+      "q": "Ist es sicher, einer Agentur Zugang zu meinem Shopify-Shop zu geben?"
+    },
+    {
+      "a": "Nur Sie, wenn der Vertrag das sagt. In Großbritannien sagt das Intellectual Property Office, ein Auftragnehmer behalte üblicherweise das Urheberrecht, sofern es keine gegenteilige Vereinbarung gibt. Schließen Sie eine schriftliche Abtretung des Theme-Codes ein, prüfen Sie, dass Subunternehmer ihre Rechte an die Agentur abtreten, und halten Sie das Repository und jede bezahlte Theme-Lizenz im Namen Ihres Unternehmens.",
+      "q": "Wem gehört der Theme-Code, den eine Agentur baut?"
+    },
+    {
+      "a": "Sie hält das Theme in Ihrem Admin mit einem Branch in GitHub synchron. Änderungen, die auf den Branch gepusht werden, aktualisieren das Theme, und Bearbeitungen im Theme-Editor werden zurück auf den Branch committet. Sie erhalten eine vollständige Historie jeder Änderung, und ein anderer Entwickler kann die Arbeit später übernehmen, ohne zu raten, was getan wurde.",
+      "q": "Warum sollte eine Agentur die Shopify-GitHub-Integration verwenden?"
+    },
+    {
+      "a": "Senden Sie jeder Agentur dasselbe Briefing und vergleichen Sie dann den Umfang Zeile für Zeile. Prüfen Sie die enthaltenen Templates und Abschnitte, die Anzahl der Designrunden, wer Inhalte und Übersetzungen liefert, die Zahlungsmeilensteine und den Supportzeitraum nach dem Launch. Lesen Sie die Annahmen und Ausschlüsse genau, denn dort entpuppen sich zwei ähnliche Preise oft als Beschreibung unterschiedlicher Projekte.",
+      "q": "Wie vergleiche ich Angebote von Shopify-Theme-Agenturen?"
+    }
+  ],
+  "heading": "Eine Shopify-Theme-Entwicklungsagentur beauftragen: Was Sie fragen sollten und was Sie bekommen",
+  "internalLinks": [
+    {
+      "label": "Shopify-Entwicklungsagentur",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "WordPress- und Shopify-Dienst",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Shopify-Theme-Anpassung vs. individuelles Theme",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Shopify-Entwickler-Raten",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Checkliste zum Website-Eigentum",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "White-Label-Webentwicklung",
+      "to": "/white-label-web-development"
+    }
+  ],
+  "intro": "Beauftragen Sie eine Shopify-Theme-Entwicklungsagentur? Sehen Sie die zu erwartenden Liefergegenstände, die zu stellenden Fragen, wie Sie Vorschläge vergleichen und was der Vertrag abdecken sollte.",
+  "keyTakeaways": [
+    "Eine Shopify-Theme-Entwicklungsagentur sollte ein Theme übergeben, das Ihr Team im Theme-Editor bearbeiten kann, mit Code in einem GitHub-Repository, das Ihrem Unternehmen gehört.",
+    "Fragen Sie, wer das Theme bauen wird, ob Arbeit subcontractet wird und wer Ihr täglicher Kontakt ist.",
+    "Geben Sie Agenturen Zugang über Shopify-Collaborator-Konten mit einem Anforderungscode. Collaborators zählen nicht zum Nutzerlimit Ihres Shops.",
+    "Vergleichen Sie Vorschläge auf demselben Briefing und lesen Sie die Annahmen und Ausschlüsse so genau wie den Preis.",
+    "In Großbritannien behält ein Auftragnehmer üblicherweise das Urheberrecht, sofern der Vertrag nichts anderes sagt, also bringen Sie Code-Eigentum und die Theme-Lizenz schriftlich zu Papier."
+  ],
+  "keywords": [
+    "shopify theme development agency",
+    "hire shopify theme developer",
+    "shopify theme development services",
+    "custom shopify theme agency",
+    "shopify theme handover",
+    "shopify theme proposal"
+  ],
+  "kind": "article",
+  "nav": "Eine Shopify-Theme-Entwicklungsagentur beauftragen: Was Sie fragen sollten und was Sie bekommen",
+  "path": "/blog/shopify-theme-development-agency-guide",
+  "sections": [
+    {
+      "definition": "Ein Shopify-Theme ist die Menge aus Liquid-, JSON-, CSS- und JavaScript-Dateien, die steuert, wie Ihr Online-Shop aussieht und was Ihr Team im Theme-Editor bearbeiten kann.",
+      "heading": "Was macht eine Shopify-Theme-Entwicklungsagentur?",
+      "paragraphs": [
+        "Eine Shopify-Theme-Entwicklungsagentur entwirft, baut oder erweitert das Theme Ihres Shops und übergibt es dann in einer Form, die Ihr Team betreiben kann. Eine gute gibt Ihnen Abschnitte, die Sie ohne Entwickler bearbeiten können, Code, der in einem Repository gespeichert ist, das Ihnen gehört, und eine schriftliche Aufzeichnung dessen, was gebaut und getestet wurde. Sie zahlen für ein Team, einen Prozess und eine Übergabe, nicht nur für den Code.",
+        "In diesem Leitfaden geht es ums Beauftragen. Wenn Sie noch nicht entschieden haben, ob Sie ein Theme anpassen oder ein individuelles bauen, lesen Sie zuerst unseren Leitfaden zu [Shopify-Theme-Anpassung vs. ein individuelles Theme](/blog/shopify-theme-customization-vs-custom-theme). Für Stundensätze und Preismodelle siehe unseren Beitrag zu [Shopify-Entwickler-Raten](/blog/shopify-developer-rates)."
+      ]
+    },
+    {
+      "heading": "Sollten Sie eine Agentur oder einen Solo-Entwickler beauftragen?",
+      "paragraphs": [
+        "Ein Solo-Entwickler kann gut für eine kleine, klare Änderung passen, etwa einen neuen Abschnitt oder eine Korrektur an einem Template. Eine Agentur passt zu Arbeit, die Design, Entwicklung, Tests und Projektmanagement zusammen braucht, oder zu einem Launch-Datum, das Sie nicht verschieben können.",
+        "Je größer das Theme-Projekt, desto mehr zählen die zusätzlichen Rollen. Ein Designer, der weiß, wie Shopify-Abschnitte funktionieren, spart später Nacharbeit. Ein Tester, der jedes Template auf einem Telefon prüft, findet Probleme, bevor Ihre Kunden es tun. Ein Projektmanager hält Feedback an einem Ort, sodass der Bau nicht stockt, während Menschen auf Antworten warten."
+      ]
+    },
+    {
+      "heading": "Was sollten Sie am Ende eines Theme-Projekts bekommen?",
+      "paragraphs": [
+        "Vereinbaren Sie die Liefergegenstände, bevor das Projekt beginnt, und schreiben Sie sie in den Vertrag. Die Tabelle listet, worum Sie bitten sollten und wie Sie jeden Punkt selbst prüfen."
+      ],
+      "table": {
+        "caption": "Liefergegenstände, die von einem Shopify-Theme-Projekt zu erwarten sind",
+        "headers": ["Liefergegenstand", "Was es ist", "Wie Sie es prüfen"],
+        "rows": [
+          [
+            "Theme-Code in GitHub",
+            "Das vollständige Theme in einem Repository unter dem Konto Ihres Unternehmens",
+            "Shopifys GitHub-Integration kann einen Branch mit einem Theme in Ihrem Admin verbinden"
+          ],
+          [
+            "Bearbeitbare Abschnitte und Blöcke",
+            "Inhaltsmodule, die Ihr Team hinzufügen, entfernen und neu anordnen kann",
+            "Öffnen Sie den Theme-Editor und bauen Sie eine Seite selbst neu"
+          ],
+          [
+            "Theme-Einstellungen",
+            "Farben, Schriften und andere globale Entscheidungen, gespeichert in den Konfigurationsdateien",
+            "Ändern Sie eine Markenfarbe im Editor und prüfen Sie, dass sie sich überall aktualisiert"
+          ],
+          [
+            "Übersetzungsdateien",
+            "Theme-Text in dem locales-Ordner gehalten, nicht in Templates getippt",
+            "Fragen Sie, wo eine Button-Beschriftung lebt und wie man sie ändert"
+          ],
+          [
+            "Theme-Check-Ergebnisse",
+            "Ausgabe von Shopifys Linter für Liquid und JSON",
+            "Bitten Sie um den Bericht und was zu jeder Warnung getan wurde"
+          ],
+          [
+            "Testnotizen",
+            "Die Geräte, Browser und Templates, die vor dem Launch getestet wurden",
+            "Vergleichen Sie die Liste mit den Seiten, die Ihre Kunden am meisten nutzen"
+          ],
+          [
+            "Editor-Leitfaden",
+            "Kurze Anleitungen oder Videos für Ihr Team",
+            "Lassen Sie ein Teammitglied ihm ohne Hilfe folgen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Arbeit sollte an einem unveröffentlichten Theme geschehen, das mit GitHub verbunden ist, niemals am Live-Theme.",
+        "Theme Check sollte bei jeder Änderung laufen, mit einer Notiz, wie jede Warnung behandelt wurde.",
+        "Abschnitte, Blöcke und Einstellungen sollten Ihr Team Seiten ohne Code bearbeiten lassen.",
+        "Theme-Text sollte in Übersetzungsdateien sitzen, was zählt, wenn Sie in mehr als einer Sprache verkaufen."
+      ],
+      "heading": "Welche Shopify-Tools sollte die Agentur verwenden?",
+      "paragraphs": [
+        "Sie müssen kein Entwickler sein, um nach Tools zu fragen, und die Antworten sagen Ihnen viel darüber, wie die Agentur arbeitet.",
+        "Shopifys GitHub-Integration hält ein Theme in Ihrem Admin mit einem Branch in GitHub synchron. Wenn sich der Branch ändert, aktualisiert sich das Theme, und Bearbeitungen im Theme-Editor oder Code-Editor werden zurück auf den Branch committet. Nur Branches, die Shopifys Standard-Theme-Ordnerstruktur folgen, können verbunden werden. Ein Team, das so arbeitet, gibt Ihnen eine vollständige Historie jeder Änderung.",
+        "Theme Check ist Shopifys Open-Source-Linter für Themes. Er findet Syntaxfehler, fehlende Templates, ungenutzte Variablen und Snippets, unbekannte oder veraltete Tags und einige Leistungsprobleme. Er kann in einem Code-Editor, über die Shopify CLI oder in einer automatisierten Prüfung bei jeder Änderung laufen."
+      ]
+    },
+    {
+      "heading": "Wie läuft ein Theme-Projekt üblicherweise?",
+      "paragraphs": [
+        "Agenturen benennen ihre Phasen unterschiedlich, aber die meisten Theme-Projekte durchlaufen dieselben Schritte. Sie zu kennen hilft Ihnen, die Zeit Ihres eigenen Teams zu planen, denn jede Phase braucht etwas von Ihnen."
+      ],
+      "subsections": [
+        {
+          "heading": "Entdeckung und Umfang",
+          "paragraphs": [
+            "Die Agentur prüft Ihren aktuellen Shop, Ihre Apps, Analytics und Ziele und schreibt dann die Templates, Abschnitte und Integrationen im Umfang auf. Ihre Aufgabe ist es, Beispiele von Shops mitzubringen, die Ihnen gefallen, eine Liste dessen, was Ihr Team am aktuellen Theme nervt, und die Person, die Entscheidungen absegnet."
+          ]
+        },
+        {
+          "heading": "Design",
+          "paragraphs": [
+            "Designer zeichnen die wichtigsten Templates, meist die Startseite, eine Kollektionsseite, eine Produktseite und den Warenkorb, für Desktop und Mobilgerät. Gute Designs zeigen, welche Teile Abschnitte sind, die Ihr Team bewegen kann, und welche Einstellungen sie ändern können. Prüfen Sie sie auf einem Telefon ebenso wie auf einem Laptop, in der Größe, die Ihre Kunden nutzen."
+          ]
+        },
+        {
+          "heading": "Bau, Test und Launch",
+          "paragraphs": [
+            "Entwickler bauen auf einem unveröffentlichten Theme mit Ihren echten Produkten, sodass Sie Seiten prüfen können, während sie Gestalt annehmen. Tests decken Templates, Geräte, Apps und Checkout-Abläufe ab. Beim Launch veröffentlicht die Agentur das neue Theme, prüft Weiterleitungen und Tracking und behält das alte Theme als Backup in Ihrer Theme-Bibliothek."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fragen an eine Shopify-Theme-Entwicklungsagentur",
+      "paragraphs": [
+        "Stellen Sie jeder Agentur dieselben Fragen, schriftlich, und bewahren Sie die Antworten neben dem Vorschlag auf. Diese Fragen konzentrieren sich darauf, wie die Agentur selbst arbeitet, also ergänzen sie die technischen Fragen in unseren anderen Leitfäden."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Wer wird unser Theme entwerfen und bauen, und sind sie Angestellte oder Subunternehmer?",
+            "Wer ist unser täglicher Kontakt, und zu welchen Zeiten arbeitet er in unserer Zeitzone?",
+            "Wie viele Projekte wird dieses Team gleichzeitig mit unserem betreiben?",
+            "Können wir zwei Live-Shops sehen, die dieses Team gebaut hat, und mit einem dieser Kunden sprechen?"
+          ],
+          "heading": "Über das Team",
+          "paragraphs": [
+            "Sie wollen wissen, wer die Arbeit macht und mit wem Sie sprechen, wenn etwas schiefgeht."
+          ]
+        },
+        {
+          "bullets": [
+            "Wie viele Designrunden sind enthalten, und was zählt als neue Anfrage?",
+            "Wann werden wir das Theme zum ersten Mal auf unseren eigenen Produkten laufen sehen?",
+            "Wie sammeln Sie Feedback, und wer auf unserer Seite segnet jede Phase ab?",
+            "Was passiert, wenn sich der Launch verzögert, weil wir mit Inhalten zu spät sind?"
+          ],
+          "heading": "Über den Prozess",
+          "paragraphs": [
+            "Sie wollen einen Prozess, der Feedback an einem Ort hält und früh Fortschritte zeigt."
+          ]
+        },
+        {
+          "bullets": [
+            "Wie lange beheben Sie Bugs nach dem Launch kostenlos, und was zählt als Bug?",
+            "Was kostet laufender Support, und wie schnell antworten Sie?",
+            "Wie übergeben Sie, wenn wir die Arbeit später an ein anderes Team übertragen?"
+          ],
+          "heading": "Über die Zeit nach dem Launch",
+          "paragraphs": [
+            "Die meisten Probleme zeigen sich in den Wochen nach dem Launch, also vereinbaren Sie Support, bevor Sie beginnen."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Eine Person, die Feedback gibt und jede Phase für Ihr Unternehmen absegnet.",
+        "Finale Produktdaten, Fotos und Texte für die Seiten im Umfang oder ein Datum, wann sie bereit sein werden.",
+        "Eine Liste der Apps, die Sie verwenden, mit einer Notiz, welche davon etwas im Storefront zeigen.",
+        "Ihre Markenrichtlinien, Schriften und jede bezahlte Theme-Lizenz, die Sie bereits besitzen.",
+        "Zugang zu Analytics, damit die Agentur sehen kann, welche Seiten und Geräte Ihre Kunden nutzen.",
+        "Ein GitHub-Konto für Ihr Unternehmen, bereit für das Theme-Repository."
+      ],
+      "heading": "Was sollte Ihr Team vorbereiten, bevor das Projekt beginnt?",
+      "paragraphs": [
+        "Agenturen arbeiten schneller, wenn die Kundenseite bereit ist. Ein Theme-Projekt verlangsamt sich oft, während jemand auf Inhalte, eine Entscheidung oder Zugang wartet, also klären Sie diese Dinge vor dem ersten Anruf."
+      ]
+    },
+    {
+      "heading": "Wie sollten Sie der Agentur Zugang zu Ihrem Shop geben?",
+      "paragraphs": [
+        "Teilen Sie niemals Ihren eigenen Login. Shopify-Collaborator-Konten sind dafür gebaut. Collaborators sind Shopify Partners, die Sie in Ihren Shop lassen, und Shopify sagt, sie zählen nicht zum Nutzerlimit Ihres Shops.",
+        "Sie geben der Agentur einen Anforderungscode, und nur ein Partner mit diesem Code kann eine Anfrage senden. Sie wählen die Berechtigungen, und Sie können den Collaborator jederzeit entfernen. Einen neuen Code zu erzeugen stoppt alte Codes. Geben Sie der Agentur nur die Berechtigungen, die das Projekt braucht, und prüfen Sie sie, wenn das Projekt endet."
+      ]
+    },
+    {
+      "bullets": [
+        "Eine Liste der Templates und Abschnitte im Umfang, wobei alles Ausgelassene klar benannt ist.",
+        "Die Anzahl der Design- und Überarbeitungsrunden und wie zusätzliche Runden abgerechnet werden.",
+        "Wer Inhalte, Produktfotos und Übersetzungen liefert.",
+        "Welche Apps sie einrichten werden und welche sie als bereits funktionierend annehmen.",
+        "Zahlungsmeilensteine, die an klare Liefergegenstände gebunden sind, nicht nur an Daten.",
+        "Der Supportzeitraum nach dem Launch und was er abdeckt."
+      ],
+      "callout": {
+        "body": "Eine Zeile wie „individuelle Theme-Entwicklung“ ohne Liste von Templates gibt Ihnen nichts, woran Sie das Projekt festmachen können. Bitten Sie um die Liste. Eine gute Agentur wird froh sein, sie zu schreiben, denn sie schützt sie auch.",
+        "title": "Achten Sie auf vagen Umfang"
+      },
+      "heading": "Wie vergleichen Sie Agentur-Vorschläge?",
+      "paragraphs": [
+        "Senden Sie jeder Agentur dasselbe Briefing, mit Ihrem Theme-Namen oder Designdateien, den Templates im Umfang, den Apps, die Sie verwenden, und Ihrem Launch-Datum. Vorschläge, die auf demselben Briefing aufgebaut sind, können Zeile für Zeile verglichen werden.",
+        "Der Preis ist nur eine Zeile. Zwei Vorschläge zu einem ähnlichen Preis können sehr unterschiedliche Projekte beschreiben, also lesen Sie die Annahmen und Ausschlüsse genau. Dort finden Sie heraus, was nicht enthalten ist."
+      ]
+    },
+    {
+      "heading": "Was sollte der Vertrag abdecken?",
+      "paragraphs": [
+        "In Großbritannien sagt das Intellectual Property Office, ein Auftragnehmer behalte üblicherweise das Urheberrecht an der Arbeit, die er produziert, sofern ein Vertrag nichts anderes sagt. Bringen Sie eine Abtretung des Theme-Codes an Ihr Unternehmen in den Vertrag und stellen Sie sicher, dass die Agentur Rechte von jedem Subunternehmer hat, den sie verwendet.",
+        "Wenn das Projekt von einem bezahlten Theme ausgeht, kaufen Sie die Lizenz in Ihrem eigenen Shop. Das Repository sollte im GitHub-Konto Ihres Unternehmens leben, mit der Agentur als Collaborator hinzugefügt, sodass der Code bei Ihnen bleibt, wenn das Projekt endet. Unsere [Checkliste zum Website-Eigentum](/blog/website-ownership-checklist) listet die anderen Konten, die Sie auf Ihren Namen halten sollten."
+      ],
+      "subsections": [
+        {
+          "heading": "Wo Pixel2Tech hineinpasst",
+          "paragraphs": [
+            "Wir entwerfen und bauen Shopify-Themes und übergeben sie in einem GitHub-Repository, das Ihnen gehört, mit einem Editor-Leitfaden für Ihr Team. Sehen Sie unsere Seite zur [Shopify-Entwicklungsagentur](/shopify-development-agency) und unseren [WordPress- und Shopify-Dienst](/services/wordpress-and-shopify). Agenturen, die Theme-Arbeit weiterverkaufen, können über unsere [White-Label-Webentwicklung](/white-label-web-development) lesen oder [uns kontaktieren](/contact) mit Ihrem Briefing."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture",
+      "label": "Shopify-Entwicklerdokumentation: Theme-Architektur"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/github",
+      "label": "Shopify-Entwicklerdokumentation: Shopify-GitHub-Integration für Themes"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+      "label": "Shopify-Entwicklerdokumentation: Theme Check"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "label": "Shopify Help Center: Collaborator-Konten"
+    },
+    {
+      "href": "https://www.gov.uk/guidance/ownership-of-copyright-works",
+      "label": "UK Intellectual Property Office: Eigentum an urheberrechtlich geschützten Werken"
+    }
+  ],
+  "title": "Shopify-Theme-Entwicklungsagentur: Was Sie fragen sollten, was Sie bekommen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

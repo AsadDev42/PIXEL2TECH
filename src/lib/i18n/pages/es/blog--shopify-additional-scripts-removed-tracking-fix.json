@@ -1,0 +1,298 @@
+{
+  "cta": {
+    "body": "Envíanos una copia de tus antiguos Additional Scripts y acceso a Eventos del cliente. Asignaremos cada etiqueta a su nuevo hogar, eliminaremos los duplicados y confirmaremos la corrección con un pedido de prueba en GA4 y Meta.",
+    "title": "¿Perdiste datos de compra tras la fecha límite del pago?"
+  },
+  "description": "La fecha límite del 26 de agosto de 2026 de Shopify acabó con Additional Scripts para las tiendas que no son Plus. Encuentra el seguimiento de compras de GA4 y Meta roto y reconstrúyelo con píxeles.",
+  "faqs": [
+    {
+      "a": "Si tu tienda está en un plan que no es Plus, la causa más probable es la actualización de las páginas de Gracias y Estado del pedido, con su fecha límite del 26 de agosto de 2026. La actualización sustituye las páginas antiguas y sus personalizaciones, así que las etiquetas de compra que vivían en Additional Scripts ya no se ejecutan. Comprueba Ajustes > Eventos del cliente y tus aplicaciones de canal, y después reconstruye el seguimiento con píxeles de aplicación o un píxel personalizado.",
+      "q": "¿Por qué dejó de funcionar el seguimiento de compras de mi Shopify?"
+    },
+    {
+      "a": "Píxeles y bloques. El seguimiento pasa a los píxeles de aplicación instalados por aplicaciones como los canales Google & YouTube y Facebook & Instagram, o a los píxeles personalizados que añades en Ajustes > Eventos del cliente. El contenido visible de la página de gracias, como encuestas o mensajes, pasa a bloques en las nuevas páginas de Gracias y Estado del pedido, normalmente proporcionados por aplicaciones.",
+      "q": "¿Qué sustituyó a Additional Scripts en Shopify?"
+    },
+    {
+      "a": "No para el seguimiento estándar de comercio electrónico de GA4. Shopify recomienda su integración integrada de Google porque ya gestiona los datos de comercio electrónico, y advierte de que añadir GA también a través de Tag Manager puede crear duplicados. Tag Manager sigue disponible mediante un píxel personalizado si necesitas etiquetas que las aplicaciones de canal no ofrecen, como plataformas publicitarias más pequeñas o eventos personalizados.",
+      "q": "¿Sigo necesitando Google Tag Manager en Shopify?"
+    },
+    {
+      "a": "Shopify registra cada pedido, mientras que GA4 solo registra las compras que un navegador informa. Los compradores que rechazan las cookies, usan bloqueadores de anuncios o nunca cargan la página de gracias no aparecerán, y las distintas zonas horarias desplazan los pedidos entre días. Los pedidos de TPV y manuales nunca llegan a GA4. Haz un seguimiento de la proporción semanal de compras de GA4 frente a pedidos de la tienda en línea e investiga los cambios bruscos.",
+      "q": "¿Por qué no coincide GA4 con mis pedidos de Shopify?"
+    },
+    {
+      "a": "Las tiendas Plus iban en un calendario anterior. Shopify hizo que la sección Additional Scripts fuera de solo lectura el 28 de agosto de 2025, y las etiquetas de script dejaron de ejecutarse en la página de Estado del pedido para las tiendas Plus ese mismo día. Si estás en Plus y aún ves lagunas, se aplica el mismo diagnóstico: encuentra dónde se activa cada etiqueta y traslada el seguimiento a los píxeles.",
+      "q": "¿Afecta este cambio a las tiendas de Shopify Plus?"
+    }
+  ],
+  "heading": "Additional Scripts de Shopify eliminados: corrige el seguimiento de GA4 y Meta",
+  "internalLinks": [
+    {
+      "label": "Eliminar el código sobrante de aplicaciones de Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Flujos de Klaviyo que no se activan",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "Pruebas creativas de anuncios de Meta con un presupuesto pequeño",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "INP y Core Web Vitals en Shopify",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Servicios de WordPress y Shopify",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "La fecha límite del 26 de agosto de 2026 de Shopify acabó con Additional Scripts para las tiendas que no son Plus. Encuentra el seguimiento de compras de GA4 y Meta roto y reconstrúyelo con píxeles.",
+  "keyTakeaways": [
+    "El 26 de agosto de 2026 fue la fecha límite de Shopify para que las tiendas que no son Plus pasaran a las nuevas páginas de Gracias y Estado del pedido. La actualización sustituye las páginas antiguas y sus personalizaciones, incluidos Additional Scripts, y Shopify dejó de ejecutar las etiquetas de script de Estado del pedido para las tiendas que no son Plus ese día.",
+    "El seguimiento de compras pertenece ahora a los píxeles gestionados en Ajustes > Eventos del cliente: primero los píxeles de aplicación de los canales Google & YouTube y Facebook & Instagram, y píxeles personalizados solo cuando ninguna aplicación hace el trabajo.",
+    "Cuando pases a los píxeles de aplicación, elimina el código antiguo de GA4 y Meta de tu tema y tu gestor de etiquetas. La guía de migración de Shopify dice que seguir el mismo evento más de una vez es un problema común.",
+    "GA4 nunca coincidirá exactamente con los pedidos de Shopify. Las elecciones de consentimiento, los bloqueadores de anuncios, las zonas horarias y los clientes que nunca cargan la página de gracias crean lagunas, así que observa la tendencia en lugar de los días sueltos.",
+    "Verifica cada corrección con un pedido de prueba real en el Ayudante de píxeles de Shopify, GA4 DebugView y el Administrador de eventos de Meta, y guarda un registro de cambios con fecha."
+  ],
+  "keywords": [
+    "Shopify additional scripts removed",
+    "Shopify purchase tracking not working",
+    "Shopify custom pixel GA4",
+    "Meta pixel Shopify checkout",
+    "GA4 not matching Shopify orders",
+    "Shopify customer events"
+  ],
+  "kind": "article",
+  "nav": "Additional Scripts de Shopify eliminados: corrige el seguimiento de GA4 y Meta",
+  "path": "/blog/shopify-additional-scripts-removed-tracking-fix",
+  "sections": [
+    {
+      "definition": "El 26 de agosto de 2026 fue la fecha límite de Shopify para que las tiendas en planes que no son Plus actualizaran sus páginas de Gracias y Estado del pedido. La actualización sustituye las páginas antiguas y cualquier personalización en ellas, incluido el código del cuadro Additional Scripts, y Shopify dejó de ejecutar las etiquetas de script en la página de Estado del pedido para las tiendas que no son Plus ese día.",
+      "heading": "¿Qué cambió el 26 de agosto de 2026 para las tiendas que no son Plus?",
+      "paragraphs": [
+        "Este fue el último paso de un cambio que Shopify llevaba desplegando un tiempo. Su [guía de actualización](https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade) explica que cuando las páginas se actualizan, las páginas de Gracias y Estado del pedido existentes y sus personalizaciones se sustituyen por las versiones nuevas. Las personalizaciones tienen que reconstruirse con bloques y píxeles web, y el seguimiento pasa a los píxeles de aplicación.",
+        "Para muchas tiendas, el cuadro Additional Scripts contenía las etiquetas de compra de GA4, Google Ads y Meta, además de devoluciones de afiliados y scripts de encuestas. En las páginas nuevas ese código no se ejecuta, así que todo lo que no se reconstruyó simplemente dejó de informar. Las tiendas en el plan Pause and Build se actualizaron automáticamente, y Shopify señala que esta actualización se mantiene después de que la tienda se reactive.",
+        "Puedes ver lo que se ejecutaba antes: la sección Additional Scripts en Ajustes > Pago es de solo lectura desde el 28 de agosto de 2025. Cópiala en un documento antes de hacer nada más. Es tu inventario de lo que necesita un hogar nuevo."
+      ],
+      "table": {
+        "caption": "Cronología de Shopify para el seguimiento de Gracias y Estado del pedido (fechas de la documentación de Shopify, a fecha de septiembre de 2026)",
+        "headers": ["Fecha", "Qué pasó"],
+        "rows": [
+          [
+            "1 de febrero de 2025",
+            "Las aplicaciones ya no podían crear etiquetas de script para la página de Estado del pedido"
+          ],
+          [
+            "28 de agosto de 2025",
+            "Additional Scripts pasó a ser de solo lectura; las etiquetas de script dejaron de ejecutarse en la página de Estado del pedido para las tiendas Plus"
+          ],
+          [
+            "26 de agosto de 2026",
+            "Fecha límite de actualización para las tiendas que no son Plus; las etiquetas de script dejaron de ejecutarse en la página de Estado del pedido para todas las demás tiendas"
+          ],
+          [
+            "1 de octubre de 2026",
+            "Las aplicaciones ya no pueden crear ni actualizar etiquetas de script de la tienda"
+          ],
+          [
+            "1 de marzo de 2027",
+            "Shopify planea dejar de inyectar por completo las etiquetas de script de la tienda"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Las compras de GA4 caen a cero, o cerca de cero, mientras los pedidos de Shopify siguen como siempre.",
+        "El Administrador de eventos de Meta muestra que el evento Purchase cae en una fecha concreta.",
+        "El ROAS informado en Meta o Google Ads cae de la noche a la mañana sin cambios en el gasto ni la creatividad.",
+        "El problema contrario: dos eventos de compra por pedido, porque se activan tanto una etiqueta antigua como un píxel nuevo.",
+        "Tu red de afiliados deja de recibir conversiones, o los socios preguntan por qué se secaron las comisiones.",
+        "Una encuesta posterior a la compra, un mensaje de confirmación del pedido o un paso de verificación de pago contra reembolso desaparece de la página de gracias."
+      ],
+      "heading": "Síntomas: cómo se ve el seguimiento de Shopify roto",
+      "paragraphs": [
+        "El seguimiento roto rara vez se anuncia a sí mismo. Los pedidos siguen llegando a Shopify mientras las plataformas publicitarias y la analítica se desvían en silencio. Estas son las señales que más vemos después de un cambio en el pago."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Antes de tocar el seguimiento de una tienda, pegamos el cuadro de Additional Scripts de solo lectura en un documento con fecha y etiquetamos cada bloque: GA4, Google Ads, Meta, afiliado, encuesta o desconocido. Nada se reconstruye hasta que cada «desconocido» tiene un responsable, y anotamos qué bloques decidimos deliberadamente no reconstruir y por qué. Ese documento se convierte en el registro de cambios.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Enumera cada lugar donde puede activarse una etiqueta: aplicaciones de canal, píxeles de Eventos del cliente, código del tema, Google Tag Manager y aplicaciones de terceros. Las compras que faltan suelen significar que uno de esos lugares se eliminó; los números inflados suelen significar que dos de ellos activan el mismo evento.",
+      "heading": "Diagnóstico rápido: ¿dónde están instaladas tus etiquetas de GA4 y Meta?",
+      "paragraphs": [
+        "Recorre los lugares siguientes y anota, para GA4 y para Meta por separado, de dónde vienen hoy los eventos de vista de página, añadir al carrito y compra. Quieres exactamente una fuente por evento y por plataforma."
+      ],
+      "table": {
+        "caption": "Dónde puede vivir el seguimiento de Shopify y qué buscar",
+        "headers": ["Dónde mirar", "Cómo comprobarlo", "Qué puedes encontrar"],
+        "rows": [
+          [
+            "Ajustes > Eventos del cliente",
+            "Revisa la lista de píxeles de aplicación y píxeles personalizados y su estado Conectado",
+            "Un píxel personalizado de GA4 o Meta de una agencia antigua, o dos píxeles haciendo el mismo trabajo"
+          ],
+          [
+            "Canales de venta: Google & YouTube, Facebook & Instagram",
+            "Confirma la conexión de la cuenta, la propiedad de GA4 y el nivel de uso compartido de datos de Meta",
+            "Un píxel de canal que ya envía compras y que no conocías"
+          ],
+          [
+            "Código del tema (theme.liquid y fragmentos)",
+            "Busca en el editor de código gtag(, G-, fbq( y GTM-",
+            "Etiquetas antiguas que ahora duplican los píxeles de aplicación en las páginas de la tienda"
+          ],
+          [
+            "Contenedor de Google Tag Manager",
+            "Enumera las etiquetas que se activan con disparadores de compra o de la página de gracias",
+            "Una etiqueta de compra de GA4 esperando una capa de datos que ya no existe"
+          ],
+          [
+            "Ajustes > Pago > Additional Scripts (solo lectura)",
+            "Copia el código antiguo y etiqueta cada bloque por responsable",
+            "Scripts de afiliados, encuestas y verificación que nadie ha reconstruido aún"
+          ],
+          [
+            "Otras aplicaciones (reseñas, afiliados, encuestas)",
+            "Comprueba en los ajustes de cada aplicación si hay un píxel o un bloque de la página de gracias",
+            "Una versión actualizada de la aplicación que aún no has activado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Corrígelo primero con las aplicaciones oficiales de canal",
+      "paragraphs": [
+        "La documentación de píxeles de Shopify recomienda los píxeles de aplicación siempre que sea posible, porque son más seguros y se actualizan automáticamente, y los píxeles personalizados solo cuando ningún píxel de aplicación cubre tus necesidades. Para GA4 y Meta, los canales oficiales cubren los eventos estándar de comercio electrónico.",
+        "Google: en tu administración, abre Canales de venta > Google & YouTube, conecta tu cuenta de Google y selecciona tu propiedad de GA4. Shopify dice que entonces ciertos eventos de comercio electrónico se siguen automáticamente. Su página de ayuda de Google Tag Manager también recomienda la integración integrada para Google Analytics porque ya contiene la lógica de los datos de comercio electrónico, y advierte de que ejecutarla junto a una implementación de GA en Tag Manager puede contar dos veces.",
+        "Meta: el canal Facebook & Instagram ofrece tres niveles de uso compartido de datos. Según el centro de ayuda de Shopify, Estándar usa solo el píxel de Meta, que los bloqueadores de anuncios del navegador pueden detener. Mejorado y Máximo añaden la API de conversiones de Meta, que envía eventos de servidor a servidor donde los bloqueadores de anuncios del navegador no pueden bloquearlos.",
+        "Meta deduplica los eventos de navegador y servidor solo cuando comparten el mismo nombre de evento y el mismo ID de evento, y solo dentro de 48 horas, según la [documentación de deduplicación de Meta](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events). Un píxel que añadas a mano junto a la aplicación de canal no compartirá los ID de evento con los eventos de servidor de la aplicación, así que contarás las compras dos veces. Elige una configuración por plataforma."
+      ]
+    },
+    {
+      "bullets": [
+        "Ve a Ajustes > Eventos del cliente y añade un píxel personalizado con un nombre claro, como «Red de afiliados: compra».",
+        "Suscríbete solo a los eventos que la herramienta necesita, normalmente checkout_completed y a veces page_viewed o product_added_to_cart.",
+        "Envía el ID del pedido, el total y la moneda desde los datos del evento, no valores extraídos de la página.",
+        "Elimina la versión antigua de la misma etiqueta del código del tema y de Tag Manager, como indica la guía de migración de Shopify.",
+        "Guarda, conecta el píxel y pruébalo antes de depender de él."
+      ],
+      "definition": "Un píxel personalizado es JavaScript que añades en Ajustes > Eventos del cliente y que se suscribe a los eventos estándar de Shopify, como checkout_completed, y los reenvía a una herramienta de terceros. Úsalo solo cuando ningún píxel de aplicación hace lo que necesitas.",
+      "heading": "Píxeles personalizados mediante Eventos del cliente: cuándo y cómo",
+      "paragraphs": [
+        "Los píxeles personalizados se ejecutan en lo que Shopify llama un entorno aislado laxo, diseñado para darte control sobre lo que envías a terceros. Shopify señala que no toda la funcionalidad de los píxeles funciona en el entorno aislado, que añadir y usar píxeles personalizados no cuenta con el soporte de Shopify, y que el cumplimiento, el consentimiento, la seguridad del código y las actualizaciones son tu responsabilidad.",
+        "El evento que más te importa es checkout_completed. La documentación para desarrolladores de Shopify dice que se activa una vez por pago, normalmente en la página de Gracias. Si usas una venta adicional posterior a la compra, se activa en la primera página de venta adicional y no otra vez en la página de Gracias. Si la página en la que debería activarse no se carga, no se activa en absoluto.",
+        "Para GA4, asigna checkout_completed a un evento purchase y envía el ID del pedido de Shopify como transaction_id. La [documentación de comercio electrónico](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce) de Google dice que transaction_id es obligatorio para las compras, y que la moneda debe fijarse cuando envías un valor. Los fragmentos antiguos de Additional Scripts a menudo envolvían las etiquetas en una comprobación first_time_accessed para evitar contar las revisitas; el comportamiento de una vez por pago del evento del píxel se encarga de eso.",
+        "Shopify también admite Google Tag Manager mediante un píxel personalizado si necesitas etiquetas que las aplicaciones de canal no cubren, como una plataforma publicitaria de nicho. Mantén el propio GA4 en el canal Google & YouTube para evitar el doble recuento del que advierte Shopify."
+      ]
+    },
+    {
+      "heading": "Trasladar otros scripts: afiliados, validadores de COD y encuestas posteriores a la compra",
+      "paragraphs": [
+        "Vuelve a tu copia de los antiguos Additional Scripts y gestiona cada bloque que no sea de analítica. La guía de actualización de Shopify dice que las personalizaciones pueden sustituirse por funciones integradas de Shopify, aplicaciones de la Shopify App Store o aplicaciones personalizadas.",
+        "Seguimiento de afiliados y socios: comprueba si la red tiene una aplicación de Shopify con un píxel de aplicación. Si no, un píxel personalizado en checkout_completed puede pasar el ID del pedido y el valor que la red necesita.",
+        "Encuestas posteriores a la compra y contenido personalizado de la página de gracias: necesitan una interfaz visible, así que pasan a bloques en la nueva página de Gracias, normalmente proporcionados por la aplicación de encuestas o una aplicación personalizada. Un píxel no puede dibujar nada en la página.",
+        "Verificación de pago contra reembolso y mensajes de pedido: todo lo que confirma o marca un pedido es más seguro ejecutándose en el servidor cuando se crea un pedido que como un script en la página de gracias, porque la página puede no cargarse nunca. Una aplicación o automatización que escucha los pedidos nuevos sigue funcionando vea o no el cliente la pantalla de confirmación.",
+        "Si tu tema aún tiene código de seguimiento o fragmentos de aplicaciones de herramientas que has sustituido, límpialos en un tema duplicado; nuestra guía para [eliminar el código sobrante de aplicaciones de Shopify](/blog/remove-leftover-shopify-app-code) cubre la forma segura de hacerlo. Los eventos de pedido de Klaviyo vienen de su propia integración de Shopify, pero si tus flujos de correo se quedaron en silencio por la misma época, consulta [por qué los flujos de Klaviyo dejan de activarse en Shopify](/blog/klaviyo-flows-not-triggering-shopify)."
+      ]
+    },
+    {
+      "definition": "Shopify cuenta cada pedido; GA4 solo cuenta las compras que un navegador informó con éxito. Las elecciones de consentimiento, los bloqueadores de anuncios, las diferencias de zona horaria, los pedidos de canales sin píxel web y los clientes que nunca cargan la página de gracias ensanchan la brecha.",
+      "heading": "¿Por qué no coincide GA4 con tus pedidos de Shopify?",
+      "paragraphs": [
+        "El propio centro de ayuda de Shopify enumera los motivos por los que sus números difieren de herramientas como Google Analytics: visitantes que bloquean las cookies o JavaScript, extensiones del navegador que bloquean el seguimiento, distintas zonas horarias de informes y distintos métodos de seguimiento. Su documentación de ajustes de privacidad añade que donde se requiere un banner de cookies, los datos no esenciales solo se recogen tras el consentimiento, lo que reduce las sesiones y las conversiones en la analítica.",
+        "No hay una brecha «normal» oficial. La señal útil es el cambio: sigue cada semana las compras de GA4 divididas por los pedidos de la tienda en línea de Shopify. Una proporción estable que cae de repente apunta a una rotura del seguimiento; una proporción por encima de 1 apunta a duplicados."
+      ],
+      "table": {
+        "caption": "Motivos comunes por los que difieren los recuentos de pedidos de GA4 y Shopify",
+        "headers": ["Causa", "Por qué crea una brecha", "Qué comprobar"],
+        "rows": [
+          [
+            "Consentimiento y banners de cookies",
+            "Donde se requiere el consentimiento, el seguimiento no esencial espera a obtenerlo",
+            "Compara la brecha por país o región"
+          ],
+          [
+            "Bloqueadores de anuncios y seguimiento",
+            "Las extensiones del navegador pueden bloquear Google Analytics por completo",
+            "Acepta cierta pérdida; para Meta, los eventos del lado del servidor mediante la API de conversiones ayudan"
+          ],
+          [
+            "Zonas horarias",
+            "Los pedidos cerca de medianoche caen en días distintos",
+            "Fija la zona horaria de la propiedad de GA4 para que coincida con tu tienda"
+          ],
+          [
+            "transaction_id que falta o se repite",
+            "GA4 no puede distinguir los pedidos sin un ID único",
+            "Confirma que cada evento de compra lleva el ID del pedido de Shopify"
+          ],
+          [
+            "Página de gracias no cargada",
+            "checkout_completed no se activa si su página no se carga",
+            "Espera una pérdida pequeña y estable; traslada las acciones críticas al servidor"
+          ],
+          [
+            "Moneda",
+            "GA4 necesita una moneda siempre que se envía un valor",
+            "Envía el código de moneda del pago con cada compra"
+          ],
+          [
+            "Pedidos fuera de la tienda en línea",
+            "Los pedidos de TPV y creados manualmente nunca pasan por un píxel web",
+            "Compara GA4 solo con los pedidos de la tienda en línea"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Ayudante de píxeles de Shopify: en Ajustes > Eventos del cliente, abre el píxel y haz clic en Probar. Shopify dice que un punto verde significa que el evento se suscribió y la devolución de llamada se ejecutó. El registro de eventos se borra cuando navegas a una página nueva.",
+        "GA4 DebugView: en GA4, ve a Administrar > Visualización de datos > DebugView y activa el modo de depuración o el Asistente de etiquetas. Google señala que los eventos no aparecerán en modo de depuración si el modo de consentimiento está activado y no se dio el consentimiento, así que acepta el banner de cookies en tu prueba.",
+        "Administrador de eventos de Meta: usa la herramienta de eventos de prueba para confirmar un Purchase por pedido, y comprueba que los eventos de navegador y servidor se están deduplicando.",
+        "Comprueba los valores: una compra por pedido, el total y la moneda correctos, y el ID del pedido en el campo de ID de transacción o de evento.",
+        "Vuelve a mirar los informes estándar un día o dos después, ya que pueden ir por detrás de las vistas en tiempo real y de depuración."
+      ],
+      "heading": "Verificar la corrección: pedidos de prueba, DebugView y Administrador de eventos",
+      "paragraphs": [
+        "No lo des por corregido hasta que hayas visto un pedido real fluir por cada herramienta. Haz un pedido real de poco valor que puedas reembolsar, o usa el modo de prueba de tu proveedor de pago, y comprueba cada paso siguiente.",
+        "Escribe el resultado en tu registro de cambios: fecha, qué cambió, quién hizo el cambio y el número del pedido de prueba. Cuando el ROAS informado se mueva el mes que viene, sabrás si cambió el seguimiento o el rendimiento. Los datos de compra limpios importan más cuando tomas decisiones de presupuesto, como decidir qué anuncios escalar en las [pruebas creativas de Meta con un presupuesto pequeño](/blog/meta-ads-creative-testing-small-budget).",
+        "Si prefieres entregar la reconstrucción a otra persona, el [equipo de WordPress y Shopify](/services/wordpress-and-shopify) de Pixel2Tech trabaja desde el mismo inventario: cada script antiguo etiquetado, cada uno trasladado a un píxel de aplicación, un píxel personalizado o un bloque de aplicación, y cada uno verificado con un pedido de prueba antes de darlo por bueno."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade",
+      "label": "Centro de ayuda de Shopify: actualizar las páginas de Gracias y Estado del pedido"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels",
+      "label": "Centro de ayuda de Shopify: píxeles personalizados"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/web-pixels-api",
+      "label": "Shopify.dev: API de píxeles web"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/blocking-script-tags",
+      "label": "Shopify.dev: obsolescencia de la etiqueta de script de la página de Estado del pedido"
+    },
+    {
+      "href": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce",
+      "label": "Google Analytics: medir el comercio electrónico"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+      "label": "Meta for Developers: deduplicar eventos de píxel y servidor"
+    }
+  ],
+  "title": "Additional Scripts de Shopify eliminados: corrige el seguimiento de GA4 y Meta",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

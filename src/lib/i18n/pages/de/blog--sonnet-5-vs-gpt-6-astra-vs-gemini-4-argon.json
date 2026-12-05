@@ -1,0 +1,145 @@
+{
+  "cta": {
+    "body": "Wir können helfen, eine repräsentative Evaluierung zu definieren, Integrationsbedürfnisse zu prüfen und einen praktischen Piloten zu planen, bevor Sie sich auf ein Modell festlegen.",
+    "title": "Wählen Sie einen KI-Workflow mit Belegen"
+  },
+  "description": "Vergleichen Sie Claude Sonnet 5, GPT-6 Astra und Gemini 4 Argon anhand offizieller Modellinformationen, Preiskontext und einem aufgabenbasierten Evaluierungsplan für Ihr Team.",
+  "disclosure": "Recherche geprüft am 28. Oktober 2026. Dies ist ein Vergleich von Anbieterdokumentation und einer vorgeschlagenen Evaluierungsmethode, kein Pixel2Tech-Benchmark und keine unabhängige Messung der Modellleistung. Die Preise unten sind Standard-API-Tokenraten ohne Cache; Chat-Abonnements, Tools und andere Gebühren unterscheiden sich.",
+  "faqs": [
+    {
+      "a": "Die für diesen Artikel geprüfte Dokumentation bezeichnet Sonnet 5 als Legacy und verweist auf Sonnet 5.5. Prüfen Sie den aktuellen Modelllebenszyklus, bevor Sie eine neue Bereitstellung beginnen.",
+      "q": "Ist Sonnet 5 das aktuelle Sonnet-Modell?"
+    },
+    {
+      "a": "Dieser Artikel berichtet keinen Coding-Benchmark. Testen Sie repräsentative Änderungen in Ihrer eigenen Codebasis, einschließlich Korrektheit, Regressionsprüfungen, Prüfaufwand und Kosten.",
+      "q": "Welches ist am besten für Coding?"
+    },
+    {
+      "a": "Bei Standard-API-Raten ohne Cache, geprüft am 28. Oktober 2026, kostete Claude Sonnet 5 $2 Eingabe und $10 Ausgabe pro Million Token, und GPT-6 Astra $10 Eingabe und $50 Ausgabe. Gemini 4 Argon hatte Einführungsraten von $2 und $10 bis 30. November 2026, mit angekündigten Raten von $4 und $20 ab 1. Dezember 2026. Diese Zahlen schließen Cache-Rabatte und zusätzliche Gebühren aus.",
+      "q": "Wie viel kosten Sonnet 5, GPT-6 Astra und Gemini 4 Argon pro Million Token?"
+    },
+    {
+      "a": "Anthropic listet Sonnet 5 mit einem Kontextfenster von 1M Token und einer maximalen Ausgabe von 128K Token. Google dokumentiert Gemini 4 Argon mit einem einheitlichen Kontextfenster von 1M Token, langer Ausgabe und konfigurierbaren Denkstufen. OpenAI positioniert GPT-6 Astra für anspruchsvolles Schlussfolgern, Softwareentwicklung und Tool-Nutzung. Dies sind dokumentierte Funktionen und vorgesehene Verwendungen, kein Beweis dafür, welches Modell bei Ihren Aufgaben am besten abschneidet.",
+      "q": "Welche Kontextfenster unterstützen Sonnet 5 und Gemini 4 Argon?"
+    },
+    {
+      "a": "Führen Sie eine kleine, faire Evaluierung an repräsentativen Aufgaben mit denselben Eingaben und Akzeptanzkriterien durch und notieren Sie, ob jedes Ergebnis akzeptiert wurde, was der Prüfer korrigiert hat, die Zeit bis zu einem nutzbaren Ergebnis und die abgerechneten Kosten. Wählen Sie das Modell mit den niedrigsten verlässlichen Kosten pro akzeptiertem Ergebnis. Ein Team kann auch einen wirtschaftlichen Standard für gewöhnliche Arbeit verwenden und schwierige Fälle an ein anderes Modell eskalieren.",
+      "q": "Wie sollte ein Team zwischen Sonnet 5, GPT-6 Astra und Gemini 4 Argon wählen?"
+    }
+  ],
+  "heading": "Sonnet 5 vs. Astra vs. Argon: Welches LLM sollten Sie verwenden?",
+  "internalLinks": [
+    {
+      "label": "Kann KI Entwickler ersetzen?",
+      "to": "/blog/can-ai-replace-developers"
+    },
+    {
+      "label": "KI- und Automatisierungsdienste",
+      "to": "/services/ai-solutions"
+    }
+  ],
+  "intro": "Vergleichen Sie Claude Sonnet 5, GPT-6 Astra und Gemini 4 Argon anhand offizieller Modellinformationen, Preiskontext und einem aufgabenbasierten Evaluierungsplan für Ihr Team.",
+  "keyTakeaways": [
+    "Wählen Sie nach akzeptierten Ergebnissen bei Ihren Aufgaben, einschließlich Prüfzeit und Betriebskosten.",
+    "Sonnet 5 bleibt verfügbar, während Anthropic jetzt empfiehlt, Sonnet 5.5 in Betracht zu ziehen.",
+    "Argons Einführungsraten haben ein Enddatum, also budgetieren Sie mit aktuellen und späteren Preisen."
+  ],
+  "kind": "article",
+  "nav": "Sonnet 5 vs. Astra vs. Argon: Welches LLM sollten Sie verwenden?",
+  "path": "/blog/sonnet-5-vs-gpt-6-astra-vs-gemini-4-argon",
+  "quickVerdict": {
+    "body": "Testen Sie für Routineaufgaben zuerst einen kostengünstigeren Kandidaten in Ihrer bestehenden Umgebung. Fügen Sie Astra für schwierige Aufgaben hinzu, bei denen bessere akzeptierte Ergebnisse seinen höheren Standard-Tokenpreis rechtfertigen könnten. Testen Sie Argon, wenn sein Kontext und seine Ausgabefähigkeiten zu einer echten Anforderung passen. Dies sind Testprioritäten, keine gemessenen Leistungsrankings.",
+    "label": "Ein praktischer Auswahlrahmen",
+    "title": "Beginnen Sie mit dem Workflow, den Sie bereits verstehen"
+  },
+  "sections": [
+    {
+      "heading": "Identifizieren Sie zuerst die genauen Modelle",
+      "paragraphs": [
+        "Die Namen in diesem Vergleich beziehen sich auf Claude Sonnet 5, OpenAI GPT-6 Astra und Google Gemini 4 Argon. Es sind unterschiedliche Angebote mit unterschiedlichem Lebenszyklus und Preiskontext. Vermeiden Sie es, die Standardeinstellung einer Chat-Oberfläche mit einem festgelegten API-Modell zu vergleichen, als wären sie dieselbe Konfiguration.",
+        "Anthropics Sonnet-5-Dokumentation bezeichnet es jetzt als Legacy-Modell und empfiehlt, Sonnet 5.5 in Betracht zu ziehen. Sonnet 5 kann für einen bestehenden Workflow weiterhin wichtig sein, aber eine neue Evaluierung sollte auch die aktuelle Sonnet-Option einschließen. Notieren Sie die genaue Modellkennung, das Datum und die Einstellungen, damit Ihr Ergebnis nach einem Update interpretierbar bleibt."
+      ]
+    },
+    {
+      "heading": "Vergleichen Sie dokumentierte Fähigkeiten, ohne einen Gewinner zu erfinden",
+      "paragraphs": [
+        "Anthropic listet Sonnet 5 mit einem Kontextfenster von 1M Token und einer maximalen Ausgabe von 128K Token. OpenAI positioniert Astra für anspruchsvolles Schlussfolgern, Softwareentwicklung und Tool-Nutzung. Google dokumentiert Argon mit einem einheitlichen Kontextfenster von 1M Token, langer Ausgabe und konfigurierbaren Denkstufen.",
+        "Diese Beschreibungen belegen Funktionen und vorgesehene Verwendung; sie beweisen nicht, welches Modell Ihre beste Landingpage, Codeänderung oder Ihren besten Recherche-Brief produziert. Tool-Zugang, Aufgabenanweisungen, Kontextqualität und Prüfstandards können alle das Ergebnis verändern. Vergleichen Sie vollständige Workflows, wenn das Team diese tatsächlich nutzen wird."
+      ]
+    },
+    {
+      "heading": "Setzen Sie API-Raten und ihre Daten in dieselbe Tabelle",
+      "paragraphs": [
+        "Die Raten unten wurden gegen die verlinkten Anbieterseiten geprüft. Sie schließen Cache-Rabatte und zusätzliche Gebühren aus. Verwenden Sie sie nicht als festes Projektangebot."
+      ],
+      "table": {
+        "caption": "Standard-API-Raten ohne Cache, geprüft am 28. Oktober 2026, pro Million Token",
+        "headers": ["Modell", "Eingabe", "Ausgabe", "Preiskontext"],
+        "rows": [
+          [
+            "Claude Sonnet 5",
+            "$2",
+            "$10",
+            "Legacy-Modell; evaluieren Sie auch die aktuelle Sonnet-Option"
+          ],
+          [
+            "GPT-6 Astra",
+            "$10",
+            "$50",
+            "Standardverarbeitung; der Fast-Modus hat eine andere Rate"
+          ],
+          ["Gemini 4 Argon", "$2", "$10", "Einführungspreis bis 30. November 2026"],
+          [
+            "Gemini 4 Argon ab 1. Dezember 2026",
+            "$4",
+            "$20",
+            "Angekündigte nachfolgende Standardraten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Messen Sie die Kosten eines akzeptierten Ergebnisses",
+      "paragraphs": [
+        "Eine günstigere Tokenrate produziert nicht automatisch eine günstigere abgeschlossene Aufgabe. Verfolgen Sie Wiederholungen, abgerechnetes Schlussfolgern oder Ausgabe, Tool-Aufrufe, menschliche Prüfung und Korrekturen. Ein Modell, das mehrere Versuche braucht, kann mehr Ressourcen verbrauchen, als seine erste Antwort vermuten lässt.",
+        "Zur Veranschaulichung: Eine Aufgabe mit 20.000 uncached Eingabe-Token und 5.000 abgerechneten Ausgabe-Token hätte reine Tokenkosten von $0.09 bei den Raten $2/$10, $0.45 bei $10/$50 und $0.18 bei $4/$20. Dies sind Rechenbeispiele, keine Prognosen des echten Verbrauchs. Die tatsächliche Aufgabenlänge und zusätzliche Abrechnung können erheblich abweichen."
+      ]
+    },
+    {
+      "bullets": [
+        "Legen Sie das Modell fest und notieren Sie Denkeinstellungen und Tool-Berechtigungen.",
+        "Halten Sie vertrauliche Eingaben innerhalb der genehmigten Handhabungsregeln Ihrer Organisation.",
+        "Verwenden Sie Pass/Fail-Anforderungen neben qualitativem Urteil."
+      ],
+      "heading": "Führen Sie eine kleine, faire Evaluierung an echten Aufgaben durch",
+      "paragraphs": [
+        "Stellen Sie eine Auswahl repräsentativer Aufgaben zusammen, bevor Sie ein Modell wählen. Nehmen Sie für Coding einen Bugfix mit einer sinnvollen Regressionsprüfung. Verwenden Sie für kreative Arbeit einen echten Brief mit expliziten Markenbeschränkungen. Verlangen Sie für Recherche Quellen, die die Behauptungen tatsächlich stützen.",
+        "Verwenden Sie dieselben wesentlichen Eingaben und Akzeptanzkriterien. Notieren Sie, ob das Ergebnis akzeptiert wurde, was der Prüfer korrigiert hat, die Zeit bis zu einem nutzbaren Ergebnis und die abgerechneten Kosten. Wiederholen Sie wichtige Aufgaben, denn eine Antwort kann ungewöhnlich stark oder schwach sein. Bezeichnen Sie ungetestete Fähigkeiten als ungetestet, statt eine Anbieterbehauptung in Ihr eigenes Ergebnis zu verwandeln."
+      ]
+    },
+    {
+      "heading": "Wählen Sie einen Standard und einen Eskalationsweg",
+      "paragraphs": [
+        "Ein Team braucht keinen universellen Gewinner. Es kann einen vertrauten, wirtschaftlichen Standard für gewöhnliche Arbeit und ein anderes Modell für schwierige Fälle verwenden, sofern das Routing einfach genug zu warten ist. Setzen Sie einen Eskalationsauslöser wie wiederholtes Scheitern an einem bestimmten Akzeptanztest.",
+        "Unsere Empfehlung ist, das Modell zu wählen, das in Ihrer Umgebung die niedrigsten verlässlichen Kosten pro akzeptiertem Ergebnis liefert. Wo die Ergebnisse nahe beieinanderliegen, können Integration und Einfachheit der Prüfung die Wahl entscheiden. Überprüfen Sie die Entscheidung erneut, wenn sich Modelle, Raten oder Ihre Aufgabenmischung ändern. In diesem Artikel wird kein unabhängiger Test dieser drei Modelle behauptet."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
+      "label": "Anthropic: Dokumentation zum Modell Claude Sonnet 5"
+    },
+    {
+      "href": "https://openai.com/index/gpt-6-astra/",
+      "label": "OpenAI: Ankündigung und API-Preise zu GPT-6 Astra"
+    },
+    {
+      "href": "https://ai.google.dev/gemini-api/docs/latest-model",
+      "label": "Google: Modell- und Preisleitfaden zu Gemini 4 Argon"
+    }
+  ],
+  "title": "Sonnet 5 vs. Astra vs. Argon: Welches LLM sollten Sie verwenden?",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

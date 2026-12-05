@@ -1,0 +1,280 @@
+{
+  "cta": {
+    "body": "Condividi il tuo accesso a Search Console o alcuni URL problematici. Confronteremo i canonical dichiarati e quelli selezionati da Google, rintracceremo da dove provengono i link duplicati e ti daremo un elenco di correzioni che il tuo sviluppatore può applicare su un tema duplicato.",
+    "title": "Google sta scegliendo gli URL sbagliati nel tuo negozio?"
+  },
+  "description": "Shopify crea URL duplicati per design: link ai prodotti con ambito collezione, pagine tag e parametri di filtro. Vedi quale URL ha scelto Google e correggi il resto.",
+  "faqs": [
+    {
+      "a": "Sì. Ogni prodotto è raggiungibile su /products/handle e su un percorso con ambito collezione per ogni collezione a cui appartiene, e le collezioni creano URL extra per tag, filtri, ordinamenti e paginazione. I temi Shopify di solito aggiungono tag canonical che puntano i duplicati alla versione principale, e Google afferma che alcuni contenuti duplicati sono normali. Le correzioni riguardano segnali coerenti, non evitare una penalità.",
+      "q": "Shopify crea contenuti duplicati?"
+    },
+    {
+      "a": "Nella maggior parte dei casi, sì, nei link delle schede prodotto. Sostituire product.url | within: collection con product.url fa sì che i tuoi link interni puntino all'URL canonical /products/, che è ciò che Google raccomanda. Il compromesso è perdere le briciole di pane consapevoli della collezione sulle pagine prodotto. Fai la modifica su un tema duplicato, e cerca in ogni snippet e sezione, non solo nella scheda prodotto principale.",
+      "q": "Dovrei rimuovere 'within: collection' dal mio tema Shopify?"
+    },
+    {
+      "a": "Applica noindex alle pagine tag che sono copie sottili della loro collezione padre senza titolo o testo unico. Se una pagina tag corrisponde a una vera domanda di ricerca, come uno stile o un materiale che le persone cercano, trasformala invece in una collezione vera e propria con il proprio titolo, descrizione e testo introduttivo. Le combinazioni multi-tag unite con un segno più sono di solito già bloccate dal robots.txt predefinito di Shopify.",
+      "q": "Dovrei applicare noindex alle pagine tag di Shopify?"
+    },
+    {
+      "a": "Google tratta i tag canonical come un forte suggerimento, non un comando, e valuta altri segnali come link interni, reindirizzamenti e sitemap. Se il tuo tema collega a URL di prodotto con ambito collezione migliaia di volte dichiarando l'URL /products/ come canonical, Google può non essere d'accordo. Allinea link interni, sitemap e feed con il tuo canonical dichiarato, poi ispeziona di nuovo l'URL.",
+      "q": "Perché Google ha scelto un canonical diverso da quello del mio negozio Shopify?"
+    },
+    {
+      "a": "Di solito no, perché le impostazioni predefinite di Shopify puntano gli URL di collezione filtrati alla collezione non filtrata come canonical e bloccano gli URL multi-filtro e ordinati in robots.txt. I problemi iniziano quando un negozio modifica robots.txt, collega pesantemente a URL filtrati, o vuole che una combinazione di filtri si posizioni. In quest'ultimo caso, costruisci una collezione dedicata con contenuti unici invece di provare a indicizzare l'URL del filtro.",
+      "q": "Gli URL dei filtri Shopify danneggiano la SEO?"
+    }
+  ],
+  "heading": "Contenuti duplicati su Shopify: URL di collezioni, tag e filtri",
+  "internalLinks": [
+    {
+      "label": "Migrazione da WooCommerce a Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "INP e Core Web Vitals su Shopify",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "I più grandi errori SEO nel 2026",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "Problemi comuni di Shopify e soluzioni",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Servizi SEO & Crescita nella Ricerca",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "Shopify crea URL duplicati per design: link ai prodotti con ambito collezione, pagine tag e parametri di filtro. Vedi quale URL ha scelto Google e correggi il resto.",
+  "keyTakeaways": [
+    "Shopify crea URL duplicati per design: un prodotto può caricarsi su /products/handle e su /collections/any-collection/products/handle, e tag, filtri, ordinamenti e paginazione aggiungono altri URL di collezione.",
+    "I temi Shopify di solito puntano il tag canonical all'URL pulito /products/, quindi il problema più grande sono i link interni. Se le schede prodotto usano il filtro Liquid 'within', il tuo stesso sito continua a collegare ai duplicati.",
+    "Prima di cambiare qualsiasi cosa, esegui lo strumento Ispezione URL di Search Console e confronta il canonical dichiarato dall'utente con il canonical selezionato da Google.",
+    "Non puntare le pagine di collezione paginate alla pagina 1 né usare robots.txt come strumento di canonicalizzazione. Google sconsiglia entrambi.",
+    "Ricontrolla dopo ogni aggiornamento del tema, perché una nuova versione del tema o un'app può riportare i link ai prodotti con ambito collezione."
+  ],
+  "keywords": [
+    "shopify duplicate content",
+    "shopify canonical tags",
+    "shopify collections products url",
+    "within collection liquid filter",
+    "shopify filter urls seo",
+    "shopify tag pages noindex",
+    "google chose different canonical shopify"
+  ],
+  "kind": "article",
+  "nav": "Contenuti duplicati su Shopify: URL di collezioni, tag e filtri",
+  "path": "/blog/shopify-duplicate-content-collection-urls",
+  "sections": [
+    {
+      "definition": "Sì, per design. Un prodotto Shopify può caricarsi su /products/handle e su /collections/any-collection/products/handle, e le collezioni generano URL extra per tag, filtri, ordinamenti e pagine. I temi Shopify aggiungono tag canonical alla maggior parte di questi, quindi il vero lavoro è controllare quale URL ha scelto Google e pulire i tuoi link interni.",
+      "heading": "Shopify crea contenuti duplicati?",
+      "paragraphs": [
+        "Gli URL duplicati non sono una penalità. La documentazione sulla canonicalizzazione di Google afferma che alcuni contenuti duplicati su un sito sono normali e non sono una violazione delle sue policy antispam. Google raggruppa i duplicati, sceglie un URL come canonical e di solito mostra quello nei risultati.",
+        "Il costo è meno drammatico ma reale. Segnali come i link si dividono tra più URL a meno che tu non li consolidi. I crawler passano tempo sulle variazioni invece che sui nuovi prodotti. E a volte Google sceglie un URL che non volevi, come un percorso prodotto con ambito collezione, come canonical.",
+        "Per vedere cosa fa una configurazione predefinita, abbiamo controllato il negozio demo pubblico del tema Dawn di Shopify a settembre 2026. Un URL di prodotto con ambito collezione dichiarava il semplice URL /products/ come suo canonical. Un URL di collezione con un filtro e un ordinamento dichiarava la collezione non filtrata come canonical. La pagina 2 di una collezione dichiarava se stessa canonical. Un URL di collezione con un singolo tag dichiarava anch'esso se stesso canonical. Il tuo tema può differire, quindi controlla il tuo visualizzando il codice sorgente della pagina e cercando rel=\"canonical\"."
+      ]
+    },
+    {
+      "heading": "Tipo 1: percorsi prodotto /collections/x/products/y",
+      "paragraphs": [
+        "Il filtro Liquid 'within' di Shopify genera un URL di prodotto nel contesto di una collezione, ad esempio /collections/sale-potions/products/draught-of-immortality. Lo stesso riferimento di Shopify avverte che la pagina prodotto standard e la versione con ambito collezione hanno lo stesso contenuto su URL separati, e chiede agli sviluppatori di considerare le implicazioni SEO.",
+        "Molti temi lo usano nelle schede prodotto così la pagina prodotto può mostrare una briciola di pane consapevole della collezione o un link «torna alla collezione». L'effetto collaterale: ogni prodotto elencato in cinque collezioni ha cinque URL extra, e i tuoi link interni puntano a essi.",
+        "In un tema tipico il tag canonical su quelle pagine punta ancora a /products/handle, che è ciò che vuoi. Ma la documentazione di Google sul consolidamento degli URL duplicati tratta i canonical come uno dei diversi segnali e raccomanda di collegare internamente all'URL canonical. Quando migliaia di link interni puntano ai percorsi di collezione, stai inviando segnali contrastanti.",
+        "I link alle varianti sono un caso correlato. Selezionare una taglia o un colore di solito aggiunge ?variant= e un ID variante all'URL del prodotto. Sulla demo Dawn, un URL di variante dichiarava il semplice URL del prodotto come suo canonical, quindi Google dovrebbe trattarlo come la stessa pagina. Controlla che il tuo tema faccia lo stesso, specialmente se uno sviluppatore ha personalizzato il modello del prodotto o un'app costruisce i propri link alle varianti.",
+        "Un modo rapido per dimensionare il problema sul tuo negozio: apri una pagina di collezione, passa il mouse su alcune schede prodotto e guarda il link nella barra di stato del browser. Se inizia con /collections/, le tue schede prodotto usano il filtro 'within'."
+      ]
+    },
+    {
+      "heading": "Tipo 2: pagine di collezione filtrate per tag",
+      "paragraphs": [
+        "I tag dei prodotti creano URL di collezione come /collections/shirts/linen. Combinare i tag li unisce con un segno più, come in /collections/all/handbag+tote. Sulla demo Dawn, le pagine con un singolo tag dichiaravano se stesse canonical, quindi ognuna è una candidata all'indicizzazione anche se è per lo più un sottoinsieme della collezione padre.",
+        "Le versioni multi-tag sono meno preoccupanti. Il robots.txt predefinito sui negozi Shopify che abbiamo controllato a settembre 2026, inclusa la demo Dawn, vietava gli URL di collezione contenenti un segno più, quindi i crawler non recuperano quelle combinazioni.",
+        "Le pagine con un singolo tag hanno bisogno di una decisione. Se una pagina tag corrisponde a qualcosa che le persone cercano e puoi darle un titolo, una descrizione e un testo introduttivo unici, trasformala in una vera collezione. Se è solo una comodità di navigazione, tienila fuori dall'indice con una regola noindex in theme.liquid. L'oggetto current_tags di Liquid è disponibile sui modelli di collezione, quindi uno sviluppatore può aggiungere il tag noindex solo quando i tag sono applicati."
+      ]
+    },
+    {
+      "heading": "Tipo 3: parametri di filtro e ordinamento dello storefront",
+      "paragraphs": [
+        "I filtri Search & Discovery di Shopify permettono agli acquirenti di restringere le pagine di collezione e ricerca per disponibilità, prezzo, tipo di prodotto, fornitore, tag, opzioni di variante e metafield. Ogni filtro aggiunge un parametro URL, come filter.p.product_type=shoes o filter.v.option.color=red, e l'ordinamento aggiunge sort_by.",
+        "A settembre 2026, Shopify consente fino a 25 filtri per negozio, e le collezioni con più di 5.000 prodotti non mostrano i filtri. Anche entro quei limiti, le combinazioni si sommano rapidamente.",
+        "Le impostazioni predefinite di Shopify gestiscono la maggior parte di questo. Sulla demo Dawn, un URL filtrato e ordinato dichiarava la semplice collezione come canonical. Il centro assistenza di Shopify afferma che il robots.txt predefinito blocca la scansione delle pagine di collezione filtrate e ordinate per evitare contenuti duplicati, e sui negozi che abbiamo controllato vietava gli URL sort_by e gli URL con più di un parametro di filtro. Le stesse [linee guida sulla navigazione a faccette](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation) di Google supportano il blocco degli URL a faccette con robots.txt quando indicizzarli aggiunge poco valore."
+      ]
+    },
+    {
+      "bullets": [
+        "Scegli un campione: prodotti più venduti, collezioni principali, una pagina tag, un URL filtrato e un URL di prodotto con ambito collezione.",
+        "Ispeziona ognuno in Ispezione URL e annota i canonical dichiarati dall'utente e selezionati da Google.",
+        "Per qualsiasi discrepanza, esegui il test dal vivo per vedere se la pagina attuale invia ancora gli stessi segnali.",
+        "Apri il rapporto Indicizzazione delle pagine ed esporta gli esempi sotto ogni stato relativo ai duplicati.",
+        "Cerca modelli: le discrepanze sono tutte prodotti in una collezione, tutte pagine tag, o tutti URL collegati da un menu?",
+        "Correggi il modello, non il singolo URL, poi ispeziona di nuovo alcuni esempi dopo che Google li ha riscansionati."
+      ],
+      "definition": "Apri lo strumento Ispezione URL di Search Console, inserisci un URL di prodotto o collezione, e confronta il «Canonical dichiarato dall'utente» con il «Canonical selezionato da Google». Se corrispondono, Google ha accettato la tua preferenza. Se differiscono, controlla link interni, sitemap e contenuti prima di toccare i tag.",
+      "heading": "Come controlli quale URL ha effettivamente scelto Google?",
+      "paragraphs": [
+        "Ispeziona un campione: cinque prodotti più venduti, cinque collezioni principali, una pagina tag e un URL filtrato. Il risultato indicizzato mostra i dati dall'ultima scansione, mentre il test dal vivo mostra cosa vede Google ora, il che è utile subito dopo una correzione.",
+        "Poi apri il rapporto Indicizzazione delle pagine e guarda i motivi per cui le pagine non sono indicizzate. Gli stati che contano per i duplicati Shopify sono qui sotto.",
+        "Non affidarti a una ricerca site: in Google per giudicare i duplicati. Mostra un campione di ciò che è indicizzato, non quale URL Google tratta come canonical per ogni prodotto. Ispezione URL risponde a quella domanda direttamente, un URL alla volta."
+      ],
+      "table": {
+        "caption": "Stati di indicizzazione delle pagine che vedrai sui negozi Shopify, e cosa fare",
+        "headers": [
+          "Stato in Search Console",
+          "Cosa significa",
+          "Causa tipica su Shopify",
+          "Azione"
+        ],
+        "rows": [
+          [
+            "Pagina alternativa con tag canonical appropriato",
+            "Google ha trovato un duplicato che punta correttamente a un canonical indicizzato",
+            "/collections/x/products/y che punta a /products/y",
+            "Niente; funziona come previsto"
+          ],
+          [
+            "Duplicato senza canonical selezionato dall'utente",
+            "Nessun canonical dichiarato, quindi Google ne ha scelto uno",
+            "Un modello personalizzato o una pagina di app senza il tag canonical",
+            "Controlla che il tema emetta un tag canonical su quel modello"
+          ],
+          [
+            "Duplicato, Google ha scelto un canonical diverso da quello dell'utente",
+            "Google ha indicizzato un altro URL invece di quello che hai dichiarato",
+            "Link interni, sitemap o feed che favoriscono un URL diverso",
+            "Allinea link interni e sitemap con il tuo canonical"
+          ],
+          [
+            "URL contrassegnato 'noindex'",
+            "Google ha trovato una direttiva noindex",
+            "Pagine tag o pagine di ricerca a cui hai applicato noindex",
+            "Va bene se intenzionale; un problema su collezioni paginate o principali"
+          ],
+          [
+            "URL bloccato da robots.txt",
+            "Google non ha scansionato l'URL",
+            "URL di ordinamento, multi-tag e multi-filtro",
+            "Va bene per quelli; un problema su qualsiasi cosa tu voglia indicizzare"
+          ],
+          [
+            "Indicizzato, anche se bloccato da robots.txt",
+            "Indicizzato dai link nonostante il blocco",
+            "Qualcuno ha collegato a un URL di filtro bloccato",
+            "Robots.txt non è un noindex; correggi il collegamento o lascialo"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Prima di modificare una scheda prodotto, scansioniamo lo storefront con un crawler desktop ed esportiamo ogni link interno il cui URL contiene sia /collections/ sia /products/. Questo ci dà un conteggio da confrontare dopo la correzione, e fa emergere link da menu, app e metafield che una ricerca nel codice del tema perde.",
+        "title": "Dallo studio"
+      },
+      "heading": "Correggere i link interni nel tuo tema (il filtro 'within')",
+      "paragraphs": [
+        "Duplica prima il tuo tema. Poi cerca nel codice within: collection. Di solito compare nello snippet della scheda prodotto usato sulle pagine di collezione, e a volte nelle sezioni di collezione in evidenza, prodotti correlati o codice di vista rapida.",
+        "Sostituisci product.url | within: collection con il semplice product.url in quei link. Sulla demo Dawn, le schede prodotto collegano già a URL /products/, quindi se sei su un tema recente potresti non trovare nulla da cambiare.",
+        "C'è un compromesso. Rimuovere il filtro significa che la pagina prodotto non sa più da quale collezione proviene l'acquirente, quindi le briciole di pane consapevoli della collezione e i link «torna alla collezione» smettono di funzionare. La maggior parte dei negozi può farne a meno, o ricostruirli in un modo che non cambia l'URL del link al prodotto.",
+        "I temi non sono l'unica fonte. Menu, blocchi di testo formattato, metafield, app che mostrano raccomandazioni di prodotto e modelli email possono tutti contenere link con ambito collezione."
+      ]
+    },
+    {
+      "definition": "Usa tag canonical e link interni per scegliere tra duplicati, noindex per tenere le pagine sottili fuori dall'indice, e robots.txt solo per risparmiare scansione sulle variazioni infinite. Non usare noindex o robots.txt per scegliere un canonical.",
+      "heading": "Quando usare noindex, canonical o regole robots, e quando lasciare le cose come sono",
+      "paragraphs": [
+        "La documentazione di Google è diretta su due errori. Non usare robots.txt per la canonicalizzazione, perché Google può comunque indicizzare un URL bloccato senza vederne il contenuto. E non usare noindex per guidare la selezione del canonical all'interno del tuo sito; usa invece rel=\"canonical\".",
+        "L'altro errore comune è applicare troppo noindex alla paginazione. Le linee guida di Google sulla paginazione ecommerce dicono di non usare la prima pagina di una sequenza paginata come canonical e di dare a ogni pagina il proprio URL canonical, che è ciò che faceva la demo Dawn. I prodotti che compaiono solo a pagina 3 hanno bisogno che la pagina 3 sia scansionabile.",
+        "Se hai davvero bisogno di cambiare robots.txt, Shopify supporta un modello robots.txt.liquid, ma il suo centro assistenza chiama questa una personalizzazione non supportata con cui l'Assistenza Shopify non può aiutare, e avverte che un uso scorretto può farti perdere tutto il traffico."
+      ],
+      "table": {
+        "caption": "Cosa fare con ogni tipo di URL Shopify",
+        "headers": ["Tipo di URL", "Comportamento predefinito osservato", "Consigliato"],
+        "rows": [
+          [
+            "/collections/x/products/y",
+            "Il canonical punta a /products/y",
+            "Mantieni il canonical; correggi i link interni per usare /products/y"
+          ],
+          [
+            "/collections/x?filter...",
+            "Il canonical punta a /collections/x; URL multi-filtro vietati in robots.txt",
+            "Lascia stare a meno che una combinazione di filtri non corrisponda a ricerche reali; allora costruisci una vera collezione"
+          ],
+          ["/collections/x?sort_by=...", "Vietato in robots.txt", "Lascia stare"],
+          [
+            "/collections/x/tag",
+            "Canonical su se stesso",
+            "Applica noindex alle pagine tag sottili, o trasforma quelle preziose in collezioni"
+          ],
+          ["/collections/x/tag1+tag2", "Vietato in robots.txt", "Lascia stare"],
+          [
+            "/collections/x?page=2",
+            "Canonical su se stesso",
+            "Mantieni indicizzabile; mai canonical alla pagina 1"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Allineare sitemap, feed Merchant Center e link interni",
+      "paragraphs": [
+        "Google tratta le sitemap come un segnale canonical debole e i reindirizzamenti e i tag canonical come forti, e raccomanda di non inviare segnali contrastanti. Quindi ogni luogo in cui elenchi gli URL dei prodotti dovrebbe usare la stessa versione.",
+        "Shopify genera la tua sitemap.xml automaticamente, con link a prodotti, immagini principali dei prodotti, pagine, collezioni e post del blog. Sulla demo Dawn, la sitemap dei prodotti elencava URL /products/, che corrisponde al canonical. Non puoi modificarla a mano, ma puoi tenere una pagina, un prodotto o un post del blog fuori dalla sitemap e dai motori di ricerca con il metafield seo.hidden, o impostare un prodotto come Non elencato.",
+        "I feed dei prodotti sono il prossimo luogo da controllare. Se usi un'app di feed per Google Merchant Center o altri marketplace, conferma che il campo del link al prodotto usi l'URL /products/ piuttosto che un percorso di collezione, così annunci e schede gratuite rafforzano lo stesso canonical.",
+        "Se provieni da un'altra piattaforma, i reindirizzamenti contano altrettanto; la nostra [guida alla migrazione da WooCommerce a Shopify](/blog/woocommerce-to-shopify-migration) copre la mappatura dei vecchi URL al canonical giusto."
+      ]
+    },
+    {
+      "bullets": [
+        "Cerca nel tema aggiornato within: collection prima di pubblicarlo.",
+        "Visualizza il codice sorgente su una pagina prodotto raggiunta da una collezione e conferma che il canonical punti ancora a /products/handle.",
+        "Conferma che gli URL di collezione filtrati e ordinati dichiarino ancora la collezione non filtrata come canonical.",
+        "Controlla che le pagine paginate dichiarino ancora il proprio canonical e non abbiano noindex.",
+        "Riscansiona e confronta il conteggio dei link interni /collections/.../products/... con la tua ultima scansione.",
+        "Apri tuonegozio.com/robots.txt e conferma che nessuno abbia cambiato le impostazioni predefinite per sbaglio.",
+        "Ricontrolla Ispezione URL per i tuoi prodotti e collezioni principali alcune settimane dopo la pubblicazione."
+      ],
+      "callout": {
+        "body": "La pulizia dei canonical è una delle correzioni tecniche nel lavoro [SEO & Crescita nella Ricerca](/services/seo-and-search-growth) di Pixel2Tech per i marchi Shopify. Se stai verificando anche la velocità, abbinala alla nostra guida a [INP e Core Web Vitals su Shopify](/blog/shopify-inp-core-web-vitals).",
+        "title": "Dove si inserisce"
+      },
+      "heading": "Una checklist per gli aggiornamenti del tema così il problema non torna",
+      "paragraphs": [
+        "Le correzioni dei contenuti duplicati tendono a regredire in silenzio. Un aggiornamento del tema, una nuova sezione o un'app di raccomandazioni può reintrodurre link con ambito collezione mesi dopo. Esegui questo dopo ogni aggiornamento del tema e ogni nuova app che tocca gli elenchi dei prodotti."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "label": "Google Search Central: Come specificare un URL canonical"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+      "label": "Google Search Central: Cos'è la canonicalizzazione"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+      "label": "Google Search Central: Paginazione e caricamento incrementale delle pagine"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/liquid/filters/within",
+      "label": "Shopify.dev: Filtro Liquid 'within'"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/search-and-discovery/filters",
+      "label": "Centro assistenza Shopify: Filtri Search & Discovery"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/9012289",
+      "label": "Guida di Search Console: Strumento Ispezione URL"
+    }
+  ],
+  "title": "Contenuti duplicati su Shopify: URL di collezioni, tag e filtri",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

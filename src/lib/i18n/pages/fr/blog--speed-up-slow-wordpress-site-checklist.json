@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech construit et entretient des sites WordPress pour les entreprises de services, y compris des contrôles de vitesse, des mises à jour sûres et des conseils d'hébergement. Si votre site semble lent et que vous ne savez pas où passe le temps, un contrôle de vitesse est un point de départ pratique.",
+    "title": "Rendez votre site WordPress rapide à nouveau"
+  },
+  "description": "Un site WordPress lent perd des visiteurs avant qu'ils ne lisent un mot. Cette liste de contrôle montre aux propriétaires comment mesurer le problème et quelles corrections comptent le plus.",
+  "faqs": [
+    {
+      "a": "Assez vite pour qu'un visiteur sur téléphone ne remarque pas l'attente. Comme objectif pratique, visez l'apparition du contenu principal en environ deux secondes et demie sur une connexion mobile, et considérez tout ce qui est plus lent comme du travail à faire.",
+      "q": "À quelle vitesse un site WordPress doit-il se charger ?"
+    },
+    {
+      "a": "Parfois, si le thème est lourd de scripts et de fonctionnalités que vous n'utilisez jamais. Mais un nouveau thème par-dessus des images non compressées et vingt extensions actives restera lent. Corrigez d'abord le contenu, puis jugez le thème.",
+      "q": "Changer de thème corrigera-t-il un site lent ?"
+    },
+    {
+      "a": "La liste de contrôle de ce guide couvre ce qu'un propriétaire d'entreprise ou un gestionnaire de site peut faire : mesurer, les images, le tri des extensions et la mise en cache. Les changements de serveur et d'hébergement méritent l'aide d'un développeur, surtout sur un site qui reçoit des demandes ou des paiements.",
+      "q": "Avons-nous besoin d'un développeur pour le travail de vitesse WordPress ?"
+    },
+    {
+      "a": "Oui, si une correction casse des pages, supprime du contenu ou empêche les moteurs de recherche de lire le site. C'est pourquoi chaque changement doit être testé d'abord sur une copie de préproduction, et pourquoi la vitesse doit être mesurée avant et après chaque changement.",
+      "q": "Le travail de vitesse peut-il nuire au classement dans les recherches s'il est mal fait ?"
+    },
+    {
+      "a": "Sur la plupart des sites WordPress lents, les images causent plus de retard que tout le reste. Les photos téléchargées directement depuis un téléphone ou un appareil photo peuvent peser plusieurs mégaoctets chacune, donc une page avec cinq d'entre elles demande au téléphone d'un visiteur de télécharger bien plus que nécessaire. Redimensionnez chaque image à la taille à laquelle elle s'affiche, compressez-la avant le téléversement et utilisez un format moderne là où votre site le prend en charge.",
+      "q": "Quelle est la cause la plus courante d'un site WordPress lent ?"
+    }
+  ],
+  "heading": "Accélérer un site WordPress lent : une liste de contrôle pratique pour les propriétaires d'entreprise",
+  "internalLinks": [
+    {
+      "label": "Les mises à jour d'extensions WordPress sans casser votre site",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WooCommerce vs Shopify pour les entreprises de services : lequel correspond à votre processus de vente",
+      "to": "/blog/woocommerce-vs-shopify-service-businesses"
+    }
+  ],
+  "intro": "Un site WordPress lent perd des visiteurs avant qu'ils ne lisent un mot. Cette liste de contrôle montre aux propriétaires comment mesurer le problème et quelles corrections comptent le plus.",
+  "keyTakeaways": [
+    "Mesurez la vitesse avant de corriger quoi que ce soit, pour savoir ce qui a vraiment changé.",
+    "Les images sont la cause la plus courante d'un site WordPress lent, et la plus facile à corriger.",
+    "Chaque extension et chaque script sur une page coûte du temps, donc ne gardez que ce dont la page a besoin.",
+    "La mise en cache et un bon hébergement font le gros du travail une fois le contenu rangé.",
+    "Revérifiez la vitesse chaque mois, car le nouveau contenu et les nouvelles extensions ralentissent à nouveau un site."
+  ],
+  "keywords": [
+    "speed up WordPress site",
+    "slow WordPress site fix",
+    "WordPress speed checklist",
+    "WordPress performance tips",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Accélérer un site WordPress lent : une liste de contrôle pratique pour les propriétaires d'entreprise",
+  "path": "/blog/speed-up-slow-wordpress-site-checklist",
+  "sections": [
+    {
+      "heading": "Mesurez d'abord, pour corriger le vrai problème",
+      "paragraphs": [
+        "Un site lent s'annonce rarement. Il se charge simplement une seconde trop tard, et le visiteur est déjà parti. Pour une entreprise de services, ce visiteur perdu est une demande perdue, et le propriétaire du site ne sait souvent jamais que cela s'est produit. La vitesse n'est pas un luxe technique. Elle fait partie de la première impression. Cette liste de contrôle couvre les corrections qui comptent le plus, dans l'ordre qui fait gagner le plus de temps.",
+        "Deviner la vitesse fait perdre de l'argent. Avant de changer quoi que ce soit, passez la page d'accueil et une page de service dans un test de vitesse gratuit, comme PageSpeed Insights, et notez les résultats. Testez aussi sur mobile, car la plupart des clients locaux visiteront depuis un téléphone, et les connexions mobiles sont plus lentes et moins indulgentes.",
+        "Notez le score, le temps d'affichage du plus grand élément de contenu et la liste des éléments les plus lents que le test nomme. Cette liste est votre plan de travail. Corrigez d'abord les éléments en haut, puis testez à nouveau. Si une correction ne change pas les chiffres, annulez-la et passez à autre chose. Un projet de vitesse sans mesures n'est qu'une liste d'opinions."
+      ]
+    },
+    {
+      "heading": "Corrigez d'abord les images, car elles sont généralement le problème",
+      "paragraphs": [
+        "Sur la plupart des sites WordPress lents, les images causent plus de retard que tout le reste. Les photos téléchargées directement depuis un téléphone ou un appareil photo peuvent peser plusieurs mégaoctets chacune, et une page avec cinq d'entre elles demande au téléphone d'un visiteur de télécharger bien plus que nécessaire.",
+        "Redimensionnez chaque image à la taille à laquelle elle s'affiche réellement, compressez-la avant le téléversement et utilisez un format moderne là où votre site le prend en charge. Une image principale a rarement besoin d'être plus large que l'écran qu'elle remplit. Les miniatures doivent être des miniatures, pas des photos pleine taille compressées dans un petit espace. Fixez une règle pour l'équipe : aucune image ne passe en ligne sans compression. Pour la routine qui garde tout le site en bonne santé, lisez [Les mises à jour d'extensions WordPress sans casser votre site](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Comptez ce qui s'exécute sur chaque page",
+      "paragraphs": [
+        "Chaque extension ajoute du code, et chaque morceau de code prend du temps. De nombreux sites WordPress portent des extensions installées pour un travail, utilisées une fois et jamais supprimées. D'autres chargent des widgets de chat, des scripts de suivi, des curseurs et des pop-ups sur chaque page, y compris des pages qui ne les utilisent jamais.",
+        "Listez chaque extension active et posez une question sur chacune : qu'est-ce que cela apporte à un visiteur aujourd'hui ? Si la réponse n'est pas claire, désactivez-la d'abord sur une copie de préproduction, testez le site et supprimez-la si rien ne casse. Faites de même pour les scripts : un widget de chat sur la page de contact est utile, le même widget sur chaque article de blog est un coût sans retour. Moins de pièces mobiles signifie moins de choses à ralentir et moins de choses à casser."
+      ]
+    },
+    {
+      "heading": "Laissez la mise en cache et l'hébergement faire le gros du travail",
+      "paragraphs": [
+        "Une fois le contenu rangé, la mise en cache fait la plus grande différence pour les visiteurs qui reviennent. Une extension de mise en cache stocke une copie prête à l'emploi de chaque page, pour que le serveur n'ait pas à la reconstruire à chaque visite. Configurez-la, testez que les formulaires et les paniers fonctionnent toujours, et laissez-la tourner.",
+        "L'hébergement compte tout autant. Un forfait partagé très bon marché qui héberge des centaines de sites sur un seul serveur aura toujours du mal aux heures de pointe, aussi rangé que soit le contenu. Si le test de vitesse montre toujours une réponse lente du serveur après les corrections de contenu, l'hébergeur est la prochaine chose à remettre en question. Demandez à l'hébergeur ce que le forfait inclut réellement, et comparez-le avec un forfait conçu pour les sites d'entreprise plutôt que pour les sites de loisirs."
+      ]
+    },
+    {
+      "heading": "Gardez-le rapide après la correction",
+      "paragraphs": [
+        "Le travail de vitesse échoue quand il se fait une fois et n'est jamais répété. De nouvelles pages, de nouvelles photos et de nouvelles extensions ralentiront à nouveau le site en quelques mois. Mettez un contrôle de vitesse mensuel au calendrier, à côté de la routine de mise à jour : passez les mêmes deux pages dans le même test, comparez avec les derniers chiffres et corrigez tout ce qui a glissé.",
+        "Faites de la règle des images une partie de la publication, pas un projet séparé. Quiconque téléverse une photo la compresse d'abord, à chaque fois. Cette seule habitude protège plus de vitesse que n'importe quel projet d'optimisation ponctuel. Un site rapide est un site entretenu, et l'entretien est surtout fait de petites habitudes répétées selon un calendrier."
+      ]
+    }
+  ],
+  "title": "Accélérer un site WordPress lent : une liste de contrôle pratique",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

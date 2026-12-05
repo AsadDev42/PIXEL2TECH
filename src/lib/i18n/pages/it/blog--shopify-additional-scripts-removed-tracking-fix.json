@@ -1,0 +1,298 @@
+{
+  "cta": {
+    "body": "Inviaci una copia dei tuoi vecchi Additional Scripts e l'accesso a Customer events. Mapperemo ogni tag alla sua nuova sede, rimuoveremo i duplicati e confermeremo la correzione con un ordine di test in GA4 e Meta.",
+    "title": "Hai perso i dati di acquisto dopo la scadenza del checkout?"
+  },
+  "description": "La scadenza del 26 agosto 2026 di Shopify ha terminato gli Additional Scripts per i negozi non-Plus. Trova il tracciamento GA4 e Meta degli acquisti rotto e ricostruiscilo con i pixel.",
+  "faqs": [
+    {
+      "a": "Se il tuo negozio è su un piano non-Plus, la causa più probabile è l'aggiornamento delle pagine Thank you e Order status, con la sua scadenza del 26 agosto 2026. L'aggiornamento sostituisce le vecchie pagine e le loro personalizzazioni, così i tag di acquisto che vivevano negli Additional Scripts non funzionano più. Controlla Impostazioni > Customer events e le app dei tuoi canali, poi ricostruisci il tracciamento con pixel delle app o un pixel personalizzato.",
+      "q": "Perché il tracciamento degli acquisti del mio Shopify ha smesso di funzionare?"
+    },
+    {
+      "a": "Pixel e blocchi. Il tracciamento si sposta sui pixel delle app installati da app come i canali Google & YouTube e Facebook & Instagram, o sui pixel personalizzati che aggiungi in Impostazioni > Customer events. I contenuti visibili sulla pagina di ringraziamento, come sondaggi o messaggi, si spostano sui blocchi delle nuove pagine Thank you e Order status, di solito forniti dalle app.",
+      "q": "Cosa ha sostituito gli Additional Scripts su Shopify?"
+    },
+    {
+      "a": "Non per il tracciamento ecommerce GA4 standard. Shopify raccomanda la sua integrazione Google integrata perché gestisce già i dati ecommerce, e avverte che aggiungere GA anche tramite Tag Manager può creare duplicati. Tag Manager è ancora disponibile tramite un pixel personalizzato se hai bisogno di tag che le app dei canali non forniscono, come piattaforme pubblicitarie più piccole o eventi personalizzati.",
+      "q": "Ho ancora bisogno di Google Tag Manager su Shopify?"
+    },
+    {
+      "a": "Shopify registra ogni ordine, mentre GA4 registra solo gli acquisti che un browser segnala. Gli acquirenti che rifiutano i cookie, usano blocchi pubblicitari o non caricano mai la pagina di ringraziamento non compariranno, e fusi orari diversi spostano gli ordini tra i giorni. Gli ordini POS e manuali non raggiungono mai GA4. Tieni traccia del rapporto settimanale tra acquisti GA4 e ordini del negozio online e indaga i cambiamenti improvvisi.",
+      "q": "Perché GA4 non corrisponde ai miei ordini Shopify?"
+    },
+    {
+      "a": "I negozi Plus seguivano un calendario precedente. Shopify ha reso la sezione Additional Scripts di sola visualizzazione il 28 agosto 2025, e i tag script hanno smesso di funzionare sulla pagina Order status per i negozi Plus lo stesso giorno. Se sei su Plus e vedi ancora lacune, vale la stessa diagnosi: trova dove si attiva ogni tag e sposta il tracciamento nei pixel.",
+      "q": "Questo cambiamento riguarda i negozi Shopify Plus?"
+    }
+  ],
+  "heading": "Additional Scripts di Shopify rimossi: correggi il tracciamento GA4 e Meta",
+  "internalLinks": [
+    {
+      "label": "Rimuovi il codice residuo delle app Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Flussi Klaviyo che non si attivano",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "Test creativo degli annunci Meta con un budget ridotto",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "INP e Core Web Vitals su Shopify",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Servizi WordPress & Shopify",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "La scadenza del 26 agosto 2026 di Shopify ha terminato gli Additional Scripts per i negozi non-Plus. Trova il tracciamento GA4 e Meta degli acquisti rotto e ricostruiscilo con i pixel.",
+  "keyTakeaways": [
+    "Il 26 agosto 2026 era la scadenza di Shopify per i negozi non-Plus per passare alle nuove pagine Thank you e Order status. L'aggiornamento sostituisce le vecchie pagine e le loro personalizzazioni, inclusi gli Additional Scripts, e Shopify ha smesso di eseguire i tag script della pagina Order status per i negozi non-Plus quel giorno.",
+    "Il tracciamento degli acquisti ora appartiene ai pixel gestiti in Impostazioni > Customer events: prima i pixel delle app dai canali Google & YouTube e Facebook & Instagram, pixel personalizzati solo quando nessuna app fa il lavoro.",
+    "Quando passi ai pixel delle app, rimuovi il vecchio codice GA4 e Meta dal tuo tema e dal tag manager. La guida alla migrazione di Shopify afferma che tracciare lo stesso evento più di una volta è un problema comune.",
+    "GA4 non corrisponderà mai esattamente agli ordini Shopify. Scelte di consenso, blocchi pubblicitari, fusi orari e clienti che non caricano mai la pagina di ringraziamento creano tutti lacune, quindi osserva la tendenza piuttosto che i singoli giorni.",
+    "Verifica ogni correzione con un vero ordine di test in Pixel Helper di Shopify, DebugView di GA4 ed Events Manager di Meta, e tieni un registro delle modifiche datato."
+  ],
+  "keywords": [
+    "Shopify additional scripts removed",
+    "Shopify purchase tracking not working",
+    "Shopify custom pixel GA4",
+    "Meta pixel Shopify checkout",
+    "GA4 not matching Shopify orders",
+    "Shopify customer events"
+  ],
+  "kind": "article",
+  "nav": "Additional Scripts di Shopify rimossi: correggi il tracciamento GA4 e Meta",
+  "path": "/blog/shopify-additional-scripts-removed-tracking-fix",
+  "sections": [
+    {
+      "definition": "Il 26 agosto 2026 era la scadenza di Shopify per i negozi su piani non-Plus per aggiornare le pagine Thank you e Order status. L'aggiornamento sostituisce le vecchie pagine e qualsiasi personalizzazione su di esse, incluso il codice nella casella Additional Scripts, e Shopify ha smesso di eseguire i tag script sulla pagina Order status per i negozi non-Plus quel giorno.",
+      "heading": "Cosa è cambiato il 26 agosto 2026 per i negozi non-Plus?",
+      "paragraphs": [
+        "Questo era l'ultimo passo di un cambiamento che Shopify stava introducendo da tempo. La sua [guida all'aggiornamento](https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade) spiega che quando le pagine si aggiornano, le pagine Thank you e Order status esistenti e le loro personalizzazioni vengono sostituite dalle nuove versioni. Le personalizzazioni devono essere ricostruite con blocchi e web pixel, e il tracciamento si sposta sui pixel delle app.",
+        "Per molti negozi, la casella Additional Scripts conteneva i tag di acquisto per GA4, Google Ads e Meta, oltre a postback di affiliazione e script di sondaggi. Sulle nuove pagine quel codice non viene eseguito, così tutto ciò che non è stato ricostruito ha semplicemente smesso di riportare dati. I negozi sul piano Pause and Build sono stati aggiornati automaticamente, e Shopify nota che questo aggiornamento resta in vigore dopo che il negozio viene riattivato.",
+        "Puoi vedere cosa veniva eseguito prima: la sezione Additional Scripts in Impostazioni > Checkout è di sola visualizzazione dal 28 agosto 2025. Copiala in un documento prima di fare qualsiasi altra cosa. È il tuo inventario di ciò che ha bisogno di una nuova sede."
+      ],
+      "table": {
+        "caption": "La cronologia di Shopify per il tracciamento Thank you e Order status (date dalla documentazione di Shopify, a settembre 2026)",
+        "headers": ["Data", "Cosa è successo"],
+        "rows": [
+          [
+            "1 febbraio 2025",
+            "Le app non potevano più creare tag script per la pagina Order status"
+          ],
+          [
+            "28 agosto 2025",
+            "Gli Additional Scripts sono diventati di sola visualizzazione; i tag script hanno smesso di funzionare sulla pagina Order status per i negozi Plus"
+          ],
+          [
+            "26 agosto 2026",
+            "Scadenza di aggiornamento per i negozi non-Plus; i tag script hanno smesso di funzionare sulla pagina Order status per tutti gli altri negozi"
+          ],
+          [
+            "1 ottobre 2026",
+            "Le app non possono più creare o aggiornare tag script dello storefront"
+          ],
+          [
+            "1 marzo 2027",
+            "Shopify prevede di smettere del tutto di iniettare tag script dello storefront"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Gli acquisti GA4 scendono a zero, o quasi, mentre gli ordini Shopify continuano normalmente.",
+        "Events Manager di Meta mostra l'evento Purchase in calo in una data specifica.",
+        "Il ROAS riportato in Meta o Google Ads scende da un giorno all'altro senza cambiamenti di spesa o creatività.",
+        "Il problema opposto: due eventi di acquisto per ordine, perché si attivano sia un vecchio tag sia un nuovo pixel.",
+        "La tua rete di affiliazione smette di ricevere conversioni, o i partner chiedono perché le commissioni si sono esaurite.",
+        "Un sondaggio post-acquisto, un messaggio di conferma d'ordine o un passaggio di verifica per il pagamento alla consegna scompare dalla pagina di ringraziamento."
+      ],
+      "heading": "Sintomi: che aspetto ha il tracciamento Shopify rotto",
+      "paragraphs": [
+        "Il tracciamento rotto raramente si annuncia da solo. Gli ordini continuano ad arrivare in Shopify mentre le piattaforme pubblicitarie e gli analytics derivano in silenzio. Questi sono i segnali che vediamo più spesso dopo un cambiamento al checkout."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Prima di toccare il tracciamento di un negozio, incolliamo la casella Additional Scripts di sola visualizzazione in un documento datato ed etichettiamo ogni blocco: GA4, Google Ads, Meta, affiliazione, sondaggio o sconosciuto. Niente viene ricostruito finché ogni «sconosciuto» non ha un proprietario, e annotiamo quali blocchi deliberatamente non ricostruiamo e perché. Quel documento diventa il registro delle modifiche.",
+        "title": "Dallo studio"
+      },
+      "definition": "Elenca ogni luogo in cui un tag può attivarsi: app dei canali, pixel di Customer events, codice del tema, Google Tag Manager e app di terze parti. Gli acquisti mancanti di solito significano che uno di quei luoghi è stato rimosso; i numeri gonfiati di solito significano che due di essi attivano lo stesso evento.",
+      "heading": "Diagnosi rapida: dove sono installati i tuoi tag GA4 e Meta?",
+      "paragraphs": [
+        "Segui i luoghi qui sotto e annota, per GA4 e per Meta separatamente, da dove provengono oggi le visualizzazioni di pagina, gli eventi di aggiunta al carrello e di acquisto. Vuoi esattamente una fonte per evento per piattaforma."
+      ],
+      "table": {
+        "caption": "Dove può vivere il tracciamento Shopify, e cosa cercare",
+        "headers": ["Dove cercare", "Come controllare", "Cosa potresti trovare"],
+        "rows": [
+          [
+            "Impostazioni > Customer events",
+            "Rivedi l'elenco dei pixel delle app e dei pixel personalizzati e il loro stato Connesso",
+            "Un pixel GA4 o Meta personalizzato di una vecchia agenzia, o due pixel che fanno lo stesso lavoro"
+          ],
+          [
+            "Canali di vendita: Google & YouTube, Facebook & Instagram",
+            "Conferma la connessione dell'account, la proprietà GA4 e il livello di condivisione dati Meta",
+            "Un pixel del canale che già invia acquisti di cui non sapevi"
+          ],
+          [
+            "Codice del tema (theme.liquid e snippet)",
+            "Cerca nell'editor del codice gtag(, G-, fbq( e GTM-",
+            "Vecchi tag che ora duplicano i pixel delle app sulle pagine dello storefront"
+          ],
+          [
+            "Contenitore Google Tag Manager",
+            "Elenca i tag che si attivano all'acquisto o sui trigger della pagina di ringraziamento",
+            "Un tag di acquisto GA4 in attesa di un data layer che non esiste più"
+          ],
+          [
+            "Impostazioni > Checkout > Additional Scripts (sola visualizzazione)",
+            "Copia il vecchio codice ed etichetta ogni blocco per proprietario",
+            "Script di affiliazione, sondaggi e verifica che nessuno ha ancora ricostruito"
+          ],
+          [
+            "Altre app (recensioni, affiliazioni, sondaggi)",
+            "Controlla le impostazioni di ogni app per un pixel o un blocco della pagina di ringraziamento",
+            "Una versione aggiornata dell'app che non hai ancora attivato"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Correggilo prima con le app ufficiali dei canali",
+      "paragraphs": [
+        "La documentazione sui pixel di Shopify raccomanda i pixel delle app quando possibile, perché sono più sicuri e si aggiornano automaticamente, e i pixel personalizzati solo quando nessun pixel di app soddisfa le tue esigenze. Per GA4 e Meta, i canali ufficiali coprono gli eventi ecommerce standard.",
+        "Google: nel tuo pannello di controllo, apri Canali di vendita > Google & YouTube, collega il tuo account Google e seleziona la tua proprietà GA4. Shopify afferma che alcuni eventi ecommerce vengono poi tracciati automaticamente. La sua pagina di aiuto su Google Tag Manager raccomanda anche l'integrazione integrata per Google Analytics perché contiene già la logica per i dati ecommerce, e avverte che eseguirla insieme a un'implementazione GA in Tag Manager può causare doppi conteggi.",
+        "Meta: il canale Facebook & Instagram offre tre livelli di condivisione dati. Secondo il centro assistenza di Shopify, Standard usa solo il pixel Meta, che i blocchi pubblicitari del browser possono fermare. Enhanced e Maximum aggiungono l'API Conversions di Meta, che invia eventi da server a server dove i blocchi pubblicitari del browser non possono bloccarli.",
+        "Meta deduplica gli eventi del browser e del server solo quando condividono lo stesso nome evento e ID evento, e solo entro 48 ore, secondo la [documentazione sulla deduplicazione di Meta](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events). Un pixel che aggiungi a mano accanto all'app del canale non condividerà gli ID evento con gli eventi server dell'app, così conterai gli acquisti due volte. Scegli una configurazione per piattaforma."
+      ]
+    },
+    {
+      "bullets": [
+        "Vai in Impostazioni > Customer events e aggiungi un pixel personalizzato con un nome chiaro, come «Rete di affiliazione: acquisto».",
+        "Iscriviti solo agli eventi di cui lo strumento ha bisogno, di solito checkout_completed e a volte page_viewed o product_added_to_cart.",
+        "Invia ID ordine, totale e valuta dai dati dell'evento, non valori estratti dalla pagina.",
+        "Rimuovi la vecchia versione dello stesso tag dal codice del tema e da Tag Manager, come indica la guida alla migrazione di Shopify.",
+        "Salva, collega il pixel e testalo prima di affidarti a esso."
+      ],
+      "definition": "Un pixel personalizzato è JavaScript che aggiungi in Impostazioni > Customer events che si iscrive agli eventi standard di Shopify, come checkout_completed, e li inoltra a uno strumento di terze parti. Usane uno solo quando nessun pixel di app fa ciò di cui hai bisogno.",
+      "heading": "Pixel personalizzati tramite Customer events: quando e come",
+      "paragraphs": [
+        "I pixel personalizzati vengono eseguiti in quella che Shopify chiama una sandbox permissiva, progettata per darti controllo su ciò che invii a terze parti. Shopify nota che non tutte le funzionalità dei pixel funzionano nella sandbox, che aggiungere e usare pixel personalizzati non è supportato da Shopify, e che conformità, consenso, sicurezza del codice e aggiornamenti sono responsabilità tua.",
+        "L'evento che ti interessa di più è checkout_completed. La documentazione per sviluppatori di Shopify afferma che si attiva una volta per checkout, di solito sulla pagina Thank you. Se usi un upsell post-acquisto, si attiva invece sulla prima pagina di upsell e non di nuovo sulla pagina Thank you. Se la pagina su cui dovrebbe attivarsi non si carica, non si attiva affatto.",
+        "Per GA4, mappa checkout_completed a un evento purchase e invia l'ID ordine Shopify come transaction_id. La [documentazione ecommerce](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce) di Google afferma che transaction_id è obbligatorio per gli acquisti, e che la valuta deve essere impostata quando invii un valore. I vecchi snippet degli Additional Scripts spesso racchiudevano i tag in un controllo first_time_accessed per evitare di contare le rivisite; il comportamento una volta per checkout dell'evento pixel se ne occupa.",
+        "Shopify supporta anche Google Tag Manager tramite un pixel personalizzato se hai bisogno di tag che le app dei canali non coprono, come una piattaforma pubblicitaria di nicchia. Mantieni GA4 stesso nel canale Google & YouTube per evitare il doppio conteggio di cui Shopify avverte."
+      ]
+    },
+    {
+      "heading": "Spostare altri script: affiliazioni, validatori COD e sondaggi post-acquisto",
+      "paragraphs": [
+        "Torna alla tua copia dei vecchi Additional Scripts e gestisci ogni blocco non analitico. La guida all'aggiornamento di Shopify afferma che le personalizzazioni possono essere sostituite con funzionalità Shopify integrate, app dallo Shopify App Store o app personalizzate.",
+        "Tracciamento di affiliazione e partner: controlla se la rete ha un'app Shopify con un pixel dell'app. In caso contrario, un pixel personalizzato su checkout_completed può passare l'ID ordine e il valore di cui la rete ha bisogno.",
+        "Sondaggi post-acquisto e contenuti personalizzati di ringraziamento: questi hanno bisogno di un'interfaccia visibile, quindi si spostano sui blocchi della nuova pagina Thank you, di solito forniti dall'app di sondaggi o da un'app personalizzata. Un pixel non può disegnare nulla sulla pagina.",
+        "Verifica del pagamento alla consegna e messaggistica degli ordini: qualsiasi cosa che confermi o segnali un ordine è più sicura se eseguita sul server quando un ordine viene creato piuttosto che come script sulla pagina di ringraziamento, perché la pagina potrebbe non caricarsi mai. Un'app o un'automazione che ascolta i nuovi ordini continua a funzionare che il cliente veda o meno la schermata di conferma.",
+        "Se il tuo tema ha ancora codice di tracciamento o snippet di app di strumenti che hai sostituito, puliscili su un tema duplicato; la nostra guida alla [rimozione del codice residuo delle app Shopify](/blog/remove-leftover-shopify-app-code) copre il modo sicuro di farlo. Gli eventi ordine di Klaviyo provengono dalla sua integrazione Shopify, ma se i tuoi flussi email si sono zittiti nello stesso periodo, vedi [perché i flussi Klaviyo smettono di attivarsi su Shopify](/blog/klaviyo-flows-not-triggering-shopify)."
+      ]
+    },
+    {
+      "definition": "Shopify conta ogni ordine; GA4 conta solo gli acquisti che un browser ha segnalato con successo. Scelte di consenso, blocchi pubblicitari, differenze di fuso orario, ordini da canali senza web pixel e clienti che non caricano mai la pagina di ringraziamento allargano tutti la lacuna.",
+      "heading": "Perché GA4 non corrisponde ai tuoi ordini Shopify?",
+      "paragraphs": [
+        "Lo stesso centro assistenza di Shopify elenca i motivi per cui i suoi numeri differiscono da strumenti come Google Analytics: visitatori che bloccano cookie o JavaScript, estensioni del browser che bloccano il tracciamento, fusi orari di reporting diversi e metodi di tracciamento diversi. La sua documentazione sulle impostazioni di privacy aggiunge che dove è richiesto un banner dei cookie, i dati non essenziali vengono raccolti solo dopo il consenso, il che riduce sessioni e conversioni negli analytics.",
+        "Non esiste una lacuna «normale» ufficiale. Il segnale utile è il cambiamento: tieni traccia degli acquisti GA4 divisi per gli ordini del negozio online Shopify ogni settimana. Un rapporto stabile che scende improvvisamente indica una rottura del tracciamento; un rapporto sopra 1 indica duplicati."
+      ],
+      "table": {
+        "caption": "Motivi comuni per cui i conteggi degli ordini GA4 e Shopify differiscono",
+        "headers": ["Causa", "Perché crea una lacuna", "Cosa controllare"],
+        "rows": [
+          [
+            "Consenso e banner dei cookie",
+            "Dove è richiesto il consenso, il tracciamento non essenziale lo attende",
+            "Confronta la lacuna per paese o regione"
+          ],
+          [
+            "Blocchi pubblicitari e di tracciamento",
+            "Le estensioni del browser possono bloccare Google Analytics del tutto",
+            "Accetta una certa perdita; per Meta, gli eventi lato server tramite l'API Conversions aiutano"
+          ],
+          [
+            "Fusi orari",
+            "Gli ordini vicino a mezzanotte cadono in giorni diversi",
+            "Imposta il fuso orario della proprietà GA4 in modo che corrisponda al tuo negozio"
+          ],
+          [
+            "transaction_id mancante o ripetuto",
+            "GA4 non può distinguere gli ordini senza un ID univoco",
+            "Conferma che ogni evento di acquisto porti l'ID ordine Shopify"
+          ],
+          [
+            "Pagina di ringraziamento non caricata",
+            "checkout_completed non si attiva se la sua pagina non si carica",
+            "Aspettati una perdita piccola e costante; sposta le azioni critiche lato server"
+          ],
+          [
+            "Valuta",
+            "GA4 ha bisogno di una valuta ogni volta che viene inviato un valore",
+            "Invia il codice valuta del checkout con ogni acquisto"
+          ],
+          [
+            "Ordini fuori dal negozio online",
+            "Gli ordini POS e creati manualmente non passano mai attraverso un web pixel",
+            "Confronta GA4 solo con gli ordini del negozio online"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Pixel Helper di Shopify: in Impostazioni > Customer events, apri il pixel e clicca Test. Shopify afferma che un punto verde significa che l'evento è stato sottoscritto e la callback è stata eseguita. Il registro eventi si cancella quando navighi a una nuova pagina.",
+        "DebugView di GA4: in GA4, vai su Admin > Visualizzazione dati > DebugView e attiva la modalità debug o Tag Assistant. Google nota che gli eventi non compariranno in modalità debug se la modalità di consenso è attiva e il consenso non è stato dato, quindi accetta il banner dei cookie nel tuo test.",
+        "Events Manager di Meta: usa lo strumento degli eventi di test per confermare un Purchase per ordine, e controlla che gli eventi del browser e del server vengano deduplicati.",
+        "Controlla i valori: un acquisto per ordine, totale e valuta corretti, e l'ID ordine nel campo transaction o ID evento.",
+        "Guarda di nuovo i rapporti standard un giorno o due dopo, poiché possono essere in ritardo rispetto alle viste in tempo reale e di debug."
+      ],
+      "heading": "Verificare la correzione: ordini di test, DebugView ed Events Manager",
+      "paragraphs": [
+        "Non chiamarla corretta finché non hai visto un vero ordine fluire attraverso ogni strumento. Fai un vero ordine di basso valore che puoi rimborsare, o usa la modalità di test del tuo fornitore di pagamenti, e controlla ogni passaggio qui sotto.",
+        "Scrivi il risultato nel tuo registro delle modifiche: data, cosa è cambiato, chi ha fatto la modifica e il numero dell'ordine di test. Quando il ROAS riportato si sposterà il mese prossimo, saprai se è cambiato il tracciamento o le prestazioni. Dati di acquisto puliti contano di più quando prendi decisioni di budget, come decidere quali annunci scalare nel [test creativo Meta con un budget ridotto](/blog/meta-ads-creative-testing-small-budget).",
+        "Se preferisci affidare la ricostruzione a qualcun altro, il [team WordPress & Shopify](/services/wordpress-and-shopify) di Pixel2Tech lavora dallo stesso inventario: ogni vecchio script etichettato, ognuno spostato su un pixel dell'app, un pixel personalizzato o un blocco dell'app, e ognuno verificato con un ordine di test prima di firmarlo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade",
+      "label": "Centro assistenza Shopify: Aggiornamento delle pagine Thank you e Order status"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels",
+      "label": "Centro assistenza Shopify: Pixel personalizzati"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/web-pixels-api",
+      "label": "Shopify.dev: API Web Pixels"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/blocking-script-tags",
+      "label": "Shopify.dev: Deprecazione dei tag script della pagina Order status"
+    },
+    {
+      "href": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce",
+      "label": "Google Analytics: Misurare l'ecommerce"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+      "label": "Meta for Developers: Deduplicare gli eventi Pixel e server"
+    }
+  ],
+  "title": "Additional Scripts di Shopify rimossi: correggi il tracciamento GA4 e Meta",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

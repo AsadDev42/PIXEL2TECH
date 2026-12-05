@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech baut und wartet WordPress-Websites für Dienstleistungsunternehmen, einschließlich Geschwindigkeitsprüfungen, sicherer Updates und Hosting-Beratung. Wenn sich Ihre Website langsam anfühlt und Sie nicht sicher sind, wo die Zeit hingeht, ist eine Geschwindigkeitsprüfung ein praktischer Ausgangspunkt.",
+    "title": "Machen Sie Ihre WordPress-Website wieder schnell"
+  },
+  "description": "Eine langsame WordPress-Website verliert Besucher, bevor sie ein Wort lesen. Diese Checkliste zeigt Inhabern, wie sie das Problem messen und welche Korrekturen am wichtigsten sind.",
+  "faqs": [
+    {
+      "a": "Schnell genug, dass ein Besucher auf einem Telefon kein Warten bemerkt. Als praktisches Ziel sollten die Hauptinhalte innerhalb von etwa zweieinhalb Sekunden auf einer mobilen Verbindung erscheinen, und alles Langsamere sollten Sie als Arbeit betrachten.",
+      "q": "Wie schnell sollte eine WordPress-Website laden?"
+    },
+    {
+      "a": "Manchmal, wenn das Theme schwer ist mit Skripten und Funktionen, die Sie nie nutzen. Aber ein neues Theme auf unkomprimierten Bildern und zwanzig aktiven Plugins wird immer noch langsam sein. Beheben Sie zuerst den Inhalt, dann beurteilen Sie das Theme.",
+      "q": "Behebt ein Theme-Wechsel eine langsame Website?"
+    },
+    {
+      "a": "Die Checkliste in diesem Leitfaden behandelt, was ein Geschäftsinhaber oder Website-Manager tun kann: Messen, Bilder, Plugin-Aufräumen und Caching. Server- und Hosting-Änderungen sind die Hilfe eines Entwicklers wert, besonders auf einer Website, die Anfragen oder Zahlungen entgegennimmt.",
+      "q": "Brauchen wir einen Entwickler für WordPress-Geschwindigkeitsarbeit?"
+    },
+    {
+      "a": "Ja, wenn eine Korrektur Seiten zerstört, Inhalte entfernt oder Suchmaschinen daran hindert, die Website zu lesen. Deshalb sollte jede Änderung zuerst auf einer Staging-Kopie getestet werden und die Geschwindigkeit vor und nach jeder Änderung gemessen werden.",
+      "q": "Kann Geschwindigkeitsarbeit den Suchrankings schaden, wenn sie schlecht gemacht wird?"
+    },
+    {
+      "a": "Auf den meisten langsamen WordPress-Websites verursachen Bilder mehr Verzögerung als alles andere. Fotos, die direkt von einem Telefon oder einer Kamera hochgeladen werden, können jeweils mehrere Megabyte groß sein, sodass eine Seite mit fünf davon vom Telefon eines Besuchers verlangt, weit mehr herunterzuladen, als es braucht. Skalieren Sie jedes Bild auf die Größe, in der es angezeigt wird, komprimieren Sie es vor dem Hochladen und verwenden Sie ein modernes Format, wo Ihre Website es unterstützt.",
+      "q": "Was ist die häufigste Ursache einer langsamen WordPress-Website?"
+    }
+  ],
+  "heading": "Eine langsame WordPress-Website beschleunigen: Eine praktische Checkliste für Geschäftsinhaber",
+  "internalLinks": [
+    {
+      "label": "WordPress-Plugin-Updates, ohne Ihre Website zu zerstören",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WooCommerce vs. Shopify für Dienstleistungsunternehmen: Welches passt zu Ihrem Verkaufsprozess",
+      "to": "/blog/woocommerce-vs-shopify-service-businesses"
+    }
+  ],
+  "intro": "Eine langsame WordPress-Website verliert Besucher, bevor sie ein Wort lesen. Diese Checkliste zeigt Inhabern, wie sie das Problem messen und welche Korrekturen am wichtigsten sind.",
+  "keyTakeaways": [
+    "Messen Sie die Geschwindigkeit, bevor Sie etwas beheben, damit Sie wissen, was sich tatsächlich geändert hat.",
+    "Bilder sind die häufigste Ursache einer langsamen WordPress-Website und am einfachsten zu beheben.",
+    "Jedes Plugin und Skript auf einer Seite kostet Zeit, also behalten Sie nur, was die Seite braucht.",
+    "Caching und gutes Hosting leisten die Schwerstarbeit, sobald der Inhalt aufgeräumt ist.",
+    "Prüfen Sie die Geschwindigkeit monatlich erneut, denn neue Inhalte und neue Plugins machen eine Website wieder langsamer."
+  ],
+  "keywords": [
+    "speed up WordPress site",
+    "slow WordPress site fix",
+    "WordPress speed checklist",
+    "WordPress performance tips",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Eine langsame WordPress-Website beschleunigen: Eine praktische Checkliste für Geschäftsinhaber",
+  "path": "/blog/speed-up-slow-wordpress-site-checklist",
+  "sections": [
+    {
+      "heading": "Messen Sie zuerst, damit Sie das echte Problem beheben",
+      "paragraphs": [
+        "Eine langsame Website kündigt sich selten an. Sie lädt einfach eine Sekunde zu spät, und der Besucher ist schon weg. Für ein Dienstleistungsunternehmen ist dieser verlorene Besucher eine verlorene Anfrage, und der Website-Inhaber erfährt oft nie, dass es passiert ist. Geschwindigkeit ist kein technischer Luxus. Sie ist Teil des ersten Eindrucks. Diese Checkliste behandelt die wichtigsten Korrekturen in der Reihenfolge, die die meiste Zeit spart.",
+        "Bei der Geschwindigkeit zu raten verschwendet Geld. Führen Sie vor jeder Änderung die Startseite und eine Dienstleistungsseite durch einen kostenlosen Geschwindigkeitstest wie PageSpeed Insights und notieren Sie die Ergebnisse. Testen Sie auch auf dem Handy, denn die meisten lokalen Kunden besuchen Sie von einem Telefon aus, und mobile Verbindungen sind langsamer und weniger nachsichtig.",
+        "Schreiben Sie den Score, die Largest-Contentful-Paint-Zeit und die Liste der langsamsten vom Test genannten Elemente auf. Diese Liste ist Ihr Arbeitsplan. Beheben Sie die Elemente oben zuerst und testen Sie dann erneut. Wenn eine Korrektur die Zahlen nicht verändert, machen Sie sie rückgängig und machen Sie weiter. Ein Geschwindigkeitsprojekt ohne Messungen ist nur eine Liste von Meinungen."
+      ]
+    },
+    {
+      "heading": "Beheben Sie zuerst die Bilder, denn sie sind meist das Problem",
+      "paragraphs": [
+        "Auf den meisten langsamen WordPress-Websites verursachen Bilder mehr Verzögerung als alles andere. Fotos, die direkt von einem Telefon oder einer Kamera hochgeladen werden, können jeweils mehrere Megabyte groß sein, und eine Seite mit fünf davon verlangt vom Telefon eines Besuchers, weit mehr herunterzuladen, als es braucht.",
+        "Skalieren Sie jedes Bild auf die Größe, in der es tatsächlich angezeigt wird, komprimieren Sie es vor dem Hochladen und verwenden Sie ein modernes Format, wo Ihre Website es unterstützt. Ein Hero-Bild muss selten breiter sein als der Bildschirm, den es füllt. Vorschaubilder sollten Vorschaubilder sein, keine Fotos in voller Größe, die in einen kleinen Bereich gequetscht werden. Setzen Sie eine Regel für das Team: Kein Bild geht ohne Komprimierung live. Für die Routine, die die ganze Website gesund hält, lesen Sie [WordPress-Plugin-Updates, ohne Ihre Website zu zerstören](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Zählen Sie, was auf jeder Seite läuft",
+      "paragraphs": [
+        "Jedes Plugin fügt Code hinzu, und jedes Stück Code kostet Zeit. Viele WordPress-Websites tragen Plugins, die für einen Job installiert, einmal verwendet und nie entfernt wurden. Andere laden Chat-Widgets, Tracking-Skripte, Slider und Popups auf jeder Seite, einschließlich Seiten, die sie nie nutzen.",
+        "Listen Sie jedes aktive Plugin auf und stellen Sie zu jedem eine Frage: Was tut das heute für einen Besucher? Wenn die Antwort unklar ist, deaktivieren Sie es zuerst auf einer Staging-Kopie, testen Sie die Website und entfernen Sie es, wenn nichts kaputtgeht. Machen Sie dasselbe mit Skripten: Ein Chat-Widget auf der Kontaktseite ist nützlich, dasselbe Widget auf jedem Blogartikel ist ein Kostenfaktor ohne Gegenwert. Weniger bewegliche Teile bedeuten weniger Dinge, die langsamer machen, und weniger Dinge, die kaputtgehen können."
+      ]
+    },
+    {
+      "heading": "Lassen Sie Caching und Hosting die Schwerstarbeit leisten",
+      "paragraphs": [
+        "Sobald der Inhalt aufgeräumt ist, macht Caching den größten einzelnen Unterschied für wiederkehrende Besucher. Ein Caching-Plugin speichert eine fertige Kopie jeder Seite, sodass der Server sie nicht bei jedem Besuch von Grund auf neu aufbauen muss. Richten Sie es ein, testen Sie, dass Formulare und Warenkörbe noch funktionieren, und lassen Sie es laufen.",
+        "Hosting ist genauso wichtig. Ein sehr billiger Shared-Plan, der Hunderte von Websites auf einem Server hostet, wird zu Stoßzeiten immer kämpfen, egal wie aufgeräumt der Inhalt ist. Wenn der Geschwindigkeitstest nach den Inhaltskorrekturen immer noch eine langsame Serverantwort zeigt, ist der Host das Nächste, was zu hinterfragen ist. Fragen Sie den Host, was der Plan tatsächlich enthält, und vergleichen Sie ihn mit einem Plan, der für Geschäfts-Websites statt für Hobby-Websites gebaut ist."
+      ]
+    },
+    {
+      "heading": "Halten Sie sie nach der Korrektur schnell",
+      "paragraphs": [
+        "Geschwindigkeitsarbeit scheitert, wenn sie einmal geschieht und nie wiederholt wird. Neue Seiten, neue Fotos und neue Plugins machen die Website innerhalb weniger Monate wieder langsamer. Setzen Sie eine monatliche Geschwindigkeitsprüfung in den Kalender, neben die Update-Routine: Führen Sie dieselben zwei Seiten durch denselben Test, vergleichen Sie mit den letzten Zahlen und beheben Sie alles, was abgerutscht ist.",
+        "Machen Sie die Bildregel zum Teil des Veröffentlichens, nicht zu einem separaten Projekt. Wer ein Foto hochlädt, komprimiert es zuerst, jedes Mal. Diese eine Gewohnheit schützt mehr Geschwindigkeit als jedes einmalige Optimierungsprojekt. Eine schnelle Website ist eine gewartete Website, und Wartung besteht meist aus kleinen Gewohnheiten, die planmäßig wiederholt werden."
+      ]
+    }
+  ],
+  "title": "Eine langsame WordPress-Website beschleunigen: Eine praktische Checkliste",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

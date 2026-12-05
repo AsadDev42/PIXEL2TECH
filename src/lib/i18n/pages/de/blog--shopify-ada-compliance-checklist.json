@@ -1,0 +1,287 @@
+{
+  "cta": {
+    "body": "Senden Sie uns Ihre Shop-URL. Wir führen den Drei-Durchlauf-Test auf Ihren wichtigsten Templates durch, listen die Probleme in Korrekturreihenfolge auf und reparieren Probleme auf Template-Ebene auf einem duplizierten Theme, sodass Ihr Live-Shop weiter verkauft.",
+    "title": "Möchten Sie Ihren Warenkorb-Drawer per Tastatur und Screenreader testen lassen?"
+  },
+  "description": "Eine Shopify-Checkliste zur Barrierefreiheit für Themes, Produktseiten, Warenkorb-Drawer und Apps. Finden und beheben Sie die WCAG-Probleme, die am ehesten ein Abmahnschreiben auslösen.",
+  "disclosure": "Dieser Artikel ist praktische Anleitung für Shop-Teams, keine Rechtsberatung. Wenn Sie ein Abmahnschreiben oder eine Klage zur Barrierefreiheit erhalten haben, sprechen Sie mit einem Anwalt über Ihre Situation.",
+  "faqs": [
+    {
+      "a": "Kein Theme kann das garantieren. Themes im Shopify Theme Store müssen grundlegende Anforderungen an die Barrierefreiheit erfüllen, einschließlich eines Mindestdurchschnittswerts für Lighthouse-Barrierefreiheit und manueller Prüfungen zu Tastatur, Kontrast und Fokus. Aber Ihre Farbwahl, App-Einbettungen, Produktmedien und Bearbeitungen verändern alle das Ergebnis, und Shopify sagt, seinen Richtlinien allein zu folgen garantiere keinen vollständig barrierefreien Shop. Testen Sie Ihren Live-Shop, nicht die Demo.",
+      "q": "Ist mein Shopify-Theme von Haus aus ADA-konform?"
+    },
+    {
+      "a": "Teilweise. Shopify wartet seinen Checkout und veröffentlicht einen Konformitätsbericht dafür, und Themes, die in seinem Theme Store gelistet sind, müssen grundlegende Anforderungen an die Barrierefreiheit erfüllen. Shopifys eigener Checkout-Bericht, datiert März 2026, listet einige Kriterien weiterhin als nur teilweise unterstützt und sagt, Händler seien für die Konformität ihres Shops verantwortlich. Ihre Theme-Anpassungen, Apps und Inhalte bleiben Ihre Aufgabe.",
+      "q": "Macht Shopify meinen Shop automatisch barrierefrei?"
+    },
+    {
+      "a": "Verwenden Sie die Produkt-CSV. Exportieren Sie Ihre Produkte, füllen Sie die Spalte „Image Alt Text“ für jede Bildzeile aus und importieren Sie die Datei zurück. Shopify akzeptiert bis zu 512 Zeichen, schlägt aber 125 oder weniger vor. Testen Sie den Import zuerst an ein paar Produkten, schreiben Sie Beschreibungen, statt Produkttitel zu wiederholen, und priorisieren Sie Bestseller, wenn Sie nicht den ganzen Katalog auf einmal schaffen.",
+      "q": "Wie füge ich Shopify-Produktbildern massenhaft Alt-Text hinzu?"
+    },
+    {
+      "a": "Nicht allein. Overlay-Apps können Tastaturfallen in Ihrem Warenkorb-Drawer, unbeschriftete Muster oder fehlende Untertitel nicht so beheben, wie eine Code-Korrektur es kann. 2025 ordnete die FTC einem Overlay-Anbieter an, $1 Million zu zahlen, wegen Behauptungen, sein KI-Tool könne jede Website WCAG-konform machen. Verwenden Sie automatisierte Tools, um Probleme zu finden, und beheben Sie sie dann im Theme und Inhalt.",
+      "q": "Wird eine Barrierefreiheits-App meinen Shopify-Shop konform machen?"
+    },
+    {
+      "a": "Führen Sie nach jedem Theme-Update und jeder neuen App-Installation einen schnellen Tastatur-Durchlauf aus und ein- oder zweimal im Jahr ein vollständigeres Drei-Durchlauf-Audit (automatisierter Scan, Tastatur, Screenreader) auf wichtigen Templates. Fügen Sie Alt-Text und Untertitel zu Ihrem Produkt-Upload-Prozess hinzu, sodass neue Inhalte zwischen Audits keine neuen Probleme schaffen.",
+      "q": "Wie oft sollte ich meinen Shopify-Shop auf Barrierefreiheit prüfen?"
+    }
+  ],
+  "heading": "Shopify ADA-Konformität: Eine praktische WCAG-Checkliste",
+  "internalLinks": [
+    {
+      "label": "ADA-Website-Konformität für kleine Unternehmen",
+      "to": "/blog/ada-website-compliance-small-business"
+    },
+    {
+      "label": "Shopify INP und Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Theme-Anpassung vs. individuelles Theme",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Häufige Shopify-Probleme und Lösungen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "WordPress- & Shopify-Dienste",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "Eine Shopify-Checkliste zur Barrierefreiheit für Themes, Produktseiten, Warenkorb-Drawer und Apps. Finden und beheben Sie die WCAG-Probleme, die am ehesten ein Abmahnschreiben auslösen.",
+  "keyTakeaways": [
+    "Die ADA deckt Waren und Dienstleistungen ab, die Unternehmen online anbieten, aber das Justizministerium hat keinen technischen Standard für private Unternehmen festgelegt. WCAG ist der Maßstab, den Audits verwenden, und Shopify selbst zielt auf WCAG 2.2 Level AA.",
+    "Shopify deckt einen Teil des Stacks ab: Sein Checkout hat einen veröffentlichten Konformitätsbericht zur Barrierefreiheit, während Ihr Theme, Ihre Apps und Inhalte Ihre Sache sind. Shopify sagt, seinen Theme-Richtlinien zu folgen garantiere keinen vollständig barrierefreien Shop.",
+    "Die größten shopspezifischen Risiken sind interaktiv: Warenkorb-Drawer und Modals ohne Fokusverwaltung, unbeschriftete Varianten- und Musterauswahl, automatisch rotierende Slideshows und App-Popups, die Tastaturnutzer einschließen.",
+    "Testen Sie in drei Durchläufen: einem automatisierten Scan, einem Nur-Tastatur-Durchlauf von der Startseite bis zum Checkout und einer Screenreader-Stichprobe. Automatisierte Tools allein übersehen viel.",
+    "Eine Overlay-App macht einen Shop nicht allein konform. 2025 ordnete die FTC einem Anbieter an, $1 Million zu zahlen, wegen Behauptungen, sein KI-Tool könne jede Website WCAG-konform machen."
+  ],
+  "keywords": [
+    "shopify ada compliance",
+    "shopify accessibility",
+    "shopify wcag 2.2",
+    "accessible shopify theme",
+    "shopify alt text bulk edit",
+    "shopify accessibility audit",
+    "shopify accessibility app"
+  ],
+  "kind": "article",
+  "nav": "Shopify ADA-Konformität: Eine praktische WCAG-Checkliste",
+  "path": "/blog/shopify-ada-compliance-checklist",
+  "sections": [
+    {
+      "definition": "Die ADA verlangt, dass Unternehmen, die für die Öffentlichkeit offen sind, ihre Waren und Dienstleistungen barrierefrei machen, und das Justizministerium sagt, das umfasse, was sie im Web anbieten. Es hat keinen technischen Standard für private Unternehmen festgelegt; seine Anleitung verweist auf WCAG und die föderalen Section-508-Standards als hilfreiche Referenzen.",
+      "heading": "Warum erhalten Shopify-Shops Abmahnschreiben zur Barrierefreiheit, und was verlangt das Gesetz?",
+      "paragraphs": [
+        "Die [Anleitung des Justizministeriums zur Web-Barrierefreiheit](https://www.ada.gov/resources/web-guidance/), veröffentlicht am 18. März 2022, gibt Unternehmen Flexibilität, wie sie ihre Websites barrierefrei machen. Sie listet auch die Barrieren auf, die es am häufigsten sieht: schlechter Farbkontrast, sich allein auf Farbe zu verlassen, um Informationen zu vermitteln, fehlender Alt-Text, Videos ohne Untertitel, unzugängliche Formulare und Websites, die nur mit einer Maus funktionieren. Ein typischer Online-Shop hat Chancen, jede davon falsch zu machen.",
+        "Manche Seiten von Barrierefreiheits-Anbietern sagen, die ADA „verlange WCAG 2.2 AA“ für Online-Shops. Das ist nicht das, was die Anleitung des Justizministeriums für Unternehmen sagt, Stand September 2026. In der Praxis ist WCAG jedoch der Maßstab, an dem Audits und Abmahnschreiben messen, und Shopifys eigene Erklärung zur Barrierefreiheit sagt, es verwende WCAG 2.2 als Leitprinzip und strebe Level AA an. Dasselbe Ziel für Ihren Shop zu verwenden ist sinnvoll.",
+        "Für das weitere rechtliche Bild, einschließlich der separaten Regeln für staatliche und lokale Regierungen, siehe unseren [Leitfaden zur ADA-Website-Konformität für kleine Unternehmen](/blog/ada-website-compliance-small-business). Diese Checkliste bleibt bei dem, was ein Shopify-Team beheben kann."
+      ]
+    },
+    {
+      "definition": "Shopify wartet seinen Checkout und veröffentlicht einen Konformitätsbericht zur Barrierefreiheit dafür, und sein Theme Store legt grundlegende Anforderungen an die Barrierefreiheit für gelistete Themes fest. Alles, was Sie darüber hinzufügen, einschließlich Theme-Bearbeitungen, Apps, Produktmedien und Seiteninhalte, ist Ihre Verantwortung.",
+      "heading": "Was handhabt Shopify, und was liegt bei Ihnen?",
+      "paragraphs": [
+        "Shopifys Theme-Store-Anforderungen, veröffentlicht 2021, verlangen von Themes einen Mindestdurchschnittswert von 90 für Lighthouse-Barrierefreiheit über die Start-, Produkt-, Kollektions- und Warenkorbseiten, plus manuelle Prüfungen für Tastaturnavigation, Formularbeschriftungen, Alt-Text, Kontrast, sichtbaren Fokus, logische Fokusreihenfolge und Berührungszielgröße. Das ist ein guter Ausgangspunkt, keine Ziellinie. Shopifys Hilfezentrum sagt klar, dass seinen Theme-Richtlinien allein zu folgen keinen vollständig barrierefreien Shop garantiere.",
+        "Der Checkout gehört Shopify, aber er ist auch nicht perfekt. Shopifys [Konformitätsbericht zur Barrierefreiheit für Checkout](https://www.shopify.com/accessibility/vpat-checkout), datiert März 2026, markiert mehrere WCAG-Kriterien als nur teilweise unterstützt, einschließlich Kontrast, sichtbarem Fokus, Zielgröße und Statusmeldungen, und er sagt, Händler seien dafür verantwortlich sicherzustellen, dass ihr eigener Shop geltende Gesetze einhält."
+      ],
+      "table": {
+        "caption": "Wer jeden Teil der Barrierefreiheit eines Shopify-Shops kontrolliert",
+        "headers": ["Bereich", "Wer ihn kontrolliert", "Was zu tun ist"],
+        "rows": [
+          [
+            "Checkout-Seiten",
+            "Shopify, plus jedes Branding und jede Checkout-Erweiterung, die Sie hinzufügen",
+            "Halten Sie Markenfarben lesbar, testen Sie Ihre eigenen Checkout-Erweiterungen und lesen Sie Shopifys Konformitätsbericht"
+          ],
+          [
+            "Theme: Header, Menüs, Produkt, Kollektion, Warenkorb",
+            "Sie und Ihr Theme-Entwickler",
+            "Arbeiten Sie die Theme- und Produktseiten-Checklisten unten durch"
+          ],
+          [
+            "Apps und App-Einbettungen",
+            "App-Entwickler, von Ihnen gewählt",
+            "Testen Sie jede mit einer Tastatur; fragen Sie Anbieter nach Konformitätsinformationen"
+          ],
+          [
+            "Produktbilder, Video, PDFs, Größentabellen",
+            "Sie",
+            "Alt-Text, Untertitel und Textversionen von Nur-Bild-Inhalten"
+          ],
+          [
+            "Theme-Einstellungen, die Sie ändern (Farben, Schriften)",
+            "Sie",
+            "Prüfen Sie den Kontrast nach jeder Farb- oder Schriftänderung erneut"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Überschriften: Überschriftenebenen in Reihenfolge ohne Überspringen, wie Shopifys Hilfezentrum empfiehlt, mit dem Hauptthema der Seite als Überschrift der obersten Ebene.",
+        "Sichtbarer Fokus: Jeder Link, Button und jedes Formularfeld zeigt einen klaren Fokusanzeiger (WCAG 2.4.7). Entfernen Sie Umrisse nicht ohne Ersatz.",
+        "Fokus nicht verborgen: Ein fokussiertes Element wird nicht vollständig von einem klebenden Header, Cookie-Banner oder Chat-Launcher verdeckt (WCAG 2.2, Kriterium 2.4.11).",
+        "Sprunglink: Ein „Zum Inhalt springen“-Link, der bei Fokus sichtbar wird, laut Shopifys Theme-Richtlinien.",
+        "Kontrast: mindestens 4,5:1 für normalen Text und 3:1 für großen Text. Shopifys Richtlinien definieren groß als 24px regulär oder 18,5px fett (WCAG 1.4.3).",
+        "Links: Textlinks sind unterstrichen oder haben neben der Farbe einen anderen visuellen Hinweis.",
+        "Tastatur: Menüs, Mega-Menüs, Suche, Länder- und Sprachauswahl funktionieren alle mit Tab, Shift+Tab, Enter, Leertaste und Escape, und der Fokus folgt der visuellen Reihenfolge.",
+        "Zielgröße: Interaktive Ziele sind mindestens 24 mal 24 CSS-Pixel groß (WCAG 2.2, Kriterium 2.5.8). Shopifys Theme Store verlangt 44 mal 44 auf primären Steuerelementen.",
+        "Slideshows: Nicht automatisch abspielen, wie Shopify empfiehlt; wenn sich etwas länger als fünf Sekunden automatisch bewegt, brauchen Nutzer einen Weg, es zu pausieren oder zu stoppen (WCAG 2.2.2)."
+      ],
+      "heading": "Theme-Checkliste: Überschriften, Fokus, Kontrast, Tastatur und Sprunglinks",
+      "paragraphs": [
+        "Beheben Sie diese auf Template-Ebene, und jede Seite profitiert. Die meisten bilden direkt Shopifys Theme-Best-Practices auf shopify.dev und die Erfolgskriterien der WCAG 2.2 ab."
+      ]
+    },
+    {
+      "bullets": [
+        "Variantenauswahl verwendet echte Formularsteuerelemente (Radio-Buttons oder ein Select) mit sichtbaren oder programmatischen Beschriftungen, keine klickbaren Divs.",
+        "Jedes Farbmuster hat einen zugänglichen Namen wie „Farbe: Olive“, und das ausgewählte Muster wird als ausgewählt angesagt (WCAG 4.1.2, Name, Role, Value).",
+        "Ausverkaufte Varianten sind im Text markiert, nicht nur ausgegraut, sodass die Information nicht allein auf Farbe beruht.",
+        "Preisänderungen nach einer Variantenänderung werden angesagt, und Aktionspreise enthalten verborgenen Text wie „Regulärer Preis“ und „Aktionspreis“, sodass eine durchgestrichene Zahl beim Vorlesen Sinn ergibt.",
+        "Mengen-Buttons haben Beschriftungen wie „Menge für Leinenhemd erhöhen“, nicht nur ein Pluszeichen.",
+        "Die Bestätigung des Hinzufügens zum Warenkorb wird angesagt, ohne den Fokus zu bewegen. Das eigene Beispiel des W3C für WCAG 4.1.3, Statusmeldungen, ist eine Warenkorbanzahl, die ein Screenreader vorliest.",
+        "Fehlermeldungen wie „Wählen Sie eine Größe“ erscheinen im Text neben dem Steuerelement und werden angesagt."
+      ],
+      "heading": "Produktseiten-Checkliste: Medien, Variantenauswahl, Muster und Preise",
+      "paragraphs": [
+        "Produktseiten tragen den größten Teil der individuellen UI eines Shops und die meisten seiner Barrierefreiheits-Bugs. Shopifys Theme-Store-Artikel ist unverblümt zum Alt-Text: Den Produkttitel anstelle einer Bildbeschreibung zu verwenden ist nicht zufriedenstellend. Beschreiben Sie, was jedes Bild zeigt, etwa den Winkel, die Farbe und das Detail, das zählt.",
+        "Für große Kataloge enthält Shopifys Produkt-CSV eine Spalte „Image Alt Text“. Sie können Produkte exportieren, die Spalte ausfüllen und sie zurück importieren. Shopifys Hilfezentrum merkt an, das Feld akzeptiere bis zu 512 Zeichen und schlage 125 oder weniger vor. Testen Sie den Import zuerst an einer Handvoll Produkte, denn ein CSV-Import aktualisiert jede Spalte, die er enthält."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Wenn wir einen Warenkorb-Drawer testen, legen wir die Maus außer Reichweite und versuchen, ein Produkt zu kaufen, beginnend auf der Startseite, nur mit Tab, Shift+Tab, Enter, Leertaste und Escape. Jedes Mal, wenn wir den Überblick verlieren, wo der Fokus ist, schreiben wir es mit dem Template-Namen auf. Es dauert ein paar Minuten pro Template und findet die Probleme, die automatisierte Scans nicht sehen können.",
+        "title": "Aus dem Studio"
+      },
+      "definition": "Wenn sich ein Warenkorb-Drawer, eine Schnellansicht oder ein Popup öffnet, sollte der Tastaturfokus hineinwandern, darin bleiben, solange es offen ist, mit der Escape-Taste schließen und zu dem Button zurückkehren, der es geöffnet hat. Shopifys Richtlinien zur Theme-Barrierefreiheit beschreiben genau dieses Muster.",
+      "heading": "Warenkorb-Drawer und Modals: Fokusverwaltung und Fluchtwege",
+      "paragraphs": [
+        "Zwei Fehler sind häufig. Beim ersten bleibt der Fokus auf der Seite hinter dem Drawer, sodass ein Tastaturnutzer durch unsichtbare Links tabbt, während der Drawer darüber sitzt. Beim zweiten geht der Fokus in den Drawer und kommt nicht heraus, was WCAG 2.1.2, Keine Tastaturfalle, verletzt.",
+        "Prüfen Sie auch, dass der Schließen-Button eine Beschriftung hat, die ein Screenreader lesen kann, dass Mengenänderungen im Drawer den neuen Gesamtbetrag ansagen und dass die Überschrift des Drawers Nutzern sagt, wo sie sind.",
+        "Warenkorb-Drawer sind auch eine häufige Quelle langsamer Taps. Wenn Sie einen neu bauen, beheben Sie seine Reaktionsfähigkeit im selben Durchlauf; unser Leitfaden zu [Shopify INP und Core Web Vitals](/blog/shopify-inp-core-web-vitals) behandelt die Leistungsseite."
+      ]
+    },
+    {
+      "bullets": [
+        "E-Mail- und Rabatt-Popups: Kann ein Tastaturnutzer den Schließen-Button erreichen, schließt Escape das Popup, und kehrt der Fokus zur Seite zurück?",
+        "Bewertungs-Widgets: Sternebewertungen haben ein Textäquivalent („4,5 von 5 Sternen“), und Bewertungsfotos haben Alt-Text oder sind als dekorativ markiert.",
+        "Chat-Launcher: Sie verdecken fokussierte Inhalte oder den Checkout-Button auf kleinen Bildschirmen nicht.",
+        "Upsell- und „wird oft zusammen gekauft“-Popups: Sie stehlen den Fokus nicht mitten im Kauf und können von der Tastatur geschlossen werden.",
+        "Cookie-Banner: Buttons sind per Tastatur erreichbar, und das Banner verbirgt fokussierte Elemente nicht."
+      ],
+      "heading": "Apps und Einbettungen: Popups, Bewertungen, Chat und Upsell-Widgets",
+      "paragraphs": [
+        "Apps fügen eine Oberfläche ein, die Ihr Theme-Entwickler nie gebaut und oft nie getestet hat. Sie stecken hinter vielen Problemen, die ein Tastatur-Durchlauf aufdeckt, also testen Sie jede App-Einbettung für sich.",
+        "Wenn eine App durchfällt, prüfen Sie ihre Einstellungen auf einen barrierefreien Modus oder ein barrierefreies Layout, kontaktieren Sie den Entwickler mit dem spezifischen Fehler und schalten Sie die Einbettung aus, wenn sie Käufer am Kaufen hindert. Fragen Sie Anbieter nach ihren Informationen zur Barrierefreiheits-Konformität, bevor Sie installieren, nicht danach."
+      ],
+      "subsections": [
+        {
+          "heading": "Was ist mit Barrierefreiheits-Overlay-Apps?",
+          "paragraphs": [
+            "Overlay- und Widget-Apps versprechen Konformität mit einem Klick. Die FTC ist gegen diese Art von Behauptung bereits vorgegangen: Im April 2025 schloss sie eine Anordnung ab, die accessiBe verpflichtete, $1 Million zu zahlen, und ihm verbot zu behaupten, seine automatisierten Produkte könnten jede Website WCAG-konform machen, ohne Belege dafür, laut der [Ankündigung der FTC](https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million). Beheben Sie Theme und Inhalt; verlassen Sie sich nicht auf eine Schicht darüber."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Größentabellen: Veröffentlichen Sie sie als HTML-Tabellen, nicht als Bilder von Tabellen. Wenn Sie ein Bild behalten, setzen Sie dieselben Daten im Text daneben.",
+        "PDFs: Pflegeanleitungen und Lookbooks erfüllen entweder Grundlagen der Barrierefreiheit (echter Text, Tags, Lesereihenfolge) oder haben eine HTML-Version auf der Seite.",
+        "Video: Untertitel auf jedem Produkt- und Markenvideo mit Sprache, wie Shopifys Hilfezentrum empfiehlt (WCAG 1.2.2).",
+        "Hintergrundvideo: Automatisch abspielendes Video, das länger als fünf Sekunden läuft, braucht ein Pause-Steuerelement.",
+        "Linktext: „Leinenhemden kaufen“ statt „Hier klicken“ oder „Mehr erfahren“.",
+        "Blog- und Landingpages: Überschriften in Reihenfolge, Alt-Text auf jedem informativen Bild und kein Text, der in Bannerbilder eingebacken ist, ohne Textäquivalent."
+      ],
+      "heading": "Inhalts-Checkliste: PDFs, Größentabellen und Video",
+      "paragraphs": [
+        "Inhaltsprobleme vervielfachen sich mit Ihrem Katalog, also setzen Sie Regeln für neue Uploads, noch bevor Sie alte beheben.",
+        "Wenn ein Kreativpartner Ihre Produkt- und Werbevideos produziert (wir machen Social- und Werbekreation für Shopify-Marken wie MADLUVV), bitten Sie um Untertiteldateien als Teil der Lieferung, statt sie später hinzuzufügen. Untertitelung während des Schnitts ist einfacher, als eine ganze Videobibliothek nachzurüsten."
+      ]
+    },
+    {
+      "heading": "Wie man testet: automatisierter Scan, Tastatur-Durchlauf, Screenreader-Stichprobe",
+      "paragraphs": [
+        "Kein einzelner Test reicht aus. Die [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) des W3C sind eine gute erste Prüfung, aber das W3C selbst warnt, eine Seite könne sie bestehen und dennoch erhebliche Barrierefreiheits-Hürden haben. Kombinieren Sie drei Durchläufe auf Ihren wichtigsten Templates: Startseite, Kollektion, Produkt, Warenkorb-Drawer, Warenkorbseite und eine Beispiel-Inhaltsseite."
+      ],
+      "table": {
+        "caption": "Drei Test-Durchläufe und was jeder findet",
+        "headers": ["Test", "Tools", "Findet", "Übersieht"],
+        "rows": [
+          [
+            "Automatisierter Scan",
+            "Lighthouse in Chrome DevTools, axe- oder WAVE-Browsererweiterungen",
+            "Fehlende Alt-Attribute, niedriger Kontrast, fehlende Formularbeschriftungen, einige ARIA-Fehler",
+            "Ob Alt-Text sinnvoll ist, Fokusreihenfolge, Tastaturfallen, verwirrende Ansagen"
+          ],
+          [
+            "Nur-Tastatur-Durchlauf",
+            "Ihre Tastatur: Tab, Shift+Tab, Enter, Leertaste, Escape, Pfeiltasten",
+            "Fallen, unsichtbarer Fokus, unerreichbare Steuerelemente, Popups, die nicht geschlossen werden können",
+            "Wie Dinge für einen Screenreader-Nutzer klingen"
+          ],
+          [
+            "Screenreader-Stichprobe",
+            "VoiceOver (Mac, iPhone), NVDA (Windows), TalkBack (Android)",
+            "Unbeschriftete Buttons und Muster, stille Warenkorb-Aktualisierungen, unklare Preise",
+            "Alles auf Seiten, die Sie nicht getestet haben"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Erstens: alles, was das Kaufen blockiert, etwa Tastaturfallen, unerreichbare In-den-Warenkorb- oder Checkout-Buttons und Popups, die nicht geschlossen werden können.",
+        "Zweitens: Produktseiten-Steuerelemente, einschließlich Variantenauswahl, Muster, Menge und Preisansagen.",
+        "Drittens: Navigation, Fokussichtbarkeit, Sprunglink und Kontrast im ganzen Theme.",
+        "Viertens: App-Einbettungen, die im Test durchfallen, zu beheben, zu konfigurieren oder zu ersetzen.",
+        "Fünftens: Kataloginhalte, beginnend mit Alt-Text auf Bestsellern, dann Größentabellen, PDFs und Video-Untertitel."
+      ],
+      "heading": "Korrekturreihenfolge: zuerst Templates, dann Kataloginhalte",
+      "paragraphs": [
+        "Beginnen Sie dort, wo eine Korrektur Tausende von Seiten repariert. Eine Template-Korrektur an der Produktseite, dem Header oder dem Warenkorb-Drawer gilt für jedes Produkt auf einmal. Kataloginhalte wie Alt-Text für jedes Bild sind langsamer und skalieren mit der Größe Ihres Katalogs.",
+        "Das Budget folgt derselben Aufteilung. Template-Korrekturen sind Entwicklerzeit und hängen davon ab, wie individuell Ihr Theme ist; ein stark modifiziertes Theme braucht länger zur Korrektur als ein aktuelles Shopify-Theme mit wenigen Bearbeitungen. Wenn Ihr Theme alt und stark gepatcht ist, lohnt es sich, [Theme-Anpassung mit einem individuellen Theme](/blog/shopify-theme-customization-vs-custom-theme) zu vergleichen, bevor Sie zweimal für Korrekturen zahlen."
+      ]
+    },
+    {
+      "heading": "Nach dem Launch barrierefrei bleiben",
+      "paragraphs": [
+        "Barrierefreiheit driftet. Ein Theme-Update ändert eine Komponente, eine neue App fügt ein Popup hinzu, ein neuer Produkt-Drop geht ohne Alt-Text live. Bauen Sie Prüfungen in die Routine ein, statt einmal im Jahr ein großes Audit durchzuführen.",
+        "Fügen Sie Alt-Text und Untertitel zu Ihrer Produkt-Upload-Checkliste hinzu. Führen Sie nach jedem Theme-Update und jeder neuen App einen Tastatur-Durchlauf aus. Prüfen Sie den Kontrast erneut, wann immer jemand Markenfarben im Theme-Editor ändert. Und führen Sie ein kurzes Protokoll dessen, was Sie getestet haben und wann; es ist ein nützlicher Beleg laufender Bemühung.",
+        "Wenn Sie Hilfe bei der Arbeit auf Template-Ebene möchten, behebt das [WordPress- & Shopify-Team](/services/wordpress-and-shopify) bei Pixel2Tech Themes auf einer duplizierten Kopie und testet mit Tastatur und Screenreader, bevor etwas live geht."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility",
+      "label": "Shopify Help Center: Barrierefreiheit für Themes"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/best-practices/accessibility",
+      "label": "Shopify.dev: Best Practices zur Barrierefreiheit für Themes"
+    },
+    {
+      "href": "https://www.shopify.com/partners/blog/theme-store-accessibility-requirements",
+      "label": "Shopify Partners: Anforderungen des Theme Store an die Barrierefreiheit"
+    },
+    {
+      "href": "https://www.ada.gov/resources/web-guidance/",
+      "label": "ADA.gov: Anleitung zur Web-Barrierefreiheit und der ADA"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "href": "https://www.w3.org/WAI/test-evaluate/preliminary/",
+      "label": "W3C WAI: Easy Checks, eine erste Prüfung der Web-Barrierefreiheit"
+    }
+  ],
+  "title": "Shopify ADA-Konformität: Eine praktische WCAG-Checkliste",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

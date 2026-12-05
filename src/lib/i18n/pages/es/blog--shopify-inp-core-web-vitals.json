@@ -1,0 +1,277 @@
+{
+  "cta": {
+    "body": "Dinos qué tipo de página está fallando en INP en tu informe de Shopify. Rastrearemos las interacciones lentas, probaremos los elementos incrustados de las aplicaciones en un tema duplicado y te daremos una lista ordenada de correcciones antes de que cambie nada en tu tienda en vivo.",
+    "title": "¿Quieres saber qué aplicación está ralentizando tus toques?"
+  },
+  "description": "INP es la Core Web Vital que las tiendas de Shopify con muchas aplicaciones suelen fallar. Lee el informe de rendimiento de Shopify, rastrea los toques lentos hasta sus scripts y corrige la causa.",
+  "faqs": [
+    {
+      "a": "Google califica un INP de 200 milisegundos o menos como bueno, de 201 a 500 milisegundos como necesitado de mejora, y todo lo que supere los 500 milisegundos como pobre, medido en el percentil 75 de las visitas. El informe de rendimiento web de Shopify usa el mismo enfoque del percentil 75 y etiqueta cada métrica como Buena, Moderada o Pobre. Apunta a Bueno en las páginas de producto, colección y carrito, porque es donde más tocan los compradores.",
+      "q": "¿Qué es una buena puntuación de INP para una tienda de Shopify?"
+    },
+    {
+      "a": "La puntuación de PageSpeed Insights viene de Lighthouse, una prueba de laboratorio que simula una carga de página en un teléfono de gama media con una red móvil. Tus visitantes reales pueden tener dispositivos y conexiones más rápidos, así que la tienda puede sentirse rápida mientras la puntuación de laboratorio parece mala. También ocurre lo contrario. Usa el informe de rendimiento web de Shopify, construido a partir de visitas reales, para decidir qué corregir.",
+      "q": "¿Por qué mi puntuación de PageSpeed de Shopify es baja cuando mi tienda carga rápido?"
+    },
+    {
+      "a": "Algunas hacen bien trabajos concretos, como comprimir imágenes. Las aplicaciones «impulsoras» todo en uno son más arriesgadas: añaden su propio script, y algunas retrasan otros scripts hasta el primer toque, lo que puede elevar una puntuación de laboratorio mientras traslada el trabajo a las interacciones que mide INP. Prueba cualquier aplicación de velocidad en un tema duplicado y júzgala por los datos de campo durante varias semanas, no por una sola pasada de PageSpeed.",
+      "q": "¿Funcionan realmente las aplicaciones de optimización de velocidad de Shopify?"
+    },
+    {
+      "a": "No hay una lista universal, porque el impacto depende de cómo está construida cada aplicación y dónde se ejecuta. Las aplicaciones que cargan JavaScript en cada página suelen costar más: chat en vivo, widgets de reseñas, ventanas emergentes de venta adicional y cruzada, herramientas de personalización y etiquetas de seguimiento pesadas. Mide tu propia tienda desactivando los elementos incrustados de las aplicaciones uno a uno en un tema duplicado y repitiendo la misma interacción.",
+      "q": "¿Qué aplicaciones de Shopify ralentizan más una tienda?"
+    },
+    {
+      "a": "Google dice que las Core Web Vitals las usan sus sistemas de clasificación, pero las buenas puntuaciones no garantizan las primeras posiciones, y seguirá mostrando la página más relevante aunque la experiencia de página sea pobre. Trata INP como un desempate para la búsqueda y un factor real para las conversiones: un selector de variantes o un cajón del carrito con retraso cuesta ventas mueva o no las posiciones.",
+      "q": "¿Afectan las Core Web Vitals a las posiciones SEO de Shopify?"
+    }
+  ],
+  "heading": "INP en Shopify: supera las Core Web Vitals cuando las aplicaciones ralentizan tu tienda",
+  "internalLinks": [
+    {
+      "label": "Eliminar el código sobrante de aplicaciones de Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Problemas comunes de Shopify y sus correcciones",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Personalización de temas frente a tema personalizado",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Lista de cumplimiento ADA de Shopify",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Servicios de WordPress y Shopify",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "INP es la Core Web Vital que las tiendas de Shopify con muchas aplicaciones suelen fallar. Lee el informe de rendimiento de Shopify, rastrea los toques lentos hasta sus scripts y corrige la causa.",
+  "keyTakeaways": [
+    "INP (Interaction to Next Paint) mide la rapidez con la que una página responde a clics, toques y pulsaciones de teclas. Google califica 200 ms o menos en el percentil 75 como bueno y todo lo que supere los 500 ms como pobre.",
+    "Juzga tu tienda por el informe de rendimiento web de Shopify, que usa datos de visitantes reales, no por la puntuación de PageSpeed Insights, que viene de una sola carga simulada de Lighthouse y no puede medir INP en absoluto.",
+    "La propia guía de Shopify dice que una puntuación pobre de INP probablemente significa demasiado JavaScript de tu tema, tus aplicaciones o tu gestor de etiquetas.",
+    "Encuentra la causa primero por tipo de página, después graba la interacción lenta en Chrome DevTools y desactiva los elementos incrustados de las aplicaciones uno a uno en un tema duplicado.",
+    "Una aplicación «impulsora de velocidad» es más JavaScript. Eliminar o sustituir una aplicación pesada suele ayudar a INP más que añadir otra."
+  ],
+  "keywords": [
+    "shopify inp",
+    "shopify core web vitals",
+    "shopify interaction to next paint",
+    "shopify web performance report",
+    "shopify store slow apps",
+    "shopify pagespeed score low",
+    "do shopify speed apps work"
+  ],
+  "kind": "article",
+  "nav": "INP en Shopify: supera las Core Web Vitals cuando las aplicaciones ralentizan tu tienda",
+  "path": "/blog/shopify-inp-core-web-vitals",
+  "sections": [
+    {
+      "definition": "Interaction to Next Paint (INP) es la Core Web Vital que mide la capacidad de respuesta: el retraso entre el clic, el toque o la pulsación de tecla de un comprador y el siguiente fotograma que pinta el navegador. Google califica un INP de 200 milisegundos o menos como bueno y más de 500 milisegundos como pobre, medido en el percentil 75 de las visitas a la página.",
+      "heading": "¿Qué es INP y por qué luchan con él las tiendas de Shopify?",
+      "paragraphs": [
+        "INP sustituyó a First Input Delay (FID) como Core Web Vital el 12 de marzo de 2024, según el [anuncio de web.dev de Google](https://web.dev/blog/inp-cwv-march-12). FID solo medía el retraso antes de que se gestionara la primera interacción. INP mira cada clic, toque y pulsación de tecla durante una visita e informa del más lento, ignorando un valor atípico por cada 50 interacciones.",
+        "Cada interacción tiene tres partes. El retraso de entrada es la espera antes de que tu código empiece a ejecutarse, normalmente porque el hilo principal del navegador está ocupado con otra cosa. El tiempo de procesamiento es la ejecución de tus gestores de eventos. El retraso de presentación es el navegador recalculando el diseño y pintando el resultado. Un toque lento puede venir de cualquiera de las tres.",
+        "Desplazarse y pasar el cursor no cuentan. Por eso una tienda puede desplazarse con fluidez y aun así fallar en INP: el problema aparece cuando alguien toca una muestra de talla, abre el cajón del carrito o aplica un filtro.",
+        "Las tiendas de Shopify están especialmente expuestas porque cada aplicación que instalas puede añadir JavaScript a cada página. El centro de ayuda de Shopify dice que cuando INP es pobre, la causa más probable es demasiado JavaScript del código del tema, el código de las aplicaciones o el código de terceros y del gestor de etiquetas. Cada script extra compite por el mismo hilo principal que necesita el toque de tu comprador."
+      ]
+    },
+    {
+      "definition": "El informe de rendimiento web de Shopify muestra datos de visitantes reales en el percentil 75. La puntuación de rendimiento de PageSpeed Insights es una prueba de laboratorio de Lighthouse de una sola carga de página simulada. Para los clientes y para Google, los datos de visitantes reales son el número que hay que corregir.",
+      "heading": "Informe de rendimiento web de Shopify frente a PageSpeed Insights: ¿qué número importa?",
+      "paragraphs": [
+        "Encontrarás el informe en Analítica > Informes en tu administración de Shopify, o desde el resumen de rendimiento en la página de Temas. A fecha de septiembre de 2026 califica LCP, INP y CLS como Bueno, Moderado o Pobre, cubre los últimos 90 días y puede retrasarse hasta 36 horas. Puedes desglosarlo por tipo de página, URL de página individual y tipo de dispositivo.",
+        "Los gráficos a lo largo del tiempo llevan anotaciones numeradas de eventos como instalaciones de aplicaciones, actualizaciones del tema y código nuevo. Si INP empeoró la semana en que instalaste una aplicación nueva de venta adicional, el gráfico normalmente lo mostrará.",
+        "PageSpeed Insights mezcla dos cosas distintas. La sección superior muestra datos de campo del Chrome User Experience Report (CrUX), una muestra de los últimos 28 días de usuarios reales de Chrome. La gran puntuación de rendimiento debajo viene de Lighthouse, que, según la [documentación de PageSpeed Insights de Google](https://developers.google.com/speed/docs/insights/v5/about), simula un teléfono de gama media en una red móvil. Una prueba de laboratorio no toca nada, así que informa de Total Blocking Time como sustituto en lugar de medir INP.",
+        "Los números de Shopify también pueden diferir de CrUX porque Shopify recoge datos de todos los navegadores Chromium y Firefox, mientras que CrUX solo cubre a los usuarios de Chrome que aceptaron participar. Así que «mi puntuación de PageSpeed es baja pero la tienda se siente rápida» y «mi puntuación de PageSpeed es 90 pero INP es pobre» son ambas posibles. Corrige lo que experimentan los visitantes reales."
+      ],
+      "table": {
+        "caption": "De dónde viene cada número de velocidad (a fecha de septiembre de 2026)",
+        "headers": ["Fuente", "Tipo de datos", "Experiencia de quién", "¿Mide INP?", "Mejor uso"],
+        "rows": [
+          [
+            "Informe de rendimiento web de Shopify",
+            "De campo (visitantes reales)",
+            "Tus visitantes en navegadores Chromium y Firefox, últimos 90 días",
+            "Sí",
+            "Seguir tendencias, tipos de página y anotaciones de instalación de aplicaciones"
+          ],
+          [
+            "Sección de campo de PageSpeed Insights",
+            "De campo (CrUX)",
+            "Usuarios de Chrome que aceptaron participar, últimos 28 días",
+            "Sí, cuando Google tiene datos suficientes",
+            "Ver lo que muestra el conjunto de datos público de Google"
+          ],
+          [
+            "Puntuación de rendimiento de PageSpeed Insights",
+            "De laboratorio (Lighthouse)",
+            "Una carga simulada en un perfil de teléfono de gama media",
+            "No, usa Total Blocking Time en su lugar",
+            "Depurar problemas de carga y comparar antes y después"
+          ],
+          [
+            "Panel de Rendimiento de Chrome DevTools",
+            "Local",
+            "Tú, en tu propio dispositivo, con limitación de CPU opcional",
+            "Sí, para las interacciones que realizas",
+            "Encontrar el script exacto detrás de un toque lento"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Filtra el informe de Shopify por tipo de página y anota qué plantillas están Moderadas o Pobres en INP.",
+        "Comprueba las anotaciones del gráfico en busca de instalaciones de aplicaciones o actualizaciones del tema cerca de la fecha en que INP empeoró.",
+        "Escribe la interacción exacta que se siente lenta: «elegir la segunda talla», «abrir el cajón del carrito», «aplicar el filtro de color».",
+        "Graba esa interacción en el panel de Rendimiento de DevTools con la limitación de CPU activada.",
+        "Enumera los archivos de script que trabajan durante la interacción y asigna cada uno a una aplicación, el tema o tu gestor de etiquetas.",
+        "Duplica el tema y desactiva los elementos incrustados de las aplicaciones uno a uno, repitiendo la misma interacción después de cada cambio."
+      ],
+      "callout": {
+        "body": "Antes de cambiar código en una tienda lenta, escribimos un «guion de interacción» corto: abre este producto, elige la segunda talla, añádelo al carrito, abre el cajón, cambia la cantidad. Ejecutamos exactamente esos toques, con el mismo ajuste de limitación, después de cada cambio. Si el número mejora, sabemos que es el cambio y no la forma en que alguien tocó.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Trabaja de lo amplio a lo estrecho: encuentra el tipo de página con INP pobre en el informe de Shopify, reproduce la interacción lenta en Chrome DevTools y después prueba los elementos incrustados de las aplicaciones uno a uno en un tema duplicado.",
+      "heading": "¿Cómo descubres qué hace lentos los toques en tu tienda?",
+      "paragraphs": [
+        "Empieza en el informe de rendimiento web con la vista por tipo de página. Si INP es Bueno en la página de inicio pero Pobre en las páginas de producto, mira lo que solo se ejecuta allí: selectores de variantes, galerías de imágenes, widgets de reseñas, bloques de «comprados juntos con frecuencia». Si el problema son las páginas de colección, mira los filtros y los botones de adición rápida.",
+        "Después, reprodúcelo. Abre una página de producto en Chrome, abre DevTools y ve al panel de Rendimiento. Según la [documentación de DevTools de Chrome](https://developer.chrome.com/docs/devtools/performance/overview), el panel muestra tu INP local mientras interactúas, enumera cada interacción capturada y puede comparar tus números locales con los datos de campo de usuarios reales. Activa la limitación de CPU para que tu portátil se comporte más como un teléfono de gama media, y después graba un rastro mientras repites la interacción lenta.",
+        "En el rastro, mira el hilo principal durante la interacción y anota de qué archivos de script vienen los bloques largos de trabajo. Muchos scripts de aplicaciones se cargan desde el propio dominio del proveedor de la aplicación, lo que te dice qué aplicación probar. Para los scripts servidos desde el CDN de Shopify, comprueba la ruta del archivo y la columna Iniciador en la pestaña Red para averiguar qué aplicación o archivo del tema los pidió.",
+        "Por último, aísla las aplicaciones. Duplica tu tema (Tienda en línea > Temas > Duplicar), abre la copia en el editor de temas y desactiva los elementos incrustados de las aplicaciones uno a uno desde el panel de elementos incrustados. Previsualiza la copia y repite la misma interacción después de cada cambio. Recuerda que un tema duplicado solo aísla el código a nivel de tema: las aplicaciones que se cargan por otras rutas seguirán ejecutándose en la vista previa."
+      ]
+    },
+    {
+      "definition": "Los sospechosos habituales son las interacciones que más usan los compradores, como los cajones del carrito, los selectores de variantes y los filtros de colección, además de widgets de terceros como el chat, las reseñas y las ventas adicionales que cargan JavaScript en cada página.",
+      "heading": "¿Qué funciones y aplicaciones de Shopify suelen causar un INP pobre?",
+      "paragraphs": [
+        "La guía de Google sobre cómo optimizar INP explica la mecánica. Los scripts que aún se están cargando y evaluando crean tareas largas que retrasan el toque de un comprador. Los gestores de eventos que hacen demasiado trabajo bloquean la siguiente pintura. Las páginas muy grandes hacen cada nueva representación más cara. La mayoría de los problemas de INP en Shopify son una de estas tres cosas en una forma propia de la tienda.",
+        "La tabla siguiente enumera los patrones que comprobamos primero. Son puntos de partida para tu propio rastro, no un veredicto sobre ninguna aplicación en concreto."
+      ],
+      "table": {
+        "caption": "Puntos problemáticos comunes de INP en Shopify y qué comprobar",
+        "headers": ["Interacción", "Qué suele salir mal", "Qué comprobar o cambiar"],
+        "rows": [
+          [
+            "Abrir o actualizar el cajón del carrito",
+            "Todo el cajón se vuelve a representar, y las aplicaciones de venta adicional o envío gratuito recalculan con cada clic",
+            "Muestra primero el cambio visual, después obtiene y recalcula; limita cuántas aplicaciones escuchan los cambios del carrito"
+          ],
+          [
+            "Elegir una variante o muestra",
+            "El precio, las imágenes, la disponibilidad, la URL y varios widgets de aplicaciones se actualizan en un solo gestor largo",
+            "Actualiza primero lo que ve el comprador y aplaza el resto; comprueba las páginas de producto con muchas variantes"
+          ],
+          [
+            "Aplicar un filtro de colección",
+            "Toda la cuadrícula de productos se sustituye en una página larga y pesada",
+            "Muestra menos productos por página y mantén ligeras las tarjetas de producto"
+          ],
+          [
+            "Tocar cualquier cosa mientras la página carga",
+            "Los scripts de chat, reseñas y personalización se evalúan a la vez",
+            "Carga el chat por intención (un botón marcador) y carga las reseñas cuando entren en pantalla"
+          ],
+          [
+            "Cualquier clic en la página",
+            "Etiquetas del gestor de etiquetas que se activan con eventos de clic",
+            "Audita el contenedor y elimina las etiquetas sin usar o de poco valor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Correcciones que funcionan: menos JavaScript, JavaScript más tarde, JavaScript más ligero",
+      "paragraphs": [
+        "El consejo de Shopify es evaluar cada aplicación instalada y cada fragmento de código de terceros, y conservarlo solo si crea suficiente valor para compensar el coste de rendimiento. En la práctica eso significa tres tipos de corrección, en este orden.",
+        "Menos: desinstala las aplicaciones que no usas y desactiva los elementos incrustados que no necesitan estar en cada página. Cuando una aplicación ofrezca un bloque de aplicación, colócalo solo en las plantillas que lo necesitan. Shopify también recomienda auditar tu gestor de etiquetas y eliminar las etiquetas sin usar o de poco valor.",
+        "Más tarde: todo lo que el comprador no necesita en los primeros segundos, como el chat, los carruseles de reseñas y los canales sociales, puede cargarse cuando entre en pantalla o cuando alguien lo pida. Para tu propio código del tema, la [guía de optimización de INP de Google](https://web.dev/articles/optimize-inp) recomienda hacer el menor trabajo posible dentro de los gestores de eventos y ceder el hilo principal para que la actualización visual se pinte antes de que continúe el trabajo en segundo plano.",
+        "Más ligero: las páginas más pequeñas se vuelven a representar más rápido. Shopify recomienda no apilar demasiadas secciones en una plantilla, y Google señala que el trabajo de representación crece a medida que crece el tamaño de la página. Si el propio tema es el cuello de botella, puede ser el momento de comparar la [personalización de un tema con un tema personalizado](/blog/shopify-theme-customization-vs-custom-theme).",
+        "Cuando elijas una aplicación de sustitución, los [requisitos de Built for Shopify](https://shopify.dev/docs/apps/launch/built-for-shopify/requirements) son un filtro útil. A fecha de septiembre de 2026 dicen que una aplicación no debe reducir la puntuación de rendimiento de Lighthouse de una tienda en más de diez puntos, y que las aplicaciones de tienda en línea deben usar extensiones de aplicaciones de tema en lugar de editar los archivos del tema."
+      ]
+    },
+    {
+      "heading": "Por qué las aplicaciones «impulsoras de velocidad» pueden empeorar las cosas",
+      "paragraphs": [
+        "Las aplicaciones de velocidad van desde una compresión de imágenes genuinamente útil hasta herramientas «impulsoras» todo en uno. El segundo grupo tiene un problema básico: es otra aplicación, con su propio script, ejecutándose en cada página.",
+        "Algunas de estas herramientas funcionan retrasando otros scripts hasta el primer desplazamiento o toque del comprador. Eso puede elevar una puntuación de Lighthouse, porque la prueba de laboratorio nunca interactúa con la página. Pero también traslada todo ese trabajo retrasado al momento en que un comprador real toca, que es exactamente lo que mide INP.",
+        "Apilar dos herramientas que cada una intenta controlar cuándo se cargan los scripts también puede causar conflictos, como scripts que se ejecutan dos veces o funciones que nunca arrancan. Si pruebas una, pruébala en un tema duplicado, mide INP con el mismo guion de interacción antes y después, y después observa los datos de campo de Shopify durante unas semanas. Una mejor puntuación de laboratorio el primer día prueba muy poco."
+      ]
+    },
+    {
+      "heading": "Código sobrante de aplicaciones desinstaladas: una comprobación rápida",
+      "paragraphs": [
+        "Desinstalar una aplicación no siempre elimina su código. El centro de ayuda de Shopify confirma que algunas aplicaciones añaden código a tu tema que no se elimina automáticamente. Ese código puede seguir cargando scripts de un servicio que ya no pagas.",
+        "Una comprobación rápida: abre tu tienda con la pestaña Red de DevTools filtrada a JavaScript, recarga y enumera cada dominio de terceros. Cualquier dominio que no puedas asignar a una aplicación que aún uses es una pista. Después busca en el código de tu tema el nombre de esa aplicación. El procedimiento completo, incluido cómo eliminarlo con seguridad, está en nuestra guía para [eliminar el código sobrante de aplicaciones de Shopify](/blog/remove-leftover-shopify-app-code).",
+        "Una fecha que anotar: según el registro de cambios para desarrolladores de Shopify, a fecha de septiembre de 2026 Shopify planea dejar de inyectar las etiquetas de script heredadas de la tienda el 1 de marzo de 2027. Las aplicaciones que aún dependan de ellas tendrán que pasarse a elementos incrustados de aplicaciones o píxeles web."
+      ]
+    },
+    {
+      "bullets": [
+        "LCP: optimiza las imágenes principales y de producto o muestra menos. El CDN de imágenes de Shopify redimensiona y comprime las imágenes, así que sube un archivo de origen sensato y deja que el tema pida el tamaño adecuado.",
+        "LCP: si la página se queda en blanco y después aparece de golpe, Shopify sugiere usar DevTools para encontrar los scripts de carga lenta que la retienen.",
+        "LCP: mantén bajo el número de secciones en las plantillas clave, como recomienda Shopify.",
+        "CLS: compara el informe antes y después de activar las animaciones del tema o las transiciones de página; Shopify señala que las animaciones pueden ralentizar las páginas.",
+        "CLS: reserva espacio para los widgets de aplicaciones como las estrellas de reseñas, las insignias y las barras de anuncios para que no empujen el contenido hacia abajo cuando se carguen.",
+        "Las tres: si estás en un tema antiguo, Shopify apunta a sus temas gratuitos actuales, incluida la familia Horizon, como optimizados para el rendimiento (a fecha de septiembre de 2026)."
+      ],
+      "heading": "Victorias rápidas de LCP y CLS mientras estás en ello",
+      "paragraphs": [
+        "Los objetivos de Google para las otras dos Core Web Vitals son un LCP (Largest Contentful Paint) dentro de 2,5 segundos y un CLS (Cumulative Layout Shift) por debajo de 0,1. El informe de Shopify sigue ambas junto a INP, así que compruébalas mientras tienes el rastro abierto."
+      ]
+    },
+    {
+      "bullets": [
+        "Abre el informe de rendimiento web de Shopify, filtra por tipo de página y anota cualquier plantilla que haya pasado de Buena a Moderada o Pobre.",
+        "Asigna cualquier caída a las anotaciones del gráfico: instalaciones de aplicaciones, actualizaciones del tema y código nuevo.",
+        "Ejecuta tu guion de interacción en producto, colección y carrito con la limitación de DevTools activada.",
+        "Revisa la lista de aplicaciones y desinstala todo lo que nadie haya usado en el último mes, y después limpia su código.",
+        "Audita el contenedor del gestor de etiquetas con quien sea responsable de las etiquetas de marketing.",
+        "Antes de instalar una aplicación nueva, registra una base; una semana después, compara INP para los tipos de página que toca.",
+        "Guarda un registro de cambios de una línea (fecha, cambio, quién) para que la próxima ralentización tenga un sospechoso obvio."
+      ],
+      "callout": {
+        "body": "En Pixel2Tech, nuestro [equipo de WordPress y Shopify](/services/wordpress-and-shopify) hace este tipo de auditoría en un tema duplicado, para que nada cambie en tu tienda en vivo hasta que una corrección esté probada. Trae tus números por tipo de página del informe de Shopify y la interacción que se siente más lenta.",
+        "title": "¿Necesitas ayuda?"
+      },
+      "heading": "Una rutina mensual de rendimiento para tu tienda",
+      "paragraphs": [
+        "INP rara vez se rompe de golpe. Sube poco a poco a medida que se acumulan aplicaciones, etiquetas y secciones. Una rutina mensual corta lo detecta pronto, y también es un buen momento para corregir la accesibilidad en los mismos componentes; los cajones del carrito y los modales aparecen en ambas auditorías, como explica nuestra [lista de accesibilidad de Shopify](/blog/shopify-ada-compliance-checklist)."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/overview",
+      "label": "Centro de ayuda de Shopify: visión general del rendimiento web"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports",
+      "label": "Centro de ayuda de Shopify: informes de rendimiento web"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/improving-web-performance",
+      "label": "Centro de ayuda de Shopify: mejorar el rendimiento web"
+    },
+    {
+      "href": "https://web.dev/articles/inp",
+      "label": "web.dev: Interaction to Next Paint (INP)"
+    },
+    {
+      "href": "https://developers.google.com/speed/docs/insights/v5/about",
+      "label": "Google PageSpeed Insights: sobre los datos de laboratorio y de campo"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/appearance/page-experience",
+      "label": "Google Search Central: entender la experiencia de página"
+    }
+  ],
+  "title": "INP en Shopify: supera las Core Web Vitals cuando las aplicaciones ralentizan tu tienda",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

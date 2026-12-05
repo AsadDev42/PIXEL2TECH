@@ -1,0 +1,403 @@
+{
+  "cta": {
+    "body": "Envoyez-nous l'URL de votre boutique et les problèmes que vous voyez. Nous vérifierons le paiement, le flux de récupération, les contrôles de bots et la liste des applications, et nous vous donnerons une liste de corrections datée qui tient avant le gel.",
+    "title": "Six semaines avant le Black Friday ?"
+  },
+  "description": "Une liste de contrôle Shopify Black Friday datée pour 2026 : corriger les fuites du paiement, programmer les e-mails de récupération, réchauffer votre liste, bloquer les bots de test de cartes et obtenir des analyses propres.",
+  "faqs": [
+    {
+      "a": "Le Black Friday 2026 est le vendredi 27 novembre, le lendemain de Thanksgiving le jeudi 26 novembre. Le Cyber Monday est le 30 novembre 2026. Si vous vous préparez à la mi-octobre, vous avez environ six semaines pour corriger votre paiement, réchauffer votre liste d'e-mails et configurer les contrôles de bots avant le pic de trafic.",
+      "q": "Quand a lieu le Black Friday 2026 ?"
+    },
+    {
+      "a": "Les bots remplissent les formulaires d'inscription, de newsletter et de paiement pour tester des cartes volées, sonder les points faibles ou polluer les listes. Shopify liste les noms étrangement formatés, les détails clients répétés et le trafic depuis des centres de données cloud comme signes courants. Gardez hCaptcha activé pour chaque formulaire et page de compte, étiquetez les nouveaux clients suspects avec Shopify Flow, et supprimez les profils correspondants dans votre plateforme d'e-mails.",
+      "q": "Pourquoi les bots créent-ils de faux comptes clients sur ma boutique Shopify ?"
+    },
+    {
+      "a": "Rarement. La propre liste de signes de bots de Shopify inclut un trafic lourd depuis des emplacements de centres de données cloud, et les bots peuvent passer par des proxys et des centres de données dans les pays où vous vendez. Bloquer des régions entières bloque surtout de vrais clients. Concentrez-vous sur hCaptcha, l'examen du risque des commandes, la capture manuelle quand c'est pratique, et le fait de garder les profils de bots hors de vos flux d'e-mails.",
+      "q": "Dois-je bloquer des pays pour arrêter les bots Shopify ?"
+    },
+    {
+      "a": "Klaviyo recommande le premier e-mail deux à quatre heures après le début du paiement, avec un deuxième 20 à 48 heures plus tard. Une automatisation de paiement abandonné supplémentaire dans Shopify attend par défaut 10 heures. Choisissez un outil, désactivez l'autre pour que les clients ne reçoivent pas de doublons, et excluez quiconque a déjà passé une commande.",
+      "q": "Combien de temps dois-je attendre avant d'envoyer un e-mail de paiement abandonné ?"
+    },
+    {
+      "a": "Les règles d'expéditeur en masse de Gmail s'appliquent dès que vous envoyez plus de 5 000 messages par jour à des comptes Gmail, ce que de nombreuses boutiques atteignent pendant le BFCM. Même en dessous, Gmail et Yahoo attendent des e-mails authentifiés, des désinscriptions faciles et peu de plaintes pour spam. Configurez SPF, DKIM et DMARC maintenant et augmentez progressivement le volume vers les abonnés engagés avant les gros envois.",
+      "q": "Les règles Gmail et Yahoo affectent-elles les petites boutiques Shopify ?"
+    },
+    {
+      "a": "Shopify a changé la façon dont Analytics mesure les sessions le 21 septembre 2026, en concentrant les rapports de sessions par défaut sur les visiteurs humains là où le filtre Human or bot est disponible. Les comptes de sessions et le taux de conversion peuvent sembler différents en conséquence, tandis que les commandes et les ventes ne sont pas affectés. Traitez les données à partir de cette date comme une nouvelle référence.",
+      "q": "Pourquoi mon taux de conversion Shopify a-t-il changé fin septembre 2026 ?"
+    }
+  ],
+  "heading": "Liste de contrôle Shopify Black Friday 2026 : corriger le paiement, arrêter les bots",
+  "internalLinks": [
+    {
+      "label": "Réduire les rétrofacturations et la fraude Shopify",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    {
+      "label": "Flux Klaviyo qui ne se déclenchent pas",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "INP Shopify et Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Les bots sont plus nombreux que les humains en ligne",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "Services WordPress et Shopify",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Services réseaux sociaux et e-mail",
+      "to": "/services/social-media-and-email"
+    }
+  ],
+  "intro": "Une liste de contrôle Shopify Black Friday datée pour 2026 : corriger les fuites du paiement, programmer les e-mails de récupération, réchauffer votre liste, bloquer les bots de test de cartes et obtenir des analyses propres.",
+  "keyTakeaways": [
+    "Le Black Friday 2026 tombe le 27 novembre et le Cyber Monday le 30 novembre, ce qui laisse environ six semaines à partir de la mi-octobre pour corriger votre boutique avant l'arrivée du pic de trafic.",
+    "Corrigez le paiement avant d'acheter plus de trafic : la recherche du Baymard Institute place les coûts supplémentaires comme la livraison, les taxes et les frais en tête des raisons pour lesquelles les acheteurs abandonnent le paiement, devant la livraison lente, la confiance et la création forcée de compte.",
+    "Faites tourner un flux de paiement abandonné, pas deux. Klaviyo recommande un premier e-mail deux à quatre heures après le début du paiement et dit aux boutiques Shopify de désactiver les propres e-mails de panier abandonné de la plateforme pour éviter les doublons.",
+    "Gmail et Yahoo exigent des expéditeurs en masse qu'ils authentifient leur domaine, offrent une désinscription en un clic et gardent les plaintes pour spam sous 0,3 %, donc commencez à augmenter le volume d'e-mails vers les abonnés engagés environ deux semaines avant le BFCM.",
+    "Les bots qui testent des cartes volées et créent de faux comptes ne peuvent pas être bloqués par pays seul. Gardez hCaptcha activé, envisagez la capture manuelle des paiements avec Shopify Flow, et gardez les profils de bots hors de vos flux d'e-mails.",
+    "Shopify a changé la façon dont Analytics mesure les sessions le 21 septembre 2026, donc traitez les rapports à partir de cette date comme une nouvelle référence avant de comparer le BFCM de cette année à celui de l'an dernier."
+  ],
+  "keywords": [
+    "shopify black friday checklist 2026",
+    "shopify abandoned checkout fix",
+    "shopify bot orders card testing",
+    "fake customer accounts shopify",
+    "bfcm email deliverability",
+    "shopify conversion rate",
+    "shopify bfcm preparation"
+  ],
+  "kind": "article",
+  "nav": "Liste de contrôle Shopify Black Friday 2026 : corriger le paiement, arrêter les bots",
+  "path": "/blog/shopify-bfcm-2026-checklist",
+  "sections": [
+    {
+      "bullets": [
+        "Paiement : supprimez les coûts surprises, la connexion forcée et les options de paiement manquantes, et testez tout sur un téléphone.",
+        "Récupération : un flux de paiement abandonné avec un timing sensé et des filtres propres.",
+        "E-mail : authentification en place et une montée en volume vers les abonnés engagés avant les gros envois.",
+        "Bots : tests de cartes, faux comptes et profils indésirables gardés hors des commandes, des flux et des rapports.",
+        "Analyses : une référence propre pour distinguer le vrai changement du bruit.",
+        "Publicités : augmentez uniquement vers des publics chauds, une fois les étapes ci-dessus faites."
+      ],
+      "definition": "Corrigez les parties de votre entonnoir qui perdent les acheteurs que vous avez déjà : friction au paiement, coûts surprises, e-mails de récupération et délivrabilité des e-mails. Supprimez ensuite le bruit des bots de vos commandes, listes et analyses. Seulement après cela devez-vous augmenter les dépenses publicitaires, et uniquement vers des publics chauds.",
+      "heading": "Que devez-vous corriger en premier avant le Black Friday 2026 ?",
+      "paragraphs": [
+        "Thanksgiving est le jeudi 26 novembre 2026, selon le [calendrier des jours fériés fédéraux de l'U.S. Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/). Cela place le Black Friday le 27 novembre et le Cyber Monday le 30 novembre. Si vous lisez ceci à la mi-octobre, vous avez environ six semaines.",
+        "Les fils de préparation BFCM sur r/shopify et r/ecommerce cet automne tournent autour des mêmes questions : pourquoi mon taux de conversion est-il si bas, pourquoi les paiements abandonnés s'accumulent-ils, et d'où viennent tous ces faux comptes ? Un fil r/ecommerce l'a demandé clairement : devez-vous corriger l'entonnoir avant d'augmenter les dépenses publicitaires ? Oui. Plus de trafic dans un paiement qui fuit achète juste plus de paiements abandonnés au moment le plus cher de l'année.",
+        "Voici l'ordre dans lequel nous travaillerions, et le reste de cette liste de contrôle le suit :"
+      ]
+    },
+    {
+      "definition": "La plupart des abandons de paiement évitables viennent de coûts que l'acheteur n'attendait pas, de la création forcée de compte, d'un paiement long ou cassé et de trop peu d'options de paiement. Tous peuvent être vérifiés en un après-midi sur votre propre téléphone.",
+      "heading": "Où les acheteurs quittent-ils réellement votre paiement ?",
+      "paragraphs": [
+        "La [recherche sur l'abandon de panier](https://baymard.com/lists/cart-abandonment-rate) du Baymard Institute calcule un taux d'abandon documenté moyen de 70,22 % sur 50 études. Beaucoup de ces acheteurs n'allaient jamais acheter : dans l'enquête de Baymard, 42 % des acheteurs en ligne américains ont dit qu'ils avaient abandonné parce qu'ils ne faisaient que naviguer. Mettez-les de côté et les raisons qui restent sont pour la plupart corrigeables."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Passez une vraie commande sur votre téléphone via les données mobiles, d'un lien publicitaire à la page de remerciement, et notez chaque point où vous avez hésité.",
+            "Vérifiez que les codes de remise, les cartes cadeaux et les seuils de livraison gratuite fonctionnent toujours ensemble comme votre offre BFCM en a besoin.",
+            "Supprimez les applications qui injectent des pop-ups dans le panier ; notre [guide INP Shopify](/blog/shopify-inp-core-web-vitals) montre comment trouver les scripts qui ralentissent les touchers sur mobile."
+          ],
+          "heading": "Réglages à vérifier aujourd'hui",
+          "paragraphs": [
+            "Ouvrez Settings > Checkout et regardez les options d'informations client. Le [guide des options du formulaire de paiement](https://help.shopify.com/en/manual/checkout-settings/checkout-form-options) de Shopify liste un interrupteur appelé « Require customers to sign in to their account before checkout ». S'il est activé, Shopify dit que les clients ne peuvent payer qu'avec une adresse e-mail et que les options accélérées comme Apple Pay ne sont pas affichées dans le panier de la boutique en ligne. Sauf si vous gérez une boutique réservée aux membres ou de gros, c'est beaucoup de friction à ajouter en novembre.",
+            "Pendant que vous y êtes, examinez les champs optionnels. Shopify avertit que régler la ligne d'adresse 2 sur Required ou Don't include peut empêcher certains clients de finaliser un achat, et qu'exiger un nom d'entreprise peut forcer les clients Apple Pay et Google Pay à en taper un.",
+            "Vérifiez ensuite les boutons de paiement accéléré. La [documentation du paiement accéléré](https://help.shopify.com/en/manual/online-store/dynamic-checkout) de Shopify liste des boutons de marque pour Shop Pay, Apple Pay, Google Pay, PayPal, Amazon Pay et Venmo, affichés uniquement pour les méthodes que vous avez activées dans vos réglages de paiement. Les clients voient des boutons différents selon leur navigateur, leur appareil et leur historique de paiement, donc testez sur un iPhone et un téléphone Android."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Principales raisons pour lesquelles les acheteurs américains ont abandonné le paiement, hors « juste naviguer » (Baymard Institute, liste 2026)",
+        "headers": ["Raison", "Part des acheteurs", "Que vérifier sur Shopify"],
+        "rows": [
+          [
+            "Coûts supplémentaires trop élevés (livraison, taxes, frais)",
+            "40%",
+            "Affichez les coûts de livraison ou un seuil de livraison gratuite sur les pages produits et panier"
+          ],
+          [
+            "Livraison trop lente",
+            "20%",
+            "Affichez des dates de livraison réalistes et des dates limites pour les fêtes"
+          ],
+          [
+            "Ne faisait pas confiance au site pour les détails de carte",
+            "19%",
+            "Retours clairs, coordonnées et options de paiement familières"
+          ],
+          [
+            "Le site voulait que je crée un compte",
+            "18%",
+            "Assurez-vous que la connexion n'est pas requise au paiement"
+          ],
+          [
+            "Paiement trop long ou compliqué",
+            "17%",
+            "Supprimez les champs optionnels dont vous n'avez pas besoin"
+          ],
+          [
+            "Le site web avait des erreurs ou a planté",
+            "17%",
+            "Testez le parcours complet sur mobile après chaque changement d'application"
+          ],
+          [
+            "Impossible de voir le coût total à l'avance",
+            "12%",
+            "Indiquez les taxes, droits et livraison avant le paiement"
+          ],
+          [
+            "Pas assez de moyens de paiement",
+            "9%",
+            "Activez les portefeuilles que vos clients utilisent"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Les suggestions d'appeler les abandonnants avec des agents vocaux IA ont reçu un accueil froid dans les récents fils r/ecommerce, et il y a aussi une raison légale d'être prudent. Le 8 février 2024, la FCC a [décidé](https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf) que les voix générées par l'IA comptent comme « artificielles » selon le Telephone Consumer Protection Act, qui exige un consentement écrit exprès préalable avant d'appeler les consommateurs par robot pour du télémarketing. Parlez à un avocat avant d'essayer, et corrigez d'abord le paiement.",
+        "title": "Et appeler les abandonnants avec un agent vocal IA ?"
+      },
+      "definition": "Klaviyo recommande un premier e-mail de paiement abandonné deux à quatre heures après qu'un acheteur commence le paiement et un deuxième 20 à 48 heures plus tard. Dans Shopify Messaging, une automatisation de paiement abandonné ajoutée attend 10 heures par défaut. Choisissez un outil et désactivez l'autre.",
+      "heading": "À quelle vitesse les e-mails de paiement abandonné doivent-ils partir ?",
+      "paragraphs": [
+        "Shopify compte un paiement comme abandonné quand il reste incomplet plus de dix minutes après que le client a entré une adresse e-mail, selon sa [page d'aide sur les paiements abandonnés](https://help.shopify.com/en/manual/orders/abandoned-checkouts). Les e-mails de récupération tournent maintenant dans Shopify Messaging. Le [guide d'automatisation](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/migrate-abandoned-checkout) de Shopify dit que les boutiques en migration gardent leurs réglages précédents, qu'une automatisation ajoutée attend par défaut 10 heures (modifié en éditant le flux de travail dans Shopify Flow), et que les e-mails ne vont qu'aux clients abonnés par défaut.",
+        "Le [guide de flux de panier abandonné](https://help.klaviyo.com/hc/en-us/articles/115002779411) de Klaviyo est plus agressif : ses flux préconstruits attendent quatre heures, et il recommande le premier message entre deux et quatre heures après le début du paiement. Il recommande aussi un filtre « Placed Order zero times since starting this flow » et dit aux boutiques Shopify de désactiver les messages de panier abandonné par défaut de la plateforme pour que les clients ne reçoivent pas de doublons.",
+        "Ce dernier point compte plus que le timing. Une correction courante sur Reddit cet automne était « ajouter une autre application de récupération ». Si le paiement lui-même est la fuite, un autre outil de récupération envoie juste plus d'e-mails qui se chevauchent aux mêmes personnes. Corrigez le paiement, puis faites tourner un flux que vous comprenez. Si votre flux Klaviyo ne se déclenche pas du tout, voyez notre guide sur [les flux Klaviyo qui ne se déclenchent pas sur Shopify](/blog/klaviyo-flows-not-triggering-shopify)."
+      ]
+    },
+    {
+      "definition": "Respectez les règles d'expéditeur en masse de Gmail et Yahoo (SPF, DKIM, DMARC, désinscription en un clic, plaintes pour spam sous 0,3 %), puis augmentez progressivement le volume d'envoi vers les abonnés engagés dans les deux semaines avant le Black Friday pour que vos plus gros envois n'atterrissent pas dans le spam.",
+      "heading": "Comment réchauffer votre liste d'e-mails pour la délivrabilité BFCM ?",
+      "paragraphs": [
+        "Les [directives pour les expéditeurs d'e-mails](https://support.google.com/a/answer/81126?hl=en) de Gmail s'appliquent à quiconque envoie plus de 5 000 messages par jour à des comptes Gmail, une ligne que de nombreuses boutiques franchissent pendant le BFCM. La [FAQ expéditeur](https://support.google.com/a/answer/14229414?hl=en) de Gmail dit qu'elle a commencé à renforcer l'application sur le trafic non conforme en novembre 2025, y compris des rejets temporaires et permanents. Les [meilleures pratiques d'expéditeur](https://senders.yahooinc.com/best-practices/) de Yahoo énoncent des règles correspondantes."
+      ],
+      "subsections": [
+        {
+          "heading": "Une montée en charge que vous pouvez suivre",
+          "paragraphs": [
+            "La [leçon sur le volume d'envoi](https://academy.klaviyo.com/en-us/courses/land-in-the-inbox-on-black-friday-cyber-monday/lessons/land-in-the-inbox-on-bfcm-build-your-sending-volume) BFCM de Klaviyo Academy commence environ deux semaines avant. Le premier jour va à votre public engagé principal (son exemple utilise un segment engagé sur 90 jours). Chaque envoi après cela grandit d'environ 50 %, en ajoutant des profils moins engagés, jusqu'à ce que vous soyez juste sous le total de vos profils actifs joignables par e-mail. Elle recommande ensuite quelques jours tampons avant le BFCM où vous n'envoyez qu'à votre segment engagé principal.",
+            "Sur un calendrier 2026, cela signifie commencer vers le 9 novembre et finir la montée vers le 20 novembre, en laissant les jours avant Thanksgiving pour des envois aux seuls engagés. Les grandes listes peuvent nécessiter plus de temps, donc commencez plus tôt si votre liste est grande ou si vous n'avez pas beaucoup envoyé d'e-mails cette année.",
+            "Avant la montée, supprimez les inscriptions de bots. Elles n'ouvrent ni ne cliquent jamais, donc leur envoyer des e-mails fait baisser l'engagement ; la section Klaviyo ci-dessous montre comment."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Exigences d'expéditeur en masse Gmail et Yahoo (tirées de la documentation de chaque fournisseur, octobre 2026)",
+        "headers": ["Exigence", "Gmail", "Yahoo"],
+        "rows": [
+          [
+            "Authentification",
+            "SPF, DKIM et DMARC (la politique peut être none)",
+            "SPF et DKIM, plus DMARC d'au moins p=none"
+          ],
+          [
+            "Alignement",
+            "Domaine From: aligné avec le domaine SPF ou DKIM",
+            "Domaine From: aligné avec le domaine SPF ou DKIM"
+          ],
+          [
+            "Désinscription",
+            "Désinscription en un clic plus un lien visible ; honorer sous 48 heures",
+            "Désinscription en un clic plus un lien visible ; honorer sous 2 jours"
+          ],
+          [
+            "Taux de plaintes pour spam",
+            "Rester sous 0,1 % ; ne jamais atteindre 0,3 % ou plus",
+            "Garder sous 0,3 %"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Uniquement après que le paiement, le flux de récupération et la liste d'e-mails sont en ordre, et surtout vers des publics chauds comme les acheteurs passés, les abonnés et les visiteurs récents du site. Le trafic froid est le moyen le plus cher de découvrir que votre paiement a une fuite.",
+      "heading": "Devez-vous augmenter les dépenses publicitaires pour le Black Friday ?",
+      "paragraphs": [
+        "« Augmentez juste les publicités » est le conseil BFCM le plus courant et le plus risqué. Pendant la haute saison, vous enchérissez contre toutes les autres boutiques qui ont eu la même idée, donc chaque visiteur coûte plus cher. Si votre paiement perd des gens à cause de coûts de livraison surprises, vous payez ce prix plus élevé et vous perdez quand même la vente.",
+        "Les publics chauds vous font déjà confiance et attendent l'offre. Construisez-les maintenant à partir des acheteurs passés, des abonnés et des visiteurs récents qui ont vu des produits ou commencé un paiement, dépensez la majeure partie du budget BFCM là-bas, et gardez la prospection froide à un niveau que vous pourriez supporter si la conversion baissait.",
+        "Assurez-vous que votre suivi des achats est propre avant de fixer les budgets. Si vos événements d'achat GA4 ou Meta ont cassé après les changements de paiement de Shopify, corrigez cela d'abord ; notre guide sur [le suivi des achats Shopify après Additional Scripts](/blog/shopify-additional-scripts-removed-tracking-fix) le parcourt."
+      ]
+    },
+    {
+      "definition": "Gardez le hCaptcha de Shopify activé pour chaque formulaire et page de compte, décidez de capturer ou non les paiements manuellement pendant la vente, utilisez Shopify Flow pour étiqueter et examiner les commandes risquées et les nouveaux clients suspects, et attendez-vous à ce que les bots changent sans cesse de noms, d'e-mails et d'emplacements.",
+      "heading": "Comment arrêter les bots de test de cartes et les faux comptes clients ?",
+      "paragraphs": [
+        "Cet automne, les propriétaires sur r/shopify ont décrit des centaines de fausses inscriptions par jour, des comptes avec des noms génériques répétés, et des paniers de bots inondant leurs flux d'e-mails. Ce n'est pas nouveau. Un [fil de la communauté Shopify de début 2024](https://community.shopify.com/t/james-james-and-the-world-of-automated-abandoned-cart-robots/293343) documentait un bot surnommé « James James » qui commençait et abandonnait des paiements dans de nombreuses boutiques. Les marchands là-bas disaient que les clients supprimés étaient simplement recréés, et les développeurs d'applications leur disaient qu'ils ne pouvaient pas le corriger entièrement. Traitez toute affirmation « cette application l'a corrigé à 100 % » avec scepticisme.",
+        "Le guide de Shopify pour [identifier l'activité des bots](https://help.shopify.com/en/manual/intro-to-shopify/bots/identifying-bot-activity) liste les signes : de gros volumes de commandes à 0 $, de nombreuses tentatives de paiement et de règlement avec des détails répétés ou suspects, de nouveaux profils clients avec des noms étrangement formatés, des pics de sessions, et un trafic lourd depuis des emplacements de centres de données cloud. Ce dernier point est la raison pour laquelle « bloquer le pays » fonctionne rarement. Le trafic de bots peut venir de centres de données et de proxys dans de nombreux endroits, y compris les pays où vous vendez, et bloquer des régions entières bloque surtout de vrais clients."
+      ],
+      "subsections": [
+        {
+          "heading": "Contrôles intégrés à Shopify",
+          "paragraphs": [
+            "Shopify dit que hCaptcha est activé par défaut sur toutes les boutiques. Allez dans Online Store > Preferences > Spam protection et confirmez qu'il est coché pour les formulaires de contact, de newsletter et de commentaires et pour les pages de connexion, de création de compte et de récupération de mot de passe, comme listé dans le [guide des préférences](https://help.shopify.com/en/manual/online-store/setting-up/preferences) de Shopify. Shopify note que hCaptcha n'est pas compatible avec le code personnalisé ou les applications tierces qui ajoutent un CAPTCHA, donc supprimez-les si vous en avez ajouté un.",
+            "Depuis le [16 juin 2026](https://changelog.shopify.com/posts/reduced-bot-noise-in-abandoned-checkouts), Shopify ne crée plus de paiement abandonné quand les bots testent des numéros de carte volés sans finaliser le paiement. Son centre d'aide dit toujours que toute l'activité automatisée n'est pas filtrée, donc certains paiements abandonnés peuvent encore venir de bots. Sur Shopify Plus, la [protection contre les bots au paiement](https://help.shopify.com/en/manual/checkout-settings/bot-protection) peut être planifiée jusqu'à 60 minutes autour d'un lancement, mais Shopify dit qu'elle est conçue pour les lancements de stock limité et n'est pas un outil de prévention de la fraude."
+          ]
+        },
+        {
+          "heading": "Capture manuelle et Shopify Flow",
+          "paragraphs": [
+            "Sous Settings > Payments > Payment capture method, vous pouvez passer à la capture manuelle. Le [guide de capture des paiements](https://help.shopify.com/en/manual/payments/payment-authorization) de Shopify explique que les commandes restent alors comme Authorized jusqu'à ce que vous les capturiez, ce qui vous donne le temps d'examiner avant d'être payé. Le piège pour le BFCM : Shopify Payments vous donne une période d'autorisation de 7 jours, et capturer après cela ajoute des frais de 1,75 % en plus des frais de carte standard. Ne passez pas à la capture manuelle sauf si quelqu'un videra la file chaque jour jusqu'au Cyber Monday.",
+            "Shopify Flow rend cette file gérable. Sa [liste de déclencheurs](https://help.shopify.com/en/manual/shopify-flow/reference/triggers) inclut « Order risk analyzed » et « Customer created », et ses [actions](https://help.shopify.com/en/manual/shopify-flow/reference/actions) incluent « Capture payment », « Add order tags », « Hold fulfillment order », « Add customer tags » et « Delete customer ». Par exemple, vous pourriez capturer automatiquement les commandes à faible risque et étiqueter le reste pour examen, ou étiqueter les nouveaux clients dont les prénom et nom correspondent. Examinez les clients étiquetés avant de supprimer quoi que ce soit ; supprimer n'empêche pas un bot de revenir.",
+            "Les rétrofacturations, les contrôles AVS et CVV, 3-D Secure et les applications de fraude sont couverts dans notre guide sur [la réduction des rétrofacturations et de la fraude Shopify](/blog/reduce-shopify-chargebacks-and-fraud). Pour le tableau plus large du trafic automatisé, voyez [pourquoi les bots sont maintenant plus nombreux que les humains en ligne](/blog/bots-outnumber-humans-online-2026-website-security)."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Utilisez la double confirmation sur les formulaires d'inscription, construisez un segment qui correspond aux schémas de vos bots, supprimez-le avant les envois BFCM, et ajoutez des filtres de flux pour que les profils suspects n'entrent pas dans les flux de bienvenue ou de paiement abandonné.",
+      "heading": "Comment garder les profils de bots hors de Klaviyo ?",
+      "paragraphs": [
+        "Les bots atteignent votre plateforme d'e-mails de deux façons : via les formulaires d'inscription et via les paiements. L'[article sur la double confirmation](https://help.klaviyo.com/hc/en-us/articles/115005251108) de Klaviyo explique qu'avec la double confirmation, seuls les abonnés qui confirment sont ajoutés à la liste. Les inscriptions non confirmées via les formulaires Klaviyo obtiennent un profil vide qui n'est sur aucune liste. Mais la double confirmation ne contrôle que l'appartenance à la liste. Les flux de paiement abandonné sont déclenchés par l'événement Started Checkout, pas par l'appartenance à la liste, donc un bot qui entre un e-mail au paiement peut encore atterrir dans le flux.",
+        "Regardez vos récents faux profils et trouvez ce qu'ils partagent : prénom et nom correspondants, le même formulaire d'inscription, un groupe d'emplacements, ou zéro ouverture et clic depuis l'inscription. Construisez un segment sur ces traits et supprimez ses membres avant le début de votre montée en volume. La documentation développeur de Klaviyo confirme que les profils supprimés ne peuvent pas recevoir d'e-mails marketing, quel que soit leur statut de consentement, et offre un [point de terminaison de suppression en masse](https://developers.klaviyo.com/en/reference/bulk_suppress_profiles) si vous préférez le scripter. Pensez à nettoyer aussi les fiches clients correspondantes dans Shopify.",
+        "Ajoutez ensuite un filtre de flux à vos flux de bienvenue et de paiement abandonné qui exclut les profils de ce segment. Si vous envoyez avec les propres outils d'e-mail de Shopify, le journal des modifications de Shopify dit que [les abonnés générés par des bots sont filtrés automatiquement](https://changelog.shopify.com/posts/shopify-email-now-automatically-filters-out-bot-generated-subscribers-from-email-lists) au moment de la livraison, bien qu'ils restent dans votre liste de clients."
+      ]
+    },
+    {
+      "bullets": [
+        "Notez votre référence post-21 septembre maintenant : sessions hebdomadaires, taux de conversion et commandes, avec le filtre Human or bot appliqué.",
+        "Écrivez chaque changement de thème, d'application et de prix entre maintenant et le BFCM avec une date, pour pouvoir expliquer les mouvements plus tard.",
+        "Vérifiez que les comptes d'achats GA4 et des plateformes publicitaires suivent vos commandes Shopify selon un ratio stable avant de vous y fier pour les décisions budgétaires."
+      ],
+      "definition": "Shopify a changé la façon dont il mesure les sessions le 21 septembre 2026. Les rapports de sessions par défaut se concentrent maintenant sur les visiteurs humains là où le filtre Human or bot est disponible, donc le taux de conversion et les nombres de sessions avant et après cette date ne sont pas directement comparables.",
+      "heading": "Comment obtenir des analyses propres avant le BFCM ?",
+      "paragraphs": [
+        "L'[entrée du journal des modifications du 21 septembre 2026](https://changelog.shopify.com/posts/shopify-analytics-session-measurement-improvements) de Shopify dit que les métriques basées sur les sessions comme les sessions, le taux de conversion, le taux de rebond et les pages vues par session peuvent sembler différentes après le changement, tandis que les commandes, les ventes et les comptes de clients ne sont pas affectés. Shopify suggère de traiter les rapports après le changement comme une nouvelle référence. Le filtre « Human or bot session » lui-même est arrivé en [octobre 2025](https://changelog.shopify.com/posts/filter-out-bot-traffic-in-your-sessions-related-reports).",
+        "Pour le BFCM, cela signifie deux choses. Si votre taux de conversion a bondi fin septembre, vérifiez si c'est le changement de mesure avant de célébrer. Et quand vous comparez le BFCM 2026 au BFCM 2025, comparez les commandes et les revenus, qui n'ont pas changé, plutôt que le taux de conversion des sessions, qui a changé."
+      ]
+    },
+    {
+      "bullets": [
+        "Listez chaque application qui touche la page produit, le panier ou le paiement, et demandez à chaque fournisseur comment il gère le pic de trafic et ce qui arrive à votre boutique si son service tombe en panne.",
+        "Supprimez les applications que vous n'utilisez plus et [nettoyez le code qu'elles ont laissé](/blog/remove-leftover-shopify-app-code).",
+        "Construisez les changements de thème BFCM sur un thème dupliqué, testez sur mobile, publiez à la mi-novembre, puis gelez jusqu'en décembre.",
+        "Passez une commande test complète après chaque mise à jour d'application, pas seulement après les modifications de thème."
+      ],
+      "definition": "Shopify fait tourner l'infrastructure de votre vitrine et de votre paiement, donc les tests utiles avant le BFCM portent sur les parties que vous ajoutez : applications, code de thème et services tiers. Nous n'avons pas trouvé de documentation Shopify invitant les marchands à tester la charge de leur propre vitrine, donc demandez au support Shopify avant d'y pointer un outil de test de charge.",
+      "heading": "Pouvez-vous tester la charge d'une boutique Shopify avant le Black Friday ?",
+      "paragraphs": [
+        "Le guide de Shopify pour [faire face aux bots](https://help.shopify.com/en/manual/intro-to-shopify/bots/dealing-with-bots) dit que le pare-feu et la protection DDoS de Cloudflare tournent automatiquement sur chaque boutique, et que les visiteurs voient occasionnellement un défi de vérification. Un flot de trafic synthétique est exactement ce que cette couche existe pour défier. Sur Plus, soulevez tout test supervisé d'abord auprès du support Plus.",
+        "Les échecs BFCM des petites boutiques viennent généralement des ajouts : une application de vente incitative dont le serveur ralentit, un widget qui bloque la page, ou une modification de thème faite la veille. Le guide des bots de Shopify recommande aussi de garder votre thème et vos applications à jour. Faites ces mises à jour en octobre, pas en novembre."
+      ]
+    },
+    {
+      "heading": "Un plan BFCM semaine par semaine de maintenant au Cyber Monday",
+      "paragraphs": [
+        "Ce plan suppose que vous commencez la semaine du 12 octobre 2026. Si vous commencez plus tard, compressez les trois premières semaines mais gardez la montée des e-mails et le gel ; ces deux dates sont les plus difficiles à déplacer."
+      ],
+      "table": {
+        "caption": "Plan Shopify BFCM 2026, du 12 octobre au 6 décembre",
+        "headers": ["Dates", "Focus", "Tâches"],
+        "rows": [
+          [
+            "12-18 oct.",
+            "Audit",
+            "Commande test au téléphone ; examiner les réglages de connexion et de champs du paiement ; confirmer hCaptcha à chaque emplacement ; vérifier SPF, DKIM et DMARC ; noter la référence analytique post-21 septembre"
+          ],
+          [
+            "19-25 oct.",
+            "Paiement et récupération",
+            "Afficher les coûts de livraison tôt ; activer les portefeuilles manquants ; choisir un outil de paiement abandonné, régler le timing et les filtres, désactiver l'autre"
+          ],
+          [
+            "26 oct.-1er nov.",
+            "Bots et fraude",
+            "Construire le segment de bots et le supprimer ; décider de la capture des paiements ; configurer les règles Flow pour les commandes risquées et les clients suspects"
+          ],
+          [
+            "2-8 nov.",
+            "Offre et applications",
+            "Construire les pages et remises BFCM sur un thème dupliqué ; mettre à jour les applications et supprimer les inutilisées ; construire les publics publicitaires chauds ; commandes test"
+          ],
+          [
+            "9-15 nov.",
+            "Début de la montée des e-mails",
+            "Premier jour à votre segment engagé, puis augmenter chaque envoi d'environ 50 % ; surveiller les plaintes pour spam et les rebonds chaque jour"
+          ],
+          [
+            "16-22 nov.",
+            "Montée et gel",
+            "Finir la montée vers le 20 novembre ; publier le thème BFCM ; geler les changements de thème et d'applications"
+          ],
+          [
+            "23-26 nov.",
+            "Tampon",
+            "Envoyer uniquement à votre segment engagé ; commande test finale sur chaque appareil ; briefer la personne qui vide la file des risques"
+          ],
+          [
+            "27-30 nov.",
+            "Du Black Friday au Cyber Monday",
+            "Surveiller les paiements, la file des risques et le taux de spam Gmail dans Postmaster Tools ; capturer les commandes autorisées dans la fenêtre de 7 jours"
+          ],
+          [
+            "1er-6 déc.",
+            "Révision",
+            "Capturer ou annuler les commandes autorisées restantes ; comparer les commandes et les revenus à l'an dernier ; noter quoi corriger avant la prochaine saison"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Obtenir de l'aide avant le gel",
+      "paragraphs": [
+        "La majeure partie de cette liste est faite de réglages et de discipline, pas de nouveau logiciel. Pour un bilan de santé plus large de la boutique, voyez [10 problèmes Shopify courants et comment les corriger](/blog/shopify-issues-and-how-to-fix-them).",
+        "Si vous voulez un deuxième regard avant le gel, l'[équipe WordPress et Shopify](/services/wordpress-and-shopify) de Pixel2Tech peut parcourir avec vous les éléments de paiement, d'applications et de bots, et l'[équipe réseaux sociaux et e-mail](/services/social-media-and-email) peut gérer le nettoyage des segments et la montée en volume. Dans tous les cas, commencez cette semaine ; novembre est fait pour regarder les chiffres, pas pour changer la boutique."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "label": "OPM : jours fériés fédéraux (Thanksgiving 2026)"
+    },
+    {
+      "href": "https://baymard.com/lists/cart-abandonment-rate",
+      "label": "Baymard Institute : statistiques sur le taux d'abandon de panier"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-form-options",
+      "label": "Centre d'aide Shopify : options du formulaire de paiement"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts",
+      "label": "Centre d'aide Shopify : paiements abandonnés"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411",
+      "label": "Centre d'aide Klaviyo : créer un flux de panier abandonné"
+    },
+    {
+      "href": "https://support.google.com/a/answer/81126?hl=en",
+      "label": "Google : directives pour les expéditeurs d'e-mails"
+    },
+    {
+      "href": "https://senders.yahooinc.com/best-practices/",
+      "label": "Yahoo Sender Hub : meilleures pratiques d'expéditeur"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/bots/identifying-bot-activity",
+      "label": "Centre d'aide Shopify : identifier l'activité des bots"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/payment-authorization",
+      "label": "Centre d'aide Shopify : capture des paiements"
+    },
+    {
+      "href": "https://changelog.shopify.com/posts/shopify-analytics-session-measurement-improvements",
+      "label": "Journal des modifications Shopify : améliorations de la mesure des sessions Shopify Analytics"
+    }
+  ],
+  "title": "Liste de contrôle Shopify Black Friday 2026 : corriger le paiement, arrêter les bots",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

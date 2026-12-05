@@ -1,0 +1,283 @@
+{
+  "cta": {
+    "body": "Envíanos el país de tu tienda, tu plan de Shopify, tus mercados principales y los métodos de pago que quieres. Te recomendaremos una configuración, configuraremos Shopify Payments, PayPal y BNPL, y haremos los pedidos de prueba contigo antes de que los clientes lo vean.",
+    "title": "Revisa tu configuración de pagos antes del lanzamiento"
+  },
+  "description": "Tarifas de Shopify Payments en USD, GBP y EUR, la comisión extra en pasarelas de terceros, y dónde encajan PayPal, Klarna, Apple Pay, iDEAL y SCA para tu tienda.",
+  "disclosure": "Pixel2Tech es un estudio de diseño y desarrollo en Lahore, Pakistán, que trabaja con clientes en EE. UU., el Reino Unido y Europa, y ofrece los servicios de configuración de Shopify de los que se habla aquí.",
+  "faqs": [
+    {
+      "a": "Para la mayoría de las tiendas es Shopify Payments, porque evita la comisión de transacción de terceros de Shopify, admite Shop Pay y la venta en varias monedas, e incluye métodos locales europeos como iDEAL y Bancontact. Añade PayPal y una opción de compra ahora y paga después. Usa una pasarela de tarjeta de terceros solo si Shopify Payments no está disponible en tu país o no acepta tu negocio.",
+      "q": "¿Cuál es la mejor pasarela de pago para Shopify en EE. UU., el Reino Unido y la UE?"
+    },
+    {
+      "a": "A fecha de septiembre de 2026, las tarifas en línea del Reino Unido para tarjetas estándar son 2% + 25p en Basic, 1,7% + 25p en Grow, 1,5% + 25p en Advanced y 1,3% + 25p en Plus. Las tarjetas American Express e internacionales cuestan 3,1% + 25p en Basic, bajando a 2,3% + 25p en Plus. Las tarifas presenciales son del 1,7% al 1,5% sin comisión fija.",
+      "q": "¿Cuánto cobra Shopify Payments en el Reino Unido?"
+    },
+    {
+      "a": "Sí. Los pedidos pagados mediante una pasarela de tarjeta de terceros llevan una comisión de transacción de Shopify del 2% en Basic, 1% en Grow, 0,6% en Advanced y 0,2% en Plus, a fecha de septiembre de 2026, además de la propia comisión de la pasarela. La comisión no se devuelve en los reembolsos. Los métodos manuales, y PayPal Express Checkout cuando Shopify Payments está activo, están exentos.",
+      "q": "¿Cobra Shopify una comisión si no uso Shopify Payments?"
+    },
+    {
+      "a": "No como pasarela separada en los países donde Shopify Payments está disponible. Shopify Payments se construye sobre Stripe, y el centro de ayuda de Shopify dice que Stripe no aparece enumerado por separado allí, lo que cubre EE. UU., el Reino Unido y la mayor parte de la UE. En la práctica, activar Shopify Payments te da el procesamiento de Stripe dentro de Shopify, con precio a las tarifas de Shopify.",
+      "q": "¿Puedo usar Stripe directamente en Shopify?"
+    },
+    {
+      "a": "Sí, pero no mediante Shopify Payments. La integración de Klarna con Shopify Payments cubre el Reino Unido y una lista de países europeos, no EE. UU. Las tiendas de EE. UU. instalan la aplicación de Klarna desde la Shopify App Store. La guía de Klarna de agosto de 2026 de Shopify enumera comisiones de EE. UU. del 3,29% al 5,99% más 30¢ por transacción y 15 $ por disputa.",
+      "q": "¿Pueden ofrecer Klarna las tiendas de Shopify de EE. UU.?"
+    },
+    {
+      "a": "Sí. La autenticación reforzada de clientes de PSD2 se aplica en todo el EEE y el Reino Unido, y los pagos con tarjeta en línea la cumplen mediante 3-D Secure. Shopify Payments lo aplica automáticamente y solo cuando el banco del cliente lo requiere. Si usas una pasarela de tarjeta de terceros, confirma que admite 3-D Secure en Shopify antes de cambiar.",
+      "q": "¿Necesitan 3-D Secure las tiendas de Shopify del Reino Unido y la UE?"
+    }
+  ],
+  "heading": "Las mejores pasarelas de pago de Shopify para tiendas de EE. UU., el Reino Unido y la UE (2026)",
+  "internalLinks": [
+    {
+      "label": "Servicios de WordPress y Shopify",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Cuánto cuesta una tienda de Shopify",
+      "to": "/blog/shopify-store-cost"
+    },
+    {
+      "label": "Vender internacionalmente en Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Reducir los contracargos y el fraude en Shopify",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    }
+  ],
+  "intro": "Tarifas de Shopify Payments en USD, GBP y EUR, la comisión extra en pasarelas de terceros, y dónde encajan PayPal, Klarna, Apple Pay, iDEAL y SCA para tu tienda.",
+  "keyTakeaways": [
+    "Para la mayoría de las tiendas de EE. UU., el Reino Unido y la UE, Shopify Payments es la mejor pasarela principal: evita la comisión de transacción de terceros de Shopify y te da Shop Pay, venta en varias monedas y métodos de pago locales.",
+    "A fecha de septiembre de 2026, las tarifas de tarjeta en línea de Shopify Payments empiezan en 2,9% + 30¢ en Basic en EE. UU., 2% + 25p en el Reino Unido y 2% + 0,25 € (sin IVA) en Irlanda, bajando en los planes superiores.",
+    "Si usas una pasarela de tarjeta de terceros en su lugar, Shopify añade un 2% en Basic, 1% en Grow, 0,6% en Advanced y 0,2% en Plus, además de la propia comisión de la pasarela. La comisión no se devuelve en los reembolsos.",
+    "Añade PayPal y una opción de compra ahora y paga después encima de las tarjetas. Con Shopify Payments activo, PayPal Express Checkout no lleva comisión de Shopify, pero PayPal sigue cobrando su propia tarifa.",
+    "Las tiendas del Reino Unido y la UE deben admitir 3-D Secure bajo la autenticación reforzada de clientes de PSD2. Shopify Payments lo gestiona automáticamente; compruébalo con cualquier proveedor de terceros antes de cambiar."
+  ],
+  "keywords": [
+    "Shopify payment gateways",
+    "best payment gateway for Shopify",
+    "Shopify Payments fees UK",
+    "Shopify transaction fees",
+    "Shopify Payments rates Europe",
+    "Klarna Shopify",
+    "PayPal Shopify fees",
+    "Shopify iDEAL Bancontact"
+  ],
+  "kind": "article",
+  "nav": "Las mejores pasarelas de pago de Shopify para tiendas de EE. UU., el Reino Unido y la UE (2026)",
+  "path": "/blog/shopify-payment-gateways-us-uk-eu",
+  "sections": [
+    {
+      "definition": "Para la mayoría de las tiendas de EE. UU., el Reino Unido y la UE, la mejor pasarela de pago de Shopify es Shopify Payments. Evita la comisión de transacción de terceros del 2%, 1% o 0,6% de Shopify y te da Shop Pay, venta en varias monedas y métodos locales. Añade PayPal y una opción de compra ahora y paga después encima, y usa una pasarela de tarjeta de terceros solo cuando Shopify Payments no acepte tu negocio.",
+      "heading": "¿Qué pasarela de pago debería usar una tienda de Shopify de EE. UU., el Reino Unido o la UE?",
+      "paragraphs": [
+        "Shopify Payments está disponible en EE. UU., el Reino Unido y la mayoría de los países de la UE, según la [lista de países admitidos](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) de Shopify a fecha de septiembre de 2026. Eslovaquia es la laguna notable de la UE, así que las tiendas con sede allí necesitan un proveedor de terceros desde el principio.",
+        "El resto de esta guía cubre lo que cuesta cada opción por plan en dólares, libras y euros, dónde encajan PayPal, Stripe y Klarna, qué métodos locales europeos puedes activar, y las normas de autenticación de tarjetas del Reino Unido y la UE que afectan al pago."
+      ]
+    },
+    {
+      "bullets": [
+        "Precios de los planes, con facturación mensual: Basic 25 $, 25 £ o 32 €; Grow 65 $, 65 £ o 92 €; Advanced 399 $, 344 £ o 384 €; Plus desde 2.300 $, 1.800 £ o 2.100 €.",
+        "Con facturación anual, los mismos planes cuestan 19 $, 49 $ y 299 $ en EE. UU., 19 £, 49 £ y 259 £ en el Reino Unido, y 24 €, 69 € y 289 € en Irlanda al mes.",
+        "Las tarifas de tarjeta presenciales son más bajas: del 2,6% al 2,4% + 10¢ en EE. UU., del 1,7% al 1,5% sin comisión fija en el Reino Unido e Irlanda.",
+        "Una prueba aproximada de actualización: en tarjetas estándar del Reino Unido, Grow ahorra 0,3 puntos sobre Basic, o 300 £ por cada 100.000 £ de ventas con tarjeta, frente a 40 £ más al mes en cuotas del plan con facturación mensual."
+      ],
+      "definition": "Shopify Payments cobra un porcentaje más una comisión fija por cada pago con tarjeta en línea, y la tarifa baja a medida que pasas a un plan de Shopify más caro.",
+      "heading": "¿Cuánto cuesta Shopify Payments en cada plan?",
+      "paragraphs": [
+        "Las tarifas difieren por mercado. Las páginas de precios del Reino Unido e Irlanda publican tablas de tarifas completas, y usamos Irlanda como ejemplo de la UE porque fija los precios en euros y en inglés. Otros países de la UE pueden diferir ligeramente, así que comprueba la página de precios de tu propio país antes de presupuestar.",
+        "La página de precios de EE. UU. de Shopify enumera los precios de los planes pero, cuando lo comprobamos en septiembre de 2026, no las tarifas de tarjeta. Las cifras de EE. UU. siguientes vienen de la propia [guía de pasarelas de pago de junio de 2026](https://www.shopify.com/blog/ecommerce-payment-gateway) de Shopify. En EE. UU., las tarjetas de empresa y todas las tarjetas American Express se fijan como tarjetas prémium, y el centro de ayuda de Shopify dice que se aplica un cargo extra a las tarjetas internacionales."
+      ],
+      "table": {
+        "caption": "Tarifas de tarjeta en línea de Shopify Payments por plan (a fecha de septiembre de 2026; las tarifas de Irlanda excluyen el IVA)",
+        "headers": [
+          "Plan",
+          "EE. UU., tarjeta en línea",
+          "Reino Unido, tarjeta estándar",
+          "Reino Unido, Amex e internacional",
+          "Irlanda (UE), tarjeta estándar",
+          "Irlanda (UE), Amex e internacional"
+        ],
+        "rows": [
+          ["Basic", "2,9% + 30¢", "2% + 25p", "3,1% + 25p", "2% + 0,25 €", "3,1% + 0,25 €"],
+          ["Grow", "2,6% + 30¢", "1,7% + 25p", "2,7% + 25p", "1,7% + 0,25 €", "2,7% + 0,25 €"],
+          ["Advanced", "2,4% + 30¢", "1,5% + 25p", "2,5% + 25p", "1,5% + 0,25 €", "2,5% + 0,25 €"],
+          [
+            "Plus",
+            "Tarifas personalizadas",
+            "1,3% + 25p",
+            "2,3% + 25p",
+            "1,4% + 0,25 €",
+            "2,4% + 0,25 €"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Exentos cuando usas Shopify Payments: el propio Shopify Payments, Shop Pay, Shop Pay Installments, PayPal Express Checkout y los métodos manuales como la transferencia bancaria o el pago contra reembolso.",
+        "Las tiendas Plus que usan Shopify Payments como único proveedor tienen exentas las comisiones de terceros, incluidas las transacciones con crédito de la tienda y tarjetas regalo.",
+        "Ejecutar Shopify Payments junto a un proveedor directo de terceros cambia las cuentas. La [página de comisiones](https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/cost-of-shopify-payments) de Shopify dice que Shop Pay y los métodos de pago locales se cobran entonces a las tarifas estándar más una prima del 1,25%.",
+        "Vender en varias monedas necesita Shopify Payments, así que una pasarela de tarjeta de terceros normalmente significa cobrar a los compradores internacionales en la moneda de tu tienda."
+      ],
+      "definition": "Shopify cobra una comisión de transacción de terceros en cada pedido pagado mediante una pasarela de tarjeta externa, además de lo que cobre esa pasarela.",
+      "heading": "¿Qué pasa si usas una pasarela de pago de terceros?",
+      "paragraphs": [
+        "La tarifa es la misma en los tres mercados a fecha de septiembre de 2026: 2% en Basic, 1% en Grow, 0,6% en Advanced y 0,2% en Plus. La [página de comisiones de transacción de terceros](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees) de Shopify también afirma que la comisión no se devuelve cuando reembolsas un pedido.",
+        "Aquí tienes un pedido ilustrativo de 100 $ en el plan Basic de EE. UU. Mediante Shopify Payments cuesta 3,20 $ (2,9% + 30¢). Mediante una pasarela externa hipotética que cobre el mismo 2,9% + 30¢, cuesta 5,20 $, porque Shopify añade 2,00 $. Esa brecha es el motivo por el que un cambio para alejarse de Shopify Payments necesita una razón fuerte."
+      ]
+    },
+    {
+      "bullets": [
+        "Pago con PayPal en EE. UU.: 3,49% + 0,49 $ por transacción nacional, más 1,5% en transacciones internacionales. PayPal Pay Later cuesta 4,99% + 0,49 $ (página de comisiones de PayPal EE. UU., actualizada el 1 de septiembre de 2026).",
+        "PayPal en el Reino Unido: 2,9% + 30p nacional, más 1,29% cuando el comprador está en el EEE y 1,99% para otros compradores internacionales, según la [página de comisiones de PayPal Reino Unido](https://www.paypal.com/uk/business/paypal-business-fees) a fecha de septiembre de 2026.",
+        "PayPal en Irlanda: 3,40% + 0,35 € nacional, sin comisión extra para compradores del EEE y 1,99% para otros compradores internacionales (página de comisiones de PayPal Irlanda, actualizada el 7 de septiembre de 2026)."
+      ],
+      "heading": "¿Dónde encajan PayPal y Stripe?",
+      "paragraphs": [
+        "Cada tienda nueva de Shopify obtiene automáticamente una cuenta de PayPal Express Checkout. Mantenla activada a menos que tengas un motivo para no hacerlo, porque algunos compradores prefieren no teclear los datos de su tarjeta en una tienda que nunca han usado. Con Shopify Payments activo, Shopify no añade su comisión de transacción, pero PayPal cobra la suya.",
+        "Stripe es un caso distinto. Shopify Payments funciona sobre Stripe, y el centro de ayuda de Shopify dice que en los países donde Shopify Payments está disponible, Stripe no aparece como pasarela separada. Los [precios independientes de Stripe](https://stripe.com/pricing) (2,9% + 30¢ para tarjetas nacionales de EE. UU., 1,5% + 20p para tarjetas estándar del Reino Unido, 1,5% + 0,25 € para tarjetas estándar del EEE en Irlanda) solo importan para los pagos que aceptas fuera del pago de Shopify, como depósitos en una herramienta de reservas aparte."
+      ]
+    },
+    {
+      "definition": "Shop Pay Installments, Klarna y Afterpay (Clearpay en el Reino Unido) son las tres opciones de BNPL entre las que eligen la mayoría de las tiendas de Shopify de EE. UU., el Reino Unido y la UE, y cuáles puedes usar depende de dónde esté registrada tu empresa.",
+      "heading": "¿Qué opciones de compra ahora y paga después funcionan en Shopify?",
+      "paragraphs": [
+        "Empieza con una opción de BNPL, no con tres. Cada una añade un botón, un conjunto de reglas y otro proceso de disputas que tu equipo tiene que aprender.",
+        "Klarna es el ejemplo más claro de la división por países. En el Reino Unido y gran parte de Europa es un [método de pago local dentro de Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods/klarna), que ofrece pagar en 30 días, pagar completo y pagar en 3. EE. UU. no está en esa lista, así que las tiendas de EE. UU. instalan la propia aplicación de Klarna y la conectan con credenciales de API."
+      ],
+      "table": {
+        "caption": "Compra ahora y paga después en Shopify por mercado (a fecha de septiembre de 2026)",
+        "headers": ["Opción", "Mercados", "Cómo la añades", "Comisión de comerciante publicada"],
+        "rows": [
+          [
+            "Shop Pay Installments",
+            "EE. UU. (USD, pedidos de 35 $ a 30.000 $), Reino Unido (GBP, de 50 £ a 30.000 £), Canadá",
+            "Integrado; necesita Shopify Payments y Shop Pay",
+            "No aparece en la página de ayuda que comprobamos; exento de la comisión de terceros"
+          ],
+          [
+            "Klarna mediante Shopify Payments",
+            "Reino Unido y una lista de países europeos",
+            "Método de pago local en Shopify Payments",
+            "Reino Unido 4,99% + 30p (Plus 3,79% + 30p); Irlanda 4,99% + 0,35 € sin IVA (Plus 3,99%)"
+          ],
+          [
+            "Aplicación de Klarna",
+            "EE. UU.",
+            "Aplicación de Klarna de la Shopify App Store",
+            "Del 3,29% al 5,99% + 30¢, y 15 $ por disputa (según la guía de Klarna de agosto de 2026 de Shopify)"
+          ],
+          [
+            "Aplicación de Afterpay / Clearpay",
+            "EE. UU., Reino Unido, Francia, España y otros",
+            "Aplicación de Afterpay y Clearpay de la Shopify App Store",
+            "La fija Afterpay/Clearpay: una comisión anual mínima más comisiones basadas en el volumen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Cuestan extra Apple Pay, Google Pay y Shop Pay?",
+      "paragraphs": [
+        "No. Las páginas de ayuda de Shopify para Apple Pay y Google Pay dicen ambas que no pagas ninguna comisión extra por aceptarlos; pagas la tarifa normal de procesamiento de tu proveedor de pago. Con Shopify Payments aparecen en la sección Carteras de tus ajustes de pago.",
+        "Dos condiciones pillan a las tiendas por sorpresa. Apple Pay necesita SSL en el dominio de tu tienda y el cumplimiento de las directrices de uso aceptable de Apple. Google Pay funciona con Shopify Payments en todas las regiones excepto Francia, así que las tiendas francesas necesitan un proveedor de terceros que lo incluya.",
+        "Shop Pay es el pago acelerado propio de Shopify. Está exento de la comisión de terceros cuando usas Shopify Payments, y es la puerta a Shop Pay Installments en EE. UU. y el Reino Unido."
+      ]
+    },
+    {
+      "bullets": [
+        "Países Bajos: iDEAL | Wero.",
+        "Bélgica: Bancontact.",
+        "Austria: EPS, para clientes que pagan en euros.",
+        "Polonia: BLIK y Przelewy24.",
+        "Portugal: MB WAY y Multibanco.",
+        "Nórdicos e Italia: MobilePay (Dinamarca, Finlandia), Swish (Suecia), Satispay (Italia)."
+      ],
+      "definition": "Shopify Payments admite varios métodos locales europeos, incluidos iDEAL | Wero en los Países Bajos, Bancontact en Bélgica, EPS en Austria, BLIK y Przelewy24 en Polonia, y Klarna en muchos países.",
+      "heading": "¿Qué métodos de pago locales pueden ofrecer las tiendas de la UE?",
+      "paragraphs": [
+        "Cada método solo se muestra cuando el cliente está en un país admitido y paga en una moneda elegible. Si vendes a los Países Bajos desde Alemania, por ejemplo, los Países Bajos tienen que estar configurados como mercado antes de que aparezca iDEAL.",
+        "Las tarifas de Irlanda a fecha de septiembre de 2026: iDEAL cuesta 2,2% + 0,25 € en Basic, 1,9% en Grow, 1,6% en Advanced y 1,4% en Plus, sin IVA. Bancontact es lo mismo excepto en Plus, que se queda en 1,6%. Las tiendas del Reino Unido pagan 2,2% + 20p por ambos en Basic.",
+        "El adeudo directo SEPA no está en la [lista de métodos de pago locales](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods) de Shopify Payments a fecha de septiembre de 2026. Si tus compradores de la UE lo piden, busca un proveedor que lo incluya en tu administración, y sopésalo frente a las comisiones descritas antes para ejecutar un proveedor de terceros junto a Shopify Payments."
+      ]
+    },
+    {
+      "definition": "La autenticación reforzada de clientes bajo PSD2 se aplica en todo el Espacio Económico Europeo y el Reino Unido, y los pagos con tarjeta en línea la cumplen mediante 3-D Secure, una comprobación extra con el emisor de la tarjeta.",
+      "heading": "¿Cómo afectan SCA y 3-D Secure al pago en el Reino Unido y la UE?",
+      "paragraphs": [
+        "La [guía de PSD2 y 3-D Secure](https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout) de Shopify dice que la directiva entró en vigor el 14 de septiembre de 2019. Shopify Payments usa un flujo de pago con 3-D Secure automáticamente y está configurado para activarlo solo cuando el banco del cliente lo requiere.",
+        "Los pagos autenticados también obtienen un traslado de responsabilidad: los contracargos por fraude pasan de ti al emisor de la tarjeta. Shopify señala que las redes de tarjetas pueden revocar esto si tus niveles de contracargos son demasiado altos, así que la autenticación no sustituye a la revisión de fraude. Nuestra guía para [reducir los contracargos y el fraude en Shopify](/blog/reduce-shopify-chargebacks-and-fraud) cubre el resto.",
+        "Si trasladas una tienda del Reino Unido o la UE a una pasarela de tarjeta de terceros, confirma por escrito que admite 3-D Secure en Shopify antes de cambiar. Las tiendas de EE. UU. no se enfrentan al mismo requisito legal."
+      ]
+    },
+    {
+      "bullets": [
+        "¿Está la ubicación de tu empresa en la lista de países admitidos de Shopify, y acepta Shopify Payments lo que vendes?",
+        "¿En qué plan de Shopify estás, y a qué volumen mensual de tarjeta la tarifa más baja del plan siguiente se pagaría a sí misma?",
+        "¿Dónde están tus clientes? Los compradores transfronterizos pagan la tarifa internacional más alta, y la venta en varias monedas necesita Shopify Payments.",
+        "¿Qué única opción de BNPL encaja con tus mercados: Shop Pay Installments, Klarna o Afterpay/Clearpay?",
+        "¿Qué métodos locales esperan tus principales países de la UE, y están esos países configurados como mercados?",
+        "¿Está PayPal activado, y has comprobado su comisión para tu país y para los compradores internacionales?",
+        "Para las tiendas del Reino Unido y la UE, ¿admite cada ruta de tarjeta 3-D Secure?",
+        "¿Quién gestiona las disputas, y cuánto cobra cada proveedor por disputa?"
+      ],
+      "callout": {
+        "body": "Cuando configuramos los pagos de una tienda, activamos primero Shopify Payments, PayPal y una opción de BNPL, y después añadimos métodos locales solo para los países que ya envían pedidos. Antes del lanzamiento hacemos un pedido de prueba por cada método en un iPhone y un teléfono Android, ejecutamos un reembolso y comparamos ambos con el informe de pagos. Cada método extra es una cosa más que conciliar, así que los añadimos por pruebas, no por conjeturas.",
+        "title": "Desde el estudio"
+      },
+      "heading": "Cómo elegir tu pila de pagos",
+      "paragraphs": [
+        "Usa esta lista antes del lanzamiento o antes de cambiar de proveedor. Obtén respuestas por escrito cuando intervenga un proveedor."
+      ]
+    },
+    {
+      "bullets": [
+        "Un pago con éxito por método, con datos móviles además de Wi-Fi.",
+        "Una tarjeta rechazada y un desafío de 3-D Secure abandonado, para ver qué se muestra al cliente.",
+        "Un reembolso, y después confirma cuándo aparece en el informe de pagos.",
+        "Los correos de confirmación del pedido muestran el método de pago y el estado correctos.",
+        "Los botones de cartera (Apple Pay, Google Pay, Shop Pay) aparecen en los dispositivos y navegadores donde deberían."
+      ],
+      "heading": "Probar el pago antes de publicar",
+      "paragraphs": [
+        "La [guía de pedidos de prueba](https://help.shopify.com/en/manual/checkout-settings/test-orders) de Shopify ofrece la pasarela de pago de prueba de Shopify, el modo de prueba de Shopify Payments, o una transacción real que cancelas y reembolsas. La última ruta puede costar comisiones de procesamiento, y los clientes no pueden hacer pedidos reales mientras tus proveedores están en modo de prueba, así que programa las pruebas fuera de las horas de más actividad.",
+        "Si aún estás eligiendo un plan, nuestro desglose de [cuánto cuesta una tienda de Shopify](/blog/shopify-store-cost) muestra cómo interactúan las tarifas de tarjeta y los precios de los planes. Vender a través de fronteras añade preguntas de moneda, aranceles e impuestos, cubiertas en [cómo vender internacionalmente en Shopify](/blog/sell-internationally-on-shopify). El [equipo de WordPress y Shopify](/services/wordpress-and-shopify) de Pixel2Tech puede configurar y probar contigo toda la configuración de pagos."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.shopify.com/uk/pricing",
+      "label": "Shopify Reino Unido: precios (tarifas de Shopify Payments en GBP)"
+    },
+    {
+      "href": "https://www.shopify.com/ie/pricing",
+      "label": "Shopify Irlanda: precios (tarifas de Shopify Payments en EUR)"
+    },
+    {
+      "href": "https://www.shopify.com/blog/ecommerce-payment-gateway",
+      "label": "Blog de Shopify: elegir una pasarela de pago de comercio electrónico (tarifas de EE. UU., junio de 2026)"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "label": "Centro de ayuda de Shopify: comisiones de transacción de terceros"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Centro de ayuda de Shopify: entender PSD2 y el pago con 3D Secure"
+    },
+    {
+      "href": "https://www.paypal.com/us/business/paypal-business-fees",
+      "label": "PayPal EE. UU.: comisiones para comerciantes"
+    }
+  ],
+  "title": "Las mejores pasarelas de pago de Shopify para tiendas de EE. UU., el Reino Unido y la UE (2026)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,303 @@
+{
+  "cta": {
+    "body": "Partagez vos fichiers de design ou votre thème actuel, les modèles dont vous avez besoin et votre date de lancement. Nous répondrons avec une proposition cadrée qui liste les livrables, les hypothèses et la période de support.",
+    "title": "Envoyez-nous votre brief de thème"
+  },
+  "description": "Vous engagez une agence de développement de thème Shopify ? Voyez les livrables à attendre, les questions à poser, comment comparer les propositions et ce que le contrat doit couvrir.",
+  "disclosure": "Pixel2Tech est un studio à Lahore, au Pakistan, qui travaille avec des clients dans le monde entier, y compris aux États-Unis, au Royaume-Uni, au Canada et dans l'UE. Nous construisons des thèmes Shopify, donc nous sommes l'une des agences qu'un lecteur pourrait engager. Les détails des outils Shopify ci-dessous ont été vérifiés dans la documentation propre de Shopify en novembre 2026.",
+  "faqs": [
+    {
+      "a": "Demandez le code du thème dans un dépôt GitHub que votre entreprise possède, des sections et des blocs que votre équipe peut modifier dans l'éditeur de thème, des réglages globaux pour les couleurs et les polices, le texte du thème dans des fichiers de traduction, les résultats de Theme Check, des notes de test et un court guide de l'éditeur. Écrivez-les dans le contrat, pour que le transfert fasse partie du projet et ne soit pas un supplément.",
+      "q": "Que livre une agence de développement de thème Shopify ?"
+    },
+    {
+      "a": "Oui, si vous utilisez un compte collaborateur plutôt que votre propre identifiant. Vous donnez à l'agence un code de demande, vous choisissez les autorisations dont elle a besoin et vous retirez l'accès quand le travail se termine. Shopify dit que les collaborateurs ne comptent pas dans la limite d'utilisateurs de votre boutique. Générez un nouveau code de demande après le projet, pour que les anciens codes cessent de fonctionner.",
+      "q": "Est-il sûr de donner à une agence l'accès à ma boutique Shopify ?"
+    },
+    {
+      "a": "Vous uniquement, si le contrat le dit. Au Royaume-Uni, l'Intellectual Property Office dit qu'un prestataire conserve généralement les droits d'auteur sauf accord contraire. Incluez une cession écrite du code du thème, vérifiez que les sous-traitants cèdent leurs droits à l'agence, et gardez le dépôt et toute licence de thème payant au nom de votre entreprise.",
+      "q": "À qui appartient le code de thème qu'une agence construit ?"
+    },
+    {
+      "a": "Elle garde le thème de votre admin synchronisé avec une branche dans GitHub. Les changements poussés vers la branche mettent à jour le thème, et les modifications faites dans l'éditeur de thème sont validées dans la branche. Vous obtenez un historique complet de chaque changement, et un autre développeur peut reprendre le travail plus tard sans deviner ce qui a été fait.",
+      "q": "Pourquoi une agence devrait-elle utiliser l'intégration GitHub de Shopify ?"
+    },
+    {
+      "a": "Envoyez à chaque agence le même brief, puis comparez le périmètre ligne par ligne. Vérifiez les modèles et sections inclus, le nombre de tours de design, qui fournit le contenu et les traductions, les jalons de paiement et la période de support après le lancement. Lisez attentivement les hypothèses et les exclusions, car c'est là que deux prix similaires décrivent souvent des projets différents.",
+      "q": "Comment comparer les devis des agences de thème Shopify ?"
+    }
+  ],
+  "heading": "Engager une agence de développement de thème Shopify : quoi demander et ce que vous obtenez",
+  "internalLinks": [
+    {
+      "label": "Agence de développement Shopify",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "Service WordPress et Shopify",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Personnalisation de thème Shopify contre thème personnalisé",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Tarifs des développeurs Shopify",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Liste de contrôle de propriété de site web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Développement web en marque blanche",
+      "to": "/white-label-web-development"
+    }
+  ],
+  "intro": "Vous engagez une agence de développement de thème Shopify ? Voyez les livrables à attendre, les questions à poser, comment comparer les propositions et ce que le contrat doit couvrir.",
+  "keyTakeaways": [
+    "Une agence de développement de thème Shopify doit livrer un thème que votre équipe peut modifier dans l'éditeur de thème, avec le code dans un dépôt GitHub que votre entreprise possède.",
+    "Demandez qui construira le thème, si du travail est sous-traité et qui est votre contact quotidien.",
+    "Donnez aux agences l'accès via des comptes collaborateurs Shopify avec un code de demande. Les collaborateurs ne comptent pas dans la limite d'utilisateurs de votre boutique.",
+    "Comparez les propositions sur le même brief, et lisez les hypothèses et les exclusions aussi attentivement que le prix.",
+    "Au Royaume-Uni, un prestataire conserve généralement les droits d'auteur sauf si le contrat dit le contraire, donc mettez la propriété du code et la licence du thème par écrit."
+  ],
+  "keywords": [
+    "shopify theme development agency",
+    "hire shopify theme developer",
+    "shopify theme development services",
+    "custom shopify theme agency",
+    "shopify theme handover",
+    "shopify theme proposal"
+  ],
+  "kind": "article",
+  "nav": "Engager une agence de développement de thème Shopify : quoi demander et ce que vous obtenez",
+  "path": "/blog/shopify-theme-development-agency-guide",
+  "sections": [
+    {
+      "definition": "Un thème Shopify est l'ensemble des fichiers Liquid, JSON, CSS et JavaScript qui contrôle l'apparence de votre boutique en ligne et ce que votre équipe peut modifier dans l'éditeur de thème.",
+      "heading": "Que fait une agence de développement de thème Shopify ?",
+      "paragraphs": [
+        "Une agence de développement de thème Shopify conçoit, construit ou étend le thème de votre boutique, puis le livre sous une forme que votre équipe peut utiliser. Une bonne agence vous donne des sections que vous pouvez modifier sans développeur, du code stocké dans un dépôt que vous possédez, et un relevé écrit de ce qui a été construit et testé. Vous payez pour une équipe, un processus et un transfert, pas seulement pour le code.",
+        "Ce guide porte sur l'embauche. Si vous n'avez pas encore décidé de personnaliser un thème ou d'en construire un personnalisé, lisez d'abord notre guide sur [la personnalisation de thème Shopify contre un thème personnalisé](/blog/shopify-theme-customization-vs-custom-theme). Pour les taux horaires et les modèles de tarification, voyez notre article sur [les tarifs des développeurs Shopify](/blog/shopify-developer-rates)."
+      ]
+    },
+    {
+      "heading": "Devez-vous engager une agence ou un développeur solo ?",
+      "paragraphs": [
+        "Un développeur solo peut convenir pour un petit changement clair, comme une nouvelle section ou une correction sur un modèle. Une agence convient au travail qui nécessite design, développement, tests et gestion de projet ensemble, ou une date de lancement que vous ne pouvez pas déplacer.",
+        "Plus le projet de thème est grand, plus les rôles supplémentaires comptent. Un designer qui sait comment fonctionnent les sections Shopify évite des reprises plus tard. Un testeur qui vérifie chaque modèle sur un téléphone trouve les problèmes avant vos clients. Un chef de projet garde les retours à un seul endroit, pour que la construction ne bloque pas pendant que les gens attendent des réponses."
+      ]
+    },
+    {
+      "heading": "Que devez-vous obtenir à la fin d'un projet de thème ?",
+      "paragraphs": [
+        "Convenez des livrables avant le début du projet et écrivez-les dans le contrat. Le tableau liste ce qu'il faut demander et comment vérifier chaque élément vous-même."
+      ],
+      "table": {
+        "caption": "Livrables à attendre d'un projet de thème Shopify",
+        "headers": ["Livrable", "Ce que c'est", "Comment le vérifier"],
+        "rows": [
+          [
+            "Code du thème dans GitHub",
+            "Le thème complet dans un dépôt sous le compte de votre entreprise",
+            "L'intégration GitHub de Shopify peut connecter une branche à un thème dans votre admin"
+          ],
+          [
+            "Sections et blocs modifiables",
+            "Des modules de contenu que votre équipe peut ajouter, supprimer et réorganiser",
+            "Ouvrez l'éditeur de thème et reconstruisez une page vous-même"
+          ],
+          [
+            "Réglages du thème",
+            "Les couleurs, polices et autres choix globaux stockés dans les fichiers de configuration",
+            "Changez une couleur de marque dans l'éditeur et vérifiez qu'elle se met à jour partout"
+          ],
+          [
+            "Fichiers de traduction",
+            "Le texte du thème gardé dans le dossier locales, pas tapé dans les modèles",
+            "Demandez où se trouve le libellé d'un bouton et comment le changer"
+          ],
+          [
+            "Résultats de Theme Check",
+            "La sortie du linter de Shopify pour Liquid et JSON",
+            "Demandez le rapport et ce qui a été fait pour chaque avertissement"
+          ],
+          [
+            "Notes de test",
+            "Les appareils, navigateurs et modèles testés avant le lancement",
+            "Comparez la liste avec les pages que vos clients utilisent le plus"
+          ],
+          [
+            "Guide de l'éditeur",
+            "De courtes instructions ou vidéos pour votre équipe",
+            "Faites suivre le guide par un membre de l'équipe sans aide"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Le travail doit se faire sur un thème non publié connecté à GitHub, jamais sur le thème en ligne.",
+        "Theme Check doit tourner à chaque changement, avec une note sur la façon dont chaque avertissement a été traité.",
+        "Les sections, blocs et réglages doivent permettre à votre équipe de modifier les pages sans code.",
+        "Le texte du thème doit se trouver dans des fichiers de traduction, ce qui compte si vous vendez dans plus d'une langue."
+      ],
+      "heading": "Quels outils Shopify l'agence doit-elle utiliser ?",
+      "paragraphs": [
+        "Vous n'avez pas besoin d'être développeur pour poser des questions sur les outils, et les réponses vous en disent long sur la façon dont l'agence travaille.",
+        "L'intégration GitHub de Shopify garde un thème de votre admin synchronisé avec une branche dans GitHub. Quand la branche change, le thème se met à jour, et les modifications faites dans l'éditeur de thème ou l'éditeur de code sont validées dans la branche. Seules les branches qui suivent la structure de dossiers de thème par défaut de Shopify peuvent être connectées. Une équipe qui travaille ainsi vous donne un historique complet de chaque changement.",
+        "Theme Check est le linter open source de Shopify pour les thèmes. Il trouve les erreurs de syntaxe, les modèles manquants, les variables et extraits inutilisés, les balises inconnues ou obsolètes et certains problèmes de performance. Il peut tourner dans un éditeur de code, via Shopify CLI ou dans un contrôle automatisé à chaque changement."
+      ]
+    },
+    {
+      "heading": "Comment un projet de thème se déroule-t-il généralement ?",
+      "paragraphs": [
+        "Les agences nomment leurs étapes différemment, mais la plupart des projets de thème passent par les mêmes étapes. Les connaître vous aide à planifier le temps de votre propre équipe, car chaque étape a besoin de quelque chose de vous."
+      ],
+      "subsections": [
+        {
+          "heading": "Découverte et périmètre",
+          "paragraphs": [
+            "L'agence examine votre boutique actuelle, vos applications, vos analyses et vos objectifs, puis écrit les modèles, sections et intégrations dans le périmètre. Votre travail est d'apporter des exemples de boutiques que vous aimez, une liste de ce qui agace votre équipe dans le thème actuel et la personne qui validera les décisions."
+          ]
+        },
+        {
+          "heading": "Design",
+          "paragraphs": [
+            "Les designers dessinent les modèles clés, généralement la page d'accueil, une page de collection, une page produit et le panier, pour ordinateur et mobile. Les bons designs montrent quelles parties sont des sections que votre équipe peut déplacer et quels réglages elle peut changer. Examinez-les sur un téléphone autant que sur un ordinateur portable, à la taille que vos clients utilisent."
+          ]
+        },
+        {
+          "heading": "Construction, test et lancement",
+          "paragraphs": [
+            "Les développeurs construisent sur un thème non publié avec vos vrais produits, pour que vous puissiez examiner les pages à mesure qu'elles prennent forme. Les tests couvrent les modèles, les appareils, les applications et les flux de paiement. Au lancement, l'agence publie le nouveau thème, vérifie les redirections et le suivi, et garde l'ancien thème comme sauvegarde dans votre bibliothèque de thèmes."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Questions à poser à une agence de développement de thème Shopify",
+      "paragraphs": [
+        "Posez à chaque agence les mêmes questions, par écrit, et gardez les réponses à côté de la proposition. Ces questions portent sur la façon dont l'agence elle-même travaille, donc elles s'ajoutent aux questions techniques de nos autres guides."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Qui concevra et construira notre thème, et sont-ils employés ou sous-traitants ?",
+            "Qui est notre contact quotidien, et quelles heures travaille-t-il dans notre fuseau horaire ?",
+            "Combien de projets cette équipe mènera-t-elle en même temps que le nôtre ?",
+            "Pouvons-nous voir deux boutiques en ligne que cette équipe a construites, et parler à l'un de ces clients ?"
+          ],
+          "heading": "Sur l'équipe",
+          "paragraphs": [
+            "Vous voulez savoir qui fait le travail et à qui vous parlez quand quelque chose ne va pas."
+          ]
+        },
+        {
+          "bullets": [
+            "Combien de tours de design sont inclus, et qu'est-ce qui compte comme une nouvelle demande ?",
+            "Quand verrons-nous pour la première fois le thème tourner sur nos propres produits ?",
+            "Comment recueillez-vous les retours, et qui de notre côté valide chaque étape ?",
+            "Que se passe-t-il si le lancement glisse parce que nous sommes en retard sur le contenu ?"
+          ],
+          "heading": "Sur le processus",
+          "paragraphs": [
+            "Vous voulez un processus qui garde les retours à un seul endroit et montre les progrès tôt."
+          ]
+        },
+        {
+          "bullets": [
+            "Combien de temps corrigez-vous les bugs gratuitement après le lancement, et qu'est-ce qui compte comme un bug ?",
+            "Combien coûte le support continu, et à quelle vitesse répondez-vous ?",
+            "Comment ferez-vous le transfert si nous confions plus tard le travail à une autre équipe ?"
+          ],
+          "heading": "Sur l'après-lancement",
+          "paragraphs": [
+            "La plupart des problèmes apparaissent dans les semaines qui suivent le lancement, donc convenez du support avant de commencer."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Une personne qui donne les retours et valide chaque étape pour votre entreprise.",
+        "Les données produits finales, photos et textes pour les pages dans le périmètre, ou une date à laquelle ils seront prêts.",
+        "Une liste des applications que vous utilisez, avec une note sur celles qui affichent quelque chose sur la vitrine.",
+        "Vos directives de marque, polices et toute licence de thème payant que vous possédez déjà.",
+        "L'accès aux analyses, pour que l'agence puisse voir quelles pages et quels appareils vos clients utilisent.",
+        "Un compte GitHub pour votre entreprise, prêt pour le dépôt du thème."
+      ],
+      "heading": "Que votre équipe doit-elle préparer avant le début du projet ?",
+      "paragraphs": [
+        "Les agences avancent plus vite quand le côté client est prêt. Un projet de thème ralentit souvent pendant que quelqu'un attend du contenu, une décision ou un accès, donc réglez ces points avant le premier appel."
+      ]
+    },
+    {
+      "heading": "Comment donner à l'agence l'accès à votre boutique ?",
+      "paragraphs": [
+        "Ne partagez jamais votre propre identifiant. Les comptes collaborateurs Shopify sont faits pour cela. Les collaborateurs sont des Partenaires Shopify que vous laissez entrer dans votre boutique, et Shopify dit qu'ils ne comptent pas dans la limite d'utilisateurs de votre boutique.",
+        "Vous donnez à l'agence un code de demande, et seul un Partenaire avec ce code peut envoyer une demande. Vous choisissez les autorisations, et vous pouvez retirer le collaborateur à tout moment. Générer un nouveau code empêche les anciens codes de fonctionner. Donnez à l'agence uniquement les autorisations dont le projet a besoin, et examinez-les à la fin du projet."
+      ]
+    },
+    {
+      "bullets": [
+        "Une liste des modèles et sections dans le périmètre, avec tout ce qui est laissé de côté nommé clairement.",
+        "Le nombre de tours de design et de révision, et la façon dont les tours supplémentaires sont facturés.",
+        "Qui fournit le contenu, les photos produits et les traductions.",
+        "Quelles applications ils configureront, et lesquelles ils supposent déjà fonctionnelles.",
+        "Des jalons de paiement liés à des livrables clairs, pas à des dates seules.",
+        "La période de support après le lancement et ce qu'elle couvre."
+      ],
+      "callout": {
+        "body": "Une ligne comme « développement de thème personnalisé » sans liste de modèles ne vous donne rien pour cadrer le projet. Demandez la liste. Une bonne agence sera ravie de l'écrire, car elle la protège aussi.",
+        "title": "Attention au périmètre vague"
+      },
+      "heading": "Comment comparer les propositions des agences ?",
+      "paragraphs": [
+        "Envoyez à chaque agence le même brief, avec le nom de votre thème ou vos fichiers de design, les modèles dans le périmètre, les applications que vous utilisez et votre date de lancement. Les propositions construites sur le même brief peuvent être comparées ligne par ligne.",
+        "Le prix n'est qu'une ligne. Deux propositions à un prix similaire peuvent décrire des projets très différents, donc lisez attentivement les hypothèses et les exclusions. C'est là que vous découvrez ce qui n'est pas inclus."
+      ]
+    },
+    {
+      "heading": "Que doit couvrir le contrat ?",
+      "paragraphs": [
+        "Au Royaume-Uni, l'Intellectual Property Office dit qu'un prestataire conserve généralement les droits d'auteur sur le travail qu'il produit sauf si un contrat dit le contraire. Mettez une cession du code du thème à votre entreprise dans le contrat, et assurez-vous que l'agence détient les droits de tout sous-traitant qu'elle utilise.",
+        "Si le projet part d'un thème payant, achetez la licence sur votre propre boutique. Le dépôt doit se trouver dans le compte GitHub de votre entreprise, avec l'agence ajoutée comme collaboratrice, pour que le code reste avec vous à la fin du projet. Notre [liste de contrôle de propriété de site web](/blog/website-ownership-checklist) liste les autres comptes à garder à votre nom."
+      ],
+      "subsections": [
+        {
+          "heading": "Où se situe Pixel2Tech",
+          "paragraphs": [
+            "Nous concevons et construisons des thèmes Shopify et les livrons dans un dépôt GitHub que vous possédez, avec un guide de l'éditeur pour votre équipe. Voyez notre page [agence de développement Shopify](/shopify-development-agency) et notre [service WordPress et Shopify](/services/wordpress-and-shopify). Les agences qui revendent du travail de thème peuvent lire notre page sur le [développement web en marque blanche](/white-label-web-development), ou [nous contacter](/contact) avec votre brief."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture",
+      "label": "Documentation développeur Shopify : architecture des thèmes"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/github",
+      "label": "Documentation développeur Shopify : intégration GitHub de Shopify pour les thèmes"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+      "label": "Documentation développeur Shopify : Theme Check"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "label": "Centre d'aide Shopify : comptes collaborateurs"
+    },
+    {
+      "href": "https://www.gov.uk/guidance/ownership-of-copyright-works",
+      "label": "UK Intellectual Property Office : propriété des œuvres protégées par le droit d'auteur"
+    }
+  ],
+  "title": "Agence de développement de thème Shopify : quoi demander, ce que vous obtenez",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

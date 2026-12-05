@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech crea y mantiene sitios de WordPress para empresas de servicios, incluidas comprobaciones de velocidad, actualizaciones seguras y asesoramiento sobre alojamiento. Si tu sitio se siente lento y no sabes dónde se va el tiempo, una comprobación de velocidad es un buen punto de partida.",
+    "title": "Haz que tu sitio de WordPress vuelva a ser rápido"
+  },
+  "description": "Un sitio de WordPress lento pierde visitantes antes de que lean una sola palabra. Esta lista muestra a los propietarios cómo medir el problema y qué correcciones importan más.",
+  "faqs": [
+    {
+      "a": "Lo bastante rápido para que un visitante con un teléfono no note la espera. Como objetivo práctico, procura que el contenido principal aparezca en unos dos segundos y medio en una conexión móvil, y trata todo lo que sea más lento como trabajo pendiente.",
+      "q": "¿A qué velocidad debería cargar un sitio de WordPress?"
+    },
+    {
+      "a": "A veces, si el tema es pesado, con scripts y funciones que nunca usas. Pero un tema nuevo sobre imágenes sin comprimir y veinte plugins activos seguirá siendo lento. Corrige primero el contenido y después juzga el tema.",
+      "q": "¿Cambiar el tema corregirá un sitio lento?"
+    },
+    {
+      "a": "La lista de esta guía cubre lo que puede hacer el propietario de una empresa o el gestor de un sitio: medir, imágenes, limpieza de plugins y caché. Los cambios de servidor y alojamiento merecen la ayuda de un desarrollador, sobre todo en un sitio que recibe consultas o pagos.",
+      "q": "¿Necesitamos un desarrollador para el trabajo de velocidad de WordPress?"
+    },
+    {
+      "a": "Sí, si una corrección rompe páginas, elimina contenido o impide que los motores de búsqueda lean el sitio. Por eso cada cambio debería probarse primero en una copia de prueba, y por eso la velocidad debería medirse antes y después de cada cambio.",
+      "q": "¿Puede el trabajo de velocidad perjudicar el posicionamiento en buscadores si se hace mal?"
+    },
+    {
+      "a": "En la mayoría de los sitios lentos de WordPress, las imágenes causan más retraso que cualquier otra cosa. Las fotos subidas directamente desde un teléfono o una cámara pueden pesar varios megabytes cada una, así que una página con cinco pide al teléfono del visitante que descargue mucho más de lo que necesita. Redimensiona cada imagen al tamaño en que se muestra, comprímela antes de subirla y usa un formato moderno cuando tu sitio lo admita.",
+      "q": "¿Cuál es la causa más común de un sitio de WordPress lento?"
+    }
+  ],
+  "heading": "Acelera un sitio de WordPress lento: una lista práctica para propietarios de empresas",
+  "internalLinks": [
+    {
+      "label": "Actualizaciones de plugins de WordPress sin romper tu sitio",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WooCommerce frente a Shopify para empresas de servicios: cuál encaja con tu proceso de ventas",
+      "to": "/blog/woocommerce-vs-shopify-service-businesses"
+    }
+  ],
+  "intro": "Un sitio de WordPress lento pierde visitantes antes de que lean una sola palabra. Esta lista muestra a los propietarios cómo medir el problema y qué correcciones importan más.",
+  "keyTakeaways": [
+    "Mide la velocidad antes de corregir nada, para saber qué cambió realmente.",
+    "Las imágenes son la causa más común de un sitio de WordPress lento, y la más fácil de corregir.",
+    "Cada plugin y script de una página cuesta tiempo, así que conserva solo lo que la página necesita.",
+    "La caché y un buen alojamiento hacen el trabajo pesado una vez que el contenido está ordenado.",
+    "Vuelve a comprobar la velocidad cada mes, porque el contenido nuevo y los plugins nuevos vuelven a ralentizar el sitio."
+  ],
+  "keywords": [
+    "speed up WordPress site",
+    "slow WordPress site fix",
+    "WordPress speed checklist",
+    "WordPress performance tips",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Acelera un sitio de WordPress lento: una lista práctica para propietarios de empresas",
+  "path": "/blog/speed-up-slow-wordpress-site-checklist",
+  "sections": [
+    {
+      "heading": "Mide primero, para corregir el problema real",
+      "paragraphs": [
+        "Un sitio web lento rara vez se anuncia a sí mismo. Simplemente carga un segundo demasiado tarde, y el visitante ya se ha ido. Para una empresa de servicios, ese visitante perdido es una consulta perdida, y el propietario del sitio a menudo nunca sabe que ocurrió. La velocidad no es un lujo técnico. Es parte de la primera impresión. Esta lista cubre las correcciones que más importan, en el orden que más tiempo ahorra.",
+        "Adivinar la velocidad desperdicia dinero. Antes de cambiar nada, pasa la página de inicio y una página de servicio por una prueba de velocidad gratuita, como PageSpeed Insights, y anota los resultados. Prueba también en móvil, porque la mayoría de los clientes locales visitarán desde un teléfono, y las conexiones móviles son más lentas y menos indulgentes.",
+        "Anota la puntuación, el tiempo de Largest Contentful Paint y la lista de los elementos más lentos que nombra la prueba. Esa lista es tu plan de trabajo. Corrige primero los elementos de arriba y después vuelve a probar. Si una corrección no cambia los números, deshazla y sigue adelante. Un proyecto de velocidad sin mediciones es solo una lista de opiniones."
+      ]
+    },
+    {
+      "heading": "Corrige primero las imágenes, porque suelen ser el problema",
+      "paragraphs": [
+        "En la mayoría de los sitios lentos de WordPress, las imágenes causan más retraso que cualquier otra cosa. Las fotos subidas directamente desde un teléfono o una cámara pueden pesar varios megabytes cada una, y una página con cinco de ellas pide al teléfono del visitante que descargue mucho más de lo que necesita.",
+        "Redimensiona cada imagen al tamaño en que realmente se muestra, comprímela antes de subirla y usa un formato moderno cuando tu sitio lo admita. Una imagen principal rara vez necesita ser más ancha que la pantalla que llena. Las miniaturas deberían ser miniaturas, no fotos a tamaño completo apretadas en un espacio pequeño. Fija una regla para el equipo: ninguna imagen se publica sin compresión. Para la rutina que mantiene sano todo el sitio, lee [Actualizaciones de plugins de WordPress sin romper tu sitio](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Cuenta lo que se ejecuta en cada página",
+      "paragraphs": [
+        "Cada plugin añade código, y cada fragmento de código cuesta tiempo. Muchos sitios de WordPress arrastran plugins que se instalaron para un trabajo, se usaron una vez y nunca se eliminaron. Otros cargan widgets de chat, scripts de seguimiento, deslizadores y ventanas emergentes en cada página, incluidas las páginas que nunca los usan.",
+        "Enumera cada plugin activo y haz una pregunta sobre cada uno: qué hace hoy por un visitante. Si la respuesta no está clara, desactívalo primero en una copia de prueba, prueba el sitio y elimínalo si nada se rompe. Haz lo mismo con los scripts: un widget de chat en la página de contacto es útil; el mismo widget en cada artículo del blog es un coste sin retorno. Menos piezas móviles significa menos cosas que ralentizar y menos cosas que romper."
+      ]
+    },
+    {
+      "heading": "Deja que la caché y el alojamiento hagan el trabajo pesado",
+      "paragraphs": [
+        "Una vez que el contenido está ordenado, la caché marca la mayor diferencia individual para los visitantes que vuelven. Un plugin de caché guarda una copia lista de cada página, para que el servidor no tenga que construirla desde cero en cada visita. Configúralo, comprueba que los formularios y los carritos siguen funcionando y déjalo en marcha.",
+        "El alojamiento importa igual. Un plan compartido muy barato que aloja cientos de sitios en un servidor siempre tendrá dificultades en los momentos de más actividad, por ordenado que esté el contenido. Si la prueba de velocidad sigue mostrando una respuesta lenta del servidor después de las correcciones de contenido, el alojamiento es lo siguiente que hay que cuestionar. Pregunta al proveedor qué incluye realmente el plan y compáralo con un plan pensado para sitios de empresas y no para sitios de aficionados."
+      ]
+    },
+    {
+      "heading": "Mantenlo rápido después de la corrección",
+      "paragraphs": [
+        "El trabajo de velocidad fracasa cuando se hace una vez y nunca se repite. Las páginas nuevas, las fotos nuevas y los plugins nuevos volverán a ralentizar el sitio en unos meses. Pon una comprobación mensual de velocidad en el calendario, junto a la rutina de actualizaciones: pasa las mismas dos páginas por la misma prueba, compara con los últimos números y corrige lo que se haya desviado.",
+        "Haz que la regla de las imágenes forme parte de la publicación, no un proyecto aparte. Quien suba una foto la comprime primero, siempre. Ese único hábito protege más velocidad que cualquier proyecto puntual de optimización. Un sitio rápido es un sitio mantenido, y el mantenimiento es sobre todo pequeños hábitos repetidos según un calendario."
+      ]
+    }
+  ],
+  "title": "Acelera un sitio de WordPress lento: una lista práctica",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
