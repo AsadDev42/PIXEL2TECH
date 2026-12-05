@@ -5,19 +5,19 @@
 There are 579 English source URLs: 338 non-blog URLs and 241 articles.
 English plus 9 translated languages are configured. The original 20-language objective is not complete: 10 further languages still need to be selected, configured and translated.
 
-Across the nine configured translation languages, 4617/5211 page-language combinations are present (88.6%); 594 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
+Across the nine configured translation languages, 4761/5211 page-language combinations are present (91.4%); 450 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
 
 | Language | Non-blog ready | Blog ready | Total ready | Missing |
 | --- | ---: | ---: | ---: | ---: |
-| Spanish (es) | 338/338 | 175/241 | 513 | 66 |
-| German (de) | 338/338 | 175/241 | 513 | 66 |
-| French (fr) | 338/338 | 175/241 | 513 | 66 |
-| Italian (it) | 338/338 | 175/241 | 513 | 66 |
-| Dutch (nl) | 338/338 | 175/241 | 513 | 66 |
-| Japanese (ja) | 338/338 | 175/241 | 513 | 66 |
-| Chinese (Hong Kong) (zh-HK) | 338/338 | 175/241 | 513 | 66 |
-| Russian (ru) | 338/338 | 175/241 | 513 | 66 |
-| Arabic (ar) | 338/338 | 175/241 | 513 | 66 |
+| Spanish (es) | 338/338 | 191/241 | 529 | 50 |
+| German (de) | 338/338 | 191/241 | 529 | 50 |
+| French (fr) | 338/338 | 191/241 | 529 | 50 |
+| Italian (it) | 338/338 | 191/241 | 529 | 50 |
+| Dutch (nl) | 338/338 | 191/241 | 529 | 50 |
+| Japanese (ja) | 338/338 | 191/241 | 529 | 50 |
+| Chinese (Hong Kong) (zh-HK) | 338/338 | 191/241 | 529 | 50 |
+| Russian (ru) | 338/338 | 191/241 | 529 | 50 |
+| Arabic (ar) | 338/338 | 191/241 | 529 | 50 |
 
 ## Current batch: 41 articles per language
 
