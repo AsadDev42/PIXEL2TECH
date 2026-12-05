@@ -1,0 +1,321 @@
+{
+  "cta": {
+    "body": "Stuur ons uw URL. Wij beoordelen uw belangrijkste templates en formulieren aan de hand van WCAG 2.2 niveau AA en geven u een geprioriteerde lijst met herstelpunten die u aan elke ontwikkelaar kunt overhandigen.",
+    "title": "Wilt u weten waar uw site staat voordat er een brief arriveert?"
+  },
+  "description": "Er bestaat geen vrijstelling voor kleine bedrijven, maar ook geen webregelgeving onder Titel III. Wat het DOJ zegt, wat de regel van 2024 dekt en wat u als eerste moet herstellen.",
+  "disclosure": "Dit artikel is algemene informatie, geen juridisch advies; als u een sommatiebrief of een rechtszaak heeft ontvangen, neem dan contact op met een advocaat. Pixel2Tech is een design- en ontwikkelstudio in Lahore, Pakistan, en biedt de websitediensten aan die hier worden besproken.",
+  "faqs": [
+    {
+      "a": "Nee. De inleiding voor kleine bedrijven van het DOJ zegt dat vrijwel alle soorten bedrijven die het publiek bedienen onder Titel III vallen, ongeacht hun omvang, en de webrichtlijnen van 2022 zeggen dat de ADA van toepassing is op goederen en diensten die op het web worden aangeboden. Wat niet bestaat, is een DOJ-regelgeving die een technische webstandaard voor particuliere bedrijven vaststelt, en daarom zijn de WCAG de werkbare maatstaf.",
+      "q": "Bestaat er een ADA-vrijstelling voor websites van kleine bedrijven?"
+    },
+    {
+      "a": "Nee. De regel is van toepassing op staats- en lokale overheden onder Titel II, waaronder districten met een speciaal doel, Amtrak en forensautoriteiten. Een voorlopige definitieve regel die op 20 april 2026 is gepubliceerd, heeft de nalevingsdata verschoven naar 26 april 2027 voor entiteiten met een bevolking van 50.000 of meer en naar 26 april 2028 voor kleinere entiteiten en overheden van speciale districten. Particuliere bedrijven vallen onder Titel III.",
+      "q": "Is de webtoegankelijkheidsregel van het DOJ uit 2024 van toepassing op particuliere bedrijven?"
+    },
+    {
+      "a": "Streef naar WCAG 2.2 niveau AA. Niveau AA is het niveau dat het DOJ in WCAG 2.1 heeft aangenomen voor staats- en lokale overheden, en content die voldoet aan WCAG 2.2 voldoet ook aan 2.1 en 2.0. Niveau AAA is zelden een realistisch doel voor een hele site. Begin met uw belangrijkste templates en de taken die klanten het vaakst moeten voltooien.",
+      "q": "Aan welk WCAG-niveau moet de website van een klein bedrijf voldoen?"
+    },
+    {
+      "a": "U moet er niet op vertrouwen. Een widget herstelt de onderliggende code en content niet, en in 2025 heeft de FTC een beschikking definitief gemaakt die accessiBe verplichtte 1 miljoen dollar te betalen, nadat zij had gesteld dat het bedrijf ten onrechte had beweerd dat zijn tool elke website WCAG-conform kon maken. De site zelf herstellen, en dat werk documenteren, is de aanpak die barrières daadwerkelijk vermindert.",
+      "q": "Beschermt een toegankelijkheidswidget mijn bedrijf tegen een ADA-rechtszaak?"
+    },
+    {
+      "a": "Neem contact op met een advocaat voordat u reageert of iets betaalt, en noteer elke deadline in de brief. Bewaar een gedateerd overzicht van de site, verzamel uw websitecontract en eventuele eerdere audits, en vraag uw webteam om de specifieke barrières te beoordelen die de brief beschrijft. Vermijd snelle oplossingen zoals overlays; plan gedocumenteerd herstel onder begeleiding van uw advocaat.",
+      "q": "Wat moet ik doen als ik een ADA-sommatiebrief over mijn website ontvang?"
+    },
+    {
+      "a": "De webrichtlijnen van het DOJ uit 2022 voor bedrijven stellen er geen vereiste voor, en er bestaat geen DOJ-webregelgeving voor particuliere bedrijven. Een verklaring is toch nuttig: het W3C raadt aan om uw standaard, bekende beperkingen en contactgegevens op te nemen, en het DOJ merkt op dat een manier om problemen te melden eigenaren helpt ze op te lossen. Vraag uw advocaat naar eventuele vereisten van de staat of uit contracten.",
+      "q": "Is een toegankelijkheidsverklaring wettelijk verplicht?"
+    }
+  ],
+  "heading": "Moet de website van een klein bedrijf ADA-conform zijn?",
+  "internalLinks": [
+    {
+      "label": "ADA-conformiteitschecklist voor Shopify",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Kosten van een website-redesign voor kleine bedrijven",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "WordPress vs. Webflow vs. Squarespace voor dienstverlenende bedrijven",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    { "label": "Checklist voor website-eigendom", "to": "/blog/website-ownership-checklist" },
+    { "label": "Diensten voor websiteontwikkeling", "to": "/services/website-development" }
+  ],
+  "intro": "Als uw bedrijf open is voor het publiek, is het standpunt van het Department of Justice dat de ADA dekt wat u online aanbiedt, en Titel III geldt ongeacht de bedrijfsgrootte. Maar geen DOJ-regelgeving stelt een technische webstandaard vast voor particuliere bedrijven, dus WCAG 2.1 of 2.2 niveau AA is het praktische doel.",
+  "keyTakeaways": [
+    "Titel III dekt bedrijven die open zijn voor het publiek, ongeacht de omvang, en volgens het DOJ omvat dit wat zij online aanbieden. Er bestaat geen vrijstelling voor kleine bedrijven.",
+    "Er bestaat ook geen DOJ-webregelgeving voor particuliere bedrijven. De regel uit 2024 die WCAG 2.1 niveau AA aannam, dekt staats- en lokale overheden, en een voorlopige definitieve regel van april 2026 heeft de deadlines daarvan verschoven naar 26 april 2027 en 26 april 2028.",
+    "WCAG 2.1 of 2.2 niveau AA is het praktische doel voor een bedrijfssite. Content die voldoet aan WCAG 2.2 voldoet ook aan 2.1 en 2.0.",
+    "Overlays garanderen geen naleving. In 2025 heeft de FTC een beschikking definitief gemaakt die accessiBe verplichtte 1 miljoen dollar te betalen vanwege claims dat zijn AI-tool elke website WCAG-conform kon maken.",
+    "Als u een sommatiebrief ontvangt, bel dan eerst een advocaat. Voer daarna een audit uit, herstel templates vóór content en bewaar een gedateerd overzicht van het werk."
+  ],
+  "keywords": [
+    "moet de website van mijn kleine bedrijf ada-conform zijn",
+    "ada-websiteconformiteit voor kleine bedrijven",
+    "vereisten voor websites onder ada titel iii",
+    "verlenging doj-webtoegankelijkheidsregel 2026",
+    "wcag 2.1 aa voor de website van een klein bedrijf",
+    "wat te doen bij een ada-sommatiebrief over uw website",
+    "maken toegankelijkheidswidgets een website ada-conform",
+    "ftc-beschikking over accessibe"
+  ],
+  "kind": "article",
+  "nav": "Moet de site van een klein bedrijf ADA-conform zijn?",
+  "path": "/blog/ada-website-compliance-small-business",
+  "sections": [
+    {
+      "definition": "Als uw bedrijf open is voor het publiek, is het standpunt van het Department of Justice dat de ADA dekt wat u op uw website aanbiedt, en Titel III geldt ongeacht de bedrijfsgrootte. Maar geen DOJ-regelgeving stelt een technische webstandaard vast voor particuliere bedrijven, dus WCAG 2.1 of 2.2 niveau AA is het praktische doel, geen juridische checklist.",
+      "heading": "Moet de website van een klein bedrijf ADA-conform zijn?",
+      "paragraphs": [
+        "Dat antwoord frustreert mensen, omdat het geen duidelijk ja of nee is. De praktische versie: het juridische risico is reëel, het DOJ heeft bedrijven verteld dat zij zelf mogen kiezen hoe zij hun sites toegankelijk maken, en de maatstaf die vrijwel iedereen gebruikt, zijn de Web Content Accessibility Guidelines.",
+        "Wat de omvang betreft, zegt de [ADA-inleiding voor kleine bedrijven](https://www.ada.gov/resources/title-iii-primer/) van het DOJ dat vrijwel alle soorten bedrijven die het publiek bedienen onder Titel III vallen, ongeacht de omvang van het bedrijf. De omvang beïnvloedt wel sommige verplichtingen voor fysieke locaties, waar de norm 'redelijkerwijs haalbaar' voor het verwijderen van barrières afhangt van de omvang en middelen van een bedrijf. Het creëert geen vrijstelling."
+      ]
+    },
+    {
+      "definition": "De webtoegankelijkheidsregel van het DOJ uit 2024 is van toepassing op staats- en lokale overheden onder Titel II, niet op particuliere bedrijven onder Titel III.",
+      "heading": "Titel II vs. Titel III: wie de DOJ-webregel van 2024 dekt",
+      "paragraphs": [
+        "In 2024 nam het DOJ WCAG 2.1 niveau AA aan als de technische standaard voor de webcontent en mobiele apps van staats- en lokale overheden. De [samenvatting van de regel op ADA.gov](https://www.ada.gov/resources/2024-03-08-web-rule/) zegt dat deze van toepassing is op alle staats- en lokale overheden, inclusief hun agentschappen en afdelingen, evenals districten met een speciaal doel, Amtrak en andere forensautoriteiten.",
+        "Op 20 april 2026 publiceerde het DOJ een voorlopige definitieve regel in het Federal Register (document 2026-07663) die de nalevingsdata heeft verschoven. Per september 2026 zijn deze als volgt:"
+      ],
+      "subsections": [
+        {
+          "heading": "Waarom een particulier bedrijf toch moet opletten",
+          "paragraphs": [
+            "De regel laat zien welke standaard het DOJ koos toen het wél een webregelgeving opstelde: WCAG 2.1 niveau AA. Als u beslist waarnaar u moet bouwen, is dat een sterk signaal. En als u verkoopt aan staats- of lokale overheidsinstanties, kunnen hun eigen verplichtingen bepalen wat zij van uw deliverables vragen."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Nalevingsdata van de webregel onder Titel II (per september 2026)",
+        "headers": ["Wie", "Oorspronkelijke datum", "Datum na de verlenging van april 2026"],
+        "rows": [
+          [
+            "Staats- en lokale overheden met een totale bevolking van 50.000 of meer",
+            "24 april 2026",
+            "26 april 2027"
+          ],
+          [
+            "Overheidsinstanties met een totale bevolking van minder dan 50.000, en overheden van speciale districten",
+            "26 april 2027",
+            "26 april 2028"
+          ],
+          [
+            "Particuliere bedrijven (Titel III)",
+            "Niet gedekt door deze regel",
+            "Niet gedekt door deze regel"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Slecht kleurcontrast waardoor tekst moeilijk te lezen is.",
+        "Kleur die als enige middel wordt gebruikt om informatie over te brengen.",
+        "Afbeeldingen zonder tekstatternatieven (alt-tekst).",
+        "Video's zonder ondertiteling.",
+        "Online formulieren zonder juiste labels en foutindicatoren.",
+        "Navigatie die alleen met een muis werkt, niet met een toetsenbord."
+      ],
+      "definition": "De richtlijnen van maart 2022 zeggen dat bedrijven die open zijn voor het publiek hun online goederen en diensten toegankelijk moeten maken, maar de methode aan hen overlaten.",
+      "heading": "Wat de richtlijnen van het DOJ uit 2022 van particuliere bedrijven vragen",
+      "paragraphs": [
+        "De [richtlijnen van het DOJ over webtoegankelijkheid en de ADA](https://www.ada.gov/resources/web-guidance/), gedateerd 18 maart 2022, zeggen dat het Department consequent het standpunt heeft ingenomen dat de vereisten van de ADA van toepassing zijn op alle goederen en diensten die publieke voorzieningen aanbieden, inclusief die op het web.",
+        "Er staat ook dat het Department geen regelgeving heeft die gedetailleerde normen vaststelt, en dat bedrijven momenteel zelf mogen kiezen hoe zij hun online aanbod toegankelijk maken. Het verwijst naar bestaande technische normen, de WCAG en de federale Section 508-normen, als nuttige leidraad, en somt de soorten barrières op die het voor ogen heeft:"
+      ]
+    },
+    {
+      "definition": "De WCAG zijn de standaard waarnaar de richtlijnen van het DOJ verwijzen, en niveau AA is het niveau dat het DOJ aannam toen het zijn Titel II-regel opstelde.",
+      "heading": "Waarom WCAG 2.1 of 2.2 niveau AA toch het praktische doel is",
+      "paragraphs": [
+        "De WCAG definiëren drie conformiteitsniveaus: A (laagste), AA en AAA (hoogste). [WCAG 2.2](https://www.w3.org/TR/WCAG22/) is een W3C-aanbeveling; de huidige versie is gedateerd 12 december 2024, en content die voldoet aan WCAG 2.2 voldoet ook aan 2.1 en 2.0. Bouwen volgens 2.2 niveau AA dekt dus de 2.1 niveau AA-standaard in de Titel II-regel, met ruimte over.",
+        "Twee voorbeelden van wat AA in de praktijk betekent. Tekst van normale grootte heeft een contrastverhouding van ten minste 4,5:1 nodig ten opzichte van de achtergrond. En volgens het nieuwe criterium voor doelgrootte in WCAG 2.2 moeten klikbare doelen over het algemeen ten minste 24 bij 24 CSS-pixels groot zijn, met vermelde uitzonderingen zoals links in een zin."
+      ]
+    },
+    {
+      "definition": "De meeste toegankelijkheidsproblemen op sites van kleine bedrijven komen voort uit een handvol template- en contentproblemen die een basiscontrole kan vinden.",
+      "heading": "Waar sites van kleine bedrijven meestal tekortschieten",
+      "paragraphs": [
+        "De [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) van het W3C zijn een goede eerste controle die u in elke browser kunt uitvoeren: paginatitels, alt-tekst, koppen, contrast, tekst vergroten, toetsenbordtoegang en zichtbare focus, formulieren en fouten, bewegende of flitsende content, ondertiteling en basisstructuur. Het W3C is duidelijk dat een pagina deze controles kan doorstaan en toch aanzienlijke barrières kan hebben, dus behandel ze als een startpunt, niet als een oordeel.",
+        "Sla de onderdelen niet over die andere bedrijven hebben gebouwd. Boekingswidgets, chatpop-ups, ingesloten kaarten, reviewcarrousels en betaalformulieren verschijnen allemaal op uw pagina's, en klanten ervaren ze als onderdeel van uw site. Neem ze op in de tests en vraag elke leverancier om zijn toegankelijkheidsdocumentatie voordat u verlengt."
+      ],
+      "table": {
+        "caption": "Veelvoorkomende problemen en hun oplossingen",
+        "headers": ["Gebied", "Typisch probleem", "Oplossing"],
+        "rows": [
+          [
+            "Formulieren",
+            "Placeholdertekst in plaats van labels; fouten alleen in het rood weergegeven",
+            "Zichtbare labels, foutmeldingen in tekst, een verzendknop die u met het toetsenbord kunt bereiken"
+          ],
+          [
+            "Afbeeldingen",
+            "Ontbrekende alt-tekst of bestandsnamen als alt-tekst; woorden die in afbeeldingen zijn gebakken",
+            "Beschrijf betekenisvolle afbeeldingen, markeer decoratieve als decoratief, gebruik echte tekst"
+          ],
+          [
+            "Contrast",
+            "Lichtgrijze tekst op wit; tekst over drukke foto's",
+            "Haal 4,5:1 voor normale tekst; voeg een overlay toe achter tekst op afbeeldingen"
+          ],
+          [
+            "Toetsenbord",
+            "Menu's, sliders of pop-ups die niet zonder muis kunnen worden bereikt of gesloten",
+            "Test elk interactief element met Tab, Enter en Escape"
+          ],
+          [
+            "Video",
+            "Geen ondertiteling bij uitleg- of testimonialvideo's",
+            "Voeg nauwkeurige ondertiteling toe en controleer automatisch gegenereerde ondertiteling vóór publicatie"
+          ],
+          [
+            "Pdf's",
+            "Gescande menu's, prijslijsten of intakeformulieren",
+            "Publiceer de content als HTML-pagina's, of als getagde, toegankelijke pdf's"
+          ],
+          [
+            "Koppen",
+            "Tekst die is opgemaakt om op koppen te lijken, maar niet als kop is gemarkeerd",
+            "Gebruik echte kopniveaus, in de juiste volgorde"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Geen enkele widget kan naleving garanderen, en de FTC is al opgetreden tegen een leverancier omdat die beweerde dat zijn AI-tool elke website WCAG-conform kon maken.",
+      "heading": "Maken toegankelijkheidswidgets u conform? Wat de FTC-beschikking over accessiBe betekent",
+      "paragraphs": [
+        "Toegankelijkheidsoverlays voegen een werkbalk of script toe dat problemen automatisch probeert op te lossen. In januari 2025 [kondigde de FTC een voorgestelde beschikking aan](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-order-requires-online-marketer-pay-1-million-deceptive-claims-its-ai-product-could-make-websites) die accessiBe, dat een plug-in genaamd accessWidget verkoopt, verplichtte 1 miljoen dollar te betalen. De FTC stelde dat accessiBe ten onrechte had beweerd dat zijn product elke website conform de WCAG kon maken, en dat het artikelen en reviews van derden zo had opgemaakt dat ze op onafhankelijke meningen leken.",
+        "In april 2025 stemde de Commissie met 3-0 om [de definitieve beschikking goed te keuren](https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million). Deze verbiedt het bedrijf te beweren dat zijn geautomatiseerde producten elke website WCAG-conform kunnen maken, of deze in de loop van de tijd conform kunnen houden, tenzij het bewijs heeft om die claims te onderbouwen.",
+        "De les voor een bedrijfseigenaar: marketingclaims over automatische naleving kunnen ver vooruitlopen op wat een product daadwerkelijk doet. Herstel de templates en content van de site zelf. Als u een tool gebruikt, behandel deze dan als een extra voor sommige gebruikers, niet als een juridisch schild."
+      ]
+    },
+    {
+      "bullets": [
+        "Negeer de brief niet, en reageer of betaal niets voordat u met een advocaat heeft gesproken.",
+        "Noteer elke deadline in de brief en deel deze met uw advocaat.",
+        "Bewaar een gedateerd overzicht van de site zoals deze vandaag is, zoals screenshots van de pagina's die de brief noemt.",
+        "Verzamel uw gegevens: wie de site heeft gebouwd, het contract, eventuele eerdere audits en eventuele toegankelijkheidsverklaringen.",
+        "Vraag uw webteam om een snelle beoordeling van de specifieke barrières die de brief beschrijft.",
+        "Installeer geen overlay als snelle oplossing; het is onwaarschijnlijk dat deze de problemen oplost die de brief opsomt.",
+        "Controleer of uw bedrijfsverzekering dit soort claims dekt.",
+        "Plan samen met uw advocaat herstel dat u kunt documenteren."
+      ],
+      "definition": "Behandel een ADA-sommatiebrief eerst als een juridische kwestie en daarna pas als een websiteproject. Praat met een advocaat voordat u reageert.",
+      "heading": "Een sommatiebrief ontvangen? Wat u in de eerste week moet doen",
+      "paragraphs": ["Een rustige eerste week ziet er meestal zo uit:"],
+      "subsections": [
+        {
+          "heading": "Een herinnering over advies",
+          "paragraphs": [
+            "Dit gedeelte is algemene informatie. Alleen een advocaat die uw situatie en jurisdictie kent, kan u adviseren over hoe u moet reageren, wat u moet zeggen en of u moet schikken."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Begin bij een audit met het contact- of boekingsproces, niet met de homepage. Probeer het alleen met het toetsenbord te voltooien, en daarna nog eens met een ingeschakelde schermlezer. Als u op die manier geen aanvraag kunt verzenden, herstel dat dan eerst, want dat is de taak waarvoor uw klanten kwamen en die een klacht het meest waarschijnlijk zal beschrijven.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Herstel eerst de onderdelen die zich herhalen. Een templateherstel corrigeert elke pagina die daarop is gebouwd, terwijl een contentherstel één pagina corrigeert.",
+      "heading": "Een realistisch herstelplan: audit, templates, content, monitoring",
+      "paragraphs": [
+        "Bewaar een gedateerd overzicht van wat u heeft gevonden, wat u heeft hersteld en wanneer. Het helpt u de voortgang bij te houden, en uw advocaat wil het mogelijk zien.",
+        "Over de kosten is één detail een vraag aan uw accountant waard. De inleiding voor kleine bedrijven van het DOJ beschrijft een Disabled Access Credit voor bedrijven met 30 of minder fulltime medewerkers of met een totale omzet van 1 miljoen dollar of minder in het vorige belastingjaar. Of uw websitewerk daarvoor in aanmerking komt, is een belastingvraag, dus vraag het voordat u aanneemt dat dit zo is."
+      ],
+      "subsections": [
+        {
+          "heading": "1. Audit",
+          "paragraphs": [
+            "Combineer een geautomatiseerde scan met handmatig testen met toetsenbord en schermlezer op uw belangrijkste templates en uw belangrijkste taken: contact met u opnemen, boeken, kopen of solliciteren. Geautomatiseerde tools kunnen zaken als of alt-tekst betekenisvol is of of de foutmeldingen van een formulier begrijpelijk zijn niet beoordelen, dus het handmatige deel is niet optioneel."
+          ]
+        },
+        {
+          "heading": "2. Herstel templates en componenten",
+          "paragraphs": [
+            "Header, navigatie, footer, formulieren, knoppen, pop-ups en paginatemplates. Deze herstellingen gelden voor de hele site en geven u de meeste vooruitgang per uur."
+          ]
+        },
+        {
+          "heading": "3. Herstel content",
+          "paragraphs": [
+            "Alt-tekst, kopvolgorde, linktekst, ondertiteling en pdf's. Train wie content publiceert, zodat nieuwe pagina's niet dezelfde problemen terugbrengen."
+          ]
+        },
+        {
+          "heading": "4. Monitor",
+          "paragraphs": [
+            "Test opnieuw na elke ontwerpwijziging of nieuwe plug-in, en beoordeel regelmatig een steekproef van nieuwe content."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Een toezegging aan toegankelijkheid voor mensen met een beperking.",
+        "De standaard die u toepast, zoals WCAG 2.2.",
+        "Contactgegevens voor mensen die problemen ondervinden.",
+        "Bekende beperkingen, beschreven in gewone taal.",
+        "De maatregelen die u heeft genomen om toegankelijkheid te ondersteunen."
+      ],
+      "definition": "Een toegankelijkheidsverklaring vertelt bezoekers naar welke standaard u streeft, wat u weet dat nog niet werkt, en hoe zij u voor hulp kunnen bereiken.",
+      "heading": "Toegankelijkheidsverklaringen: wat u moet opnemen en wat u niet moet beloven",
+      "paragraphs": [
+        "De richtlijnen van het W3C over [toegankelijkheidsverklaringen](https://www.w3.org/WAI/planning/statements/) raden aan het volgende op te nemen:"
+      ],
+      "subsections": [
+        {
+          "heading": "Beloof niet te veel",
+          "paragraphs": [
+            "Claim geen volledige naleving, tenzij een audit dat onderbouwt. 'Wij streven ernaar te voldoen aan WCAG 2.2 niveau AA en werken aan de hieronder vermelde problemen' is eerlijk. 'Deze site is 100% ADA-conform' is een belofte die u mogelijk niet kunt waarmaken. De richtlijnen van het DOJ uit 2022 merken ook op dat het publiek een manier geven om toegankelijkheidsproblemen te melden website-eigenaren helpt ze op te lossen, dus maak de contactroute gemakkelijk te vinden."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Toegankelijkheid inbouwen in uw volgende redesign of platformkeuze",
+      "paragraphs": [
+        "Toegankelijkheid is het goedkoopst wanneer het deel uitmaakt van de opdracht. Zet WCAG 2.2 niveau AA in uw vereisten, vraag leveranciers hoe zij testen, en neem het op als een aparte post. Onze gids over [kosten van een website-redesign](/blog/website-redesign-cost-small-business) laat zien waar het in het budget past, en onze [platformvergelijking](/blog/wordpress-vs-webflow-vs-squarespace-service-business) behandelt hoe WordPress, Webflow en Squarespace hierop van invloed zijn. Als u op Shopify verkoopt, zie dan onze [ADA-conformiteitschecklist voor Shopify](/blog/shopify-ada-compliance-checklist).",
+        "Stel bij het vergelijken van thema's, templates of bureaus dezelfde drie vragen: naar welke WCAG-versie en welk niveau zij bouwen, hoe zij testen (alleen geautomatiseerd, of ook handmatige toetsenbord- en schermlezercontroles), en wat er gebeurt wanneer uw team na de lancering content toevoegt. Vage antwoorden op de tweede vraag betekenen meestal dat toegankelijkheid niet in de scope is opgenomen.",
+        "Het team voor [websiteontwikkeling](/services/website-development) van Pixel2Tech kan uw belangrijkste templates en formulieren beoordelen aan de hand van WCAG 2.2 niveau AA en herstellen wat wij vinden, in samenwerking met uw advocaat als er al een brief is gearriveerd."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.ada.gov/resources/web-guidance/",
+      "label": "ADA.gov: Richtlijnen over webtoegankelijkheid en de ADA (maart 2022)"
+    },
+    {
+      "href": "https://www.ada.gov/resources/2024-03-08-web-rule/",
+      "label": "ADA.gov: Informatieblad over de Titel II-regel van 2024 voor web en mobiele apps"
+    },
+    {
+      "href": "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+      "label": "Federal Register: Verlenging van nalevingsdata (voorlopige definitieve regel, 20 april 2026)"
+    },
+    {
+      "href": "https://www.ada.gov/resources/title-iii-primer/",
+      "label": "ADA.gov: ADA Update, een inleiding voor kleine bedrijven"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "href": "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million",
+      "label": "FTC: Definitieve beschikking die accessiBe verplicht 1 miljoen dollar te betalen (april 2025)"
+    }
+  ],
+  "title": "Moet de website van een klein bedrijf ADA-conform zijn?",
+  "translatedAt": "2026-12-05",
+  "translationMethod": "machine"
+}

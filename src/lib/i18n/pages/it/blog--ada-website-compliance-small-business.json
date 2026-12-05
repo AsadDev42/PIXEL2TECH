@@ -1,0 +1,324 @@
+{
+  "cta": {
+    "body": "Inviaci il tuo URL. Verificheremo i tuoi template e moduli principali rispetto al livello AA delle WCAG 2.2 e ti daremo un elenco di correzioni in ordine di priorità che potrai consegnare a qualsiasi sviluppatore.",
+    "title": "Vuoi sapere a che punto è il tuo sito prima che arrivi una lettera?"
+  },
+  "description": "Non esiste un'esenzione per le piccole imprese, ma nemmeno un regolamento web del Titolo III. Cosa dice il DOJ, cosa copre la norma del 2024 e cosa correggere per primo.",
+  "disclosure": "Questo articolo offre informazioni generali e non costituisce consulenza legale; se hai ricevuto una lettera di diffida o una causa, rivolgiti a un avvocato. Pixel2Tech è uno studio di design e sviluppo con sede a Lahore, in Pakistan, e offre i servizi per siti web di cui si parla qui.",
+  "faqs": [
+    {
+      "a": "No. La guida introduttiva del DOJ per le piccole imprese afferma che quasi tutti i tipi di imprese che servono il pubblico sono coperti dal Titolo III a prescindere dalle loro dimensioni, e le sue indicazioni web del 2022 affermano che l'ADA si applica ai beni e servizi offerti sul web. Ciò che non esiste è un regolamento del DOJ che stabilisca uno standard tecnico web per le imprese private, ed è per questo che le WCAG sono il riferimento di lavoro.",
+      "q": "Esiste un'esenzione ADA per i siti web delle piccole imprese?"
+    },
+    {
+      "a": "No. Si applica ai governi statali e locali ai sensi del Titolo II, compresi i distretti con finalità speciali, Amtrak e le autorità per il trasporto pendolare. Una norma finale provvisoria pubblicata il 20 aprile 2026 ha spostato le sue date di conformità al 26 aprile 2027 per gli enti con popolazione pari o superiore a 50.000 abitanti e al 26 aprile 2028 per gli enti più piccoli e i governi di distretti speciali. Le imprese private rientrano nel Titolo III.",
+      "q": "La norma sull'accessibilità web del DOJ del 2024 si applica alle imprese private?"
+    },
+    {
+      "a": "Punta al livello AA delle WCAG 2.2. Il livello AA è quello che il DOJ ha adottato, nelle WCAG 2.1, per i governi statali e locali, e i contenuti conformi alle WCAG 2.2 sono conformi anche alle 2.1 e alle 2.0. Il livello AAA è raramente un obiettivo realistico per un intero sito. Parti dai tuoi template principali e dalle attività che i clienti devono completare più spesso.",
+      "q": "Quale livello WCAG dovrebbe rispettare il sito web di una piccola impresa?"
+    },
+    {
+      "a": "Non dovresti farci affidamento. Un widget non corregge il codice e i contenuti sottostanti, e nel 2025 la FTC ha reso definitivo un ordine che impone ad accessiBe di pagare 1 milione di dollari dopo aver sostenuto che aveva falsamente affermato che il suo strumento poteva rendere qualsiasi sito web conforme alle WCAG. Correggere il sito stesso, e documentare quel lavoro, è l'approccio che riduce davvero le barriere.",
+      "q": "Un widget di accessibilità proteggerà la mia impresa da una causa ADA?"
+    },
+    {
+      "a": "Contatta un avvocato prima di rispondere o pagare qualsiasi cosa, e annota ogni scadenza indicata nella lettera. Conserva una registrazione datata del sito, raccogli il contratto del sito web ed eventuali verifiche passate, e chiedi al tuo team web di esaminare le barriere specifiche descritte nella lettera. Evita soluzioni rapide come gli overlay; pianifica una correzione documentata con la guida del tuo avvocato.",
+      "q": "Cosa devo fare se ricevo una lettera di diffida ADA per il sito web?"
+    },
+    {
+      "a": "Le indicazioni web del DOJ del 2022 per le imprese non ne stabiliscono l'obbligo, e non esiste un regolamento web del DOJ per le imprese private. Una dichiarazione resta comunque utile: il W3C raccomanda di includere il tuo standard, le limitazioni note e i recapiti, e il DOJ osserva che un modo per segnalare i problemi aiuta i proprietari a correggerli. Chiedi al tuo avvocato eventuali requisiti statali o contrattuali.",
+      "q": "Una dichiarazione di accessibilità è obbligatoria per legge?"
+    }
+  ],
+  "heading": "Il sito web di una piccola impresa deve essere conforme all'ADA?",
+  "internalLinks": [
+    {
+      "label": "Checklist di conformità ADA per Shopify",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Costo di un restyling del sito web per le piccole imprese",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "WordPress, Webflow e Squarespace a confronto per le imprese di servizi",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Checklist sulla proprietà del sito web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    { "label": "Servizi di sviluppo di siti web", "to": "/services/website-development" }
+  ],
+  "intro": "Se la tua impresa è aperta al pubblico, secondo il Dipartimento di Giustizia l'ADA copre ciò che offri online, e il Titolo III si applica a prescindere dalle dimensioni. Ma nessun regolamento del DOJ stabilisce uno standard tecnico web per le imprese private, quindi il livello AA delle WCAG 2.1 o 2.2 è l'obiettivo pratico.",
+  "keyTakeaways": [
+    "Il Titolo III copre le imprese aperte al pubblico a prescindere dalle dimensioni, e secondo il DOJ questo include ciò che offrono online. Non esiste un'esenzione per le piccole imprese.",
+    "Non esiste nemmeno un regolamento web del DOJ per le imprese private. La norma del 2024 che ha adottato il livello AA delle WCAG 2.1 copre i governi statali e locali, e una norma finale provvisoria dell'aprile 2026 ha spostato le sue scadenze al 26 aprile 2027 e al 26 aprile 2028.",
+    "Il livello AA delle WCAG 2.1 o 2.2 è l'obiettivo pratico per un sito aziendale. I contenuti che rispettano le WCAG 2.2 rispettano anche le 2.1 e le 2.0.",
+    "Gli overlay non garantiscono la conformità. Nel 2025 la FTC ha reso definitivo un ordine che impone ad accessiBe di pagare 1 milione di dollari per le affermazioni secondo cui il suo strumento di IA poteva rendere qualsiasi sito web conforme alle WCAG.",
+    "Se ricevi una lettera di diffida, chiama prima un avvocato. Poi fai una verifica, correggi i template prima dei contenuti e conserva una registrazione datata del lavoro."
+  ],
+  "keywords": [
+    "il sito della mia piccola impresa deve essere conforme all'ada",
+    "conformità ada del sito web per le piccole imprese",
+    "requisiti web del titolo iii dell'ada",
+    "proroga 2026 della norma sull'accessibilità web del doj",
+    "wcag 2.1 aa per il sito di una piccola impresa",
+    "cosa fare con una lettera di diffida ada per il sito web",
+    "i widget di accessibilità rendono un sito conforme all'ada",
+    "ordine della ftc su accessibe"
+  ],
+  "kind": "article",
+  "nav": "Il sito di una piccola impresa deve essere conforme all'ADA?",
+  "path": "/blog/ada-website-compliance-small-business",
+  "sections": [
+    {
+      "definition": "Se la tua impresa è aperta al pubblico, secondo il Dipartimento di Giustizia (Department of Justice) l'ADA copre ciò che offri sul tuo sito web, e il Titolo III si applica a prescindere dalle dimensioni dell'impresa. Ma nessun regolamento del DOJ stabilisce uno standard tecnico web per le imprese private, quindi il livello AA delle WCAG 2.1 o 2.2 è l'obiettivo pratico, non una checklist legale.",
+      "heading": "Il sito web di una piccola impresa deve essere conforme all'ADA?",
+      "paragraphs": [
+        "Questa risposta frustra le persone perché non è un sì o un no netto. La versione pratica: il rischio legale è reale, il DOJ ha detto alle imprese che possono scegliere come rendere accessibili i loro siti, e il riferimento che quasi tutti usano sono le Web Content Accessibility Guidelines (linee guida per l'accessibilità dei contenuti web).",
+        "Quanto alle dimensioni, la [guida introduttiva all'ADA per le piccole imprese](https://www.ada.gov/resources/title-iii-primer/) del DOJ afferma che quasi tutti i tipi di imprese che servono il pubblico sono coperti dal Titolo III, a prescindere dalle dimensioni dell'impresa. Le dimensioni incidono su alcuni obblighi relativi ai locali fisici, dove lo standard della «rimozione prontamente realizzabile» delle barriere dipende dalle dimensioni e dalle risorse dell'impresa. Non creano però un'esenzione."
+      ]
+    },
+    {
+      "definition": "La norma sull'accessibilità web del DOJ del 2024 si applica ai governi statali e locali ai sensi del Titolo II, non alle imprese private ai sensi del Titolo III.",
+      "heading": "Titolo II e Titolo III: chi copre la norma web del DOJ del 2024",
+      "paragraphs": [
+        "Nel 2024 il DOJ ha adottato il livello AA delle WCAG 2.1 come standard tecnico per i contenuti web e le app mobili dei governi statali e locali. La [sintesi della norma su ADA.gov](https://www.ada.gov/resources/2024-03-08-web-rule/) afferma che si applica a tutti i governi statali e locali, comprese le loro agenzie e i loro dipartimenti, oltre che ai distretti con finalità speciali, ad Amtrak e ad altre autorità per il trasporto pendolare.",
+        "Il 20 aprile 2026 il DOJ ha pubblicato nel Federal Register una norma finale provvisoria (documento 2026-07663) che ha spostato le date di conformità. A settembre 2026, le date sono le seguenti:"
+      ],
+      "subsections": [
+        {
+          "heading": "Perché un'impresa privata dovrebbe comunque prestare attenzione",
+          "paragraphs": [
+            "La norma mostra quale standard ha scelto il DOJ quando ha effettivamente scritto un regolamento web: il livello AA delle WCAG 2.1. Se stai decidendo rispetto a cosa costruire, è un segnale forte. E se vendi a enti governativi statali o locali, i loro obblighi possono influire su ciò che ti chiedono nei deliverable."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Date di conformità della norma web del Titolo II (a settembre 2026)",
+        "headers": ["Chi", "Data originale", "Data dopo la proroga di aprile 2026"],
+        "rows": [
+          [
+            "Governi statali e locali con una popolazione totale di 50.000 abitanti o più",
+            "24 aprile 2026",
+            "26 aprile 2027"
+          ],
+          [
+            "Enti pubblici con una popolazione totale inferiore a 50.000 abitanti e governi di distretti speciali",
+            "26 aprile 2027",
+            "26 aprile 2028"
+          ],
+          [
+            "Imprese private (Titolo III)",
+            "Non coperte da questa norma",
+            "Non coperte da questa norma"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Scarso contrasto cromatico che rende il testo difficile da leggere.",
+        "Colore usato da solo per trasmettere informazioni.",
+        "Immagini senza alternative testuali (testo alternativo).",
+        "Video senza sottotitoli.",
+        "Moduli online senza etichette adeguate e indicatori di errore.",
+        "Navigazione che funziona solo con il mouse, non con la tastiera."
+      ],
+      "definition": "Le indicazioni del marzo 2022 affermano che le imprese aperte al pubblico devono rendere accessibili i loro beni e servizi online, ma lasciano a loro la scelta del metodo.",
+      "heading": "Cosa chiedono alle imprese private le indicazioni del DOJ del 2022",
+      "paragraphs": [
+        "Le [indicazioni del DOJ sull'accessibilità web e l'ADA](https://www.ada.gov/resources/web-guidance/), datate 18 marzo 2022, affermano che il Dipartimento ha costantemente sostenuto che i requisiti dell'ADA si applicano a tutti i beni e servizi che le strutture aperte al pubblico offrono, compresi quelli offerti sul web.",
+        "Affermano anche che il Dipartimento non ha un regolamento che stabilisca standard dettagliati e che le imprese possono attualmente scegliere come rendere accessibili le loro offerte online. Indicano come orientamento utile gli standard tecnici esistenti, le WCAG e gli standard federali della Section 508, ed elencano i tipi di barriere a cui pensano:"
+      ]
+    },
+    {
+      "definition": "Le WCAG sono lo standard a cui rimandano le indicazioni del DOJ, e il livello AA è quello che il DOJ ha adottato quando ha scritto la sua norma del Titolo II.",
+      "heading": "Perché il livello AA delle WCAG 2.1 o 2.2 resta l'obiettivo pratico",
+      "paragraphs": [
+        "Le WCAG definiscono tre livelli di conformità: A (il più basso), AA e AAA (il più alto). Le [WCAG 2.2](https://www.w3.org/TR/WCAG22/) sono una Raccomandazione W3C; la versione attuale è datata 12 dicembre 2024, e i contenuti conformi alle WCAG 2.2 sono conformi anche alle 2.1 e alle 2.0. Costruire secondo il livello AA delle 2.2 copre quindi, con margine, lo standard AA delle 2.1 previsto dalla norma del Titolo II.",
+        "Due esempi di cosa significa AA in pratica. Il testo di dimensioni normali richiede un rapporto di contrasto di almeno 4,5:1 rispetto allo sfondo. E secondo il nuovo criterio sulle dimensioni dei target delle WCAG 2.2, gli elementi cliccabili devono in genere misurare almeno 24 per 24 pixel CSS, con eccezioni elencate, come i link all'interno di una frase."
+      ]
+    },
+    {
+      "definition": "La maggior parte dei problemi di accessibilità sui siti delle piccole imprese deriva da una manciata di problemi di template e di contenuti che una verifica di base può individuare.",
+      "heading": "Dove i siti delle piccole imprese di solito non superano i controlli",
+      "paragraphs": [
+        "Gli [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) del W3C sono un buon primo passaggio che puoi eseguire in qualsiasi browser: titoli delle pagine, testo alternativo, intestazioni, contrasto, ridimensionamento del testo, accesso da tastiera e focus visibile, moduli ed errori, contenuti in movimento o lampeggianti, sottotitoli e struttura di base. Il W3C chiarisce che una pagina può superare questi controlli e avere comunque barriere significative, quindi considerali un punto di partenza, non un verdetto.",
+        "Non saltare le parti realizzate da altre aziende. Widget di prenotazione, popup di chat, mappe incorporate, caroselli di recensioni e moduli di pagamento compaiono tutti sulle tue pagine, e i clienti li percepiscono come parte del tuo sito. Includili nei test e chiedi a ciascun fornitore la sua documentazione sull'accessibilità prima di rinnovare."
+      ],
+      "table": {
+        "caption": "Problemi comuni e relative correzioni",
+        "headers": ["Area", "Problema tipico", "Correzione"],
+        "rows": [
+          [
+            "Moduli",
+            "Testo segnaposto al posto delle etichette; errori mostrati solo in rosso",
+            "Etichette visibili, messaggi di errore in testo, un pulsante di invio raggiungibile da tastiera"
+          ],
+          [
+            "Immagini",
+            "Testo alternativo mancante o nomi di file come testo alternativo; parole incorporate nelle immagini",
+            "Descrivi le immagini significative, marca quelle decorative come decorative, usa testo reale"
+          ],
+          [
+            "Contrasto",
+            "Testo grigio chiaro su bianco; testo sopra foto molto ricche di dettagli",
+            "Rispetta 4,5:1 per il testo normale; aggiungi una sovrapposizione dietro il testo sulle immagini"
+          ],
+          [
+            "Tastiera",
+            "Menu, slider o popup che non si possono raggiungere o chiudere senza mouse",
+            "Testa ogni elemento interattivo con Tab, Invio ed Esc"
+          ],
+          [
+            "Video",
+            "Nessun sottotitolo nei video esplicativi o di testimonianza",
+            "Aggiungi sottotitoli accurati e rivedi quelli generati automaticamente prima di pubblicare"
+          ],
+          [
+            "PDF",
+            "Menu, listini prezzi o moduli di raccolta dati scansionati",
+            "Pubblica i contenuti come pagine HTML, oppure come PDF con tag e accessibili"
+          ],
+          [
+            "Intestazioni",
+            "Testo stilizzato per sembrare un'intestazione ma non marcato come tale",
+            "Usa veri livelli di intestazione, in ordine"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Nessun widget può garantire la conformità, e la FTC ha già agito contro un fornitore per aver affermato che il suo strumento di IA poteva rendere qualsiasi sito web conforme alle WCAG.",
+      "heading": "I widget di accessibilità ti rendono conforme? Cosa significa l'ordine della FTC su accessiBe",
+      "paragraphs": [
+        "Gli overlay di accessibilità aggiungono una barra degli strumenti o uno script che cerca di correggere i problemi automaticamente. Nel gennaio 2025 la FTC ha [annunciato un ordine proposto](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-order-requires-online-marketer-pay-1-million-deceptive-claims-its-ai-product-could-make-websites) che imponeva ad accessiBe, che vende un plug-in chiamato accessWidget, di pagare 1 milione di dollari. La FTC ha sostenuto che accessiBe aveva falsamente affermato che il suo prodotto poteva rendere qualsiasi sito web conforme alle WCAG, e che aveva formattato articoli e recensioni di terze parti in modo che sembrassero opinioni indipendenti.",
+        "Nell'aprile 2025 la Commissione ha votato 3-0 per [approvare l'ordine finale](https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million). L'ordine vieta all'azienda di affermare che i suoi prodotti automatizzati possono rendere qualsiasi sito web conforme alle WCAG, o mantenerlo conforme nel tempo, a meno che non disponga di prove a sostegno di tali affermazioni.",
+        "La lezione per un titolare d'impresa: le affermazioni di marketing sulla conformità automatica possono andare ben oltre ciò che un prodotto fa davvero. Correggi i template e i contenuti del sito stesso. Se usi uno strumento, consideralo un aiuto in più per alcuni utenti, non uno scudo legale."
+      ]
+    },
+    {
+      "bullets": [
+        "Non ignorare la lettera e non rispondere né pagare nulla prima di aver parlato con un avvocato.",
+        "Annota ogni scadenza indicata nella lettera e condividila con il tuo avvocato.",
+        "Conserva una registrazione datata del sito così com'è oggi, per esempio screenshot delle pagine menzionate nella lettera.",
+        "Raccogli la tua documentazione: chi ha costruito il sito, il contratto, eventuali verifiche precedenti ed eventuali dichiarazioni di accessibilità.",
+        "Chiedi al tuo team web una verifica rapida delle barriere specifiche descritte nella lettera.",
+        "Non installare un overlay come soluzione rapida; difficilmente risolverà i problemi elencati nella lettera.",
+        "Verifica se la tua assicurazione aziendale copre questo tipo di reclamo.",
+        "Con il tuo avvocato, pianifica una correzione che tu possa documentare."
+      ],
+      "definition": "Tratta una lettera di diffida ADA prima come una questione legale e poi come un progetto per il sito web. Parla con un avvocato prima di rispondere.",
+      "heading": "Hai ricevuto una lettera di diffida? Cosa fare nella prima settimana",
+      "paragraphs": ["Una prima settimana serena di solito ha questo aspetto:"],
+      "subsections": [
+        {
+          "heading": "Un promemoria sui consigli",
+          "paragraphs": [
+            "Questa sezione offre informazioni generali. Solo un avvocato che conosce la tua situazione e la tua giurisdizione può consigliarti su come rispondere, cosa dire e se transigere."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Quando fai una verifica, parti dal percorso di contatto o di prenotazione, non dalla home page. Prova a completarlo usando solo la tastiera, poi di nuovo con uno screen reader attivo. Se non riesci a inviare una richiesta in quel modo, correggi prima quello, perché è l'attività per cui i tuoi clienti sono venuti ed è quella che un reclamo descriverà più probabilmente.",
+        "title": "Dallo studio"
+      },
+      "definition": "Correggi prima le parti che si ripetono. Una correzione al template corregge ogni pagina costruita su di esso, mentre una correzione ai contenuti corregge una sola pagina.",
+      "heading": "Un piano di correzione realistico: verifica, template, contenuti, monitoraggio",
+      "paragraphs": [
+        "Conserva una registrazione datata di ciò che hai trovato, di ciò che hai corretto e di quando. Ti aiuta a seguire i progressi, e il tuo avvocato potrebbe volerla vedere.",
+        "Quanto ai costi, un dettaglio merita una domanda al tuo commercialista. La guida introduttiva per le piccole imprese del DOJ descrive un credito per l'accesso delle persone con disabilità (Disabled Access Credit) per le imprese con non più di 30 dipendenti a tempo pieno o con ricavi totali pari o inferiori a 1 milione di dollari nell'anno fiscale precedente. Se il lavoro sul tuo sito web rientri o meno è una questione fiscale, quindi chiedi prima di darlo per scontato."
+      ],
+      "subsections": [
+        {
+          "heading": "1. Verifica",
+          "paragraphs": [
+            "Combina una scansione automatica con test manuali con tastiera e screen reader sui tuoi template principali e sulle attività più importanti: contattarti, prenotare, acquistare o candidarsi. Gli strumenti automatici non possono giudicare cose come se un testo alternativo sia significativo o se i messaggi di errore di un modulo abbiano senso, quindi la parte manuale non è facoltativa."
+          ]
+        },
+        {
+          "heading": "2. Correggi template e componenti",
+          "paragraphs": [
+            "Intestazione, navigazione, footer, moduli, pulsanti, popup e template di pagina. Queste correzioni si applicano a tutto il sito e ti danno i progressi maggiori per ora di lavoro."
+          ]
+        },
+        {
+          "heading": "3. Correggi i contenuti",
+          "paragraphs": [
+            "Testo alternativo, ordine delle intestazioni, testo dei link, sottotitoli e PDF. Forma chi pubblica i contenuti, in modo che le nuove pagine non riportino gli stessi problemi."
+          ]
+        },
+        {
+          "heading": "4. Monitora",
+          "paragraphs": [
+            "Ritesta dopo ogni modifica al design o nuovo plugin, e rivedi un campione di nuovi contenuti con cadenza regolare."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Un impegno per l'accessibilità delle persone con disabilità.",
+        "Lo standard che applichi, per esempio le WCAG 2.2.",
+        "Informazioni di contatto per le persone che incontrano problemi.",
+        "Limitazioni note, descritte in linguaggio semplice.",
+        "Le misure che hai adottato per sostenere l'accessibilità."
+      ],
+      "definition": "Una dichiarazione di accessibilità dice ai visitatori quale standard miri a rispettare, cosa sai che non funziona ancora e come contattarti per ricevere aiuto.",
+      "heading": "Dichiarazioni di accessibilità: cosa includere e cosa non promettere",
+      "paragraphs": [
+        "Le indicazioni del W3C sulle [dichiarazioni di accessibilità](https://www.w3.org/WAI/planning/statements/) raccomandano di includere:"
+      ],
+      "subsections": [
+        {
+          "heading": "Non promettere troppo",
+          "paragraphs": [
+            "Non dichiarare la piena conformità a meno che una verifica non la sostenga. «Miriamo a rispettare il livello AA delle WCAG 2.2 e stiamo lavorando sui problemi elencati qui sotto» è onesto. «Questo sito è conforme al 100% all'ADA» è una promessa che potresti non riuscire a mantenere. Le indicazioni del DOJ del 2022 osservano anche che offrire al pubblico un modo per segnalare i problemi di accessibilità aiuta i proprietari dei siti a correggerli, quindi rendi il canale di contatto facile da trovare."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Integrare l'accessibilità nel prossimo restyling o nella scelta della piattaforma",
+      "paragraphs": [
+        "L'accessibilità costa meno quando fa parte del brief. Inserisci il livello AA delle WCAG 2.2 nei tuoi requisiti, chiedi ai fornitori come testano e includila come voce di budget. La nostra guida ai [costi di restyling di un sito web](/blog/website-redesign-cost-small-business) mostra dove si inserisce nel budget, e il nostro [confronto tra piattaforme](/blog/wordpress-vs-webflow-vs-squarespace-service-business) spiega come WordPress, Webflow e Squarespace influiscono su di essa. Se vendi su Shopify, consulta la nostra [checklist di conformità ADA per Shopify](/blog/shopify-ada-compliance-checklist).",
+        "Quando confronti temi, template o agenzie, fai le stesse tre domande: a quale versione e livello delle WCAG costruiscono, come testano (solo in automatico, oppure anche con controlli manuali con tastiera e screen reader) e cosa succede quando il tuo team aggiunge contenuti dopo il lancio. Risposte vaghe alla seconda domanda di solito significano che l'accessibilità non è stata prevista nel perimetro.",
+        "Il team di [sviluppo di siti web](/services/website-development) di Pixel2Tech può verificare i tuoi template e moduli principali rispetto al livello AA delle WCAG 2.2 e correggere ciò che troviamo, lavorando a fianco del tuo avvocato se una lettera è già arrivata."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.ada.gov/resources/web-guidance/",
+      "label": "ADA.gov: Indicazioni sull'accessibilità web e l'ADA (marzo 2022)"
+    },
+    {
+      "href": "https://www.ada.gov/resources/2024-03-08-web-rule/",
+      "label": "ADA.gov: Scheda informativa sulla norma del Titolo II del 2024 su web e app mobili"
+    },
+    {
+      "href": "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+      "label": "Federal Register: Proroga delle date di conformità (norma finale provvisoria, 20 aprile 2026)"
+    },
+    {
+      "href": "https://www.ada.gov/resources/title-iii-primer/",
+      "label": "ADA.gov: ADA Update, una guida introduttiva per le piccole imprese"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "href": "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million",
+      "label": "FTC: Ordine finale che impone ad accessiBe di pagare 1 milione di dollari (aprile 2025)"
+    }
+  ],
+  "title": "Il sito web di una piccola impresa deve essere conforme all'ADA?",
+  "translatedAt": "2026-12-05",
+  "translationMethod": "machine"
+}

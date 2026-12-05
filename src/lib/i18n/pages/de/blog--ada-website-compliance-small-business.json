@@ -1,0 +1,327 @@
+{
+  "kind": "article",
+  "path": "/blog/ada-website-compliance-small-business",
+  "nav": "Muss die Website eines kleinen Unternehmens ADA-konform sein?",
+  "title": "Muss die Website eines kleinen Unternehmens ADA-konform sein?",
+  "description": "Es gibt keine Ausnahme für kleine Unternehmen, aber auch keine Web-Regelung nach Title III. Was das DOJ sagt, was die Regelung von 2024 abdeckt und was zuerst zu beheben ist.",
+  "heading": "Muss die Website eines kleinen Unternehmens ADA-konform sein?",
+  "intro": "Wenn Ihr Unternehmen für die Öffentlichkeit zugänglich ist, vertritt das Justizministerium die Auffassung, dass der ADA auch das abdeckt, was Sie auf Ihrer Website anbieten, und Title III gilt unabhängig von der Unternehmensgröße. Da es keine technische Web-Norm des DOJ für private Unternehmen gibt, sind WCAG 2.1 oder 2.2 Level AA das praktische Ziel.",
+  "translatedAt": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Muss die Website eines kleinen Unternehmens ADA-konform sein?",
+      "definition": "Wenn Ihr Unternehmen für die Öffentlichkeit zugänglich ist, vertritt das Justizministerium (Department of Justice) die Auffassung, dass der Americans with Disabilities Act (ADA) auch das abdeckt, was Sie auf Ihrer Website anbieten, und Title III gilt unabhängig von der Unternehmensgröße. Aber keine Regelung des DOJ legt eine technische Web-Norm für private Unternehmen fest, daher sind WCAG 2.1 oder 2.2 Level AA das praktische Ziel, keine rechtliche Checkliste.",
+      "paragraphs": [
+        "Diese Antwort frustriert viele, weil sie kein klares Ja oder Nein ist. Die praktische Version: Das rechtliche Risiko ist real, das DOJ hat Unternehmen mitgeteilt, dass sie selbst wählen können, wie sie ihre Websites barrierefrei machen, und der Maßstab, den fast alle verwenden, sind die Web Content Accessibility Guidelines.",
+        "Zur Größe sagt der [ADA-Leitfaden für kleine Unternehmen](https://www.ada.gov/resources/title-iii-primer/) des DOJ, dass fast alle Arten von Unternehmen, die die Öffentlichkeit bedienen, unabhängig von der Unternehmensgröße unter Title III fallen. Die Größe wirkt sich auf einige Pflichten für Geschäftsräume aus, bei denen der Maßstab der ohne Weiteres erreichbaren Barrierefreiheit (readily achievable) von Größe und Ressourcen eines Unternehmens abhängt. Eine Ausnahme schafft sie nicht."
+      ]
+    },
+    {
+      "heading": "Title II und Title III: Wen die Web-Regelung des DOJ von 2024 abdeckt",
+      "definition": "Die Web-Barrierefreiheitsregelung des DOJ von 2024 gilt für Bundesstaaten und Kommunen nach Title II, nicht für private Unternehmen nach Title III.",
+      "paragraphs": [
+        "2024 übernahm das DOJ WCAG 2.1 Level AA als technische Norm für Webinhalte und mobile Apps von Bundesstaaten und Kommunen. Die [Zusammenfassung der Regelung auf ADA.gov](https://www.ada.gov/resources/2024-03-08-web-rule/) besagt, dass sie für alle Bundesstaaten und Kommunen gilt, einschließlich ihrer Behörden und Abteilungen, sowie für Zweckbezirke (special purpose districts), Amtrak und andere Nahverkehrsbehörden.",
+        "Am 20. April 2026 veröffentlichte das DOJ im Federal Register (Dokument 2026-07663) eine vorläufige endgültige Regelung (interim final rule), die die Erfüllungstermine verschob. Stand September 2026 lauten sie wie folgt:"
+      ],
+      "table": {
+        "caption": "Erfüllungstermine der Web-Regelung nach Title II (Stand September 2026)",
+        "headers": ["Wer", "Ursprünglicher Termin", "Termin nach der Verlängerung vom April 2026"],
+        "rows": [
+          [
+            "Bundesstaaten und Kommunen mit einer Gesamtbevölkerung von 50.000 oder mehr",
+            "24. April 2026",
+            "26. April 2027"
+          ],
+          [
+            "Öffentliche Stellen mit einer Gesamtbevölkerung unter 50.000 sowie Regierungen von Sonderbezirken",
+            "26. April 2027",
+            "26. April 2028"
+          ],
+          [
+            "Private Unternehmen (Title III)",
+            "Von dieser Regelung nicht abgedeckt",
+            "Von dieser Regelung nicht abgedeckt"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Warum ein privates Unternehmen trotzdem aufmerksam sein sollte",
+          "paragraphs": [
+            "Die Regelung zeigt, welche Norm das DOJ gewählt hat, als es eine Web-Regelung erließ: WCAG 2.1 Level AA. Wenn Sie entscheiden, wonach Sie bauen, ist das ein starkes Signal. Und wenn Sie an Behörden von Bundesstaaten oder Kommunen verkaufen, können deren eigene Pflichten beeinflussen, was sie von Ihren Leistungen verlangen."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was die Leitlinien des DOJ von 2022 von privaten Unternehmen verlangen",
+      "definition": "Die Leitlinien vom März 2022 besagen, dass Unternehmen, die für die Öffentlichkeit zugänglich sind, ihre Online-Waren und -Dienstleistungen barrierefrei machen müssen, ihnen die Methode aber selbst überlassen.",
+      "paragraphs": [
+        "Die [Leitlinien des DOJ zur Web-Barrierefreiheit und zum ADA](https://www.ada.gov/resources/web-guidance/) vom 18. März 2022 besagen, dass das Ministerium konsequent die Auffassung vertreten hat, dass die Anforderungen des ADA für alle Waren und Dienstleistungen gelten, die Einrichtungen mit Publikumsverkehr anbieten, einschließlich der im Web angebotenen.",
+        "Sie besagen außerdem, dass das Ministerium keine Regelung mit detaillierten Normen hat und dass Unternehmen derzeit selbst wählen können, wie sie ihre Online-Angebote barrierefrei machen. Sie verweisen auf bestehende technische Normen, die WCAG und die bundesstaatlichen Section 508 Standards, als hilfreiche Orientierung und listen die Arten von Barrieren auf, die sie im Blick haben:"
+      ],
+      "bullets": [
+        "Schlechter Farbkontrast, der Text schwer lesbar macht.",
+        "Farbe, die allein zur Vermittlung von Informationen verwendet wird.",
+        "Bilder ohne Textalternativen (Alt-Text).",
+        "Videos ohne Untertitel.",
+        "Online-Formulare ohne ordnungsgemäße Labels und Fehlerhinweise.",
+        "Navigation, die nur mit der Maus, nicht mit der Tastatur funktioniert."
+      ]
+    },
+    {
+      "heading": "Warum WCAG 2.1 oder 2.2 Level AA weiterhin das praktische Ziel ist",
+      "definition": "Die WCAG sind die Norm, auf die die Leitlinien des DOJ verweisen, und Level AA ist die Stufe, die das DOJ übernahm, als es seine Title-II-Regelung erließ.",
+      "paragraphs": [
+        "Die WCAG definieren drei Konformitätsstufen: A (niedrigste), AA und AAA (höchste). [WCAG 2.2](https://www.w3.org/TR/WCAG22/) ist eine W3C-Empfehlung; ihre aktuelle Version datiert vom 12. Dezember 2024, und Inhalte, die WCAG 2.2 entsprechen, entsprechen auch 2.1 und 2.0. Wer nach 2.2 AA baut, deckt damit die Norm 2.1 AA in der Title-II-Regelung mit Spielraum ab.",
+        "Zwei Beispiele dafür, was AA in der Praxis bedeutet. Normal großer Text benötigt ein Kontrastverhältnis von mindestens 4,5:1 zu seinem Hintergrund. Und nach dem neuen Kriterium zur Zielgröße in WCAG 2.2 müssen klickbare Ziele in der Regel mindestens 24 mal 24 CSS-Pixel groß sein, mit aufgeführten Ausnahmen wie Links innerhalb eines Satzes."
+      ]
+    },
+    {
+      "heading": "Wo Websites kleiner Unternehmen üblicherweise scheitern",
+      "definition": "Die meisten Barrierefreiheitsfehler auf Websites kleiner Unternehmen entstehen durch eine Handvoll Template- und Inhaltsprobleme, die eine einfache Prüfung finden kann.",
+      "paragraphs": [
+        "Die [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) des W3C sind ein guter erster Durchgang, den Sie in jedem Browser durchführen können: Seitentitel, Alt-Text, Überschriften, Kontrast, Textvergrößerung, Tastaturzugang und sichtbarer Fokus, Formulare und Fehler, sich bewegende oder blinkende Inhalte, Untertitel und grundlegende Struktur. Das W3C stellt klar, dass eine Seite diese Prüfungen bestehen und dennoch erhebliche Barrieren aufweisen kann, betrachten Sie sie also als Ausgangspunkt, nicht als Urteil.",
+        "Überspringen Sie nicht die Teile, die andere Unternehmen gebaut haben. Buchungs-Widgets, Chat-Popups, eingebettete Karten, Bewertungskarusselle und Zahlungsformulare erscheinen alle auf Ihren Seiten, und Kunden erleben sie als Teil Ihrer Website. Beziehen Sie sie in die Tests ein und bitten Sie jeden Anbieter vor einer Verlängerung um seine Dokumentation zur Barrierefreiheit."
+      ],
+      "table": {
+        "caption": "Häufige Probleme und ihre Behebung",
+        "headers": ["Bereich", "Typisches Problem", "Behebung"],
+        "rows": [
+          [
+            "Formulare",
+            "Platzhaltertext statt Labels; Fehler nur in Rot angezeigt",
+            "Sichtbare Labels, Fehlermeldungen als Text, eine Senden-Schaltfläche, die per Tastatur erreichbar ist"
+          ],
+          [
+            "Bilder",
+            "Fehlender Alt-Text oder Dateinamen als Alt-Text; in Bilder eingebackene Wörter",
+            "Aussagekräftige Bilder beschreiben, dekorative als dekorativ kennzeichnen, echten Text verwenden"
+          ],
+          [
+            "Kontrast",
+            "Hellgrauer Text auf Weiß; Text über unruhigen Fotos",
+            "4,5:1 für normalen Text einhalten; eine Überlagerung hinter Text auf Bildern hinzufügen"
+          ],
+          [
+            "Tastatur",
+            "Menüs, Slider oder Popups, die ohne Maus nicht erreicht oder geschlossen werden können",
+            "Jedes interaktive Element mit Tab, Enter und Escape testen"
+          ],
+          [
+            "Video",
+            "Keine Untertitel bei Erklär- oder Testimonial-Videos",
+            "Genaue Untertitel hinzufügen und automatisch erzeugte vor der Veröffentlichung prüfen"
+          ],
+          [
+            "PDFs",
+            "Eingescannte Speisekarten, Preislisten oder Aufnahmeformulare",
+            "Inhalte als HTML-Seiten veröffentlichen oder als getaggte, barrierefreie PDFs"
+          ],
+          [
+            "Überschriften",
+            "Text, der wie Überschriften gestaltet ist, aber nicht als Überschrift ausgezeichnet ist",
+            "Echte Überschriftenebenen in der richtigen Reihenfolge verwenden"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Machen Barrierefreiheits-Widgets Sie konform? Was die Anordnung der FTC gegen accessiBe bedeutet",
+      "definition": "Kein Widget kann Konformität garantieren, und die FTC ist bereits gegen einen Anbieter vorgegangen, weil er behauptet hatte, sein KI-Tool könne jede Website WCAG-konform machen.",
+      "paragraphs": [
+        "Barrierefreiheits-Overlays fügen eine Symbolleiste oder ein Skript hinzu, das versucht, Probleme automatisch zu beheben. Im Januar 2025 [kündigte die FTC eine vorgeschlagene Anordnung an](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-order-requires-online-marketer-pay-1-million-deceptive-claims-its-ai-product-could-make-websites), die accessiBe, das ein Plug-in namens accessWidget verkauft, zur Zahlung von 1 Million US-Dollar verpflichten sollte. Die FTC warf accessiBe vor, fälschlich behauptet zu haben, sein Produkt könne jede Website WCAG-konform machen, und Artikel und Bewertungen Dritter so formatiert zu haben, dass sie wie unabhängige Meinungen aussahen.",
+        "Im April 2025 stimmte die Kommission mit 3 zu 0 dafür, [die endgültige Anordnung zu genehmigen](https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million). Sie untersagt dem Unternehmen zu behaupten, seine automatisierten Produkte könnten eine Website WCAG-konform machen oder sie im Laufe der Zeit konform halten, es sei denn, es hat Belege für diese Behauptungen.",
+        "Die Lehre für Unternehmer: Marketingbehauptungen über automatische Konformität können weit über das hinausgehen, was ein Produkt tatsächlich leistet. Beheben Sie die Templates und Inhalte der Website selbst. Wenn Sie ein Tool verwenden, betrachten Sie es als Extra für manche Nutzer, nicht als rechtlichen Schutzschild."
+      ]
+    },
+    {
+      "heading": "Ein Abmahnschreiben erhalten? Was in der ersten Woche zu tun ist",
+      "definition": "Behandeln Sie ein ADA-Abmahnschreiben (demand letter) zuerst als rechtliche Angelegenheit und erst danach als Website-Projekt. Sprechen Sie mit einem Anwalt, bevor Sie antworten.",
+      "paragraphs": ["Eine ruhige erste Woche sieht in der Regel so aus:"],
+      "bullets": [
+        "Ignorieren Sie das Schreiben nicht, und antworten oder zahlen Sie nichts, bevor Sie mit einem Anwalt gesprochen haben.",
+        "Notieren Sie jede im Schreiben genannte Frist und teilen Sie sie Ihrem Anwalt mit.",
+        "Speichern Sie eine datierte Aufzeichnung der Website in ihrem heutigen Zustand, etwa Screenshots der Seiten, die das Schreiben erwähnt.",
+        "Sammeln Sie Ihre Unterlagen: wer die Website gebaut hat, den Vertrag, frühere Audits und eine etwaige Erklärung zur Barrierefreiheit.",
+        "Bitten Sie Ihr Webteam um eine schnelle Prüfung der konkreten Barrieren, die das Schreiben beschreibt.",
+        "Installieren Sie kein Overlay als Schnelllösung; es wird die im Schreiben aufgeführten Probleme wahrscheinlich nicht lösen.",
+        "Prüfen Sie, ob Ihre Unternehmensversicherung diese Art von Anspruch abdeckt.",
+        "Planen Sie mit Ihrem Anwalt eine Behebung, die Sie dokumentieren können."
+      ],
+      "subsections": [
+        {
+          "heading": "Ein Hinweis zur Beratung",
+          "paragraphs": [
+            "Dieser Abschnitt ist eine allgemeine Information. Nur ein Anwalt, der Ihre Situation und Ihre Gerichtsbarkeit kennt, kann Sie beraten, wie Sie reagieren, was Sie sagen und ob Sie sich vergleichen sollten."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ein realistischer Sanierungsplan: Audit, Templates, Inhalte, Überwachung",
+      "definition": "Beheben Sie zuerst die Teile, die sich wiederholen. Eine Template-Korrektur korrigiert jede damit gebaute Seite, während eine Inhaltskorrektur eine einzelne Seite korrigiert.",
+      "paragraphs": [
+        "Führen Sie eine datierte Aufzeichnung darüber, was Sie gefunden haben, was Sie behoben haben und wann. Das hilft Ihnen, den Fortschritt zu verfolgen, und Ihr Anwalt möchte sie möglicherweise sehen.",
+        "Bei den Kosten ist ein Detail eine Frage an Ihren Steuerberater wert. Der Leitfaden des DOJ für kleine Unternehmen beschreibt einen Disabled Access Credit für Unternehmen mit höchstens 30 Vollzeitbeschäftigten oder Gesamtumsätzen von höchstens 1 Million US-Dollar im vorangegangenen Steuerjahr. Ob Ihre Website-Arbeit dafür infrage kommt, ist eine Steuerfrage, fragen Sie also, bevor Sie davon ausgehen."
+      ],
+      "subsections": [
+        {
+          "heading": "1. Audit",
+          "paragraphs": [
+            "Kombinieren Sie einen automatischen Scan mit manuellen Tests per Tastatur und Screenreader an Ihren wichtigsten Templates und Ihren wichtigsten Aufgaben: Sie kontaktieren, buchen, kaufen oder sich bewerben. Automatisierte Tools können nicht beurteilen, ob ein Alt-Text aussagekräftig ist oder ob die Fehlermeldungen eines Formulars sinnvoll sind, daher ist der manuelle Teil nicht optional."
+          ]
+        },
+        {
+          "heading": "2. Templates und Komponenten beheben",
+          "paragraphs": [
+            "Header, Navigation, Footer, Formulare, Schaltflächen, Popups und Seitentemplates. Diese Korrekturen wirken auf der gesamten Website und bringen Ihnen den größten Fortschritt pro Stunde."
+          ]
+        },
+        {
+          "heading": "3. Inhalte beheben",
+          "paragraphs": [
+            "Alt-Text, Überschriftenreihenfolge, Linktext, Untertitel und PDFs. Schulen Sie alle, die Inhalte veröffentlichen, damit neue Seiten nicht dieselben Probleme zurückbringen."
+          ]
+        },
+        {
+          "heading": "4. Überwachen",
+          "paragraphs": [
+            "Testen Sie nach jeder Designänderung oder jedem neuen Plug-in erneut und prüfen Sie regelmäßig eine Stichprobe neuer Inhalte."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Beginnen Sie beim Audit mit dem Kontakt- oder Buchungsablauf, nicht mit der Startseite. Versuchen Sie, ihn nur mit der Tastatur abzuschließen, und danach noch einmal mit eingeschaltetem Screenreader. Wenn Sie auf diesem Weg keine Anfrage senden können, beheben Sie das zuerst, denn das ist die Aufgabe, für die Ihre Kunden gekommen sind, und diejenige, die eine Beschwerde am ehesten beschreiben wird."
+      }
+    },
+    {
+      "heading": "Erklärungen zur Barrierefreiheit: Was hineingehört und was Sie nicht versprechen sollten",
+      "definition": "Eine Erklärung zur Barrierefreiheit sagt Besuchern, welche Norm Sie anstreben, was Sie als noch nicht funktionierend kennen und wie sie Sie um Hilfe bitten können.",
+      "paragraphs": [
+        "Die Leitlinien des W3C zu [Erklärungen zur Barrierefreiheit](https://www.w3.org/WAI/planning/statements/) empfehlen, Folgendes aufzunehmen:"
+      ],
+      "bullets": [
+        "Ein Bekenntnis zur Barrierefreiheit für Menschen mit Behinderungen.",
+        "Die Norm, die Sie anwenden, etwa WCAG 2.2.",
+        "Kontaktinformationen für Menschen, die auf Probleme stoßen.",
+        "Bekannte Einschränkungen, in einfacher Sprache beschrieben.",
+        "Die Maßnahmen, die Sie zur Unterstützung der Barrierefreiheit ergriffen haben."
+      ],
+      "subsections": [
+        {
+          "heading": "Versprechen Sie nicht zu viel",
+          "paragraphs": [
+            "Behaupten Sie keine vollständige Konformität, es sei denn, ein Audit belegt sie. „Wir streben WCAG 2.2 Level AA an und arbeiten an den unten aufgeführten Problemen“ ist ehrlich. „Diese Website ist zu 100 % ADA-konform“ ist ein Versprechen, das Sie möglicherweise nicht halten können. Die Leitlinien des DOJ von 2022 weisen außerdem darauf hin, dass eine Möglichkeit für die Öffentlichkeit, Barrierefreiheitsprobleme zu melden, Website-Betreibern hilft, sie zu beheben, machen Sie den Kontaktweg also leicht auffindbar."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Barrierefreiheit in Ihr nächstes Redesign oder Ihre Plattformwahl einbauen",
+      "paragraphs": [
+        "Barrierefreiheit ist am günstigsten, wenn sie Teil des Briefings ist. Nehmen Sie WCAG 2.2 AA in Ihre Anforderungen auf, fragen Sie Anbieter, wie sie testen, und führen Sie sie als eigenen Posten auf. Unser Leitfaden zu den [Kosten eines Website-Redesigns](/blog/website-redesign-cost-small-business) zeigt, wo sie ins Budget passt, und unser [Plattformvergleich](/blog/wordpress-vs-webflow-vs-squarespace-service-business) behandelt, wie WordPress, Webflow und Squarespace sie beeinflussen. Wenn Sie auf Shopify verkaufen, lesen Sie unsere [Checkliste zur ADA-Konformität für Shopify](/blog/shopify-ada-compliance-checklist).",
+        "Wenn Sie Themes, Templates oder Agenturen vergleichen, stellen Sie dieselben drei Fragen: Nach welcher WCAG-Version und -Stufe sie bauen, wie sie testen (nur automatisch oder auch manuell mit Tastatur und Screenreader) und was geschieht, wenn Ihr Team nach dem Launch Inhalte hinzufügt. Vage Antworten auf die zweite Frage bedeuten in der Regel, dass Barrierefreiheit nicht eingeplant wurde.",
+        "Das Team für [Website-Entwicklung](/services/website-development) von Pixel2Tech kann Ihre wichtigsten Templates und Formulare nach WCAG 2.2 AA prüfen und beheben, was wir finden, bei Bedarf in Zusammenarbeit mit Ihrem Anwalt, wenn bereits ein Schreiben eingegangen ist."
+      ]
+    }
+  ],
+  "disclosure": "Dieser Artikel ist eine allgemeine Information und keine Rechtsberatung; wenn Sie ein Abmahnschreiben oder eine Klage erhalten haben, sprechen Sie mit einem Anwalt. Pixel2Tech ist ein Design- und Entwicklungsstudio in Lahore, Pakistan, und bietet die hier besprochenen Website-Leistungen an.",
+  "keyTakeaways": [
+    "Title III erfasst Unternehmen, die für die Öffentlichkeit zugänglich sind, unabhängig von ihrer Größe, und das DOJ vertritt die Auffassung, dass dies auch das umfasst, was sie online anbieten. Es gibt keine Ausnahme für kleine Unternehmen.",
+    "Es gibt auch keine Web-Regelung des DOJ für private Unternehmen. Die Regelung von 2024, die WCAG 2.1 AA übernahm, erfasst Bundesstaaten und Kommunen, und eine vorläufige endgültige Regelung vom April 2026 verschob ihre Termine auf den 26. April 2027 und den 26. April 2028.",
+    "WCAG 2.1 oder 2.2 Level AA ist das praktische Ziel für eine Unternehmenswebsite. Inhalte, die WCAG 2.2 entsprechen, entsprechen auch 2.1 und 2.0.",
+    "Overlays garantieren keine Konformität. 2025 schloss die FTC eine Anordnung ab, die accessiBe zur Zahlung von 1 Million US-Dollar verpflichtete, wegen Behauptungen, sein KI-Tool könne jede Website WCAG-konform machen.",
+    "Wenn Sie ein Abmahnschreiben erhalten, rufen Sie zuerst einen Anwalt an. Führen Sie dann ein Audit durch, beheben Sie Templates vor Inhalten und führen Sie eine datierte Aufzeichnung der Arbeit."
+  ],
+  "faqs": [
+    {
+      "q": "Gibt es eine ADA-Ausnahme für Websites kleiner Unternehmen?",
+      "a": "Nein. Der Leitfaden des DOJ für kleine Unternehmen besagt, dass fast alle Arten von Unternehmen, die die Öffentlichkeit bedienen, unabhängig von ihrer Größe unter Title III fallen, und seine Web-Leitlinien von 2022 besagen, dass der ADA für im Web angebotene Waren und Dienstleistungen gilt. Was es nicht gibt, ist eine Regelung des DOJ, die eine technische Web-Norm für private Unternehmen festlegt, weshalb die WCAG der Arbeitsmaßstab sind."
+    },
+    {
+      "q": "Gilt die Web-Barrierefreiheitsregelung des DOJ von 2024 für private Unternehmen?",
+      "a": "Nein. Sie gilt für Bundesstaaten und Kommunen nach Title II, einschließlich Zweckbezirken, Amtrak und Nahverkehrsbehörden. Eine am 20. April 2026 veröffentlichte vorläufige endgültige Regelung verschob ihre Erfüllungstermine auf den 26. April 2027 für Stellen mit einer Bevölkerung von 50.000 oder mehr und auf den 26. April 2028 für kleinere Stellen und Regierungen von Sonderbezirken. Private Unternehmen fallen unter Title III."
+    },
+    {
+      "q": "Welche WCAG-Stufe sollte die Website eines kleinen Unternehmens erfüllen?",
+      "a": "Streben Sie WCAG 2.2 Level AA an. Level AA ist die Stufe, die das DOJ in WCAG 2.1 für Bundesstaaten und Kommunen übernommen hat, und Inhalte, die WCAG 2.2 entsprechen, entsprechen auch 2.1 und 2.0. Level AAA ist für eine gesamte Website selten ein realistisches Ziel. Beginnen Sie mit Ihren wichtigsten Templates und den Aufgaben, die Kunden am dringendsten abschließen müssen."
+    },
+    {
+      "q": "Schützt ein Barrierefreiheits-Widget mein Unternehmen vor einer ADA-Klage?",
+      "a": "Sie sollten sich nicht darauf verlassen. Ein Widget behebt nicht den zugrunde liegenden Code und die Inhalte, und 2025 schloss die FTC eine Anordnung ab, die accessiBe zur Zahlung von 1 Million US-Dollar verpflichtete, nachdem sie vorgeworfen hatte, das Unternehmen habe fälschlich behauptet, sein Tool könne jede Website WCAG-konform machen. Die Website selbst zu beheben und diese Arbeit zu dokumentieren, ist der Ansatz, der Barrieren tatsächlich abbaut."
+    },
+    {
+      "q": "Was sollte ich tun, wenn ich ein ADA-Abmahnschreiben zu meiner Website erhalte?",
+      "a": "Kontaktieren Sie einen Anwalt, bevor Sie antworten oder etwas zahlen, und notieren Sie jede im Schreiben genannte Frist. Speichern Sie eine datierte Aufzeichnung der Website, sammeln Sie Ihren Website-Vertrag und frühere Audits und bitten Sie Ihr Webteam, die konkreten Barrieren zu prüfen, die das Schreiben beschreibt. Vermeiden Sie Schnelllösungen wie Overlays; planen Sie eine dokumentierte Behebung unter Anleitung Ihres Anwalts."
+    },
+    {
+      "q": "Ist eine Erklärung zur Barrierefreiheit gesetzlich vorgeschrieben?",
+      "a": "Die Web-Leitlinien des DOJ von 2022 für Unternehmen schreiben keine vor, und es gibt keine Web-Regelung des DOJ für private Unternehmen. Eine Erklärung ist dennoch nützlich: Das W3C empfiehlt, Ihre Norm, bekannte Einschränkungen und Kontaktdaten aufzunehmen, und das DOJ weist darauf hin, dass eine Möglichkeit, Probleme zu melden, Betreibern hilft, sie zu beheben. Fragen Sie Ihren Anwalt nach Anforderungen auf Ebene der Bundesstaaten oder aus Verträgen."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Checkliste zur ADA-Konformität für Shopify",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "Kosten eines Website-Redesigns für kleine Unternehmen",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "WordPress vs. Webflow vs. Squarespace für Dienstleistungsunternehmen",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Checkliste zum Website-Eigentum",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Leistungen zur Website-Entwicklung",
+      "to": "/services/website-development"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADA.gov: Leitlinien zur Web-Barrierefreiheit und zum ADA (März 2022)",
+      "href": "https://www.ada.gov/resources/web-guidance/"
+    },
+    {
+      "label": "ADA.gov: Merkblatt zur Title-II-Regelung von 2024 für Web und mobile Apps",
+      "href": "https://www.ada.gov/resources/2024-03-08-web-rule/"
+    },
+    {
+      "label": "Federal Register: Verlängerung der Erfüllungstermine (vorläufige endgültige Regelung, 20. April 2026)",
+      "href": "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web"
+    },
+    {
+      "label": "ADA.gov: ADA Update, ein Leitfaden für kleine Unternehmen",
+      "href": "https://www.ada.gov/resources/title-iii-primer/"
+    },
+    {
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2",
+      "href": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "label": "FTC: Endgültige Anordnung, die accessiBe zur Zahlung von 1 Million US-Dollar verpflichtet (April 2025)",
+      "href": "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million"
+    }
+  ],
+  "cta": {
+    "title": "Möchten Sie wissen, wo Ihre Website steht, bevor ein Schreiben eintrifft?",
+    "body": "Senden Sie uns Ihre URL. Wir prüfen Ihre wichtigsten Templates und Formulare nach WCAG 2.2 AA und geben Ihnen eine priorisierte Liste von Korrekturen, die Sie jedem Entwickler übergeben können."
+  },
+  "keywords": [
+    "muss die Website meines kleinen Unternehmens ADA-konform sein",
+    "ADA-Konformität von Websites kleiner Unternehmen",
+    "Web-Anforderungen nach ADA Title III",
+    "Verlängerung der DOJ-Web-Barrierefreiheitsregelung 2026",
+    "WCAG 2.1 AA Website kleiner Unternehmen",
+    "was tun bei einem ADA-Abmahnschreiben zur Website",
+    "machen Barrierefreiheits-Widgets eine Website ADA-konform",
+    "FTC-Anordnung gegen accessiBe"
+  ],
+  "translationMethod": "machine"
+}
