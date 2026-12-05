@@ -1,0 +1,253 @@
+{
+  "cta": {
+    "body": "Dites-nous quel CRM et quelles plateformes publicitaires vous utilisez. Nous cartographierons les identifiants que vous capturez déjà, ce qui manque, et la façon la plus simple de renvoyer les prospects qualifiés et les affaires conclues vers Google et Meta.",
+    "title": "Votre budget publicitaire apprend-il de vos clients ou de vos formulaires remplis ?"
+  },
+  "description": "Si les affaires se concluent par téléphone ou dans votre CRM, Google Ads et Meta optimisent pour les formulaires remplis, pas pour les clients. Renvoyez-leur les prospects qualifiés et les affaires conclues.",
+  "faqs": [
+    {
+      "a": "C'est un moyen de dire à Google Ads quels clics se sont transformés en vraie affaire après que le prospect a quitté votre site web, comme un appel qualifié ou un contrat signé. Vous stockez l'ID de clic Google ou l'e-mail et le téléphone du prospect dans votre CRM, puis vous envoyez le résultat. Google l'associe au clic d'origine, pour que les enchères puissent favoriser les recherches qui produisent des clients plutôt que de simples formulaires remplis.",
+      "q": "Qu'est-ce que le suivi des conversions hors ligne dans Google Ads ?"
+    },
+    {
+      "a": "Pour les publicités à formulaire instantané, utilisez l'API Conversions pour CRM de Meta. Stockez l'ID de prospect Meta avec chaque prospect, puis envoyez un événement à chaque fois que le prospect change d'étape, au moins une fois par jour. Beaucoup de CRM le font via une intégration native ou un outil partenaire comme Zapier ou Make. Meta demande au moins 200 prospects par mois pour optimiser sur une étape CRM.",
+      "q": "Comment renvoyer les données du CRM vers les publicités Meta ?"
+    },
+    {
+      "a": "Généralement non. Google Ads, Meta et la plupart des CRM prennent déjà en charge les conversions hors ligne via des intégrations natives, le Data Manager de Google ou l'API Conversions de Meta. Les plateformes d'attribution peuvent ajouter des rapports multicanaux, mais le travail de base consiste à capturer les ID de clic ou les coordonnées sur chaque prospect, à définir des étapes claires et à les renvoyer. Un outil d'automatisation peut combler les lacunes entre votre CRM et les plateformes.",
+      "q": "Ai-je besoin d'un outil d'attribution payant pour les conversions hors ligne ?"
+    },
+    {
+      "a": "C'est l'import de conversions hors ligne amélioré de Google. La balise Google capture l'e-mail ou le numéro de téléphone qu'une personne saisit dans votre formulaire de prospect, haché avec SHA-256. Quand ce prospect convertit plus tard, vous envoyez les mêmes coordonnées hachées, et Google les associe aux comptes connectés. La balise collecte aussi les GCLID, et Google recommande d'importer les deux. En 2026, Google recommande de le configurer via Data Manager.",
+      "q": "Que sont les conversions améliorées pour les prospects ?"
+    },
+    {
+      "a": "Dans Google Ads, configurez les conversions d'appel pour les appels du site web, qui affichent un numéro de transfert Google sur votre site et comptent les appels plus longs qu'une durée minimale que vous choisissez. Pour de meilleures données, enregistrez chaque appel comme un prospect dans votre CRM, faites marquer par la personne qui a répondu s'il est qualifié ou non, et renvoyez cette étape vers les plateformes publicitaires comme une conversion hors ligne.",
+      "q": "Comment suivre les prospects par appel téléphonique depuis mon site web ?"
+    }
+  ],
+  "heading": "Le suivi des conversions hors ligne pour les entreprises de services",
+  "internalLinks": [
+    {
+      "label": "Comment automatiser le suivi des prospects",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Coût de l'automatisation n8n",
+      "to": "/blog/n8n-automation-cost"
+    },
+    {
+      "label": "Pages d'atterrissage Google Ads pour les entreprises de services",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "Votre site web ne génère pas de prospects ? Un diagnostic",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Automatisation et CRM",
+      "to": "/services/automation-and-crm"
+    }
+  ],
+  "intro": "Si les affaires se concluent par téléphone ou dans votre CRM, Google Ads et Meta optimisent pour les formulaires remplis, pas pour les clients. Renvoyez-leur les prospects qualifiés et les affaires conclues.",
+  "keyTakeaways": [
+    "Google Ads et Meta optimisent vers ce que vous déclarez comme conversion. Déclarez chaque formulaire rempli et ils trouveront davantage de formulaires remplis, y compris non qualifiés.",
+    "Le suivi des conversions hors ligne renvoie les résultats ultérieurs (qualifié, rendez-vous pris, affaire conclue) de votre CRM vers la plateforme publicitaire, associés grâce à l'ID de clic, à l'ID de prospect Meta ou à l'e-mail et au téléphone hachés.",
+    "Pour Google Ads, Google oriente désormais vers les conversions améliorées pour les prospects, configurées via Data Manager. À partir du 15 juin 2026, Google indique que ces envois passent par l'API Data Manager et sont bloqués dans l'API Google Ads.",
+    "Pour les publicités à formulaire Meta, stockez l'ID de prospect Meta dans votre CRM et envoyez les changements d'étape via l'API Conversions pour CRM au moins une fois par jour. Meta demande au moins 200 prospects par mois.",
+    "Définissez d'abord vos étapes de prospect. L'intégration est la partie facile ; se mettre d'accord sur ce que « qualifié » signifie est l'étape que les équipes ont tendance à sauter."
+  ],
+  "keywords": [
+    "offline conversion tracking for service businesses",
+    "enhanced conversions for leads",
+    "meta conversions api for crm",
+    "gclid crm tracking",
+    "hubspot google ads offline conversions",
+    "track phone call leads",
+    "improve lead quality google ads"
+  ],
+  "kind": "article",
+  "nav": "Le suivi des conversions hors ligne pour les entreprises de services",
+  "path": "/blog/offline-conversion-tracking-service-business",
+  "sections": [
+    {
+      "definition": "Le suivi des conversions hors ligne envoie les événements qui se produisent après le clic, comme un prospect qualifié, une consultation réservée ou un contrat signé, de votre CRM vers Google Ads ou Meta. La plateforme associe chaque événement à l'interaction publicitaire qui l'a déclenché et apprend quelles recherches et quelles audiences produisent des clients, et pas seulement des formulaires remplis.",
+      "heading": "Qu'est-ce que le suivi des conversions hors ligne ?",
+      "paragraphs": [
+        "Les plateformes publicitaires sont très douées pour trouver davantage de ce que vous leur dites compter. Si une entreprise de services déclare chaque envoi de formulaire comme une conversion, les enchères automatisées chercheront des personnes susceptibles d'envoyer des formulaires. Cela inclut les étudiants, les chercheurs d'emploi, les concurrents qui vérifient les prix et les personnes hors de votre zone de service.",
+        "Les vrais résultats arrivent plus tard et ailleurs : au téléphone, en consultation, dans votre CRM. Tant que ces résultats ne reviennent pas, la plateforme n'apprend jamais la différence entre un prospect devenu une affaire à cinq chiffres et un autre qui n'a jamais répondu au téléphone.",
+        "Vous n'avez pas besoin d'une plateforme d'attribution séparée pour cela. Google Ads, Meta et la plupart des CRM ont déjà les pièces nécessaires. Le travail consiste à capturer les bons identifiants quand le prospect arrive et à se mettre d'accord sur les définitions des étapes. Si vous n'êtes pas encore sûr que vos formulaires et vos appels soient suivis du tout, commencez par notre [diagnostic pour les sites web qui ne génèrent pas de prospects](/blog/website-not-generating-leads)."
+      ]
+    },
+    {
+      "definition": "Choisissez trois ou quatre étapes par lesquelles chaque prospect passe, écrivez une définition d'une phrase pour chacune, et décidez vers laquelle chaque plateforme publicitaire doit optimiser.",
+      "heading": "Définissez les étapes du prospect avant de toucher à une intégration",
+      "paragraphs": [
+        "Le volume compte quand vous choisissez l'étape principale. La documentation de Meta pour l'[API Conversions pour CRM](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/) demande aux annonceurs de générer au moins 200 prospects par mois, d'optimiser pour une étape qui se produit dans les 28 jours, et que le taux de conversion de cette étape se situe entre 1 % et 40 %. Si vos affaires prennent trois mois à se conclure, « conclue » ne peut pas être votre étape d'optimisation Meta, mais « qualifié » pourrait l'être.",
+        "Mettez les définitions par écrit et faites-les valider par les ventes. Rendez le champ d'étape obligatoire dans le CRM, et demandez à quelqu'un de le nettoyer chaque semaine. Des étapes que personne ne met à jour produisent des enchères qui apprennent la mauvaise leçon."
+      ],
+      "table": {
+        "caption": "Exemple d'étapes de prospect pour une entreprise de services",
+        "headers": ["Étape", "Exemple de définition", "Envoyer aux plateformes publicitaires ?"],
+        "rows": [
+          [
+            "Prospect brut",
+            "Tout formulaire rempli, envoi de publicité à formulaire, ou appel plus long que votre durée minimale",
+            "Oui, comme conversion secondaire pour continuer à voir le volume"
+          ],
+          [
+            "Prospect qualifié",
+            "Dans votre zone de service, a besoin d'un service que vous offrez, et joignable",
+            "Oui ; un objectif principal pratique quand le volume est faible"
+          ],
+          [
+            "Rendez-vous pris",
+            "Consultation, devis ou rendez-vous programmé",
+            "Oui, si vous avez assez de volume"
+          ],
+          [
+            "Conclue ou gagnée",
+            "Contrat signé ou facture payée, avec sa valeur",
+            "Oui, avec la valeur de conversion"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Google Ads : GCLID, conversions améliorées pour les prospects et imports CRM",
+      "paragraphs": [
+        "Google Ads donne à chaque clic publicitaire un identifiant de clic Google unique, ou GCLID. La méthode classique, décrite dans [l'aide de Google sur les imports de conversions hors ligne](https://support.google.com/google-ads/answer/2998031), consiste à enregistrer cet ID avec le prospect, puis à le renvoyer avec le nom et l'heure de la conversion quand la personne convertit hors ligne, par exemple en signant un contrat.",
+        "Les conversions améliorées pour les prospects sont la version améliorée de Google. La balise Google capture l'adresse e-mail ou le numéro de téléphone qu'une personne saisit dans votre formulaire de prospect et le hache avec SHA-256. Plus tard, vous envoyez les prospects convertis avec les mêmes coordonnées, et Google les associe aux comptes Google connectés. Selon le [guide de configuration de Google](https://support.google.com/google-ads/answer/11021502), la balise collecte aussi les GCLID automatiquement, et Google recommande de continuer à importer tous les GCLID que vous capturez déjà, en plus des données utilisateur. La configuration exige le marquage automatique et l'acceptation des politiques de Google sur les données client.",
+        "Google rapporte aussi que les annonceurs qui ont importé des données de première partie comme l'e-mail et le téléphone en plus des GCLID ont vu une augmentation médiane de 10 % des conversions par rapport aux imports hors ligne standard. C'est le chiffre de Google sur son propre produit ; considérez-le comme une raison de tester, pas comme une promesse.",
+        "Deux changements comptent en 2026. Google présente désormais Data Manager comme le moyen le plus rapide de configurer ou de passer aux conversions améliorées pour les prospects, avec les GCLID et les données fournies par l'utilisateur utilisables comme clés d'association. Et à partir du 15 juin 2026, Google indique que les envois de conversions hors ligne et de conversions améliorées pour les prospects passent par l'API Data Manager et sont bloqués dans l'API Google Ads, et que les jetons de développeur qui n'ont envoyé aucune requête entre janvier et juin 2026 ne seront pas autorisés pour l'accès hérité. Si un développeur a construit votre script d'envoi sur l'ancienne API, vérifiez-le maintenant.",
+        "Les CRM se connectent de différentes façons. Les [événements de conversion publicitaire](https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account) de HubSpot synchronisent les changements d'étape du cycle de vie vers Google Ads en utilisant les conversions améliorées pour les prospects. En septembre 2026, HubSpot liste cette fonctionnalité sur Marketing Hub Starter, Professional et Enterprise, avec des limites de 5, 50 et 100 événements de conversion publicitaire respectivement, donc elle n'est pas disponible sur les outils gratuits.",
+        "Si vous connectez un CRM via Data Manager à la place, sachez à quelle fréquence il récupère les données. La page d'aide de Google sur les conversions améliorées indique que, pour Salesforce et HubSpot, Data Manager importe les 14 derniers jours de données lors de la première exécution réussie, puis importe à chaque fois les changements signalés depuis l'exécution précédente. Les changements d'étape qui se produisent entre deux exécutions arrivent à la suivante."
+      ]
+    },
+    {
+      "heading": "Meta : l'API Conversions pour CRM et l'ID de prospect",
+      "paragraphs": [
+        "Pour les publicités à formulaire Meta utilisant les formulaires instantanés, la méthode de Meta est l'API Conversions pour CRM. Vous stockez l'ID de prospect Meta avec chaque prospect, puis vous envoyez un événement à chaque fois que le prospect change d'étape. Meta demande des envois au moins une fois par jour. Si l'ID de prospect n'est pas disponible, Meta accepte à la place des coordonnées client comme l'e-mail ou le téléphone.",
+        "L'ID de prospect est un nombre de 15 à 17 chiffres. Le [guide de Meta pour trouver l'ID de prospect](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/) liste où il se trouve : le webhook de prospect et l'API Graph, et le champ ID dans des outils partenaires comme Zapier, LeadsBridge et Make. La même page indique que HubSpot Lead Sync, Zoho Social et Microsoft Dynamics 365 ne prennent pas en charge ces données, donc ces configurations ont besoin d'un webhook ou d'une intégration partenaire pour capturer l'ID. Quel que soit l'outil que vous utilisez, associez l'ID à un champ du CRM avant de lancer la prochaine campagne de prospects.",
+        "Les anciens tutoriels décrivent une API de conversions hors ligne séparée, construite autour d'ensembles d'événements hors ligne. La documentation développeur de Meta l'appelle désormais son API héritée pour les événements hors ligne et nomme l'API Conversions comme la méthode recommandée. Si un fournisseur ou un tutoriel vous dit encore de créer un ensemble d'événements hors ligne, il est dépassé.",
+        "Les prospects venant de votre propre site web plutôt que des formulaires instantanés sont un cas différent. Meta a construit son intégration CRM autour des publicités à formulaire, donc pour les prospects du site web, vous enverriez les événements via l'API Conversions standard avec les coordonnées client que vous avez collectées. Consultez la documentation actuelle de Meta pour la configuration des événements avant de construire."
+      ]
+    },
+    {
+      "heading": "Appels téléphoniques : comptez les prospects par appel, pas les clics sur votre numéro",
+      "paragraphs": [
+        "Pour beaucoup d'entreprises de services, les meilleurs prospects appellent. Un appui sur un lien téléphonique ne montre qu'une intention. La conversion, c'est une vraie conversation avec quelqu'un qui a besoin de ce que vous vendez.",
+        "Google Ads peut suivre les appels depuis votre site web en affichant un numéro de transfert Google qui remplace votre numéro sur la page. Il compte un appel comme une conversion quand il dure plus longtemps qu'une durée minimale que vous fixez, et il offre un import séparé pour les entreprises qui enregistrent les résultats des appels dans un autre système ([Aide Google Ads](https://support.google.com/google-ads/answer/6095883)).",
+        "La durée d'appel est un indicateur approximatif. Un appel de trois minutes peut être un faux numéro avec un interlocuteur bavard. Le meilleur schéma consiste à enregistrer chaque appel comme un prospect dans le CRM, à faire marquer par la personne qui a répondu s'il est qualifié ou non, et à laisser cette étape revenir vers les plateformes publicitaires comme n'importe quel autre prospect.",
+        "Les outils dédiés de suivi des appels ajoutent des enregistrements, des transcriptions et des numéros par visiteur. Ils valent la peine d'être envisagés quand le téléphone est votre canal principal. Avant d'en acheter un, vérifiez qu'il peut transmettre l'ID de clic ou les coordonnées de l'appelant dans votre CRM, sinon vous aurez des données d'appel que vous ne pourrez relier à rien."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Avant de relier quoi que ce soit, nous exportons les prospects des derniers mois et vérifions quelle part d'entre eux a un GCLID, un ID de prospect Meta ou un e-mail et un téléphone utilisables stockés. Si la plupart n'en ont pas, le premier travail est de corriger la capture sur les formulaires et la synchronisation des prospects, pas de construire l'intégration. C'est un exercice de tableur, et il évite de construire un pipeline avec rien à envoyer.",
+        "title": "Depuis le studio"
+      },
+      "definition": "Utilisez l'intégration native de votre CRM quand elle couvre les deux plateformes et les étapes dont vous avez besoin. Ajoutez une couche d'automatisation seulement pour les lacunes.",
+      "heading": "Tout relier : intégrations natives contre n8n, Zapier ou Make",
+      "paragraphs": [
+        "Un flux typique de couche d'automatisation ressemble à ceci : quand l'étape d'une affaire change dans le CRM, le flux lit le GCLID stocké, l'ID de prospect Meta, l'e-mail et le téléphone. Il les normalise et les hache là où c'est requis, puis envoie l'événement à chaque plateforme avec le nom de l'étape, l'heure et la valeur. Il journalise chaque envoi et alerte une personne quand une plateforme rejette un événement.",
+        "Si vous prenez cette voie, prévoyez un budget pour l'entretien autant que pour la construction. Notre analyse des [coûts d'automatisation n8n](/blog/n8n-automation-cost) couvre l'hébergement et la maintenance. Le même travail de capture accélère aussi votre réponse aux nouveaux prospects, ce que nous couvrons dans [comment automatiser le suivi des prospects](/blog/automate-lead-follow-up)."
+      ],
+      "table": {
+        "caption": "Façons d'envoyer les résultats du CRM à Google Ads et Meta",
+        "headers": ["Option", "Idéal pour", "À surveiller"],
+        "rows": [
+          [
+            "Intégration CRM native (par exemple, les événements de conversion publicitaire HubSpot)",
+            "Les étapes standard du cycle de vie envoyées à Google et Meta",
+            "Les limites liées au forfait, et les identifiants que le CRM stocke réellement"
+          ],
+          [
+            "Google Ads Data Manager",
+            "Les imports depuis les CRM et sources de données pris en charge, avec le GCLID et les données utilisateur comme clés d'association",
+            "Les définitions des étapes doivent toujours être justes dans votre CRM"
+          ],
+          [
+            "Outil d'automatisation (n8n, Zapier ou Make)",
+            "Les identifiants manquants, les étapes personnalisées, plusieurs CRM ou outils d'appel",
+            "La gestion des erreurs, les identifiants et la surveillance deviennent votre travail"
+          ],
+          [
+            "Code personnalisé contre les API",
+            "Un volume élevé ou des modèles de données inhabituels",
+            "La maintenance à mesure que les API changent, comme le passage de Google à l'API Data Manager en juin 2026"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Confidentialité et bases du hachage des données",
+      "paragraphs": [
+        "Les conversions améliorées pour les prospects et l'intégration CRM de Meta utilisent toutes deux des données client hachées. Le hachage avec SHA-256 transforme une adresse e-mail en une chaîne fixe que la plateforme peut comparer avec ses propres enregistrements hachés sans recevoir l'adresse en clair. Normalisez avant de hacher : supprimez les espaces et mettez les e-mails en minuscules, et formatez les numéros de téléphone de la même façon à chaque fois, avec l'indicatif du pays. Un formatage incohérent est une raison fréquente d'échec des associations.",
+        "Le hachage n'est pas l'anonymat. Vous partagez toujours des données personnelles avec une plateforme publicitaire, donc votre politique de confidentialité devrait le dire, et vous devriez honorer les refus. Les lois des États américains sur la vie privée diffèrent, et les secteurs réglementés ont des limites plus strictes. Les prestataires de santé en particulier devraient demander conseil avant d'envoyer quoi que ce soit qui pourrait révéler une relation patient à une plateforme publicitaire. Cette section est une information générale, pas un conseil juridique."
+      ]
+    },
+    {
+      "heading": "À quoi s'attendre après le changement",
+      "paragraphs": [
+        "Les conversions déclarées chuteront quand vous déplacerez l'objectif principal des prospects bruts vers les prospects qualifiés, parce que vous compterez moins d'événements, mais de meilleurs. Prévenez quiconque lit le tableau de bord avant que cela arrive, et gardez les prospects bruts visibles comme conversion secondaire.",
+        "Les conversions hors ligne arrivent aussi en retard. Un prospect qui se qualifie une semaine après le clic est envoyé une semaine plus tard, donc les jours les plus récents de vos rapports sembleront faibles jusqu'à ce que les envois rattrapent. Jugez la performance sur des périodes qui ont eu le temps de mûrir.",
+        "Laissez aux enchères automatisées le temps de s'ajuster après un changement d'objectifs, et évitez d'empiler d'autres gros changements, comme de nouveaux budgets ou de nouvelles pages d'atterrissage, dans les mêmes semaines. Sinon, vous ne saurez pas quel changement a fait quoi.",
+        "Une fois que cela fonctionne, examinez trois chiffres chaque mois : la part des prospects avec un identifiant utilisable, le taux d'association ou d'erreur d'envoi que chaque plateforme rapporte, et le coût par prospect qualifié par campagne."
+      ]
+    },
+    {
+      "bullets": [
+        "Écrivez les définitions de brut, qualifié, rendez-vous pris et conclue, et rendez le champ d'étape obligatoire dans votre CRM",
+        "Confirmez que le marquage automatique est activé dans Google Ads et que les GCLID ou l'e-mail et le téléphone hachés atteignent le CRM",
+        "Stockez l'ID de prospect Meta pour chaque prospect de formulaire instantané",
+        "Suivez les appels du site web, et enregistrez chaque appel comme un prospect",
+        "Créez une action de conversion pour chaque étape et choisissez un objectif principal par plateforme",
+        "Connectez d'abord via une intégration native ou Data Manager, puis comblez les lacunes avec un outil d'automatisation",
+        "Vérifiez tout script d'envoi personnalisé par rapport au passage de Google à l'API Data Manager",
+        "Mettez en place une alerte pour les envois échoués et examinez les taux d'association chaque mois"
+      ],
+      "heading": "Une liste de contrôle de configuration pour votre premier mois",
+      "paragraphs": [
+        "Parcourez-les dans l'ordre. Les trois premiers points décident si le reste a quelque chose d'utile à envoyer."
+      ],
+      "subsections": [
+        {
+          "heading": "Obtenir de l'aide pour la configuration",
+          "paragraphs": [
+            "Pixel2Tech met en place ce type de pipeline CRM-vers-publicités dans le cadre de notre [service d'automatisation et de CRM](/services/automation-and-crm). Si vous préférez le faire en interne, la liste de contrôle ci-dessus est l'ordre que nous suivrions. Associez-la à une page d'atterrissage construite pour le suivi dès le départ, comme le couvre notre guide des pages d'atterrissage Google Ads pour les entreprises de services."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://support.google.com/google-ads/answer/2998031",
+      "label": "Google Ads Help: About offline conversion imports"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/11021502",
+      "label": "Google Ads Help: Set up enhanced conversions for leads"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/6095883",
+      "label": "Google Ads Help: Tracking calls to a phone number on a website"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/",
+      "label": "Meta for Developers: Conversions API for CRM"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/",
+      "label": "Meta for Developers: How to find the Meta lead ID"
+    },
+    {
+      "href": "https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account",
+      "label": "HubSpot Knowledge Base: Create and sync ad conversion events with Google Ads"
+    }
+  ],
+  "title": "Le suivi des conversions hors ligne pour les entreprises de services",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

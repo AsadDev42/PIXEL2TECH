@@ -1,0 +1,243 @@
+{
+  "cta": {
+    "body": "告訴我們你使用哪個 CRM 和廣告平台。我們會對照你已捕捉的識別資料、缺失甚麼，以及把合資格潛在顧客和已成交交易送回 Google 和 Meta 的最簡單方法。",
+    "title": "你的廣告支出在從顧客還是從表格填寫學習？"
+  },
+  "description": "如交易以電話或在你的 CRM 中成交，Google Ads 和 Meta 為表格填寫優化，而不是顧客。把合資格潛在顧客和已成交交易送回兩者。",
+  "faqs": [
+    {
+      "a": "它是一種告訴 Google Ads 哪些點擊在潛在顧客離開你的網站後變成真實業務的方法，例如合資格通話或已簽訂合約。你在 CRM 中儲存 Google Click ID 或潛在顧客的電郵和電話，然後上載成果。Google 把它與原始點擊配對，因此出價可以偏向產生顧客而不是只是表格填寫的搜尋。",
+      "q": "Google Ads 中的離線轉化追蹤是甚麼？"
+    },
+    {
+      "a": "對 Instant Form 潛在顧客廣告，使用 Meta 的 Conversions API for CRM。把 Meta 潛在顧客 ID 與每個潛在顧客一同儲存，然後在潛在顧客每次改變階段時傳送事件，每天至少一次。許多 CRM 透過原生整合或 Zapier 或 Make 等夥伴工具做這事。Meta 要求每月至少 200 個潛在顧客，才按 CRM 階段優化。",
+      "q": "我如何把 CRM 數據送回 Meta 廣告？"
+    },
+    {
+      "a": "通常不需要。Google Ads、Meta 和大多數 CRM 已透過原生整合、Google 的 Data Manager 或 Meta 的 Conversions API 支援離線轉化。歸因平台可以加入跨渠道報告，但核心工作是在每個潛在顧客上捕捉點擊 ID 或聯絡資料、定義清晰階段並把它們送回。自動化工具可以填補你的 CRM 與平台之間的任何缺口。",
+      "q": "我需要付費歸因工具作離線轉化嗎？"
+    },
+    {
+      "a": "它是 Google 升級的離線轉化匯入。Google 標籤捕捉一個人在你的潛在顧客表格輸入的電郵或電話號碼，以 SHA-256 雜湊。當該潛在顧客稍後轉化，你上載相同雜湊資料，Google 把它們與已登入帳戶配對。標籤亦收集 GCLID，而 Google 建議兩者都匯入。截至 2026 年，Google 建議透過 Data Manager 設定它。",
+      "q": "甚麼是 Enhanced Conversions for Leads？"
+    },
+    {
+      "a": "在 Google Ads 中，為網站通話設定通話轉化，它在你的網站顯示 Google 轉接號碼，並計算長於你選擇的最短長度的通話。為更好數據，把每次通話記錄為 CRM 中的潛在顧客，由接聽者標示它合資格與否，並把那階段作為離線轉化送回廣告平台。",
+      "q": "我如何追蹤來自我的網站的電話通話潛在顧客？"
+    }
+  ],
+  "heading": "給服務企業的離線轉化追蹤",
+  "internalLinks": [
+    {
+      "label": "如何自動化潛在顧客跟進",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "n8n 自動化成本",
+      "to": "/blog/n8n-automation-cost"
+    },
+    {
+      "label": "給服務企業的 Google Ads 登陸頁面",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "網站未有產生潛在顧客？一份診斷",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "自動化和 CRM",
+      "to": "/services/automation-and-crm"
+    }
+  ],
+  "intro": "如交易以電話或在你的 CRM 中成交，Google Ads 和 Meta 為表格填寫優化，而不是顧客。把合資格潛在顧客和已成交交易送回兩者。",
+  "keyTakeaways": [
+    "Google Ads 和 Meta 朝你報告為轉化的任何東西優化。報告每個表格填寫，它們會找到更多表格填寫，包括不合資格的。",
+    "離線轉化追蹤把稍後成果（合資格、已預約、已成交）從你的 CRM 送回廣告平台，以點擊 ID、Meta 潛在顧客 ID 或雜湊電郵和電話配對。",
+    "對 Google Ads，Google 現在指向透過 Data Manager 設定的 enhanced conversions for leads。由 2026 年 6 月 15 日起，Google 表示這些上載移至 Data Manager API，並在 Google Ads API 中被封鎖。",
+    "對 Meta 潛在顧客廣告，把 Meta 潛在顧客 ID 儲存在你的 CRM 中，並透過 Conversions API for CRM 每天至少一次傳送階段改變。Meta 要求每月至少 200 個潛在顧客。",
+    "先定義你的潛在顧客階段。整合是容易的部分；同意「合資格」意味甚麼，是團隊傾向跳過的一步。"
+  ],
+  "keywords": [
+    "offline conversion tracking for service businesses",
+    "enhanced conversions for leads",
+    "meta conversions api for crm",
+    "gclid crm tracking",
+    "hubspot google ads offline conversions",
+    "track phone call leads",
+    "improve lead quality google ads"
+  ],
+  "kind": "article",
+  "nav": "給服務企業的離線轉化追蹤",
+  "path": "/blog/offline-conversion-tracking-service-business",
+  "sections": [
+    {
+      "definition": "離線轉化追蹤把點擊後發生的事件，例如合資格潛在顧客、已預約諮詢或已簽訂合約，從你的 CRM 送回 Google Ads 或 Meta。平台把每個事件與開始它的廣告互動配對，並學習哪些搜尋和受眾產生顧客，而不只是表格填寫。",
+      "heading": "甚麼是離線轉化追蹤？",
+      "paragraphs": [
+        "廣告平台非常擅長找到更多你告訴它們算數的任何東西。如服務企業把每個表格提交報告為轉化，自動出價會尋找可能提交表格的人。那包括學生、求職者、查看價格的競爭對手和你服務範圍外的人。",
+        "真正的成果在稍後和在其他地方發生：在電話上、在諮詢中、在你的 CRM 中。除非那些成果流回，平台永遠學不到成為五位數案件的潛在顧客與從未接電話的潛在顧客之間的分別。",
+        "你不需要為此使用獨立歸因平台。Google Ads、Meta 和大多數 CRM 已有這些部件。工作是在潛在顧客到來時捕捉正確識別資料，並同意階段定義。如你尚未肯定你的表格和通話是否被追蹤，從我們關於[未有產生潛在顧客的網站的診斷](/blog/website-not-generating-leads)開始。"
+      ]
+    },
+    {
+      "definition": "選每個潛在顧客經過的三四個階段，為每個寫下一句定義，並決定每個廣告平台應朝哪個優化。",
+      "heading": "在接觸整合前定義潛在顧客階段",
+      "paragraphs": [
+        "選擇主要階段時數量重要。Meta 關於[Conversions API for CRM](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/)的文件，要求廣告商每月產生至少 200 個潛在顧客、為在 28 天內發生的階段優化，以及該階段的轉化率介乎 1% 至 40% 之間。如你的交易需三個月成交，「已成交」不能是你的 Meta 優化階段，但「合資格」可能是。",
+        "把定義寫下來並讓銷售同意它們。令階段欄位在 CRM 中必填，並讓某人每星期清理它。無人更新的階段產生學到錯誤教訓的出價。"
+      ],
+      "table": {
+        "caption": "服務企業的潛在顧客階段例子",
+        "headers": ["階段", "例子定義", "送至廣告平台？"],
+        "rows": [
+          [
+            "原始潛在顧客",
+            "任何表格填寫、潛在顧客廣告提交，或長於你的最短長度的通話",
+            "是，作為次要轉化，令你仍可以看到數量"
+          ],
+          [
+            "合資格潛在顧客",
+            "在你的服務範圍內、需要你提供的服務，並且可聯絡",
+            "是；當數量低時是實用的主要目標"
+          ],
+          ["已預約", "已安排諮詢、估價或預約", "是，如你有足夠數量"],
+          ["已成交或贏得", "已簽訂合約或已付發票，附其價值", "是，附轉化價值"]
+        ]
+      }
+    },
+    {
+      "heading": "Google Ads：GCLID、enhanced conversions for leads 和 CRM 匯入",
+      "paragraphs": [
+        "Google Ads 給每個廣告點擊一個獨特的 Google Click ID，或 GCLID。經典方法，如[Google 關於離線轉化匯入的說明](https://support.google.com/google-ads/answer/2998031)所述，是把該 ID 與潛在顧客一同儲存，然後在該人離線轉化時，例如簽訂合約，把它連同轉化名稱和時間送回。",
+        "Enhanced conversions for leads 是 Google 的升級版本。Google 標籤捕捉一個人在你的潛在顧客表格輸入的電郵地址或電話號碼，並以 SHA-256 雜湊它。稍後你上載已轉化的潛在顧客，附相同資料，Google 把它們與已登入的 Google 帳戶配對。按[Google 的設定指南](https://support.google.com/google-ads/answer/11021502)，標籤亦自動收集 GCLID，而 Google 建議繼續匯入你已捕捉的任何 GCLID，連同用戶資料。設定需要自動標記和接受 Google 的顧客資料政策。",
+        "Google 亦報告，匯入第一方資料如電郵和電話連同 GCLID 的廣告商，相比標準離線匯入，看到轉化中位數增加 10%。那是 Google 關於其自己產品的數字；把它視為測試的理由，而不是承諾。",
+        "2026 年有兩個改變重要。Google 現在稱 Data Manager 是設定或升級至 enhanced conversions for leads 的最快方法，GCLID 和用戶提供的資料都可用作配對鍵。而由 2026 年 6 月 15 日起，Google 表示離線轉化和 enhanced conversions for leads 上載移至 Data Manager API，並在 Google Ads API 中被封鎖，而在 2026 年 1 月至 6 月間沒有傳送請求的開發者權杖，不會被列入舊有存取的允許清單。如開發者在舊 API 上建立你的上載腳本，現在檢查它。",
+        "CRM 以不同方式連接。HubSpot 的[廣告轉化事件](https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account)使用 enhanced conversions for leads，把生命週期階段改變同步至 Google Ads。截至 2026 年 9 月，HubSpot 把該功能列在 Marketing Hub Starter、Professional 和 Enterprise 上，限制分別為 5、50 和 100 個廣告轉化事件，因此它在免費工具上不可用。",
+        "如你改為透過 Data Manager 連接 CRM，知道它多常提取數據。Google 的 enhanced conversions 說明頁面表示，對 Salesforce 和 HubSpot，Data Manager 在第一次成功運行時匯入最近 14 天的數據，然後其後每次匯入自上次運行以來報告的改變。在運行之間發生的階段改變，在下一次到來。"
+      ]
+    },
+    {
+      "heading": "Meta：Conversions API for CRM 和潛在顧客 ID",
+      "paragraphs": [
+        "對使用 Instant Forms 的 Meta 潛在顧客廣告，Meta 的方法是 Conversions API for CRM。你把 Meta 的潛在顧客 ID 與每個潛在顧客一同儲存，然後在潛在顧客每次改變階段時傳送事件回來。Meta 要求每天至少上載一次。如潛在顧客 ID 不可用，Meta 改為接受顧客資料如電郵或電話。",
+        "潛在顧客 ID 是一個 15 至 17 位數字。Meta 的[尋找潛在顧客 ID 指南](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/)列出它所在位置：潛在顧客 webhook 和 Graph API，以及 Zapier、LeadsBridge 和 Make 等夥伴工具中的 ID 欄位。同一頁面表示 HubSpot Lead Sync、Zoho Social 和 Microsoft Dynamics 365 不支援這數據，因此那些設定需要 webhook 或夥伴整合來捕捉 ID。無論你使用甚麼工具，在推出下一個潛在顧客推廣活動前，把 ID 對應至 CRM 欄位。",
+        "舊教學描述一個圍繞離線事件集建立的獨立 Offline Conversions API。Meta 的開發者文件現在稱它為離線事件的舊有 API，並指定 Conversions API 為建議方法。如供應商或教學仍告訴你建立離線事件集，它已過時。",
+        "來自你自己網站而不是 Instant Forms 的潛在顧客是不同情況。Meta 把其 CRM 整合圍繞潛在顧客廣告建立，因此對網站潛在顧客，你會透過標準 Conversions API 以你收集的顧客資料傳送事件。建立前檢查 Meta 目前的文件，了解事件設定。"
+      ]
+    },
+    {
+      "heading": "電話通話：計算通話潛在顧客，而不是你號碼的點擊",
+      "paragraphs": [
+        "對許多服務企業，最好的潛在顧客致電。點擊電話連結只顯示意圖。轉化是與需要你所出售東西的人的真實對話。",
+        "Google Ads 可以透過顯示取代你頁面上號碼的 Google 轉接號碼，追蹤來自你網站的通話。當通話長於你設定的最短長度時，它把通話計算為轉化，並為在另一系統記錄通話成果的企業提供獨立匯入（[Google Ads 說明](https://support.google.com/google-ads/answer/6095883)）。",
+        "通話長度是一個粗略代理。三分鐘通話可以是與健談來電者的錯誤號碼。更好的模式是把每次通話記錄為 CRM 中的潛在顧客，由接聽者標示它合資格與否，並讓那階段像任何其他潛在顧客一樣流回廣告平台。",
+        "專用通話追蹤工具加入錄音、文字稿和每訪客號碼。當電話是你的主要渠道時，它們值得考慮。購買一個前，檢查它可否把點擊 ID 或來電者資料傳入你的 CRM，否則你會有無法連繫任何東西的通話數據。"
+      ]
+    },
+    {
+      "definition": "當你的 CRM 原生整合涵蓋兩個平台和你需要的階段時使用它。只為缺口加入自動化層。",
+      "heading": "把它連接起來：原生整合與 n8n、Zapier 或 Make",
+      "paragraphs": [
+        "典型的自動化層流程是這樣：當交易階段在 CRM 中改變，工作流程讀取儲存的 GCLID、Meta 潛在顧客 ID、電郵和電話。它在需要時正規化和雜湊它們，然後把事件連同階段名稱、時間和價值傳送至每個平台。它記錄每次傳送，並在平台拒絕事件時提醒某人。",
+        "如你走那路線，為維護以及建立預算。我們關於[n8n 自動化成本](/blog/n8n-automation-cost)的拆解涵蓋託管和維護。相同捕捉工作亦加快你對新潛在顧客的回應，我們在[如何自動化潛在顧客跟進](/blog/automate-lead-follow-up)中涵蓋。"
+      ],
+      "table": {
+        "caption": "把 CRM 成果送至 Google Ads 和 Meta 的方法",
+        "headers": ["選項", "適合", "留意"],
+        "rows": [
+          [
+            "原生 CRM 整合（例如 HubSpot 廣告轉化事件）",
+            "送至 Google 和 Meta 的標準生命週期階段",
+            "計劃層級限制，以及 CRM 實際儲存哪些識別資料"
+          ],
+          [
+            "Google Ads Data Manager",
+            "從支援的 CRM 和數據來源匯入，以 GCLID 和用戶資料為配對鍵",
+            "階段定義仍要在你的 CRM 中正確"
+          ],
+          [
+            "自動化工具（n8n、Zapier 或 Make）",
+            "遺失的識別資料、自訂階段、多個 CRM 或通話工具",
+            "錯誤處理、憑證和監察成為你的工作"
+          ],
+          [
+            "針對 API 的自訂程式碼",
+            "高數量或不尋常的數據模型",
+            "隨 API 改變的維護，例如 Google 2026 年 6 月移至 Data Manager API"
+          ]
+        ]
+      },
+      "callout": {
+        "body": "在我們連接任何東西前，我們輸出最近數個月的潛在顧客，檢查它們中有多少比例有 GCLID、Meta 潛在顧客 ID 或可用的電郵和電話儲存。如大多數沒有，第一份工作是修復表格和潛在顧客同步上的捕捉，而不是建立整合。它是一個試算表練習，並阻止任何人建立一個沒有東西可傳送的管道。",
+        "title": "來自工作室"
+      }
+    },
+    {
+      "heading": "私隱和數據雜湊基礎",
+      "paragraphs": [
+        "Enhanced conversions for leads 和 Meta 的 CRM 整合都使用雜湊顧客數據。以 SHA-256 雜湊把電郵地址變成固定字串，平台可以把它與其自己的雜湊記錄比較，而不接收明文地址。雜湊前正規化：修剪空格並把電郵小寫，並每次以相同方式格式化電話號碼，附國家編號。不一致格式化是配對失敗的常見原因。",
+        "雜湊不是匿名。你仍在與廣告平台分享個人資料，因此你的私隱政策應如此說明，而你應履行退出。美國州私隱法不同，受規管行業有更嚴格限制。特別是醫療提供者，在傳送任何可能向廣告平台揭示病人關係的東西前，應取得意見。本部分是一般資訊，不是法律意見。"
+      ]
+    },
+    {
+      "heading": "轉換後期望甚麼",
+      "paragraphs": [
+        "當你把主要目標從原始潛在顧客移至合資格潛在顧客時，報告的轉化會下降，因為你在計算較少、較好的事件。在它發生前警告閱讀儀表板的人，並保持原始潛在顧客可見，作為次要轉化。",
+        "離線轉化亦遲到。點擊後一星期合資格的潛在顧客，在一星期後上載，因此你報告中最近的日子會看起來弱，直至上載趕上。按有時間成熟的時期判斷表現。",
+        "改變目標後給自動出價時間調整，並避免在相同星期疊加其他大改變，例如新預算或登陸頁面。否則你不會知道哪個改變做了甚麼。",
+        "它運行後，每月檢視三個數字：有可用識別資料的潛在顧客比例、每個平台報告的上載配對或錯誤率，以及按推廣活動的每個合資格潛在顧客成本。"
+      ]
+    },
+    {
+      "bullets": [
+        "為原始、合資格、已預約和已成交寫下定義，並令階段欄位在你的 CRM 中必填",
+        "確認 Google Ads 中自動標記開啟，以及 GCLID 或雜湊電郵和電話到達 CRM",
+        "為每個 Instant Form 潛在顧客儲存 Meta 潛在顧客 ID",
+        "追蹤網站通話，並把每次通話記錄為潛在顧客",
+        "為每個階段建立轉化行動，並為每個平台選一個主要目標",
+        "先透過原生整合或 Data Manager 連接，然後以自動化工具填補缺口",
+        "對照 Google 移至 Data Manager API 檢查任何自訂上載腳本",
+        "為失敗上載設定提醒，並每月檢視配對率"
+      ],
+      "heading": "你第一個月的設定清單",
+      "paragraphs": ["按順序處理這些。頭三項決定其餘是否有有用的東西可傳送。"],
+      "subsections": [
+        {
+          "heading": "取得設定協助",
+          "paragraphs": [
+            "Pixel2Tech 作為我們[自動化和 CRM 服務](/services/automation-and-crm)的一部分，設定這類 CRM 至廣告管道。如你寧願在內部做，上面的清單是我們會遵循的順序。把它與一個從開始為追蹤建立的登陸頁面配對，如我們給服務企業的 Google Ads 登陸頁面指南所涵蓋。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://support.google.com/google-ads/answer/2998031",
+      "label": "Google Ads 說明：關於離線轉化匯入"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/11021502",
+      "label": "Google Ads 說明：設定 enhanced conversions for leads"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/6095883",
+      "label": "Google Ads 說明：追蹤網站上電話號碼的通話"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/",
+      "label": "Meta for Developers：Conversions API for CRM"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/",
+      "label": "Meta for Developers：如何尋找 Meta 潛在顧客 ID"
+    },
+    {
+      "href": "https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account",
+      "label": "HubSpot 知識庫：建立並同步廣告轉化事件與 Google Ads"
+    }
+  ],
+  "title": "給服務企業的離線轉化追蹤",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

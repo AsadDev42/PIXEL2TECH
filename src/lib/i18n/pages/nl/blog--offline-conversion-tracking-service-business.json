@@ -1,0 +1,240 @@
+{
+  "cta": {
+    "body": "Vertel ons welke CRM en advertentieplatforms u gebruikt. Wij brengen in kaart welke identificatoren u al vastlegt, wat er ontbreekt, en de eenvoudigste manier om gekwalificeerde leads en gesloten deals terug te sturen naar Google en Meta.",
+    "title": "Leert uw advertentiebudget van klanten of van formulierinzendingen?"
+  },
+  "description": "Als deals telefonisch of in uw CRM sluiten, optimaliseren Google Ads en Meta voor formulierinzendingen, niet voor klanten. Stuur gekwalificeerde leads en gesloten deals terug naar beide.",
+  "faqs": [
+    {
+      "a": "Het is een manier om Google Ads te vertellen welke klikken echte zaken werden nadat de lead uw website verliet, zoals een gekwalificeerd gesprek of een ondertekend contract. U slaat de Google Click ID of de e-mail en telefoon van de lead op in uw CRM en uploadt daarna de uitkomst. Google koppelt hem aan de oorspronkelijke klik, zodat biedingen zoekopdrachten kunnen bevoordelen die klanten opleveren in plaats van alleen formulierinzendingen.",
+      "q": "Wat is offline conversietracking in Google Ads?"
+    },
+    {
+      "a": "Gebruik voor Instant Form-leadadvertenties Meta's Conversions API for CRM. Sla de Meta lead ID bij elke lead op en stuur daarna een event telkens als de lead van fase verandert, minstens één keer per dag. Veel CRM's doen dit via een native integratie of een partnertool zoals Zapier of Make. Meta vraagt minstens 200 leads per maand om op een CRM-fase te optimaliseren.",
+      "q": "Hoe stuur ik CRM-data terug naar Meta-advertenties?"
+    },
+    {
+      "a": "Meestal niet. Google Ads, Meta en de meeste CRM's ondersteunen offline conversies al via native integraties, Google's Data Manager of Meta's Conversions API. Attributieplatforms kunnen cross-channel rapportage toevoegen, maar de kerntaak is klik-ID's of contactgegevens bij elke lead vastleggen, duidelijke fasen definiëren en ze terugsturen. Een automatiseringstool kan eventuele hiaten tussen uw CRM en de platforms opvullen.",
+      "q": "Heb ik een betaalde attributietool nodig voor offline conversies?"
+    },
+    {
+      "a": "Het is Google's verbeterde import voor offline conversies. De Google-tag legt de e-mail of het telefoonnummer vast dat iemand in uw leadformulier invoert, gehasht met SHA-256. Als die lead later converteert, uploadt u dezelfde gehashte gegevens, en Google koppelt ze aan ingelogde accounts. De tag verzamelt ook GCLID's, en Google raadt aan beide te importeren. Sinds 2026 raadt Google aan het via Data Manager in te stellen.",
+      "q": "Wat zijn Enhanced Conversions for Leads?"
+    },
+    {
+      "a": "Stel in Google Ads oproepconversies in voor websiteoproepen, die een Google-doorschakelnummer op uw site tonen en oproepen tellen die langer duren dan een minimumlengte die u kiest. Log voor betere data elke oproep als lead in uw CRM, laat degene die antwoordde hem als gekwalificeerd of niet markeren, en stuur die fase terug naar de advertentieplatforms als offline conversie.",
+      "q": "Hoe volg ik telefonische leads van mijn website?"
+    }
+  ],
+  "heading": "Offline conversietracking voor dienstverlenende bedrijven",
+  "internalLinks": [
+    { "label": "Hoe u leadopvolging automatiseert", "to": "/blog/automate-lead-follow-up" },
+    { "label": "Kosten van n8n-automatisering", "to": "/blog/n8n-automation-cost" },
+    {
+      "label": "Google Ads-landingspagina's voor dienstverlenende bedrijven",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "Website genereert geen leads? Een diagnose",
+      "to": "/blog/website-not-generating-leads"
+    },
+    { "label": "Automatisering en CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "Als deals telefonisch of in uw CRM sluiten, optimaliseren Google Ads en Meta voor formulierinzendingen, niet voor klanten. Stuur gekwalificeerde leads en gesloten deals terug naar beide.",
+  "keyTakeaways": [
+    "Google Ads en Meta optimaliseren naar wat u als conversie rapporteert. Rapporteer elke formulierinzending en ze vinden meer formulierinzendingen, ook ongekwalificeerde.",
+    "Offline conversietracking stuurt latere uitkomsten (gekwalificeerd, geboekt, gesloten) vanuit uw CRM terug naar het advertentieplatform, gekoppeld via klik-ID, Meta lead ID of gehashte e-mail en telefoon.",
+    "Voor Google Ads wijst Google nu naar enhanced conversions for leads, ingesteld via Data Manager. Vanaf 15 juni 2026 zegt Google dat deze uploads naar de Data Manager API verhuizen en in de Google Ads API worden geblokkeerd.",
+    "Sla voor Meta-leadadvertenties de Meta lead ID op in uw CRM en stuur fasewijzigingen minstens één keer per dag via de Conversions API for CRM. Meta vraagt minstens 200 leads per maand.",
+    "Definieer eerst uw leadfasen. De integratie is het gemakkelijke deel; het eens worden over wat 'gekwalificeerd' betekent is de stap die teams meestal overslaan."
+  ],
+  "keywords": [
+    "offline conversietracking voor dienstverlenende bedrijven",
+    "enhanced conversions for leads",
+    "meta conversions api voor crm",
+    "gclid crm tracking",
+    "hubspot google ads offline conversies",
+    "telefonische leads volgen",
+    "leadkwaliteit verbeteren google ads"
+  ],
+  "kind": "article",
+  "nav": "Offline conversietracking voor dienstverlenende bedrijven",
+  "path": "/blog/offline-conversion-tracking-service-business",
+  "sections": [
+    {
+      "definition": "Offline conversietracking stuurt events die na de klik gebeuren, zoals een gekwalificeerde lead, een geboekt consult of een ondertekend contract, vanuit uw CRM terug naar Google Ads of Meta. Het platform koppelt elk event aan de advertentie-interactie die het startte en leert welke zoekopdrachten en publieken klanten opleveren, niet alleen formulierinzendingen.",
+      "heading": "Wat is offline conversietracking?",
+      "paragraphs": [
+        "Advertentieplatforms zijn erg goed in het vinden van meer van wat u ze vertelt dat telt. Als een dienstverlenend bedrijf elke formulierinzending als conversie rapporteert, gaat automatisch bieden op zoek naar mensen die waarschijnlijk formulieren indienen. Dat omvat studenten, werkzoekenden, concurrenten die prijzen controleren en mensen buiten uw servicegebied.",
+        "De echte uitkomsten gebeuren later en ergens anders: aan de telefoon, in een consult, in uw CRM. Tenzij die uitkomsten terugstromen, leert het platform nooit het verschil tussen een lead die een zaak van vijf cijfers werd en een die nooit de telefoon opnam.",
+        "U heeft hiervoor geen apart attributieplatform nodig. Google Ads, Meta en de meeste CRM's hebben de stukken al. Het werk is de juiste identificatoren vastleggen als de lead binnenkomt en het eens worden over fasedefinities. Als u nog niet zeker weet of uw formulieren en oproepen überhaupt worden gevolgd, begin dan met onze [diagnose voor websites die geen leads genereren](/blog/website-not-generating-leads)."
+      ]
+    },
+    {
+      "definition": "Kies drie of vier fasen waar elke lead doorheen gaat, schrijf voor elke fase een definitie van één zin, en beslis naar welke elk advertentieplatform moet optimaliseren.",
+      "heading": "Definieer leadfasen voordat u een integratie aanraakt",
+      "paragraphs": [
+        "Volume telt als u de primaire fase kiest. Meta's documentatie voor de [Conversions API for CRM](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/) vraagt adverteerders minstens 200 leads per maand te genereren, te optimaliseren voor een fase die binnen 28 dagen gebeurt, en dat het conversiepercentage van die fase tussen 1% en 40% valt. Als uw deals drie maanden nodig hebben om te sluiten, kan 'gesloten' uw Meta-optimalisatiefase niet zijn, maar 'gekwalificeerd' misschien wel.",
+        "Zet de definities op schrift en laat sales ermee instemmen. Maak het faseveld verplicht in de CRM en laat iemand het elke week opschonen. Fasen die niemand bijwerkt, produceren biedingen die de verkeerde les leren."
+      ],
+      "table": {
+        "caption": "Voorbeeld van leadfasen voor een dienstverlenend bedrijf",
+        "headers": ["Fase", "Voorbeelddefinitie", "Naar advertentieplatforms sturen?"],
+        "rows": [
+          [
+            "Ruwe lead",
+            "Elke formulierinzending, leadadvertentie-inzending of oproep langer dan uw minimumlengte",
+            "Ja, als secundaire conversie, zodat u volume nog steeds kunt zien"
+          ],
+          [
+            "Gekwalificeerde lead",
+            "In uw servicegebied, heeft een dienst nodig die u aanbiedt, en bereikbaar",
+            "Ja; een praktisch primair doel als het volume laag is"
+          ],
+          ["Geboekt", "Consult, schatting of afspraak gepland", "Ja, als u genoeg volume heeft"],
+          [
+            "Gesloten of gewonnen",
+            "Ondertekend contract of betaalde factuur, met zijn waarde",
+            "Ja, met de conversiewaarde"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Google Ads: GCLID, enhanced conversions for leads en CRM-imports",
+      "paragraphs": [
+        "Google Ads geeft elke advertentieklik een unieke Google Click ID, of GCLID. De klassieke methode, beschreven in [Google's hulp over offline conversie-imports](https://support.google.com/google-ads/answer/2998031), is die ID bij de lead op te slaan en hem daarna terug te sturen met de conversienaam en -tijd als de persoon offline converteert, bijvoorbeeld door een contract te ondertekenen.",
+        "Enhanced conversions for leads is Google's verbeterde versie. De Google-tag legt het e-mailadres of telefoonnummer vast dat iemand in uw leadformulier invoert en hasht het met SHA-256. Later uploadt u de geconverteerde leads met dezelfde gegevens, en Google koppelt ze aan ingelogde Google-accounts. Volgens [Google's installatiegids](https://support.google.com/google-ads/answer/11021502) verzamelt de tag ook automatisch GCLID's, en Google raadt aan alle GCLID's die u al vastlegt naast de gebruikersdata te blijven importeren. De installatie vereist auto-tagging en het accepteren van Google's beleid voor klantgegevens.",
+        "Google meldt ook dat adverteerders die first-party data zoals e-mail en telefoon naast GCLID's importeerden een mediane stijging van 10% in conversies zagen vergeleken met standaard offline imports. Dat is Google's cijfer over zijn eigen product; behandel het als een reden om te testen, geen belofte.",
+        "Twee veranderingen tellen in 2026. Google noemt Data Manager nu de snelste manier om enhanced conversions for leads in te stellen of te upgraden, met zowel GCLID's als door gebruikers verstrekte data als koppel sleutels. En vanaf 15 juni 2026 zegt Google dat uploads voor offline conversies en enhanced conversions for leads naar de Data Manager API verhuizen en in de Google Ads API worden geblokkeerd, en dat developer tokens die tussen januari en juni 2026 geen verzoeken stuurden niet op de allowlist komen voor legacy-toegang. Als een developer uw uploadscript op de oude API bouwde, controleer het nu.",
+        "CRM's verbinden op verschillende manieren. HubSpot's [advertentieconversie-events](https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account) synchroniseren levenscyclusfasewijzigingen naar Google Ads via enhanced conversions for leads. Per september 2026 vermeldt HubSpot de functie op Marketing Hub Starter, Professional en Enterprise, met limieten van respectievelijk 5, 50 en 100 advertentieconversie-events, dus hij is niet beschikbaar op de gratis tools.",
+        "Als u in plaats daarvan een CRM via Data Manager verbindt, weet dan hoe vaak hij data ophaalt. Google's helppagina over enhanced conversions zegt dat Data Manager voor Salesforce en HubSpot bij de eerste succesvolle run de laatste 14 dagen aan data importeert, en daarna telkens de wijzigingen importeert die sinds de vorige run zijn gerapporteerd. Fasewijzigingen die tussen runs gebeuren, komen bij de volgende aan."
+      ]
+    },
+    {
+      "heading": "Meta: Conversions API for CRM en de lead ID",
+      "paragraphs": [
+        "Voor Meta-leadadvertenties met Instant Forms is Meta's methode de Conversions API for CRM. U slaat Meta's lead ID bij elke lead op en stuurt daarna een event terug telkens als de lead van fase verandert. Meta vraagt om uploads minstens één keer per dag. Als de lead ID niet beschikbaar is, accepteert Meta in plaats daarvan klantgegevens zoals e-mail of telefoon.",
+        "De lead ID is een nummer van 15 tot 17 cijfers. Meta's [gids voor het vinden van de lead ID](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/) vermeldt waar hij leeft: de lead-webhook en Graph API, en het ID-veld in partnertools zoals Zapier, LeadsBridge en Make. Dezelfde pagina zegt dat HubSpot Lead Sync, Zoho Social en Microsoft Dynamics 365 deze data niet ondersteunen, dus die opzetten hebben een webhook of partnerintegratie nodig om de ID vast te leggen. Welke tool u ook gebruikt, koppel de ID aan een CRM-veld voordat u de volgende leadcampagne lanceert.",
+        "Oude tutorials beschrijven een aparte Offline Conversions API gebouwd rond offline event sets. Meta's developerdocumentatie noemt dat nu zijn legacy API voor offline events en noemt de Conversions API als de aanbevolen methode. Als een leverancier of tutorial u nog steeds vertelt een offline event set te maken, is hij verouderd.",
+        "Leads van uw eigen website in plaats van Instant Forms zijn een ander geval. Meta bouwde zijn CRM-integratie rond leadadvertenties, dus voor websiteleads zou u events via de standaard Conversions API sturen met de klantgegevens die u verzamelde. Controleer Meta's huidige documentatie voor de eventopzet voordat u bouwt."
+      ]
+    },
+    {
+      "heading": "Telefoonoproepen: tel oproepleads, geen klikken op uw nummer",
+      "paragraphs": [
+        "Voor veel dienstverlenende bedrijven bellen de beste leads. Een tik op een telefoonlink toont alleen intentie. De conversie is een echt gesprek met iemand die nodig heeft wat u verkoopt.",
+        "Google Ads kan oproepen van uw website volgen door een Google-doorschakelnummer te tonen dat uw nummer op de pagina vervangt. Het telt een oproep als conversie als hij langer duurt dan een minimumlengte die u instelt, en het biedt een aparte import voor bedrijven die oproepuitkomsten in een ander systeem vastleggen ([Google Ads Help](https://support.google.com/google-ads/answer/6095883)).",
+        "Oproepduur is een ruwe benadering. Een oproep van drie minuten kan een verkeerd nummer zijn met een spraakzame beller. Het betere patroon is elke oproep als lead in de CRM te loggen, degene die antwoordde hem als gekwalificeerd of niet te laten markeren, en die fase terug te laten stromen naar de advertentieplatforms zoals elke andere lead.",
+        "Speciale tools voor oproeptracking voegen opnames, transcripten en nummers per bezoeker toe. Ze zijn het overwegen waard als telefoon uw hoofdkanaal is. Controleer voordat u er een koopt of hij de klik-ID of bellersgegevens in uw CRM kan doorgeven, anders heeft u oproepdata die u nergens aan kunt verbinden."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Voordat we iets aansluiten, exporteren we de leads van de afgelopen maanden en controleren we welk deel ervan een GCLID, een Meta lead ID of een bruikbare e-mail en telefoon opgeslagen heeft. Als de meeste dat niet hebben, is de eerste klus het vastleggen op de formulieren en de leadsynchronisatie repareren, niet de integratie bouwen. Het is een spreadsheetoefening, en het voorkomt dat iemand een pijplijn bouwt met niets om te sturen.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Gebruik de native integratie van uw CRM als hij beide platforms en de fasen die u nodig heeft dekt. Voeg alleen een automatiseringslaag toe voor de hiaten.",
+      "heading": "Alles verbinden: native integraties vs. n8n, Zapier of Make",
+      "paragraphs": [
+        "Een typische flow met een automatiseringslaag ziet er zo uit: als de fase van een deal in de CRM verandert, leest de workflow de opgeslagen GCLID, Meta lead ID, e-mail en telefoon. Hij normaliseert en hasht ze waar vereist, en stuurt daarna het event naar elk platform met de fasenaam, tijd en waarde. Hij logt elke verzending en waarschuwt een persoon als een platform een event afwijst.",
+        "Als u die route gaat, budgetteer dan voor onderhoud naast de bouw. Onze uiteenzetting van [kosten van n8n-automatisering](/blog/n8n-automation-cost) dekt hosting en onderhoud. Hetzelfde vastlegwerk versnelt ook uw reactie op nieuwe leads, wat we behandelen in [hoe u leadopvolging automatiseert](/blog/automate-lead-follow-up)."
+      ],
+      "table": {
+        "caption": "Manieren om CRM-uitkomsten naar Google Ads en Meta te sturen",
+        "headers": ["Optie", "Goed voor", "Let op"],
+        "rows": [
+          [
+            "Native CRM-integratie (bijvoorbeeld HubSpot advertentieconversie-events)",
+            "Standaard levenscyclusfasen verzonden naar Google en Meta",
+            "Limieten per abonnementsniveau, en welke identificatoren de CRM daadwerkelijk opslaat"
+          ],
+          [
+            "Google Ads Data Manager",
+            "Imports uit ondersteunde CRM's en databronnen, met GCLID en gebruikersdata als koppel sleutels",
+            "Fasedefinities moeten nog steeds kloppen in uw CRM"
+          ],
+          [
+            "Automatiseringstool (n8n, Zapier of Make)",
+            "Ontbrekende identificatoren, maatwerkfasen, meerdere CRM's of oproeptools",
+            "Foutafhandeling, inloggegevens en monitoring worden uw taak"
+          ],
+          [
+            "Maatwerkcode tegen de API's",
+            "Hoog volume of ongebruikelijke datamodellen",
+            "Onderhoud als API's veranderen, zoals Google's overstap in juni 2026 naar de Data Manager API"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Basis van privacy en datahashing",
+      "paragraphs": [
+        "Enhanced conversions for leads en Meta's CRM-integratie gebruiken beide gehashte klantgegevens. Hashen met SHA-256 verandert een e-mailadres in een vaste reeks die het platform kan vergelijken met zijn eigen gehashte records zonder het gewone adres te ontvangen. Normaliseer voordat u hasht: verwijder spaties en zet e-mails in kleine letters, en formatteer telefoonnummers elke keer op dezelfde manier, met de landcode. Inconsistente formattering is een veelvoorkomende reden dat koppelingen mislukken.",
+        "Hashen is geen anonimiteit. U deelt nog steeds persoonsgegevens met een advertentieplatform, dus uw privacybeleid moet dat zeggen, en u moet opt-outs eren. Privacywetten van Amerikaanse staten verschillen, en gereguleerde sectoren hebben strengere limieten. Vooral zorgverleners moeten advies inwinnen voordat ze iets sturen dat een patiëntrelatie aan een advertentieplatform zou kunnen onthullen. Deze sectie is algemene informatie, geen juridisch advies."
+      ]
+    },
+    {
+      "heading": "Wat u kunt verwachten nadat u overstapt",
+      "paragraphs": [
+        "Gerapporteerde conversies zullen dalen als u het primaire doel verplaatst van ruwe leads naar gekwalificeerde leads, omdat u minder, betere events telt. Waarschuw degene die het dashboard leest voordat het gebeurt, en houd ruwe leads zichtbaar als secundaire conversie.",
+        "Offline conversies komen ook laat aan. Een lead die een week na de klik kwalificeert, wordt een week later geüpload, dus de meest recente dagen in uw rapporten zullen zwak ogen totdat de uploads bij zijn. Beoordeel prestaties op perioden die tijd hebben gehad om te rijpen.",
+        "Geef automatisch bieden tijd om zich aan te passen na het veranderen van doelen, en vermijd andere grote veranderingen, zoals nieuwe budgetten of landingspagina's, in dezelfde weken erbovenop te stapelen. Anders weet u niet welke verandering wat deed.",
+        "Bekijk als het eenmaal draait maandelijks drie getallen: het aandeel leads met een bruikbare identificator, het koppel- of foutpercentage dat elk platform rapporteert, en de kosten per gekwalificeerde lead per campagne."
+      ]
+    },
+    {
+      "bullets": [
+        "Schrijf definities voor ruw, gekwalificeerd, geboekt en gesloten, en maak het faseveld verplicht in uw CRM",
+        "Bevestig dat auto-tagging aanstaat in Google Ads en dat GCLID's of gehashte e-mail en telefoon de CRM bereiken",
+        "Sla de Meta lead ID op voor elke Instant Form-lead",
+        "Volg websiteoproepen en log elke oproep als lead",
+        "Maak een conversieactie voor elke fase en kies één primair doel per platform",
+        "Verbind eerst via een native integratie of Data Manager, vul daarna hiaten met een automatiseringstool",
+        "Controleer eventuele maatwerk-uploadscripts tegen Google's overstap naar de Data Manager API",
+        "Stel een waarschuwing in voor mislukte uploads en bekijk koppelpercentages maandelijks"
+      ],
+      "heading": "Een installatiechecklist voor uw eerste maand",
+      "paragraphs": [
+        "Werk deze in volgorde door. De eerste drie punten beslissen of de rest iets nuttigs heeft om te sturen."
+      ],
+      "subsections": [
+        {
+          "heading": "Hulp krijgen bij de installatie",
+          "paragraphs": [
+            "Pixel2Tech stelt dit soort CRM-naar-advertenties-pijplijn in als onderdeel van onze [dienst voor automatisering en CRM](/services/automation-and-crm). Als u het liever intern doet, is de checklist hierboven de volgorde die wij zouden volgen. Combineer hem met een landingspagina die vanaf het begin voor tracking is gebouwd, zoals behandeld in onze gids voor Google Ads-landingspagina's voor dienstverlenende bedrijven."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://support.google.com/google-ads/answer/2998031",
+      "label": "Google Ads Help: Over offline conversie-imports"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/11021502",
+      "label": "Google Ads Help: Enhanced conversions for leads instellen"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/6095883",
+      "label": "Google Ads Help: Oproepen naar een telefoonnummer op een website volgen"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/",
+      "label": "Meta for Developers: Conversions API for CRM"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/",
+      "label": "Meta for Developers: Hoe u de Meta lead ID vindt"
+    },
+    {
+      "href": "https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account",
+      "label": "HubSpot Knowledge Base: Advertentieconversie-events maken en synchroniseren met Google Ads"
+    }
+  ],
+  "title": "Offline conversietracking voor dienstverlenende bedrijven",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

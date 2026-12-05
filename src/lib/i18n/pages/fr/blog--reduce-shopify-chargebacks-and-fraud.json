@@ -1,0 +1,309 @@
+{
+  "cta": {
+    "body": "Envoyez-nous vos litiges des trois derniers mois et votre processus actuel de révision des commandes. Nous cartographierons les mises en attente Flow, les politiques de paiement et les paramètres anti-fraude dont votre boutique a besoin, et nous vous dirons si une application anti-fraude payante se rentabiliserait à votre volume.",
+    "title": "Les rétrofacturations grignotent votre marge Shopify ?"
+  },
+  "description": "Réduisez les rétrofacturations et la fraude sur Shopify : frais par région, analyse de fraude, règles de Shopify Protect, 3-D Secure pour le Royaume-Uni et l'UE, et les preuves qui gagnent les litiges.",
+  "disclosure": "Pixel2Tech est un studio de design et de développement à Lahore, au Pakistan, qui travaille avec des clients aux États-Unis, au Royaume-Uni et en Europe, et offre les services de configuration Shopify discutés ici.",
+  "faqs": [
+    {
+      "a": "Sur Shopify Payments, en septembre 2026, les frais de rétrofacturation sont de 15 $ aux États-Unis, 10 £ au Royaume-Uni et 15 € dans la plupart des pays de l'UE, avec la TVA ajoutée en Irlande. Le montant contesté est aussi prélevé de votre solde pendant la durée du litige. Si vous gagnez, Shopify vous rend à la fois le montant contesté et les frais. Consultez le tableau des frais de Shopify pour votre pays, car certains listent une option en devise locale.",
+      "q": "Combien coûtent les frais de rétrofacturation sur Shopify ?"
+    },
+    {
+      "a": "Non, en septembre 2026. Shopify Protect exige une boutique située aux États-Unis avec un compte Shopify Payments américain, et il ne couvre que les commandes Shop Pay éligibles. Les commerçants du Royaume-Uni et de l'UE s'appuient sur 3-D Secure, que Shopify Payments exécute quand l'émetteur l'exige et qui transfère généralement la responsabilité de la fraude à l'émetteur de la carte, plus les mises en attente des commandes et des applications anti-fraude optionnelles.",
+      "q": "Shopify Protect est-il disponible au Royaume-Uni ou dans l'UE ?"
+    },
+    {
+      "a": "Pas automatiquement. La recommandation de Shopify pour les commandes à haut risque est d'envisager l'annulation, mais certaines sont de vrais acheteurs avec une adresse mal tapée ou une carte étrangère. Mettez la commande en attente, vérifiez les indicateurs ensemble, et envoyez un e-mail à l'acheteur pour confirmer les détails. Si les réponses ne tiennent pas ou que personne ne répond, annulez et remboursez avant d'expédier. Rembourser tôt une commande clairement frauduleuse évite les frais de rétrofacturation.",
+      "q": "Devrais-je annuler chaque commande à haut risque sur Shopify ?"
+    },
+    {
+      "a": "Non. Quand un paiement est authentifié avec succès, la responsabilité des rétrofacturations pour fraude passe généralement à l'émetteur de la carte, mais ce n'est pas garanti, et les émetteurs peuvent la retirer aux commerçants avec trop de rétrofacturations. Elle ne couvre pas non plus les litiges non liés à la fraude comme un article non reçu ou non conforme à la description, et les paiements qui passent avec une exemption SCA restent généralement votre responsabilité.",
+      "q": "3-D Secure arrête-t-il toutes les rétrofacturations ?"
+    },
+    {
+      "a": "Des preuves qui répondent directement au motif du litige. Pour un article non reçu, envoyez le suivi et la confirmation de livraison en captures d'écran. Pour les réclamations de fraude, montrez les résultats AVS et CVV, les coordonnées de facturation et de livraison concordantes, et toutes les commandes antérieures non contestées du même client. Ajoutez les propres messages de l'acheteur et la politique qu'il a acceptée au paiement. Envoyez avant la date limite, généralement 7 à 21 jours.",
+      "q": "Quelles preuves gagnent une rétrofacturation Shopify ?"
+    }
+  ],
+  "heading": "Comment réduire les rétrofacturations et la fraude sur Shopify (États-Unis, Royaume-Uni, UE)",
+  "internalLinks": [
+    {
+      "label": "Services WordPress et Shopify",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Passerelles de paiement Shopify pour les États-Unis, le Royaume-Uni et l'UE",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Comment vendre à l'international sur Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Problèmes Shopify courants et comment les corriger",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Services d'automatisation et de CRM",
+      "to": "/services/automation-and-crm"
+    }
+  ],
+  "intro": "Réduisez les rétrofacturations et la fraude sur Shopify : frais par région, analyse de fraude, règles de Shopify Protect, 3-D Secure pour le Royaume-Uni et l'UE, et les preuves qui gagnent les litiges.",
+  "keyTakeaways": [
+    "Mettez en attente les commandes à risque moyen et élevé avant leur expédition. L'analyse de fraude de Shopify classe les commandes en risque faible, moyen ou élevé, et Shopify Flow peut mettre automatiquement les commandes risquées en attente pour que personne ne les exécute par erreur.",
+    "Une rétrofacturation perdue sur Shopify Payments coûte la valeur de la commande plus des frais de 15 $ aux États-Unis, 10 £ au Royaume-Uni et 15 € dans la plupart des pays de l'UE, en septembre 2026. Shopify rembourse les frais si vous gagnez.",
+    "Shopify Protect rembourse gratuitement les rétrofacturations frauduleuses sur les commandes éligibles, mais seulement pour les boutiques américaines avec un compte Shopify Payments américain et seulement sur les commandes Shop Pay expédiées à temps avec suivi.",
+    "Les paiements par carte au Royaume-Uni et dans l'UE relèvent de l'authentification forte du client. Shopify Payments exécute 3-D Secure quand l'émetteur de la carte l'exige, et une authentification réussie transfère généralement la responsabilité des rétrofacturations pour fraude à l'émetteur.",
+    "Beaucoup de litiges sont de la fraude amicale, pas des cartes volées. Un nom de relevé reconnaissable, des politiques visibles, une livraison suivie et des remboursements rapides en préviennent la plupart, et des preuves organisées en gagnent davantage parmi les autres."
+  ],
+  "keywords": [
+    "reduce Shopify chargebacks",
+    "Shopify fraud prevention",
+    "Shopify Protect eligibility",
+    "Shopify chargeback fee",
+    "Shopify high risk orders",
+    "3D Secure Shopify UK EU",
+    "friendly fraud chargebacks"
+  ],
+  "kind": "article",
+  "nav": "Comment réduire les rétrofacturations et la fraude sur Shopify (États-Unis, Royaume-Uni, UE)",
+  "path": "/blog/reduce-shopify-chargebacks-and-fraud",
+  "sections": [
+    {
+      "definition": "Examinez l'analyse de fraude de Shopify sur chaque commande, mettez en attente les commandes à risque moyen et élevé avant l'expédition, activez 3-D Secure et les vérifications AVS/CVV, utilisez Shop Pay et Shopify Protect si vous vendez depuis les États-Unis, rendez votre nom de relevé et vos politiques faciles à reconnaître, expédiez avec suivi, remboursez tôt la fraude évidente, et répondez à chaque litige avec des preuves organisées.",
+      "heading": "Comment réduire les rétrofacturations et la fraude sur Shopify ?",
+      "paragraphs": [
+        "Aucun réglage unique ne corrige les rétrofacturations. La fraude par carte volée, la fraude amicale et les litiges de livraison ont chacun besoin d'une correction différente, et les outils diffèrent entre une boutique américaine et une boutique du Royaume-Uni ou de l'UE.",
+        "Ce guide couvre ce qu'une rétrofacturation vous coûte sur Shopify Payments, comment lire les signaux de risque de Shopify, où Shopify Protect et 3-D Secure aident, comment mettre automatiquement les commandes risquées en attente, et quelles preuves soumettre quand un litige arrive. Il se termine par une liste de contrôle que vous pouvez parcourir en un après-midi."
+      ]
+    },
+    {
+      "bullets": [
+        "Fraude par un tiers : quelqu'un utilise une carte ou un numéro de carte volé. Le vrai titulaire repère le débit et le conteste. La prévention se fait avant l'expédition.",
+        "Fraude amicale, aussi appelée abus par le titulaire : le vrai titulaire de la carte, ou quelqu'un de son foyer, a fait l'achat puis le conteste. Parfois, il ne reconnaît pas votre nom sur le relevé ; parfois, c'est délibéré.",
+        "Article non reçu : le colis était en retard, perdu ou livré quelque part où l'acheteur n'a pas vérifié. Le suivi et la confirmation de livraison décident de ceux-ci.",
+        "Non conforme à la description ou remboursement non traité : l'acheteur a essayé de retourner quelque chose, s'est senti ignoré et est allé voir sa banque à la place. Une assistance plus rapide prévient la plupart de ceux-ci.",
+        "Test de cartes : des robots exécutent de nombreux petits paiements pour trouver des cartes qui fonctionnent encore. Vous voyez des rafales de commandes refusées ou minuscules plutôt qu'une grosse perte."
+      ],
+      "heading": "Cartes volées, fraude amicale ou vraie plainte ?",
+      "paragraphs": [
+        "Triez vos litiges avant de changer quoi que ce soit. Le code de motif sur chaque rétrofacturation vous dit quel problème vous avez, et chacun a une correction différente."
+      ],
+      "subsections": [
+        {
+          "heading": "Pourquoi la fraude amicale mérite son propre plan",
+          "paragraphs": [
+            "Visa décrit la fraude amicale comme un titulaire de carte contestant une transaction légitime que lui ou quelqu'un de son foyer a faite, et cite un rapport sectoriel de 2025 l'estimant à environ 20 % des litiges frauduleux dans le monde. Les filtres anti-fraude ne l'attrapent pas, parce que le paiement lui-même semble normal. Une communication claire avant le litige et de bons dossiers après sont ce qui fonctionne."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Quand un titulaire de carte conteste un débit, la banque vous prélève le montant contesté immédiatement et Shopify Payments déduit des frais de rétrofacturation. Si vous gagnez, vous récupérez le montant et les frais.",
+      "heading": "Combien coûte une rétrofacturation sur Shopify Payments ?",
+      "paragraphs": [
+        "Les frais sont la plus petite partie de la perte. Sur une rétrofacturation pour fraude perdue, vous perdez aussi le produit, l'expédition aller et toute dépense publicitaire derrière la commande. Trop de rétrofacturations peuvent aussi vous coûter votre traitement des paiements : Shopify avertit que l'exécution de commandes à haut risque peut mener à davantage de rétrofacturations, à la désactivation des paiements et au retrait de Shopify Payments.",
+        "Le timing compte aussi. Selon le [guide des rétrofacturations de Shopify](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process), vous avez généralement 7 à 21 jours pour soumettre des preuves, et l'examen de l'émetteur de la carte peut prendre jusqu'à 75 jours après cela. L'argent contesté est bloqué pendant toute cette période."
+      ],
+      "table": {
+        "caption": "Frais de rétrofacturation Shopify Payments, marchés sélectionnés (tels que listés par Shopify, septembre 2026)",
+        "headers": [
+          "Emplacement de la boutique",
+          "Frais de rétrofacturation",
+          "Frais remboursés si vous gagnez ?"
+        ],
+        "rows": [
+          ["États-Unis", "15 $ USD", "Oui"],
+          ["Royaume-Uni", "10 £ GBP", "Oui"],
+          ["Allemagne, France, Espagne, Italie, Pays-Bas", "15 € EUR", "Oui"],
+          ["Irlande", "15 € EUR + 23 % de TVA", "Oui"],
+          ["Suède", "15 € EUR ou 150 SEK", "Oui"],
+          ["Danemark", "15 € EUR ou 115 DKK", "Oui"],
+          ["Suisse", "15 € EUR ou 15 CHF", "Oui"],
+          ["Canada", "15 $ CAD ou 15 $ USD", "Oui"]
+        ]
+      }
+    },
+    {
+      "definition": "Shopify classe chaque commande en ligne en risque faible, moyen ou élevé de rétrofacturation pour fraude et donne une recommandation : exécuter, confirmer d'abord avec le client, ou envisager d'annuler. Les indicateurs derrière incluent les résultats AVS et CVV, les signaux de localisation et d'appareil.",
+      "heading": "Comment fonctionne l'analyse de fraude de Shopify ?",
+      "paragraphs": [
+        "Les indicateurs de fraude sont disponibles sur le forfait Basic et au-dessus. Les recommandations de fraude complètes exigent le forfait Grow ou supérieur, ou Shopify Payments. Certaines commandes ne reçoivent aucune recommandation, y compris les commandes de test, les commandes gratuites, les commandes payées par carte cadeau, les commandes en point de vente, B2B et les renouvellements d'abonnement.",
+        "Le propre conseil de Shopify est de suivre la recommandation globale plutôt qu'un seul indicateur. Un seul contrôle échoué est une preuve faible ; un CVV échoué, un pays de facturation qui ne correspond pas à l'adresse IP et une surcharge pour expédition urgente ensemble en sont une forte."
+      ],
+      "subsections": [
+        {
+          "heading": "Ce que AVS et CVV vérifient réellement",
+          "paragraphs": [
+            "Le contrôle CVV (ou CVC) demande à l'émetteur de la carte si le code à trois ou quatre chiffres correspond. Le service de vérification d'adresse (AVS) compare le code postal de facturation et l'adresse de rue avec les dossiers de l'émetteur. La documentation de Stripe note que l'AVS peut échouer pour des acheteurs honnêtes qui tapent mal une adresse ou ont déménagé, et que la prise en charge varie selon le pays et l'émetteur. La plupart des cartes émises aux États-Unis, au Canada et au Royaume-Uni prennent en charge les vérifications d'adresse de rue.",
+            "Traitez un CVV échoué comme un avertissement fort et un AVS échoué comme une raison de regarder de plus près. Shopify Payments vous permet de définir des filtres de fraude AVS et CVV dans vos paramètres de paiement."
+          ]
+        },
+        {
+          "bullets": [
+            "Adresses de facturation et de livraison dans des pays différents, ou aucune ne correspondant au pays de la carte.",
+            "Expédition accélérée ou de nuit sur une première commande, surtout sur des articles à forte revente.",
+            "Une commande bien plus grande que votre moyenne, ou seulement vos produits les plus chers.",
+            "Une adresse de livraison changée après le paiement, ou un transitaire ou un garde-meuble comme destination.",
+            "Plusieurs cartes essayées depuis la même adresse IP, ou de nombreuses tentatives refusées avant qu'une réussisse."
+          ],
+          "heading": "Autres signaux qui méritent un second regard",
+          "paragraphs": [
+            "La liste de contrôle de révision de Stripe est une bonne routine manuelle pour les commandes à risque moyen. Ces schémas ne prouvent pas la fraude, mais deux ou trois ensemble justifient une mise en attente et un e-mail rapide à l'acheteur."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "En grande partie, oui. L'authentification forte du client sous PSD2 s'applique aux paiements par carte en ligne dans l'EEE et au Royaume-Uni. Shopify Payments utilise 3-D Secure quand l'émetteur l'exige, et une authentification réussie transfère généralement la responsabilité des rétrofacturations pour fraude à l'émetteur de la carte.",
+      "heading": "3-D Secure protège-t-il les commandes du Royaume-Uni et de l'UE ?",
+      "paragraphs": [
+        "Shopify indique que les boutiques utilisant Shopify Payments ou Stripe obtiennent automatiquement un flux de paiement 3-D Secure, réglé pour ne l'utiliser que quand la banque émettrice l'exige. Cela garde la friction basse pour les acheteurs à faible risque tout en respectant la SCA. Il n'y a rien de plus à installer.",
+        "Deux réserves. D'abord, le transfert de responsabilité n'est pas une garantie. La [documentation 3-D Secure de Stripe](https://docs.stripe.com/payments/3d-secure/authentication-flow) indique qu'on peut l'attendre sur les paiements authentifiés qui reçoivent des litiges de fraude éligibles, mais les règles des réseaux de cartes décident de chaque cas, et Shopify note que les émetteurs peuvent retirer la protection aux commerçants avec trop de rétrofacturations. Ensuite, elle ne couvre que les réclamations de fraude. Un acheteur authentifié peut toujours contester pour un article non reçu ou non conforme à la description."
+      ],
+      "subsections": [
+        {
+          "heading": "Les paiements exemptés restent votre risque",
+          "paragraphs": [
+            "La SCA autorise des exemptions, et ces paiements sautent l'authentification. La plus courante est la faible valeur : selon les règles telles que Stripe les résume, les transactions en dessous de 30 € ou 25 £ peuvent être exemptées, jusqu'à ce que cinq exemptions de suite ou un total courant au-dessus de 100 € ou 85 £ force de nouveau l'authentification. Si un paiement est passé avec une exemption, la responsabilité de la fraude reste généralement chez vous, donc les boutiques à petits paniers ne devraient pas supposer que 3-D Secure couvre tout."
+          ]
+        },
+        {
+          "heading": "Et les boutiques américaines ?",
+          "paragraphs": [
+            "Les États-Unis n'ont aucun mandat SCA, donc la plupart des paiements par carte américains passent sans défi 3-D Secure. Pour les commerçants américains, la protection équivalente est Shopify Protect sur les commandes Shop Pay, couverte ensuite, ou une garantie de rétrofacturation tierce."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "La commande doit être payée via Shop Pay. Les commandes Shop Pay Installments sont exclues.",
+        "Aucun produit numérique et aucun article acheté en ligne et retiré en magasin dans la commande.",
+        "Les commandes d'abonnement ne sont couvertes que pour la première commande, pas les renouvellements. Les commandes avec des articles remboursés sont exclues.",
+        "Exécutez sous 7 jours après la commande, et assurez-vous que le transporteur la montre en transit sous 10 jours.",
+        "Ajoutez un numéro de suivi valide d'un transporteur pris en charge, comme USPS, UPS, FedEx ou DHL Express, avant la date limite.",
+        "Ne changez pas l'adresse de livraison après le paiement. Cela annule la couverture."
+      ],
+      "definition": "En septembre 2026, Shopify Protect est gratuit et rembourse le montant et les frais de rétrofacturation sur les commandes Shop Pay éligibles qui reçoivent une rétrofacturation frauduleuse. Il est réservé aux boutiques situées aux États-Unis avec un compte Shopify Payments américain.",
+      "heading": "Qui est éligible à Shopify Protect ?",
+      "paragraphs": [
+        "La couverture est automatique sur les commandes éligibles, et Shopify gère le processus de rétrofacturation pour vous. Le piège est dans les petits caractères : une commande qui serait éligible au paiement peut perdre sa protection à cause de quelque chose que vous faites après, comme expédier en retard ou modifier l'adresse.",
+        "Les commerçants du Royaume-Uni et de l'UE ne peuvent pas utiliser Shopify Protect aujourd'hui. Leur équivalent est 3-D Secure, plus un processus de mise en attente et de révision et, pour des volumes plus élevés, une application anti-fraude payante. Consultez les [exigences de Shopify Protect](https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect) avant de planifier autour, parce que l'éligibilité peut changer."
+      ]
+    },
+    {
+      "bullets": [
+        "Commande créée à haut risque : mettre l'exécution en attente, étiqueter la commande fraud-review et prévenir le propriétaire.",
+        "Risque moyen au-dessus d'une valeur que vous choisissez : mettre en attente et envoyer un e-mail à l'acheteur pour confirmer la commande avant l'expédition.",
+        "Client étiqueté avec une rétrofacturation passée : mettre en attente chaque nouvelle commande de sa part.",
+        "Plus d'une commande du même client en 24 heures : mettre en attente pour un examen rapide.",
+        "Risque faible : aucune action, expédier normalement."
+      ],
+      "heading": "Comment mettre automatiquement les commandes à haut risque en attente ?",
+      "paragraphs": [
+        "La révision manuelle ne fonctionne que si les commandes risquées ne peuvent pas passer pendant que personne ne regarde. [Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) est gratuit sur les forfaits Basic, Grow, Advanced et Plus, et son action Hold fulfillment order empêche une commande d'être exécutée jusqu'à ce que quelqu'un retire la mise en attente. Shopify fournit des modèles Flow prêts à l'emploi pour mettre les commandes en attente par niveau de risque, par valeur de commande, pour les clients avec des rétrofacturations passées et pour les clients qui ont passé plusieurs commandes en 24 heures.",
+        "Une configuration simple que la plupart des boutiques peuvent exécuter ressemble à ceci :"
+      ],
+      "subsections": [
+        {
+          "heading": "Retarder la capture ou retarder l'expédition",
+          "paragraphs": [
+            "Shopify prend en charge la capture manuelle des paiements, ce qui vous permet de réviser une commande risquée avant que les fonds soient collectés. Les titulaires de carte ne peuvent pas contester une autorisation que vous n'avez jamais capturée. Le compromis est que les autorisations expirent, donc vérifiez la date limite de capture sur chaque commande.",
+            "Si vous capturez automatiquement, un court délai aide quand même. Stripe suggère de retenir les expéditions physiques pendant 24 à 48 heures pour que les titulaires de carte aient une chance de repérer et de signaler la fraude avant que les marchandises partent. Vous pouvez toujours recevoir le litige, mais vous gardez le produit."
+          ]
+        },
+        {
+          "heading": "Quand une application anti-fraude vaut la peine d'être payée",
+          "paragraphs": [
+            "L'application gratuite Fraud Control de Shopify ajoute des règles pour bloquer les paiements par e-mail, adresse IP et détails similaires. Des services payants comme Signifyd vont plus loin et offrent une garantie financière contre les rétrofacturations pour fraude sur les commandes qu'ils approuvent, facturée en plus de votre forfait Shopify. Ils ont du sens quand la révision manuelle mange de vraies heures chaque semaine, ou quand vous vendez des biens à forte revente au-delà des frontières. Comparez leur prix avec vos pertes réelles de rétrofacturation, pas avec les seuls frais."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Rendez votre nom de relevé reconnaissable. Utilisez le nom de votre boutique ou votre domaine, pas une entité juridique dont personne n'a entendu parler.",
+        "Montrez les politiques de remboursement, de retour et d'annulation en entier au paiement, pas seulement comme un lien en pied de page. Les émetteurs de cartes peuvent rejeter une case à cocher qui ne fait que lier vers une politique.",
+        "Envoyez des e-mails de confirmation de commande, d'expédition et de livraison avec suivi, pour que l'acheteur ait une trace écrite avant d'appeler sa banque.",
+        "Mettez un vrai e-mail de contact ou un chat sur chaque page et répondez dans un jour ouvrable.",
+        "Remboursez vite quand vous êtes en tort. Un paiement entièrement remboursé ne peut pas être contesté ; un paiement partiellement remboursé le peut, parfois pour le montant total.",
+        "Pour les colis de grande valeur, envisagez la signature à la livraison, qui aide à la fois pour la fraude amicale et les réclamations d'article non reçu."
+      ],
+      "heading": "Comment prévenir la fraude amicale ?",
+      "paragraphs": [
+        "La plupart de la fraude amicale est un acheteur qui ne reconnaît pas un débit, ne peut pas vous joindre ou pense que la banque est plus rapide que votre processus de retour. Retirez ces raisons et beaucoup de litiges n'arrivent jamais."
+      ],
+      "subsections": [
+        {
+          "heading": "Utilisez votre historique de commandes comme preuve",
+          "paragraphs": [
+            "Les règles Compelling Evidence 3.0 de Visa permettent aux commerçants de combattre les litiges de fraude amicale sur les commandes sans carte présente en montrant des achats antérieurs non contestés du même titulaire de carte. Le résumé de Stripe exige deux transactions antérieures effectuées entre 120 et 365 jours avant celle contestée, avec des détails concordants comme l'adresse IP, l'ID d'appareil, l'e-mail ou l'adresse de livraison. La soumettre ne garantit pas une victoire, mais ce n'est possible que si votre boutique conserve les comptes clients et les données de commande assez longtemps pour montrer le schéma."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Quand nous configurons une boutique Shopify pour le contrôle de la fraude, nous écrivons la routine de révision avant d'activer une application : quels niveaux de risque sont mis en attente, qui vérifie la file d'attente chaque matin, ce que dit l'e-mail de confirmation, et quelles preuves sont sauvegardées pour chaque commande au-dessus d'une valeur fixée. Puis nous construisons les règles Flow pour correspondre à ce document. Une routine écrite survit aux changements de personnel ; des règles qui ne vivent que dans les paramètres d'une application, généralement non.",
+        "title": "Depuis le studio"
+      },
+      "definition": "Répondez avant la date limite dans votre admin Shopify avec des preuves qui répondent au motif précis du litige : la preuve de livraison ou d'utilisation d'abord, puis les propres messages du client, puis la politique qu'il a acceptée, puis le contexte de soutien comme l'historique de commandes et les vérifications d'adresse.",
+      "heading": "Comment gagner une rétrofacturation sur Shopify ?",
+      "paragraphs": [
+        "Cet ordre de preuves vient des propres conseils de Shopify, et il correspond à la façon dont les émetteurs lisent une réponse. Commencez par la preuve directe la plus forte et gardez le reste court. Un litige pour article non reçu se gagne avec le suivi et la confirmation de livraison, pas avec un long historique de la relation client.",
+        "Les émetteurs de cartes ne cliquent pas sur les liens, donc Stripe conseille de soumettre des captures d'écran des pages de suivi plutôt que des URL. Répondez aussi aux demandes sur les paiements 3-D Secure : en ignorer une peut mener à une rétrofacturation sans réponse qui vous fait perdre le transfert de responsabilité.",
+        "Acceptez les litiges que vous ne pouvez pas gagner. Si l'acheteur a raison, ou si les preuves sont minces, contester coûte du temps à votre équipe et ne change rien. Enregistrez plutôt la raison et corrigez la cause."
+      ]
+    },
+    {
+      "bullets": [
+        "Vérifiez le panneau d'analyse de fraude sur chaque commande avant de l'exécuter.",
+        "Activez les filtres de fraude AVS et CVV dans vos paramètres Shopify Payments.",
+        "Installez Shopify Flow et activez le modèle de mise en attente par niveau de risque.",
+        "Ajoutez des mises en attente pour les clients avec des rétrofacturations passées et pour les commandes répétées sous 24 heures.",
+        "Boutiques américaines : offrez Shop Pay, exécutez sous 7 jours et ajoutez le suivi pour que les commandes gardent la couverture Shopify Protect.",
+        "Boutiques du Royaume-Uni et de l'UE : gardez le flux 3-D Secure de Shopify Payments et ne supposez pas que les paiements de faible valeur exemptés sont couverts.",
+        "Fixez un nom de relevé reconnaissable et montrez les politiques complètes au paiement.",
+        "Expédiez avec suivi, et utilisez la signature à la livraison pour les commandes de grande valeur.",
+        "Remboursez la fraude évidente avant qu'elle devienne un litige.",
+        "Gardez un journal des litiges avec le motif, le résultat et la cause, et révisez-le chaque mois."
+      ],
+      "heading": "Une liste de contrôle fraude et rétrofacturations pour votre boutique",
+      "paragraphs": [
+        "Parcourez cette liste une fois, puis révisez vos motifs de rétrofacturation chaque mois. Si vous choisissez ou changez de fournisseur de paiement, notre guide des [passerelles de paiement Shopify pour les États-Unis, le Royaume-Uni et l'UE](/blog/shopify-payment-gateways-us-uk-eu) compare les options, et notre [équipe WordPress et Shopify](/services/wordpress-and-shopify) peut configurer pour vous les règles Flow, les politiques de paiement et les applications anti-fraude."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process",
+      "label": "Shopify Help Center: Responding to chargebacks and fees by country"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect",
+      "label": "Shopify Help Center: Protecting an order with Shopify Protect"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis",
+      "label": "Shopify Help Center: Fraud analysis"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopify Help Center: PSD2 and 3D Secure checkout"
+    },
+    {
+      "href": "https://docs.stripe.com/disputes/prevention/best-practices",
+      "label": "Stripe Docs: Best practices for preventing fraud"
+    },
+    {
+      "href": "https://corporate.visa.com/en/solutions/visa-protect/insights/friendly-fraud.html",
+      "label": "Visa: Friendly fraud explained"
+    }
+  ],
+  "title": "Comment réduire les rétrofacturations et la fraude sur Shopify (États-Unis, Royaume-Uni, UE)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

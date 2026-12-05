@@ -1,0 +1,309 @@
+{
+  "kind": "article",
+  "path": "/blog/reduce-shopify-chargebacks-and-fraud",
+  "nav": "Come ridurre chargeback e frodi su Shopify (USA, UK, EU)",
+  "title": "Come ridurre chargeback e frodi su Shopify (USA, UK, EU)",
+  "heading": "Come ridurre chargeback e frodi su Shopify (USA, UK, EU)",
+  "description": "Riduci chargeback e frodi su Shopify: commissioni per regione, analisi frodi, regole Shopify Protect, 3-D Secure per UK e EU e le prove che vincono le controversie.",
+  "intro": "Riduci chargeback e frodi su Shopify: commissioni per regione, analisi frodi, regole Shopify Protect, 3-D Secure per UK e EU e le prove che vincono le controversie.",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo a Lahore, Pakistan che lavora con clienti in USA, UK ed Europa e offre i servizi di configurazione Shopify discussi qui.",
+  "keywords": [
+    "reduce Shopify chargebacks",
+    "Shopify fraud prevention",
+    "Shopify Protect eligibility",
+    "Shopify chargeback fee",
+    "Shopify high risk orders",
+    "3D Secure Shopify UK EU",
+    "friendly fraud chargebacks"
+  ],
+  "keyTakeaways": [
+    "Trattieni gli ordini a rischio medio e alto prima che spediscano. L'analisi frodi di Shopify valuta gli ordini a basso, medio o alto rischio, e Shopify Flow può mettere automaticamente in attesa gli ordini rischiosi così nessuno li evade per errore.",
+    "Un chargeback perso su Shopify Payments costa il valore dell'ordine più una commissione di $15 negli USA, £10 nel UK e €15 nella maggior parte dei paesi EU, a settembre 2026. Shopify rimborsa la commissione se vinci.",
+    "Shopify Protect rimborsa gratuitamente i chargeback fraudolenti sugli ordini idonei, ma solo per negozi USA con un account Shopify Payments USA e solo su ordini Shop Pay che spediscono in tempo con tracciamento.",
+    "I pagamenti con carta UK e EU cadono sotto l'autenticazione forte del cliente. Shopify Payments esegue 3-D Secure quando l'emittente della carta lo richiede, e un'autenticazione riuscita di solito sposta la responsabilità per i chargeback per frode all'emittente.",
+    "Molte controversie sono frodi amichevoli, non carte rubate. Un nome sull'estratto conto riconoscibile, politiche visibili, consegna tracciata e rimborsi rapidi prevengono la maggior parte di esse, e prove organizzate vincono più delle restanti."
+  ],
+  "faqs": [
+    {
+      "q": "Quanto costa una commissione di chargeback su Shopify?",
+      "a": "Su Shopify Payments, a settembre 2026, la commissione di chargeback è $15 negli USA, £10 nel UK e €15 nella maggior parte dei paesi EU, con IVA aggiunta in Irlanda. L'importo contestato viene anche preso dal tuo saldo mentre la controversia è in corso. Se vinci, Shopify restituisce sia l'importo contestato sia la commissione. Controlla la tabella delle commissioni di Shopify per il tuo paese, perché alcuni elencano un'opzione in valuta locale."
+    },
+    {
+      "q": "Shopify Protect è disponibile nel UK o nell'EU?",
+      "a": "Non a settembre 2026. Shopify Protect richiede un negozio situato negli Stati Uniti con un account Shopify Payments USA, e copre solo ordini Shop Pay idonei. I commercianti UK e EU si affidano a 3-D Secure, che Shopify Payments esegue quando l'emittente lo richiede e che di solito sposta la responsabilità per frode all'emittente della carta, più trattenute sugli ordini e app antifrode opzionali."
+    },
+    {
+      "q": "Dovrei cancellare ogni ordine ad alto rischio su Shopify?",
+      "a": "Non automaticamente. La raccomandazione di Shopify per gli ordini ad alto rischio è considerare la cancellazione, ma alcuni sono acquirenti genuini con un indirizzo digitato male o una carta straniera. Trattieni l'ordine, controlla gli indicatori insieme e invia un'e-mail all'acquirente per confermare i dettagli. Se le risposte non tornano o nessuno risponde, cancella e rimborsa prima di spedire. Rimborsare presto un ordine chiaramente fraudolento evita la commissione di chargeback."
+    },
+    {
+      "q": "3-D Secure ferma tutti i chargeback?",
+      "a": "No. Quando un pagamento è autenticato con successo, la responsabilità per i chargeback per frode di solito passa all'emittente della carta, ma non è garantita e gli emittenti possono ritirarla ai commercianti con troppi chargeback. Non copre nemmeno le controversie non per frode come articolo non ricevuto o non come descritto, e i pagamenti che passano con un'esenzione SCA restano di solito una tua responsabilità."
+    },
+    {
+      "q": "Quali prove vincono un chargeback Shopify?",
+      "a": "Prove che rispondono direttamente al motivo della controversia. Per articolo non ricevuto, invia tracciamento e conferma di consegna come screenshot. Per richieste di frode, mostra risultati AVS e CVV, dettagli di fatturazione e spedizione corrispondenti e qualsiasi ordine precedente non contestato dello stesso cliente. Aggiungi i messaggi stessi dell'acquirente e la politica che ha accettato al checkout. Invia prima della scadenza, di solito da 7 a 21 giorni."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Help Center: Rispondere ai chargeback e commissioni per paese",
+      "href": "https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process"
+    },
+    {
+      "label": "Shopify Help Center: Proteggere un ordine con Shopify Protect",
+      "href": "https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect"
+    },
+    {
+      "label": "Shopify Help Center: Analisi frodi",
+      "href": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis"
+    },
+    {
+      "label": "Shopify Help Center: PSD2 e checkout 3D Secure",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout"
+    },
+    {
+      "label": "Stripe Docs: Best practice per prevenire le frodi",
+      "href": "https://docs.stripe.com/disputes/prevention/best-practices"
+    },
+    {
+      "label": "Visa: La frode amichevole spiegata",
+      "href": "https://corporate.visa.com/en/solutions/visa-protect/insights/friendly-fraud.html"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Servizi WordPress e Shopify",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Gateway di pagamento Shopify per USA, UK e EU",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Come vendere a livello internazionale su Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Problemi comuni di Shopify e come risolverli",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Servizi di automazione e CRM",
+      "to": "/services/automation-and-crm"
+    }
+  ],
+  "cta": {
+    "title": "I chargeback stanno erodendo il tuo margine Shopify?",
+    "body": "Inviaci le controversie degli ultimi tre mesi e il tuo attuale processo di revisione ordini. Mapperemo le trattenute Flow, le politiche checkout e le impostazioni antifrode di cui il tuo negozio ha bisogno, e ti diremo se un'app antifrode a pagamento si ripagherebbe al tuo volume."
+  },
+  "sections": [
+    {
+      "heading": "Come riduci chargeback e frodi su Shopify?",
+      "definition": "Esamina l'analisi frodi di Shopify su ogni ordine, trattieni gli ordini a rischio medio e alto prima della spedizione, attiva i controlli 3-D Secure e AVS/CVV, usa Shop Pay e Shopify Protect se vendi dagli USA, rendi il nome sull'estratto conto e le politiche facili da riconoscere, spedisci con tracciamento, rimborsa presto le frodi evidenti e rispondi a ogni controversia con prove organizzate.",
+      "paragraphs": [
+        "Nessuna singola impostazione risolve i chargeback. Frodi con carte rubate, frodi amichevoli e controversie sulla consegna hanno ciascuna bisogno di una correzione diversa, e gli strumenti differiscono tra un negozio USA e uno UK o EU.",
+        "Questa guida copre quanto ti costa un chargeback su Shopify Payments, come leggere i segnali di rischio di Shopify, dove Shopify Protect e 3-D Secure aiutano, come trattenere automaticamente gli ordini rischiosi e quali prove inviare quando arriva una controversia. Finisce con una checklist che puoi completare in un pomeriggio."
+      ]
+    },
+    {
+      "heading": "Carte rubate, frodi amichevoli o un reclamo reale?",
+      "paragraphs": [
+        "Ordina le tue controversie prima di cambiare qualsiasi cosa. Il codice motivo su ogni chargeback ti dice quale problema hai, e ognuno ha una correzione diversa."
+      ],
+      "bullets": [
+        "Frode di terze parti: qualcuno usa una carta o un numero di carta rubato. Il vero titolare individua l'addebito e lo contesta. La prevenzione avviene prima che tu spedisca.",
+        "Frode amichevole, chiamata anche abuso di prima parte: il vero titolare, o qualcuno della sua famiglia, ha fatto l'acquisto e poi lo contesta. A volte non riconosce il tuo nome sull'estratto conto; a volte è deliberato.",
+        "Articolo non ricevuto: il pacco era in ritardo, perso o consegnato da qualche parte che l'acquirente non ha controllato. Tracciamento e conferma di consegna decidono questi casi.",
+        "Non come descritto o rimborso non elaborato: l'acquirente ha cercato di restituire qualcosa, si è sentito ignorato ed è andato alla sua banca invece. Un supporto più veloce previene la maggior parte di questi.",
+        "Test delle carte: i bot eseguono molti piccoli pagamenti per trovare carte che funzionano ancora. Vedi raffiche di ordini rifiutati o minuscoli invece di una grande perdita."
+      ],
+      "subsections": [
+        {
+          "heading": "Perché la frode amichevole merita un piano proprio",
+          "paragraphs": [
+            "Visa descrive la frode amichevole come un titolare che contesta una transazione legittima che lui o qualcuno della sua famiglia ha fatto, e cita un report di settore del 2025 che la stima a circa il 20% delle controversie fraudolente a livello globale. I filtri antifrode non la intercettano, perché il pagamento stesso sembra normale. Una comunicazione chiara prima della controversia e buoni record dopo sono ciò che funziona."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quanto costa un chargeback su Shopify Payments?",
+      "definition": "Quando un titolare contesta un addebito, la banca ti prende subito l'importo contestato e Shopify Payments deduce una commissione di chargeback. Se vinci, riottieni l'importo e la commissione.",
+      "paragraphs": [
+        "La commissione è la parte più piccola della perdita. Su un chargeback per frode perso perdi anche il prodotto, la spedizione in uscita e qualsiasi spesa pubblicitaria dietro l'ordine. Troppi chargeback possono anche costarti l'elaborazione dei pagamenti: Shopify avverte che evadere ordini ad alto rischio può portare a più chargeback, pagamenti disabilitati e rimozione da Shopify Payments.",
+        "Anche il tempismo conta. Secondo la [guida ai chargeback di Shopify](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process), di solito hai da 7 a 21 giorni per inviare prove, e la revisione dell'emittente della carta può richiedere fino a 75 giorni dopo. Il denaro contestato è trattenuto per tutto quel periodo."
+      ],
+      "table": {
+        "caption": "Commissioni di chargeback Shopify Payments, mercati selezionati (come elencato da Shopify, settembre 2026)",
+        "headers": [
+          "Posizione del negozio",
+          "Commissione di chargeback",
+          "Commissione rimborsata se vinci?"
+        ],
+        "rows": [
+          ["United States", "$15 USD", "Sì"],
+          ["United Kingdom", "£10 GBP", "Sì"],
+          ["Germany, France, Spain, Italy, Netherlands", "€15 EUR", "Sì"],
+          ["Ireland", "€15 EUR + 23% VAT", "Sì"],
+          ["Sweden", "€15 EUR o 150 SEK", "Sì"],
+          ["Denmark", "€15 EUR o 115 DKK", "Sì"],
+          ["Switzerland", "€15 EUR o 15 CHF", "Sì"],
+          ["Canada", "$15 CAD o $15 USD", "Sì"]
+        ]
+      }
+    },
+    {
+      "heading": "Come funziona l'analisi frodi di Shopify?",
+      "definition": "Shopify valuta ogni ordine online come a basso, medio o alto rischio di un chargeback per frode e dà una raccomandazione: evadi, conferma prima con il cliente o considera la cancellazione. Gli indicatori dietro includono risultati AVS e CVV, segnali di posizione e dispositivo.",
+      "paragraphs": [
+        "Gli indicatori di frode sono disponibili sul piano Basic e superiori. Le raccomandazioni complete sulle frodi richiedono il piano Grow o superiore, o Shopify Payments. Alcuni ordini non ricevono raccomandazione, inclusi ordini di prova, ordini gratuiti, ordini pagati con carta regalo, POS, B2B e rinnovi di abbonamento.",
+        "Il consiglio stesso di Shopify è seguire la raccomandazione complessiva invece di un singolo indicatore. Un controllo fallito da solo è una prova debole; un CVV fallito, un paese di fatturazione che non corrisponde all'indirizzo IP e un upgrade a spedizione urgente insieme sono una prova forte."
+      ],
+      "subsections": [
+        {
+          "heading": "Cosa controllano davvero AVS e CVV",
+          "paragraphs": [
+            "Il controllo CVV (o CVC) chiede all'emittente della carta se il codice di tre o quattro cifre corrisponde. Il servizio di verifica dell'indirizzo (AVS) confronta il codice postale di fatturazione e l'indirizzo stradale con i record dell'emittente. La documentazione di Stripe nota che l'AVS può fallire per acquirenti onesti che digitano male un indirizzo o si sono trasferiti, e che il supporto varia per paese ed emittente. La maggior parte delle carte emesse in USA, Canada e UK supporta i controlli dell'indirizzo stradale.",
+            "Tratta un CVV fallito come un forte avvertimento e un AVS fallito come un motivo per guardare più da vicino. Shopify Payments ti permette di impostare filtri antifrode AVS e CVV nelle impostazioni di pagamento."
+          ]
+        },
+        {
+          "heading": "Altri segnali che meritano una seconda occhiata",
+          "paragraphs": [
+            "La checklist di revisione di Stripe è una buona routine manuale per gli ordini a rischio medio. Questi schemi non provano la frode, ma due o tre insieme giustificano una trattenuta e una rapida e-mail all'acquirente."
+          ],
+          "bullets": [
+            "Indirizzi di fatturazione e spedizione in paesi diversi, o nessuno dei due corrispondente al paese della carta.",
+            "Spedizione accelerata o notturna su un primo ordine, soprattutto su articoli ad alta rivendita.",
+            "Un ordine molto più grande della tua media, o solo i tuoi prodotti più costosi.",
+            "Un indirizzo di spedizione cambiato dopo il checkout, o uno spedizioniere o un magazzino come destinazione.",
+            "Diverse carte provate dallo stesso indirizzo IP, o molti tentativi rifiutati prima che uno riuscisse."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3-D Secure protegge gli ordini UK e EU?",
+      "definition": "In gran parte sì. L'autenticazione forte del cliente ai sensi della PSD2 si applica ai pagamenti online con carta nell'EEA e nel UK. Shopify Payments usa 3-D Secure quando l'emittente lo richiede, e un'autenticazione riuscita di solito sposta la responsabilità per i chargeback per frode all'emittente della carta.",
+      "paragraphs": [
+        "Shopify dice che i negozi che usano Shopify Payments o Stripe ottengono automaticamente un flusso checkout 3-D Secure, ottimizzato per usarlo solo quando la banca emittente lo richiede. Questo mantiene bassa l'attrito per gli acquirenti a basso rischio soddisfacendo comunque la SCA. Non c'è nulla di extra da installare.",
+        "Due avvertenze. Primo, lo spostamento di responsabilità non è una garanzia. La [documentazione 3-D Secure di Stripe](https://docs.stripe.com/payments/3d-secure/authentication-flow) dice che può essere previsto su pagamenti autenticati che ricevono controversie per frode idonee, ma le regole dei circuiti decidono ogni caso, e Shopify nota che gli emittenti possono rimuovere la protezione dai commercianti con troppi chargeback. Secondo, copre solo le richieste per frode. Un acquirente autenticato può ancora contestare per articolo non ricevuto o non come descritto."
+      ],
+      "subsections": [
+        {
+          "heading": "I pagamenti esentati restano un tuo rischio",
+          "paragraphs": [
+            "La SCA permette esenzioni, e quei pagamenti saltano l'autenticazione. La più comune è il basso valore: secondo le regole come Stripe le riassume, le transazioni sotto €30 o £25 possono essere esentate, finché cinque esenzioni di fila o un totale cumulativo sopra €100 o £85 non forzano di nuovo l'autenticazione. Se un pagamento è passato con un'esenzione, la responsabilità per frode resta generalmente a te, quindi i negozi con articoli a basso prezzo non dovrebbero presumere che 3-D Secure copra tutto."
+          ]
+        },
+        {
+          "heading": "E i negozi USA?",
+          "paragraphs": [
+            "Gli USA non hanno un mandato SCA, quindi la maggior parte dei pagamenti con carta USA passa senza una sfida 3-D Secure. Per i commercianti USA la protezione equivalente è Shopify Protect sugli ordini Shop Pay, trattato di seguito, o una garanzia chargeback di terze parti."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Chi si qualifica per Shopify Protect?",
+      "definition": "A settembre 2026, Shopify Protect è gratuito e rimborsa l'importo del chargeback e la commissione sugli ordini Shop Pay idonei che ricevono un chargeback fraudolento. È solo per negozi situati negli USA con un account Shopify Payments USA.",
+      "paragraphs": [
+        "La copertura è automatica sugli ordini qualificanti, e Shopify gestisce il processo di chargeback per te. Il problema sono i dettagli: un ordine che si qualificherebbe al checkout può perdere la sua protezione per qualcosa che fai dopo, come spedire in ritardo o modificare l'indirizzo.",
+        "I commercianti UK e EU non possono usare Shopify Protect oggi. Il loro equivalente è 3-D Secure, più un processo di trattenuta e revisione e, per volumi più alti, un'app antifrode a pagamento. Controlla i [requisiti di Shopify Protect](https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect) prima di pianificare intorno a esso, perché l'idoneità può cambiare."
+      ],
+      "bullets": [
+        "L'ordine deve essere pagato tramite Shop Pay. Gli ordini Shop Pay Installments sono esclusi.",
+        "Nessun prodotto digitale e nessun articolo compra-online-ritira-in-negozio nell'ordine.",
+        "Gli ordini in abbonamento sono coperti solo per il primo ordine, non per i rinnovi. Gli ordini con righe rimborsate sono esclusi.",
+        "Evadi entro 7 giorni dall'ordine e assicurati che il corriere lo mostri in transito entro 10 giorni.",
+        "Aggiungi un numero di tracciamento valido da un corriere supportato, come USPS, UPS, FedEx o DHL Express, prima della scadenza.",
+        "Non cambiare l'indirizzo di spedizione dopo il checkout. Farlo annulla la copertura."
+      ]
+    },
+    {
+      "heading": "Come trattenere automaticamente gli ordini ad alto rischio?",
+      "paragraphs": [
+        "La revisione manuale funziona solo se gli ordini rischiosi non possono passare mentre nessuno guarda. [Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) è gratuito sui piani Basic, Grow, Advanced e Plus, e la sua azione Hold fulfillment order impedisce a un ordine di essere evaso finché qualcuno non rimuove la trattenuta. Shopify fornisce template Flow pronti per trattenere ordini per livello di rischio, per valore dell'ordine, per clienti con chargeback passati e per clienti che hanno fatto diversi ordini in 24 ore.",
+        "Una configurazione semplice che la maggior parte dei negozi può eseguire è così:"
+      ],
+      "bullets": [
+        "Ordine creato con alto rischio: trattieni l'evasione, etichetta l'ordine fraud-review e avvisa il proprietario.",
+        "Rischio medio sopra un valore che scegli: trattieni e invia un'e-mail all'acquirente per confermare l'ordine prima della spedizione.",
+        "Cliente etichettato con un chargeback passato: trattieni ogni suo nuovo ordine.",
+        "Più di un ordine dallo stesso cliente in 24 ore: trattieni per una rapida occhiata.",
+        "Basso rischio: nessuna azione, spedisci normalmente."
+      ],
+      "subsections": [
+        {
+          "heading": "Ritardare la cattura o ritardare la spedizione",
+          "paragraphs": [
+            "Shopify supporta la cattura manuale dei pagamenti, che ti permette di esaminare un ordine rischioso prima che i fondi vengano raccolti. I titolari non possono contestare un'autorizzazione che non hai mai catturato. Il compromesso è che le autorizzazioni scadono, quindi controlla la scadenza di cattura su ogni ordine.",
+            "Se catturi automaticamente, un breve ritardo aiuta comunque. Stripe suggerisce di trattenere le spedizioni fisiche per 24-48 ore in modo che i titolari abbiano la possibilità di individuare e segnalare frodi prima che la merce parta. Potresti comunque ricevere la controversia, ma conservi il prodotto."
+          ]
+        },
+        {
+          "heading": "Quando vale la pena pagare per un'app antifrode",
+          "paragraphs": [
+            "L'app gratuita Fraud Control di Shopify aggiunge regole per bloccare i checkout per e-mail, indirizzo IP e dettagli simili. Servizi a pagamento come Signifyd vanno oltre e offrono una garanzia finanziaria contro i chargeback per frode sugli ordini che approvano, fatturata in aggiunta al tuo piano Shopify. Questi hanno senso quando la revisione manuale mangia vere ore ogni settimana, o quando vendi beni ad alta rivendita oltre confine. Confronta i loro prezzi con le tue effettive perdite da chargeback, non con la sola commissione."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Come prevenire la frode amichevole?",
+      "paragraphs": [
+        "La maggior parte della frode amichevole è un acquirente che non riconosce un addebito, non riesce a raggiungerti o pensa che la banca sia più veloce del tuo processo di reso. Rimuovi quei motivi e molte controversie non accadono mai."
+      ],
+      "bullets": [
+        "Rendi riconoscibile il nome sull'estratto conto. Usa il nome del tuo negozio o il dominio, non un'entità legale di cui nessuno ha sentito parlare.",
+        "Mostra le politiche di rimborso, reso e cancellazione per intero al checkout, non solo come link nel footer. Gli emittenti possono rifiutare una casella che si collega solo a una politica.",
+        "Invia e-mail di conferma ordine, spedizione e consegna con tracciamento, così l'acquirente ha una traccia cartacea prima di chiamare la sua banca.",
+        "Metti un'e-mail di contatto reale o una chat su ogni pagina e rispondi entro un giorno lavorativo.",
+        "Rimborsa rapidamente quando sei in torto. Un pagamento interamente rimborsato non può essere contestato; uno parzialmente rimborsato sì, a volte per l'intero importo.",
+        "Per pacchi di alto valore, considera la firma alla consegna, che aiuta sia con la frode amichevole sia con le richieste di articolo non ricevuto."
+      ],
+      "subsections": [
+        {
+          "heading": "Usa la cronologia ordini come prova",
+          "paragraphs": [
+            "Le regole Compelling Evidence 3.0 di Visa permettono ai commercianti di combattere le controversie per frode amichevole su ordini senza carta presente mostrando acquisti precedenti non contestati dello stesso titolare. Il riepilogo di Stripe richiede due transazioni precedenti fatte tra 120 e 365 giorni prima di quella contestata, con dettagli corrispondenti come indirizzo IP, ID dispositivo, e-mail o indirizzo di consegna. Inviarlo non garantisce una vittoria, ma è possibile solo se il tuo negozio conserva account cliente e dati ordini abbastanza a lungo da mostrare lo schema."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Come vinci un chargeback su Shopify?",
+      "definition": "Rispondi prima della scadenza nel tuo pannello Shopify con prove che rispondono al motivo specifico della controversia: prima prova di consegna o utilizzo, poi i messaggi stessi del cliente, poi la politica che ha accettato, poi contesto di supporto come cronologia ordini e controlli indirizzo.",
+      "paragraphs": [
+        "Quell'ordine di prove viene dalla guida stessa di Shopify e corrisponde a come gli emittenti leggono una risposta. Inizia dalla prova diretta più forte e mantieni il resto breve. Una controversia per articolo non ricevuto si vince con tracciamento e conferma di consegna, non con una lunga storia del rapporto con il cliente.",
+        "Gli emittenti non cliccano i link, quindi Stripe consiglia di inviare screenshot delle pagine di tracciamento invece di URL. Rispondi anche alle richieste su pagamenti 3-D Secure: ignorarne una può portare a un chargeback senza risposta che ti fa perdere lo spostamento di responsabilità.",
+        "Accetta le controversie che non puoi vincere. Se l'acquirente ha ragione, o le prove sono deboli, contestare costa tempo al tuo team e non cambia nulla. Registra invece il motivo e correggi la causa."
+      ],
+      "callout": {
+        "title": "Dallo studio",
+        "body": "Quando configuriamo un negozio Shopify per il controllo frodi, scriviamo la routine di revisione prima di attivare qualsiasi app: quali livelli di rischio vengono trattenuti, chi controlla la coda delle trattenute ogni mattina, cosa dice l'e-mail di conferma e quali prove vengono salvate per ogni ordine sopra un valore stabilito. Poi costruiamo le regole Flow per corrispondere a quel documento. Una routine scritta sopravvive ai cambi di personale; regole che vivono solo nelle impostazioni di un'app di solito no."
+      }
+    },
+    {
+      "heading": "Una checklist frodi e chargeback per il tuo negozio",
+      "paragraphs": [
+        "Lavora su questo elenco una volta, poi esamina i motivi dei tuoi chargeback mensilmente. Se stai scegliendo o cambiando fornitori di pagamento, la nostra guida ai [gateway di pagamento Shopify per USA, UK e EU](/blog/shopify-payment-gateways-us-uk-eu) confronta le opzioni, e il nostro [team WordPress e Shopify](/services/wordpress-and-shopify) può configurare per te le regole Flow, le politiche checkout e le app antifrode."
+      ],
+      "bullets": [
+        "Controlla il pannello di analisi frodi su ogni ordine prima di evadere.",
+        "Attiva i filtri antifrode AVS e CVV nelle impostazioni di Shopify Payments.",
+        "Installa Shopify Flow e abilita il template di trattenuta per livello di rischio.",
+        "Aggiungi trattenute per clienti con chargeback passati e per ordini ripetuti entro 24 ore.",
+        "Negozi USA: offri Shop Pay, evadi entro 7 giorni e aggiungi il tracciamento così gli ordini mantengono la copertura Shopify Protect.",
+        "Negozi UK e EU: mantieni il flusso 3-D Secure di Shopify Payments e non presumere che i pagamenti a basso valore esentati siano coperti.",
+        "Imposta un nome sull'estratto conto riconoscibile e mostra le politiche complete al checkout.",
+        "Spedisci con tracciamento e usa la firma alla consegna per ordini di alto valore.",
+        "Rimborsa le frodi evidenti prima che diventino una controversia.",
+        "Tieni un registro delle controversie con motivo, risultato e causa, ed esaminalo mensilmente."
+      ]
+    }
+  ]
+}

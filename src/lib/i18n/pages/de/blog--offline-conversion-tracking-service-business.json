@@ -1,0 +1,247 @@
+{
+  "cta": {
+    "body": "Sagen Sie uns, welches CRM und welche Werbeplattformen Sie nutzen. Wir kartieren, welche Identifikatoren Sie bereits erfassen, was fehlt und was der einfachste Weg ist, qualifizierte Leads und abgeschlossene Geschäfte an Google und Meta zurückzusenden.",
+    "title": "Lernt Ihre Werbeausgabe von Kunden oder von Formular-Ausfüllungen?"
+  },
+  "description": "Wenn Geschäfte per Telefon oder in Ihrem CRM abgeschlossen werden, optimieren Google Ads und Meta auf Formular-Ausfüllungen, nicht auf Kunden. Senden Sie qualifizierte Leads und abgeschlossene Geschäfte an beide zurück.",
+  "faqs": [
+    {
+      "a": "Es ist eine Möglichkeit, Google Ads mitzuteilen, welche Klicks zu echtem Geschäft wurden, nachdem der Lead Ihre Website verlassen hat, etwa ein qualifizierter Anruf oder ein unterschriebener Vertrag. Sie speichern die Google Click ID oder die E-Mail und Telefonnummer des Leads in Ihrem CRM und laden dann das Ergebnis hoch. Google gleicht es mit dem ursprünglichen Klick ab, sodass die Gebote Suchen bevorzugen können, die Kunden statt nur Formular-Ausfüllungen erzeugen.",
+      "q": "Was ist Offline-Conversion-Tracking in Google Ads?"
+    },
+    {
+      "a": "Nutzen Sie für Instant-Form-Lead-Anzeigen Metas Conversions API for CRM. Speichern Sie die Meta Lead ID bei jedem Lead und senden Sie dann ein Ereignis, jedes Mal wenn der Lead die Stufe wechselt, mindestens einmal am Tag. Viele CRMs tun dies über eine native Integration oder ein Partner-Tool wie Zapier oder Make. Meta verlangt mindestens 200 Leads im Monat, um auf eine CRM-Stufe zu optimieren.",
+      "q": "Wie sende ich CRM-Daten an Meta-Anzeigen zurück?"
+    },
+    {
+      "a": "Meist nicht. Google Ads, Meta und die meisten CRMs unterstützen Offline-Conversions bereits über native Integrationen, Googles Data Manager oder Metas Conversions API. Attributionsplattformen können kanalübergreifendes Reporting hinzufügen, aber die Kernaufgabe ist, Click IDs oder Kontaktdaten bei jedem Lead zu erfassen, klare Stufen zu definieren und sie zurückzusenden. Ein Automatisierungs-Tool kann alle Lücken zwischen Ihrem CRM und den Plattformen füllen.",
+      "q": "Brauche ich ein bezahltes Attributions-Tool für Offline-Conversions?"
+    },
+    {
+      "a": "Es ist Googles aufgewerteter Offline-Conversion-Import. Das Google-Tag erfasst die E-Mail oder Telefonnummer, die eine Person in Ihr Lead-Formular eingibt, gehasht mit SHA-256. Wenn dieser Lead später konvertiert, laden Sie dieselben gehashten Details hoch, und Google gleicht sie mit angemeldeten Konten ab. Das Tag sammelt auch GCLIDs, und Google empfiehlt, beides zu importieren. Stand 2026 empfiehlt Google, es über den Data Manager einzurichten.",
+      "q": "Was sind Enhanced Conversions for Leads?"
+    },
+    {
+      "a": "Richten Sie in Google Ads Call-Conversions für Website-Anrufe ein, die eine Google-Weiterleitungsnummer auf Ihrer Website zeigen und Anrufe zählen, die länger als eine von Ihnen gewählte Mindestdauer sind. Für bessere Daten protokollieren Sie jeden Anruf als Lead in Ihrem CRM, lassen Sie denjenigen, der geantwortet hat, ihn als qualifiziert oder nicht markieren, und senden Sie diese Stufe als Offline-Conversion an die Werbeplattformen zurück.",
+      "q": "Wie verfolge ich Telefonanruf-Leads von meiner Website?"
+    }
+  ],
+  "heading": "Offline-Conversion-Tracking für Dienstleistungsunternehmen",
+  "internalLinks": [
+    {
+      "label": "Wie Sie die Lead-Nachverfolgung automatisieren",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    { "label": "Kosten der n8n-Automatisierung", "to": "/blog/n8n-automation-cost" },
+    {
+      "label": "Google-Ads-Landingpages für Dienstleistungsunternehmen",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "Website generiert keine Leads? Eine Diagnose",
+      "to": "/blog/website-not-generating-leads"
+    },
+    { "label": "Automatisierung und CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "Wenn Geschäfte per Telefon oder in Ihrem CRM abgeschlossen werden, optimieren Google Ads und Meta auf Formular-Ausfüllungen, nicht auf Kunden. Senden Sie qualifizierte Leads und abgeschlossene Geschäfte an beide zurück.",
+  "keyTakeaways": [
+    "Google Ads und Meta optimieren auf das, was Sie als Conversion berichten. Berichten Sie jede Formular-Ausfüllung, und sie werden mehr Formular-Ausfüllungen finden, einschließlich unqualifizierter.",
+    "Offline-Conversion-Tracking sendet spätere Ergebnisse (qualifiziert, gebucht, abgeschlossen) aus Ihrem CRM an die Werbeplattform zurück, abgeglichen über Click ID, Meta Lead ID oder gehashte E-Mail und Telefonnummer.",
+    "Für Google Ads verweist Google jetzt auf Enhanced Conversions for Leads, eingerichtet über den Data Manager. Ab dem 15. Juni 2026, sagt Google, wechseln diese Uploads zur Data Manager API und werden in der Google Ads API blockiert.",
+    "Speichern Sie für Meta-Lead-Anzeigen die Meta Lead ID in Ihrem CRM und senden Sie Stufenänderungen über die Conversions API for CRM mindestens einmal am Tag. Meta verlangt mindestens 200 Leads im Monat.",
+    "Definieren Sie zuerst Ihre Lead-Stufen. Die Integration ist der leichte Teil; sich zu einigen, was ‚qualifiziert‘ bedeutet, ist der Schritt, den Teams gern überspringen."
+  ],
+  "keywords": [
+    "offline conversion tracking for service businesses",
+    "enhanced conversions for leads",
+    "meta conversions api for crm",
+    "gclid crm tracking",
+    "hubspot google ads offline conversions",
+    "track phone call leads",
+    "improve lead quality google ads"
+  ],
+  "kind": "article",
+  "nav": "Offline-Conversion-Tracking für Dienstleistungsunternehmen",
+  "path": "/blog/offline-conversion-tracking-service-business",
+  "sections": [
+    {
+      "definition": "Offline-Conversion-Tracking sendet Ereignisse, die nach dem Klick geschehen, etwa einen qualifizierten Lead, eine gebuchte Beratung oder einen unterschriebenen Vertrag, aus Ihrem CRM an Google Ads oder Meta zurück. Die Plattform gleicht jedes Ereignis mit der Werbe-Interaktion ab, die es gestartet hat, und lernt, welche Suchen und Zielgruppen Kunden erzeugen, nicht nur Formular-Ausfüllungen.",
+      "heading": "Was ist Offline-Conversion-Tracking?",
+      "paragraphs": [
+        "Werbeplattformen sind sehr gut darin, mehr von dem zu finden, was Sie ihnen als zählend mitteilen. Wenn ein Dienstleistungsunternehmen jede Formular-Einreichung als Conversion berichtet, wird automatisiertes Bieten nach Menschen suchen, die wahrscheinlich Formulare einreichen. Das schließt Studenten, Jobsuchende, Wettbewerber, die Preise prüfen, und Menschen außerhalb Ihres Servicegebiets ein.",
+        "Die echten Ergebnisse geschehen später und anderswo: am Telefon, in einer Beratung, in Ihrem CRM. Solange diese Ergebnisse nicht zurückfließen, lernt die Plattform nie den Unterschied zwischen einem Lead, der zu einem fünfstelligen Fall wurde, und einem, der nie ans Telefon ging.",
+        "Sie brauchen dafür keine separate Attributionsplattform. Google Ads, Meta und die meisten CRMs haben die Bausteine bereits. Die Arbeit ist, die richtigen Identifikatoren zu erfassen, wenn der Lead eintrifft, und sich auf Stufendefinitionen zu einigen. Wenn Sie noch nicht sicher sind, ob Ihre Formulare und Anrufe überhaupt verfolgt werden, beginnen Sie mit unserer [diagnostic for websites that aren't generating leads](/blog/website-not-generating-leads)."
+      ]
+    },
+    {
+      "definition": "Wählen Sie drei oder vier Stufen, die jeder Lead durchläuft, schreiben Sie eine Definition in einem Satz für jede und entscheiden Sie, auf welche jede Werbeplattform optimieren sollte.",
+      "heading": "Definieren Sie Lead-Stufen, bevor Sie eine Integration berühren",
+      "paragraphs": [
+        "Das Volumen zählt, wenn Sie die primäre Stufe wählen. Metas Dokumentation für die [Conversions API for CRM](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/) bittet Werbetreibende, mindestens 200 Leads im Monat zu generieren, auf eine Stufe zu optimieren, die innerhalb von 28 Tagen geschieht, und dass die Conversion-Rate dieser Stufe zwischen 1 % und 40 % liegt. Wenn Ihre Geschäfte drei Monate zum Abschluss brauchen, kann ‚abgeschlossen‘ nicht Ihre Meta-Optimierungsstufe sein, aber ‚qualifiziert‘ könnte es sein.",
+        "Schreiben Sie die Definitionen auf und lassen Sie den Vertrieb ihnen zustimmen. Machen Sie das Stufenfeld im CRM verpflichtend und lassen Sie jemanden es jede Woche aufräumen. Stufen, die niemand aktualisiert, erzeugen Gebote, die die falsche Lektion lernen."
+      ],
+      "table": {
+        "caption": "Beispiel-Lead-Stufen für ein Dienstleistungsunternehmen",
+        "headers": ["Stufe", "Beispieldefinition", "An Werbeplattformen senden?"],
+        "rows": [
+          [
+            "Roher Lead",
+            "Jede Formular-Ausfüllung, Lead-Anzeigen-Einreichung oder Anruf, der länger als Ihre Mindestdauer ist",
+            "Ja, als sekundäre Conversion, damit Sie das Volumen noch sehen können"
+          ],
+          [
+            "Qualifizierter Lead",
+            "In Ihrem Servicegebiet, braucht eine Dienstleistung, die Sie anbieten, und erreichbar",
+            "Ja; ein praktisches primäres Ziel, wenn das Volumen niedrig ist"
+          ],
+          [
+            "Gebucht",
+            "Beratung, Kostenvoranschlag oder Termin geplant",
+            "Ja, wenn Sie genug Volumen haben"
+          ],
+          [
+            "Abgeschlossen oder gewonnen",
+            "Unterschriebener Vertrag oder bezahlte Rechnung, mit ihrem Wert",
+            "Ja, mit dem Conversion-Wert"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Google Ads: GCLID, Enhanced Conversions for Leads und CRM-Importe",
+      "paragraphs": [
+        "Google Ads gibt jedem Anzeigenklick eine eindeutige Google Click ID, oder GCLID. Die klassische Methode, beschrieben in [Google's help on offline conversion imports](https://support.google.com/google-ads/answer/2998031), ist, diese ID mit dem Lead zu speichern und sie dann mit dem Conversion-Namen und der Zeit zurückzusenden, wenn die Person offline konvertiert, zum Beispiel durch das Unterschreiben eines Vertrags.",
+        "Enhanced Conversions for Leads ist Googles aufgewertete Version. Das Google-Tag erfasst die E-Mail-Adresse oder Telefonnummer, die eine Person in Ihr Lead-Formular eingibt, und hasht sie mit SHA-256. Später laden Sie die konvertierten Leads mit denselben Details hoch, und Google gleicht sie mit angemeldeten Google-Konten ab. Laut [Google's setup guide](https://support.google.com/google-ads/answer/11021502) sammelt das Tag auch GCLIDs automatisch, und Google empfiehlt, alle GCLIDs, die Sie bereits erfassen, weiterhin neben den Nutzerdaten zu importieren. Das Setup erfordert Auto-Tagging und die Akzeptanz von Googles Kundendaten-Richtlinien.",
+        "Google berichtet auch, dass Werbetreibende, die First-Party-Daten wie E-Mail und Telefon neben GCLIDs importierten, einen Median-Anstieg von 10 % bei Conversions im Vergleich zu Standard-Offline-Importen sahen. Das ist Googles Zahl über sein eigenes Produkt; behandeln Sie sie als Grund zum Testen, nicht als Versprechen.",
+        "Zwei Änderungen zählen 2026. Google nennt den Data Manager jetzt den schnellsten Weg, Enhanced Conversions for Leads einzurichten oder darauf aufzurüsten, wobei GCLIDs und nutzerbereitgestellte Daten beide als Abgleichschlüssel nutzbar sind. Und ab dem 15. Juni 2026, sagt Google, wechseln Offline-Conversion- und Enhanced-Conversions-for-Leads-Uploads zur Data Manager API und werden in der Google Ads API blockiert, und Entwickler-Tokens, die zwischen Januar und Juni 2026 keine Anfragen gesendet haben, werden nicht für den Legacy-Zugang auf die Allowlist gesetzt. Wenn ein Entwickler Ihr Upload-Skript auf der alten API gebaut hat, prüfen Sie es jetzt.",
+        "CRMs verbinden sich auf unterschiedliche Weise. HubSpots [ad conversion events](https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account) synchronisieren Lifecycle-Stufenänderungen über Enhanced Conversions for Leads zu Google Ads. Stand September 2026 listet HubSpot die Funktion auf Marketing Hub Starter, Professional und Enterprise, mit Limits von 5, 50 bzw. 100 Ad-Conversion-Ereignissen, also ist sie auf den kostenlosen Tools nicht verfügbar.",
+        "Wenn Sie ein CRM stattdessen über den Data Manager verbinden, wissen Sie, wie oft es Daten zieht. Googles Hilfe-Seite zu Enhanced Conversions sagt, dass der Data Manager für Salesforce und HubSpot beim ersten erfolgreichen Lauf die letzten 14 Tage Daten importiert und danach jedes Mal die seit dem vorherigen Lauf berichteten Änderungen importiert. Stufenänderungen, die zwischen Läufen geschehen, treffen beim nächsten ein."
+      ]
+    },
+    {
+      "heading": "Meta: Conversions API for CRM und die Lead ID",
+      "paragraphs": [
+        "Für Meta-Lead-Anzeigen mit Instant Forms ist Metas Methode die Conversions API for CRM. Sie speichern Metas Lead ID bei jedem Lead und senden dann ein Ereignis zurück, jedes Mal wenn der Lead die Stufe wechselt. Meta verlangt Uploads mindestens einmal am Tag. Wenn die Lead ID nicht verfügbar ist, akzeptiert Meta stattdessen Kundendetails wie E-Mail oder Telefon.",
+        "Die Lead ID ist eine 15- bis 17-stellige Zahl. Metas [guide to finding the lead ID](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/) listet, wo sie lebt: der Lead-Webhook und die Graph API sowie das ID-Feld in Partner-Tools wie Zapier, LeadsBridge und Make. Dieselbe Seite sagt, dass HubSpot Lead Sync, Zoho Social und Microsoft Dynamics 365 diese Daten nicht unterstützen, also brauchen diese Setups einen Webhook oder eine Partner-Integration, um die ID zu erfassen. Was für ein Tool Sie auch nutzen, ordnen Sie die ID einem CRM-Feld zu, bevor Sie die nächste Lead-Kampagne starten.",
+        "Alte Tutorials beschreiben eine separate Offline Conversions API, gebaut um Offline-Event-Sets. Metas Entwickler-Dokumentation nennt das jetzt seine Legacy-API für Offline-Ereignisse und nennt die Conversions API als die empfohlene Methode. Wenn ein Anbieter oder ein Tutorial Ihnen noch sagt, ein Offline-Event-Set zu erstellen, ist es veraltet.",
+        "Leads von Ihrer eigenen Website statt von Instant Forms sind ein anderer Fall. Meta baute seine CRM-Integration um Lead-Anzeigen, also würden Sie für Website-Leads Ereignisse über die Standard-Conversions-API mit den Kundendetails senden, die Sie gesammelt haben. Prüfen Sie Metas aktuelle Dokumentation für das Ereignis-Setup, bevor Sie bauen."
+      ]
+    },
+    {
+      "heading": "Telefonanrufe: Zählen Sie Anruf-Leads, nicht Klicks auf Ihre Nummer",
+      "paragraphs": [
+        "Für viele Dienstleistungsunternehmen rufen die besten Leads an. Ein Tippen auf einen Telefon-Link zeigt nur Absicht. Die Conversion ist ein echtes Gespräch mit jemandem, der braucht, was Sie verkaufen.",
+        "Google Ads kann Anrufe von Ihrer Website verfolgen, indem es eine Google-Weiterleitungsnummer zeigt, die Ihre Nummer auf der Seite ersetzt. Es zählt einen Anruf als Conversion, wenn er länger als eine von Ihnen gesetzte Mindestdauer dauert, und es bietet einen separaten Import für Unternehmen, die Anrufergebnisse in einem anderen System aufzeichnen ([Google Ads Help](https://support.google.com/google-ads/answer/6095883)).",
+        "Die Anrufdauer ist ein grober Stellvertreter. Ein dreiminütiger Anruf kann eine falsche Nummer mit einem gesprächigen Anrufer sein. Das bessere Muster ist, jeden Anruf als Lead im CRM zu protokollieren, die Person, die geantwortet hat, ihn als qualifiziert oder nicht markieren zu lassen und diese Stufe wie jeden anderen Lead an die Werbeplattformen zurückfließen zu lassen.",
+        "Dedizierte Anruf-Tracking-Tools fügen Aufzeichnungen, Transkripte und Nummern pro Besucher hinzu. Sie sind eine Überlegung wert, wenn das Telefon Ihr Hauptkanal ist. Bevor Sie eines kaufen, prüfen Sie, dass es die Click ID oder Anruferdetails in Ihr CRM übergeben kann, sonst haben Sie Anrufdaten, die Sie mit nichts verbinden können."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Bevor wir irgendetwas verdrahten, exportieren wir die Leads der letzten paar Monate und prüfen, welcher Anteil von ihnen eine GCLID, eine Meta Lead ID oder eine nutzbare E-Mail und Telefonnummer gespeichert hat. Wenn die meisten es nicht haben, ist die erste Aufgabe, die Erfassung auf den Formularen und der Lead-Synchronisierung zu beheben, nicht die Integration zu bauen. Es ist eine Tabellen-Übung, und sie stoppt jeden, eine Pipeline zu bauen, die nichts zu senden hat.",
+        "title": "Aus dem Studio"
+      },
+      "definition": "Nutzen Sie die native Integration Ihres CRMs, wenn sie beide Plattformen und die Stufen abdeckt, die Sie brauchen. Fügen Sie eine Automatisierungsschicht nur für die Lücken hinzu.",
+      "heading": "Alles verdrahten: native Integrationen vs. n8n, Zapier oder Make",
+      "paragraphs": [
+        "Ein typischer Fluss der Automatisierungsschicht sieht so aus: Wenn sich die Stufe eines Geschäfts im CRM ändert, liest der Workflow die gespeicherte GCLID, Meta Lead ID, E-Mail und Telefonnummer. Er normalisiert und hasht sie, wo erforderlich, und sendet das Ereignis dann mit dem Stufennamen, der Zeit und dem Wert an jede Plattform. Er protokolliert jede Sendung und alarmiert eine Person, wenn eine Plattform ein Ereignis ablehnt.",
+        "Wenn Sie diesen Weg gehen, budgetieren Sie für Unterhalt ebenso wie für den Bau. Unsere Aufschlüsselung der [n8n automation costs](/blog/n8n-automation-cost) behandelt Hosting und Wartung. Dieselbe Erfassungsarbeit beschleunigt auch Ihre Reaktion auf neue Leads, was wir in [how to automate lead follow-up](/blog/automate-lead-follow-up) behandeln."
+      ],
+      "table": {
+        "caption": "Wege, CRM-Ergebnisse an Google Ads und Meta zu senden",
+        "headers": ["Option", "Gut für", "Achten Sie auf"],
+        "rows": [
+          [
+            "Native CRM-Integration (zum Beispiel HubSpot Ad Conversion Events)",
+            "Standard-Lifecycle-Stufen, gesendet an Google und Meta",
+            "Tarif-Stufen-Limits und welche Identifikatoren das CRM tatsächlich speichert"
+          ],
+          [
+            "Google Ads Data Manager",
+            "Importe von unterstützten CRMs und Datenquellen, mit GCLID und Nutzerdaten als Abgleichschlüssel",
+            "Stufendefinitionen müssen in Ihrem CRM trotzdem richtig sein"
+          ],
+          [
+            "Automatisierungs-Tool (n8n, Zapier oder Make)",
+            "Fehlende Identifikatoren, maßgeschneiderte Stufen, mehrere CRMs oder Anruf-Tools",
+            "Fehlerbehandlung, Zugangsdaten und Überwachung werden Ihre Aufgabe"
+          ],
+          [
+            "Maßgeschneiderter Code gegen die APIs",
+            "Hohes Volumen oder ungewöhnliche Datenmodelle",
+            "Wartung, wenn sich APIs ändern, etwa Googles Wechsel zur Data Manager API im Juni 2026"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Grundlagen zu Datenschutz und Daten-Hashing",
+      "paragraphs": [
+        "Enhanced Conversions for Leads und Metas CRM-Integration nutzen beide gehashte Kundendaten. Hashing mit SHA-256 verwandelt eine E-Mail-Adresse in eine feste Zeichenkette, die die Plattform mit ihren eigenen gehashten Datensätzen vergleichen kann, ohne die reine Adresse zu erhalten. Normalisieren Sie vor dem Hashen: Trimmen Sie Leerzeichen und schreiben Sie E-Mails klein, und formatieren Sie Telefonnummern jedes Mal auf dieselbe Weise, mit der Landesvorwahl. Inkonsistente Formatierung ist ein häufiger Grund, warum Abgleiche scheitern.",
+        "Hashing ist keine Anonymität. Sie teilen immer noch personenbezogene Daten mit einer Werbeplattform, also sollte Ihre Datenschutzrichtlinie das sagen, und Sie sollten Opt-outs respektieren. Die Datenschutzgesetze der US-Bundesstaaten unterscheiden sich, und regulierte Sektoren haben strengere Grenzen. Besonders Gesundheitsdienstleister sollten sich beraten lassen, bevor sie irgendetwas senden, das eine Patientenbeziehung zu einer Werbeplattform offenbaren könnte. Dieser Abschnitt ist allgemeine Information, keine Rechtsberatung."
+      ]
+    },
+    {
+      "heading": "Was Sie nach dem Wechsel erwarten können",
+      "paragraphs": [
+        "Die berichteten Conversions werden sinken, wenn Sie das primäre Ziel von rohen Leads zu qualifizierten Leads verschieben, weil Sie weniger, bessere Ereignisse zählen. Warnen Sie jeden, der das Dashboard liest, bevor es geschieht, und halten Sie rohe Leads als sekundäre Conversion sichtbar.",
+        "Offline-Conversions treffen auch spät ein. Ein Lead, der eine Woche nach dem Klick qualifiziert wird, wird eine Woche später hochgeladen, also werden die jüngsten Tage in Ihren Berichten schwach aussehen, bis die Uploads aufholen. Beurteilen Sie die Leistung an Zeiträumen, die Zeit zum Reifen hatten.",
+        "Geben Sie automatisiertem Bieten Zeit, sich nach dem Ändern der Ziele anzupassen, und vermeiden Sie es, andere große Änderungen, etwa neue Budgets oder Landingpages, in denselben Wochen daraufzustapeln. Sonst wissen Sie nicht, welche Änderung was bewirkt hat.",
+        "Sobald es läuft, prüfen Sie monatlich drei Zahlen: den Anteil der Leads mit einem nutzbaren Identifikator, die Upload-Abgleich- oder Fehlerrate, die jede Plattform berichtet, und die Kosten pro qualifiziertem Lead nach Kampagne."
+      ]
+    },
+    {
+      "bullets": [
+        "Schreiben Sie Definitionen für roh, qualifiziert, gebucht und abgeschlossen und machen Sie das Stufenfeld in Ihrem CRM verpflichtend",
+        "Bestätigen Sie, dass Auto-Tagging in Google Ads an ist und dass GCLIDs oder gehashte E-Mail und Telefonnummer das CRM erreichen",
+        "Speichern Sie die Meta Lead ID für jeden Instant-Form-Lead",
+        "Verfolgen Sie Website-Anrufe und protokollieren Sie jeden Anruf als Lead",
+        "Erstellen Sie eine Conversion-Aktion für jede Stufe und wählen Sie ein primäres Ziel pro Plattform",
+        "Verbinden Sie zuerst über eine native Integration oder den Data Manager, füllen Sie dann Lücken mit einem Automatisierungs-Tool",
+        "Prüfen Sie alle maßgeschneiderten Upload-Skripte gegen Googles Wechsel zur Data Manager API",
+        "Setzen Sie einen Alarm für fehlgeschlagene Uploads und prüfen Sie die Abgleichraten monatlich"
+      ],
+      "heading": "Eine Setup-Checkliste für Ihren ersten Monat",
+      "paragraphs": [
+        "Arbeiten Sie diese der Reihe nach durch. Die ersten drei Punkte entscheiden, ob der Rest irgendetwas Nützliches zu senden hat."
+      ],
+      "subsections": [
+        {
+          "heading": "Hilfe beim Setup bekommen",
+          "paragraphs": [
+            "Pixel2Tech richtet diese Art von CRM-zu-Anzeigen-Pipeline als Teil unseres [automation and CRM service](/services/automation-and-crm) ein. Wenn Sie es lieber intern tun, ist die obige Checkliste die Reihenfolge, der wir folgen würden. Kombinieren Sie sie mit einer Landingpage, die von Anfang an für Tracking gebaut ist, wie in unserem Leitfaden zu Google-Ads-Landingpages für Dienstleistungsunternehmen behandelt."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://support.google.com/google-ads/answer/2998031",
+      "label": "Google Ads Hilfe: Über Offline-Conversion-Importe"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/11021502",
+      "label": "Google Ads Hilfe: Enhanced Conversions for Leads einrichten"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/6095883",
+      "label": "Google Ads Hilfe: Anrufe an eine Telefonnummer auf einer Website verfolgen"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/",
+      "label": "Meta for Developers: Conversions API for CRM"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/",
+      "label": "Meta for Developers: Wie Sie die Meta Lead ID finden"
+    },
+    {
+      "href": "https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account",
+      "label": "HubSpot Knowledge Base: Ad-Conversion-Ereignisse mit Google Ads erstellen und synchronisieren"
+    }
+  ],
+  "title": "Offline-Conversion-Tracking für Dienstleistungsunternehmen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

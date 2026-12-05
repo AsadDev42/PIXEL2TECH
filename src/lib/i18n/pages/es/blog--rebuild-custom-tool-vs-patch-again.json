@@ -1,0 +1,100 @@
+{
+  "cta": {
+    "body": "Pixel2Tech crea plataformas personalizadas y herramientas internas para empresas de servicios en Los Angeles, New York, New Jersey, Dubai, Qatar, Malaysia, Singapore, Peru, Spain e Italy. Si tu herramienta necesita otro parche y no estás seguro de que merezca la pena, una revisión breve de los problemas repetidos normalmente te dará una respuesta clara.",
+    "title": "Decide si parchear o reconstruir"
+  },
+  "description": "Parchear de nuevo una herramienta personalizada no siempre es más barato que reconstruirla. Conoce las señales de que una reconstrucción es la opción honesta, y cómo definir su alcance.",
+  "faqs": [
+    {
+      "a": "Parchea cuando el problema es pequeño, claro y limitado a una parte de la herramienta, y el resto de la herramienta sigue funcionando bien. Una corrección que lleva horas, toca una zona y deja la herramienta más fácil de usar es un buen parche.",
+      "q": "¿Cuándo es parchear una herramienta personalizada la opción correcta?"
+    },
+    {
+      "a": "La misma zona se rompe una y otra vez, los cambios sencillos llevan días de trabajo cuidadoso, los nuevos miembros del equipo tienen dificultades para entender la herramienta, y el equipo mantiene hojas de cálculo y soluciones alternativas junto a ella. Cuando esas señales aparecen juntas, parchear ha dejado de funcionar.",
+      "q": "¿Cuáles son las señales de que se necesita una reconstrucción?"
+    },
+    {
+      "a": "Suma las horas mensuales dedicadas a correcciones, soluciones alternativas y retrabajo, más el coste de los errores que causa la herramienta, y compáralo con un precio claro para una primera versión pequeña de una reconstrucción. Precia la reconstrucción con honestidad, con un alcance limitado, y júzgala frente al coste real de parchear durante el mismo periodo.",
+      "q": "¿Cómo comparo el coste de parchear con el coste de reconstruir?"
+    },
+    {
+      "a": "Parte de un flujo de trabajo real que el equipo repite a diario, construye bien ese flujo y anota lo que la primera versión no incluirá. Lánzala, deja que el equipo la use y añade el siguiente flujo solo después de que el primero funcione.",
+      "q": "¿Cómo debería definirse el alcance de una reconstrucción para que no se descontrole?"
+    }
+  ],
+  "heading": "Cuándo reconstruir una herramienta personalizada en lugar de parchearla de nuevo",
+  "internalLinks": [
+    {
+      "label": "Herramientas internas que tu equipo realmente usará: una guía práctica de construcción",
+      "to": "/blog/internal-tools-team-actually-use"
+    },
+    {
+      "label": "Una plataforma de reservas personalizada frente a software estándar: una guía de decisión para empresas de servicios",
+      "to": "/blog/custom-booking-platform-vs-off-the-shelf-software"
+    }
+  ],
+  "intro": "Parchear de nuevo una herramienta personalizada no siempre es más barato que reconstruirla. Conoce las señales de que una reconstrucción es la opción honesta, y cómo definir su alcance.",
+  "keyTakeaways": [
+    "Parchea cuando el problema es pequeño, claro y aislado, y el resto de la herramienta sigue funcionando bien.",
+    "Reconstruye cuando la misma zona se rompe una y otra vez, o cuando un cambio sencillo lleva días de trabajo cuidadoso.",
+    "Cuenta el coste completo de parchear, incluidas las soluciones alternativas, el trabajo lento y los errores, no solo el precio de la siguiente corrección.",
+    "Una reconstrucción debería partir de un flujo de trabajo real, con una primera versión pequeña, no de una lista de deseos con todas las funciones.",
+    "Decide con evidencia: una lista breve de problemas repetidos, tareas lentas y cambios fallidos hace clara la elección."
+  ],
+  "keywords": [
+    "rebuild custom tool vs patch",
+    "when to rebuild custom software",
+    "custom tool rebuild signs",
+    "patch or rebuild decision",
+    "Pixel2Tech custom platforms"
+  ],
+  "kind": "article",
+  "nav": "Cuándo reconstruir una herramienta personalizada en lugar de parchearla de nuevo",
+  "path": "/blog/rebuild-custom-tool-vs-patch-again",
+  "sections": [
+    {
+      "heading": "Parchear es correcto cuando el problema es pequeño y aislado",
+      "paragraphs": [
+        "Toda herramienta personalizada llega a un punto en el que otro parche cuesta más de lo que ahorra. El equipo conoce bien la herramienta, así que parchear parece barato y seguro, mientras que una reconstrucción parece grande y arriesgada. Pero una herramienta que ha sido parcheada muchas veces puede volverse lenta, frágil y difícil de cambiar, y cada parche nuevo lleva más tiempo que el anterior. La pregunta honesta no es si una reconstrucción es cara. Es si parchear de nuevo sigue siendo más barato que reconstruir, una vez que cuentas el tiempo, los errores y las soluciones alternativas. Esta guía muestra cómo distinguirlo, y cómo definir el alcance de una reconstrucción que se mantenga pequeña y segura.",
+        "Un parche es la respuesta correcta cuando el problema es pequeño, claro y limitado a una parte de la herramienta. Un informe roto, un total incorrecto, un campo que falta o un botón que deja de funcionar son todos trabajos de parche. El resto de la herramienta funciona bien, la corrección es fácil de probar y nada más necesita cambiar. Parchea, prueba y sigue adelante.",
+        "Parchear también tiene sentido cuando la herramienta es joven y el problema es nuevo. Una herramienta construida este año no ha acumulado años de soluciones alternativas, así que una corrección cae limpiamente. El equipo entiende el código, el cambio es rápido y el riesgo es bajo. En ese caso, una reconstrucción sería un desperdicio de una herramienta que funciona.",
+        "Conserva una regla sencilla: si una corrección lleva horas, toca una zona y deja la herramienta más fácil de usar, parcheala. Si una corrección lleva días, toca muchas zonas y deja al equipo nervioso por qué más podría romperse, detente y mira el panorama completo. Esa sensación de nerviosismo es evidencia útil, no solo un estado de ánimo."
+      ]
+    },
+    {
+      "heading": "Las señales de que parchear ha dejado de funcionar",
+      "paragraphs": [
+        "La señal más clara es la repetición. La misma zona se rompe una y otra vez, o el mismo tipo de corrección sigue volviendo con otro nombre. Una herramienta de reservas que necesita una corrección cada mes, una calculadora de presupuestos que se rompe siempre que cambian los precios, o un sistema de registros de clientes que necesita correcciones manuales cada semana te están diciendo lo mismo: el diseño subyacente ya no encaja con el trabajo.",
+        "La segunda señal es la lentitud. Un cambio sencillo, como añadir un campo o cambiar un paso del flujo, lleva días de trabajo cuidadoso porque nadie está seguro de qué más se romperá. Los nuevos miembros del equipo tardan semanas en entender la herramienta, porque la lógica está repartida entre parches y excepciones. Cuando una herramienta es difícil de cambiar, es difícil de mejorar, y la empresa empieza a trabajar rodeándola en lugar de con ella.",
+        "La tercera señal es el número de soluciones alternativas. Cuando el equipo mantiene hojas de cálculo junto a la herramienta, se envía mensajes para llenar los huecos que la herramienta debería cubrir, o evita usar una función porque no es fiable, la herramienta ya no está haciendo su trabajo. Cuenta las soluciones alternativas. Si hay más de un puñado, y siguen creciendo, una reconstrucción merece una mirada seria. Para una guía sobre cómo construir herramientas que el equipo realmente usa, lee [Internal Tools Your Team Will Actually Use](/blog/internal-tools-team-actually-use)."
+      ]
+    },
+    {
+      "heading": "Cuenta el coste completo antes de decidir",
+      "paragraphs": [
+        "Una reconstrucción parece cara porque su precio está escrito en una sola cifra. Parchear parece barato porque su precio llega en piezas pequeñas, repartidas a lo largo de los meses. Compáralos con honestidad, e incluye los costes ocultos de parchear.",
+        "Empieza por el tiempo. Suma las horas que el equipo dedica a correcciones, soluciones alternativas, comprobaciones manuales y retrabajo causado por la herramienta en un mes típico. Multiplícalo por los meses hasta que la herramienta tuviera que ser sustituida de todos modos. Después añade el coste de los errores: presupuestos incorrectos, seguimientos perdidos, registros perdidos y clientes que esperan mientras el equipo corrige la herramienta en lugar de atenderlos. Una herramienta que causa una venta perdida al mes puede costar más que una reconstrucción en un año.",
+        "Después precia también la reconstrucción con honestidad. Una reconstrucción no es un cheque en blanco. Debería cubrir bien un flujo de trabajo, con una primera versión pequeña, y dejar el resto para después. Obtén un alcance claro y un precio claro para esa primera versión, y compáralo con el coste real de parchear durante el mismo periodo. Si parchear sigue siendo más barato, sigue parcheando. Si la reconstrucción se paga sola en tiempo ahorrado y menos errores, la decisión está tomada."
+      ]
+    },
+    {
+      "heading": "Define el alcance de la reconstrucción desde un flujo de trabajo real",
+      "paragraphs": [
+        "Una reconstrucción fracasa cuando intenta sustituirlo todo a la vez. Define su alcance desde un flujo de trabajo real en cambio: el trabajo que el equipo repite más a menudo y del que se queja con más claridad. Un flujo de presupuestos, un seguimiento de trabajos o un sistema de registros de clientes son buenos candidatos cuando el equipo los toca a diario. Construye bien ese flujo, lánzalo y deja que el equipo lo use antes de añadir el siguiente.",
+        "Anota lo que la primera versión no incluirá, y comparte esa lista con el equipo. Un límite claro impide que la construcción crezca mientras aún está inacabada, y establece expectativas honestas. La misma disciplina se aplica al decidir qué pertenece a la versión uno de cualquier construcción personalizada, como se explica en [A Custom Booking Platform vs Off the Shelf Software](/blog/custom-booking-platform-vs-off-the-shelf-software).",
+        "Mantén los datos seguros durante el traslado. Planifica cómo se mueven los registros existentes a la herramienta nueva, prueba el traslado con datos reales primero en una copia, y mantén la herramienta antigua disponible hasta que la nueva haya funcionado durante unas semanas. Una reconstrucción que pierde registros, o obliga al equipo a volver a teclearlos, perderá confianza el primer día, por bueno que sea el diseño nuevo."
+      ]
+    },
+    {
+      "heading": "Toma la decisión con evidencia, no con frustración",
+      "paragraphs": [
+        "El peor momento para decidir una reconstrucción es en medio de una avería, cuando la frustración es alta y la paciencia es baja. Toma la decisión con evidencia en cambio. Dedica una semana a recogerla: una lista de problemas repetidos, el tiempo que llevó cada uno, las soluciones alternativas que usa el equipo y las tareas que son lentas por la herramienta. Esa lista convierte una sensación en un caso.",
+        "Comparte la lista con las personas que usan la herramienta cada día, y con las personas que la pagan. Pregunta a los usuarios diarios qué cambiarían primero, y pregunta a quienes deciden qué les cuesta la herramienta en tiempo y errores. Cuando ambos grupos ven la misma lista, la decisión normalmente se vuelve clara, y la reconstrucción, si ocurre, tiene apoyo desde el principio.",
+        "Decide también cómo se verá el éxito antes de que empiece la reconstrucción. Nombra dos o tres cosas que la herramienta nueva debe hacer mejor: una tarea que lleve la mitad de tiempo, un informe que funcione sin correcciones manuales, o un flujo que el equipo deje de evitar. Mide esas cosas después del lanzamiento. Una reconstrucción juzgada frente a objetivos claros tiene muchas más probabilidades de ganarse su coste que una juzgada por una sensación general de que las cosas van mejor."
+      ]
+    }
+  ],
+  "title": "Cuándo reconstruir una herramienta personalizada en lugar de parchearla de nuevo",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

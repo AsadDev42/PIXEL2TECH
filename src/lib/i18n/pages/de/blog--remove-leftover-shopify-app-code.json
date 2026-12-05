@@ -1,0 +1,254 @@
+{
+  "cta": {
+    "body": "Senden Sie uns die Apps, die Sie deinstalliert haben, und Ihre Store-URL. Wir ordnen jedes Drittanbieter-Skript seinem Besitzer zu, bereinigen auf einem duplizierten Theme und übergeben Ihnen ein Protokoll jeder Änderung, bevor irgendetwas live geht.",
+    "title": "Nicht sicher, welcher Code sicher zu löschen ist?"
+  },
+  "description": "Das Deinstallieren einer Shopify-App entfernt nicht immer den Code, den sie zu Ihrem Theme hinzugefügt hat. Erfahren Sie warum, wie Sie übrig gebliebene Skripte finden und wie Sie sie sicher entfernen.",
+  "faqs": [
+    {
+      "a": "Es hängt davon ab, wie die App gebaut wurde. Shopify entfernt App-Blöcke und App-Embeds automatisch, wenn Sie eine App deinstallieren, die Theme App Extensions nutzt. Code, den eine App in Ihre Theme-Dateien geschrieben hat, oder Code, den Sie aus ihrer Einrichtungsanleitung eingefügt haben, wird nicht automatisch entfernt. Shopify empfiehlt, vor dem Entfernen die App-Auflistung zu prüfen oder den Entwickler nach zusätzlichen Deinstallationsschritten zu fragen.",
+      "q": "Entfernt das Deinstallieren einer Shopify-App ihren Code?"
+    },
+    {
+      "a": "Öffnen Sie Ihre Storefront mit Chrome DevTools und prüfen Sie den Network-Tab auf Skripte von Domains, die Sie keiner App zuordnen können, die Sie noch nutzen, und den Console-Tab auf Fehler, die alte Apps erwähnen. Suchen Sie dann in Ihrem Theme-Code nach den Namen von Apps, die Sie deinstalliert haben. Snippet-Dateien, die nach alten Apps benannt sind, und Script-Tags in theme.liquid sind die häufigsten Funde.",
+      "q": "Woher weiß ich, ob mein Theme übrig gebliebenen App-Code hat?"
+    },
+    {
+      "a": "Ja, das kann er. Wenn übrig gebliebener Code noch Skripte oder Stylesheets anfordert, muss der Browser sie bei jedem Seitenaufruf abrufen und ausführen, was mit den Interaktionen Ihrer Käufer konkurriert. Code, der ein fehlendes Skript erwartet, kann auch Fehler werfen. Shopifys Web-Performance-Bericht und ein schneller Blick auf den Network-Tab zeigen, ob alte Apps noch irgendetwas laden.",
+      "q": "Kann übrig gebliebener App-Code meinen Shopify-Store verlangsamen?"
+    },
+    {
+      "a": "Es ist sicher, wenn Sie es auf einem duplizierten Theme tun und Verweise vor Dateien entfernen. Suchen Sie zuerst im ganzen Theme nach dem Namen des Snippets, löschen Sie jeden Render- oder Include-Aufruf, schauen Sie sich die Seiten in der Vorschau an und löschen Sie erst dann die Snippet-Datei. Testen Sie Produktseiten, Warenkorb, Checkout und Tracking vor dem Veröffentlichen und behalten Sie das alte Theme als Rollback.",
+      "q": "Ist es sicher, App-Snippets aus meinem Shopify-Theme zu löschen?"
+    },
+    {
+      "a": "Eine Bereinigungs-App kann die Suche beschleunigen, aber sie ist eine weitere App, die Zugriff auf Ihr Theme braucht, und sie kann toten Code nicht immer von Code unterscheiden, den ein Entwickler absichtlich hinzugefügt hat. Für die meisten Stores reicht eine manuelle Suche auf einem duplizierten Theme. Wenn Sie ein Tool nutzen, führen Sie es auf dem Duplikat aus und prüfen Sie jede vorgeschlagene Änderung selbst.",
+      "q": "Sollte ich eine App nutzen, um übrig gebliebenen Code zu bereinigen?"
+    }
+  ],
+  "heading": "Übrig gebliebenen App-Code sicher aus Ihrem Shopify-Theme entfernen",
+  "internalLinks": [
+    { "label": "Shopify INP und Core Web Vitals", "to": "/blog/shopify-inp-core-web-vitals" },
+    {
+      "label": "Tracking nach Additional Scripts beheben",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Maßgeschneiderte Shopify-App vs. öffentliche App",
+      "to": "/blog/custom-shopify-app-vs-public-app"
+    },
+    {
+      "label": "Häufige Shopify-Probleme und Behebungen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    { "label": "WordPress- & Shopify-Dienstleistungen", "to": "/services/wordpress-and-shopify" }
+  ],
+  "intro": "Das Deinstallieren einer Shopify-App entfernt nicht immer den Code, den sie zu Ihrem Theme hinzugefügt hat. Erfahren Sie warum, wie Sie übrig gebliebene Skripte finden und wie Sie sie sicher entfernen.",
+  "keyTakeaways": [
+    "Das Deinstallieren einer App entfernt die Blöcke und Embeds, die sie über Theme App Extensions hinzugefügt hat, aber Code, den eine App direkt in Ihre Theme-Dateien geschrieben hat, bleibt, bis jemand ihn löscht.",
+    "Arbeiten Sie immer auf einem duplizierten Theme. Shopifys Code-Editor behält eine Datei-Timeline, aber Shopify merkt an, dass seine Historie endlich ist.",
+    "Durchsuchen Sie theme.liquid, Snippets, Sections, Assets und Konfigurationsdateien nach dem Namen der App, ihrem Anbieter und den Domains, von denen ihre Skripte laden. Entfernen Sie den Verweis auf ein Snippet, bevor Sie das Snippet selbst löschen.",
+    "Nutzen Sie die Network- und Console-Tabs des Browsers, um zu bestätigen, dass nichts mehr die tote App aufruft, dann testen Sie Produktseiten, Warenkorb, Checkout und Tracking, bevor Sie veröffentlichen.",
+    "Prüfen Sie auch Einstellungen > Customer events. Maßgeschneiderte Pixel, die jemand von Hand hinzugefügt hat, sind nicht Teil Ihres Themes und werden von einer Theme-Suche nicht bereinigt."
+  ],
+  "keywords": [
+    "remove leftover app code shopify",
+    "shopify app uninstalled code still there",
+    "shopify ghost code",
+    "shopify store slow after uninstalling apps",
+    "shopify theme cleanup",
+    "theme app extensions vs injected code"
+  ],
+  "kind": "article",
+  "nav": "Übrig gebliebenen App-Code sicher aus Ihrem Shopify-Theme entfernen",
+  "path": "/blog/remove-leftover-shopify-app-code",
+  "sections": [
+    {
+      "definition": "Teilweise. Blöcke und Embeds von Apps, die mit Theme App Extensions gebaut wurden, werden automatisch entfernt, wenn Sie die App deinstallieren. Code, den eine App direkt in Ihre Theme-Dateien geschrieben hat, etwa Script-Tags in theme.liquid oder Snippet-Dateien, bleibt in Ihrem Theme, bis Sie oder ein Entwickler ihn entfernt.",
+      "heading": "Entfernt das Deinstallieren einer Shopify-App ihren Code?",
+      "paragraphs": [
+        "Shopifys Entwickler-Dokumentation ist zur ersten Hälfte klar: Wenn Händler eine App deinstallieren, werden die damit verbundenen Blöcke automatisch und vollständig aus Online-Store-Themes entfernt. Das deckt Apps ab, die sich über App-Blöcke und App-Embeds integrieren.",
+        "Die zweite Hälfte steht in [Shopify's help center](https://help.shopify.com/en/manual/apps/uninstalling-apps): Manche Apps fügen Code zu Ihrem Theme hinzu, der beim Deinstallieren nicht automatisch entfernt wird. Shopify rät, vor dem Deinstallieren die App-Auflistung zu prüfen oder den Entwickler zu kontaktieren, um herauszufinden, ob zusätzliche Schritte nötig sind. Die meisten Menschen lesen diesen Rat erst, nachdem die App weg ist.",
+        "Übrig gebliebener Code kostet Sie auf zwei Arten. Er kann bei jedem Seitenaufruf weiter Skripte und Stylesheets für einen Dienst anfordern, den Sie nicht mehr nutzen, was Arbeit für den Browser hinzufügt. Und Code, der eine Funktion aus einem Skript aufruft, das nicht mehr lädt, wird Fehler werfen. Wenn dieser Aufruf einen Skriptblock mit etwas teilt, das Sie brauchen, läuft der Rest des Blocks nie, und so kann eine lange verschwundene App leise eine funktionierende Funktion brechen.",
+        "Noch eine praktische Anmerkung von Shopify: Das Deinstallieren einer bezahlten App storniert künftige wiederkehrende Gebühren, aber Sie werden vielleicht noch für den aktuellen Zyklus belastet, und Apps, die außerhalb von Shopify abrechnen, müssen direkt beim Anbieter gekündigt werden."
+      ]
+    },
+    {
+      "definition": "Wenn die App im Theme-Editor als Block oder unter App embeds erschien, hat sie wahrscheinlich hinter sich aufgeräumt. Wenn ihre Einrichtungsanleitung Sie bat, Code einzufügen, oder sie Theme-Dateien für Sie bearbeitet hat, nehmen Sie an, dass etwas zurückgelassen wurde.",
+      "heading": "App-Blöcke und Embeds vs. injizierter Code: Welche Art von App hatten Sie?",
+      "paragraphs": [
+        "Shopifys Hilfezentrum beschreibt App-Blöcke als App-Funktionen, die Sie über den Theme-Editor dort platzieren, wo Sie sie wollen, und App-Embeds als Elemente, die auf der Seite schweben oder Code hinzufügen, ohne für Kunden sichtbar zu sein. Beide werden aus dem Theme-Editor verwaltet, und beide stammen aus Theme App Extensions.",
+        "Ältere Apps, und manche aktuellen, funktionieren anders. Sie schreiben Snippet-Dateien in Ihr Theme, fügen Script-Tags zu theme.liquid hinzu oder bitten Sie, Code in eine Section einzufügen. Das ist der Code, der eine Deinstallation überlebt."
+      ],
+      "table": {
+        "caption": "Wie App-Code in einen Shopify-Store gelangt und ob er geht",
+        "headers": [
+          "Wie die App sich integriert hat",
+          "Wo sie lebt",
+          "Beim Deinstallieren entfernt?",
+          "Wie Sie sie erkennen"
+        ],
+        "rows": [
+          [
+            "App-Block",
+            "Innerhalb einer Section, platziert über den Theme-Editor",
+            "Ja, laut Shopify",
+            "Erscheint im Theme-Editor mit dem Namen der App"
+          ],
+          [
+            "App-Embed",
+            "Geschaltet im App-embeds-Panel des Theme-Editors",
+            "Ja, laut Shopify",
+            "Aufgelistet im App-embeds-Panel"
+          ],
+          [
+            "Code, geschrieben in Theme-Dateien",
+            "theme.liquid, Snippets, Sections, Assets",
+            "Nicht unbedingt; Shopify sagt, mancher App-Code wird nicht automatisch entfernt",
+            "Snippet- oder Asset-Dateien, benannt nach der App; Script-Tags, die auf die Domain der App zeigen"
+          ],
+          [
+            "Code, von Hand aus der Einrichtungsanleitung einer App eingefügt",
+            "Überall, oft theme.liquid oder eine Custom-Liquid-Section",
+            "Nein; die App wusste nie, dass er da war",
+            "Suchen Sie nach dem Namen des Anbieters oder der Skript-Domain"
+          ],
+          [
+            "Legacy-Storefront-Script-Tag",
+            "Geladen von Shopify, nicht in Ihren Theme-Dateien gespeichert",
+            "Verwaltet von der App; Shopify plant, diese am 1. März 2027 nicht mehr zu injizieren",
+            "Zeigt sich im Network-Tab, aber nicht in einer Theme-Code-Suche"
+          ],
+          [
+            "Maßgeschneidertes Pixel",
+            "Einstellungen > Customer events",
+            "Nein; es ist an keine App gebunden",
+            "Aufgelistet unter Customer events"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Bevor Sie Code berühren: Duplizieren Sie Ihr Theme und behalten Sie ein Backup",
+      "paragraphs": [
+        "Bereinigen Sie Code niemals auf Ihrem Live-Theme. Gehen Sie in Ihrem Admin zu Online Store > Themes, öffnen Sie das Menü neben Ihrem aktuellen Theme und wählen Sie Duplicate. Die Kopie erscheint in Ihrer Theme-Bibliothek als ‚Copy of‘ plus der Theme-Name. Shopifys eigener Rat ist, vor dem Anpassen ein solches Backup zu machen, damit Sie Änderungen verwerfen und neu beginnen können.",
+        "Ihre Theme-Bibliothek fasst maximal 20 Themes, also müssen Sie vielleicht zuerst ein altes ungenutztes löschen. Das Duplizieren kopiert nur das Theme; Produkte, Kollektionen, Seiten und Dateien sind nicht Teil davon und nicht betroffen.",
+        "Der Code-Editor hat auch eine Timeline-Ansicht für jede Datei, die Sie eine frühere Version wiederherstellen lässt. Sie ist ein nützliches Sicherheitsnetz, aber Shopify merkt an, dass die Timeline-Historie endlich ist, also sind ältere Versionen vielleicht nicht verfügbar. Das duplizierte Theme ist Ihr echtes Backup.",
+        "Schreiben Sie vor dem Beginn eine Ausgangsbasis auf: welche Seiten Sie testen werden, was Ihr Web-Performance-Bericht zeigt und ob eine Testbestellung in Ihrer Analytik korrekt aufgezeichnet wird. Sie werden am Ende dagegen vergleichen."
+      ]
+    },
+    {
+      "bullets": [
+        "layout/theme.liquid: Script- und Link-Tags nahe dem schließenden Head- oder Body-Tag und Render- oder Include-Aufrufe, die das Snippet einer App einziehen.",
+        "snippets/: Dateien, benannt nach der App. Bevor Sie eine löschen, durchsuchen Sie das ganze Theme nach ihrem Dateinamen, damit Sie jeden Render- oder Include-Aufruf erwischen; ein Verweis auf ein fehlendes Snippet erzeugt einen Liquid-Fehler auf der Seite.",
+        "sections/ und Custom-Liquid-Blöcke: Embed-Code, eingefügt in eine Custom-Liquid-Section oder einen Block im Theme-Editor. Ein [Shopify Community thread on slow stores after uninstalling apps](https://community.shopify.com/t/store-slower-after-uninstalling-apps-how-to-check-for-leftover-app-code-in-your-theme-and-remove-it-safely/672753) weist ausdrücklich auf diese hin.",
+        "assets/: JavaScript- und CSS-Dateien, benannt nach der App, die theme.liquid oder ein Snippet vielleicht noch lädt.",
+        "config/settings_data.json: die gespeicherten Einstellungen Ihres Themes. Durchsuchen Sie sie auch nach dem Namen der App und bearbeiten Sie sie mit Sorgfalt, weil ein einziges fehlendes Komma die Datei bricht.",
+        "templates/: JSON-Vorlagen können auf Sections oder Blöcke verweisen, die Sie entfernt haben, also prüfen Sie, dass der Theme-Editor nach der Bereinigung noch jede Vorlage öffnet."
+      ],
+      "definition": "Meist an fünf Orten: layout/theme.liquid, der Snippets-Ordner, Sections (einschließlich Custom-Liquid-Blöcke), der Assets-Ordner und der Config-Ordner. Durchsuchen Sie jeden nach dem Namen der App, dem Firmennamen des Anbieters und der Domain, von der ihre Skripte luden.",
+      "heading": "Wo versteckt sich übrig gebliebener App-Code in einem Shopify-Theme?",
+      "paragraphs": [
+        "Shopifys Code-Editor kann alle Theme-Dateien auf einmal durchsuchen und zeigt jede Übereinstimmung mit der Datei, in der sie ist. Suchen Sie nach mehreren Begriffen pro App: dem Namen der App, dem Firmennamen des Entwicklers und jeder Domain, die Sie im Network-Tab gesehen haben (mehr dazu im nächsten Abschnitt).",
+        "Arbeiten Sie die Ergebnisse methodisch durch. Eine Snippet-Datei allein tut nichts; sie läuft nur dort, wo eine andere Datei sie rendert oder einbezieht. Deshalb zählt die Reihenfolge der Entfernung."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Während einer Bereinigung führen wir ein einfaches zweispaltiges Blatt: jede Drittanbieter-Domain aus dem Network-Tab links, die App oder das Tool, dem sie gehört, rechts. Jede Zeile, die wir nicht ausfüllen können, wird im Theme-Code gesucht und mit dem Kunden besprochen, bevor irgendetwas gelöscht wird. Es geht schnell, und es verhindert den klassischen Fehler, ein Skript zu entfernen, das sich als Antrieb der Bewertungen des Stores herausstellt.",
+        "title": "Aus dem Studio"
+      },
+      "heading": "Tote Skripte mit den Network- und Console-Tabs Ihres Browsers finden",
+      "paragraphs": [
+        "Eine Theme-Suche findet nur, wonach Sie zu suchen wissen. Der Browser zeigt Ihnen, was tatsächlich lädt. Öffnen Sie Ihre Live-Storefront in Chrome, öffnen Sie DevTools, gehen Sie zum Network-Tab, filtern Sie auf JS und laden Sie neu. Sortieren Sie nach Domain und listen Sie jede Drittanbieter-Domain auf, die Sie sehen.",
+        "Ordnen Sie jede Domain einer App zu, die Sie noch nutzen, einem Tool, das Ihr Marketing-Team betreibt, oder dem Theme selbst. Alles, was Sie nicht zuordnen können, ist eine Spur. Anfragen, die scheitern (ein 404 oder eine blockierte Anfrage), sind besonders verdächtig: Sie deuten oft auf eine App, deren Backend weg ist.",
+        "Öffnen Sie dann den Console-Tab und laden Sie erneut. Rote Fehler, die den Namen einer App erwähnen oder sich beschweren, dass eine Funktion oder ein Objekt nicht definiert ist, kommen oft von übrig gebliebenem Code, der ein Skript erwartet, das nicht mehr lädt.",
+        "Wiederholen Sie dies auf einer Produktseite, einer Kollektionsseite und dem Warenkorb, weil mancher App-Code nur auf bestimmten Vorlagen lädt. Unser Leitfaden zu [Shopify INP and Core Web Vitals](/blog/shopify-inp-core-web-vitals) erklärt, wie Sie messen, ob diese Skripte auch Interaktionen verlangsamen."
+      ]
+    },
+    {
+      "bullets": [
+        "Startseite: Header, Menüs, Suche und alle Popups funktionieren noch.",
+        "Kollektionsseite: Filter, Sortierung und Quick-Add-Buttons reagieren.",
+        "Produktseite: Variantenauswahl, Bildergalerie, Preis-Updates und In-den-Warenkorb.",
+        "Warenkorb-Schublade und Warenkorbseite: Mengenänderungen, Rabattfeld und der Checkout-Button.",
+        "Checkout: Starten Sie einen Checkout und, wenn Sie können, geben Sie eine Testbestellung auf, die Sie dann stornieren oder erstatten.",
+        "Tracking: Bestätigen Sie, dass die Testbestellung einmal in GA4 und im Meta Events Manager erscheint.",
+        "Konsole: keine neuen Fehler auf irgendeiner der obigen Seiten, auf Desktop und auf einem Telefon."
+      ],
+      "definition": "Entfernen Sie den Code einer App nach der anderen auf dem duplizierten Theme, beginnend mit den Verweisen und endend mit den Dateien, dann testen Sie die Seiten, die Geld verdienen, bevor Sie veröffentlichen.",
+      "heading": "Wie Sie übrig gebliebenen Code sicher entfernen und danach testen",
+      "paragraphs": [
+        "Löschen Sie auf dem duplizierten Theme zuerst den Verweis: den Render- oder Include-Aufruf, das Script-Tag, das Link-Tag. Speichern Sie und schauen Sie sich das Duplikat in der Vorschau an. Wenn die Seite sauber rendert und die Konsole ruhiger ist, löschen Sie die jetzt ungenutzte Snippet- oder Asset-Datei.",
+        "Tun Sie eine App nach der anderen und protokollieren Sie, was Sie entfernt haben, aus welcher Datei und warum. Wenn später etwas bricht, sagt Ihnen das Protokoll genau, was Sie zurücklegen müssen."
+      ],
+      "subsections": [
+        {
+          "heading": "Das bereinigte Theme veröffentlichen",
+          "paragraphs": [
+            "Wenn das Duplikat besteht, veröffentlichen Sie es und behalten Sie das alte Theme eine Weile unveröffentlicht in Ihrer Bibliothek als Rollback. Öffnen Sie nach dem Veröffentlichen das App-embeds-Panel des Theme-Editors und bestätigen Sie, dass die Embeds, auf die Sie sich verlassen, eingeschaltet sind. Shopifys Hilfezentrum merkt an, dass Apps reaktiviert werden müssen, wenn Sie Ihr veröffentlichtes Theme wechseln, also lohnt sich eine Prüfung."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Übrig gebliebene Tracking-Pixel und Customer Events",
+      "paragraphs": [
+        "Nicht aller übrig gebliebene Code lebt im Theme. Gehen Sie in Ihrem Admin zu Settings > Customer events. Shopify listet dort zwei Arten von Pixeln: App-Pixel, installiert von Marketing- und Daten-Apps, und maßgeschneiderte Pixel, von Hand im Pixel-Manager hinzugefügt. Shopify empfiehlt App-Pixel, wo möglich, und maßgeschneiderte Pixel nur, wenn kein App-Pixel die Aufgabe erfüllt.",
+        "Suchen Sie nach maßgeschneiderten Pixeln für Tools, die Sie nicht mehr nutzen, und nach Paaren, die dieselbe Aufgabe tun, etwa ein handgebautes GA4-Pixel, das neben dem Google-&-YouTube-Kanal läuft. Shopifys Pixel-Migrationsleitfaden sagt, dass das mehrfache Verfolgen desselben Ereignisses ein häufiges Problem ist, wenn Stores das Tracking umziehen.",
+        "Alter Tracking-Code in theme.liquid ist die andere Hälfte des Problems. Ein Meta- oder Google-Tag, das vor Jahren ins Theme eingefügt wurde, wird Ereignisse doppelt zählen, wenn Sie jetzt die offiziellen Kanal-Apps nutzen. Wenn sich Ihr Kauf-Tracking nach Shopifys Checkout-Frist im August 2026 geändert hat, führt unser Leitfaden zum [fixing tracking after Additional Scripts](/blog/shopify-additional-scripts-removed-tracking-fix) hindurch."
+      ]
+    },
+    {
+      "bullets": [
+        "Fragen Sie vor dem Installieren: ‚Nutzt diese App App-Blöcke und App-Embeds, oder bearbeitet sie meine Theme-Dateien?‘",
+        "Behandeln Sie das Built-for-Shopify-Abzeichen als gutes Zeichen. Stand September 2026 sagen seine Anforderungen, dass Online-Store-Apps Theme App Extensions nutzen müssen und Theme-Dateien nicht hinzufügen, entfernen oder bearbeiten sollten, abgesehen von engen Ausnahmen wie Page Buildern.",
+        "Lesen Sie die Auflistung vor dem Installieren auf Deinstallationsanleitungen, wie Shopify empfiehlt.",
+        "Duplizieren Sie Ihr Theme vor dem Installieren jeder App, die nach Theme-Änderungen fragt, damit Sie eine saubere Kopie zum Vergleichen haben.",
+        "Führen Sie ein App-Protokoll: Installationsdatum, wer darum gebeten hat, was sie zum Theme hinzugefügt hat und wie sie zu entfernen ist.",
+        "Planen Sie für Shopifys Script-Tag-Abschaffung: Apps, die noch auf Legacy-Storefront-Script-Tags angewiesen sind, haben bis zum 1. März 2027 Zeit, zu App-Embeds oder Web-Pixeln zu wechseln.",
+        "Vergleichen Sie für Funktionen, die Ihrem Unternehmen wichtig sind, eine [custom Shopify app with a public app](/blog/custom-shopify-app-vs-public-app); Code, den Sie besitzen, ist Code, den Sie sauber entfernen können."
+      ],
+      "heading": "Wie Sie Apps wählen, die nächstes Mal kein Chaos hinterlassen",
+      "paragraphs": [
+        "Die günstigste Bereinigung ist die, die Sie nie brauchen. Ein paar Gewohnheiten machen Deinstallationen sauber."
+      ]
+    },
+    {
+      "heading": "Wann Sie Hilfe holen sollten",
+      "paragraphs": [
+        "Wenn Ihr Theme Jahre von App-Geschichte hat, maßgeschneiderte Bearbeitungen von mehreren Entwicklern oder eine Suche Code zutage fördert, den niemand erklären kann, holen Sie sich ein zweites Paar Augen, bevor Sie irgendetwas löschen. Das Risiko ist nicht die Bereinigung selbst; es ist, etwas zu entfernen, das tot aussah, aber es nicht war.",
+        "Bei Pixel2Tech macht unser [WordPress & Shopify team](/services/wordpress-and-shopify) diese Art von Bereinigung auf einem duplizierten Theme mit einem schriftlichen Protokoll jeder Änderung. Wenn Sie es lieber selbst tun, sind die obigen Schritte dieselben, denen wir folgen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/theme-app-extensions/ux",
+      "label": "Shopify.dev: UX-Richtlinien für Theme App Extensions"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/apps/uninstalling-apps",
+      "label": "Shopify Help Center: Apps deinstallieren"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/duplicating-themes",
+      "label": "Shopify Help Center: Themes duplizieren"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code/edit-theme-code",
+      "label": "Shopify Help Center: Theme-Code bearbeiten"
+    },
+    {
+      "href": "https://shopify.dev/changelog/online-store-script-tags-deprecation",
+      "label": "Shopify-Entwickler-Changelog: Abschaffung der Script-Tags"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/launch/built-for-shopify/requirements",
+      "label": "Shopify.dev: Built-for-Shopify-Anforderungen"
+    }
+  ],
+  "title": "Übrig gebliebenen App-Code sicher aus Ihrem Shopify-Theme entfernen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

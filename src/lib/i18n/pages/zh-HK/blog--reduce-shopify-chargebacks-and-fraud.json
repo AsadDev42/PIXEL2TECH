@@ -1,0 +1,296 @@
+{
+  "cta": {
+    "body": "把你最近三個月的爭議和你目前的訂單檢視流程傳送給我們。我們會對照你的店舖需要的 Flow 暫停、結帳政策和欺詐設定，並告訴你付費欺詐應用程式在你的數量下是否物有所值。",
+    "title": "拒付侵蝕你的 Shopify 利潤？"
+  },
+  "description": "減少 Shopify 拒付和欺詐：按地區的費用、欺詐分析、Shopify Protect 規則、英國和歐盟的 3-D Secure，以及贏得爭議的證據。",
+  "disclosure": "Pixel2Tech 是一間位於巴基斯坦拉合爾的設計及開發工作室，與美國、英國和歐洲的客戶合作，並提供本文討論的 Shopify 設定服務。",
+  "faqs": [
+    {
+      "a": "在 Shopify Payments 上，截至 2026 年 9 月，拒付費用在美國是 $15、英國 £10、大多數歐盟國家 €15，愛爾蘭另加增值稅。爭議金額亦在爭議運行期間從你的結餘扣除。如你贏得，Shopify 退回爭議金額和費用。檢查 Shopify 你國家的費用表，因為一些列出本地貨幣選項。",
+      "q": "Shopify 的拒付費用是多少？"
+    },
+    {
+      "a": "截至 2026 年 9 月沒有。Shopify Protect 要求店舖位於美國並有美國 Shopify Payments 帳戶，它只涵蓋合資格的 Shop Pay 訂單。英國和歐盟商戶依賴 3-D Secure，Shopify Payments 在發卡機構要求時運行它，它通常把欺詐責任轉移至發卡機構，加上訂單暫停和可選欺詐應用程式。",
+      "q": "Shopify Protect 在英國或歐盟可用嗎？"
+    },
+    {
+      "a": "不自動。Shopify 對高風險訂單的建議是考慮取消，但一些是地址打錯或外國卡的真實買家。暫停訂單，一起檢查指標，並電郵買家確認資料。如答案不合理或無人回覆，在出貨前取消並退款。及早退回明顯欺詐的訂單避免拒付費用。",
+      "q": "我應取消 Shopify 上每個高風險訂單嗎？"
+    },
+    {
+      "a": "不會。當付款成功驗證，欺詐拒付的責任通常轉移至發卡機構，但它不保證，發卡機構可以從拒付太多的商戶收回它。它亦不涵蓋非欺詐爭議如未收到物品或與描述不符，而透過 SCA 豁免通過的付款通常保持你的責任。",
+      "q": "3-D Secure 阻止所有拒付嗎？"
+    },
+    {
+      "a": "直接回答爭議原因的證據。對未收到物品，以截圖傳送追蹤和送達確認。對欺詐聲稱，展示 AVS 和 CVV 結果、相配的帳單和送貨資料，以及同一顧客任何較早無爭議訂單。加入買家自己的訊息和他們在結帳時接受的政策。在限期前提交，通常 7 至 21 天。",
+      "q": "甚麼證據贏得 Shopify 拒付？"
+    }
+  ],
+  "heading": "如何減少 Shopify 拒付和欺詐（美國、英國、歐盟）",
+  "internalLinks": [
+    { "label": "WordPress 和 Shopify 服務", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "給美國、英國和歐盟的 Shopify 付款閘道",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    { "label": "如何在 Shopify 上國際銷售", "to": "/blog/sell-internationally-on-shopify" },
+    {
+      "label": "常見 Shopify 問題和如何修復它們",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    { "label": "自動化和 CRM 服務", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "減少 Shopify 拒付和欺詐：按地區的費用、欺詐分析、Shopify Protect 規則、英國和歐盟的 3-D Secure，以及贏得爭議的證據。",
+  "keyTakeaways": [
+    "在中和高風險訂單出貨前暫停它們。Shopify 的欺詐分析把訂單評為低、中或高風險，Shopify Flow 可以自動暫停有風險訂單，令無人錯誤地履行它們。",
+    "在 Shopify Payments 上輸掉的拒付，成本是訂單價值加費用，截至 2026 年 9 月美國 $15、英國 £10、大多數歐盟國家 €15。如你贏得，Shopify 退回費用。",
+    "Shopify Protect 免費為合資格訂單償還欺詐拒付，但只對有美國 Shopify Payments 帳戶的美國店舖，並只對準時出貨附追蹤的 Shop Pay 訂單。",
+    "英國和歐盟卡付款受強顧客驗證約束。Shopify Payments 在發卡機構要求時運行 3-D Secure，成功驗證通常把欺詐拒付責任轉移至發卡機構。",
+    "許多爭議是友善欺詐，而不是被盜卡。可認出的結單名稱、可見政策、追蹤送貨和快速退款阻止大多數，而有組織的證據贏得其餘更多。"
+  ],
+  "keywords": [
+    "reduce Shopify chargebacks",
+    "Shopify fraud prevention",
+    "Shopify Protect eligibility",
+    "Shopify chargeback fee",
+    "Shopify high risk orders",
+    "3D Secure Shopify UK EU",
+    "friendly fraud chargebacks"
+  ],
+  "kind": "article",
+  "nav": "如何減少 Shopify 拒付和欺詐（美國、英國、歐盟）",
+  "path": "/blog/reduce-shopify-chargebacks-and-fraud",
+  "sections": [
+    {
+      "definition": "檢視 Shopify 對每個訂單的欺詐分析，在出貨前暫停中和高風險訂單，開啟 3-D Secure 和 AVS/CVV 檢查，如你從美國銷售使用 Shop Pay 和 Shopify Protect，令你的結單名稱和政策容易認出，附追蹤出貨，及早退回明顯欺詐，並以有組織的證據回答每個爭議。",
+      "heading": "你如何減少 Shopify 上的拒付和欺詐？",
+      "paragraphs": [
+        "沒有單一設定修復拒付。被盜卡欺詐、友善欺詐和送貨爭議各需要不同修復，而工具在美國店舖與英國或歐盟店舖之間不同。",
+        "本指南涵蓋拒付在 Shopify Payments 上令你付出甚麼、如何閱讀 Shopify 的風險訊號、Shopify Protect 和 3-D Secure 在哪裏有幫助、如何自動暫停有風險訂單，以及爭議到來時提交甚麼證據。它以一份你可以在一個下午處理的清單作結。"
+      ]
+    },
+    {
+      "bullets": [
+        "第三方欺詐：某人使用被盜卡或卡號碼。真正持卡人發現收費並爭議它。預防在你出貨前發生。",
+        "友善欺詐，亦稱第一方濫用：真正持卡人，或其家庭中的某人，作出購買然後爭議它。有時他們不認出結單上的你的名稱；有時是故意的。",
+        "未收到物品：包裹遲到、遺失或送至買家沒有檢查的地方。追蹤和送達確認決定這些。",
+        "與描述不符或退款未處理：買家嘗試退回某東西，感覺被忽略，改為去他們的銀行。更快支援阻止大多數這些。",
+        "卡測試：機械人運行許多小額付款，尋找仍可運作的卡。你看到一連串被拒或微小訂單，而不是一次大損失。"
+      ],
+      "heading": "被盜卡、友善欺詐還是真實投訴？",
+      "paragraphs": [
+        "在你改變任何東西前分類你的爭議。每個拒付上的原因代碼告訴你你有哪個問題，而每個有不同修復。"
+      ],
+      "subsections": [
+        {
+          "heading": "為何友善欺詐值得其自己的計劃",
+          "paragraphs": [
+            "Visa 把友善欺詐描述為持卡人爭議他們或其家庭中某人作出的合法交易，並引述 2025 年行業報告估計它佔全球欺詐爭議約 20%。欺詐過濾器捕捉不到它，因為付款本身看起來正常。爭議前清晰溝通和爭議後良好記錄是有效的方法。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "當持卡人爭議收費，銀行立即從你取走爭議金額，Shopify Payments 扣除拒付費用。如你贏得，你取回金額和費用。",
+      "heading": "拒付在 Shopify Payments 上成本多少？",
+      "paragraphs": [
+        "費用是損失中最小的部分。在輸掉的欺詐拒付上，你亦失去產品、出貨運費和訂單背後的任何廣告支出。太多拒付亦可以令你失去付款處理：Shopify 警告履行高風險訂單可以導致更多拒付、停用付款和從 Shopify Payments 移除。",
+        "時機亦重要。按 [Shopify 的拒付指南](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process)，你通常有 7 至 21 天提交證據，而發卡機構的檢視在其後可以需時達 75 天。爭議金額在整段期間被扣起。"
+      ],
+      "table": {
+        "caption": "Shopify Payments 拒付費用，選定市場（如 Shopify 所列，2026 年 9 月）",
+        "headers": ["店舖位置", "拒付費用", "如你贏得費用退回？"],
+        "rows": [
+          ["美國", "$15 USD", "是"],
+          ["英國", "£10 GBP", "是"],
+          ["德國、法國、西班牙、意大利、荷蘭", "€15 EUR", "是"],
+          ["愛爾蘭", "€15 EUR + 23% VAT", "是"],
+          ["瑞典", "€15 EUR 或 150 SEK", "是"],
+          ["丹麥", "€15 EUR 或 115 DKK", "是"],
+          ["瑞士", "€15 EUR 或 15 CHF", "是"],
+          ["加拿大", "$15 CAD 或 $15 USD", "是"]
+        ]
+      }
+    },
+    {
+      "definition": "Shopify 把每個網上訂單評為欺詐拒付的低、中或高風險，並給出建議：履行、先與顧客確認，或考慮取消。其背後指標包括 AVS 和 CVV 結果、位置和裝置訊號。",
+      "heading": "Shopify 的欺詐分析如何運作？",
+      "paragraphs": [
+        "欺詐指標在 Basic 計劃及以上可用。完整欺詐建議需要 Grow 計劃或更高，或 Shopify Payments。一些訂單得不到建議，包括測試訂單、免費訂單、以禮品卡付款的訂單、POS、B2B 和訂閱續訂。",
+        "Shopify 自己的建議是按整體建議，而不是單一指標。單獨一個失敗檢查是弱證據；失敗的 CVV、不配對 IP 地址的帳單國家和趕急送貨升級一起是強證據。"
+      ],
+      "subsections": [
+        {
+          "heading": "AVS 和 CVV 實際檢查甚麼",
+          "paragraphs": [
+            "CVV（或 CVC）檢查問發卡機構三或四位代碼是否相配。地址驗證服務（AVS）把帳單郵政編號和街道地址與發卡機構記錄比較。Stripe 的文件指出，AVS 可以對打錯地址或已搬家的誠實買家失敗，而支援因國家和發卡機構而異。大多數在美國、加拿大和英國發行的卡支援街道地址檢查。",
+            "把失敗的 CVV 視為強警告，失敗的 AVS 視為更仔細看的理由。Shopify Payments 讓你在付款設定中設定 AVS 和 CVV 欺詐過濾器。"
+          ]
+        },
+        {
+          "bullets": [
+            "帳單和送貨地址在不同國家，或兩者都不配對卡的國家。",
+            "第一張訂單的加快或隔夜送貨，特別是高轉售物品。",
+            "遠大於你平均的訂單，或只有你最昂貴的產品。",
+            "結帳後改變的送貨地址，或貨運代理或儲物單位作目的地。",
+            "從同一 IP 地址嘗試多張卡，或多次被拒嘗試後一次成功。"
+          ],
+          "heading": "其他值得再看的訊號",
+          "paragraphs": [
+            "Stripe 的檢視清單是中風險訂單的好人手常規。這些模式不證明欺詐，但兩三個一起證明暫停和快速電郵買家合理。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "在很大程度上，是的。PSD2 下的強顧客驗證適用於歐洲經濟區和英國的網上卡付款。Shopify Payments 在發卡機構要求時使用 3-D Secure，成功驗證通常把欺詐拒付責任轉移至發卡機構。",
+      "heading": "3-D Secure 保護英國和歐盟訂單嗎？",
+      "paragraphs": [
+        "Shopify 表示使用 Shopify Payments 或 Stripe 的店舖自動得到 3-D Secure 結帳流程，調整至只在發卡銀行要求時使用它。那在仍滿足 SCA 下為低風險買家保持低摩擦。沒有額外東西要安裝。",
+        "兩個警告。第一，責任轉移不是保證。Stripe 的 [3-D Secure 文件](https://docs.stripe.com/payments/3d-secure/authentication-flow)表示它可以在得到合資格欺詐爭議的已驗證付款上預期，但卡網絡規則決定每個個案，而 Shopify 指出發卡機構可以從拒付太多的商戶移除保護。第二，它只涵蓋欺詐聲稱。已驗證買家仍可以為未收到物品或與描述不符爭議。"
+      ],
+      "subsections": [
+        {
+          "heading": "獲豁免付款保持你的風險",
+          "paragraphs": [
+            "SCA 允許豁免，而那些付款跳過驗證。最常見是低價值：按 Stripe 概述的規則，低於 €30 或 £25 的交易可以豁免，直至連續五次豁免或累計總額超過 €100 或 £85 迫使再次驗證。如付款透過豁免通過，欺詐責任一般保持在你，因此小額店舖不應假設 3-D Secure 涵蓋一切。"
+          ]
+        },
+        {
+          "heading": "美國店舖呢？",
+          "paragraphs": [
+            "美國沒有 SCA 授權，因此大多數美國卡付款在沒有 3-D Secure 挑戰下通過。對美國商戶，等同保護是 Shop Pay 訂單上的 Shopify Protect，下文涵蓋，或第三方拒付保證。"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "訂單必須透過 Shop Pay 付款。Shop Pay Installments 訂單被排除。",
+        "訂單中沒有數碼產品，也沒有網上購買、店內取貨物品。",
+        "訂閱訂單只涵蓋第一張訂單，不包括續訂。附已退款行項目的訂單被排除。",
+        "在訂單 7 天內履行，並確保承運商在 10 天內顯示它在運送中。",
+        "在限期前從支援承運商如 USPS、UPS、FedEx 或 DHL Express 加入有效追蹤號碼。",
+        "結帳後不要改變送貨地址。這樣做令保障失效。"
+      ],
+      "definition": "截至 2026 年 9 月，Shopify Protect 免費，並為收到欺詐拒付的合資格 Shop Pay 訂單償還拒付金額和費用。它只對位於美國並有美國 Shopify Payments 帳戶的店舖。",
+      "heading": "誰合資格獲得 Shopify Protect？",
+      "paragraphs": [
+        "保障在合資格訂單上自動，而 Shopify 為你處理拒付流程。陷阱在細節中：結帳時會合資格的訂單，可以透過你之後做的事失去其保護，例如遲出貨或編輯地址。",
+        "英國和歐盟商戶今天不能使用 Shopify Protect。他們的等同是 3-D Secure，加上暫停和檢視流程，以及對較高數量，付費欺詐應用程式。在你圍繞它計劃前，檢查 [Shopify Protect 要求](https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect)，因為資格可以改變。"
+      ]
+    },
+    {
+      "bullets": [
+        "以高風險建立訂單：暫停履行、標籤訂單 fraud-review 並通知東主。",
+        "高於你選擇的價值的中風險：暫停並電郵買家在出貨前確認訂單。",
+        "標籤了過去拒付的顧客：暫停他們的每張新訂單。",
+        "同一顧客 24 小時內多於一張訂單：暫停作快速一看。",
+        "低風險：沒有行動，照常出貨。"
+      ],
+      "heading": "你如何自動暫停高風險訂單？",
+      "paragraphs": [
+        "人手檢視只有在有風險訂單不能在無人看時溜過才運作。[Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) 在 Basic、Grow、Advanced 和 Plus 計劃上免費，其 Hold fulfillment order 行動阻止訂單被履行，直至某人移除暫停。Shopify 提供現成的 Flow 範本，按風險水平、按訂單價值、對有過去拒付的顧客，以及對 24 小時內下了多張訂單的顧客暫停訂單。",
+        "大多數店舖可以運行的簡單設定是這樣："
+      ],
+      "subsections": [
+        {
+          "heading": "延遲捕捉或延遲出貨",
+          "paragraphs": [
+            "Shopify 支援人手付款捕捉，讓你在資金收集前檢視有風險訂單。持卡人不能爭議你從未捕捉的授權。權衡是授權會過期，因此檢查每張訂單的捕捉限期。",
+            "如你自動捕捉，短延遲仍有幫助。Stripe 建議暫停實物出貨 24 至 48 小時，令持卡人有機會在貨物離開前發現並報告欺詐。你可能仍得到爭議，但你保留產品。"
+          ]
+        },
+        {
+          "heading": "何時付費欺詐應用程式值得",
+          "paragraphs": [
+            "Shopify 免費的 Fraud Control 應用程式加入規則，按電郵、IP 地址和類似資料封鎖結帳。Signifyd 等付費服務更進一步，為它們批准的訂單提供欺詐拒付的財務保證，在你的 Shopify 計劃之上收費。那些在人手檢視每星期吃掉真實時間時有意義，或當你跨境銷售高轉售貨物時。把其定價與你的實際拒付損失比較，而不是只與費用比較。"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "令你的結單名稱可認出。使用你的店舖名稱或域名，而不是無人聽過的法律實體。",
+        "在結帳時完整展示退款、退貨和取消政策，而不只是頁腳連結。發卡機構可以拒絕只連結至政策的勾選框。",
+        "傳送訂單確認、出貨和送貨電郵附追蹤，令買家在致電其銀行前有紙跡。",
+        "在每頁放真實聯絡電郵或聊天，並在一個工作天內回答。",
+        "在你有錯時快速退款。完全退款的付款不能被爭議；部分退款的可以，有時為全額。",
+        "對高價值包裹，考慮送貨簽收，它對友善欺詐和未收到物品聲稱都有幫助。"
+      ],
+      "heading": "你如何阻止友善欺詐？",
+      "paragraphs": [
+        "大多數友善欺詐是買家不認出收費、聯絡不到你，或認為銀行比你的退貨流程更快。移除那些理由，許多爭議永遠不發生。"
+      ],
+      "subsections": [
+        {
+          "heading": "使用你的訂單歷史作證據",
+          "paragraphs": [
+            "Visa 的 Compelling Evidence 3.0 規則讓商戶透過展示同一持卡人較早無爭議購買，爭議無卡訂單的友善欺詐。Stripe 的摘要要求在爭議交易前 120 至 365 天之間作出的兩筆較早交易，附相配資料如 IP 地址、裝置 ID、電郵或送貨地址。提交它不保證贏得，但它只有在你的店舖保持顧客帳戶和訂單數據夠久展示模式時才可能。"
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "當我們為欺詐控制設定 Shopify 店舖，我們在開啟任何應用程式前寫下檢視常規：哪些風險水平被暫停、誰每天早上檢查暫停佇列、確認電郵說甚麼，以及哪些證據為每張超過設定價值的訂單儲存。然後我們建立 Flow 規則配合那文件。書面常規在員工改變下存活；只活在應用程式設定中的規則通常不會。",
+        "title": "來自工作室"
+      },
+      "definition": "在你 Shopify 管理介面的限期前回應，附直接回答具體爭議原因的證據：先送達或使用證明，然後顧客自己的訊息，然後他們同意的政策，然後支援背景如訂單歷史和地址檢查。",
+      "heading": "你如何贏得 Shopify 上的拒付？",
+      "paragraphs": [
+        "那證據順序來自 Shopify 自己的指引，它配對發卡機構閱讀回應的方式。以最強直接證據帶頭，保持其餘短。未收到物品的爭議以追蹤和送達確認贏得，而不是顧客關係的長歷史。",
+        "發卡機構不點擊連結，因此 Stripe 建議提交追蹤頁面的截圖而不是 URL。亦回答 3-D Secure 付款的查詢：忽略一個可以導致無回覆拒付，令你失去責任轉移。",
+        "接受你不能贏得的爭議。如買家正確，或證據薄弱，爭議花你團隊時間並改變不了甚麼。改為記錄原因並修復成因。"
+      ]
+    },
+    {
+      "bullets": [
+        "履行前檢查每個訂單的欺詐分析面板。",
+        "在你的 Shopify Payments 設定中開啟 AVS 和 CVV 欺詐過濾器。",
+        "安裝 Shopify Flow 並啟用按風險水平暫停範本。",
+        "為有過去拒付的顧客和 24 小時內重複訂單加入暫停。",
+        "美國店舖：提供 Shop Pay、7 天內履行並加入追蹤，令訂單保持 Shopify Protect 保障。",
+        "英國和歐盟店舖：保持 Shopify Payments 的 3-D Secure 流程，不要假設獲豁免低價值付款受保障。",
+        "設定可認出的結單名稱並在結帳時展示完整政策。",
+        "附追蹤出貨，並對高價值訂單使用送貨簽收。",
+        "在明顯欺詐變成爭議前退回它。",
+        "保持爭議記錄附原因、結果和成因，並每月檢視它。"
+      ],
+      "heading": "給你店舖的欺詐和拒付清單",
+      "paragraphs": [
+        "處理這清單一次，然後每月檢視你的拒付原因。如你在選擇或改變付款提供者，我們關於[給美國、英國和歐盟的 Shopify 付款閘道](/blog/shopify-payment-gateways-us-uk-eu)的指南比較選項，而我們的 [WordPress 和 Shopify 團隊](/services/wordpress-and-shopify) 可以為你設定 Flow 規則、結帳政策和欺詐應用程式。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process",
+      "label": "Shopify 說明中心：回應拒付和按國家的費用"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect",
+      "label": "Shopify 說明中心：以 Shopify Protect 保護訂單"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis",
+      "label": "Shopify 說明中心：欺詐分析"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopify 說明中心：PSD2 和 3D Secure 結帳"
+    },
+    {
+      "href": "https://docs.stripe.com/disputes/prevention/best-practices",
+      "label": "Stripe 文件：阻止欺詐的最佳做法"
+    },
+    {
+      "href": "https://corporate.visa.com/en/solutions/visa-protect/insights/friendly-fraud.html",
+      "label": "Visa：友善欺詐解釋"
+    }
+  ],
+  "title": "如何減少 Shopify 拒付和欺詐（美國、英國、歐盟）",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

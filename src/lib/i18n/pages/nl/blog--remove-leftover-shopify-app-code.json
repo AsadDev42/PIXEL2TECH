@@ -1,0 +1,254 @@
+{
+  "cta": {
+    "body": "Stuur ons de apps die u heeft gedeïnstalleerd en uw winkel-URL. Wij koppelen elk script van derden aan zijn eigenaar, schonen op op een dubbel thema en geven u een logboek van elke verandering voordat er iets live gaat.",
+    "title": "Niet zeker welke code veilig te verwijderen is?"
+  },
+  "description": "Het deïnstalleren van een Shopify-app verwijdert niet altijd de code die hij aan uw thema toevoegde. Leer waarom, hoe u overgebleven scripts vindt, en hoe u ze veilig verwijdert.",
+  "faqs": [
+    {
+      "a": "Het hangt af van hoe de app is gebouwd. Shopify verwijdert app blocks en app embeds automatisch als u een app deïnstalleert die theme app extensions gebruikt. Code die een app in uw themabestanden schreef, of code die u uit zijn installatiegids plakte, wordt niet automatisch verwijderd. Shopify raadt aan de vermelding van de app te controleren of de developer te vragen naar extra deïnstallatiestappen voordat u hem verwijdert.",
+      "q": "Verwijdert het deïnstalleren van een Shopify-app zijn code?"
+    },
+    {
+      "a": "Open uw storefront met Chrome DevTools en controleer het tabblad Network op scripts van domeinen die u niet kunt koppelen aan een app die u nog gebruikt, en het tabblad Console op fouten die oude apps noemen. Zoek daarna in uw themacode naar de namen van apps die u heeft gedeïnstalleerd. Snippetbestanden genoemd naar oude apps en scripttags in theme.liquid zijn de meest voorkomende vondsten.",
+      "q": "Hoe weet ik of mijn thema overgebleven app-code heeft?"
+    },
+    {
+      "a": "Ja, dat kan. Als overgebleven code nog steeds scripts of stylesheets opvraagt, moet de browser ze bij elke paginaweergave ophalen en uitvoeren, wat concurreert met de interacties van uw shoppers. Code die een ontbrekend script verwacht, kan ook fouten gooien. Shopify's webprestatierapport en een snelle blik op het tabblad Network laten zien of oude apps nog iets laden.",
+      "q": "Kan overgebleven app-code mijn Shopify-winkel vertragen?"
+    },
+    {
+      "a": "Het is veilig als u het op een dubbel thema doet en verwijzingen vóór bestanden verwijdert. Zoek eerst in het hele thema naar de naam van de snippet, verwijder elke render- of include-aanroep, bekijk de pagina's in preview, en verwijder pas daarna het snippetbestand. Test productpagina's, winkelwagen, checkout en tracking vóór publicatie, en bewaar het oude thema als rollback.",
+      "q": "Is het veilig om app-snippets uit mijn Shopify-thema te verwijderen?"
+    },
+    {
+      "a": "Een opschoonapp kan de zoekopdracht versnellen, maar het is een nieuwe app die toegang tot uw thema nodig heeft, en hij kan dode code niet altijd onderscheiden van code die een developer bewust toevoegde. Voor de meeste winkels is een handmatige zoekopdracht op een dubbel thema genoeg. Als u een tool gebruikt, draai hem dan op het dubbele thema en review elke voorgestelde verandering zelf.",
+      "q": "Moet ik een app gebruiken om overgebleven code op te schonen?"
+    }
+  ],
+  "heading": "Verwijder overgebleven app-code veilig uit uw Shopify-thema",
+  "internalLinks": [
+    { "label": "Shopify INP en Core Web Vitals", "to": "/blog/shopify-inp-core-web-vitals" },
+    {
+      "label": "Tracking repareren na Additional Scripts",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Maatwerk Shopify-app vs. openbare app",
+      "to": "/blog/custom-shopify-app-vs-public-app"
+    },
+    {
+      "label": "Veelvoorkomende Shopify-problemen en oplossingen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    { "label": "WordPress- & Shopify-diensten", "to": "/services/wordpress-and-shopify" }
+  ],
+  "intro": "Het deïnstalleren van een Shopify-app verwijdert niet altijd de code die hij aan uw thema toevoegde. Leer waarom, hoe u overgebleven scripts vindt, en hoe u ze veilig verwijdert.",
+  "keyTakeaways": [
+    "Het deïnstalleren van een app verwijdert de blocks en embeds die hij via theme app extensions toevoegde, maar code die een app direct in uw themabestanden schreef blijft staan totdat iemand hem verwijdert.",
+    "Werk altijd op een dubbel thema. Shopify's code-editor bewaart een bestandstijdlijn, maar Shopify merkt op dat zijn geschiedenis eindig is.",
+    "Doorzoek theme.liquid, snippets, sections, assets en configbestanden op de naam van de app, zijn leverancier en de domeinen waarvan zijn scripts laden. Verwijder de verwijzing naar een snippet voordat u de snippet zelf verwijdert.",
+    "Gebruik de tabbladen Network en Console van de browser om te bevestigen dat niets de dode app nog aanroept, en test daarna productpagina's, winkelwagen, checkout en tracking voordat u publiceert.",
+    "Controleer ook Settings > Customer events. Maatwerkpixels die iemand handmatig toevoegde maken geen deel uit van uw thema en worden niet opgeschoond door een themazoekopdracht."
+  ],
+  "keywords": [
+    "overgebleven app-code shopify verwijderen",
+    "shopify app gedeïnstalleerd code nog aanwezig",
+    "shopify ghost code",
+    "shopify-winkel traag na deïnstalleren van apps",
+    "shopify-thema opschonen",
+    "theme app extensions vs. geïnjecteerde code"
+  ],
+  "kind": "article",
+  "nav": "Verwijder overgebleven app-code veilig uit uw Shopify-thema",
+  "path": "/blog/remove-leftover-shopify-app-code",
+  "sections": [
+    {
+      "definition": "Gedeeltelijk. Blocks en embeds van apps gebouwd met theme app extensions worden automatisch verwijderd als u de app deïnstalleert. Code die een app direct in uw themabestanden schreef, zoals scripttags in theme.liquid of snippetbestanden, blijft in uw thema totdat u of een developer hem verwijdert.",
+      "heading": "Verwijdert het deïnstalleren van een Shopify-app zijn code?",
+      "paragraphs": [
+        "Shopify's developerdocumentatie is duidelijk over de eerste helft: als handelaren een app deïnstalleren, worden de blocks die erbij horen automatisch en volledig verwijderd uit online winkelthema's. Dat dekt apps die integreren via app blocks en app embeds.",
+        "De tweede helft staat in [Shopify's helpcentrum](https://help.shopify.com/en/manual/apps/uninstalling-apps): sommige apps voegen code aan uw thema toe die niet automatisch wordt verwijderd als u deïnstalleert. Shopify adviseert de vermelding van de app te controleren of contact op te nemen met de developer vóór deïnstallatie om te ontdekken of extra stappen nodig zijn. De meeste mensen lezen dat advies pas nadat de app weg is.",
+        "Overgebleven code kost u op twee manieren. Hij kan bij elke paginaweergave scripts en stylesheets blijven opvragen voor een dienst die u niet meer gebruikt, wat werk voor de browser toevoegt. En code die een functie aanroept uit een script dat niet meer laadt, gooit fouten. Als die aanroep een scriptblok deelt met iets dat u nodig heeft, draait de rest van het blok nooit, en zo kan een lang verdwenen app stilletjes een werkende functie breken.",
+        "Nog één praktische notitie van Shopify: het deïnstalleren van een betaalde app annuleert toekomstige terugkerende kosten, maar u kunt nog steeds worden gefactureerd voor de huidige cyclus, en apps die buiten Shopify factureren moeten direct bij de leverancier worden opgezegd."
+      ]
+    },
+    {
+      "definition": "Als de app in de thema-editor verscheen als block of onder App embeds, heeft hij waarschijnlijk zelf opgeruimd. Als zijn installatiegids u vroeg code te plakken, of hij themabestanden voor u bewerkte, neem dan aan dat er iets achterbleef.",
+      "heading": "App blocks en embeds vs. geïnjecteerde code: welk soort app had u?",
+      "paragraphs": [
+        "Shopify's helpcentrum beschrijft app blocks als appfuncties die u via de thema-editor plaatst waar u ze wilt, en app embeds als elementen die op de pagina zweven of code toevoegen zonder zichtbaar te zijn voor klanten. Beide worden beheerd vanuit de thema-editor, en beide komen uit theme app extensions.",
+        "Oudere apps, en sommige huidige, werken anders. Ze schrijven snippetbestanden in uw thema, voegen scripttags toe aan theme.liquid, of vragen u code in een sectie te plakken. Dat is de code die een deïnstallatie overleeft."
+      ],
+      "table": {
+        "caption": "Hoe app-code in een Shopify-winkel komt, en of hij vertrekt",
+        "headers": [
+          "Hoe de app integreerde",
+          "Waar hij leeft",
+          "Verwijderd bij deïnstallatie?",
+          "Hoe u hem herkent"
+        ],
+        "rows": [
+          [
+            "App block",
+            "Binnen een sectie, geplaatst via de thema-editor",
+            "Ja, volgens Shopify",
+            "Verschijnt in de thema-editor met de naam van de app"
+          ],
+          [
+            "App embed",
+            "Omgeschakeld in het paneel App embeds van de thema-editor",
+            "Ja, volgens Shopify",
+            "Vermeld in het paneel App embeds"
+          ],
+          [
+            "Code geschreven in themabestanden",
+            "theme.liquid, snippets, sections, assets",
+            "Niet per se; Shopify zegt dat sommige app-code niet automatisch wordt verwijderd",
+            "Snippet- of assetbestanden genoemd naar de app; scripttags die naar het domein van de app wijzen"
+          ],
+          [
+            "Code handmatig geplakt uit de installatiegids van een app",
+            "Overal, vaak theme.liquid of een Custom Liquid-sectie",
+            "Nee; de app wist nooit dat hij er was",
+            "Zoek naar de naam van de leverancier of het scriptdomein"
+          ],
+          [
+            "Legacy storefront script tag",
+            "Geladen door Shopify, niet opgeslagen in uw themabestanden",
+            "Beheerd door de app; Shopify plant deze op 1 maart 2027 te stoppen met injecteren",
+            "Toont in het tabblad Network maar niet in een themacodezoekopdracht"
+          ],
+          [
+            "Maatwerkpixel",
+            "Settings > Customer events",
+            "Nee; hij is niet aan een app gekoppeld",
+            "Vermeld onder Customer events"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Voordat u code aanraakt: dupliceer uw thema en bewaar een back-up",
+      "paragraphs": [
+        "Schoon code nooit op op uw live thema. Ga in uw admin naar Online Store > Themes, open het menu naast uw huidige thema en kies Duplicate. De kopie verschijnt in uw themabibliotheek als 'Copy of' plus de themanaam. Shopify's eigen advies is zo'n back-up te maken voordat u aanpast, zodat u wijzigingen kunt weggooien en opnieuw kunt beginnen.",
+        "Uw themabibliotheek bevat maximaal 20 thema's, dus u moet misschien eerst een oud ongebruikt thema verwijderen. Dupliceren kopieert alleen het thema; producten, collecties, pagina's en bestanden maken er geen deel van uit en worden niet beïnvloed.",
+        "De code-editor heeft ook een Timeline-weergave voor elk bestand waarmee u een eerdere versie kunt herstellen. Het is een nuttig vangnet, maar Shopify merkt op dat de tijdlijngeschiedenis eindig is, dus oudere versies zijn misschien niet beschikbaar. Het dubbele thema is uw echte back-up.",
+        "Schrijf voordat u begint een basislijn op: welke pagina's u zult testen, wat uw webprestatierapport toont, en of een testorder correct wordt vastgelegd in uw analytics. U vergelijkt er aan het einde mee."
+      ]
+    },
+    {
+      "bullets": [
+        "layout/theme.liquid: script- en linktags nabij de sluitende head- of body-tag, en render- of include-aanroepen die de snippet van een app binnenhalen.",
+        "snippets/: bestanden genoemd naar de app. Zoek voordat u er een verwijdert in het hele thema naar zijn bestandsnaam, zodat u elke render- of include-aanroep vangt; een verwijzing naar een ontbrekende snippet produceert een Liquid-fout op de pagina.",
+        "sections/ en Custom Liquid-blocks: embedcode geplakt in een Custom Liquid-sectie of -block in de thema-editor. Een [Shopify Community-thread over trage winkels na het deïnstalleren van apps](https://community.shopify.com/t/store-slower-after-uninstalling-apps-how-to-check-for-leftover-app-code-in-your-theme-and-remove-it-safely/672753) noemt deze specifiek.",
+        "assets/: JavaScript- en CSS-bestanden genoemd naar de app, die theme.liquid of een snippet mogelijk nog steeds laadt.",
+        "config/settings_data.json: de opgeslagen instellingen van uw thema. Doorzoek hem ook op de naam van de app, en bewerk hem met zorg, omdat één ontbrekende komma het bestand breekt.",
+        "templates/: JSON-sjablonen kunnen verwijzen naar secties of blocks die u verwijderde, dus controleer dat de thema-editor na opschoning nog elk sjabloon opent."
+      ],
+      "definition": "Meestal op vijf plekken: layout/theme.liquid, de map snippets, sections (inclusief Custom Liquid-blocks), de map assets en de map config. Doorzoek elk op de naam van de app, de bedrijfsnaam van de leverancier en het domein waarvan zijn scripts laadden.",
+      "heading": "Waar verbergt overgebleven app-code zich in een Shopify-thema?",
+      "paragraphs": [
+        "Shopify's code-editor kan in alle themabestanden tegelijk zoeken en toont elke match met het bestand waarin hij staat. Zoek op meerdere termen per app: de naam van de app, de bedrijfsnaam van de developer, en elk domein dat u in het tabblad Network zag (meer daarover in de volgende sectie).",
+        "Werk de resultaten methodisch door. Een snippetbestand op zichzelf doet niets; het draait alleen waar een ander bestand het rendert of includeert. Daarom telt de volgorde van verwijdering."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Tijdens een opschoning houden we een eenvoudig blad met twee kolommen bij: elk domein van derden uit het tabblad Network links, de app of tool die er eigenaar van is rechts. Elke rij die we niet kunnen invullen wordt gezocht in de themacode en bij de klant aangekaart voordat er iets wordt verwijderd. Het is snel, en het voorkomt de klassieke fout van een script verwijderen dat de reviews van de winkel blijkt aan te drijven.",
+        "title": "Vanuit de studio"
+      },
+      "heading": "Dode scripts vinden met de tabbladen Network en Console van uw browser",
+      "paragraphs": [
+        "Een themazoekopdracht vindt alleen wat u weet te zoeken. De browser toont u wat daadwerkelijk laadt. Open uw live storefront in Chrome, open DevTools, ga naar het tabblad Network, filter op JS en herlaad. Sorteer op domein en som elk domein van derden op dat u ziet.",
+        "Koppel elk domein aan een app die u nog gebruikt, een tool die uw marketingteam draait, of het thema zelf. Alles wat u niet kunt koppelen is een spoor. Verzoeken die mislukken (een 404 of een geblokkeerd verzoek) zijn bijzonder verdacht: ze wijzen vaak naar een app waarvan de back-end weg is.",
+        "Open daarna het tabblad Console en herlaad opnieuw. Rode fouten die de naam van een app noemen, of klagen dat een functie of object niet is gedefinieerd, komen vaak van overgebleven code die een script verwacht dat niet meer laadt.",
+        "Herhaal dit op een productpagina, een collectiepagina en de winkelwagen, omdat sommige app-code alleen op bepaalde sjablonen laadt. Onze gids voor [Shopify INP en Core Web Vitals](/blog/shopify-inp-core-web-vitals) legt uit hoe u meet of deze scripts ook interacties vertragen."
+      ]
+    },
+    {
+      "bullets": [
+        "Homepage: header, menu's, zoekfunctie en eventuele popups werken nog.",
+        "Collectiepagina: filters, sortering en snel-toevoegen-knoppen reageren.",
+        "Productpagina: variantselectie, afbeeldingengalerij, prijsupdates en toevoegen aan winkelwagen.",
+        "Winkelwagenlade en winkelwagenpagina: hoeveelheidsveranderingen, kortingsveld en de checkoutknop.",
+        "Checkout: start een checkout en plaats, als u kunt, een testorder die u daarna annuleert of terugbetaalt.",
+        "Tracking: bevestig dat de testorder één keer verschijnt in GA4 en in Meta Events Manager.",
+        "Console: geen nieuwe fouten op een van de bovenstaande pagina's, op desktop en op een telefoon."
+      ],
+      "definition": "Verwijder de code van één app tegelijk op het dubbele thema, beginnend met de verwijzingen en eindigend met de bestanden, en test daarna de pagina's die geld verdienen voordat u publiceert.",
+      "heading": "Hoe u overgebleven code veilig verwijdert en daarna test",
+      "paragraphs": [
+        "Verwijder op het dubbele thema eerst de verwijzing: de render- of include-aanroep, de scripttag, de linktag. Sla op en bekijk het dubbele thema in preview. Als de pagina netjes rendert en de console stiller is, verwijder dan het nu ongebruikte snippet- of assetbestand.",
+        "Doe één app tegelijk en log wat u verwijderde, uit welk bestand, en waarom. Als er later iets breekt, vertelt het logboek u precies wat u moet terugzetten."
+      ],
+      "subsections": [
+        {
+          "heading": "Het opgeschoonde thema publiceren",
+          "paragraphs": [
+            "Publiceer het dubbele thema als het slaagt en bewaar het oude thema een tijdje ongepubliceerd in uw bibliotheek als rollback. Open na publicatie het paneel App embeds van de thema-editor en bevestig dat de embeds waarop u vertrouwt zijn ingeschakeld. Shopify's helpcentrum merkt op dat apps opnieuw moeten worden geactiveerd als u uw gepubliceerde thema verandert, dus het is een controle waard."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Overgebleven trackingpixels en customer events",
+      "paragraphs": [
+        "Niet alle overgebleven code leeft in het thema. Ga naar Settings > Customer events in uw admin. Shopify vermeldt daar twee soorten pixels: app pixels, geïnstalleerd door marketing- en data-apps, en custom pixels, handmatig toegevoegd in de pixelsmanager. Shopify raadt app pixels aan waar mogelijk en custom pixels alleen als geen app pixel de taak doet.",
+        "Zoek naar custom pixels voor tools die u niet meer gebruikt, en naar paren die dezelfde taak doen, zoals een handgebouwde GA4-pixel die naast het Google & YouTube-kanaal draait. Shopify's pixelmigratiegids zegt dat hetzelfde event meer dan één keer volgen een veelvoorkomend probleem is als winkels tracking verplaatsen.",
+        "Oude trackingcode in theme.liquid is de andere helft van het probleem. Een Meta- of Google-tag die jaren geleden in het thema is geplakt, telt events dubbel als u nu de officiële kanaalapps gebruikt. Als uw aankooptracking veranderde na Shopify's checkoutdeadline van augustus 2026, loopt onze gids voor [het repareren van tracking na Additional Scripts](/blog/shopify-additional-scripts-removed-tracking-fix) erdoorheen."
+      ]
+    },
+    {
+      "bullets": [
+        "Vraag vóór installatie: 'Gebruikt deze app app blocks en app embeds, of bewerkt hij mijn themabestanden?'",
+        "Behandel de badge Built for Shopify als een goed teken. Per september 2026 zeggen zijn vereisten dat online winkel-apps theme app extensions moeten gebruiken en geen themabestanden mogen toevoegen, verwijderen of bewerken, afgezien van smalle uitzonderingen zoals page builders.",
+        "Lees de vermelding voor deïnstallatie-instructies voordat u installeert, zoals Shopify aanbeveelt.",
+        "Dupliceer uw thema voordat u een app installeert die om themaveranderingen vraagt, zodat u een schone kopie heeft om mee te vergelijken.",
+        "Houd een app-logboek bij: installatiedatum, wie erom vroeg, wat hij aan het thema toevoegde, en hoe u hem verwijdert.",
+        "Plan voor Shopify's afschaffing van scripttags: apps die nog op legacy storefront script tags vertrouwen hebben tot 1 maart 2027 om over te stappen op app embeds of web pixels.",
+        "Vergelijk voor functies die ertoe doen voor uw bedrijf een [maatwerk Shopify-app met een openbare app](/blog/custom-shopify-app-vs-public-app); code die u bezit is code die u netjes kunt verwijderen."
+      ],
+      "heading": "Hoe u apps kiest die volgende keer geen rommel achterlaten",
+      "paragraphs": [
+        "De goedkoopste opschoning is degene die u nooit nodig heeft. Een paar gewoonten maken deïnstallaties schoon."
+      ]
+    },
+    {
+      "heading": "Wanneer u hulp inschakelt",
+      "paragraphs": [
+        "Als uw thema jaren aan appgeschiedenis heeft, maatwerkbewerkingen van meerdere developers, of een zoekopdracht code oplevert die niemand kan uitleggen, haal er dan een tweede paar ogen bij voordat u iets verwijdert. Het risico is niet de opschoning zelf; het is iets verwijderen dat dood leek maar het niet was.",
+        "Bij Pixel2Tech doet ons [WordPress- & Shopify-team](/services/wordpress-and-shopify) dit soort opschoning op een dubbel thema met een schriftelijk logboek van elke verandering. Als u het liever zelf doet, zijn de stappen hierboven dezelfde die wij volgen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/theme-app-extensions/ux",
+      "label": "Shopify.dev: UX-richtlijnen voor theme app extensions"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/apps/uninstalling-apps",
+      "label": "Shopify Help Center: Apps deïnstalleren"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/duplicating-themes",
+      "label": "Shopify Help Center: Thema's dupliceren"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code/edit-theme-code",
+      "label": "Shopify Help Center: Themacode bewerken"
+    },
+    {
+      "href": "https://shopify.dev/changelog/online-store-script-tags-deprecation",
+      "label": "Shopify developer changelog: Afschaffing van scripttags"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/launch/built-for-shopify/requirements",
+      "label": "Shopify.dev: Vereisten voor Built for Shopify"
+    }
+  ],
+  "title": "Verwijder overgebleven app-code veilig uit uw Shopify-thema",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

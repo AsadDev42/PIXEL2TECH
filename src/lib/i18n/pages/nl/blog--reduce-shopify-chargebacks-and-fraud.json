@@ -1,0 +1,299 @@
+{
+  "cta": {
+    "body": "Stuur ons uw geschillen van de afgelopen drie maanden en uw huidige proces voor orderreview. Wij brengen de Flow-holds, checkoutbeleidsregels en fraude-instellingen in kaart die uw winkel nodig heeft, en vertellen u of een betaalde fraude-app zichzelf bij uw volume zou terugverdienen.",
+    "title": "Vreten chargebacks aan uw Shopify-marge?"
+  },
+  "description": "Verminder Shopify-chargebacks en fraude: kosten per regio, fraudeanalyse, regels voor Shopify Protect, 3-D Secure voor het VK en de EU, en het bewijs dat geschillen wint.",
+  "disclosure": "Pixel2Tech is een design- en developmentstudio in Lahore, Pakistan die werkt met klanten in de VS, het VK en Europa, en de hier besproken Shopify-installatiediensten aanbiedt.",
+  "faqs": [
+    {
+      "a": "Op Shopify Payments is de chargebackvergoeding, per september 2026, $15 in de VS, £10 in het VK en €15 in de meeste EU-landen, met btw toegevoegd in Ierland. Het betwiste bedrag wordt ook van uw saldo gehaald terwijl het geschil loopt. Als u wint, geeft Shopify zowel het betwiste bedrag als de vergoeding terug. Controleer Shopify's vergoedingstabel voor uw land, omdat sommige een optie in lokale valuta vermelden.",
+      "q": "Hoe hoog is een chargebackvergoeding op Shopify?"
+    },
+    {
+      "a": "Niet per september 2026. Shopify Protect vereist een winkel in de Verenigde Staten met een Amerikaans Shopify Payments-account, en dekt alleen in aanmerking komende Shop Pay-orders. Handelaren in het VK en de EU vertrouwen op 3-D Secure, dat Shopify Payments uitvoert als de uitgever het vereist en dat fraudeaansprakelijkheid meestal naar de kaartuitgever verschuift, plus orderholds en optionele fraude-apps.",
+      "q": "Is Shopify Protect beschikbaar in het VK of de EU?"
+    },
+    {
+      "a": "Niet automatisch. Shopify's aanbeveling voor orders met hoog risico is overwegen te annuleren, maar sommige zijn echte kopers met een verkeerd getypt adres of een buitenlandse kaart. Houd de order vast, controleer de indicatoren samen, en e-mail de koper om details te bevestigen. Als de antwoorden niet kloppen of niemand antwoordt, annuleer en betaal dan terug voordat u verzendt. Een duidelijk frauduleuze order vroeg terugbetalen vermijdt de chargebackvergoeding.",
+      "q": "Moet ik elke order met hoog risico op Shopify annuleren?"
+    },
+    {
+      "a": "Nee. Als een betaling succesvol is geauthenticeerd, verschuift de aansprakelijkheid voor fraude-chargebacks meestal naar de kaartuitgever, maar het is niet gegarandeerd, en uitgevers kunnen het intrekken bij handelaren met te veel chargebacks. Het dekt ook geen niet-fraudegeschillen zoals artikel niet ontvangen of niet zoals beschreven, en betalingen die via een SCA-vrijstelling doorgaan blijven meestal uw aansprakelijkheid.",
+      "q": "Stopt 3-D Secure alle chargebacks?"
+    },
+    {
+      "a": "Bewijs dat de geschilreden direct beantwoordt. Stuur voor artikel niet ontvangen tracking en leveringsbevestiging als screenshots. Toon voor fraudeclaims AVS- en CVV-resultaten, overeenkomende factuur- en verzendgegevens, en eventuele eerdere onbetwiste orders van dezelfde klant. Voeg de eigen berichten van de koper toe en het beleid dat hij bij checkout accepteerde. Dien in vóór de deadline, meestal 7 tot 21 dagen.",
+      "q": "Welk bewijs wint een Shopify-chargeback?"
+    }
+  ],
+  "heading": "Hoe u Shopify-chargebacks en fraude vermindert (VS, VK, EU)",
+  "internalLinks": [
+    { "label": "WordPress- en Shopify-diensten", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Shopify-betaalgateways voor de VS, het VK en de EU",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Hoe u internationaal verkoopt op Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Veelvoorkomende Shopify-problemen en hoe u ze oplost",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    { "label": "Diensten voor automatisering en CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "Verminder Shopify-chargebacks en fraude: kosten per regio, fraudeanalyse, regels voor Shopify Protect, 3-D Secure voor het VK en de EU, en het bewijs dat geschillen wint.",
+  "keyTakeaways": [
+    "Houd orders met gemiddeld en hoog risico vast voordat ze verzenden. Shopify's fraudeanalyse beoordeelt orders als laag, gemiddeld of hoog risico, en Shopify Flow kan risicovolle orders automatisch vasthouden, zodat niemand ze per ongeluk uitvoert.",
+    "Een verloren chargeback op Shopify Payments kost de orderwaarde plus een vergoeding van $15 in de VS, £10 in het VK en €15 in de meeste EU-landen, per september 2026. Shopify betaalt de vergoeding terug als u wint.",
+    "Shopify Protect vergoedt frauduleuze chargebacks op in aanmerking komende orders gratis, maar alleen voor Amerikaanse winkels met een Amerikaans Shopify Payments-account en alleen op Shop Pay-orders die op tijd met tracking verzenden.",
+    "Britse en EU-kaartbetalingen vallen onder Strong Customer Authentication. Shopify Payments voert 3-D Secure uit als de kaartuitgever het vereist, en een succesvolle authenticatie verschuift de aansprakelijkheid voor fraude-chargebacks meestal naar de uitgever.",
+    "Veel geschillen zijn friendly fraud, geen gestolen kaarten. Een herkenbare naam op het afschrift, zichtbaar beleid, gevolgde levering en snelle terugbetalingen voorkomen de meeste, en georganiseerd bewijs wint meer van de rest."
+  ],
+  "keywords": [
+    "Shopify-chargebacks verminderen",
+    "Shopify-fraudepreventie",
+    "geschiktheid voor Shopify Protect",
+    "Shopify-chargebackvergoeding",
+    "Shopify-orders met hoog risico",
+    "3D Secure Shopify VK EU",
+    "friendly fraud chargebacks"
+  ],
+  "kind": "article",
+  "nav": "Hoe u Shopify-chargebacks en fraude vermindert (VS, VK, EU)",
+  "path": "/blog/reduce-shopify-chargebacks-and-fraud",
+  "sections": [
+    {
+      "definition": "Bekijk Shopify's fraudeanalyse bij elke order, houd orders met gemiddeld en hoog risico vast vóór verzending, schakel 3-D Secure en AVS/CVV-controles in, gebruik Shop Pay en Shopify Protect als u vanuit de VS verkoopt, maak uw afschriftnaam en beleid gemakkelijk herkenbaar, verzend met tracking, betaal duidelijke fraude vroeg terug, en beantwoord elk geschil met georganiseerd bewijs.",
+      "heading": "Hoe vermindert u chargebacks en fraude op Shopify?",
+      "paragraphs": [
+        "Geen enkele instelling lost chargebacks op. Fraude met gestolen kaarten, friendly fraud en leveringsgeschillen hebben elk een andere oplossing nodig, en de tools verschillen tussen een Amerikaanse winkel en een winkel in het VK of de EU.",
+        "Deze gids behandelt wat een chargeback u kost op Shopify Payments, hoe u Shopify's risicosignalen leest, waar Shopify Protect en 3-D Secure helpen, hoe u risicovolle orders automatisch vasthoudt, en welk bewijs u indient als een geschil arriveert. Hij eindigt met een checklist die u in een middag kunt doorwerken."
+      ]
+    },
+    {
+      "bullets": [
+        "Fraude door derden: iemand gebruikt een gestolen kaart of kaartnummer. De echte kaarthouder ziet de afschrijving en betwist hem. Preventie gebeurt voordat u verzendt.",
+        "Friendly fraud, ook first-party misuse genoemd: de echte kaarthouder, of iemand in zijn huishouden, deed de aankoop en betwist hem daarna. Soms herkennen ze uw naam op het afschrift niet; soms is het opzettelijk.",
+        "Artikel niet ontvangen: het pakket was laat, verloren of geleverd ergens waar de koper niet keek. Tracking en leveringsbevestiging beslissen deze.",
+        "Niet zoals beschreven of terugbetaling niet verwerkt: de koper probeerde iets te retourneren, voelde zich genegeerd en ging naar zijn bank in plaats daarvan. Snellere support voorkomt de meeste hiervan.",
+        "Kaarttesten: bots voeren veel kleine betalingen uit om kaarten te vinden die nog werken. U ziet uitbarstingen van geweigerde of kleine orders in plaats van één groot verlies."
+      ],
+      "heading": "Gestolen kaarten, friendly fraud of een echte klacht?",
+      "paragraphs": [
+        "Sorteer uw geschillen voordat u iets verandert. De redencode op elke chargeback vertelt u welk probleem u heeft, en elk heeft een andere oplossing."
+      ],
+      "subsections": [
+        {
+          "heading": "Waarom friendly fraud een eigen plan verdient",
+          "paragraphs": [
+            "Visa beschrijft friendly fraud als een kaarthouder die een legitieme transactie betwist die hij of iemand in zijn huishouden deed, en citeert een brancherapport uit 2025 dat het schat op ongeveer 20% van de frauduleuze geschillen wereldwijd. Fraudefilters vangen het niet, omdat de betaling zelf er normaal uitziet. Duidelijke communicatie vóór het geschil en goede records erna zijn wat werkt."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Als een kaarthouder een afschrijving betwist, haalt de bank het betwiste bedrag meteen bij u weg en trekt Shopify Payments een chargebackvergoeding af. Als u wint, krijgt u het bedrag en de vergoeding terug.",
+      "heading": "Wat kost een chargeback op Shopify Payments?",
+      "paragraphs": [
+        "De vergoeding is het kleinste deel van het verlies. Bij een verloren fraude-chargeback verliest u ook het product, de uitgaande verzending en eventuele advertentie-uitgaven achter de order. Te veel chargebacks kunnen u ook uw betalingsverwerking kosten: Shopify waarschuwt dat het uitvoeren van orders met hoog risico kan leiden tot meer chargebacks, uitgeschakelde betalingen en verwijdering uit Shopify Payments.",
+        "Timing telt ook. Volgens [Shopify's chargebackgids](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process) heeft u meestal 7 tot 21 dagen om bewijs in te dienen, en de review van de kaartuitgever kan daarna tot 75 dagen duren. Het betwiste geld wordt die hele periode vastgehouden."
+      ],
+      "table": {
+        "caption": "Chargebackvergoedingen van Shopify Payments, geselecteerde markten (zoals vermeld door Shopify, september 2026)",
+        "headers": ["Winkellocatie", "Chargebackvergoeding", "Vergoeding terugbetaald als u wint?"],
+        "rows": [
+          ["Verenigde Staten", "$15 USD", "Ja"],
+          ["Verenigd Koninkrijk", "£10 GBP", "Ja"],
+          ["Duitsland, Frankrijk, Spanje, Italië, Nederland", "€15 EUR", "Ja"],
+          ["Ierland", "€15 EUR + 23% btw", "Ja"],
+          ["Zweden", "€15 EUR of 150 SEK", "Ja"],
+          ["Denemarken", "€15 EUR of 115 DKK", "Ja"],
+          ["Zwitserland", "€15 EUR of 15 CHF", "Ja"],
+          ["Canada", "$15 CAD of $15 USD", "Ja"]
+        ]
+      }
+    },
+    {
+      "definition": "Shopify beoordeelt elke online order als laag, gemiddeld of hoog risico op een fraude-chargeback en geeft een aanbeveling: uitvoeren, eerst bevestigen met de klant, of annuleren overwegen. De indicatoren erachter omvatten AVS- en CVV-resultaten, locatie- en apparaatsignalen.",
+      "heading": "Hoe werkt Shopify's fraudeanalyse?",
+      "paragraphs": [
+        "Fraude-indicatoren zijn beschikbaar op het Basic-abonnement en hoger. Volledige fraudeaanbevelingen vereisen het Grow-abonnement of hoger, of Shopify Payments. Sommige orders krijgen geen aanbeveling, waaronder testorders, gratis orders, orders betaald met een cadeaubon, POS, B2B en abonnementsverlengingen.",
+        "Shopify's eigen advies is af te gaan op de algemene aanbeveling in plaats van één indicator. Eén mislukte controle op zichzelf is zwak bewijs; een mislukte CVV, een factuurland dat niet overeenkomt met het IP-adres en een spoedverzending-upgrade samen zijn een sterke."
+      ],
+      "subsections": [
+        {
+          "heading": "Wat AVS en CVV daadwerkelijk controleren",
+          "paragraphs": [
+            "De CVV- (of CVC-)controle vraagt de kaartuitgever of de code van drie of vier cijfers overeenkomt. De adresverificatiedienst (AVS) vergelijkt de factuurpostcode en het straatadres met de records van de uitgever. Stripe's documentatie merkt op dat AVS kan mislukken voor eerlijke kopers die een adres verkeerd typen of zijn verhuisd, en dat ondersteuning per land en uitgever verschilt. De meeste kaarten uitgegeven in de VS, Canada en het VK ondersteunen straatadrescontroles.",
+            "Behandel een mislukte CVV als een sterke waarschuwing en een mislukte AVS als een reden om beter te kijken. Shopify Payments laat u AVS- en CVV-fraudefilters instellen in uw betalingsinstellingen."
+          ]
+        },
+        {
+          "bullets": [
+            "Factuur- en verzendadressen in verschillende landen, of geen van beide overeenkomend met het land van de kaart.",
+            "Versnelde of nachtverzending bij een eerste order, vooral op artikelen met hoge wederverkoopwaarde.",
+            "Een order die veel groter is dan uw gemiddelde, of alleen uw duurste producten.",
+            "Een verzendadres dat na checkout is gewijzigd, of een expediteur of opslagunit als bestemming.",
+            "Meerdere kaarten geprobeerd vanaf hetzelfde IP-adres, of veel geweigerde pogingen voordat er één slaagde."
+          ],
+          "heading": "Andere signalen die een tweede blik waard zijn",
+          "paragraphs": [
+            "Stripe's reviewchecklist is een goede handmatige routine voor orders met gemiddeld risico. Deze patronen bewijzen geen fraude, maar twee of drie samen rechtvaardigen een hold en een snelle e-mail naar de koper."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Grotendeels wel. Strong Customer Authentication onder PSD2 geldt voor online kaartbetalingen in de EER en het VK. Shopify Payments gebruikt 3-D Secure als de uitgever het vereist, en succesvolle authenticatie verschuift de aansprakelijkheid voor fraude-chargebacks meestal naar de kaartuitgever.",
+      "heading": "Beschermt 3-D Secure orders in het VK en de EU?",
+      "paragraphs": [
+        "Shopify zegt dat winkels die Shopify Payments of Stripe gebruiken automatisch een 3-D Secure-checkoutflow krijgen, afgestemd om hem alleen te gebruiken als de uitgevende bank het vereist. Dat houdt wrijving laag voor kopers met laag risico, terwijl toch aan SCA wordt voldaan. Er hoeft niets extra te worden geïnstalleerd.",
+        "Twee kanttekeningen. Ten eerste is aansprakelijkheidsverschuiving geen garantie. Stripe's [documentatie over 3-D Secure](https://docs.stripe.com/payments/3d-secure/authentication-flow) zegt dat het kan worden verwacht bij geauthenticeerde betalingen die in aanmerking komende fraudegeschillen krijgen, maar kaartnetwerkregels beslissen elke zaak, en Shopify merkt op dat uitgevers de bescherming kunnen verwijderen bij handelaren met te veel chargebacks. Ten tweede dekt het alleen fraudeclaims. Een geauthenticeerde koper kan nog steeds betwisten voor artikel niet ontvangen of niet zoals beschreven."
+      ],
+      "subsections": [
+        {
+          "heading": "Vrijgestelde betalingen blijven uw risico",
+          "paragraphs": [
+            "SCA staat vrijstellingen toe, en die betalingen slaan authenticatie over. De meest voorkomende is lage waarde: onder de regels zoals Stripe ze samenvat, kunnen transacties onder €30 of £25 worden vrijgesteld, totdat vijf vrijstellingen op rij of een lopend totaal boven €100 of £85 opnieuw authenticatie afdwingt. Als een betaling via een vrijstelling doorging, blijft de fraudeaansprakelijkheid over het algemeen bij u, dus winkels met kleine tickets moeten niet aannemen dat 3-D Secure alles dekt."
+          ]
+        },
+        {
+          "heading": "Wat met Amerikaanse winkels?",
+          "paragraphs": [
+            "De VS heeft geen SCA-mandaat, dus de meeste Amerikaanse kaartbetalingen gaan door zonder een 3-D Secure-uitdaging. Voor Amerikaanse handelaren is de equivalente bescherming Shopify Protect op Shop Pay-orders, hierna behandeld, of een chargebackgarantie van een derde partij."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "De order moet via Shop Pay worden betaald. Shop Pay Installments-orders zijn uitgesloten.",
+        "Geen digitale producten en geen online kopen, in de winkel ophalen-artikelen in de order.",
+        "Abonnementsorders zijn alleen gedekt voor de eerste order, niet voor verlengingen. Orders met terugbetaalde regelitems zijn uitgesloten.",
+        "Voer uit binnen 7 dagen na de order, en zorg dat de vervoerder hem binnen 10 dagen als onderweg toont.",
+        "Voeg een geldig trackingnummer toe van een ondersteunde vervoerder, zoals USPS, UPS, FedEx of DHL Express, vóór de deadline.",
+        "Verander het verzendadres niet na checkout. Dat maakt de dekking ongeldig."
+      ],
+      "definition": "Per september 2026 is Shopify Protect gratis en vergoedt het het chargebackbedrag en de vergoeding op in aanmerking komende Shop Pay-orders die een frauduleuze chargeback ontvangen. Het is alleen voor winkels in de VS met een Amerikaans Shopify Payments-account.",
+      "heading": "Wie komt in aanmerking voor Shopify Protect?",
+      "paragraphs": [
+        "Dekking is automatisch op kwalificerende orders, en Shopify handelt het chargebackproces voor u af. De adder onder het gras zit in de kleine lettertjes: een order die bij checkout zou kwalificeren, kan zijn bescherming verliezen door iets dat u daarna doet, zoals laat verzenden of het adres bewerken.",
+        "Handelaren in het VK en de EU kunnen Shopify Protect vandaag niet gebruiken. Hun equivalent is 3-D Secure, plus een hold-en-reviewproces en, voor hogere volumes, een betaalde fraude-app. Controleer de [vereisten voor Shopify Protect](https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect) voordat u eromheen plant, omdat geschiktheid kan veranderen."
+      ]
+    },
+    {
+      "bullets": [
+        "Order aangemaakt met hoog risico: houd uitvoering vast, tag de order als fraud-review en waarschuw de eigenaar.",
+        "Gemiddeld risico boven een waarde die u kiest: houd vast en e-mail de koper om de order te bevestigen vóór verzending.",
+        "Klant getagd met een eerdere chargeback: houd elke nieuwe order van hem vast.",
+        "Meer dan één order van dezelfde klant binnen 24 uur: houd vast voor een snelle blik.",
+        "Laag risico: geen actie, verzend zoals normaal."
+      ],
+      "heading": "Hoe houdt u orders met hoog risico automatisch vast?",
+      "paragraphs": [
+        "Handmatige review werkt alleen als risicovolle orders niet kunnen doorglippen terwijl niemand kijkt. [Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) is gratis op de Basic-, Grow-, Advanced- en Plus-abonnementen, en zijn actie Hold fulfillment order stopt een order om te worden uitgevoerd totdat iemand de hold verwijdert. Shopify levert kant-en-klare Flow-sjablonen voor het vasthouden van orders op risiconiveau, op orderwaarde, voor klanten met eerdere chargebacks en voor klanten die meerdere orders binnen 24 uur plaatsten.",
+        "Een eenvoudige opzet die de meeste winkels kunnen draaien, ziet er zo uit:"
+      ],
+      "subsections": [
+        {
+          "heading": "Stel vastlegging uit of stel verzending uit",
+          "paragraphs": [
+            "Shopify ondersteunt handmatige betalingsvastlegging, waarmee u een risicovolle order kunt reviewen voordat er geld wordt geïnd. Kaarthouders kunnen een autorisatie die u nooit heeft vastgelegd niet betwisten. De afweging is dat autorisaties verlopen, dus controleer de vastleggingsdeadline bij elke order.",
+            "Als u automatisch vastlegt, helpt een korte vertraging nog steeds. Stripe stelt voor fysieke zendingen 24 tot 48 uur vast te houden, zodat kaarthouders de kans hebben fraude te zien en te melden voordat de goederen vertrekken. U kunt het geschil nog steeds krijgen, maar u behoudt het product."
+          ]
+        },
+        {
+          "heading": "Wanneer een fraude-app het betalen waard is",
+          "paragraphs": [
+            "Shopify's gratis Fraud Control-app voegt regels toe om checkouts te blokkeren op e-mail, IP-adres en vergelijkbare details. Betaalde diensten zoals Signifyd gaan verder en bieden een financiële garantie tegen fraude-chargebacks op de orders die ze goedkeuren, gefactureerd bovenop uw Shopify-abonnement. Die hebben zin zodra handmatige review elke week echte uren opslokt, of als u goederen met hoge wederverkoopwaarde over grenzen verkoopt. Vergelijk hun prijzen met uw daadwerkelijke chargebackverliezen, niet alleen met de vergoeding."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Maak uw afschriftnaam herkenbaar. Gebruik uw winkelnaam of domein, geen juridische entiteit waar niemand van heeft gehoord.",
+        "Toon terugbetalings-, retour- en annuleringsbeleid volledig bij checkout, niet alleen als voettekstlink. Kaartuitgevers kunnen een checkbox afwijzen die alleen naar een beleid linkt.",
+        "Stuur orderbevestigings-, verzend- en leverings-e-mails met tracking, zodat de koper een papieren spoor heeft voordat hij zijn bank belt.",
+        "Zet een echt contact-e-mailadres of chat op elke pagina en antwoord binnen een werkdag.",
+        "Betaal snel terug als u fout zit. Een volledig terugbetaalde betaling kan niet worden betwist; een gedeeltelijk terugbetaalde wel, soms voor het volledige bedrag.",
+        "Overweeg voor pakketten met hoge waarde tekenen bij levering, wat helpt bij zowel friendly fraud als claims voor artikel niet ontvangen."
+      ],
+      "heading": "Hoe voorkomt u friendly fraud?",
+      "paragraphs": [
+        "De meeste friendly fraud is een koper die een afschrijving niet herkent, u niet kan bereiken of denkt dat de bank sneller is dan uw retourproces. Neem die redenen weg en veel geschillen gebeuren nooit."
+      ],
+      "subsections": [
+        {
+          "heading": "Gebruik uw ordergeschiedenis als bewijs",
+          "paragraphs": [
+            "Visa's Compelling Evidence 3.0-regels laten handelaren friendly fraud-geschillen op kaart-afwezige orders bestrijden door eerdere onbetwiste aankopen van dezelfde kaarthouder te tonen. Stripe's samenvatting vereist twee eerdere transacties gedaan tussen 120 en 365 dagen vóór de betwiste, met overeenkomende details zoals IP-adres, apparaat-ID, e-mail of leveringsadres. Indienen garandeert geen winst, maar het is alleen mogelijk als uw winkel klantaccounts en orderdata lang genoeg bewaart om het patroon te tonen."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Als we een Shopify-winkel inrichten voor fraudecontrole, schrijven we de reviewroutine op voordat we een app inschakelen: welke risiconiveaus worden vastgehouden, wie elke ochtend de holdwachtrij controleert, wat de bevestigings-e-mail zegt, en welk bewijs voor elke order boven een bepaalde waarde wordt bewaard. Daarna bouwen we de Flow-regels om bij dat document te passen. Een geschreven routine overleeft personeelswisselingen; regels die alleen in de instellingen van een app leven meestal niet.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Antwoord vóór de deadline in uw Shopify-admin met bewijs dat de specifieke geschilreden beantwoordt: eerst bewijs van levering of gebruik, daarna de eigen berichten van de klant, daarna het beleid waarmee hij instemde, daarna ondersteunende context zoals ordergeschiedenis en adrescontroles.",
+      "heading": "Hoe wint u een chargeback op Shopify?",
+      "paragraphs": [
+        "Die volgorde van bewijs komt uit Shopify's eigen richtlijnen, en hij past bij hoe uitgevers een antwoord lezen. Begin met het sterkste directe bewijs en houd de rest kort. Een geschil voor artikel niet ontvangen wordt gewonnen met tracking en leveringsbevestiging, niet met een lange geschiedenis van de klantrelatie.",
+        "Kaartuitgevers klikken niet op links, dus Stripe adviseert screenshots van trackingpagina's in te dienen in plaats van URL's. Beantwoord ook vragen over 3-D Secure-betalingen: er een negeren kan leiden tot een chargeback zonder antwoord, waardoor u de aansprakelijkheidsverschuiving verliest.",
+        "Accepteer geschillen die u niet kunt winnen. Als de koper gelijk heeft, of het bewijs dun is, kost bestrijden uw team tijd en verandert het niets. Log in plaats daarvan de reden en repareer de oorzaak."
+      ]
+    },
+    {
+      "bullets": [
+        "Controleer het fraudeanalysepaneel bij elke order vóór uitvoering.",
+        "Schakel AVS- en CVV-fraudefilters in in uw Shopify Payments-instellingen.",
+        "Installeer Shopify Flow en schakel het sjabloon voor vasthouden op risiconiveau in.",
+        "Voeg holds toe voor klanten met eerdere chargebacks en voor herhaalde orders binnen 24 uur.",
+        "Amerikaanse winkels: bied Shop Pay aan, voer uit binnen 7 dagen en voeg tracking toe, zodat orders Shopify Protect-dekking behouden.",
+        "Winkels in het VK en de EU: behoud Shopify Payments' 3-D Secure-flow en neem niet aan dat vrijgestelde betalingen met lage waarde gedekt zijn.",
+        "Stel een herkenbare afschriftnaam in en toon volledig beleid bij checkout.",
+        "Verzend met tracking, en gebruik tekenen bij levering voor orders met hoge waarde.",
+        "Betaal duidelijke fraude terug voordat het een geschil wordt.",
+        "Houd een geschillenlogboek bij met reden, uitkomst en oorzaak, en bekijk het maandelijks."
+      ],
+      "heading": "Een checklist voor fraude en chargebacks voor uw winkel",
+      "paragraphs": [
+        "Werk deze lijst één keer door en bekijk daarna maandelijks uw chargebackredenen. Als u betaalproviders kiest of verandert, vergelijkt onze gids voor [Shopify-betaalgateways voor de VS, het VK en de EU](/blog/shopify-payment-gateways-us-uk-eu) de opties, en ons [WordPress- en Shopify-team](/services/wordpress-and-shopify) kan de Flow-regels, checkoutbeleidsregels en fraude-apps voor u instellen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process",
+      "label": "Shopify Help Center: Reageren op chargebacks en vergoedingen per land"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect",
+      "label": "Shopify Help Center: Een order beschermen met Shopify Protect"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis",
+      "label": "Shopify Help Center: Fraudeanalyse"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopify Help Center: PSD2 en 3D Secure-checkout"
+    },
+    {
+      "href": "https://docs.stripe.com/disputes/prevention/best-practices",
+      "label": "Stripe Docs: Best practices voor het voorkomen van fraude"
+    },
+    {
+      "href": "https://corporate.visa.com/en/solutions/visa-protect/insights/friendly-fraud.html",
+      "label": "Visa: Friendly fraud uitgelegd"
+    }
+  ],
+  "title": "Hoe u Shopify-chargebacks en fraude vermindert (VS, VK, EU)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

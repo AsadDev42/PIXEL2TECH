@@ -1,0 +1,100 @@
+{
+  "cta": {
+    "body": "Pixel2Tech construit des plateformes personnalisées et des outils internes pour les entreprises de services à Los Angeles, New York, New Jersey, Dubaï, au Qatar, en Malaisie, à Singapour, au Pérou, en Espagne et en Italie. Si votre outil a besoin d'un autre correctif et que vous n'êtes pas sûr que cela en vaille la peine, une courte révision des problèmes répétés vous donnera généralement une réponse claire.",
+    "title": "Décidez de corriger ou de reconstruire"
+  },
+  "description": "Corriger un outil personnalisé encore une fois n'est pas toujours moins cher que le reconstruire. Apprenez les signes qu'une reconstruction est le choix honnête, et comment la cadrer.",
+  "faqs": [
+    {
+      "a": "Corrigez quand le problème est petit, clair et limité à une partie de l'outil, et que le reste de l'outil fonctionne encore bien. Une correction qui prend des heures, touche une zone et laisse l'outil plus facile à utiliser est un bon correctif.",
+      "q": "Quand corriger un outil personnalisé est-il le bon choix ?"
+    },
+    {
+      "a": "La même zone casse encore et encore, les changements simples prennent des jours de travail minutieux, les nouveaux membres de l'équipe peinent à comprendre l'outil, et l'équipe garde des tableurs et des solutions de contournement à côté. Quand ces signes apparaissent ensemble, la correction a cessé de fonctionner.",
+      "q": "Quels sont les signes qu'une reconstruction est nécessaire ?"
+    },
+    {
+      "a": "Additionnez les heures mensuelles passées en corrections, solutions de contournement et reprises, plus le coût des erreurs que l'outil cause, et comparez cela avec un prix clair pour une petite première version d'une reconstruction. Tarifez la reconstruction honnêtement, avec un périmètre limité, et jugez-la par rapport au coût réel de la correction sur la même période.",
+      "q": "Comment comparer le coût de la correction avec celui de la reconstruction ?"
+    },
+    {
+      "a": "Partez d'un vrai flux que l'équipe répète chaque jour, construisez bien ce flux, et écrivez ce que la première version n'inclura pas. Lancez-la, laissez l'équipe l'utiliser, et ajoutez le flux suivant seulement après que le premier fonctionne.",
+      "q": "Comment cadrer une reconstruction pour qu'elle ne devienne pas incontrôlable ?"
+    }
+  ],
+  "heading": "Quand reconstruire un outil personnalisé au lieu de le corriger encore une fois",
+  "internalLinks": [
+    {
+      "label": "Des outils internes que votre équipe utilisera vraiment : un guide de construction pratique",
+      "to": "/blog/internal-tools-team-actually-use"
+    },
+    {
+      "label": "Une plateforme de réservation personnalisée contre un logiciel standard : un guide de décision pour les entreprises de services",
+      "to": "/blog/custom-booking-platform-vs-off-the-shelf-software"
+    }
+  ],
+  "intro": "Corriger un outil personnalisé encore une fois n'est pas toujours moins cher que le reconstruire. Apprenez les signes qu'une reconstruction est le choix honnête, et comment la cadrer.",
+  "keyTakeaways": [
+    "Corrigez quand le problème est petit, clair et isolé, et que le reste de l'outil fonctionne encore bien.",
+    "Reconstruisez quand la même zone casse encore et encore, ou quand un changement simple prend des jours de travail minutieux.",
+    "Comptez le coût complet de la correction, y compris les solutions de contournement, le travail lent et les erreurs, pas seulement le prix de la prochaine correction.",
+    "Une reconstruction devrait partir d'un vrai flux, avec une petite première version, pas d'une liste de souhaits de toutes les fonctionnalités.",
+    "Décidez avec des preuves : une courte liste de problèmes répétés, de tâches lentes et de changements échoués rend le choix clair."
+  ],
+  "keywords": [
+    "rebuild custom tool vs patch",
+    "when to rebuild custom software",
+    "custom tool rebuild signs",
+    "patch or rebuild decision",
+    "Pixel2Tech custom platforms"
+  ],
+  "kind": "article",
+  "nav": "Quand reconstruire un outil personnalisé au lieu de le corriger encore une fois",
+  "path": "/blog/rebuild-custom-tool-vs-patch-again",
+  "sections": [
+    {
+      "heading": "Corriger est juste quand le problème est petit et isolé",
+      "paragraphs": [
+        "Chaque outil personnalisé atteint un point où un correctif de plus coûte plus qu'il ne fait économiser. L'équipe connaît bien l'outil, donc corriger semble bon marché et sûr, alors qu'une reconstruction semble grande et risquée. Mais un outil corrigé de nombreuses fois peut devenir lent, fragile et difficile à changer, et chaque nouveau correctif prend plus de temps que le précédent. La question honnête n'est pas de savoir si une reconstruction est chère. C'est de savoir si corriger encore est toujours moins cher que reconstruire, une fois comptés le temps, les erreurs et les solutions de contournement. Ce guide montre comment faire la différence, et comment cadrer une reconstruction qui reste petite et sûre.",
+        "Un correctif est la bonne réponse quand le problème est petit, clair et limité à une partie de l'outil. Un rapport cassé, un total faux, un champ manquant ou un bouton qui cesse de fonctionner sont tous des travaux de correction. Le reste de l'outil fonctionne bien, la correction est facile à tester, et rien d'autre n'a besoin de changer. Corrigez, testez et passez à autre chose.",
+        "Corriger a aussi du sens quand l'outil est jeune et le problème nouveau. Un outil construit cette année n'a pas accumulé des années de solutions de contournement, donc une correction atterrit proprement. L'équipe comprend le code, le changement est rapide et le risque est faible. Dans ce cas, une reconstruction serait un gaspillage d'un outil qui fonctionne.",
+        "Gardez une règle simple : si une correction prend des heures, touche une zone et laisse l'outil plus facile à utiliser, corrigez-la. Si une correction prend des jours, touche de nombreuses zones et laisse l'équipe nerveuse sur ce qui d'autre pourrait casser, arrêtez et regardez la situation dans son ensemble. Ce sentiment de nervosité est une preuve utile, pas seulement une humeur."
+      ]
+    },
+    {
+      "heading": "Les signes que la correction a cessé de fonctionner",
+      "paragraphs": [
+        "Le signe le plus clair est la répétition. La même zone casse encore et encore, ou le même type de correction revient sous un autre nom. Un outil de réservation qui a besoin d'une correction chaque mois, un calculateur de devis qui casse chaque fois que les prix changent, ou un système de dossiers clients qui a besoin de corrections manuelles chaque semaine vous disent tous la même chose : le design sous-jacent ne correspond plus au travail.",
+        "Le deuxième signe est la lenteur. Un changement simple, comme ajouter un champ ou modifier une étape de flux, prend des jours de travail minutieux parce que personne n'est sûr de ce qui d'autre cassera. Les nouveaux membres de l'équipe prennent des semaines à comprendre l'outil, parce que la logique est éparpillée dans les correctifs et les exceptions. Quand un outil est difficile à changer, il est difficile à améliorer, et l'entreprise commence à travailler autour de lui au lieu de travailler avec lui.",
+        "Le troisième signe est le nombre de solutions de contournement. Quand l'équipe garde des tableurs à côté de l'outil, s'envoie des messages pour combler des lacunes que l'outil devrait gérer, ou évite d'utiliser une fonctionnalité parce qu'elle n'est pas fiable, l'outil ne fait plus son travail. Comptez les solutions de contournement. S'il y en a plus qu'une poignée, et qu'elles continuent de grandir, une reconstruction mérite un sérieux examen. Pour un guide pour construire des outils que l'équipe utilise vraiment, lisez [Des outils internes que votre équipe utilisera vraiment](/blog/internal-tools-team-actually-use)."
+      ]
+    },
+    {
+      "heading": "Comptez le coût complet avant de décider",
+      "paragraphs": [
+        "Une reconstruction semble chère parce que son prix est écrit en un seul chiffre. Corriger semble bon marché parce que son prix arrive en petits morceaux, étalés sur des mois. Comparez-les honnêtement, et incluez les coûts cachés de la correction.",
+        "Commencez par le temps. Additionnez les heures que l'équipe passe en corrections, solutions de contournement, vérifications manuelles et reprises causées par l'outil dans un mois typique. Multipliez cela par les mois restants avant que l'outil doive être remplacé de toute façon. Puis ajoutez le coût des erreurs : devis faux, suivis manqués, dossiers perdus et clients qui attendent pendant que l'équipe corrige l'outil au lieu de les servir. Un outil qui cause une vente perdue par mois peut coûter plus qu'une reconstruction en un an.",
+        "Puis tarifez la reconstruction honnêtement aussi. Une reconstruction n'est pas un chèque en blanc. Elle devrait couvrir un flux bien, avec une petite première version, et laisser le reste pour plus tard. Obtenez un périmètre clair et un prix clair pour cette première version, et comparez-le avec le coût réel de la correction pour la même période. Si corriger reste moins cher, continuez à corriger. Si la reconstruction se paie en temps économisé et en moins d'erreurs, la décision est prise."
+      ]
+    },
+    {
+      "heading": "Cadrez la reconstruction à partir d'un vrai flux",
+      "paragraphs": [
+        "Une reconstruction échoue quand elle essaie de tout remplacer d'un coup. Cadrez-la plutôt à partir d'un vrai flux : le travail que l'équipe répète le plus souvent et dont elle se plaint le plus clairement. Un flux de devis, un suivi de tâches ou un système de dossiers clients sont de bons candidats quand l'équipe les touche chaque jour. Construisez bien ce flux, lancez-le, et laissez l'équipe l'utiliser avant d'ajouter le suivant.",
+        "Écrivez ce que la première version n'inclura pas, et partagez cette liste avec l'équipe. Une limite claire empêche la construction de grandir pendant qu'elle est encore inachevée, et elle fixe des attentes honnêtes. La même discipline s'applique pour décider ce qui appartient à la version un de toute construction personnalisée, comme l'explique [Une plateforme de réservation personnalisée contre un logiciel standard](/blog/custom-booking-platform-vs-off-the-shelf-software).",
+        "Gardez les données en sécurité pendant le transfert. Prévoyez comment les dossiers existants passent au nouvel outil, testez le transfert avec de vraies données sur une copie d'abord, et gardez l'ancien outil disponible jusqu'à ce que le nouveau ait fonctionné quelques semaines. Une reconstruction qui perd des dossiers, ou force l'équipe à les retaper, perdra la confiance dès le premier jour, aussi bon que soit le nouveau design."
+      ]
+    },
+    {
+      "heading": "Prenez la décision avec des preuves, pas avec de la frustration",
+      "paragraphs": [
+        "Le pire moment pour décider d'une reconstruction est au milieu d'une panne, quand la frustration est haute et la patience basse. Prenez plutôt la décision avec des preuves. Passez une semaine à les recueillir : une liste des problèmes répétés, le temps que chacun a pris, les solutions de contournement que l'équipe utilise, et les tâches qui sont lentes à cause de l'outil. Cette liste transforme un sentiment en dossier.",
+        "Partagez la liste avec les gens qui utilisent l'outil chaque jour, et avec ceux qui le paient. Demandez aux utilisateurs quotidiens ce qu'ils changeraient en premier, et demandez aux décideurs ce que l'outil leur coûte en temps et en erreurs. Quand les deux groupes voient la même liste, la décision devient généralement claire, et la reconstruction, si elle a lieu, a du soutien dès le départ.",
+        "Décidez aussi à quoi ressemble le succès avant que la reconstruction commence. Nommez deux ou trois choses que le nouvel outil doit mieux faire : une tâche qui prend moitié moins de temps, un rapport qui fonctionne sans corrections manuelles, ou un flux que l'équipe cesse d'éviter. Mesurez ces choses après le lancement. Une reconstruction jugée par rapport à des objectifs clairs a bien plus de chances de gagner son coût qu'une reconstruction jugée sur un sentiment général que les choses vont mieux."
+      ]
+    }
+  ],
+  "title": "Quand reconstruire un outil personnalisé au lieu de le corriger encore une fois",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

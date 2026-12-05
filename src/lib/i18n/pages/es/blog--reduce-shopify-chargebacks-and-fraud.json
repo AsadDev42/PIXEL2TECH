@@ -1,0 +1,303 @@
+{
+  "cta": {
+    "body": "Envíanos tus últimos tres meses de disputas y tu proceso actual de revisión de pedidos. Mapearemos las retenciones de Flow, las políticas de pago y los ajustes de fraude que tu tienda necesita, y te diremos si una app de fraude de pago se pagaría sola con tu volumen.",
+    "title": "¿Los contracargos están comiéndose tu margen de Shopify?"
+  },
+  "description": "Reduce los contracargos y el fraude en Shopify: tarifas por región, análisis de fraude, normas de Shopify Protect, 3-D Secure para el Reino Unido y la UE, y la evidencia que gana las disputas.",
+  "disclosure": "Pixel2Tech es un estudio de diseño y desarrollo en Lahore, Pakistán, que trabaja con clientes en EE. UU., el Reino Unido y Europa, y ofrece los servicios de configuración de Shopify que se tratan aquí.",
+  "faqs": [
+    {
+      "a": "En Shopify Payments, a fecha de septiembre de 2026, la tarifa de contracargo es de $15 en EE. UU., £10 en el Reino Unido y €15 en la mayoría de los países de la UE, con el IVA añadido en Irlanda. El importe disputado también se retira de tu saldo mientras dura la disputa. Si ganas, Shopify devuelve tanto el importe disputado como la tarifa. Revisa la tabla de tarifas de Shopify para tu país, porque algunos enumeran una opción en moneda local.",
+      "q": "¿Cuánto es la tarifa de contracargo en Shopify?"
+    },
+    {
+      "a": "No a fecha de septiembre de 2026. Shopify Protect requiere una tienda ubicada en Estados Unidos con una cuenta de Shopify Payments de EE. UU., y cubre solo los pedidos elegibles de Shop Pay. Los comerciantes del Reino Unido y la UE dependen de 3-D Secure, que Shopify Payments ejecuta cuando el emisor lo requiere y que normalmente traslada la responsabilidad por fraude al emisor de la tarjeta, además de retenciones de pedidos y apps opcionales de fraude.",
+      "q": "¿Está disponible Shopify Protect en el Reino Unido o la UE?"
+    },
+    {
+      "a": "No automáticamente. La recomendación de Shopify para los pedidos de alto riesgo es considerar cancelarlos, pero algunos son compradores genuinos con una dirección mal escrita o una tarjeta extranjera. Retén el pedido, revisa los indicadores en conjunto y envía un correo al comprador para confirmar los datos. Si las respuestas no cuadran o nadie responde, cancela y reembolsa antes de enviar. Reembolsar pronto un pedido claramente fraudulento evita la tarifa de contracargo.",
+      "q": "¿Debería cancelar todo pedido de alto riesgo en Shopify?"
+    },
+    {
+      "a": "No. Cuando un pago se autentica con éxito, la responsabilidad por los contracargos por fraude normalmente se traslada al emisor de la tarjeta, pero no está garantizada, y los emisores pueden retirarla a los comerciantes con demasiados contracargos. Tampoco cubre las disputas que no son por fraude, como artículo no recibido o no como se describe, y los pagos que pasan con una exención de SCA normalmente siguen siendo tu responsabilidad.",
+      "q": "¿Detiene 3-D Secure todos los contracargos?"
+    },
+    {
+      "a": "Evidencia que responda directamente al motivo de la disputa. Para artículo no recibido, envía el seguimiento y la confirmación de entrega como capturas de pantalla. Para las reclamaciones por fraude, muestra los resultados de AVS y CVV, los datos de facturación y envío coincidentes, y cualquier pedido anterior no disputado del mismo cliente. Añade los propios mensajes del comprador y la política que aceptó en el pago. Envía antes de la fecha límite, normalmente de 7 a 21 días.",
+      "q": "¿Qué evidencia gana un contracargo de Shopify?"
+    }
+  ],
+  "heading": "Cómo reducir los contracargos y el fraude en Shopify (EE. UU., Reino Unido, UE)",
+  "internalLinks": [
+    { "label": "Servicios de WordPress y Shopify", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Pasarelas de pago de Shopify para EE. UU., el Reino Unido y la UE",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Cómo vender internacionalmente en Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Problemas comunes de Shopify y cómo corregirlos",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    { "label": "Servicios de automatización y CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "Reduce los contracargos y el fraude en Shopify: tarifas por región, análisis de fraude, normas de Shopify Protect, 3-D Secure para el Reino Unido y la UE, y la evidencia que gana las disputas.",
+  "keyTakeaways": [
+    "Retén los pedidos de riesgo medio y alto antes de que se envíen. El análisis de fraude de Shopify califica los pedidos como de riesgo bajo, medio o alto, y Shopify Flow puede poner los pedidos arriesgados en espera automáticamente para que nadie los prepare por error.",
+    "Un contracargo perdido en Shopify Payments cuesta el valor del pedido más una tarifa de $15 en EE. UU., £10 en el Reino Unido y €15 en la mayoría de los países de la UE, a fecha de septiembre de 2026. Shopify devuelve la tarifa si ganas.",
+    "Shopify Protect reembolsa los contracargos fraudulentos en los pedidos elegibles de forma gratuita, pero solo para tiendas de EE. UU. con una cuenta de Shopify Payments de EE. UU. y solo en pedidos de Shop Pay que se envían a tiempo con seguimiento.",
+    "Los pagos con tarjeta del Reino Unido y la UE están bajo la autenticación reforzada de clientes. Shopify Payments ejecuta 3-D Secure cuando el emisor de la tarjeta lo requiere, y una autenticación exitosa normalmente traslada la responsabilidad por los contracargos por fraude al emisor.",
+    "Muchas disputas son fraude amistoso, no tarjetas robadas. Un nombre en el extracto reconocible, políticas visibles, entrega con seguimiento y reembolsos rápidos previenen la mayoría, y una evidencia organizada gana más del resto."
+  ],
+  "keywords": [
+    "reduce Shopify chargebacks",
+    "Shopify fraud prevention",
+    "Shopify Protect eligibility",
+    "Shopify chargeback fee",
+    "Shopify high risk orders",
+    "3D Secure Shopify UK EU",
+    "friendly fraud chargebacks"
+  ],
+  "kind": "article",
+  "nav": "Cómo reducir los contracargos y el fraude en Shopify (EE. UU., Reino Unido, UE)",
+  "path": "/blog/reduce-shopify-chargebacks-and-fraud",
+  "sections": [
+    {
+      "definition": "Revisa el análisis de fraude de Shopify en cada pedido, retén los pedidos de riesgo medio y alto antes de enviar, activa las comprobaciones 3-D Secure y AVS/CVV, usa Shop Pay y Shopify Protect si vendes desde EE. UU., haz que tu nombre en el extracto y tus políticas sean fáciles de reconocer, envía con seguimiento, reembolsa pronto el fraude evidente y responde a cada disputa con evidencia organizada.",
+      "heading": "¿Cómo reduces los contracargos y el fraude en Shopify?",
+      "paragraphs": [
+        "Ningún ajuste único corrige los contracargos. El fraude con tarjetas robadas, el fraude amistoso y las disputas de entrega necesitan cada uno una corrección diferente, y las herramientas difieren entre una tienda de EE. UU. y una del Reino Unido o la UE.",
+        "Esta guía cubre lo que te cuesta un contracargo en Shopify Payments, cómo leer las señales de riesgo de Shopify, dónde ayudan Shopify Protect y 3-D Secure, cómo retener los pedidos arriesgados automáticamente, y qué evidencia enviar cuando llega una disputa. Termina con una lista de verificación que puedes trabajar en una tarde."
+      ]
+    },
+    {
+      "bullets": [
+        "Fraude de terceros: alguien usa una tarjeta o un número de tarjeta robado. El titular real detecta el cargo y lo disputa. La prevención ocurre antes de que envíes.",
+        "Fraude amistoso, también llamado uso indebido de primera parte: el titular real, o alguien de su hogar, hizo la compra y después la disputa. A veces no reconoce tu nombre en el extracto; a veces es deliberado.",
+        "Artículo no recibido: el paquete llegó tarde, se perdió o se entregó en un lugar que el comprador no revisó. El seguimiento y la confirmación de entrega deciden estos casos.",
+        "No como se describe o reembolso no procesado: el comprador intentó devolver algo, se sintió ignorado y fue a su banco en cambio. Un soporte más rápido previene la mayoría de estos casos.",
+        "Pruebas de tarjetas: los bots ejecutan muchos pagos pequeños para encontrar tarjetas que aún funcionan. Ves ráfagas de pedidos rechazados o diminutos en lugar de una gran pérdida."
+      ],
+      "heading": "¿Tarjetas robadas, fraude amistoso o una queja real?",
+      "paragraphs": [
+        "Clasifica tus disputas antes de cambiar nada. El código de motivo de cada contracargo te dice qué problema tienes, y cada uno tiene una corrección diferente."
+      ],
+      "subsections": [
+        {
+          "heading": "Por qué el fraude amistoso merece su propio plan",
+          "paragraphs": [
+            "Visa describe el fraude amistoso como un titular que disputa una transacción legítima que él o alguien de su hogar hizo, y cita un informe del sector de 2025 que lo estima en torno al 20% de las disputas fraudulentas a nivel mundial. Los filtros de fraude no lo detectan, porque el pago en sí parece normal. Una comunicación clara antes de la disputa y buenos registros después de ella son lo que funciona."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Cuando un titular disputa un cargo, el banco te retira el importe disputado de inmediato y Shopify Payments deduce una tarifa de contracargo. Si ganas, recuperas el importe y la tarifa.",
+      "heading": "¿Qué cuesta un contracargo en Shopify Payments?",
+      "paragraphs": [
+        "La tarifa es la parte más pequeña de la pérdida. En un contracargo por fraude perdido también pierdes el producto, el envío saliente y cualquier gasto publicitario detrás del pedido. Demasiados contracargos también pueden costarte tu procesamiento de pagos: Shopify advierte de que preparar pedidos de alto riesgo puede llevar a más contracargos, pagos desactivados y la expulsión de Shopify Payments.",
+        "El tiempo también importa. Según la [Shopify's chargeback guide](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process), normalmente tienes de 7 a 21 días para enviar evidencia, y la revisión del emisor de la tarjeta puede llevar hasta 75 días después de eso. El dinero disputado se retiene durante todo ese periodo."
+      ],
+      "table": {
+        "caption": "Tarifas de contracargo de Shopify Payments, mercados seleccionados (según lo enumera Shopify, septiembre de 2026)",
+        "headers": [
+          "Ubicación de la tienda",
+          "Tarifa de contracargo",
+          "¿Tarifa devuelta si ganas?"
+        ],
+        "rows": [
+          ["Estados Unidos", "$15 USD", "Sí"],
+          ["Reino Unido", "£10 GBP", "Sí"],
+          ["Alemania, Francia, España, Italia, Países Bajos", "€15 EUR", "Sí"],
+          ["Irlanda", "€15 EUR + 23% VAT", "Sí"],
+          ["Suecia", "€15 EUR o 150 SEK", "Sí"],
+          ["Dinamarca", "€15 EUR o 115 DKK", "Sí"],
+          ["Suiza", "€15 EUR o 15 CHF", "Sí"],
+          ["Canadá", "$15 CAD o $15 USD", "Sí"]
+        ]
+      }
+    },
+    {
+      "definition": "Shopify califica cada pedido online como de riesgo bajo, medio o alto de un contracargo por fraude y da una recomendación: preparar, confirmar primero con el cliente o considerar cancelar. Los indicadores detrás incluyen los resultados de AVS y CVV, y señales de ubicación y dispositivo.",
+      "heading": "¿Cómo funciona el análisis de fraude de Shopify?",
+      "paragraphs": [
+        "Los indicadores de fraude están disponibles en el plan Basic y superiores. Las recomendaciones completas de fraude necesitan el plan Grow o superior, o Shopify Payments. Algunos pedidos no reciben recomendación, incluidos los pedidos de prueba, los pedidos gratuitos, los pedidos pagados con tarjeta regalo, POS, B2B y las renovaciones de suscripciones.",
+        "El propio consejo de Shopify es guiarse por la recomendación general en lugar de por un solo indicador. Una comprobación fallida por sí sola es una evidencia débil; un CVV fallido, un país de facturación que no coincide con la dirección IP y una mejora a envío urgente juntos son una evidencia fuerte."
+      ],
+      "subsections": [
+        {
+          "heading": "Qué comprueban realmente AVS y CVV",
+          "paragraphs": [
+            "La comprobación CVV (o CVC) pregunta al emisor de la tarjeta si el código de tres o cuatro dígitos coincide. El servicio de verificación de dirección (AVS) compara el código postal de facturación y la dirección postal con los registros del emisor. La documentación de Stripe señala que AVS puede fallar para compradores honestos que escriben mal una dirección o se han mudado, y que la compatibilidad varía según el país y el emisor. La mayoría de las tarjetas emitidas en EE. UU., Canadá y el Reino Unido admiten comprobaciones de dirección postal.",
+            "Trata un CVV fallido como una advertencia fuerte y un AVS fallido como una razón para mirar más de cerca. Shopify Payments te permite establecer filtros de fraude AVS y CVV en tus ajustes de pago."
+          ]
+        },
+        {
+          "bullets": [
+            "Direcciones de facturación y envío en países diferentes, o ninguna coincide con el país de la tarjeta.",
+            "Envío acelerado o nocturno en un primer pedido, especialmente en artículos de alta reventa.",
+            "Un pedido mucho mayor que tu media, o solo tus productos más caros.",
+            "Una dirección de envío cambiada después del pago, o un transitario o un trastero como destino.",
+            "Varias tarjetas probadas desde la misma dirección IP, o muchos intentos rechazados antes de que uno tuviera éxito."
+          ],
+          "heading": "Otras señales que merecen una segunda mirada",
+          "paragraphs": [
+            "La lista de revisión de Stripe es una buena rutina manual para los pedidos de riesgo medio. Estos patrones no demuestran fraude, pero dos o tres juntos justifican una retención y un correo rápido al comprador."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "En gran medida, sí. La autenticación reforzada de clientes bajo PSD2 se aplica a los pagos online con tarjeta en el EEE y el Reino Unido. Shopify Payments usa 3-D Secure cuando el emisor lo requiere, y una autenticación exitosa normalmente traslada la responsabilidad por los contracargos por fraude al emisor de la tarjeta.",
+      "heading": "¿Protege 3-D Secure los pedidos del Reino Unido y la UE?",
+      "paragraphs": [
+        "Shopify dice que las tiendas que usan Shopify Payments o Stripe obtienen automáticamente un flujo de pago 3-D Secure, ajustado para usarlo solo cuando el banco emisor lo requiere. Eso mantiene baja la fricción para los compradores de bajo riesgo a la vez que cumple la SCA. No hay nada extra que instalar.",
+        "Dos matices. Primero, el traslado de responsabilidad no es una garantía. La [3-D Secure documentation](https://docs.stripe.com/payments/3d-secure/authentication-flow) de Stripe dice que puede esperarse en pagos autenticados que reciben disputas por fraude elegibles, pero las normas de las redes de tarjetas deciden cada caso, y Shopify señala que los emisores pueden retirar la protección a los comerciantes con demasiados contracargos. Segundo, solo cubre las reclamaciones por fraude. Un comprador autenticado aún puede disputar por artículo no recibido o no como se describe."
+      ],
+      "subsections": [
+        {
+          "heading": "Los pagos exentos siguen siendo tu riesgo",
+          "paragraphs": [
+            "La SCA permite exenciones, y esos pagos se saltan la autenticación. La más común es el bajo valor: bajo las normas tal como las resume Stripe, las transacciones por debajo de €30 o £25 pueden estar exentas, hasta que cinco exenciones seguidas o un total acumulado por encima de €100 o £85 fuerzan la autenticación de nuevo. Si un pago pasó con una exención, la responsabilidad por fraude generalmente sigue siendo tuya, así que las tiendas de importes pequeños no deberían asumir que 3-D Secure lo cubre todo."
+          ]
+        },
+        {
+          "heading": "¿Y las tiendas de EE. UU.?",
+          "paragraphs": [
+            "EE. UU. no tiene un mandato de SCA, así que la mayoría de los pagos con tarjeta de EE. UU. pasan sin un desafío 3-D Secure. Para los comerciantes de EE. UU. la protección equivalente es Shopify Protect en los pedidos de Shop Pay, tratado a continuación, o una garantía de contracargos de terceros."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "El pedido debe pagarse mediante Shop Pay. Los pedidos de Shop Pay Installments están excluidos.",
+        "Sin productos digitales y sin artículos de compra online y recogida en tienda en el pedido.",
+        "Los pedidos de suscripción están cubiertos solo para el primer pedido, no las renovaciones. Los pedidos con líneas reembolsadas están excluidos.",
+        "Prepara en un plazo de 7 días desde el pedido, y asegúrate de que el transportista lo muestra en tránsito en un plazo de 10 días.",
+        "Añade un número de seguimiento válido de un transportista compatible, como USPS, UPS, FedEx o DHL Express, antes de la fecha límite.",
+        "No cambies la dirección de envío después del pago. Hacerlo anula la cobertura."
+      ],
+      "definition": "A fecha de septiembre de 2026, Shopify Protect es gratuito y reembolsa el importe del contracargo y la tarifa en los pedidos elegibles de Shop Pay que reciben un contracargo fraudulento. Es solo para tiendas ubicadas en EE. UU. con una cuenta de Shopify Payments de EE. UU.",
+      "heading": "¿Quién califica para Shopify Protect?",
+      "paragraphs": [
+        "La cobertura es automática en los pedidos que califican, y Shopify gestiona el proceso de contracargo por ti. El problema es la letra pequeña: un pedido que calificaría en el pago puede perder su protección por algo que hagas después, como enviar tarde o editar la dirección.",
+        "Los comerciantes del Reino Unido y la UE no pueden usar Shopify Protect hoy. Su equivalente es 3-D Secure, más un proceso de retención y revisión y, para volúmenes mayores, una app de fraude de pago. Revisa los [Shopify Protect requirements](https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect) antes de planificar en torno a ello, porque la elegibilidad puede cambiar."
+      ]
+    },
+    {
+      "bullets": [
+        "Pedido creado con riesgo alto: retener la preparación, etiquetar el pedido como fraud-review y notificar al propietario.",
+        "Riesgo medio por encima de un valor que elijas: retener y enviar un correo al comprador para confirmar el pedido antes de enviar.",
+        "Cliente etiquetado con un contracargo anterior: retener cada pedido nuevo suyo.",
+        "Más de un pedido del mismo cliente en 24 horas: retener para una revisión rápida.",
+        "Riesgo bajo: sin acción, enviar como siempre."
+      ],
+      "heading": "¿Cómo retienes los pedidos de alto riesgo automáticamente?",
+      "paragraphs": [
+        "La revisión manual solo funciona si los pedidos arriesgados no pueden colarse mientras nadie mira. [Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) es gratuito en los planes Basic, Grow, Advanced y Plus, y su acción Hold fulfillment order impide que un pedido se prepare hasta que alguien retire la retención. Shopify incluye plantillas de Flow listas para retener pedidos por nivel de riesgo, por valor del pedido, para clientes con contracargos anteriores y para clientes que hicieron varios pedidos en 24 horas.",
+        "Una configuración sencilla que la mayoría de las tiendas puede ejecutar es así:"
+      ],
+      "subsections": [
+        {
+          "heading": "Retrasar la captura o retrasar el envío",
+          "paragraphs": [
+            "Shopify admite la captura manual de pagos, lo que te permite revisar un pedido arriesgado antes de que se cobren los fondos. Los titulares no pueden disputar una autorización que nunca capturaste. La contrapartida es que las autorizaciones caducan, así que revisa la fecha límite de captura de cada pedido.",
+            "Si capturas automáticamente, un retraso corto aún ayuda. Stripe sugiere retener los envíos físicos de 24 a 48 horas para que los titulares tengan la oportunidad de detectar e informar del fraude antes de que la mercancía salga. Puede que aún recibas la disputa, pero conservas el producto."
+          ]
+        },
+        {
+          "heading": "Cuándo merece la pena pagar por una app de fraude",
+          "paragraphs": [
+            "La app gratuita Fraud Control de Shopify añade normas para bloquear pagos por correo, dirección IP y datos similares. Los servicios de pago como Signifyd van más allá y ofrecen una garantía financiera contra los contracargos por fraude en los pedidos que aprueban, facturada además de tu plan de Shopify. Tienen sentido cuando la revisión manual consume horas reales cada semana, o cuando vendes bienes de alta reventa a través de fronteras. Compara su precio frente a tus pérdidas reales por contracargos, no frente a la tarifa sola."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Haz reconocible tu nombre en el extracto. Usa el nombre o el dominio de tu tienda, no una entidad jurídica que nadie ha oído.",
+        "Muestra las políticas de reembolso, devolución y cancelación completas en el pago, no solo como un enlace en el pie. Los emisores de tarjetas pueden rechazar una casilla que solo enlaza a una política.",
+        "Envía correos de confirmación de pedido, envío y entrega con seguimiento, para que el comprador tenga un rastro en papel antes de llamar a su banco.",
+        "Pon un correo o chat de contacto real en cada página y responde en un día laborable.",
+        "Reembolsa rápido cuando sea tu culpa. Un pago reembolsado por completo no puede disputarse; uno reembolsado parcialmente sí, a veces por el importe completo.",
+        "Para paquetes de alto valor, considera la firma en la entrega, que ayuda tanto con el fraude amistoso como con las reclamaciones de artículo no recibido."
+      ],
+      "heading": "¿Cómo previenes el fraude amistoso?",
+      "paragraphs": [
+        "La mayor parte del fraude amistoso es un comprador que no reconoce un cargo, no puede contactarte o piensa que el banco es más rápido que tu proceso de devoluciones. Elimina esas razones y muchas disputas nunca ocurren."
+      ],
+      "subsections": [
+        {
+          "heading": "Usa tu historial de pedidos como evidencia",
+          "paragraphs": [
+            "Las normas Compelling Evidence 3.0 de Visa permiten a los comerciantes luchar contra las disputas de fraude amistoso en pedidos sin tarjeta presente mostrando compras anteriores no disputadas del mismo titular. El resumen de Stripe requiere dos transacciones anteriores hechas entre 120 y 365 días antes de la disputada, con datos coincidentes como dirección IP, ID de dispositivo, correo o dirección de entrega. Enviarlo no garantiza una victoria, pero solo es posible si tu tienda conserva las cuentas de clientes y los datos de pedidos el tiempo suficiente para mostrar el patrón."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Cuando configuramos una tienda de Shopify para el control del fraude, escribimos la rutina de revisión antes de activar cualquier app: qué niveles de riesgo se retienen, quién revisa la cola de retenciones cada mañana, qué dice el correo de confirmación, y qué evidencia se guarda para cada pedido por encima de un valor establecido. Después construimos las normas de Flow para que coincidan con ese documento. Una rutina escrita sobrevive a los cambios de personal; las normas que solo viven en los ajustes de una app normalmente no.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Responde antes de la fecha límite en tu administración de Shopify con evidencia que responda al motivo concreto de la disputa: primero la prueba de entrega o uso, después los propios mensajes del cliente, después la política que aceptó, y después el contexto de apoyo como el historial de pedidos y las comprobaciones de dirección.",
+      "heading": "¿Cómo ganas un contracargo en Shopify?",
+      "paragraphs": [
+        "Ese orden de evidencia viene de la propia orientación de Shopify, y coincide con cómo leen los emisores una respuesta. Encabeza con la prueba directa más fuerte y mantén el resto breve. Una disputa por artículo no recibido se gana con el seguimiento y la confirmación de entrega, no con un largo historial de la relación con el cliente.",
+        "Los emisores de tarjetas no hacen clic en enlaces, así que Stripe aconseja enviar capturas de pantalla de las páginas de seguimiento en lugar de URL. Responde también a las consultas sobre pagos 3-D Secure: ignorar una puede llevar a un contracargo sin respuesta que te hace perder el traslado de responsabilidad.",
+        "Acepta las disputas que no puedes ganar. Si el comprador tiene razón, o la evidencia es escasa, impugnar cuesta tiempo a tu equipo y no cambia nada. Registra el motivo en cambio y corrige la causa."
+      ]
+    },
+    {
+      "bullets": [
+        "Revisa el panel de análisis de fraude en cada pedido antes de prepararlo.",
+        "Activa los filtros de fraude AVS y CVV en tus ajustes de Shopify Payments.",
+        "Instala Shopify Flow y activa la plantilla de retención por nivel de riesgo.",
+        "Añade retenciones para clientes con contracargos anteriores y para pedidos repetidos en 24 horas.",
+        "Tiendas de EE. UU.: ofrece Shop Pay, prepara en 7 días y añade seguimiento para que los pedidos conserven la cobertura de Shopify Protect.",
+        "Tiendas del Reino Unido y la UE: conserva el flujo 3-D Secure de Shopify Payments y no asumas que los pagos exentos de bajo valor están cubiertos.",
+        "Establece un nombre en el extracto reconocible y muestra las políticas completas en el pago.",
+        "Envía con seguimiento, y usa la firma en la entrega para los pedidos de alto valor.",
+        "Reembolsa el fraude claro antes de que se convierta en una disputa.",
+        "Mantén un registro de disputas con motivo, resultado y causa, y revísalo mensualmente."
+      ],
+      "heading": "Una lista de verificación de fraude y contracargos para tu tienda",
+      "paragraphs": [
+        "Trabaja esta lista una vez, y después revisa tus motivos de contracargo mensualmente. Si estás eligiendo o cambiando proveedores de pago, nuestra guía de [Shopify payment gateways for the US, UK and EU](/blog/shopify-payment-gateways-us-uk-eu) compara las opciones, y nuestro [WordPress and Shopify team](/services/wordpress-and-shopify) puede configurar las normas de Flow, las políticas de pago y las apps de fraude por ti."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process",
+      "label": "Centro de ayuda de Shopify: responder a los contracargos y tarifas por país"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect",
+      "label": "Centro de ayuda de Shopify: proteger un pedido con Shopify Protect"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis",
+      "label": "Centro de ayuda de Shopify: análisis de fraude"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Centro de ayuda de Shopify: PSD2 y pago 3D Secure"
+    },
+    {
+      "href": "https://docs.stripe.com/disputes/prevention/best-practices",
+      "label": "Documentación de Stripe: mejores prácticas para prevenir el fraude"
+    },
+    {
+      "href": "https://corporate.visa.com/en/solutions/visa-protect/insights/friendly-fraud.html",
+      "label": "Visa: el fraude amistoso explicado"
+    }
+  ],
+  "title": "Cómo reducir los contracargos y el fraude en Shopify (EE. UU., Reino Unido, UE)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

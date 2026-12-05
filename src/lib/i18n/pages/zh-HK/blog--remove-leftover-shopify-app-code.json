@@ -1,0 +1,244 @@
+{
+  "cta": {
+    "body": "把你已解除安裝的應用程式和你的店舖 URL 傳送給我們。我們會把每個第三方腳本對照其擁有者，在複製主題上清理，並在任何東西上線前給你每次改變的記錄。",
+    "title": "不肯定哪些程式碼可安全刪除？"
+  },
+  "description": "解除安裝 Shopify 應用程式不總是移除它加入你主題的程式碼。了解為何、如何找到殘留腳本，以及如何安全移除它們。",
+  "faqs": [
+    {
+      "a": "視乎應用程式如何建立。Shopify 在你解除安裝使用主題應用程式擴充的應用程式時，自動移除應用程式區塊和應用程式嵌入。應用程式寫入你主題檔案的程式碼，或你從其設定指南貼上的程式碼，不會自動移除。Shopify 建議在你移除應用程式前，檢查其列表或問開發者關於額外解除安裝步驟。",
+      "q": "解除安裝 Shopify 應用程式會移除其程式碼嗎？"
+    },
+    {
+      "a": "以 Chrome DevTools 打開你的店面，檢查 Network 分頁有沒有來自你無法對照你仍使用應用程式的域名的腳本，以及 Console 分頁有沒有提及舊應用程式的錯誤。然後在你的主題程式碼中搜尋你已解除安裝的應用程式名稱。以舊應用程式命名的 snippet 檔案和 theme.liquid 中的 script 標籤是最常見發現。",
+      "q": "我如何知道我的主題有殘留應用程式程式碼？"
+    },
+    {
+      "a": "可以。如殘留程式碼仍請求腳本或樣式表，瀏覽器要在每個頁面瀏覽時取得和運行它們，與你的購物者作的互動競爭。期望遺失腳本的程式碼亦可以拋出錯誤。Shopify 的網站表現報告和快速一看 Network 分頁，會顯示舊應用程式是否仍在載入任何東西。",
+      "q": "殘留應用程式程式碼可以令我的 Shopify 店舖變慢嗎？"
+    },
+    {
+      "a": "如你在複製主題上做，並在檔案前移除參照，是安全的。先在整個主題搜尋 snippet 的名稱，刪除每個 render 或 include 呼叫，預覽頁面，然後才刪除 snippet 檔案。發佈前測試產品頁面、購物車、結帳和追蹤，並保持舊主題作回滾。",
+      "q": "從我的 Shopify 主題刪除應用程式 snippet 安全嗎？"
+    },
+    {
+      "a": "清理應用程式可以加快搜尋，但它是另一個需要存取你主題的應用程式，而它不總是能分辨死程式碼與開發者刻意加入的程式碼。對大多數店舖，在複製主題上人手搜尋已足夠。如你使用工具，在複製上運行它並自己檢視每個建議改變。",
+      "q": "我應使用應用程式清理殘留程式碼嗎？"
+    }
+  ],
+  "heading": "安全地從你的 Shopify 主題移除殘留應用程式程式碼",
+  "internalLinks": [
+    { "label": "Shopify INP 和 Core Web Vitals", "to": "/blog/shopify-inp-core-web-vitals" },
+    {
+      "label": "在 Additional Scripts 後修復追蹤",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "自訂 Shopify 應用程式與公開應用程式",
+      "to": "/blog/custom-shopify-app-vs-public-app"
+    },
+    { "label": "常見 Shopify 問題和修復", "to": "/blog/shopify-issues-and-how-to-fix-them" },
+    { "label": "WordPress & Shopify 服務", "to": "/services/wordpress-and-shopify" }
+  ],
+  "intro": "解除安裝 Shopify 應用程式不總是移除它加入你主題的程式碼。了解為何、如何找到殘留腳本，以及如何安全移除它們。",
+  "keyTakeaways": [
+    "解除安裝應用程式移除它透過主題應用程式擴充加入的區塊和嵌入，但應用程式直接寫入你主題檔案的程式碼會留下，直至某人刪除它。",
+    "總是在複製主題上工作。Shopify 的程式碼編輯器保持檔案時間線，但 Shopify 指出其歷史有限。",
+    "在 theme.liquid、snippets、sections、assets 和 config 檔案中搜尋應用程式名稱、其供應商和其腳本載入的域名。在刪除 snippet 本身前移除對 snippet 的參照。",
+    "使用瀏覽器的 Network 和 Console 分頁確認沒有東西仍呼叫死應用程式，然後在你發佈前測試產品頁面、購物車、結帳和追蹤。",
+    "亦檢查 Settings > Customer events。人手加入的自訂像素不是你主題的一部分，不會被主題搜尋清理。"
+  ],
+  "keywords": [
+    "remove leftover app code shopify",
+    "shopify app uninstalled code still there",
+    "shopify ghost code",
+    "shopify store slow after uninstalling apps",
+    "shopify theme cleanup",
+    "theme app extensions vs injected code"
+  ],
+  "kind": "article",
+  "nav": "安全地從你的 Shopify 主題移除殘留應用程式程式碼",
+  "path": "/blog/remove-leftover-shopify-app-code",
+  "sections": [
+    {
+      "definition": "部分。由以主題應用程式擴充建立的應用程式的區塊和嵌入，在你解除安裝應用程式時自動移除。應用程式直接寫入你主題檔案的程式碼，例如 theme.liquid 中的 script 標籤或 snippet 檔案，會留在你的主題，直至你或開發者移除它。",
+      "heading": "解除安裝 Shopify 應用程式會移除其程式碼嗎？",
+      "paragraphs": [
+        "Shopify 的開發者文件對前半部分清晰：當商戶解除安裝應用程式，與它相關的區塊自動並完全從網上商店主題移除。那涵蓋透過應用程式區塊和應用程式嵌入整合的應用程式。",
+        "後半部分在 [Shopify 說明中心](https://help.shopify.com/en/manual/apps/uninstalling-apps)：一些應用程式加入你主題的程式碼，在你解除安裝時不自動移除。Shopify 建議在解除安裝前檢查應用程式列表或聯絡開發者，找出是否需要額外步驟。大多數人只在應用程式已消失後才閱讀那建議。",
+        "殘留程式碼以兩種方式令你付出代價。它可以為你不再使用的服務在每個頁面瀏覽繼續請求腳本和樣式表，增加瀏覽器的工作。而呼叫不再載入的腳本中的函數的程式碼會拋出錯誤。如那呼叫與你需要的東西共享一個 script 區塊，區塊其餘部分永遠不運行，這就是早已消失的應用程式如何靜靜破壞運作中的功能。",
+        "Shopify 的另一個實用筆記：解除安裝付費應用程式取消未來定期收費，但你仍可能被收取目前週期的費用，而在 Shopify 外收費的應用程式必須直接向供應商取消。"
+      ]
+    },
+    {
+      "definition": "如應用程式在主題編輯器中以區塊或在 App embeds 下出現，它可能已自己清理。如其設定指南要求你貼上程式碼，或它為你編輯主題檔案，假設有東西留下。",
+      "heading": "應用程式區塊和嵌入與注入程式碼：你有哪種應用程式？",
+      "paragraphs": [
+        "Shopify 說明中心把應用程式區塊描述為你透過主題編輯器放在你想要位置的應用程式功能，把應用程式嵌入描述為在頁面上浮動或加入程式碼而不對顧客可見的元素。兩者都從主題編輯器管理，兩者都來自主題應用程式擴充。",
+        "較舊的應用程式，和一些目前的，以不同方式運作。它們把 snippet 檔案寫入你的主題、把 script 標籤加入 theme.liquid，或要求你把程式碼貼入一個部分。那是解除安裝後存活的程式碼。"
+      ],
+      "table": {
+        "caption": "應用程式程式碼如何進入 Shopify 店舖，以及它是否離開",
+        "headers": ["應用程式如何整合", "它住在哪裏", "解除安裝時移除？", "如何發現它"],
+        "rows": [
+          [
+            "應用程式區塊",
+            "在一個部分內，透過主題編輯器放置",
+            "是，按 Shopify",
+            "在主題編輯器中以應用程式名稱出現"
+          ],
+          [
+            "應用程式嵌入",
+            "在主題編輯器的 App embeds 面板中切換",
+            "是，按 Shopify",
+            "在 App embeds 面板中列出"
+          ],
+          [
+            "寫入主題檔案的程式碼",
+            "theme.liquid、snippets、sections、assets",
+            "不一定；Shopify 表示一些應用程式程式碼不自動移除",
+            "以應用程式命名的 snippet 或 asset 檔案；指向應用程式域名的 script 標籤"
+          ],
+          [
+            "從應用程式設定指南人手貼上的程式碼",
+            "任何地方，通常 theme.liquid 或 Custom Liquid 部分",
+            "否；應用程式從不知道它在那裏",
+            "搜尋供應商名稱或腳本域名"
+          ],
+          [
+            "舊有店面 script 標籤",
+            "由 Shopify 載入，不儲存在你的主題檔案中",
+            "由應用程式管理；Shopify 計劃在 2027 年 3 月 1 日停止注入這些",
+            "在 Network 分頁顯示但不在主題程式碼搜尋中"
+          ],
+          [
+            "自訂像素",
+            "Settings > Customer events",
+            "否；它不與應用程式連繫",
+            "在 Customer events 下列出"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "接觸程式碼前：複製你的主題並保持備份",
+      "paragraphs": [
+        "永遠不要在你的現行主題上清理程式碼。在你的管理介面，前往 Online Store > Themes，打開你目前主題旁的選單並選擇 Duplicate。副本以「Copy of」加主題名稱出現在你的主題庫。Shopify 自己的建議是在訂製前做這樣的備份，令你可以丟棄改變並重新開始。",
+        "你的主題庫最多容納 20 個主題，因此你可能需要先刪除一個舊的未使用主題。複製只複製主題；產品、系列、頁面和檔案不是它的一部分，不受影響。",
+        "程式碼編輯器亦為每個檔案有 Timeline 視圖，讓你恢復較早版本。它是一個有用的安全網，但 Shopify 指出時間線歷史有限，因此較舊版本可能不可用。複製主題是你的真正備份。",
+        "開始前，寫下基線：你會測試哪些頁面、你的網站表現報告顯示甚麼，以及測試訂單是否在你的分析中正確記錄。你會在最後與它比較。"
+      ]
+    },
+    {
+      "definition": "主要在五個地方：layout/theme.liquid、snippets 資料夾、sections（包括 Custom Liquid 區塊）、assets 資料夾和 config 資料夾。在每個中搜尋應用程式名稱、供應商公司名稱和其腳本載入的域名。",
+      "heading": "殘留應用程式程式碼藏在 Shopify 主題的哪裏？",
+      "paragraphs": [
+        "Shopify 的程式碼編輯器可以一次過搜尋所有主題檔案，並顯示每個配對及其所在檔案。為每個應用程式搜尋數個詞：應用程式名稱、開發者公司名稱，以及你在 Network 分頁看到的任何域名（下一部分更多）。",
+        "有條理地處理結果。單獨的 snippet 檔案甚麼也不做；它只在另一檔案 render 或 include 它時運行。這就是移除順序重要的原因。"
+      ],
+      "bullets": [
+        "layout/theme.liquid：接近結尾 head 或 body 標籤的 script 和 link 標籤，以及拉入應用程式 snippet 的 render 或 include 呼叫。",
+        "snippets/：以應用程式命名的檔案。刪除一個前，在整個主題搜尋其檔案名稱，令你捕捉每個 render 或 include 呼叫；對遺失 snippet 的參照在頁面上產生 Liquid 錯誤。",
+        "sections/ 和 Custom Liquid 區塊：貼入主題編輯器中 Custom Liquid 部分或區塊的嵌入程式碼。一個關於[解除安裝應用程式後店舖變慢的 Shopify Community 主題](https://community.shopify.com/t/store-slower-after-uninstalling-apps-how-to-check-for-leftover-app-code-in-your-theme-and-remove-it-safely/672753)特別指出這些。",
+        "assets/：以應用程式命名的 JavaScript 和 CSS 檔案，theme.liquid 或 snippet 可能仍載入。",
+        "config/settings_data.json：你主題的已儲存設定。亦在其中搜尋應用程式名稱，並小心編輯它，因為一個遺失的逗號破壞檔案。",
+        "templates/：JSON 範本可以參照你移除了的部分或區塊，因此清理後檢查主題編輯器仍打開每個範本。"
+      ]
+    },
+    {
+      "callout": {
+        "body": "清理期間我們保持一份簡單兩欄表：左邊 Network 分頁的每個第三方域名，右邊擁有它的應用程式或工具。任何我們無法填入的行，在任何東西刪除前在主題程式碼中搜尋並向客戶提出。它快速，並阻止移除原來為店舖評論供電的腳本的經典錯誤。",
+        "title": "來自工作室"
+      },
+      "heading": "以瀏覽器的 Network 和 Console 分頁找死腳本",
+      "paragraphs": [
+        "主題搜尋只找到你知道要搜尋的東西。瀏覽器向你展示實際載入甚麼。在 Chrome 中打開你的現行店面，打開 DevTools，前往 Network 分頁，過濾至 JS 並重新載入。按域名排序並列出你看到的每個第三方域名。",
+        "把每個域名對照你仍使用的應用程式、你營銷團隊運行的工具，或主題本身。任何你無法對照的是線索。失敗的請求（404 或被封鎖請求）特別可疑：它們往往指向後端已消失的應用程式。",
+        "然後打開 Console 分頁並再次重新載入。提及應用程式名稱，或抱怨函數或物件未定義的紅色錯誤，往往來自期望不再載入的腳本的殘留程式碼。",
+        "在一頁產品頁面、一頁系列頁面和購物車重複這事，因為一些應用程式程式碼只在某些範本上載入。我們關於 [Shopify INP 和 Core Web Vitals](/blog/shopify-inp-core-web-vitals) 的指南解釋如何量度這些腳本是否亦令互動變慢。"
+      ]
+    },
+    {
+      "definition": "在複製主題上一次移除一個應用程式的程式碼，從參照開始、以檔案作結，然後在你發佈前測試賺錢的頁面。",
+      "heading": "如何安全移除殘留程式碼並其後測試",
+      "paragraphs": [
+        "在複製主題上，先刪除參照：render 或 include 呼叫、script 標籤、link 標籤。儲存並預覽複製。如頁面乾淨地渲染而主控台較安靜，刪除現在未使用的 snippet 或 asset 檔案。",
+        "一次做一個應用程式，並記錄你移除了甚麼、從哪個檔案，以及為甚麼。如有東西稍後破壞，記錄確切告訴你放回甚麼。"
+      ],
+      "bullets": [
+        "主頁：頁首、選單、搜尋和任何彈出窗口仍運作。",
+        "系列頁面：過濾器、排序和快速加入按鈕回應。",
+        "產品頁面：款式選擇、圖片庫、價格更新和加入購物車。",
+        "購物車抽屜和購物車頁面：數量改變、折扣欄位和結帳按鈕。",
+        "結帳：開始結帳，並如可以，下一個你然後取消或退款的測試訂單。",
+        "追蹤：確認測試訂單在 GA4 和 Meta Events Manager 中出現一次。",
+        "主控台：以上任何頁面上沒有新錯誤，在桌面和電話上。"
+      ],
+      "subsections": [
+        {
+          "heading": "發佈已清理主題",
+          "paragraphs": [
+            "當複製通過，發佈它並把舊主題在你的庫中保持未發佈一段時間作回滾。發佈後，打開主題編輯器的 App embeds 面板，確認你依賴的嵌入已開啟。Shopify 說明中心指出，當你改變已發佈主題時，應用程式需要重新啟用，因此值得檢查。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "殘留追蹤像素和顧客事件",
+      "paragraphs": [
+        "不是所有殘留程式碼都住在主題中。前往你管理介面的 Settings > Customer events。Shopify 在那裏列出兩種像素：應用程式像素，由營銷和數據應用程式安裝，以及自訂像素，在像素管理器中人手加入。Shopify 建議盡可能使用應用程式像素，只在沒有應用程式像素做那工作時使用自訂像素。",
+        "尋找你已停止使用工具的自訂像素，以及做相同工作的配對，例如人手建立的 GA4 像素在 Google & YouTube 渠道旁運行。Shopify 的像素遷移指南表示，當店舖四處移動追蹤時，多於一次追蹤相同事件是常見問題。",
+        "theme.liquid 中的舊追蹤程式碼是問題的另一半。數年前貼入主題的 Meta 或 Google 標籤，如你現在使用官方渠道應用程式，會雙重計算事件。如你的購買追蹤在 Shopify 2026 年 8 月結帳限期後改變，我們關於[在 Additional Scripts 後修復追蹤](/blog/shopify-additional-scripts-removed-tracking-fix)的指南會逐步說明。"
+      ]
+    },
+    {
+      "bullets": [
+        "安裝前問：「這個應用程式使用應用程式區塊和應用程式嵌入，還是它編輯我的主題檔案？」",
+        "把 Built for Shopify 徽章視為好跡象。截至 2026 年 9 月，其要求表示網上商店應用程式必須使用主題應用程式擴充，不應加入、移除或編輯主題檔案，除了頁面建立器等狹窄例外。",
+        "如 Shopify 建議，在安裝前閱讀列表中的解除安裝指示。",
+        "在安裝任何要求主題改變的應用程式前複製你的主題，令你有乾淨副本比較。",
+        "保持應用程式記錄：安裝日期、誰要求它、它加入主題甚麼，以及如何移除它。",
+        "為 Shopify 的 script 標籤棄用計劃：仍依賴舊有店面 script 標籤的應用程式，有至 2027 年 3 月 1 日移至應用程式嵌入或網絡像素。",
+        "對你的業務重要的功能，比較[自訂 Shopify 應用程式與公開應用程式](/blog/custom-shopify-app-vs-public-app)；你擁有的程式碼是你可乾淨移除的程式碼。"
+      ],
+      "heading": "如何選擇下次不會留下混亂的應用程式",
+      "paragraphs": ["最便宜的清理是你永遠不需要的。數個習慣令解除安裝乾淨。"]
+    },
+    {
+      "heading": "何時取得協助",
+      "paragraphs": [
+        "如你的主題有多年應用程式歷史、來自數個開發者的自訂編輯，或搜尋出現無人能解釋的程式碼，在刪除任何東西前取得第二雙眼睛。風險不是清理本身；而是移除看似已死但不是的東西。",
+        "在 Pixel2Tech，我們的 [WordPress & Shopify 團隊](/services/wordpress-and-shopify) 在複製主題上做這類清理，附每次改變的書面記錄。如你寧願自己做，上面的步驟是我們遵循的相同步驟。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/theme-app-extensions/ux",
+      "label": "Shopify.dev：主題應用程式擴充的 UX 指引"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/apps/uninstalling-apps",
+      "label": "Shopify 說明中心：解除安裝應用程式"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/managing-themes/duplicating-themes",
+      "label": "Shopify 說明中心：複製主題"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code/edit-theme-code",
+      "label": "Shopify 說明中心：編輯主題程式碼"
+    },
+    {
+      "href": "https://shopify.dev/changelog/online-store-script-tags-deprecation",
+      "label": "Shopify 開發者變更記錄：Script 標籤棄用"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/launch/built-for-shopify/requirements",
+      "label": "Shopify.dev：Built for Shopify 要求"
+    }
+  ],
+  "title": "安全地從你的 Shopify 主題移除殘留應用程式程式碼",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

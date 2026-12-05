@@ -1,0 +1,299 @@
+{
+  "cta": {
+    "body": "Senden Sie uns Ihre Streitfälle der letzten drei Monate und Ihren aktuellen Bestellprüfungsprozess. Wir kartieren die Flow-Holds, Checkout-Richtlinien und Betrugseinstellungen, die Ihr Store braucht, und sagen Ihnen, ob sich eine bezahlte Betrugs-App bei Ihrem Volumen selbst bezahlen würde.",
+    "title": "Fressen Chargebacks Ihre Shopify-Marge auf?"
+  },
+  "description": "Reduzieren Sie Shopify-Chargebacks und Betrug: Gebühren nach Region, Betrugsanalyse, Shopify-Protect-Regeln, 3-D Secure für UK und EU und die Belege, die Streitfälle gewinnen.",
+  "disclosure": "Pixel2Tech ist ein Design- und Entwicklungsstudio in Lahore, Pakistan, das mit Kunden in den USA, dem UK und Europa arbeitet und die hier besprochenen Shopify-Setup-Dienstleistungen anbietet.",
+  "faqs": [
+    {
+      "a": "Auf Shopify Payments beträgt die Chargeback-Gebühr, Stand September 2026, 15 $ in den USA, 10 £ im UK und 15 € in den meisten EU-Ländern, wobei in Irland MwSt. hinzukommt. Der bestrittene Betrag wird während des Streitfalls ebenfalls von Ihrem Guthaben genommen. Wenn Sie gewinnen, gibt Shopify sowohl den bestrittenen Betrag als auch die Gebühr zurück. Prüfen Sie Shopifys Gebührentabelle für Ihr Land, weil manche eine Option in lokaler Währung auflisten.",
+      "q": "Wie hoch ist eine Chargeback-Gebühr auf Shopify?"
+    },
+    {
+      "a": "Nicht Stand September 2026. Shopify Protect erfordert einen Store in den Vereinigten Staaten mit einem US-Shopify-Payments-Konto, und es deckt nur berechtigte Shop-Pay-Bestellungen. UK- und EU-Händler verlassen sich auf 3-D Secure, das Shopify Payments ausführt, wenn der Aussteller es verlangt, und das die Betrugshaftung meist auf den Kartenaussteller verlagert, plus Bestell-Holds und optionale Betrugs-Apps.",
+      "q": "Ist Shopify Protect im UK oder in der EU verfügbar?"
+    },
+    {
+      "a": "Nicht automatisch. Shopifys Empfehlung für Bestellungen mit hohem Risiko ist, eine Stornierung zu erwägen, aber manche sind echte Käufer mit einer falsch getippten Adresse oder einer ausländischen Karte. Halten Sie die Bestellung, prüfen Sie die Indikatoren zusammen und schreiben Sie dem Käufer eine E-Mail, um Details zu bestätigen. Wenn die Antworten nicht zusammenpassen oder niemand antwortet, stornieren und erstatten Sie, bevor Sie versenden. Eine klar betrügerische Bestellung früh zu erstatten vermeidet die Chargeback-Gebühr.",
+      "q": "Sollte ich jede Bestellung mit hohem Risiko auf Shopify stornieren?"
+    },
+    {
+      "a": "Nein. Wenn eine Zahlung erfolgreich authentifiziert ist, verlagert sich die Haftung für Betrugs-Chargebacks meist auf den Kartenaussteller, aber sie ist nicht garantiert, und Aussteller können sie Händlern mit zu vielen Chargebacks entziehen. Sie deckt auch keine Nicht-Betrugs-Streitfälle wie Ware nicht erhalten oder nicht wie beschrieben, und Zahlungen, die über eine SCA-Ausnahme durchgehen, bleiben meist Ihre Haftung.",
+      "q": "Stoppt 3-D Secure alle Chargebacks?"
+    },
+    {
+      "a": "Belege, die den Streitgrund direkt beantworten. Senden Sie für Ware nicht erhalten Tracking und Zustellbestätigung als Screenshots. Zeigen Sie für Betrugsansprüche AVS- und CVV-Ergebnisse, übereinstimmende Rechnungs- und Versanddetails und alle früheren unbestrittenen Bestellungen desselben Kunden. Fügen Sie die eigenen Nachrichten des Käufers und die Richtlinie hinzu, die er beim Checkout akzeptiert hat. Reichen Sie vor der Frist ein, meist 7 bis 21 Tage.",
+      "q": "Welche Belege gewinnen ein Shopify-Chargeback?"
+    }
+  ],
+  "heading": "Wie Sie Shopify-Chargebacks und Betrug reduzieren (USA, UK, EU)",
+  "internalLinks": [
+    { "label": "WordPress- und Shopify-Dienstleistungen", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Shopify-Zahlungs-Gateways für die USA, das UK und die EU",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Wie Sie international auf Shopify verkaufen",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Häufige Shopify-Probleme und wie Sie sie beheben",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    { "label": "Automatisierungs- und CRM-Dienstleistungen", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "Reduzieren Sie Shopify-Chargebacks und Betrug: Gebühren nach Region, Betrugsanalyse, Shopify-Protect-Regeln, 3-D Secure für UK und EU und die Belege, die Streitfälle gewinnen.",
+  "keyTakeaways": [
+    "Halten Sie Bestellungen mit mittlerem und hohem Risiko, bevor sie versenden. Shopifys Betrugsanalyse bewertet Bestellungen als niedriges, mittleres oder hohes Risiko, und Shopify Flow kann riskante Bestellungen automatisch zurückhalten, damit niemand sie aus Versehen erfüllt.",
+    "Ein verlorenes Chargeback auf Shopify Payments kostet den Bestellwert plus eine Gebühr von 15 $ in den USA, 10 £ im UK und 15 € in den meisten EU-Ländern, Stand September 2026. Shopify erstattet die Gebühr, wenn Sie gewinnen.",
+    "Shopify Protect erstattet betrügerische Chargebacks auf berechtigten Bestellungen kostenlos, aber nur für US-Stores mit einem US-Shopify-Payments-Konto und nur auf Shop-Pay-Bestellungen, die pünktlich mit Tracking versenden.",
+    "UK- und EU-Kartenzahlungen fallen unter die Starke Kundenauthentifizierung. Shopify Payments führt 3-D Secure aus, wenn der Kartenaussteller es verlangt, und eine erfolgreiche Authentifizierung verlagert die Haftung für Betrugs-Chargebacks meist auf den Aussteller.",
+    "Viele Streitfälle sind Friendly Fraud, keine gestohlenen Karten. Ein erkennbarer Abbuchungsname, sichtbare Richtlinien, verfolgte Lieferung und schnelle Erstattungen verhindern die meisten von ihnen, und organisierte Belege gewinnen mehr vom Rest."
+  ],
+  "keywords": [
+    "reduce Shopify chargebacks",
+    "Shopify fraud prevention",
+    "Shopify Protect eligibility",
+    "Shopify chargeback fee",
+    "Shopify high risk orders",
+    "3D Secure Shopify UK EU",
+    "friendly fraud chargebacks"
+  ],
+  "kind": "article",
+  "nav": "Wie Sie Shopify-Chargebacks und Betrug reduzieren (USA, UK, EU)",
+  "path": "/blog/reduce-shopify-chargebacks-and-fraud",
+  "sections": [
+    {
+      "definition": "Prüfen Sie Shopifys Betrugsanalyse bei jeder Bestellung, halten Sie Bestellungen mit mittlerem und hohem Risiko vor dem Versand zurück, schalten Sie 3-D Secure und AVS/CVV-Prüfungen ein, nutzen Sie Shop Pay und Shopify Protect, wenn Sie aus den USA verkaufen, machen Sie Ihren Abbuchungsnamen und Ihre Richtlinien leicht erkennbar, versenden Sie mit Tracking, erstatten Sie offensichtlichen Betrug früh und beantworten Sie jeden Streitfall mit organisierten Belegen.",
+      "heading": "Wie reduzieren Sie Chargebacks und Betrug auf Shopify?",
+      "paragraphs": [
+        "Keine einzelne Einstellung behebt Chargebacks. Betrug mit gestohlenen Karten, Friendly Fraud und Lieferstreitfälle brauchen jeweils eine andere Behebung, und die Tools unterscheiden sich zwischen einem US-Store und einem UK- oder EU-Store.",
+        "Dieser Leitfaden behandelt, was ein Chargeback Sie auf Shopify Payments kostet, wie Sie Shopifys Risikosignale lesen, wo Shopify Protect und 3-D Secure helfen, wie Sie riskante Bestellungen automatisch zurückhalten und welche Belege Sie einreichen, wenn ein Streitfall eintrifft. Er endet mit einer Checkliste, die Sie an einem Nachmittag durcharbeiten können."
+      ]
+    },
+    {
+      "bullets": [
+        "Betrug durch Dritte: Jemand nutzt eine gestohlene Karte oder Kartennummer. Der echte Karteninhaber entdeckt die Belastung und bestreitet sie. Prävention geschieht, bevor Sie versenden.",
+        "Friendly Fraud, auch First-Party-Missbrauch genannt: Der echte Karteninhaber, oder jemand in seinem Haushalt, hat den Kauf getätigt und bestreitet ihn dann. Manchmal erkennt er Ihren Namen auf der Abrechnung nicht; manchmal ist es absichtlich.",
+        "Ware nicht erhalten: Das Paket war verspätet, verloren oder irgendwo zugestellt, wo der Käufer nicht nachgesehen hat. Tracking und Zustellbestätigung entscheiden diese.",
+        "Nicht wie beschrieben oder Erstattung nicht bearbeitet: Der Käufer versuchte, etwas zurückzugeben, fühlte sich ignoriert und ging stattdessen zu seiner Bank. Schnellerer Support verhindert die meisten davon.",
+        "Karten-Testen: Bots führen viele kleine Zahlungen aus, um Karten zu finden, die noch funktionieren. Sie sehen Schübe abgelehnter oder winziger Bestellungen statt eines großen Verlusts."
+      ],
+      "heading": "Gestohlene Karten, Friendly Fraud oder eine echte Beschwerde?",
+      "paragraphs": [
+        "Sortieren Sie Ihre Streitfälle, bevor Sie irgendetwas ändern. Der Grundcode auf jedem Chargeback sagt Ihnen, welches Problem Sie haben, und jedes hat eine andere Behebung."
+      ],
+      "subsections": [
+        {
+          "heading": "Warum Friendly Fraud seinen eigenen Plan verdient",
+          "paragraphs": [
+            "Visa beschreibt Friendly Fraud als einen Karteninhaber, der eine legitime Transaktion bestreitet, die er oder jemand in seinem Haushalt getätigt hat, und zitiert einen Branchenbericht von 2025, der ihn auf rund 20 % der betrügerischen Streitfälle weltweit schätzt. Betrugsfilter fangen ihn nicht, weil die Zahlung selbst normal aussieht. Klare Kommunikation vor dem Streitfall und gute Aufzeichnungen danach sind das, was funktioniert."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Wenn ein Karteninhaber eine Belastung bestreitet, nimmt die Bank Ihnen den bestrittenen Betrag sofort, und Shopify Payments zieht eine Chargeback-Gebühr ab. Wenn Sie gewinnen, bekommen Sie den Betrag und die Gebühr zurück.",
+      "heading": "Was kostet ein Chargeback auf Shopify Payments?",
+      "paragraphs": [
+        "Die Gebühr ist der kleinste Teil des Verlusts. Bei einem verlorenen Betrugs-Chargeback verlieren Sie auch das Produkt, den Ausgangsversand und alle Werbeausgaben hinter der Bestellung. Zu viele Chargebacks können Sie auch Ihre Zahlungsabwicklung kosten: Shopify warnt, dass das Erfüllen von Bestellungen mit hohem Risiko zu mehr Chargebacks, deaktivierten Zahlungen und der Entfernung aus Shopify Payments führen kann.",
+        "Auch das Timing zählt. Laut [Shopify's chargeback guide](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process) haben Sie meist 7 bis 21 Tage, um Belege einzureichen, und die Prüfung des Kartenausstellers kann danach bis zu 75 Tage dauern. Das bestrittene Geld wird für diesen ganzen Zeitraum zurückgehalten."
+      ],
+      "table": {
+        "caption": "Shopify-Payments-Chargeback-Gebühren, ausgewählte Märkte (wie von Shopify gelistet, September 2026)",
+        "headers": ["Store-Standort", "Chargeback-Gebühr", "Gebühr erstattet, wenn Sie gewinnen?"],
+        "rows": [
+          ["Vereinigte Staaten", "15 $ USD", "Ja"],
+          ["Vereinigtes Königreich", "10 £ GBP", "Ja"],
+          ["Deutschland, Frankreich, Spanien, Italien, Niederlande", "15 € EUR", "Ja"],
+          ["Irland", "15 € EUR + 23 % MwSt.", "Ja"],
+          ["Schweden", "15 € EUR oder 150 SEK", "Ja"],
+          ["Dänemark", "15 € EUR oder 115 DKK", "Ja"],
+          ["Schweiz", "15 € EUR oder 15 CHF", "Ja"],
+          ["Kanada", "15 $ CAD oder 15 $ USD", "Ja"]
+        ]
+      }
+    },
+    {
+      "definition": "Shopify bewertet jede Online-Bestellung als niedriges, mittleres oder hohes Risiko eines Betrugs-Chargebacks und gibt eine Empfehlung: erfüllen, zuerst mit dem Kunden bestätigen oder eine Stornierung erwägen. Die Indikatoren dahinter umfassen AVS- und CVV-Ergebnisse, Standort- und Gerätesignale.",
+      "heading": "Wie funktioniert Shopifys Betrugsanalyse?",
+      "paragraphs": [
+        "Betrugsindikatoren sind auf dem Basic-Tarif und darüber verfügbar. Vollständige Betrugsempfehlungen brauchen den Grow-Tarif oder höher oder Shopify Payments. Manche Bestellungen bekommen keine Empfehlung, einschließlich Testbestellungen, kostenlose Bestellungen, Bestellungen, die mit Geschenkkarte bezahlt wurden, POS, B2B und Abonnement-Erneuerungen.",
+        "Shopifys eigener Rat ist, nach der Gesamtempfehlung zu gehen statt nach einem einzelnen Indikator. Eine fehlgeschlagene Prüfung allein ist schwacher Beleg; ein fehlgeschlagenes CVV, ein Rechnungsland, das nicht zur IP-Adresse passt, und ein Eilversand-Upgrade zusammen sind ein starker."
+      ],
+      "subsections": [
+        {
+          "heading": "Was AVS und CVV tatsächlich prüfen",
+          "paragraphs": [
+            "Die CVV- (oder CVC-) Prüfung fragt den Kartenaussteller, ob der drei- oder vierstellige Code übereinstimmt. Der Adressverifizierungsdienst (AVS) vergleicht die Rechnungs-Postleitzahl und Straßenadresse mit den Aufzeichnungen des Ausstellers. Stripes Dokumentation merkt an, dass AVS bei ehrlichen Käufern scheitern kann, die eine Adresse falsch tippen oder umgezogen sind, und dass die Unterstützung je nach Land und Aussteller variiert. Die meisten Karten, ausgestellt in den USA, Kanada und dem UK, unterstützen Straßenadress-Prüfungen.",
+            "Behandeln Sie ein fehlgeschlagenes CVV als starke Warnung und ein fehlgeschlagenes AVS als Grund, genauer hinzusehen. Shopify Payments lässt Sie AVS- und CVV-Betrugsfilter in Ihren Zahlungseinstellungen setzen."
+          ]
+        },
+        {
+          "bullets": [
+            "Rechnungs- und Versandadressen in verschiedenen Ländern, oder keine passt zum Land der Karte.",
+            "Beschleunigter oder Übernacht-Versand bei einer ersten Bestellung, besonders bei Artikeln mit hohem Wiederverkaufswert.",
+            "Eine Bestellung, die weit größer als Ihr Durchschnitt ist, oder nur Ihre teuersten Produkte.",
+            "Eine Versandadresse, die nach dem Checkout geändert wurde, oder ein Frachtspediteur oder eine Lagereinheit als Ziel.",
+            "Mehrere Karten, versucht von derselben IP-Adresse, oder viele abgelehnte Versuche, bevor einer gelang."
+          ],
+          "heading": "Andere Signale, die einen zweiten Blick wert sind",
+          "paragraphs": [
+            "Stripes Prüf-Checkliste ist eine gute manuelle Routine für Bestellungen mit mittlerem Risiko. Diese Muster beweisen keinen Betrug, aber zwei oder drei zusammen rechtfertigen einen Hold und eine schnelle E-Mail an den Käufer."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Weitgehend ja. Die Starke Kundenauthentifizierung unter PSD2 gilt für Online-Kartenzahlungen im EWR und im UK. Shopify Payments nutzt 3-D Secure, wenn der Aussteller es verlangt, und erfolgreiche Authentifizierung verlagert die Haftung für Betrugs-Chargebacks meist auf den Kartenaussteller.",
+      "heading": "Schützt 3-D Secure UK- und EU-Bestellungen?",
+      "paragraphs": [
+        "Shopify sagt, Stores, die Shopify Payments oder Stripe nutzen, bekommen automatisch einen 3-D-Secure-Checkout-Fluss, abgestimmt, ihn nur zu nutzen, wenn die ausstellende Bank es verlangt. Das hält die Reibung für Käufer mit geringem Risiko niedrig und erfüllt trotzdem SCA. Es gibt nichts extra zu installieren.",
+        "Zwei Vorbehalte. Erstens, die Haftungsverlagerung ist keine Garantie. Stripes [3-D Secure documentation](https://docs.stripe.com/payments/3d-secure/authentication-flow) sagt, sie kann bei authentifizierten Zahlungen erwartet werden, die berechtigte Betrugsstreitfälle bekommen, aber die Regeln der Kartennetzwerke entscheiden jeden Fall, und Shopify merkt an, dass Aussteller den Schutz Händlern mit zu vielen Chargebacks entziehen können. Zweitens, sie deckt nur Betrugsansprüche. Ein authentifizierter Käufer kann noch wegen Ware nicht erhalten oder nicht wie beschrieben streiten."
+      ],
+      "subsections": [
+        {
+          "heading": "Ausgenommene Zahlungen bleiben Ihr Risiko",
+          "paragraphs": [
+            "SCA erlaubt Ausnahmen, und diese Zahlungen überspringen die Authentifizierung. Die häufigste ist der niedrige Wert: Unter den Regeln, wie Stripe sie zusammenfasst, können Transaktionen unter 30 € oder 25 £ ausgenommen sein, bis fünf Ausnahmen in Folge oder eine laufende Summe über 100 € oder 85 £ die Authentifizierung wieder erzwingt. Wenn eine Zahlung über eine Ausnahme durchging, bleibt die Betrugshaftung generell bei Ihnen, also sollten Stores mit kleinen Beträgen nicht annehmen, dass 3-D Secure alles abdeckt."
+          ]
+        },
+        {
+          "heading": "Was ist mit US-Stores?",
+          "paragraphs": [
+            "Die USA haben kein SCA-Mandat, also gehen die meisten US-Kartenzahlungen ohne eine 3-D-Secure-Herausforderung durch. Für US-Händler ist der entsprechende Schutz Shopify Protect auf Shop-Pay-Bestellungen, als Nächstes behandelt, oder eine Drittanbieter-Chargeback-Garantie."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Die Bestellung muss über Shop Pay bezahlt sein. Shop-Pay-Installments-Bestellungen sind ausgeschlossen.",
+        "Keine digitalen Produkte und keine Buy-online, Pick-up-in-store-Artikel in der Bestellung.",
+        "Abonnement-Bestellungen sind nur für die erste Bestellung gedeckt, nicht für Erneuerungen. Bestellungen mit erstatteten Positionen sind ausgeschlossen.",
+        "Erfüllen Sie innerhalb von 7 Tagen nach der Bestellung und stellen Sie sicher, dass der Spediteur sie innerhalb von 10 Tagen als unterwegs zeigt.",
+        "Fügen Sie vor der Frist eine gültige Tracking-Nummer von einem unterstützten Spediteur hinzu, etwa USPS, UPS, FedEx oder DHL Express.",
+        "Ändern Sie die Versandadresse nach dem Checkout nicht. Das zu tun macht die Deckung ungültig."
+      ],
+      "definition": "Stand September 2026 ist Shopify Protect kostenlos und erstattet den Chargeback-Betrag und die Gebühr auf berechtigten Shop-Pay-Bestellungen, die ein betrügerisches Chargeback erhalten. Es ist nur für Stores in den USA mit einem US-Shopify-Payments-Konto.",
+      "heading": "Wer qualifiziert sich für Shopify Protect?",
+      "paragraphs": [
+        "Die Deckung ist auf qualifizierenden Bestellungen automatisch, und Shopify handhabt den Chargeback-Prozess für Sie. Der Haken ist das Kleingedruckte: Eine Bestellung, die beim Checkout qualifizieren würde, kann ihren Schutz durch etwas verlieren, das Sie danach tun, etwa verspätet versenden oder die Adresse bearbeiten.",
+        "UK- und EU-Händler können Shopify Protect heute nicht nutzen. Ihr Äquivalent ist 3-D Secure, plus ein Hold-und-Prüf-Prozess und, für höhere Volumina, eine bezahlte Betrugs-App. Prüfen Sie die [Shopify Protect requirements](https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect), bevor Sie darum planen, weil sich die Berechtigung ändern kann."
+      ]
+    },
+    {
+      "bullets": [
+        "Bestellung mit hohem Risiko erstellt: Erfüllung zurückhalten, die Bestellung mit fraud-review taggen und den Besitzer benachrichtigen.",
+        "Mittleres Risiko über einem Wert, den Sie wählen: zurückhalten und dem Käufer eine E-Mail schreiben, um die Bestellung vor dem Versand zu bestätigen.",
+        "Kunde mit einem vergangenen Chargeback getaggt: jede neue Bestellung von ihm zurückhalten.",
+        "Mehr als eine Bestellung desselben Kunden in 24 Stunden: für einen schnellen Blick zurückhalten.",
+        "Niedriges Risiko: keine Aktion, normal versenden."
+      ],
+      "heading": "Wie halten Sie Bestellungen mit hohem Risiko automatisch zurück?",
+      "paragraphs": [
+        "Manuelle Prüfung funktioniert nur, wenn riskante Bestellungen nicht durchrutschen können, während niemand hinsieht. [Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) ist auf den Basic-, Grow-, Advanced- und Plus-Tarifen kostenlos, und seine Aktion Hold fulfillment order stoppt eine Bestellung vor der Erfüllung, bis jemand den Hold entfernt. Shopify liefert fertige Flow-Vorlagen zum Zurückhalten von Bestellungen nach Risikostufe, nach Bestellwert, für Kunden mit vergangenen Chargebacks und für Kunden, die mehrere Bestellungen in 24 Stunden aufgegeben haben.",
+        "Ein einfaches Setup, das die meisten Stores betreiben können, sieht so aus:"
+      ],
+      "subsections": [
+        {
+          "heading": "Erfassung verzögern oder Versand verzögern",
+          "paragraphs": [
+            "Shopify unterstützt manuelle Zahlungserfassung, die Sie eine riskante Bestellung prüfen lässt, bevor Gelder eingezogen werden. Karteninhaber können eine Autorisierung nicht bestreiten, die Sie nie erfasst haben. Der Kompromiss ist, dass Autorisierungen ablaufen, also prüfen Sie die Erfassungsfrist bei jeder Bestellung.",
+            "Wenn Sie automatisch erfassen, hilft eine kurze Verzögerung trotzdem. Stripe schlägt vor, physische Sendungen 24 bis 48 Stunden zurückzuhalten, damit Karteninhaber eine Chance haben, Betrug zu entdecken und zu melden, bevor die Ware geht. Sie bekommen vielleicht noch den Streitfall, aber Sie behalten das Produkt."
+          ]
+        },
+        {
+          "heading": "Wann sich eine bezahlte Betrugs-App lohnt",
+          "paragraphs": [
+            "Shopifys kostenlose Fraud-Control-App fügt Regeln hinzu, um Checkouts nach E-Mail, IP-Adresse und ähnlichen Details zu blockieren. Bezahlte Dienste wie Signifyd gehen weiter und bieten eine finanzielle Garantie gegen Betrugs-Chargebacks auf den Bestellungen, die sie genehmigen, abgerechnet zusätzlich zu Ihrem Shopify-Tarif. Die ergeben Sinn, sobald manuelle Prüfung jede Woche echte Stunden frisst oder wenn Sie Waren mit hohem Wiederverkaufswert über Grenzen verkaufen. Vergleichen Sie ihre Preise gegen Ihre tatsächlichen Chargeback-Verluste, nicht nur gegen die Gebühr."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Machen Sie Ihren Abbuchungsnamen erkennbar. Nutzen Sie Ihren Store-Namen oder Ihre Domain, nicht eine juristische Einheit, von der niemand gehört hat.",
+        "Zeigen Sie Erstattungs-, Rückgabe- und Stornierungsrichtlinien beim Checkout vollständig, nicht nur als Footer-Link. Kartenaussteller können ein Kontrollkästchen ablehnen, das nur auf eine Richtlinie verlinkt.",
+        "Senden Sie E-Mails zu Bestellbestätigung, Versand und Lieferung mit Tracking, damit der Käufer eine Papierspur hat, bevor er seine Bank anruft.",
+        "Stellen Sie eine echte Kontakt-E-Mail oder einen Chat auf jede Seite und antworten Sie innerhalb eines Arbeitstages.",
+        "Erstatten Sie schnell, wenn Sie schuld sind. Eine vollständig erstattete Zahlung kann nicht bestritten werden; eine teilweise erstattete kann es, manchmal für den vollen Betrag.",
+        "Erwägen Sie für hochwertige Pakete eine Unterschrift bei Lieferung, die sowohl bei Friendly Fraud als auch bei Ansprüchen wegen Ware nicht erhalten hilft."
+      ],
+      "heading": "Wie verhindern Sie Friendly Fraud?",
+      "paragraphs": [
+        "Der meiste Friendly Fraud ist ein Käufer, der eine Belastung nicht erkennt, Sie nicht erreichen kann oder denkt, die Bank sei schneller als Ihr Rückgabeprozess. Nehmen Sie diese Gründe weg, und viele Streitfälle geschehen nie."
+      ],
+      "subsections": [
+        {
+          "heading": "Nutzen Sie Ihre Bestellhistorie als Beleg",
+          "paragraphs": [
+            "Visas Compelling Evidence 3.0-Regeln lassen Händler Friendly-Fraud-Streitfälle bei kartenlosen Bestellungen bekämpfen, indem sie frühere unbestrittene Käufe desselben Karteninhabers zeigen. Stripes Zusammenfassung verlangt zwei frühere Transaktionen, getätigt zwischen 120 und 365 Tagen vor der bestrittenen, mit übereinstimmenden Details wie IP-Adresse, Geräte-ID, E-Mail oder Lieferadresse. Sie einzureichen garantiert keinen Gewinn, aber es ist nur möglich, wenn Ihr Store Kundenkonten und Bestelldaten lange genug behält, um das Muster zu zeigen."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "Wenn wir einen Shopify-Store für Betrugskontrolle einrichten, schreiben wir die Prüfroutine auf, bevor wir irgendeine App einschalten: welche Risikostufen zurückgehalten werden, wer jeden Morgen die Hold-Warteschlange prüft, was die Bestätigungs-E-Mail sagt und welche Belege für jede Bestellung über einem festgelegten Wert gespeichert werden. Dann bauen wir die Flow-Regeln, um zu diesem Dokument zu passen. Eine schriftliche Routine überlebt Personalwechsel; Regeln, die nur in den Einstellungen einer App leben, tun es meist nicht.",
+        "title": "Aus dem Studio"
+      },
+      "definition": "Antworten Sie vor der Frist in Ihrem Shopify-Admin mit Belegen, die den konkreten Streitgrund beantworten: zuerst Nachweis der Lieferung oder Nutzung, dann die eigenen Nachrichten des Kunden, dann die Richtlinie, der er zugestimmt hat, dann unterstützender Kontext wie Bestellhistorie und Adressprüfungen.",
+      "heading": "Wie gewinnen Sie ein Chargeback auf Shopify?",
+      "paragraphs": [
+        "Diese Reihenfolge der Belege stammt aus Shopifys eigener Anleitung, und sie passt dazu, wie Aussteller eine Antwort lesen. Führen Sie mit dem stärksten direkten Nachweis und halten Sie den Rest kurz. Ein Streitfall wegen Ware nicht erhalten wird mit Tracking und Zustellbestätigung gewonnen, nicht mit einer langen Geschichte der Kundenbeziehung.",
+        "Kartenaussteller klicken keine Links, also rät Stripe, Screenshots von Tracking-Seiten statt URLs einzureichen. Beantworten Sie auch Anfragen zu 3-D-Secure-Zahlungen: Eine zu ignorieren kann zu einem Chargeback ohne Antwort führen, das Sie die Haftungsverlagerung kostet.",
+        "Akzeptieren Sie Streitfälle, die Sie nicht gewinnen können. Wenn der Käufer recht hat oder die Belege dünn sind, kostet das Bestreiten Ihr Team Zeit und ändert nichts. Protokollieren Sie stattdessen den Grund und beheben Sie die Ursache."
+      ]
+    },
+    {
+      "bullets": [
+        "Prüfen Sie das Betrugsanalyse-Panel bei jeder Bestellung vor der Erfüllung.",
+        "Schalten Sie AVS- und CVV-Betrugsfilter in Ihren Shopify-Payments-Einstellungen ein.",
+        "Installieren Sie Shopify Flow und aktivieren Sie die Hold-nach-Risikostufe-Vorlage.",
+        "Fügen Sie Holds für Kunden mit vergangenen Chargebacks und für Wiederholungsbestellungen innerhalb von 24 Stunden hinzu.",
+        "US-Stores: Bieten Sie Shop Pay an, erfüllen Sie innerhalb von 7 Tagen und fügen Sie Tracking hinzu, damit Bestellungen die Shopify-Protect-Deckung behalten.",
+        "UK- und EU-Stores: Behalten Sie den 3-D-Secure-Fluss von Shopify Payments und nehmen Sie nicht an, dass ausgenommene Zahlungen mit niedrigem Wert gedeckt sind.",
+        "Setzen Sie einen erkennbaren Abbuchungsnamen und zeigen Sie vollständige Richtlinien beim Checkout.",
+        "Versenden Sie mit Tracking und nutzen Sie Unterschrift bei Lieferung für hochwertige Bestellungen.",
+        "Erstatten Sie klaren Betrug, bevor er zu einem Streitfall wird.",
+        "Führen Sie ein Streitfall-Protokoll mit Grund, Ergebnis und Ursache und prüfen Sie es monatlich."
+      ],
+      "heading": "Eine Betrugs- und Chargeback-Checkliste für Ihren Store",
+      "paragraphs": [
+        "Arbeiten Sie diese Liste einmal durch, dann prüfen Sie Ihre Chargeback-Gründe monatlich. Wenn Sie Zahlungsanbieter wählen oder wechseln, vergleicht unser Leitfaden zu [Shopify payment gateways for the US, UK and EU](/blog/shopify-payment-gateways-us-uk-eu) die Optionen, und unser [WordPress and Shopify team](/services/wordpress-and-shopify) kann die Flow-Regeln, Checkout-Richtlinien und Betrugs-Apps für Sie einrichten."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process",
+      "label": "Shopify Help Center: Auf Chargebacks antworten und Gebühren nach Land"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shop-pay/shopify-protect/protect-order-with-shopify-protect",
+      "label": "Shopify Help Center: Eine Bestellung mit Shopify Protect schützen"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis",
+      "label": "Shopify Help Center: Betrugsanalyse"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopify Help Center: PSD2 und 3D-Secure-Checkout"
+    },
+    {
+      "href": "https://docs.stripe.com/disputes/prevention/best-practices",
+      "label": "Stripe Docs: Best Practices zur Betrugsprävention"
+    },
+    {
+      "href": "https://corporate.visa.com/en/solutions/visa-protect/insights/friendly-fraud.html",
+      "label": "Visa: Friendly Fraud erklärt"
+    }
+  ],
+  "title": "Wie Sie Shopify-Chargebacks und Betrug reduzieren (USA, UK, EU)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

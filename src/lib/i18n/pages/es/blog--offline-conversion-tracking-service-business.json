@@ -1,0 +1,247 @@
+{
+  "cta": {
+    "body": "Cuéntanos qué CRM y qué plataformas publicitarias usas. Mapearemos qué identificadores ya capturas, qué falta y la forma más sencilla de enviar los clientes potenciales cualificados y los tratos cerrados de vuelta a Google y Meta.",
+    "title": "¿Está tu gasto publicitario aprendiendo de los clientes o de los envíos de formularios?"
+  },
+  "description": "Si los tratos se cierran por teléfono o en tu CRM, Google Ads y Meta optimizan para envíos de formularios, no para clientes. Envía de vuelta a ambas plataformas los clientes potenciales cualificados y los tratos cerrados.",
+  "faqs": [
+    {
+      "a": "Es una forma de decir a Google Ads qué clics se convirtieron en negocio real después de que el cliente potencial dejó tu sitio web, como una llamada cualificada o un contrato firmado. Almacenas el ID de clic de Google o el correo y el teléfono del cliente potencial en tu CRM, y después subes el resultado. Google lo relaciona con el clic original, para que las pujas puedan favorecer las búsquedas que producen clientes en lugar de solo envíos de formularios.",
+      "q": "¿Qué es el seguimiento de conversiones offline en Google Ads?"
+    },
+    {
+      "a": "Para los anuncios de clientes potenciales con formularios instantáneos, usa la API de conversiones para CRM de Meta. Almacena el ID de cliente potencial de Meta con cada cliente potencial, y después envía un evento cada vez que el cliente potencial cambie de etapa, al menos una vez al día. Muchos CRM lo hacen mediante una integración nativa o una herramienta asociada como Zapier o Make. Meta pide al menos 200 clientes potenciales al mes para optimizar sobre una etapa del CRM.",
+      "q": "¿Cómo envío los datos del CRM de vuelta a los anuncios de Meta?"
+    },
+    {
+      "a": "Normalmente no. Google Ads, Meta y la mayoría de los CRM ya admiten conversiones offline mediante integraciones nativas, el Data Manager de Google o la API de conversiones de Meta. Las plataformas de atribución pueden añadir informes entre canales, pero el trabajo principal es capturar los ID de clic o los datos de contacto de cada cliente potencial, definir etapas claras y enviarlas de vuelta. Una herramienta de automatización puede llenar cualquier hueco entre tu CRM y las plataformas.",
+      "q": "¿Necesito una herramienta de atribución de pago para las conversiones offline?"
+    },
+    {
+      "a": "Es la importación mejorada de conversiones offline de Google. La etiqueta de Google captura el correo o el número de teléfono que una persona introduce en tu formulario de clientes potenciales, cifrado con SHA-256. Cuando ese cliente potencial convierte después, subes los mismos datos cifrados, y Google los relaciona con cuentas con sesión iniciada. La etiqueta también recoge los GCLID, y Google recomienda importar ambos. A partir de 2026, Google recomienda configurarlo a través de Data Manager.",
+      "q": "¿Qué son las conversiones mejoradas para clientes potenciales?"
+    },
+    {
+      "a": "En Google Ads, configura conversiones de llamada para las llamadas del sitio web, que muestran un número de desvío de Google en tu sitio y cuentan las llamadas más largas que una duración mínima que eliges. Para obtener mejores datos, registra cada llamada como un cliente potencial en tu CRM, haz que quien respondió la marque como cualificada o no, y envía esa etapa de vuelta a las plataformas publicitarias como una conversión offline.",
+      "q": "¿Cómo sigo los clientes potenciales por llamada telefónica desde mi sitio web?"
+    }
+  ],
+  "heading": "Seguimiento de conversiones offline para empresas de servicios",
+  "internalLinks": [
+    {
+      "label": "Cómo automatizar el seguimiento de clientes potenciales",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    { "label": "Coste de la automatización con n8n", "to": "/blog/n8n-automation-cost" },
+    {
+      "label": "Páginas de destino de Google Ads para empresas de servicios",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "¿Tu sitio web no genera clientes potenciales? Un diagnóstico",
+      "to": "/blog/website-not-generating-leads"
+    },
+    { "label": "Automatización y CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "Si los tratos se cierran por teléfono o en tu CRM, Google Ads y Meta optimizan para envíos de formularios, no para clientes. Envía de vuelta a ambas plataformas los clientes potenciales cualificados y los tratos cerrados.",
+  "keyTakeaways": [
+    "Google Ads y Meta optimizan hacia lo que informes como conversión. Informa de cada envío de formulario y encontrarán más envíos de formularios, incluidos los no cualificados.",
+    "El seguimiento de conversiones offline envía los resultados posteriores (cualificado, reservado, cerrado) desde tu CRM de vuelta a la plataforma publicitaria, relacionados por ID de clic, ID de cliente potencial de Meta o correo y teléfono cifrados.",
+    "Para Google Ads, Google ahora apunta a las conversiones mejoradas para clientes potenciales configuradas a través de Data Manager. Desde el 15 de junio de 2026, Google dice que estas subidas pasan a la API de Data Manager y están bloqueadas en la API de Google Ads.",
+    "Para los anuncios de clientes potenciales de Meta, almacena el ID de cliente potencial de Meta en tu CRM y envía los cambios de etapa a través de la API de conversiones para CRM al menos una vez al día. Meta pide al menos 200 clientes potenciales al mes.",
+    "Define primero tus etapas de clientes potenciales. La integración es la parte fácil; acordar qué significa «cualificado» es el paso que los equipos tienden a saltarse."
+  ],
+  "keywords": [
+    "offline conversion tracking for service businesses",
+    "enhanced conversions for leads",
+    "meta conversions api for crm",
+    "gclid crm tracking",
+    "hubspot google ads offline conversions",
+    "track phone call leads",
+    "improve lead quality google ads"
+  ],
+  "kind": "article",
+  "nav": "Seguimiento de conversiones offline para empresas de servicios",
+  "path": "/blog/offline-conversion-tracking-service-business",
+  "sections": [
+    {
+      "definition": "El seguimiento de conversiones offline envía los eventos que ocurren después del clic, como un cliente potencial cualificado, una consulta reservada o un contrato firmado, desde tu CRM de vuelta a Google Ads o Meta. La plataforma relaciona cada evento con la interacción publicitaria que lo inició y aprende qué búsquedas y audiencias producen clientes, no solo envíos de formularios.",
+      "heading": "¿Qué es el seguimiento de conversiones offline?",
+      "paragraphs": [
+        "Las plataformas publicitarias son muy buenas encontrando más de lo que les digas que cuenta. Si una empresa de servicios informa de cada envío de formulario como una conversión, las pujas automatizadas buscarán personas propensas a enviar formularios. Eso incluye estudiantes, personas que buscan empleo, competidores que comprueban precios y personas fuera de tu zona de servicio.",
+        "Los resultados reales ocurren después y en otro lugar: por teléfono, en una consulta, en tu CRM. A menos que esos resultados fluyan de vuelta, la plataforma nunca aprende la diferencia entre un cliente potencial que se convirtió en un caso de cinco cifras y uno que nunca respondió al teléfono.",
+        "No necesitas una plataforma de atribución separada para esto. Google Ads, Meta y la mayoría de los CRM ya tienen las piezas. El trabajo es capturar los identificadores adecuados cuando llega el cliente potencial y acordar las definiciones de etapa. Si aún no estás seguro de que tus formularios y llamadas se sigan en absoluto, empieza con nuestro [diagnostic for websites that aren't generating leads](/blog/website-not-generating-leads)."
+      ]
+    },
+    {
+      "definition": "Elige tres o cuatro etapas por las que pasa cada cliente potencial, escribe una definición de una frase para cada una y decide hacia cuál debería optimizar cada plataforma publicitaria.",
+      "heading": "Define las etapas de los clientes potenciales antes de tocar una integración",
+      "paragraphs": [
+        "El volumen importa cuando eliges la etapa principal. La documentación de Meta para la [Conversions API for CRM](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/) pide a los anunciantes que generen al menos 200 clientes potenciales al mes, que optimicen para una etapa que ocurra en un plazo de 28 días y que la tasa de conversión de esa etapa esté entre el 1% y el 40%. Si tus tratos tardan tres meses en cerrarse, «cerrado» no puede ser tu etapa de optimización de Meta, pero «cualificado» podría serlo.",
+        "Pon las definiciones por escrito y haz que ventas las acepte. Haz obligatorio el campo de etapa en el CRM, y haz que alguien lo revise cada semana. Las etapas que nadie actualiza producen pujas que aprenden la lección equivocada."
+      ],
+      "table": {
+        "caption": "Ejemplo de etapas de clientes potenciales para una empresa de servicios",
+        "headers": ["Etapa", "Definición de ejemplo", "¿Enviar a las plataformas publicitarias?"],
+        "rows": [
+          [
+            "Cliente potencial bruto",
+            "Cualquier envío de formulario, envío de anuncio de clientes potenciales o llamada más larga que tu duración mínima",
+            "Sí, como conversión secundaria para que puedas seguir viendo el volumen"
+          ],
+          [
+            "Cliente potencial cualificado",
+            "En tu zona de servicio, necesita un servicio que ofreces y es localizable",
+            "Sí; un objetivo principal práctico cuando el volumen es bajo"
+          ],
+          [
+            "Reservado",
+            "Consulta, presupuesto o cita programados",
+            "Sí, si tienes volumen suficiente"
+          ],
+          [
+            "Cerrado o ganado",
+            "Contrato firmado o factura pagada, con su valor",
+            "Sí, con el valor de conversión"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Google Ads: GCLID, conversiones mejoradas para clientes potenciales e importaciones desde el CRM",
+      "paragraphs": [
+        "Google Ads da a cada clic en un anuncio un ID de clic de Google único, o GCLID. El método clásico, descrito en la [Google's help on offline conversion imports](https://support.google.com/google-ads/answer/2998031), es guardar ese ID con el cliente potencial, y después enviarlo de vuelta con el nombre y la hora de la conversión cuando la persona convierte offline, por ejemplo al firmar un contrato.",
+        "Las conversiones mejoradas para clientes potenciales son la versión mejorada de Google. La etiqueta de Google captura la dirección de correo o el número de teléfono que una persona introduce en tu formulario y lo cifra con SHA-256. Después subes los clientes potenciales convertidos con los mismos datos, y Google los relaciona con cuentas de Google con sesión iniciada. Según la [Google's setup guide](https://support.google.com/google-ads/answer/11021502), la etiqueta también recoge los GCLID automáticamente, y Google recomienda seguir importando cualquier GCLID que ya captures junto a los datos del usuario. La configuración requiere el etiquetado automático y aceptar las políticas de datos de clientes de Google.",
+        "Google también informa de que los anunciantes que importaron datos de primera parte como el correo y el teléfono junto a los GCLID vieron un aumento medio del 10% en las conversiones en comparación con las importaciones offline estándar. Esa es la cifra de Google sobre su propio producto; trátala como una razón para probar, no como una promesa.",
+        "Dos cambios importan en 2026. Google ahora llama a Data Manager la forma más rápida de configurar o actualizar a las conversiones mejoradas para clientes potenciales, con los GCLID y los datos proporcionados por el usuario utilizables como claves de coincidencia. Y a partir del 15 de junio de 2026, Google dice que las subidas de conversiones offline y de conversiones mejoradas para clientes potenciales pasan a la API de Data Manager y están bloqueadas en la API de Google Ads, y que los tokens de desarrollador que no enviaron solicitudes entre enero y junio de 2026 no serán incluidos en la lista permitida para el acceso heredado. Si un desarrollador construyó tu script de subida sobre la API antigua, revísalo ahora.",
+        "Los CRM se conectan de diferentes maneras. Los [ad conversion events](https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account) de HubSpot sincronizan los cambios de etapa del ciclo de vida con Google Ads usando las conversiones mejoradas para clientes potenciales. A fecha de septiembre de 2026, HubSpot incluye la función en Marketing Hub Starter, Professional y Enterprise, con límites de 5, 50 y 100 eventos de conversión publicitaria respectivamente, así que no está disponible en las herramientas gratuitas.",
+        "Si conectas un CRM a través de Data Manager en cambio, conoce con qué frecuencia extrae datos. La página de ayuda de conversiones mejoradas de Google dice que para Salesforce y HubSpot, Data Manager importa los últimos 14 días de datos en la primera ejecución exitosa, y después importa los cambios informados desde la ejecución anterior cada vez. Los cambios de etapa que ocurren entre ejecuciones llegan en la siguiente."
+      ]
+    },
+    {
+      "heading": "Meta: API de conversiones para CRM y el ID de cliente potencial",
+      "paragraphs": [
+        "Para los anuncios de clientes potenciales de Meta que usan formularios instantáneos, el método de Meta es la API de conversiones para CRM. Almacenas el ID de cliente potencial de Meta con cada cliente potencial, y después envías un evento de vuelta cada vez que el cliente potencial cambia de etapa. Meta pide subidas al menos una vez al día. Si el ID de cliente potencial no está disponible, Meta acepta en cambio datos del cliente como el correo o el teléfono.",
+        "El ID de cliente potencial es un número de 15 a 17 dígitos. La [guide to finding the lead ID](https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/) de Meta enumera dónde vive: el webhook de clientes potenciales y la API Graph, y el campo ID en herramientas asociadas como Zapier, LeadsBridge y Make. La misma página dice que HubSpot Lead Sync, Zoho Social y Microsoft Dynamics 365 no admiten estos datos, así que esas configuraciones necesitan un webhook o una integración asociada para capturar el ID. Uses la herramienta que uses, asigna el ID a un campo del CRM antes de lanzar la próxima campaña de clientes potenciales.",
+        "Los tutoriales antiguos describen una API separada de conversiones offline construida en torno a conjuntos de eventos offline. La documentación para desarrolladores de Meta ahora la llama su API heredada para eventos offline y nombra la API de conversiones como el método recomendado. Si un proveedor o un tutorial aún te dice que crees un conjunto de eventos offline, está desactualizado.",
+        "Los clientes potenciales de tu propio sitio web en lugar de los formularios instantáneos son un caso diferente. Meta construyó su integración con CRM en torno a los anuncios de clientes potenciales, así que para los clientes potenciales del sitio web enviarías eventos a través de la API de conversiones estándar con los datos del cliente que recogiste. Revisa la documentación actual de Meta para la configuración de eventos antes de construir."
+      ]
+    },
+    {
+      "heading": "Llamadas telefónicas: cuenta los clientes potenciales por llamada, no los clics en tu número",
+      "paragraphs": [
+        "Para muchas empresas de servicios, los mejores clientes potenciales llaman. Un toque en un enlace de teléfono solo muestra intención. La conversión es una conversación real con alguien que necesita lo que vendes.",
+        "Google Ads puede seguir las llamadas desde tu sitio web mostrando un número de desvío de Google que sustituye a tu número en la página. Cuenta una llamada como conversión cuando dura más que una duración mínima que estableces, y ofrece una importación separada para las empresas que registran los resultados de las llamadas en otro sistema ([Google Ads Help](https://support.google.com/google-ads/answer/6095883)).",
+        "La duración de la llamada es un indicador aproximado. Una llamada de tres minutos puede ser un número equivocado con un interlocutor hablador. El patrón mejor es registrar cada llamada como un cliente potencial en el CRM, hacer que la persona que respondió la marque como cualificada o no, y dejar que esa etapa fluya de vuelta a las plataformas publicitarias como cualquier otro cliente potencial.",
+        "Las herramientas dedicadas de seguimiento de llamadas añaden grabaciones, transcripciones y números por visitante. Merece la pena considerarlas cuando el teléfono es tu canal principal. Antes de comprar una, comprueba que puede pasar el ID de clic o los datos de quien llama a tu CRM, o tendrás datos de llamadas que no podrás conectar con nada."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Antes de conectar nada, exportamos los últimos meses de clientes potenciales y comprobamos qué proporción de ellos tiene un GCLID, un ID de cliente potencial de Meta o un correo y un teléfono utilizables almacenados. Si la mayoría no los tiene, el primer trabajo es corregir la captura en los formularios y la sincronización de clientes potenciales, no construir la integración. Es un ejercicio de hoja de cálculo, y evita que alguien construya una canalización sin nada que enviar.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Usa la integración nativa de tu CRM cuando cubra ambas plataformas y las etapas que necesitas. Añade una capa de automatización solo para los huecos.",
+      "heading": "Conectarlo todo: integraciones nativas frente a n8n, Zapier o Make",
+      "paragraphs": [
+        "Un flujo típico de capa de automatización es así: cuando la etapa de un trato cambia en el CRM, el flujo lee el GCLID almacenado, el ID de cliente potencial de Meta, el correo y el teléfono. Los normaliza y los cifra donde se requiere, y después envía el evento a cada plataforma con el nombre de la etapa, la hora y el valor. Registra cada envío y alerta a una persona cuando una plataforma rechaza un evento.",
+        "Si vas por esa ruta, presupuesta el mantenimiento además de la construcción. Nuestro desglose de los [n8n automation costs](/blog/n8n-automation-cost) cubre el alojamiento y el mantenimiento. El mismo trabajo de captura también acelera tu respuesta a los clientes potenciales nuevos, lo que tratamos en [how to automate lead follow-up](/blog/automate-lead-follow-up)."
+      ],
+      "table": {
+        "caption": "Formas de enviar los resultados del CRM a Google Ads y Meta",
+        "headers": ["Opción", "Ideal para", "Cuidado con"],
+        "rows": [
+          [
+            "Integración nativa del CRM (por ejemplo, eventos de conversión publicitaria de HubSpot)",
+            "Etapas estándar del ciclo de vida enviadas a Google y Meta",
+            "Límites por nivel de plan, y qué identificadores almacena realmente el CRM"
+          ],
+          [
+            "Data Manager de Google Ads",
+            "Importaciones desde CRM y fuentes de datos compatibles, con GCLID y datos del usuario como claves de coincidencia",
+            "Las definiciones de etapa aún tienen que ser correctas en tu CRM"
+          ],
+          [
+            "Herramienta de automatización (n8n, Zapier o Make)",
+            "Identificadores que faltan, etapas personalizadas, varios CRM o herramientas de llamadas",
+            "La gestión de errores, las credenciales y la supervisión pasan a ser tu trabajo"
+          ],
+          [
+            "Código personalizado contra las API",
+            "Volumen alto o modelos de datos inusuales",
+            "El mantenimiento a medida que cambian las API, como el paso de Google en junio de 2026 a la API de Data Manager"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Conceptos básicos de privacidad y cifrado de datos",
+      "paragraphs": [
+        "Las conversiones mejoradas para clientes potenciales y la integración con CRM de Meta usan ambas datos de clientes cifrados. Cifrar con SHA-256 convierte una dirección de correo en una cadena fija que la plataforma puede comparar con sus propios registros cifrados sin recibir la dirección en claro. Normaliza antes de cifrar: recorta los espacios y pon los correos en minúsculas, y formatea los números de teléfono siempre de la misma manera, con el código de país. Un formato incoherente es una razón común de que las coincidencias fallen.",
+        "Cifrar no es anonimato. Sigues compartiendo datos personales con una plataforma publicitaria, así que tu política de privacidad debería decirlo, y deberías respetar las exclusiones. Las leyes de privacidad estatales de EE. UU. difieren, y los sectores regulados tienen límites más estrictos. Los proveedores sanitarios en particular deberían buscar asesoramiento antes de enviar nada que pudiera revelar una relación con un paciente a una plataforma publicitaria. Esta sección es información general, no asesoramiento jurídico."
+      ]
+    },
+    {
+      "heading": "Qué esperar después de cambiar",
+      "paragraphs": [
+        "Las conversiones informadas caerán cuando muevas el objetivo principal de clientes potenciales brutos a clientes potenciales cualificados, porque estás contando menos eventos, pero mejores. Avisa a quien lea el panel antes de que ocurra, y mantén los clientes potenciales brutos visibles como conversión secundaria.",
+        "Las conversiones offline también llegan tarde. Un cliente potencial que se cualifica una semana después del clic se sube una semana después, así que los días más recientes de tus informes parecerán débiles hasta que las subidas se pongan al día. Juzga el rendimiento en periodos que han tenido tiempo de madurar.",
+        "Da tiempo a las pujas automatizadas para ajustarse después de cambiar los objetivos, y evita acumular otros cambios grandes, como presupuestos o páginas de destino nuevos, encima en las mismas semanas. De otro modo no sabrás qué cambio hizo qué.",
+        "Una vez que esté en marcha, revisa tres cifras mensualmente: la proporción de clientes potenciales con un identificador utilizable, la tasa de coincidencia o de error de subida que informa cada plataforma, y el coste por cliente potencial cualificado por campaña."
+      ]
+    },
+    {
+      "bullets": [
+        "Escribe las definiciones de bruto, cualificado, reservado y cerrado, y haz obligatorio el campo de etapa en tu CRM",
+        "Confirma que el etiquetado automático está activado en Google Ads y que los GCLID o el correo y el teléfono cifrados llegan al CRM",
+        "Almacena el ID de cliente potencial de Meta para cada cliente potencial de formulario instantáneo",
+        "Sigue las llamadas del sitio web, y registra cada llamada como un cliente potencial",
+        "Crea una acción de conversión para cada etapa y elige un objetivo principal por plataforma",
+        "Conecta primero mediante una integración nativa o Data Manager, y después llena los huecos con una herramienta de automatización",
+        "Revisa cualquier script de subida personalizado frente al paso de Google a la API de Data Manager",
+        "Establece una alerta para las subidas fallidas y revisa las tasas de coincidencia mensualmente"
+      ],
+      "heading": "Una lista de verificación de configuración para tu primer mes",
+      "paragraphs": [
+        "Trabaja estos puntos en orden. Los tres primeros deciden si el resto tiene algo útil que enviar."
+      ],
+      "subsections": [
+        {
+          "heading": "Obtener ayuda con la configuración",
+          "paragraphs": [
+            "Pixel2Tech configura este tipo de canalización de CRM a anuncios como parte de nuestro [automation and CRM service](/services/automation-and-crm). Si prefieres hacerlo internamente, la lista anterior es el orden que seguiríamos. Combínala con una página de destino construida para el seguimiento desde el principio, como se trata en nuestra guía de páginas de destino de Google Ads para empresas de servicios."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://support.google.com/google-ads/answer/2998031",
+      "label": "Ayuda de Google Ads: sobre las importaciones de conversiones offline"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/11021502",
+      "label": "Ayuda de Google Ads: configurar las conversiones mejoradas para clientes potenciales"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/6095883",
+      "label": "Ayuda de Google Ads: seguimiento de llamadas a un número de teléfono en un sitio web"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/",
+      "label": "Meta for Developers: API de conversiones para CRM"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/how-to-find-the-lead-id/",
+      "label": "Meta for Developers: cómo encontrar el ID de cliente potencial de Meta"
+    },
+    {
+      "href": "https://knowledge.hubspot.com/ads/create-and-sync-ad-conversion-events-with-your-google-ads-account",
+      "label": "Base de conocimientos de HubSpot: crear y sincronizar eventos de conversión publicitaria con Google Ads"
+    }
+  ],
+  "title": "Seguimiento de conversiones offline para empresas de servicios",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
