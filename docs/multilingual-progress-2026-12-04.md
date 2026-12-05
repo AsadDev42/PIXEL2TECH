@@ -5,19 +5,19 @@
 There are 579 English source URLs: 338 non-blog URLs and 241 articles.
 English plus 9 translated languages are configured. The original 20-language objective is not complete: 10 further languages still need to be selected, configured and translated.
 
-Across the nine configured translation languages, 3609/5211 page-language combinations are present (69.3%); 1602 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
+Across the nine configured translation languages, 3753/5211 page-language combinations are present (72.0%); 1458 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
 
-| Language | Non-blog ready | Blog ready | Total ready | Missing |
-| --- | ---: | ---: | ---: | ---: |
-| Spanish (es) | 338/338 | 63/241 | 401 | 178 |
-| German (de) | 338/338 | 63/241 | 401 | 178 |
-| French (fr) | 338/338 | 63/241 | 401 | 178 |
-| Italian (it) | 338/338 | 63/241 | 401 | 178 |
-| Dutch (nl) | 338/338 | 63/241 | 401 | 178 |
-| Japanese (ja) | 338/338 | 63/241 | 401 | 178 |
-| Chinese (Hong Kong) (zh-HK) | 338/338 | 63/241 | 401 | 178 |
-| Russian (ru) | 338/338 | 63/241 | 401 | 178 |
-| Arabic (ar) | 338/338 | 63/241 | 401 | 178 |
+| Language                    | Non-blog ready | Blog ready | Total ready | Missing |
+| --------------------------- | -------------: | ---------: | ----------: | ------: |
+| Spanish (es)                |        338/338 |     79/241 |         417 |     162 |
+| German (de)                 |        338/338 |     79/241 |         417 |     162 |
+| French (fr)                 |        338/338 |     79/241 |         417 |     162 |
+| Italian (it)                |        338/338 |     79/241 |         417 |     162 |
+| Dutch (nl)                  |        338/338 |     79/241 |         417 |     162 |
+| Japanese (ja)               |        338/338 |     79/241 |         417 |     162 |
+| Chinese (Hong Kong) (zh-HK) |        338/338 |     79/241 |         417 |     162 |
+| Russian (ru)                |        338/338 |     79/241 |         417 |     162 |
+| Arabic (ar)                 |        338/338 |     79/241 |         417 |     162 |
 
 ## Current batch: 41 articles per language
 

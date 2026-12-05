@@ -1,0 +1,375 @@
+{
+  "cta": {
+    "body": "Envíanos una lista de los flujos de trabajo de los que depende tu empresa. Pixel2Tech comprobará cada uno en n8n, Make, Zapier o HighLevel, confirmará quién recibe las alertas, añadirá comprobaciones de latido para los que tocan leads y facturas, y documentará lo que hace cada uno.",
+    "title": "¿No estás seguro de que tus automatizaciones siguen funcionando?"
+  },
+  "description": "Las automatizaciones de Zapier, Make y n8n pueden detenerse sin ningún correo de error. Cómo fallan en silencio, cómo configurar alertas en cada herramienta, y una lista de auditoría y entrega de fin de año.",
+  "faqs": [
+    {
+      "a": "Compara lo que la automatización debería haber hecho con lo que ocurrió realmente. Cuenta los leads nuevos de ayer en el CRM, las facturas o las filas de la hoja y compáralos con tu rango normal, comprueba si algún flujo de trabajo se desactivó recientemente, y busca conexiones que necesiten reconexión. Una comprobación diaria de latido automatiza esto para que no dependas de darte cuenta.",
+      "q": "¿Cómo sé si mi automatización de Zapier, Make o n8n falló en silencio?"
+    },
+    {
+      "a": "Zapier desactiva un Zap cuando da error el 95 % de las veces y se ha ejecutado más de 20 veces en los últimos 7 días. Las cuentas Team y Enterprise reciben un correo y un periodo de gracia de 24 o 72 horas antes. Comprueba el historial del Zap en busca de las ejecuciones con error, corrige la causa, normalmente una conexión caducada o un campo cambiado, y después vuelve a activar el Zap.",
+      "q": "¿Por qué se desactivó mi Zap solo?"
+    },
+    {
+      "a": "Crea un flujo de trabajo que empiece con el nodo Error Trigger y envíe un mensaje a Slack, correo o SMS, y después selecciónalo en Opciones > Ajustes > Flujo de trabajo de error en cada flujo que quieras monitorizar. Solo se activa en ejecuciones automáticas, no en pruebas manuales, y puedes añadir un nodo Stop and Error para forzar un fallo cuando una ejecución no encuentra elementos.",
+      "q": "¿Cómo recibo una notificación cuando un flujo de trabajo de n8n falla?"
+    },
+    {
+      "a": "Make te envía un correo cuando un error no es gestionado por un gestor de errores y cuando un escenario se desactiva después de errores repetidos. Por defecto eso ocurre después de 3 errores consecutivos, o después del primer error en escenarios activados por webhook. Los errores atrapados por gestores de errores se convierten en advertencias o éxitos y no desactivarán el escenario, así que añade tu propia alerta en esas rutas.",
+      "q": "¿Me notifica Make cuando un escenario deja de funcionar?"
+    },
+    {
+      "a": "Acceso de propietario a cada cuenta de la plataforma a nombre de tu empresa, una lista de cuentas de aplicaciones conectadas usando inicios de sesión de la empresa, una exportación de cada flujo de trabajo, un manual de una página por automatización crítica, destinatarios de alertas actualizados y credenciales rotadas. Obtén todo antes del pago final.",
+      "q": "¿Qué debería obtener de un freelancer antes de que me entregue mis automatizaciones?"
+    }
+  ],
+  "heading": "¿Están fallando en silencio tus automatizaciones de Zapier, Make o n8n?",
+  "internalLinks": [
+    { "label": "Servicios de automatización y CRM", "to": "/services/automation-and-crm" },
+    { "label": "Cómo automatizar el seguimiento de leads", "to": "/blog/automate-lead-follow-up" },
+    { "label": "Coste de la automatización con n8n", "to": "/blog/n8n-automation-cost" },
+    {
+      "label": "Mejores sistemas, no más software",
+      "to": "/blog/better-systems-not-more-software"
+    },
+    {
+      "label": "Lista de comprobación de propiedad del sitio web",
+      "to": "/blog/website-ownership-checklist"
+    }
+  ],
+  "intro": "Las automatizaciones de Zapier, Make y n8n pueden detenerse sin ningún correo de error. Cómo fallan en silencio, cómo configurar alertas en cada herramienta, y una lista de auditoría y entrega de fin de año.",
+  "keyTakeaways": [
+    "Los fallos de automatización más caros no lanzan un error: un inicio de sesión caducado, un campo de formulario renombrado o una ejecución que no encuentra nada que procesar pueden terminar pareciendo normales mientras los leads o las facturas no van a ninguna parte.",
+    "Cada plataforma alerta de forma diferente. n8n necesita un flujo de trabajo de error que configuras tú mismo, Make envía correos ante errores no gestionados y desactiva escenarios después de fallos repetidos, Zapier envía correos por defecto y desactiva Zaps que dan error el 95 % de las veces, y los correos de error de flujo de trabajo de HighLevel están desactivados por defecto.",
+    "Las alertas de error solo cubren los fallos que la plataforma puede ver. Añade una comprobación de latido que te avise cuando falta la actividad esperada, como cero leads nuevos en un día en el que normalmente recibes diez.",
+    "Si un Zap o escenario es el único lugar donde están escritas tus reglas empresariales, escribe un manual de una página para cada automatización crítica: qué hace, quién es dueño de las cuentas, cómo saber que está funcionando y qué hacer cuando no lo está.",
+    "Pipedream ha anunciado que su producto Workflows se cierra el 31 de marzo de 2027, con los datos de Workflows eliminados para el 30 de abril de 2027, así que cualquiera que ejecute procesos empresariales allí necesita un plan de migración ahora."
+  ],
+  "keywords": [
+    "automatización falló en silencio",
+    "flujo de trabajo de error de n8n",
+    "notificación de error de escenario de Make",
+    "Zap de Zapier desactivado",
+    "monitorización de automatizaciones para pequeñas empresas",
+    "documentación de entrega de automatizaciones",
+    "fallos silenciosos de Zapier, Make y n8n"
+  ],
+  "kind": "article",
+  "nav": "Automatizaciones que fallan en silencio",
+  "path": "/blog/automations-failing-silently-audit",
+  "sections": [
+    {
+      "bullets": [
+        "Inicios de sesión caducados o revocados. Las conexiones usan tokens OAuth o claves API que pueden dejar de funcionar. La [documentación OAuth de Google](https://developers.google.com/identity/protocols/oauth2) dice que los tokens de actualización pueden dejar de funcionar cuando un usuario revoca el acceso, cuando un token no se usa durante seis meses, o cuando cambia una contraseña y el token tiene alcances de Gmail. Una app de Google Cloud con un tipo de usuario externo dejada en estado Testing obtiene tokens de actualización que caducan en 7 días, lo que merece la pena comprobar si una configuración autoalojada usa su propia app de Google.",
+        "Campos de formulario cambiados. Alguien renombra «Teléfono» a «Número móvil» o añade un nuevo campo obligatorio, y la automatización asigna un valor vacío u omite el registro.",
+        "Hojas y columnas eliminadas o renombradas. Una limpieza en Google Sheets o Airtable mueve los datos de los que el flujo lee o a los que escribe.",
+        "Webhooks que dejan de llegar. Una herramienta de formularios, un proveedor de pagos o un CRM desactiva o cambia un webhook, y un flujo que solo se ejecuta cuando es llamado simplemente nunca se ejecuta.",
+        "Límites del plan. Zapier [retiene todas las acciones](https://help.zapier.com/hc/en-us/articles/8496216132621-Zap-is-not-running) de cada Zap de la cuenta cuando alcanzas tu límite de tareas, y Make desactiva el horario de un escenario de inmediato ante un error de límite de operaciones.",
+        "Automatizaciones desactivadas después de errores repetidos. Zapier y Make desactivan los flujos que siguen fallando, lo que protege tu cuenta pero significa que nada se ejecuta hasta que alguien se da cuenta.",
+        "Ejecuciones que tienen éxito con cero elementos. Una búsqueda no encuentra nada, un filtro lo excluye todo o un activador devuelve una lista vacía, y la ejecución termina como un éxito."
+      ],
+      "definition": "Una automatización falla en silencio cuando deja de hacer su trabajo sin producir un error que nadie vea. El activador nunca se dispara, la ejecución termina sin nada que procesar, o un error es atrapado y marcado como gestionado, así que la plataforma muestra verde mientras el trabajo no se está haciendo.",
+      "heading": "¿Cómo fallan en silencio las automatizaciones?",
+      "paragraphs": [
+        "La mayoría de las pequeñas empresas se entera de la misma manera: un cliente pregunta por qué nadie le devolvió la llamada, una ejecución de facturas sale corta, o un informe de ventas muestra una semana tranquila que no fue realmente tranquila. Un punto recurrente en las comunidades r/automation y r/n8n de Reddit este otoño es que los peores fallos son los que nunca producen un error en absoluto.",
+        "Estos son los patrones detrás de la mayoría de ellos. Ninguno necesita un error en la propia automatización; algo a su alrededor cambió."
+      ],
+      "table": {
+        "caption": "Cómo se ve un fallo silencioso frente a lo que ocurrió realmente",
+        "headers": ["Lo que ves", "Lo que ocurrió realmente", "Dónde duele"],
+        "rows": [
+          [
+            "El flujo muestra «activado», sin correos de error",
+            "El webhook de la herramienta de formularios se desactivó, así que el flujo nunca se activa",
+            "Captura de leads"
+          ],
+          [
+            "Cada ejecución está en verde",
+            "Un campo renombrado significa que el número de teléfono llega vacío",
+            "Enrutamiento y seguimiento de leads"
+          ],
+          [
+            "Las ejecuciones se detuvieron hace semanas",
+            "El flujo se desactivó después de errores repetidos",
+            "Facturación y sincronización con el CRM"
+          ],
+          [
+            "Menos ejecuciones de lo habitual",
+            "Una conexión caducó y las ejecuciones están retenidas, esperando una reconexión",
+            "Cualquier cosa que use esa app"
+          ],
+          [
+            "Los reportes parecen tranquilos",
+            "La hoja de la que lee el reporte se renombró",
+            "Reportes semanales"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Una ejecución exitosa solo significa que ningún paso lanzó un error no gestionado. No significa que se crearon los registros correctos, que se notificó a la persona correcta o que se procesó algo en absoluto.",
+      "heading": "¿Por qué una ejecución en verde no significa que funcionó?",
+      "paragraphs": [
+        "Tres creencias causan la mayor parte del daño. La primera es que una ejecución en verde significa que funcionó. En Make, los gestores de errores [Skip y Resume](https://help.make.com/Overview-of-error-handling) marcan ambos la ejecución como un éxito aunque ocurrió un error; es por diseño, para que un constructor pueda mantener un escenario avanzando más allá de datos malos. En Zapier, una ejecución que se detiene porque un paso de búsqueda no encontró nada está «detenida de forma segura», y la [guía de resolución de problemas de Zapier](https://help.zapier.com/hc/en-us/articles/8496037690637-How-to-troubleshoot-errors-in-Zap-workflows) señala que las ejecuciones detenidas de forma segura no desactivarán tu Zap.",
+        "La segunda es que la plataforma te enviará un correo si se rompe. A veces lo hará, pero ¿a quién? Los correos de error van a cualquier propietario de cuenta o destinatario que se configuró, que puede ser un freelancer que se fue el año pasado. Zapier te permite fijar las notificaciones de error en Nunca. Los correos de error de flujo de trabajo de HighLevel están desactivados hasta que alguien los activa. Y Zapier dice que no enviará correos de error mientras la repetición automática sigue reintentando, lo que puede ser más de diez horas después del primer fallo.",
+        "La tercera es depender solo de las alertas de error. Una alerta de error solo puede dispararse cuando algo se ejecuta y falla. Si el activador nunca se dispara, no hay ejecución, ni error, ni correo. Por eso también necesitas una alerta ante actividad ausente, tratada abajo."
+      ]
+    },
+    {
+      "definition": "Cada plataforma tiene su propia alertación, y ninguna está configurada igual de fábrica. Comprueba quién recibe las alertas, con qué frecuencia y qué fallos están cubiertos, en cada herramienta que uses.",
+      "heading": "¿Cómo recibes una alerta cuando una automatización se rompe?",
+      "paragraphs": [
+        "Esto es lo que hace cada herramienta, según su documentación actual a fecha de octubre de 2026. Los menús se mueven, así que trata las rutas de clics como una guía y confírmalas en tu propia cuenta."
+      ],
+      "subsections": [
+        {
+          "heading": "n8n: configura un flujo de trabajo de error",
+          "paragraphs": [
+            "n8n no te alerta por defecto. Construyes un flujo de trabajo de error que empieza con el [nodo Error Trigger](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger/), haces que envíe un mensaje de Slack, correo o SMS, y después lo adjuntas a cada flujo de producción en Opciones > Ajustes > Flujo de trabajo de error. Un flujo de error puede servir a muchos flujos, y la alerta puede incluir el nombre del flujo fallido, el último nodo que se ejecutó y el mensaje de error.",
+            "Dos detalles de la documentación de n8n importan. El flujo de error no necesita estar publicado para funcionar, y no puedes probarlo ejecutando un flujo manualmente, porque el Error Trigger solo se dispara cuando una ejecución automática falla. Para atrapar el problema de cero elementos, añade una comprobación que cuente resultados y enrute a un [nodo Stop and Error](https://docs.n8n.io/flow-logic/error-handling/), que falla deliberadamente la ejecución para que tu flujo de error se dispare."
+          ]
+        },
+        {
+          "heading": "Make: gestores de errores y notificaciones de escenario",
+          "paragraphs": [
+            "Según el centro de ayuda de Make, cuando un error no es gestionado por ningún gestor de errores, [Make envía una notificación por correo](https://help.make.com/Introduction-to-errors-and-warnings), y envía otra cuando un escenario se desactiva por errores repetidos. Los [ajustes del escenario](https://help.make.com/scenario-settings) te permiten elegir cuántos errores seguidos acepta Make antes de desactivar un escenario; la visión general de gestión de errores de Make da el valor por defecto como 3.",
+            "Hay excepciones que atrapan a la gente. Un escenario que empieza con un activador instantáneo, como un webhook, se desactiva después del primer error. Los errores de validación de cuenta, límite de operaciones y límite de tamaño de datos desactivan la programación de inmediato. Las advertencias no cuentan para el límite en absoluto, y los errores atrapados por un gestor de errores se convierten en advertencias o éxitos. Si quieres un mensaje para un error gestionado, pon un módulo de Slack o correo en la ruta de gestión de errores, lo que la documentación de Make describe como un patrón válido."
+          ]
+        },
+        {
+          "heading": "Zapier: ajustes de notificación y desactivación automática",
+          "paragraphs": [
+            "Zapier [envía notificaciones de error](https://help.zapier.com/hc/en-us/articles/8496289225229-Manage-notifications-when-errors-occur-in-Zap-workflows) al correo de tu cuenta por defecto. En Ajustes > Notificaciones puedes elegir Inmediatamente, Inmediatamente y después un resumen cada hora, Resumen cada hora, o Nunca, lo que el propio Zapier no recomienda. Las reglas personalizadas por Zap están disponibles en los planes Pro, Team y Enterprise, y Zapier no envía correos de error cuando se ejecuta un gestor de errores personalizado.",
+            "Zapier desactiva un Zap cuando da error el 95 % de las veces y se ha ejecutado más de 20 veces en los últimos 7 días. Las cuentas Team reciben un correo y un periodo de gracia de 24 horas antes, y las cuentas Enterprise reciben 72 horas. Puedes elegir «Seguir ejecutando si ocurren errores» por Zap, pero entonces el Zap nunca entra en un periodo de gracia. Si la [repetición automática](https://help.zapier.com/hc/en-us/articles/19220226086797-What-is-replay) está activada, Zapier reintenta un paso fallido hasta 5 veces en unas 10 horas y media y retiene los correos de error hasta que falla el último intento."
+          ]
+        },
+        {
+          "heading": "HighLevel: correos de error de flujo y Needs Review",
+          "paragraphs": [
+            "El artículo de ayuda de HighLevel sobre [notificaciones de error en flujos de trabajo](https://help.gohighlevel.com/support/solutions/articles/155000003065-error-notifications-in-workflows) describe una pestaña Needs Review que enumera flujos con errores, enlaza a los registros de ejecución y te permite reconocer errores. Las alertas por correo se configuran en Ajustes del flujo de trabajo, están desactivadas por defecto, y están limitadas a un correo cada 24 horas. El artículo, modificado por última vez en septiembre de 2024, enumera las acciones cubiertas en la primera fase, incluyendo webhooks, código personalizado y Google Sheets, así que no asumas que cada tipo de acción reporta errores de esta manera."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Alertación de errores por defecto por plataforma (de la documentación oficial, octubre de 2026)",
+        "headers": [
+          "Plataforma",
+          "¿Alertas por defecto?",
+          "Desactivación automática",
+          "Qué configurar"
+        ],
+        "rows": [
+          [
+            "n8n",
+            "No",
+            "No cubierto en la documentación que comprobamos",
+            "Un flujo de trabajo de error con el Error Trigger, adjunto a cada flujo de producción"
+          ],
+          [
+            "Make",
+            "Correo ante errores no gestionados y ante desactivación",
+            "Después de 3 errores consecutivos por defecto; escenarios por webhook después de 1",
+            "Comprueba quién recibe los correos; añade módulos de alerta en las rutas de gestión de errores"
+          ],
+          [
+            "Zapier",
+            "Correo por cada error, al correo de la cuenta",
+            "95 % de errores con más de 20 ejecuciones en 7 días",
+            "Confirma la frecuencia y el destinatario de las notificaciones; revisa la repetición automática"
+          ],
+          [
+            "HighLevel",
+            "No, las alertas por correo están desactivadas por defecto",
+            "No cubierto en la documentación que comprobamos",
+            "Activa las alertas en Ajustes del flujo de trabajo, añade destinatarios, comprueba Needs Review semanalmente"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Elige las tres a cinco automatizaciones que te costarían dinero o clientes si se detuvieran durante una semana.",
+        "Para cada una, escribe el volumen diario o semanal normal y un umbral que nunca debería cruzarse.",
+        "Construye la comprobación fuera del flujo que vigila. Un latido que vive dentro del flujo roto se rompe con él.",
+        "Envía la alerta a un canal compartido o a dos personas con nombre, no a la persona que lo construyó.",
+        "Una vez al mes, prueba la alerta pausando un flujo no crítico y confirmando que llega el aviso."
+      ],
+      "callout": {
+        "body": "Cuando heredamos un stack de automatizaciones, lo primero que construimos no es una corrección. Es un resumen diario: un mensaje cada mañana que enumera cuántos leads, facturas y actualizaciones del CRM gestionó ayer cada flujo crítico, junto a un rango normal. Lleva una hora o dos configurarlo, y le da a todos la misma definición de normal antes de que nadie empiece a cambiar flujos.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Una comprobación de latido te alerta cuando algo que debería ocurrir no ocurre. En lugar de esperar un error, compara la actividad real con lo que esperas y te avisa cuando el número es demasiado bajo o no ha llegado nada en absoluto.",
+      "heading": "¿Qué es una comprobación de latido, y por qué la necesitas?",
+      "paragraphs": [
+        "Esta es la comprobación que atrapa el webhook que dejó de dispararse y el trabajo programado que dejó de ejecutarse en silencio. Solo necesitas unas pocas, una para cada proceso que toca dinero o clientes.",
+        "La versión más sencilla es un conteo diario. Cada mañana, un pequeño flujo programado cuenta los contactos nuevos de ayer en el CRM desde tu formulario web, las facturas creadas o las filas añadidas a tu hoja de reportes, compara el número con un mínimo, y publica el resultado en Slack o por correo. Si normalmente recibes de ocho a quince leads de formulario al día, una alerta en cero o uno es suficiente.",
+        "Para trabajos programados, un monitor basado en pings funciona bien. Servicios como [Healthchecks.io](https://healthchecks.io/docs/) te dan una URL a la que tu flujo llama cuando termina; si el ping no llega dentro del periodo esperado más un tiempo de gracia, recibes una alerta. Al monitor no le importa por qué el trabajo no se ejecutó, que es exactamente el punto."
+      ]
+    },
+    {
+      "bullets": [
+        "Propósito: una frase sobre lo que hace la automatización y por qué importa.",
+        "Activador y salidas: qué la inicia, y qué apps, hojas o registros cambia.",
+        "Reglas empresariales: cada condición en español sencillo, como reglas de enrutamiento, umbrales y excepciones.",
+        "Cuentas y responsables: qué inicio de sesión usa cada conexión, quién es dueño de esa cuenta y dónde se guardan las credenciales. Deberían ser cuentas de la empresa, no personales.",
+        "Comprobación de salud: cómo saber que está funcionando, incluyendo el volumen diario normal.",
+        "Plan de fallo: quién recibe las alertas, qué comprobar primero y cómo volver a ejecutar los elementos perdidos.",
+        "Registro de cambios: fecha, quién cambió qué, y por qué."
+      ],
+      "definition": "En muchas pequeñas empresas, el único registro de reglas como «los leads de Manchester van a Sam» o «las facturas de más de 5.000 $ necesitan aprobación» está dentro de un Zap, escenario o flujo. Si nadie puede leerlo, nadie puede cambiarlo con seguridad.",
+      "heading": "¿Dónde están escritas realmente tus reglas empresariales?",
+      "paragraphs": [
+        "Una pregunta que surge en r/automation es qué pasa cuando un Zap es el único lugar donde existe una regla. La respuesta honesta: la siguiente persona que lo toque o lo dejará solo para siempre o romperá algo. Las agencias en r/gohighlevel describen también el problema inverso, clientes que editan flujos después de la entrega sin saber lo que hacía cada paso.",
+        "Corrige esto con un manual de una página para cada automatización crítica. No necesita software especial; un documento compartido funciona. Nuestro artículo sobre [mejores sistemas sobre más software](/blog/better-systems-not-more-software) presenta el caso más amplio: el proceso debería estar claro antes de que la herramienta lo ejecute."
+      ]
+    },
+    {
+      "definition": "Una auditoría de fin de año confirma que cada automatización que toca leads, facturas, registros de clientes y reportes está funcionando, alertando a las personas correctas y siendo propiedad de tu empresa, antes de que el personal de vacaciones y el volumen de fin de año hagan los problemas más caros.",
+      "heading": "Lista de comprobación de auditoría de automatizaciones de fin de año",
+      "paragraphs": [
+        "Haz esto en octubre o a principios de noviembre. Los equipos se reducen durante las vacaciones, la facturación y los reportes de fin de año dependen de datos limpios, y el historial de ejecuciones no dura para siempre: Zapier dice que solo puede [garantizar 60 días de datos de ejecución de Zaps](https://help.zapier.com/hc/en-us/articles/8496291148685), así que un hueco de principios de otoño pronto puede ser imposible de rastrear."
+      ],
+      "subsections": [
+        {
+          "heading": "Comprueba también mientras estás ahí",
+          "paragraphs": [
+            "Busca conexiones marcadas como caducadas o que necesitan reconexión, flujos desactivados en los últimos 90 días, uso del plan cerca de su límite, y cualquier automatización ejecutándose en una cuenta personal. Si el enrutamiento de leads es el punto débil, nuestra guía para [automatizar el seguimiento de leads](/blog/automate-lead-follow-up) cubre cómo debería comportarse un flujo bien construido."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Auditoría de fin de año por proceso empresarial",
+        "headers": ["Proceso", "Prueba", "Buena respuesta", "Señal de alarma"],
+        "rows": [
+          [
+            "Captura de leads",
+            "Envía un lead de prueba real a través de cada formulario, formulario de anuncio y widget de chat",
+            "Llega al CRM en minutos, asignado a la persona correcta, con cada campo rellenado",
+            "Campos que faltan, responsable equivocado, o no llega nada"
+          ],
+          [
+            "Seguimiento de leads",
+            "Comprueba que el correo o SMS de primer toque fue a tu lead de prueba",
+            "Enviado a tiempo desde una cuenta de la empresa",
+            "Secuencia pausada, o enviada desde la bandeja de un antiguo empleado"
+          ],
+          [
+            "Facturación",
+            "Compara las facturas del mes pasado creadas por automatización con los pedidos o trabajos cerrados",
+            "Los conteos coinciden, o cada diferencia está explicada",
+            "Huecos o duplicados sin explicar"
+          ],
+          [
+            "Sincronización con el CRM",
+            "Cambia un registro de prueba en un sistema y comprueba el otro",
+            "La actualización aparece con los mismos valores",
+            "Sincronización unidireccional que nadie conocía, o datos obsoletos"
+          ],
+          [
+            "Reportes",
+            "Compara las cifras del panel de una semana con los sistemas fuente",
+            "Los números se reconcilian dentro de un margen conocido",
+            "Una línea plana donde los datos dejaron de llegar"
+          ],
+          [
+            "Alertación",
+            "Enumera quién recibe los correos de error de cada plataforma",
+            "Personal actual o una bandeja compartida",
+            "Un freelancer, un antiguo empleado o nadie"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Acceso de administrador o propietario a cada cuenta de la plataforma de automatización, a nombre de la empresa y en un correo de la empresa.",
+        "Una lista de cada cuenta de app conectada, con confirmación de que cada conexión usa un inicio de sesión de la empresa, no el personal del constructor.",
+        "Una exportación o copia de cada definición de flujo, donde la plataforma admita una, guardada en una carpeta de la empresa.",
+        "El manual de cada automatización crítica, como se describe arriba.",
+        "Destinatarios de alertas actualizados al personal actual o a una bandeja compartida.",
+        "Una grabación de recorrido que muestre una ejecución de prueba de cada flujo crítico.",
+        "Claves API y credenciales rotadas después de la entrega, para que el acceso antiguo deje de funcionar."
+      ],
+      "definition": "Una entrega está completa cuando tu empresa es dueña de cada cuenta en la que se ejecutan las automatizaciones, otra persona puede leer y volver a ejecutar cada flujo, y las alertas van a personas que siguen trabajando contigo.",
+      "heading": "¿Qué debería incluir una entrega cuando el constructor se va?",
+      "paragraphs": [
+        "Una pregunta común en r/nocode es cuál debería ser la entrega mínima cuando la persona que construyó todo se va. Pide esto antes del pago final, o antes del último día de un empleado:"
+      ],
+      "subsections": [
+        {
+          "heading": "Si tus automatizaciones se ejecutan en Pipedream",
+          "paragraphs": [
+            "La propia documentación de Pipedream indica ahora que [Pipedream Workflows y String se cerrarán el 31 de marzo de 2027](https://pipedream.com/docs/workflows). Workflows está en modo de mantenimiento, sin nuevos registros ni funciones, y todos los datos de Workflows, incluyendo las credenciales y los tokens OAuth de las cuentas conectadas, se eliminarán permanentemente para el 30 de abril de 2027. Pipedream Connect no se ve afectado.",
+            "Pipedream ha añadido una [herramienta de exportación](https://pipedream.com/docs/workflows/export-workflows) que descarga los flujos de cada proyecto como JSON, un proyecto a la vez; su documentación señala que tu plan debe incluir File Stores. La exportación es un registro de lo que se construyó, no una copia en funcionamiento, así que planifica la reconstrucción en otra plataforma. Nuestro desglose de [costes de automatización con n8n](/blog/n8n-automation-cost) compara el alojamiento y el mantenimiento si estás ponderando n8n frente a Zapier o Make."
+          ]
+        },
+        {
+          "heading": "Sé dueño de las cuentas, no solo de los flujos",
+          "paragraphs": [
+            "La misma regla se aplica a tu sitio web, dominio y analíticas. Nuestra [lista de comprobación de propiedad del sitio web](/blog/website-ownership-checklist) cubre las cuentas que tienden a terminar a nombre de un desarrollador."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Cuándo deberías pedir ayuda?",
+      "paragraphs": [
+        "Pide ayuda ahora si no puedes iniciar sesión en la plataforma en la que se ejecutan tus automatizaciones, si los correos de error van a alguien que se ha ido, o si tu auditoría encontró un proceso que se detuvo y nadie sabe cuándo. Esos son los casos en los que cada semana cuesta leads o ingresos.",
+        "Si todo funcionó bien pero nadie pudo responder a las preguntas del manual, el trabajo es documentación y monitorización en lugar de reconstrucción. Eso suele ser un proyecto corto con un retorno largo.",
+        "El [equipo de Automatización y CRM](/services/automation-and-crm) de Pixel2Tech audita configuraciones de n8n, Make, Zapier y HighLevel, añade flujos de error y comprobaciones de latido, y escribe los manuales para que tu equipo no dependa de un solo constructor. Puedes ver ejemplos de este tipo de trabajo en nuestro [portafolio de IA y automatización](/portfolio?category=ai-automation)."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger/",
+      "label": "Documentación de n8n: nodo Error Trigger"
+    },
+    {
+      "href": "https://docs.n8n.io/flow-logic/error-handling/",
+      "label": "Documentación de n8n: gestión de errores"
+    },
+    {
+      "href": "https://help.make.com/Introduction-to-errors-and-warnings",
+      "label": "Centro de ayuda de Make: introducción a errores y advertencias"
+    },
+    {
+      "href": "https://help.make.com/Overview-of-error-handling",
+      "label": "Centro de ayuda de Make: visión general de la gestión de errores"
+    },
+    {
+      "href": "https://help.make.com/scenario-settings",
+      "label": "Centro de ayuda de Make: ajustes del escenario"
+    },
+    {
+      "href": "https://help.zapier.com/hc/en-us/articles/8496289225229-Manage-notifications-when-errors-occur-in-Zap-workflows",
+      "label": "Centro de ayuda de Zapier: gestionar notificaciones cuando ocurren errores en flujos Zap"
+    },
+    {
+      "href": "https://help.zapier.com/hc/en-us/articles/8496216132621-Zap-is-not-running",
+      "label": "Centro de ayuda de Zapier: el Zap no se está ejecutando"
+    },
+    {
+      "href": "https://help.zapier.com/hc/en-us/articles/19220226086797-What-is-replay",
+      "label": "Centro de ayuda de Zapier: ¿qué es la repetición?"
+    },
+    {
+      "href": "https://help.gohighlevel.com/support/solutions/articles/155000003065-error-notifications-in-workflows",
+      "label": "Portal de soporte de HighLevel: notificaciones de error en flujos de trabajo"
+    },
+    {
+      "href": "https://developers.google.com/identity/protocols/oauth2",
+      "label": "Google para desarrolladores: usar OAuth 2.0 para acceder a las API de Google"
+    },
+    {
+      "href": "https://pipedream.com/docs/workflows",
+      "label": "Documentación de Pipedream: Workflows y String se cierran el 31 de marzo de 2027"
+    }
+  ],
+  "title": "¿Automatizaciones que fallan en silencio? Auditoría de Zapier, Make y n8n",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
