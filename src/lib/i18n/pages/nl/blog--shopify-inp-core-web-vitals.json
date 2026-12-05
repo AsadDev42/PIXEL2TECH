@@ -1,0 +1,277 @@
+{
+  "cta": {
+    "body": "Vertel ons welk paginatype INP faalt in uw Shopify-rapport. Wij traceren de trage interacties, testen app-embeds op een duplicaatthema en geven u een gerangschikte lijst met fixes voordat er iets verandert op uw live winkel.",
+    "title": "Wilt u weten welke app uw tikken vertraagt?"
+  },
+  "description": "INP is de Core Web Vital die app-zware Shopify-winkels vaak falen. Lees Shopify's prestatierapport, traceer trage tikken naar hun scripts en herstel de oorzaak.",
+  "faqs": [
+    {
+      "a": "Google beoordeelt INP van 200 milliseconden of minder als goed, 201 tot 500 milliseconden als verbetering nodig hebbend, en alles boven 500 milliseconden als slecht, gemeten op het 75e percentiel van bezoeken. Shopify's webprestatierapport gebruikt dezelfde aanpak met het 75e percentiel en labelt elke metric als Good, Moderate of Poor. Streef naar Good op product-, collectie- en winkelwagentjepagina's, omdat shoppers daar het meest tikken.",
+      "q": "Wat is een goede INP-score voor een Shopify-winkel?"
+    },
+    {
+      "a": "De PageSpeed Insights-score komt van Lighthouse, een labtest die één paginalading simuleert op een mid-tier telefoon via een mobiel netwerk. Uw echte bezoekers hebben mogelijk snellere apparaten en verbindingen, dus de winkel kan snel aanvoelen terwijl de labscore er slecht uitziet. Het omgekeerde gebeurt ook. Gebruik Shopify's webprestatierapport, dat is opgebouwd uit echte bezoeken, om te beslissen wat u herstelt.",
+      "q": "Waarom is mijn Shopify PageSpeed-score laag wanneer mijn winkel snel laadt?"
+    },
+    {
+      "a": "Sommige doen specifieke taken goed, zoals afbeeldingen comprimeren. All-in-one 'booster'-apps zijn riskanter: ze voegen hun eigen script toe, en sommige stellen andere scripts uit tot de eerste tik, wat een labscore kan verhogen terwijl het werk verplaatst naar de interacties die INP meet. Test elke snelheidsapp op een duplicaatthema en beoordeel hem op veldgegevens over meerdere weken, niet op één PageSpeed-run.",
+      "q": "Werken Shopify-apps voor snelheidsoptimalisatie echt?"
+    },
+    {
+      "a": "Er is geen universele lijst, omdat de impact afhangt van hoe elke app is gebouwd en waar hij draait. Apps die JavaScript laden op elke pagina kosten doorgaans het meest: live chat, reviewwidgets, upsell- en cross-sell-popups, personalisatietools en zware trackingtags. Meet uw eigen winkel door app-embeds één voor één uit te schakelen op een duplicaatthema en dezelfde interactie te herhalen.",
+      "q": "Welke Shopify-apps vertragen een winkel het meest?"
+    },
+    {
+      "a": "Google zegt dat Core Web Vitals worden gebruikt door zijn rankingsystemen, maar goede scores garanderen geen toprankings, en het zal nog steeds de meest relevante pagina tonen, zelfs wanneer de pagina-ervaring slecht is. Behandel INP als een tiebreaker voor zoeken en een echte factor voor conversies: een trage variantkiezer of winkelwagentje-lade kost verkopen, of hij rankings beweegt of niet.",
+      "q": "Hebben Core Web Vitals invloed op Shopify SEO-rankings?"
+    }
+  ],
+  "heading": "Shopify INP: slaag voor Core Web Vitals wanneer apps uw winkel vertragen",
+  "internalLinks": [
+    {
+      "label": "Verwijder achtergebleven Shopify-appcode",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Veelvoorkomende Shopify-problemen en oplossingen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Themaaanpassing vs maatwerkthema",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Shopify ADA-compliancechecklist",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "WordPress- & Shopify-diensten",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "INP is de Core Web Vital die app-zware Shopify-winkels vaak falen. Lees Shopify's prestatierapport, traceer trage tikken naar hun scripts en herstel de oorzaak.",
+  "keyTakeaways": [
+    "INP (Interaction to Next Paint) meet hoe snel een pagina reageert op klikken, tikken en toetsaanslagen. Google beoordeelt 200 ms of minder op het 75e percentiel als goed en alles boven 500 ms als slecht.",
+    "Beoordeel uw winkel op Shopify's webprestatierapport, dat echte bezoekersgegevens gebruikt, niet op de PageSpeed Insights-score, die afkomstig is van één gesimuleerde Lighthouse-lading en INP helemaal niet kan meten.",
+    "Shopify's eigen richtlijnen zeggen dat een slechte INP-score hoogstwaarschijnlijk te veel JavaScript betekent van uw thema, uw apps of uw tagmanager.",
+    "Vind de oorzaak eerst per paginatype, neem daarna de trage interactie op in Chrome DevTools en schakel app-embeds één voor één uit op een duplicaatthema.",
+    "Een app voor 'snelheidsboost' is meer JavaScript. Het verwijderen of vervangen van een zware app helpt INP meestal meer dan er nog een toevoegen."
+  ],
+  "keywords": [
+    "shopify inp",
+    "shopify core web vitals",
+    "shopify interaction to next paint",
+    "shopify web performance report",
+    "shopify store slow apps",
+    "shopify pagespeed score low",
+    "do shopify speed apps work"
+  ],
+  "kind": "article",
+  "nav": "Shopify INP: slaag voor Core Web Vitals wanneer apps uw winkel vertragen",
+  "path": "/blog/shopify-inp-core-web-vitals",
+  "sections": [
+    {
+      "definition": "Interaction to Next Paint (INP) is de Core Web Vital die responsiviteit meet: de vertraging tussen de klik, tik of toetsaanslag van een shopper en het volgende frame dat de browser schildert. Google beoordeelt een INP van 200 milliseconden of minder als goed en boven 500 milliseconden als slecht, gemeten op het 75e percentiel van paginabezoeken.",
+      "heading": "Wat is INP, en waarom worstelen Shopify-winkels ermee?",
+      "paragraphs": [
+        "INP verving First Input Delay (FID) als Core Web Vital op 12 maart 2024, volgens [Google's aankondiging op web.dev](https://web.dev/blog/inp-cwv-march-12). FID timede alleen de vertraging voordat de eerste interactie werd afgehandeld. INP kijkt naar elke klik, tik en toetsaanslag tijdens een bezoek en rapporteert de traagste, waarbij één uitschieter per 50 interacties wordt genegeerd.",
+        "Elke interactie heeft drie delen. Inputvertraging is het wachten voordat uw code begint te draaien, meestal omdat de hoofdthread van de browser bezig is met iets anders. Verwerkingstijd is uw event handlers die draaien. Presentatievertraging is de browser die de lay-out herberekent en het resultaat schildert. Een trage tik kan uit elk van de drie komen.",
+        "Scrollen en hoveren tellen niet. Daarom kan een winkel soepel scrollen en toch INP falen: het probleem duikt op wanneer iemand op een maatswatch tikt, de winkelwagentje-lade opent of een filter toepast.",
+        "Shopify-winkels zijn vooral blootgesteld, omdat elke app die u installeert JavaScript kan toevoegen aan elke pagina. Shopify's helpcenter zegt dat wanneer INP slecht is, de meest waarschijnlijke oorzaak te veel JavaScript is van themacode, app-code of code van derden en tagmanager. Elk extra script concurreert om dezelfde hoofdthread die de tik van uw shopper nodig heeft."
+      ]
+    },
+    {
+      "definition": "Shopify's webprestatierapport toont echte bezoekersgegevens op het 75e percentiel. De prestatie-score van PageSpeed Insights is een Lighthouse-labtest van één gesimuleerde paginalading. Voor klanten en voor Google zijn de echte bezoekersgegevens het cijfer om te herstellen.",
+      "heading": "Shopify's webprestatierapport vs PageSpeed Insights: welk cijfer telt?",
+      "paragraphs": [
+        "U vindt het rapport onder Analytics > Reports in uw Shopify-admin, of vanuit de prestatie-samenvatting op de pagina Themes. Per september 2026 beoordeelt het LCP, INP en CLS als Good, Moderate of Poor, dekt het de laatste 90 dagen en kan het tot 36 uur achterlopen. U kunt het uitsplitsen per paginatype, individuele pagina-URL en apparaattype.",
+        "De grafieken in de tijd dragen genummerde annotaties voor events zoals app-installaties, thema-updates en nieuwe code. Als INP slechter werd in de week dat u een nieuwe upsell-app installeerde, zal de grafiek het meestal tonen.",
+        "PageSpeed Insights mengt twee verschillende dingen. De bovenste sectie toont veldgegevens van het Chrome User Experience Report (CrUX), een voortschrijdende steekproef van 28 dagen van echte Chrome-gebruikers. De grote prestatie-score eronder komt van Lighthouse, dat volgens [Google's documentatie over PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about) een mid-tier telefoon op een mobiel netwerk simuleert. Een labtest tikt nergens op, dus hij rapporteert Total Blocking Time als plaatsvervanger in plaats van INP te meten.",
+        "Shopify's cijfers kunnen ook verschillen van CrUX, omdat Shopify gegevens verzamelt van alle Chromium-browsers en Firefox, terwijl CrUX alleen Chrome-gebruikers dekt die zich hebben aangemeld. Dus 'mijn PageSpeed-score is laag maar de winkel voelt snel' en 'mijn PageSpeed-score is 90 maar INP is slecht' zijn beide mogelijk. Herstel wat echte bezoekers ervaren."
+      ],
+      "table": {
+        "caption": "Waar elk snelheidscijfer vandaan komt (per september 2026)",
+        "headers": ["Bron", "Gegevenstype", "Wiens ervaring", "Meet INP?", "Beste gebruik"],
+        "rows": [
+          [
+            "Shopify webprestatierapport",
+            "Veld (echte bezoekers)",
+            "Uw bezoekers op Chromium-browsers en Firefox, laatste 90 dagen",
+            "Ja",
+            "Trends volgen, paginatypen en annotaties van app-installaties"
+          ],
+          [
+            "Veldsectie van PageSpeed Insights",
+            "Veld (CrUX)",
+            "Aangemelde Chrome-gebruikers, voortschrijdende 28 dagen",
+            "Ja, waar Google genoeg gegevens heeft",
+            "Zien wat Google's publieke dataset toont"
+          ],
+          [
+            "Prestatie-score van PageSpeed Insights",
+            "Lab (Lighthouse)",
+            "Eén gesimuleerde lading op een mid-tier telefoonprofiel",
+            "Nee, gebruikt in plaats daarvan Total Blocking Time",
+            "Laadproblemen debuggen en voor en na vergelijken"
+          ],
+          [
+            "Performance-paneel van Chrome DevTools",
+            "Lokaal",
+            "U, op uw eigen apparaat, met optionele CPU-throttling",
+            "Ja, voor interacties die u uitvoert",
+            "Het exacte script achter een trage tik vinden"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Filter Shopify's rapport op paginatype en noteer welke templates Moderate of Poor zijn voor INP.",
+        "Controleer de grafiekannotaties op app-installaties of thema-updates rond de datum waarop INP slechter werd.",
+        "Schrijf de exacte interactie op die traag aanvoelt: 'kies de tweede maat', 'open de winkelwagentje-lade', 'pas het kleurfilter toe'.",
+        "Neem die interactie op in het Performance-paneel van DevTools met CPU-throttling aan.",
+        "Vermeld de scriptbestanden die werk doen tijdens de interactie en koppel elk aan een app, het thema of uw tagmanager.",
+        "Dupliceer het thema en schakel app-embeds één voor één uit, en herhaal dezelfde interactie na elke wijziging."
+      ],
+      "callout": {
+        "body": "Voordat wij code veranderen op een trage winkel, schrijven we een kort 'interactiescript': open dit product, kies de tweede maat, voeg toe aan winkelwagentje, open de lade, verander de hoeveelheid. We voeren precies die tikken uit, op dezelfde throttling-instelling, na elke wijziging. Als het cijfer verbetert, weten we dat het de wijziging is en niet de manier waarop iemand tikte.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Werk van breed naar smal: vind het paginatype met slechte INP in Shopify's rapport, reproduceer de trage interactie in Chrome DevTools en test daarna app-embeds één voor één op een duplicaatthema.",
+      "heading": "Hoe vindt u wat tikken traag maakt op uw winkel?",
+      "paragraphs": [
+        "Begin in het webprestatierapport met de weergave per paginatype. Als INP Good is op de homepage maar Poor op productpagina's, kijk dan naar wat alleen daar draait: variantkiezers, afbeeldingsgalerijen, reviewwidgets, blokken met 'vaak samen gekocht'. Als collectiepagina's het probleem zijn, kijk dan naar filters en quick-add-knoppen.",
+        "Reproduceer het daarna. Open een productpagina in Chrome, open DevTools en ga naar het Performance-paneel. Volgens [Chrome's DevTools-documentatie](https://developer.chrome.com/docs/devtools/performance/overview) toont het paneel uw lokale INP terwijl u interageert, vermeldt het elke vastgelegde interactie en kan het uw lokale cijfers vergelijken met veldgegevens van echte gebruikers. Schakel CPU-throttling in, zodat uw laptop zich meer gedraagt als een mid-range telefoon, en neem daarna een trace op terwijl u de trage interactie herhaalt.",
+        "Kijk in de trace naar de hoofdthread tijdens de interactie en noteer uit welke scriptbestanden de lange werkblokken komen. Veel app-scripts laden van het eigen domein van de app-leverancier, wat u vertelt welke app u moet testen. Controleer voor scripts die worden geserveerd vanaf Shopify's CDN het bestandspad en de kolom Initiator in het tabblad Network om uit te zoeken welke app of welk themabestand ze aanvroeg.",
+        "Isoleer ten slotte apps. Dupliceer uw thema (Online Store > Themes > Duplicate), open de kopie in de thema-editor en schakel app-embeds één voor één uit vanuit het paneel App embeds. Preview de kopie en herhaal dezelfde interactie na elke wijziging. Onthoud dat een duplicaatthema alleen code op themaniveau isoleert: apps die via andere routes laden, zullen nog steeds draaien in de preview."
+      ]
+    },
+    {
+      "definition": "De gebruikelijke verdachten zijn de interacties die shoppers het meest gebruiken, zoals winkelwagentje-lades, variantkiezers en collectiefilters, plus widgets van derden zoals chat, reviews en upsells die JavaScript laden op elke pagina.",
+      "heading": "Welke Shopify-functies en apps veroorzaken meestal slechte INP?",
+      "paragraphs": [
+        "Google's richtlijnen over het optimaliseren van INP leggen de mechanica uit. Scripts die nog steeds laden en evalueren, creëren lange taken die de tik van een shopper vertragen. Event handlers die te veel werk doen, blokkeren de volgende paint. Zeer grote pagina's maken elke her-rendering duurder. De meeste Shopify INP-problemen zijn een van deze drie in een winkelspecifieke vorm.",
+        "De onderstaande tabel vermeldt de patronen die we eerst controleren. Het zijn startpunten voor uw eigen trace, geen oordeel over een bepaalde app."
+      ],
+      "table": {
+        "caption": "Veelvoorkomende INP-probleemplekken op Shopify en wat te controleren",
+        "headers": ["Interactie", "Wat er vaak misgaat", "Wat te controleren of te veranderen"],
+        "rows": [
+          [
+            "De winkelwagentje-lade openen of bijwerken",
+            "De hele lade rendert opnieuw, en upsell- of gratis-verzending-apps herberekenen bij elke klik",
+            "Toon eerst de visuele verandering, haal daarna op en herbereken; beperk hoeveel apps luisteren naar winkelwagentjeveranderingen"
+          ],
+          [
+            "Een variant of swatch kiezen",
+            "Prijs, afbeeldingen, beschikbaarheid, URL en meerdere app-widgets werken allemaal bij in één lange handler",
+            "Werk eerst bij wat de shopper ziet en stel de rest uit; controleer productpagina's met veel varianten"
+          ],
+          [
+            "Een collectiefilter toepassen",
+            "Het hele productraster wordt vervangen op een lange, zware pagina",
+            "Toon minder producten per pagina en houd productkaarten slank"
+          ],
+          [
+            "Ergens op tikken terwijl de pagina laadt",
+            "Chat-, review- en personalisatiescripts die tegelijkertijd evalueren",
+            "Laad chat op intentie (een placeholder-knop) en laad reviews wanneer ze in beeld scrollen"
+          ],
+          [
+            "Elke klik op de pagina",
+            "Tagmanager-tags die afvuren op klik-events",
+            "Controleer de container en verwijder ongebruikte of laagwaardige tags"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Fixes die werken: minder JavaScript, later JavaScript, lichter JavaScript",
+      "paragraphs": [
+        "Shopify's advies is om elke geïnstalleerde app en elk stuk code van derden te evalueren, en het alleen te behouden als het genoeg waarde creëert om de prestatiekosten te compenseren. In de praktijk betekent dat drie soorten fixes, in deze volgorde.",
+        "Minder: verwijder apps die u niet gebruikt en schakel app-embeds uit die niet op elke pagina hoeven te staan. Waar een app een app-blok aanbiedt, plaats het alleen op de templates die het nodig hebben. Shopify beveelt ook aan uw tagmanager te controleren en ongebruikte of laagwaardige tags te verwijderen.",
+        "Later: alles wat de shopper in de eerste seconden niet nodig heeft, zoals chat, reviewcarrousels en sociale feeds, kan laden wanneer het in beeld scrollt of wanneer iemand erom vraagt. Voor uw eigen themacode beveelt Google's [INP-optimalisatiegids](https://web.dev/articles/optimize-inp) aan om zo weinig mogelijk werk te doen binnen event handlers en toe te geven aan de hoofdthread, zodat de visuele update schildert voordat het achtergrondwerk doorgaat.",
+        "Lichter: kleinere pagina's renderen sneller opnieuw. Shopify beveelt aan niet te veel secties op een template te stapelen, en Google merkt op dat renderwerk groeit naarmate de paginagrootte groeit. Als het thema zelf het knelpunt is, is het misschien tijd om [themaaanpassing met een maatwerkthema](/blog/shopify-theme-customization-vs-custom-theme) te vergelijken.",
+        "Wanneer u een vervangende app kiest, zijn de [Built for Shopify-vereisten](https://shopify.dev/docs/apps/launch/built-for-shopify/requirements) een nuttig filter. Per september 2026 zeggen ze dat een app de Lighthouse-prestatie-score van een storefront niet met meer dan tien punten mag verminderen, en dat online winkel-apps thema-app-extensies moeten gebruiken in plaats van themabestanden te bewerken."
+      ]
+    },
+    {
+      "heading": "Waarom apps voor 'snelheidsboost' dingen erger kunnen maken",
+      "paragraphs": [
+        "Snelheidsapps variëren van echt nuttige afbeeldingscompressie tot all-in-one 'booster'-tools. De tweede groep heeft een basisprobleem: het is nog een app, met zijn eigen script, die op elke pagina draait.",
+        "Sommige van deze tools werken door andere scripts uit te stellen tot de eerste scroll of tik van de shopper. Dat kan een Lighthouse-score verhogen, omdat de labtest nooit met de pagina interageert. Maar het verplaatst ook al dat uitgestelde werk naar het moment dat een echte shopper tikt, wat precies is wat INP meet.",
+        "Het stapelen van twee tools die elk proberen te controleren wanneer scripts laden, kan ook conflicten veroorzaken, zoals scripts die twee keer draaien of functies die nooit starten. Als u er een probeert, test hem dan op een duplicaatthema, meet INP met hetzelfde interactiescript voor en na, en kijk daarna enkele weken naar Shopify's veldgegevens. Een betere labscore op dag één bewijst heel weinig."
+      ]
+    },
+    {
+      "heading": "Achtergebleven code van verwijderde apps: een snelle controle",
+      "paragraphs": [
+        "Het verwijderen van een app verwijdert zijn code niet altijd. Shopify's helpcenter bevestigt dat sommige apps code toevoegen aan uw thema die niet automatisch wordt verwijderd. Die code kan scripts blijven laden voor een dienst waarvoor u niet langer betaalt.",
+        "Een snelle controle: open uw storefront met het tabblad Network van DevTools gefilterd op JavaScript, herlaad en vermeld elk domein van derden. Elk domein dat u niet kunt koppelen aan een app die u nog steeds gebruikt, is een spoor. Doorzoek daarna uw themacode op de naam van die app. De volledige procedure, inclusief hoe u hem veilig verwijdert, staat in onze gids over [het verwijderen van achtergebleven Shopify-appcode](/blog/remove-leftover-shopify-app-code).",
+        "Eén datum om te noteren: volgens Shopify's ontwikkelaars-changelog is Shopify per september 2026 van plan te stoppen met het injecteren van legacy storefront-scripttags op 1 maart 2027. Apps die er nog steeds op vertrouwen, zullen moeten verhuizen naar app-embeds of webpixels."
+      ]
+    },
+    {
+      "bullets": [
+        "LCP: optimaliseer hero- en productafbeeldingen of toon er minder van. Shopify's afbeeldings-CDN past afbeeldingen aan en comprimeert ze, dus upload een verstandig bronbestand en laat het thema de juiste grootte aanvragen.",
+        "LCP: als de pagina leeg blijft en daarna in één keer verschijnt, suggereert Shopify DevTools te gebruiken om de traag ladende scripts te vinden die hem ophouden.",
+        "LCP: houd het aantal secties op belangrijke templates laag, zoals Shopify aanbeveelt.",
+        "CLS: vergelijk het rapport voor en na het inschakelen van thema-animaties of paginaovergangen; Shopify merkt op dat animaties pagina's kunnen vertragen.",
+        "CLS: reserveer ruimte voor app-widgets zoals reviewsterren, badges en aankondigingsbalken, zodat ze content niet naar beneden duwen wanneer ze laden.",
+        "Alle drie: als u op een oud thema zit, wijst Shopify naar zijn huidige gratis thema's, waaronder de Horizon-familie, als geoptimaliseerd voor prestaties (per september 2026)."
+      ],
+      "heading": "LCP- en CLS-quick wins terwijl u toch bezig bent",
+      "paragraphs": [
+        "Google's doelen voor de andere twee Core Web Vitals zijn een LCP (Largest Contentful Paint) binnen 2.5 seconden en een CLS (Cumulative Layout Shift) onder 0.1. Shopify's rapport volgt beide naast INP, dus controleer ze terwijl u de trace open heeft."
+      ]
+    },
+    {
+      "bullets": [
+        "Open Shopify's webprestatierapport, filter op paginatype en noteer elk template dat van Good naar Moderate of Poor bewoog.",
+        "Koppel elke daling aan de grafiekannotaties: app-installaties, thema-updates en nieuwe code.",
+        "Voer uw interactiescript uit op product, collectie en winkelwagentje met DevTools-throttling aan.",
+        "Bekijk de app-lijst en verwijder alles wat niemand in de afgelopen maand heeft gebruikt, en ruim daarna zijn code op.",
+        "Controleer de tagmanager-container met wie marketingtags bezit.",
+        "Noteer vóór het installeren van een nieuwe app een baseline; vergelijk een week later INP voor de paginatypen die hij aanraakt.",
+        "Houd een wijzigingslogboek van één regel bij (datum, wijziging, wie), zodat de volgende vertraging een voor de hand liggende verdachte heeft."
+      ],
+      "callout": {
+        "body": "Bij Pixel2Tech voert ons [WordPress- & Shopify-team](/services/wordpress-and-shopify) dit soort audit uit op een duplicaatthema, zodat er niets verandert op uw live winkel totdat een fix is bewezen. Breng uw cijfers per paginatype mee uit Shopify's rapport en de interactie die het traagst aanvoelt.",
+        "title": "Hulp nodig?"
+      },
+      "heading": "Een maandelijkse prestatieroutine voor uw winkel",
+      "paragraphs": [
+        "INP breekt zelden in één keer. Het kruipt omhoog naarmate apps, tags en secties zich opstapelen. Een korte maandelijkse routine vangt het vroeg op, en het is ook een goed moment om toegankelijkheid in dezelfde componenten te herstellen; winkelwagentje-lades en modals duiken op in beide audits, zoals onze [Shopify-toegankelijkheidschecklist](/blog/shopify-ada-compliance-checklist) uitlegt."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/overview",
+      "label": "Shopify Help Center: Overzicht van webprestaties"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports",
+      "label": "Shopify Help Center: Webprestatierapporten"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/improving-web-performance",
+      "label": "Shopify Help Center: Webprestaties verbeteren"
+    },
+    {
+      "href": "https://web.dev/articles/inp",
+      "label": "web.dev: Interaction to Next Paint (INP)"
+    },
+    {
+      "href": "https://developers.google.com/speed/docs/insights/v5/about",
+      "label": "Google PageSpeed Insights: Over lab- en veldgegevens"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/appearance/page-experience",
+      "label": "Google Search Central: Pagina-ervaring begrijpen"
+    }
+  ],
+  "title": "Shopify INP: slaag voor Core Web Vitals wanneer apps uw winkel vertragen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

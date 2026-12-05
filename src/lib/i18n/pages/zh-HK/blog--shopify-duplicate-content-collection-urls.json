@@ -1,0 +1,267 @@
+{
+  "cta": {
+    "body": "分享你的 Search Console 存取或幾個問題 URL。我們將比較已宣告和 Google 選擇的 canonical，追蹤重複連結來自哪裏，並給你一份你的開發人員可在複製主題上應用的修復清單。",
+    "title": "Google 在你的商店選錯 URL 嗎？"
+  },
+  "description": "Shopify 設計上製造重複 URL：系列範圍的產品連結、標籤頁面和篩選參數。查看 Google 選了哪個 URL 並修復其餘。",
+  "faqs": [
+    {
+      "a": "是。每個產品可在 /products/handle 和它所屬每個系列的系列範圍路徑到達，系列為標籤、篩選、排序和分頁建立額外 URL。Shopify 主題通常加入指向主要版本的 canonical 標籤，Google 表示一些重複內容是正常的。修復關乎一致訊號，而不是避免處罰。",
+      "q": "Shopify 會製造重複內容嗎？"
+    },
+    {
+      "a": "在大多數情況下，是，在產品卡連結中。以 product.url 取代 product.url | within: collection，令你的內部連結指向 canonical 的 /products/ URL，那是 Google 建議的。代價是失去產品頁面上的系列感知麵包屑。在複製主題上作更改，並搜尋每個片段和區段，而不只是主要產品卡。",
+      "q": "我應從 Shopify 主題移除 'within: collection' 嗎？"
+    },
+    {
+      "a": "把是其父系列單薄副本、沒有獨特標題或文案的標籤頁面 noindex。如標籤頁面符合真實搜尋需求，例如人們搜尋的風格或物料，改把它變成一個有自己標題、描述和介紹文字的恰當系列。以加號連接的多標籤組合通常已被 Shopify 預設 robots.txt 阻擋。",
+      "q": "我應 noindex Shopify 標籤頁面嗎？"
+    },
+    {
+      "a": "Google 把 canonical 標籤視為強烈提示而非命令，並衡量內部連結、重新導向和網站地圖等其他訊號。如你的主題數千次連結至系列範圍產品 URL，同時宣告 /products/ URL 為 canonical，Google 可能不同意。把內部連結、網站地圖和 feed 與你宣告的 canonical 對齊，然後重新檢查 URL。",
+      "q": "為何 Google 選了與我的 Shopify 商店不同的 canonical？"
+    },
+    {
+      "a": "通常不會，因為 Shopify 預設把已篩選系列 URL 指向未篩選系列為 canonical，並在 robots.txt 阻擋多篩選和已排序 URL。問題在商店編輯 robots.txt、大量連結至已篩選 URL，或想篩選組合排名時開始。在最後一種情況，建立一個有獨特內容的專用系列，而不是嘗試索引篩選 URL。",
+      "q": "Shopify 篩選 URL 損害 SEO 嗎？"
+    }
+  ],
+  "heading": "Shopify 重複內容：系列、標籤和篩選 URL",
+  "internalLinks": [
+    {
+      "label": "WooCommerce 遷移至 Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Shopify INP 和 Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "2026 年最大的 SEO 錯誤",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "常見 Shopify 問題和修復",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "SEO 和搜尋增長服務",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "Shopify 設計上製造重複 URL：系列範圍的產品連結、標籤頁面和篩選參數。查看 Google 選了哪個 URL 並修復其餘。",
+  "keyTakeaways": [
+    "Shopify 設計上製造重複 URL：產品可在 /products/handle 和 /collections/any-collection/products/handle 載入，標籤、篩選、排序和分頁加入更多系列 URL。",
+    "Shopify 主題通常把 canonical 標籤指向乾淨的 /products/ URL，所以更大的問題是內部連結。如產品卡使用 Liquid 'within' 篩選器，你自己的網站不斷連結至重複。",
+    "在更改任何東西前，運行 Search Console 的 URL Inspection 工具，比較用戶宣告的 canonical 與 Google 選擇的 canonical。",
+    "不要把分頁系列頁面指向第 1 頁，或把 robots.txt 用作 canonical 工具。Google 建議不要兩者。",
+    "每次主題更新後重檢，因為新主題版本或應用程式可帶回系列範圍的產品連結。"
+  ],
+  "keywords": [
+    "shopify duplicate content",
+    "shopify canonical tags",
+    "shopify collections products url",
+    "within collection liquid filter",
+    "shopify filter urls seo",
+    "shopify tag pages noindex",
+    "google chose different canonical shopify"
+  ],
+  "kind": "article",
+  "nav": "Shopify 重複內容：系列、標籤和篩選 URL",
+  "path": "/blog/shopify-duplicate-content-collection-urls",
+  "sections": [
+    {
+      "definition": "是，設計上如此。Shopify 產品可在 /products/handle 和 /collections/any-collection/products/handle 載入，系列為標籤、篩選、排序和頁面產生額外 URL。Shopify 主題為大多數這些加入 canonical 標籤，所以真正的工作是檢查 Google 選了哪個 URL 並清理你的內部連結。",
+      "heading": "Shopify 會製造重複內容嗎？",
+      "paragraphs": [
+        "重複 URL 不是處罰。Google 的 canonicalization 文件表示網站上有一些重複內容是正常的，不是違反其垃圾政策。Google 把重複分組，選一個 URL 為 canonical，通常在結果中顯示那個。",
+        "成本較不戲劇化但真實。連結等訊號除非你整合它們，否則分散在幾個 URL。爬蟲花時間在變化而不是新產品。有時 Google 選了一個你不想要的 URL，如系列範圍產品路徑，為 canonical。",
+        "要看預設設定做甚麼，我們於 2026 年 9 月檢查了 Shopify 的公開 Dawn 主題示範商店。系列範圍產品 URL 宣告 plain /products/ URL 為其 canonical。附篩選和排序的系列 URL 宣告未篩選系列為 canonical。系列第 2 頁宣告自己為 canonical。單標籤系列 URL 亦宣告自己為 canonical。你的主題可能不同，所以透過檢視頁面原始碼並搜尋 rel=\"canonical\" 檢查你的。"
+      ]
+    },
+    {
+      "heading": "類型 1：/collections/x/products/y 產品路徑",
+      "paragraphs": [
+        "Shopify 的 Liquid 'within' 篩選器在系列脈絡中產生產品 URL，例如 /collections/sale-potions/products/draught-of-immortality。Shopify 自己的參考警告標準產品頁面和系列範圍版本在獨立 URL 上有相同內容，並要求開發人員考慮 SEO 影響。",
+        "許多主題在產品卡中使用它，令產品頁面可顯示系列感知麵包屑或「返回系列」連結。副作用：每個在五個系列列出的產品有五個額外 URL，你的內部連結指向它們。",
+        "在典型主題中那些頁面上的 canonical 標籤仍指向 /products/handle，那是你想要的。但 Google 關於整合重複 URL 的文件把 canonical 視為幾個訊號之一，並建議內部連結至 canonical URL。當數千個內部連結指向系列路徑時，你在發送混合訊號。",
+        "變體連結是相關個案。選擇尺碼或顏色通常為產品 URL 加入 ?variant= 和變體 ID。在 Dawn 示範上，變體 URL 宣告 plain 產品 URL 為其 canonical，所以 Google 應把它視為同一頁面。檢查你的主題做相同，尤其是如開發人員自訂了產品模板或應用程式建立自己的變體連結。",
+        "在你自己商店量度問題的快速方法：打開系列頁面，把滑鼠懸停在幾張產品卡上，看瀏覽器狀態列中的連結。如它以 /collections/ 開始，你的產品卡使用 'within' 篩選器。"
+      ]
+    },
+    {
+      "heading": "類型 2：標籤篩選系列頁面",
+      "paragraphs": [
+        "產品標籤建立系列 URL 如 /collections/shirts/linen。結合標籤以加號連接它們，如 /collections/all/handbag+tote。在 Dawn 示範上，單標籤頁面宣告自己為 canonical，所以每一個都是索引候選，儘管它大多是父系列的子集。",
+        "多標籤版本較少擔心。我們於 2026 年 9 月檢查的 Shopify 商店，包括 Dawn 示範，預設 robots.txt 禁止包含加號的系列 URL，所以爬蟲不抓取那些組合。",
+        "單標籤頁面需要決定。如標籤頁面符合人們搜尋的東西，你可給它獨特標題、描述和介紹文案，把它變成真實系列。如它只是導覽方便，在 theme.liquid 中以 noindex 規則把它保持在索引外。Liquid 的 current_tags 物件在系列模板上可用，所以開發人員只在標籤被應用時加入 noindex 標籤。"
+      ]
+    },
+    {
+      "heading": "類型 3：店面篩選和排序參數",
+      "paragraphs": [
+        "Shopify 的 Search & Discovery 篩選器讓購物者按供應、價格、產品類型、供應商、標籤、變體選項和 metafields 縮窄系列和搜尋頁面。每個篩選器加入 URL 參數，如 filter.p.product_type=shoes 或 filter.v.option.color=red，排序加入 sort_by。",
+        "截至 2026 年 9 月，Shopify 允許每商店最多 25 個篩選器，多於 5,000 個產品的系列不顯示篩選器。甚至在那些限制內，組合亦很快累積。",
+        "Shopify 預設處理大多數這些。在 Dawn 示範上，已篩選和已排序 URL 宣告 plain 系列為 canonical。Shopify 幫助中心表示預設 robots.txt 阻擋抓取已篩選和已排序系列頁面以避免重複內容，在我們檢查的商店上它禁止 sort_by URL 和多於一個篩選參數的 URL。Google 自己的 [faceted navigation 指引](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation) 支持在索引它們增值很少時以 robots.txt 阻擋 faceted URL。"
+      ]
+    },
+    {
+      "bullets": [
+        "選一個樣本：暢銷產品、主要系列、一個標籤頁面、一個已篩選 URL 和一個系列範圍產品 URL。",
+        "在 URL Inspection 中檢查每個，記下用戶宣告和 Google 選擇的 canonical。",
+        "對任何不符，運行即時測試看目前頁面是否仍發送相同訊號。",
+        "打開 Page indexing 報告，匯出每個重複相關狀態下的例子。",
+        "找模式：不符是否全是一個系列的產品、全部標籤頁面，或全部從一個選單連結的 URL？",
+        "修復模式而不是個別 URL，然後在 Google 重新抓取後重新檢查幾個例子。"
+      ],
+      "definition": "打開 Search Console 的 URL Inspection 工具，輸入產品或系列 URL，比較「User-declared canonical」與「Google-selected canonical」。如它們相符，Google 接受了你的偏好。如不同，在觸碰標籤前檢查內部連結、網站地圖和內容。",
+      "heading": "你如何檢查 Google 實際選了哪個 URL？",
+      "paragraphs": [
+        "檢查一個樣本：五個暢銷產品、五個主要系列、一個標籤頁面和一個已篩選 URL。已索引結果顯示上次抓取的數據，即時測試顯示 Google 現在看到甚麼，在修復後不久有用。",
+        "然後打開 Page indexing 報告，看頁面未被索引的原因。對 Shopify 重複重要的狀態在下方。",
+        "不要依賴 Google 中的 site: 搜尋判斷重複。它顯示已索引的樣本，不是 Google 為每個產品視為 canonical 的 URL。URL Inspection 直接回答那問題，一次一個 URL。"
+      ],
+      "table": {
+        "caption": "你在 Shopify 商店看到的 Page indexing 狀態，以及要做甚麼",
+        "headers": ["Search Console 中的狀態", "它意味甚麼", "典型 Shopify 原因", "行動"],
+        "rows": [
+          [
+            "Alternate page with proper canonical tag",
+            "Google 找到一個正確指向已索引 canonical 的重複",
+            "/collections/x/products/y 指向 /products/y",
+            "無；這按預期運作"
+          ],
+          [
+            "Duplicate without user-selected canonical",
+            "沒有宣告 canonical，所以 Google 選了一個",
+            "缺失 canonical 標籤的自訂模板或應用程式頁面",
+            "檢查主題在該模板輸出 canonical 標籤"
+          ],
+          [
+            "Duplicate, Google chose different canonical than user",
+            "Google 索引了另一個 URL 而不是你宣告的",
+            "偏好不同 URL 的內部連結、網站地圖或 feed",
+            "把內部連結和網站地圖與你的 canonical 對齊"
+          ],
+          [
+            "URL marked 'noindex'",
+            "Google 找到 noindex 指示",
+            "你已 noindex 的標籤頁面或搜尋頁面",
+            "如屬預期便好；在分頁或主要系列上是問題"
+          ],
+          [
+            "URL blocked by robots.txt",
+            "Google 沒有抓取 URL",
+            "排序、多標籤和多篩選 URL",
+            "對那些便好；在你想索引的任何東西上是問題"
+          ],
+          [
+            "Indexed, though blocked by robots.txt",
+            "儘管被阻擋仍從連結索引",
+            "有人連結至被阻擋的篩選 URL",
+            "Robots.txt 不是 noindex；修復連結或不理會"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "在我們編輯產品卡前，我們以桌面爬蟲抓取店面，匯出每個 URL 同時包含 /collections/ 和 /products/ 的內部連結。那給我們一個修復後比較的計數，並揭露來自選單、應用程式和 metafields 而主題程式碼搜尋漏掉的連結。",
+        "title": "來自工作室"
+      },
+      "heading": "修復你主題中的內部連結（'within' 篩選器）",
+      "paragraphs": [
+        "先複製你的主題。然後在程式碼搜尋 within: collection。它通常出現在系列頁面使用的產品卡片段，有時在精選系列區段、相關產品或快速檢視程式碼。",
+        "在那些連結中以 plain product.url 取代 product.url | within: collection。在 Dawn 示範上，產品卡已連結至 /products/ URL，所以如你在近期主題上，你可能找不到要更改的。",
+        "有一個代價。移除篩選器意味產品頁面不再知道購物者來自哪個系列，所以系列感知麵包屑和「返回系列」連結停止運作。大多數商店可沒有它們，或以不改變產品連結 URL 的方式重建它們。",
+        "主題不是唯一來源。選單、富文字區塊、metafields、渲染產品推薦的應用程式和電郵模板都可包含系列範圍連結。"
+      ]
+    },
+    {
+      "definition": "使用 canonical 標籤和內部連結在重複之間選擇，noindex 把單薄頁面保持在索引外，robots.txt 只用於在無盡變化上節省抓取。不要使用 noindex 或 robots.txt 選擇 canonical。",
+      "heading": "何時使用 noindex、canonical 或 robots 規則，何時不理會",
+      "paragraphs": [
+        "Google 文件對兩個錯誤直言。不要把 robots.txt 用於 canonicalization，因為 Google 可能在看不到其內容下仍索引被阻擋 URL。不要使用 noindex 引導你網站內的 canonical 選擇；改用 rel=\"canonical\"。",
+        "另一個常見錯誤是過度 noindex 分頁。Google 的電子商貿分頁指引表示不要把分頁序列第一頁用作 canonical，給每頁自己的 canonical URL，那是 Dawn 示範所做的。只出現在第 3 頁的產品需要第 3 頁可抓取。",
+        "如你確需要更改 robots.txt，Shopify 支持 robots.txt.liquid 模板，但其幫助中心稱這是 Shopify Support 無法幫助的不支持自訂，並警告不正確使用可失去所有流量。"
+      ],
+      "table": {
+        "caption": "每個 Shopify URL 類型要做甚麼",
+        "headers": ["URL 類型", "我們觀察的預設行為", "建議"],
+        "rows": [
+          [
+            "/collections/x/products/y",
+            "Canonical 指向 /products/y",
+            "保持 canonical；修復內部連結使用 /products/y"
+          ],
+          [
+            "/collections/x?filter...",
+            "Canonical 指向 /collections/x；多篩選 URL 在 robots.txt 被禁止",
+            "不理會，除非篩選組合符合真實搜尋；然後建立真實系列"
+          ],
+          ["/collections/x?sort_by=...", "在 robots.txt 被禁止", "不理會"],
+          ["/collections/x/tag", "自我 canonical", "Noindex 單薄標籤頁面，或把有價值的變成系列"],
+          ["/collections/x/tag1+tag2", "在 robots.txt 被禁止", "不理會"],
+          ["/collections/x?page=2", "自我 canonical", "保持可索引；永不 canonical 至第 1 頁"]
+        ]
+      }
+    },
+    {
+      "heading": "對齊你的網站地圖、Merchant Center feed 和內部連結",
+      "paragraphs": [
+        "Google 把網站地圖視為弱 canonical 訊號，把重新導向和 canonical 標籤視為強訊號，並建議不發送衝突訊號。所以你列出產品 URL 的每個地方應使用同一版本。",
+        "Shopify 自動產生你的 sitemap.xml，附產品、主要產品圖片、頁面、系列和網誌文章的連結。在 Dawn 示範上，產品網站地圖列出 /products/ URL，與 canonical 相符。你不能人手編輯它，但你可透過 seo.hidden metafield 把頁面、產品或網誌文章保持在網站地圖和搜尋引擎外，或把產品設定為 Unlisted。",
+        "產品 feed 是下一個檢查的地方。如你為 Google Merchant Center 或其他市場使用 feed 應用程式，確認產品連結欄位使用 /products/ URL 而不是系列路徑，令廣告和免費列表強化同一 canonical。",
+        "如你來自另一平台，重新導向同樣重要；我們的 [WooCommerce 遷移至 Shopify 指南](/blog/woocommerce-to-shopify-migration) 涵蓋把舊 URL 對應正確 canonical。"
+      ]
+    },
+    {
+      "bullets": [
+        "發布前在更新主題搜尋 within: collection。",
+        "在從系列到達的產品頁面檢視原始碼，確認 canonical 仍指向 /products/handle。",
+        "確認已篩選和已排序系列 URL 仍宣告未篩選系列為 canonical。",
+        "檢查分頁頁面仍宣告自己的 canonical 並未被 noindex。",
+        "重新抓取並把 /collections/.../products/... 內部連結計數與上次抓取比較。",
+        "打開 yourstore.com/robots.txt，確認無人意外更改預設。",
+        "發布後幾週為你的頂尖產品和系列重檢 URL Inspection。"
+      ],
+      "callout": {
+        "body": "Canonical 清理是 Pixel2Tech 給 Shopify 品牌的 [SEO 和搜尋增長工作](/services/seo-and-search-growth) 中的技術修復之一。如你亦審核速度，把它與我們關於 [Shopify INP 和 Core Web Vitals](/blog/shopify-inp-core-web-vitals) 的指南配對。",
+        "title": "這適合哪裏"
+      },
+      "heading": "主題更新清單，令問題不回來",
+      "paragraphs": [
+        "重複內容修復傾向悄悄倒退。主題更新、新區段或推薦應用程式可在幾個月後重新引入系列範圍連結。每次主題更新和每個觸碰產品列表的新應用程式後運行這個。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "label": "Google Search Central：如何指定 canonical URL"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+      "label": "Google Search Central：甚麼是 canonicalization"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+      "label": "Google Search Central：分頁和增量頁面載入"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/liquid/filters/within",
+      "label": "Shopify.dev：Liquid 'within' 篩選器"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/search-and-discovery/filters",
+      "label": "Shopify 幫助中心：Search & Discovery 篩選器"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/9012289",
+      "label": "Search Console 幫助：URL Inspection 工具"
+    }
+  ],
+  "title": "Shopify 重複內容：系列、標籤和篩選 URL",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,287 @@
+{
+  "cta": {
+    "body": "Stuur ons uw winkel-URL. Wij voeren de test in drie stappen uit op uw belangrijkste templates, vermelden de problemen in herstelvolgorde en repareren problemen op templateniveau op een duplicaatthema, zodat uw live winkel blijft verkopen.",
+    "title": "Wilt u uw winkelwagentje-lade getest hebben met toetsenbord en schermlezer?"
+  },
+  "description": "Een Shopify-toegankelijkheidschecklist voor thema's, productpagina's, winkelwagentje-lades en apps. Vind en herstel de WCAG-problemen die het meest waarschijnlijk een demand letter opleveren.",
+  "disclosure": "Dit artikel is praktische begeleiding voor winkelteams, geen juridisch advies. Als u een demand letter of een rechtszaak over toegankelijkheid heeft ontvangen, praat dan met een advocaat over uw situatie.",
+  "faqs": [
+    {
+      "a": "Geen enkel thema kan dat garanderen. Thema's in de Shopify Theme Store moeten voldoen aan basisvereisten voor toegankelijkheid, waaronder een minimale gemiddelde Lighthouse-toegankelijkheidsscore en handmatige controles op toetsenbord, contrast en focus. Maar uw kleurkeuzes, app-embeds, productmedia en bewerkingen veranderen allemaal het resultaat, en Shopify zegt dat het volgen van zijn richtlijnen alleen geen volledig toegankelijke winkel garandeert. Test uw live winkel, niet de demo.",
+      "q": "Is mijn Shopify-thema standaard ADA-conform?"
+    },
+    {
+      "a": "Gedeeltelijk. Shopify onderhoudt zijn checkout en publiceert er een conformiteitsrapport voor, en thema's in zijn Theme Store moeten voldoen aan basisvereisten voor toegankelijkheid. Shopify's eigen checkoutrapport, gedateerd maart 2026, vermeldt nog steeds enkele criteria als gedeeltelijk ondersteund en zegt dat merchants verantwoordelijk zijn voor de compliance van hun winkel. Uw themaaanpassingen, apps en content blijven uw taak.",
+      "q": "Maakt Shopify mijn winkel automatisch toegankelijk?"
+    },
+    {
+      "a": "Gebruik de product-CSV. Exporteer uw producten, vul de kolom Image Alt Text in voor elke afbeeldingsrij en importeer het bestand terug. Shopify accepteert tot 512 tekens, maar suggereert 125 of minder. Test de import eerst op enkele producten, schrijf beschrijvingen in plaats van producttitels te herhalen, en prioriteer bestsellers als u niet de hele catalogus in één keer kunt doen.",
+      "q": "Hoe voeg ik in bulk alt-tekst toe aan Shopify-productafbeeldingen?"
+    },
+    {
+      "a": "Niet op zichzelf. Overlay-apps kunnen toetsenbordvallen in uw winkelwagentje-lade, ongelabelde swatches of ontbrekende ondertiteling niet herstellen zoals een codefix dat kan. In 2025 beval de FTC een overlay-leverancier om $1 miljoen te betalen vanwege claims dat zijn AI-tool elke website WCAG-conform kon maken. Gebruik geautomatiseerde tools om problemen te vinden en herstel ze daarna in het thema en de content.",
+      "q": "Zal een toegankelijkheidsapp mijn Shopify-winkel conform maken?"
+    },
+    {
+      "a": "Voer een snelle toetsenbordtest uit na elke thema-update en elke nieuwe app-installatie, en een vollere audit in drie stappen (geautomatiseerde scan, toetsenbord, schermlezer) op belangrijke templates minstens een of twee keer per jaar. Voeg alt-tekst en ondertiteling toe aan uw productuploadproces, zodat nieuwe content geen nieuwe problemen creëert tussen audits.",
+      "q": "Hoe vaak moet ik mijn Shopify-winkel controleren op toegankelijkheid?"
+    }
+  ],
+  "heading": "Shopify ADA-compliance: een praktische WCAG-checklist",
+  "internalLinks": [
+    {
+      "label": "ADA-websitecompliance voor kleine bedrijven",
+      "to": "/blog/ada-website-compliance-small-business"
+    },
+    {
+      "label": "Shopify INP en Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Themaaanpassing vs maatwerkthema",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Veelvoorkomende Shopify-problemen en oplossingen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "WordPress- & Shopify-diensten",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "Een Shopify-toegankelijkheidschecklist voor thema's, productpagina's, winkelwagentje-lades en apps. Vind en herstel de WCAG-problemen die het meest waarschijnlijk een demand letter opleveren.",
+  "keyTakeaways": [
+    "De ADA dekt goederen en diensten die bedrijven online aanbieden, maar het Justice Department heeft geen technische standaard vastgesteld voor particuliere bedrijven. WCAG is de benchmark die audits gebruiken, en Shopify zelf richt zich op WCAG 2.2 Level AA.",
+    "Shopify dekt een deel van de stack: zijn checkout heeft een gepubliceerd toegankelijkheidsconformiteitsrapport, terwijl uw thema, apps en content aan u zijn om te herstellen. Shopify zegt dat het volgen van zijn themarichtlijnen geen volledig toegankelijke winkel garandeert.",
+    "De grootste winkelspecifieke risico's zijn interactief: winkelwagentje-lades en modals zonder focusbeheer, ongelabelde variant- en swatchkiezers, automatisch roterende slideshows en app-popups die toetsenbordgebruikers opsluiten.",
+    "Test in drie stappen: een geautomatiseerde scan, een run met alleen toetsenbord van homepage tot checkout, en een steekproef met een schermlezer. Geautomatiseerde tools alleen missen veel.",
+    "Een overlay-app maakt een winkel op zichzelf niet conform. In 2025 beval de FTC een leverancier om $1 miljoen te betalen vanwege claims dat zijn AI-tool elke website WCAG-conform kon maken."
+  ],
+  "keywords": [
+    "shopify ada compliance",
+    "shopify accessibility",
+    "shopify wcag 2.2",
+    "accessible shopify theme",
+    "shopify alt text bulk edit",
+    "shopify accessibility audit",
+    "shopify accessibility app"
+  ],
+  "kind": "article",
+  "nav": "Shopify ADA-compliance: een praktische WCAG-checklist",
+  "path": "/blog/shopify-ada-compliance-checklist",
+  "sections": [
+    {
+      "definition": "De ADA vereist dat bedrijven die open zijn voor het publiek hun goederen en diensten toegankelijk maken, en het Justice Department zegt dat dit omvat wat ze op het web aanbieden. Het heeft geen technische standaard vastgesteld voor particuliere bedrijven; zijn richtlijnen wijzen naar WCAG en de federale Section 508 Standards als nuttige referenties.",
+      "heading": "Waarom krijgen Shopify-winkels toegankelijkheids-demand letters, en wat vereist de wet?",
+      "paragraphs": [
+        "De [richtlijnen voor webtoegankelijkheid](https://www.ada.gov/resources/web-guidance/) van het Justice Department, gepubliceerd op 18 maart 2022, geven bedrijven flexibiliteit in hoe ze hun sites toegankelijk maken. Ze vermelden ook de barrières die het het meest ziet: slecht kleurcontrast, alleen op kleur vertrouwen om informatie over te brengen, ontbrekende alt-tekst, video's zonder ondertiteling, ontoegankelijke formulieren en sites die alleen met een muis werken. Een typische webwinkel heeft kansen om elk daarvan fout te doen.",
+        "Sommige pagina's van toegankelijkheidsleveranciers zeggen dat de ADA 'WCAG 2.2 AA vereist' voor webwinkels. Dat is niet wat de richtlijnen van het Justice Department voor bedrijven zeggen, per september 2026. In de praktijk is WCAG echter de maatstaf waartegen audits en demand letters meten, en Shopify's eigen toegankelijkheidsverklaring zegt dat het WCAG 2.2 als leidend principe gebruikt en streeft naar Level AA. Hetzelfde doel voor uw winkel gebruiken is verstandig.",
+        "Zie voor het bredere juridische plaatje, inclusief de aparte regels voor staats- en lokale overheden, onze [ADA-websitecompliancegids voor kleine bedrijven](/blog/ada-website-compliance-small-business). Deze checklist houdt het bij wat een Shopify-team kan herstellen."
+      ]
+    },
+    {
+      "definition": "Shopify onderhoudt zijn checkout en publiceert er een toegankelijkheidsconformiteitsrapport voor, en zijn Theme Store stelt basisvereisten voor toegankelijkheid voor vermelde thema's. Alles wat u daarbovenop toevoegt, inclusief thema-bewerkingen, apps, productmedia en paginacontent, is uw verantwoordelijkheid.",
+      "heading": "Wat behandelt Shopify, en wat is aan u?",
+      "paragraphs": [
+        "De vereisten van Shopify's Theme Store, gepubliceerd in 2021, vragen thema's om een minimale gemiddelde Lighthouse-toegankelijkheidsscore van 90 over de home-, product-, collectie- en winkelwagentjepagina's, plus handmatige controles voor toetsenbordnavigatie, formulierlabels, alt-tekst, contrast, zichtbare focus, logische focusvolgorde en aanraakdoelgrootte. Dat is een goed startpunt, geen finishlijn. Shopify's helpcenter zegt duidelijk dat het volgen van alleen zijn themarichtlijnen geen volledig toegankelijke winkel garandeert.",
+        "De checkout is van Shopify, maar hij is ook niet perfect. Shopify's [toegankelijkheidsconformiteitsrapport voor Checkout](https://www.shopify.com/accessibility/vpat-checkout), gedateerd maart 2026, markeert meerdere WCAG-criteria als slechts gedeeltelijk ondersteund, waaronder contrast, zichtbare focus, doelgrootte en statusberichten, en het stelt dat merchants verantwoordelijk zijn om ervoor te zorgen dat hun eigen winkel voldoet aan toepasselijke wetten."
+      ],
+      "table": {
+        "caption": "Wie beheert elk deel van de toegankelijkheid van een Shopify-winkel",
+        "headers": ["Gebied", "Wie het beheert", "Wat te doen"],
+        "rows": [
+          [
+            "Checkoutpagina's",
+            "Shopify, plus eventuele branding en checkout-extensies die u toevoegt",
+            "Houd merkkleuren leesbaar, test uw eigen checkout-extensies en lees Shopify's conformiteitsrapport"
+          ],
+          [
+            "Thema: header, menu's, product, collectie, winkelwagentje",
+            "U en uw themaontwikkelaar",
+            "Werk de onderstaande checklists voor thema en productpagina door"
+          ],
+          [
+            "Apps en app-embeds",
+            "App-ontwikkelaars, door u gekozen",
+            "Test elk met een toetsenbord; vraag leveranciers om conformiteitsinformatie"
+          ],
+          [
+            "Productafbeeldingen, video, PDF's, maattabellen",
+            "U",
+            "Alt-tekst, ondertiteling en tekstversies van content die alleen uit afbeeldingen bestaat"
+          ],
+          [
+            "Thema-instellingen die u verandert (kleuren, lettertypen)",
+            "U",
+            "Controleer het contrast opnieuw na elke kleur- of lettertypewijziging"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Koppen: kopniveaus in volgorde zonder over te slaan, zoals Shopify's helpcenter aanbeveelt, met het hoofdonderwerp van de pagina als kop op het hoogste niveau.",
+        "Zichtbare focus: elke link, knop en elk formulierveld toont een duidelijke focusindicator (WCAG 2.4.7). Verwijder outlines niet zonder vervanging.",
+        "Focus niet verborgen: een gefocust element wordt niet volledig bedekt door een sticky header, cookiebanner of chatlauncher (WCAG 2.2, criterium 2.4.11).",
+        "Skiplink: een link 'Naar content overslaan' die zichtbaar wordt bij focus, volgens Shopify's themarichtlijnen.",
+        "Contrast: minstens 4.5:1 voor normale tekst en 3:1 voor grote tekst. Shopify's richtlijnen definiëren groot als 24px regular of 18.5px bold (WCAG 1.4.3).",
+        "Links: tekstlinks zijn onderstreept of hebben een andere visuele aanwijzing naast kleur.",
+        "Toetsenbord: menu's, megamenu's, zoeken, land- en taalselectoren werken allemaal met Tab, Shift+Tab, Enter, Space en Escape, en de focus volgt de visuele volgorde.",
+        "Doelgrootte: interactieve doelen zijn minstens 24 bij 24 CSS-pixels (WCAG 2.2, criterium 2.5.8). Shopify's Theme Store vraagt om 44 bij 44 op primaire bedieningselementen.",
+        "Slideshows: speel niet automatisch af, zoals Shopify aanbeveelt; als iets automatisch langer dan vijf seconden beweegt, hebben gebruikers een manier nodig om het te pauzeren of te stoppen (WCAG 2.2.2)."
+      ],
+      "heading": "Themachecklist: koppen, focus, contrast, toetsenbord en skiplinks",
+      "paragraphs": [
+        "Herstel deze op templateniveau en elke pagina profiteert. De meeste verwijzen direct naar Shopify's best practices voor thema's op shopify.dev en naar WCAG 2.2-succescriteria."
+      ]
+    },
+    {
+      "bullets": [
+        "Variantkiezers gebruiken echte formulierbedieningselementen (radioknoppen of een select) met zichtbare of programmatische labels, geen klikbare divs.",
+        "Elke kleurswatch heeft een toegankelijke naam zoals 'Kleur: Olijf', en de geselecteerde swatch wordt aangekondigd als geselecteerd (WCAG 4.1.2, Naam, Rol, Waarde).",
+        "Uitverkochte varianten worden in tekst gemarkeerd, niet alleen grijs gemaakt, zodat de informatie niet alleen op kleur steunt.",
+        "Prijswijzigingen na een variantwijziging worden aangekondigd, en sale-prijzen bevatten verborgen tekst zoals 'Reguliere prijs' en 'Sale-prijs', zodat een doorgestreept getal logisch is wanneer het wordt voorgelezen.",
+        "Hoeveelheidsknoppen hebben labels zoals 'Hoeveelheid verhogen voor Linnen Shirt', niet alleen een plusteken.",
+        "Bevestiging van toevoegen aan winkelwagentje wordt aangekondigd zonder focus te verplaatsen. Het eigen voorbeeld van het W3C voor WCAG 4.1.3, Statusberichten, is een winkelwagentjetelling die een schermlezer voorleest.",
+        "Foutmeldingen, zoals 'Selecteer een maat', verschijnen in tekst naast het bedieningselement en worden aangekondigd."
+      ],
+      "heading": "Productpagina-checklist: media, variantkiezers, swatches en prijzen",
+      "paragraphs": [
+        "Productpagina's dragen het grootste deel van de maatwerk-UI van een winkel, en de meeste van zijn toegankelijkheidsbugs. Shopify's Theme Store-artikel is bot over alt-tekst: de producttitel gebruiken in plaats van een afbeeldingsbeschrijving is niet bevredigend. Beschrijf wat elke afbeelding toont, zoals de hoek, de kleur en het detail dat ertoe doet.",
+        "Voor grote catalogi bevat Shopify's product-CSV een kolom Image Alt Text. U kunt producten exporteren, de kolom invullen en hem terug importeren. Shopify's helpcenter merkt op dat het veld tot 512 tekens accepteert en 125 of minder suggereert. Test de import eerst op een handvol producten, omdat een CSV-import elke kolom bijwerkt die hij bevat."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Wanneer wij een winkelwagentje-lade testen, leggen we de muis buiten bereik en proberen we één product te kopen vanaf de homepage, met alleen Tab, Shift+Tab, Enter, Space en Escape. Elke keer dat we kwijtraken waar de focus is, schrijven we het op met de templatenaam. Het kost een paar minuten per template en vindt de problemen die geautomatiseerde scans niet kunnen zien.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Wanneer een winkelwagentje-lade, quick view of popup opent, moet de toetsenbordfocus erin bewegen, erin blijven terwijl hij open is, sluiten met de Escape-toets en terugkeren naar de knop die hem opende. Shopify's richtlijnen voor thematoegankelijkheid beschrijven precies dit patroon.",
+      "heading": "Winkelwagentje-lades en modals: focusbeheer en ontsnappingsroutes",
+      "paragraphs": [
+        "Twee mislukkingen komen vaak voor. In de eerste blijft de focus op de pagina achter de lade, zodat een toetsenbordgebruiker door onzichtbare links tabt terwijl de lade erbovenop zit. In de tweede gaat de focus de lade in en kan er niet uit, wat WCAG 2.1.2, Geen Toetsenbordval, schendt.",
+        "Controleer ook of de sluitknop een label heeft dat een schermlezer kan lezen, of hoeveelheidsveranderingen in de lade het nieuwe totaal aankondigen, en of de kop van de lade gebruikers vertelt waar ze zijn.",
+        "Winkelwagentje-lades zijn ook een veelvoorkomende bron van trage tikken. Als u er een herbouwt, herstel dan zijn responsiviteit in dezelfde ronde; onze gids over [Shopify INP en Core Web Vitals](/blog/shopify-inp-core-web-vitals) behandelt de prestatiekant."
+      ]
+    },
+    {
+      "bullets": [
+        "E-mail- en kortingspopups: kan een toetsenbordgebruiker de sluitknop bereiken, sluit Escape de popup, en keert de focus terug naar de pagina?",
+        "Reviewwidgets: sterbeoordelingen hebben een tekstequivalent ('4.5 van 5 sterren'), en reviewfoto's hebben alt-tekst of zijn als decoratief gemarkeerd.",
+        "Chatlaunchers: ze bedekken gefocuste content of de checkoutknop niet op kleine schermen.",
+        "Upsell- en 'vaak samen gekocht'-popups: ze stelen geen focus midden in een aankoop, en ze kunnen vanaf het toetsenbord worden gesloten.",
+        "Cookiebanners: knoppen zijn bereikbaar via het toetsenbord en de banner verbergt gefocuste elementen niet."
+      ],
+      "heading": "Apps en embeds: popups, reviews, chat en upsellwidgets",
+      "paragraphs": [
+        "Apps injecteren interface die uw themaontwikkelaar nooit heeft gebouwd en vaak nooit heeft getest. Ze zitten achter veel van de problemen die een toetsenbordronde aan het licht brengt, dus test elke app-embed afzonderlijk.",
+        "Als een app faalt, controleer dan zijn instellingen op een toegankelijke modus of lay-out, neem contact op met de ontwikkelaar met de specifieke mislukking, en schakel de embed uit als hij shoppers blokkeert om te kopen. Vraag leveranciers om hun toegankelijkheidsconformiteitsinformatie voordat u installeert, niet daarna."
+      ],
+      "subsections": [
+        {
+          "heading": "Hoe zit het met toegankelijkheids-overlay-apps?",
+          "paragraphs": [
+            "Overlay- en widgetapps beloven compliance met één klik. De FTC heeft al opgetreden tegen dat soort claims: in april 2025 voltooide hij een bevel dat accessiBe verplichtte $1 miljoen te betalen en hem verbood te claimen dat zijn geautomatiseerde producten elke website WCAG-conform kunnen maken zonder bewijs om dat te ondersteunen, volgens de [aankondiging van de FTC](https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million). Herstel het thema en de content; vertrouw niet op een laag erbovenop."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Maattabellen: publiceer ze als HTML-tabellen, niet als afbeeldingen van tabellen. Als u een afbeelding behoudt, zet dezelfde gegevens dan in tekst ernaast.",
+        "PDF's: zorggidsen en lookbooks voldoen ofwel aan toegankelijkheidsbasics (echte tekst, tags, leesvolgorde) of hebben een HTML-versie op de pagina.",
+        "Video: ondertiteling op elke product- en merkvideo met spraak, zoals Shopify's helpcenter aanbeveelt (WCAG 1.2.2).",
+        "Achtergrondvideo: automatisch afspelende video die langer dan vijf seconden loopt, heeft een pauzeknop nodig.",
+        "Linktekst: 'Koop linnen shirts' in plaats van 'Klik hier' of 'Lees meer'.",
+        "Blog- en landingspagina's: koppen in volgorde, alt-tekst op elke informatieve afbeelding, en geen tekst ingebakken in bannerafbeeldingen zonder tekstequivalent."
+      ],
+      "heading": "Contentchecklist: PDF's, maattabellen en video",
+      "paragraphs": [
+        "Contentproblemen vermenigvuldigen zich met uw catalogus, dus stel regels in voor nieuwe uploads nog voordat u oude herstelt.",
+        "Als een creatieve partner uw product- en advertentievideo's produceert (wij maken sociale en advertentiecreatie voor Shopify-merken zoals MADLUVV), vraag dan om ondertitelingsbestanden als deel van de levering in plaats van ze later toe te voegen. Ondertitelen tijdens de montage is eenvoudiger dan een hele videotheek achteraf aanpassen."
+      ]
+    },
+    {
+      "heading": "Hoe te testen: geautomatiseerde scan, toetsenbordronde, steekproef met schermlezer",
+      "paragraphs": [
+        "Geen enkele test is genoeg. De [Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) van het W3C zijn een goede eerste review, maar het W3C zelf waarschuwt dat een pagina ze kan doorstaan en toch aanzienlijke toegankelijkheidsbarrières kan hebben. Combineer drie rondes op uw belangrijkste templates: home, collectie, product, winkelwagentje-lade, winkelwagentjepagina en een voorbeeldcontentpagina."
+      ],
+      "table": {
+        "caption": "Drie testrondes en wat elk opvangt",
+        "headers": ["Test", "Tools", "Vangt op", "Mist"],
+        "rows": [
+          [
+            "Geautomatiseerde scan",
+            "Lighthouse in Chrome DevTools, axe- of WAVE-browserextensies",
+            "Ontbrekende alt-attributen, laag contrast, ontbrekende formulierlabels, enkele ARIA-fouten",
+            "Of alt-tekst betekenisvol is, focusvolgorde, toetsenbordvallen, verwarrende aankondigingen"
+          ],
+          [
+            "Ronde met alleen toetsenbord",
+            "Uw toetsenbord: Tab, Shift+Tab, Enter, Space, Escape, pijltjestoetsen",
+            "Vallen, onzichtbare focus, onbereikbare bedieningselementen, popups die niet kunnen worden gesloten",
+            "Hoe dingen klinken voor een schermlezergebruiker"
+          ],
+          [
+            "Steekproef met schermlezer",
+            "VoiceOver (Mac, iPhone), NVDA (Windows), TalkBack (Android)",
+            "Ongelabelde knoppen en swatches, stille winkelwagentje-updates, onduidelijke prijzen",
+            "Alles op pagina's die u niet heeft getest"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Eerst: alles wat kopen blokkeert, zoals toetsenbordvallen, onbereikbare knoppen voor toevoegen aan winkelwagentje of checkout, en popups die niet kunnen worden gesloten.",
+        "Ten tweede: productpagina-bedieningselementen, waaronder variantkiezers, swatches, hoeveelheid en prijsaankondigingen.",
+        "Ten derde: navigatie, focuszichtbaarheid, skiplink en contrast door het hele thema.",
+        "Ten vierde: app-embeds die de test niet doorstaan, om te herstellen, configureren of vervangen.",
+        "Ten vijfde: cataloguscontent, te beginnen met alt-tekst op bestsellers, daarna maattabellen, PDF's en video-ondertiteling."
+      ],
+      "heading": "Herstelvolgorde: eerst templates, daarna cataloguscontent",
+      "paragraphs": [
+        "Begin waar één fix duizenden pagina's repareert. Een templatefix aan de productpagina, header of winkelwagentje-lade geldt voor elk product tegelijk. Cataloguscontent, zoals alt-tekst voor elke afbeelding, is trager en schaalt met de grootte van uw catalogus.",
+        "Het budget volgt dezelfde splitsing. Templatefixes zijn ontwikkelaarstijd en hangen af van hoe maatwerk uw thema is; een zwaar aangepast thema kost meer tijd om te herstellen dan een huidig Shopify-thema met weinig bewerkingen. Als uw thema oud en zwaar geplakt is, is het de moeite waard om [themaaanpassing met een maatwerkthema](/blog/shopify-theme-customization-vs-custom-theme) te vergelijken voordat u twee keer voor fixes betaalt."
+      ]
+    },
+    {
+      "heading": "Toegankelijk blijven na de lancering",
+      "paragraphs": [
+        "Toegankelijkheid drijft af. Een thema-update verandert een component, een nieuwe app voegt een popup toe, een nieuwe productdrop gaat live zonder alt-tekst. Bouw controles in de routine in plaats van één grote audit per jaar te draaien.",
+        "Voeg alt-tekst en ondertiteling toe aan uw checklist voor productuploads. Voer een toetsenbordronde uit na elke thema-update en elke nieuwe app. Controleer het contrast opnieuw wanneer iemand merkkleuren verandert in de thema-editor. En houd een kort logboek bij van wat u heeft getest en wanneer; het is nuttig bewijs van doorlopende inspanning.",
+        "Als u hulp wilt bij het werk op templateniveau, herstelt het [WordPress- & Shopify-team](/services/wordpress-and-shopify) bij Pixel2Tech thema's op een duplicaatkopie en test het met toetsenbord en schermlezer voordat er iets live gaat."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/themes/customizing-themes/accessibility",
+      "label": "Shopify Help Center: Toegankelijkheid voor thema's"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/best-practices/accessibility",
+      "label": "Shopify.dev: Best practices voor toegankelijkheid voor thema's"
+    },
+    {
+      "href": "https://www.shopify.com/partners/blog/theme-store-accessibility-requirements",
+      "label": "Shopify Partners: Toegankelijkheidsvereisten voor de Theme Store"
+    },
+    {
+      "href": "https://www.ada.gov/resources/web-guidance/",
+      "label": "ADA.gov: Richtlijnen over webtoegankelijkheid en de ADA"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "href": "https://www.w3.org/WAI/test-evaluate/preliminary/",
+      "label": "W3C WAI: Easy Checks, een eerste review van webtoegankelijkheid"
+    }
+  ],
+  "title": "Shopify ADA-compliance: een praktische WCAG-checklist",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

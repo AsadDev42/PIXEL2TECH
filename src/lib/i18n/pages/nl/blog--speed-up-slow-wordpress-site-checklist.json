@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech bouwt en onderhoudt WordPress-sites voor dienstverlenende bedrijven, waaronder snelheidscontroles, veilige updates en hostingadvies. Als uw site traag aanvoelt en u niet zeker weet waar de tijd heen gaat, is een snelheidscontrole een praktische plek om te beginnen.",
+    "title": "Maak uw WordPress-site weer snel"
+  },
+  "description": "Een trage WordPress-site verliest bezoekers voordat ze een woord lezen. Deze checklist laat eigenaren zien hoe ze het probleem meten en welke oplossingen het belangrijkst zijn.",
+  "faqs": [
+    {
+      "a": "Snel genoeg dat een bezoeker op een telefoon het wachten niet opmerkt. Streef als praktisch doel naar de hoofdinhoud die binnen ongeveer tweeënhalve seconde verschijnt op een mobiele verbinding, en behandel alles wat trager is als werk dat gedaan moet worden.",
+      "q": "Hoe snel moet een WordPress-site laden?"
+    },
+    {
+      "a": "Soms, als het thema zwaar is met scripts en functies die u nooit gebruikt. Maar een nieuw thema bovenop niet-gecomprimeerde afbeeldingen en twintig actieve plugins zal nog steeds traag zijn. Herstel eerst de content en beoordeel dan het thema.",
+      "q": "Zal het veranderen van het thema een trage site herstellen?"
+    },
+    {
+      "a": "De checklist in deze gids behandelt wat een bedrijfseigenaar of een sitemanager kan doen: meten, afbeeldingen, plugins opruimen en caching. Server- en hostingwijzigingen zijn de hulp van een ontwikkelaar waard, vooral op een site die aanvragen of betalingen verwerkt.",
+      "q": "Hebben we een ontwikkelaar nodig voor WordPress-snelheidswerk?"
+    },
+    {
+      "a": "Ja, als een oplossing pagina's breekt, content verwijdert of zoekmachines blokkeert om de site te lezen. Daarom moet elke wijziging eerst op een staging-kopie worden getest, en daarom moet de snelheid voor en na elke wijziging worden gemeten.",
+      "q": "Kan snelheidswerk de zoekrankings schaden als het slecht wordt gedaan?"
+    },
+    {
+      "a": "Op de meeste trage WordPress-sites veroorzaken afbeeldingen meer vertraging dan wat dan ook. Foto's die rechtstreeks vanaf een telefoon of een camera zijn geüpload, kunnen elk enkele megabytes groot zijn, dus een pagina met vijf ervan vraagt de telefoon van een bezoeker om veel meer te downloaden dan hij nodig heeft. Pas elke afbeelding aan naar de grootte waarop hij wordt weergegeven, comprimeer hem vóór het uploaden en gebruik een modern formaat waar uw site dat ondersteunt.",
+      "q": "Wat is de meest voorkomende oorzaak van een trage WordPress-site?"
+    }
+  ],
+  "heading": "Een trage WordPress-site versnellen: een praktische checklist voor bedrijfseigenaren",
+  "internalLinks": [
+    {
+      "label": "WordPress-pluginupdates zonder uw site te breken",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WooCommerce vs Shopify voor dienstverlenende bedrijven: welke past bij uw verkoopproces",
+      "to": "/blog/woocommerce-vs-shopify-service-businesses"
+    }
+  ],
+  "intro": "Een trage WordPress-site verliest bezoekers voordat ze een woord lezen. Deze checklist laat eigenaren zien hoe ze het probleem meten en welke oplossingen het belangrijkst zijn.",
+  "keyTakeaways": [
+    "Meet de snelheid voordat u iets herstelt, zodat u weet wat er daadwerkelijk is veranderd.",
+    "Afbeeldingen zijn de meest voorkomende oorzaak van een trage WordPress-site, en het gemakkelijkst te herstellen.",
+    "Elke plugin en elk script op een pagina kost tijd, dus houd alleen wat de pagina nodig heeft.",
+    "Caching en goede hosting doen het zware werk zodra de content netjes is.",
+    "Controleer de snelheid maandelijks opnieuw, omdat nieuwe content en nieuwe plugins een site weer vertragen."
+  ],
+  "keywords": [
+    "speed up WordPress site",
+    "slow WordPress site fix",
+    "WordPress speed checklist",
+    "WordPress performance tips",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Een trage WordPress-site versnellen: een praktische checklist voor bedrijfseigenaren",
+  "path": "/blog/speed-up-slow-wordpress-site-checklist",
+  "sections": [
+    {
+      "heading": "Meet eerst, zodat u het echte probleem herstelt",
+      "paragraphs": [
+        "Een trage website kondigt zichzelf zelden aan. Hij laadt simpelweg een seconde te laat, en de bezoeker is al weg. Voor een dienstverlenend bedrijf is die verloren bezoeker een verloren aanvraag, en de site-eigenaar weet vaak nooit dat het is gebeurd. Snelheid is geen technische luxe. Het is onderdeel van de eerste indruk. Deze checklist behandelt de oplossingen die het belangrijkst zijn, in de volgorde die de meeste tijd bespaart.",
+        "Raden naar snelheid verspilt geld. Voordat u iets verandert, laat u de homepage en één dienstenpagina door een gratis snelheidstest lopen, zoals PageSpeed Insights, en noteert u de resultaten. Test ook op mobiel, omdat de meeste lokale klanten vanaf een telefoon bezoeken, en mobiele verbindingen trager en minder vergevingsgezind zijn.",
+        "Schrijf de score op, de largest contentful paint-tijd en de lijst met de traagste items die de test noemt. Die lijst is uw werkplan. Herstel eerst de items bovenaan en test daarna opnieuw. Als een oplossing de cijfers niet verandert, maak hem dan ongedaan en ga verder. Een snelheidsproject zonder metingen is slechts een lijst met meningen."
+      ]
+    },
+    {
+      "heading": "Herstel eerst afbeeldingen, omdat zij meestal het probleem zijn",
+      "paragraphs": [
+        "Op de meeste trage WordPress-sites veroorzaken afbeeldingen meer vertraging dan wat dan ook. Foto's die rechtstreeks vanaf een telefoon of een camera zijn geüpload, kunnen elk enkele megabytes groot zijn, en een pagina met vijf ervan vraagt de telefoon van een bezoeker om veel meer te downloaden dan hij nodig heeft.",
+        "Pas elke afbeelding aan naar de grootte waarop hij daadwerkelijk wordt weergegeven, comprimeer hem vóór het uploaden en gebruik een modern formaat waar uw site dat ondersteunt. Een hero-afbeelding hoeft zelden breder te zijn dan het scherm dat hij vult. Thumbnails moeten thumbnails zijn, geen foto's op volledige grootte die in een kleine ruimte zijn geperst. Stel een regel in voor het team: geen afbeelding gaat live zonder compressie. Lees voor de routine die de hele site gezond houdt [WordPress-pluginupdates zonder uw site te breken](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Tel wat er op elke pagina draait",
+      "paragraphs": [
+        "Elke plugin voegt code toe, en elk stuk code kost tijd. Veel WordPress-sites hebben plugins die voor één taak zijn geïnstalleerd, één keer zijn gebruikt en nooit zijn verwijderd. Andere laden chatwidgets, trackingscripts, sliders en pop-ups op elke pagina, inclusief pagina's die ze nooit gebruiken.",
+        "Maak een lijst van elke actieve plugin en stel bij elk één vraag: wat doet dit vandaag voor een bezoeker. Als het antwoord onduidelijk is, deactiveer hem dan eerst op een staging-kopie, test de site en verwijder hem als er niets breekt. Doe hetzelfde voor scripts: een chatwidget op de contactpagina is nuttig, dezelfde widget op elke blogpost is een kostenpost zonder opbrengst. Minder bewegende delen betekent minder dingen die vertragen en minder dingen die breken."
+      ]
+    },
+    {
+      "heading": "Laat caching en hosting het zware werk doen",
+      "paragraphs": [
+        "Zodra de content netjes is, maakt caching het grootste enkele verschil voor terugkerende bezoekers. Een caching-plugin slaat een kant-en-klare kopie van elke pagina op, zodat de server hem niet bij elk bezoek vanaf nul hoeft op te bouwen. Stel het in, test of formulieren en winkelwagentjes nog werken en laat het draaien.",
+        "Hosting is net zo belangrijk. Een zeer goedkoop gedeeld pakket dat honderden sites op één server host, zal het op drukke momenten altijd moeilijk hebben, hoe netjes de content ook is. Als de snelheidstest na de contentoplossingen nog steeds een trage serverrespons toont, is de host het volgende om in twijfel te trekken. Vraag de host wat het pakket daadwerkelijk omvat en vergelijk het met een pakket dat is gebouwd voor zakelijke sites in plaats van hobbysites."
+      ]
+    },
+    {
+      "heading": "Houd het snel na de oplossing",
+      "paragraphs": [
+        "Snelheidswerk faalt wanneer het één keer gebeurt en nooit wordt herhaald. Nieuwe pagina's, nieuwe foto's en nieuwe plugins zullen de site binnen enkele maanden weer vertragen. Zet een maandelijkse snelheidscontrole op de kalender, naast de update-routine: laat dezelfde twee pagina's door dezelfde test lopen, vergelijk met de laatste cijfers en herstel alles wat is verslechterd.",
+        "Maak de afbeeldingsregel onderdeel van het publiceren, geen apart project. Wie een foto uploadt, comprimeert hem eerst, elke keer. Die ene gewoonte beschermt meer snelheid dan enig eenmalig optimalisatieproject. Een snelle site is een onderhouden site, en onderhoud bestaat meestal uit kleine gewoonten die volgens schema worden herhaald."
+      ]
+    }
+  ],
+  "title": "Een trage WordPress-site versnellen: een praktische checklist",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

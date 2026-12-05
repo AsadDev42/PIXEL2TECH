@@ -1,0 +1,275 @@
+{
+  "cta": {
+    "body": "Search Consoleへのアクセスまたは問題のあるURLをいくつか共有してください。宣言されたcanonicalとGoogleが選択したcanonicalを比較し、重複リンクの出所を追跡し、開発者が複製したテーマに適用できる修正リストを提供します。",
+    "title": "Googleがストアで間違ったURLを選んでいますか？"
+  },
+  "description": "Shopifyは設計上、重複URLを作成します。コレクション範囲の商品リンク、タグページ、フィルターパラメーターです。GoogleがどのURLを選んだかを確認し、残りを修正しましょう。",
+  "faqs": [
+    {
+      "a": "はい。すべての商品は/products/handleと、それが属する各コレクションのコレクション範囲パスで到達可能であり、コレクションはタグ、フィルター、並べ替え順序、ページネーション用の追加URLを作成します。Shopifyテーマは通常、重複をメインバージョンへ指すcanonicalタグを追加し、Googleは一部の重複コンテンツは正常だと述べています。修正はペナルティを避けることではなく、一貫したシグナルに関するものです。",
+      "q": "Shopifyは重複コンテンツを作成しますか？"
+    },
+    {
+      "a": "ほとんどの場合、はい、商品カードのリンクにおいてです。product.url | within: collectionをproduct.urlに置き換えると、内部リンクがcanonicalの/products/ URLを指すようになります。これはGoogleが推奨することです。トレードオフは、商品ページでコレクション対応のパンくずを失うことです。変更は複製したテーマで行い、メインの商品カードだけでなく、すべてのスニペットとセクションを検索しましょう。",
+      "q": "Shopifyテーマから「within: collection」を削除すべきですか？"
+    },
+    {
+      "a": "親コレクションの薄いコピーで、固有のタイトルやコピーがないタグページはnoindexにしましょう。タグページが、人々が検索するスタイルや素材など、実際の検索需要に一致する場合は、代わりに独自のタイトル、説明、導入テキストを持つ適切なコレクションに変えてください。プラス記号で結合された複数タグの組み合わせは、通常Shopifyのデフォルトのrobots.txtですでにブロックされています。",
+      "q": "Shopifyのタグページをnoindexにすべきですか？"
+    },
+    {
+      "a": "Googleはcanonicalタグを命令ではなく強いヒントとして扱い、内部リンク、リダイレクト、サイトマップなどの他のシグナルを重み付けします。テーマが/products/ URLをcanonicalと宣言しながら、コレクション範囲の商品URLに何千回もリンクしている場合、Googleは同意しないことがあります。内部リンク、サイトマップ、フィードを宣言されたcanonicalに合わせ、次にURLを再検査しましょう。",
+      "q": "GoogleがShopifyストアとは異なるcanonicalを選んだのはなぜですか？"
+    },
+    {
+      "a": "通常はそうではありません。Shopifyのデフォルトは、フィルターされたコレクションURLをフィルターされていないコレクションへcanonicalとして指し、robots.txtで複数フィルターと並べ替えURLをブロックするからです。問題は、ストアがrobots.txtを編集したり、フィルターされたURLに大量にリンクしたり、フィルターの組み合わせをランクインさせたい場合に始まります。最後のケースでは、フィルターURLをインデックスしようとするのではなく、固有のコンテンツを持つ専用コレクションを構築しましょう。",
+      "q": "ShopifyのフィルターURLはSEOを損ないますか？"
+    }
+  ],
+  "heading": "Shopifyの重複コンテンツ：コレクション、タグ、フィルターURL",
+  "internalLinks": [
+    {
+      "label": "WooCommerceからShopifyへの移行",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "ShopifyのINPとCore Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "2026年の最大のSEOの間違い",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "Shopifyのよくある問題と修正方法",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "SEOと検索成長のサービス",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "Shopifyは設計上、重複URLを作成します。コレクション範囲の商品リンク、タグページ、フィルターパラメーターです。GoogleがどのURLを選んだかを確認し、残りを修正しましょう。",
+  "keyTakeaways": [
+    "Shopifyは設計上、重複URLを作成します。商品は/products/handleと/collections/any-collection/products/handleで読み込むことができ、タグ、フィルター、並べ替え順序、ページネーションはさらにコレクションURLを追加します。",
+    "Shopifyテーマは通常、canonicalタグをクリーンな/products/ URLへ指すため、より大きな問題は内部リンクです。商品カードがLiquidの「within」フィルターを使う場合、自分のサイトが重複へのリンクを続けます。",
+    "何かを変更する前に、Search ConsoleのURL検査ツールを実行し、ユーザーが宣言したcanonicalとGoogleが選択したcanonicalを比較しましょう。",
+    "ページネーションされたコレクションページをページ1へ指したり、robots.txtをcanonicalツールとして使ったりしないでください。Googleはその両方に反対するよう助言しています。",
+    "テーマの更新のたびに再確認しましょう。新しいテーマバージョンやアプリがコレクション範囲の商品リンクを戻すことがあるからです。"
+  ],
+  "keywords": [
+    "shopify duplicate content",
+    "shopify canonical tags",
+    "shopify collections products url",
+    "within collection liquid filter",
+    "shopify filter urls seo",
+    "shopify tag pages noindex",
+    "google chose different canonical shopify"
+  ],
+  "kind": "article",
+  "nav": "Shopifyの重複コンテンツ：コレクション、タグ、フィルターURL",
+  "path": "/blog/shopify-duplicate-content-collection-urls",
+  "sections": [
+    {
+      "definition": "はい、設計上そうです。Shopifyの商品は/products/handleと/collections/any-collection/products/handleで読み込むことができ、コレクションはタグ、フィルター、並べ替え順序、ページ用の追加URLを生みます。Shopifyテーマはこれらのほとんどにcanonicalタグを追加するため、本当の仕事は、GoogleがどのURLを選んだかを確認し、内部リンクを整理することです。",
+      "heading": "Shopifyは重複コンテンツを作成しますか？",
+      "paragraphs": [
+        "重複URLはペナルティではありません。Googleのcanonical化ドキュメントは、サイト上の一部の重複コンテンツは正常であり、スパムポリシーへの違反ではないと述べています。Googleは重複をグループ化し、1つのURLをcanonicalとして選び、通常はそれを結果に表示します。",
+        "コストはそれほど劇的ではありませんが現実的です。リンクのようなシグナルは、統合しない限り複数のURLに分散します。クローラーは新しい商品ではなくバリエーションに時間を費やします。そして、Googleがコレクション範囲の商品パスのように、望まなかったURLをcanonicalとして選ぶことがあります。",
+        "デフォルトの設定が何をするかを見るため、私たちは2026年9月にShopifyの公開Dawnテーマのデモストアを確認しました。コレクション範囲の商品URLは、プレーンな/products/ URLをcanonicalとして宣言していました。フィルターと並べ替え順序のあるコレクションURLは、フィルターされていないコレクションをcanonicalとして宣言していました。コレクションのページ2は自身をcanonicalとして宣言していました。単一タグのコレクションURLも自身をcanonicalとして宣言していました。テーマは異なる場合があるため、ページソースを表示し、rel=\"canonical\"を検索して自分のテーマを確認しましょう。"
+      ]
+    },
+    {
+      "heading": "タイプ1：/collections/x/products/yの商品パス",
+      "paragraphs": [
+        "ShopifyのLiquid「within」フィルターは、コレクションの文脈で商品URLを生成します。例えば/collections/sale-potions/products/draught-of-immortalityです。Shopify自身の参考資料は、標準の商品ページとコレクション範囲バージョンは別々のURLで同じコンテンツを持つと注意し、開発者にSEOへの影響を考慮するよう求めています。",
+        "多くのテーマは、商品ページがコレクション対応のパンくずや「コレクションに戻る」リンクを表示できるよう、商品カードでそれを使います。副作用：5つのコレクションに掲載されたすべての商品には5つの追加URLがあり、内部リンクがそれらを指します。",
+        "典型的なテーマでは、それらのページのcanonicalタグは依然として/products/handleを指します。それが望ましいことです。しかし、重複URLの統合に関するGoogleのドキュメントは、canonicalをいくつかのシグナルの1つとして扱い、canonical URLへ内部リンクすることを推奨しています。何千もの内部リンクがコレクションパスを指す場合、混合したシグナルを送っています。",
+        "バリエーションリンクは関連するケースです。サイズや色を選択すると、通常は商品URLに?variant=とバリエーションIDが追加されます。Dawnデモでは、バリエーションURLはプレーンな商品URLをcanonicalとして宣言していたため、Googleはそれを同じページとして扱うはずです。テーマが同じことをするか確認しましょう。特に開発者が商品テンプレートをカスタマイズした場合や、アプリが独自のバリエーションリンクを構築する場合はそうです。",
+        "自分のストアで問題の規模を測る簡単な方法：コレクションページを開き、いくつかの商品カードにカーソルを合わせ、ブラウザのステータスバーのリンクを見ましょう。それが/collections/で始まる場合、商品カードは「within」フィルターを使っています。"
+      ]
+    },
+    {
+      "heading": "タイプ2：タグでフィルターされたコレクションページ",
+      "paragraphs": [
+        "商品タグは/collections/shirts/linenのようなコレクションURLを作成します。タグを組み合わせるとプラス記号で結合され、/collections/all/handbag+toteのようになります。Dawnデモでは、単一タグページは自身をcanonicalとして宣言していたため、それぞれが、親コレクションのサブセットにすぎないにもかかわらず、インデックスの候補となります。",
+        "複数タグバージョンはそれほど心配ではありません。2026年9月に確認したShopifyストア（Dawnデモを含む）のデフォルトのrobots.txtは、プラス記号を含むコレクションURLを許可していなかったため、クローラーはそれらの組み合わせを取得しません。",
+        "単一タグページには判断が必要です。タグページが人々が検索するものに一致し、固有のタイトル、説明、導入コピーを与えることができる場合は、それを実際のコレクションに変えましょう。単にナビゲーションの利便性である場合は、theme.liquidのnoindexルールでインデックスから除外しましょう。Liquidのcurrent_tagsオブジェクトはコレクションテンプレートで利用できるため、開発者はタグが適用された場合にのみnoindexタグを追加できます。"
+      ]
+    },
+    {
+      "heading": "タイプ3：ストアフロントのフィルターと並べ替えパラメーター",
+      "paragraphs": [
+        "ShopifyのSearch & Discoveryフィルターにより、買い物客は在庫状況、価格、商品タイプ、ベンダー、タグ、バリエーションオプション、メタフィールドでコレクションと検索ページを絞り込むことができます。各フィルターは、filter.p.product_type=shoesやfilter.v.option.color=redのようなURLパラメーターを追加し、並べ替えはsort_byを追加します。",
+        "2026年9月時点で、Shopifyはストアごとに最大25のフィルターを許可し、5,000点を超える商品のあるコレクションはフィルターを表示しません。それらの制限内でも、組み合わせはすぐに積み上がります。",
+        "Shopifyのデフォルトはこのほとんどを処理します。Dawnデモでは、フィルターと並べ替えがされたURLはプレーンなコレクションをcanonicalとして宣言していました。Shopifyのヘルプセンターは、デフォルトのrobots.txtは重複コンテンツを避けるため、フィルターと並べ替えがされたコレクションページのクロールをブロックすると述べ、私たちが確認したストアでは、sort_by URLと複数のフィルターパラメーターを持つURLを許可していませんでした。Google自身の[ファセットナビゲーションガイダンス](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation)は、インデックスしても価値がほとんどない場合、robots.txtでファセットURLをブロックすることを支持しています。"
+      ]
+    },
+    {
+      "bullets": [
+        "サンプルを選ぶ：最も売れている商品、主要なコレクション、タグページ1つ、フィルターされたURL1つ、コレクション範囲の商品URL1つ。",
+        "それぞれをURL検査で検査し、ユーザーが宣言したcanonicalとGoogleが選択したcanonicalを記録する。",
+        "不一致がある場合は、ライブテストを実行して、現在のページが依然として同じシグナルを送っているか確認する。",
+        "ページインデックスレポートを開き、重複関連の各ステータスの下にある例をエクスポートする。",
+        "パターンを探す：不一致はすべて1つのコレクションの商品か、すべてのタグページか、1つのメニューからリンクされたすべてのURLか？",
+        "個々のURLではなくパターンを修正し、Googleが再クロールした後にいくつかの例を再検査する。"
+      ],
+      "definition": "Search ConsoleのURL検査ツールを開き、商品またはコレクションのURLを入力し、「ユーザーが宣言したcanonical」と「Googleが選択したcanonical」を比較しましょう。一致すれば、Googleはあなたの希望を受け入れました。異なる場合は、タグに触れる前に内部リンク、サイトマップ、コンテンツを確認しましょう。",
+      "heading": "Googleが実際にどのURLを選んだかはどう確認しますか？",
+      "paragraphs": [
+        "サンプルを検査しましょう。ベストセラー商品5つ、主要コレクション5つ、タグページ1つ、フィルターされたURL1つです。インデックスされた結果は最後のクロールのデータを表示し、ライブテストはGoogleが今見ているものを表示します。修正の直後に有用です。",
+        "次に、ページインデックスレポートを開き、ページがインデックスされない理由を見ましょう。Shopifyの重複にとって重要なステータスは以下です。",
+        "重複を判断するためにGoogleでのsite:検索に頼らないでください。それはインデックスされているもののサンプルを表示するのであり、各商品についてGoogleがどのURLをcanonicalとして扱うかではありません。URL検査はその質問に、URLごとに直接答えます。"
+      ],
+      "table": {
+        "caption": "Shopifyストアで見られるページインデックスのステータスと、すべきこと",
+        "headers": ["Search Consoleのステータス", "意味", "典型的なShopifyの原因", "アクション"],
+        "rows": [
+          [
+            "適切なcanonicalタグのある代替ページ",
+            "Googleが、インデックスされたcanonicalを正しく指す重複を見つけた",
+            "/products/yを指す/collections/x/products/y",
+            "何もしない。これは意図通りに動作している"
+          ],
+          [
+            "ユーザーが選択したcanonicalのない重複",
+            "canonicalが宣言されていないため、Googleが1つを選んだ",
+            "canonicalタグが不足しているカスタムテンプレートまたはアプリページ",
+            "そのテンプレートでテーマがcanonicalタグを出力するか確認する"
+          ],
+          [
+            "重複、Googleがユーザーとは異なるcanonicalを選択",
+            "Googleが、あなたが宣言したものではなく別のURLをインデックスした",
+            "別のURLを支持する内部リンク、サイトマップ、フィード",
+            "内部リンクとサイトマップをcanonicalに合わせる"
+          ],
+          [
+            "「noindex」とマークされたURL",
+            "Googleがnoindex指示を見つけた",
+            "noindexにしたタグページまたは検索ページ",
+            "意図的なら問題ない。ページネーションされたコレクションまたは主要コレクションでは問題"
+          ],
+          [
+            "robots.txtでブロックされたURL",
+            "GoogleがURLをクロールしなかった",
+            "並べ替え、複数タグ、複数フィルターのURL",
+            "それらについては問題ない。インデックスしたいものでは問題"
+          ],
+          [
+            "robots.txtでブロックされているがインデックスされた",
+            "ブロックにもかかわらずリンクからインデックスされた",
+            "誰かがブロックされたフィルターURLにリンクした",
+            "robots.txtはnoindexではない。リンクを修正するか、そのままにする"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "商品カードを編集する前に、私たちはデスクトップクローラーでストアフロントをクロールし、URLに/collections/と/products/の両方を含むすべての内部リンクをエクスポートします。それにより、修正後に比較する数が得られ、テーマコードの検索では見逃すメニュー、アプリ、メタフィールドからのリンクが明らかになります。",
+        "title": "スタジオから"
+      },
+      "heading": "テーマの内部リンクを修正する（「within」フィルター）",
+      "paragraphs": [
+        "まずテーマを複製しましょう。次に、コードでwithin: collectionを検索してください。通常はコレクションページで使われる商品カードのスニペットに現れ、場合によっては特集コレクションセクション、関連商品、クイックビューコードにも現れます。",
+        "それらのリンクでproduct.url | within: collectionをプレーンなproduct.urlに置き換えましょう。Dawnデモでは、商品カードはすでに/products/ URLにリンクしているため、最近のテーマであれば変更するものが何も見つからないかもしれません。",
+        "トレードオフがあります。フィルターを削除すると、商品ページは買い物客がどのコレクションから来たかを知らなくなるため、コレクション対応のパンくずと「コレクションに戻る」リンクが機能しなくなります。ほとんどのストアはそれらなしでやっていけるか、商品リンクのURLを変えない方法で再構築できます。",
+        "テーマだけが出所ではありません。メニュー、リッチテキストブロック、メタフィールド、商品レコメンデーションを表示するアプリ、メールテンプレートはすべて、コレクション範囲のリンクを含むことがあります。"
+      ]
+    },
+    {
+      "definition": "重複の間で選ぶにはcanonicalタグと内部リンクを使い、薄いページをインデックスから除外するにはnoindexを使い、無限のバリエーションのクロールを節約するにはrobots.txtのみを使いましょう。canonicalを選ぶためにnoindexやrobots.txtを使わないでください。",
+      "heading": "noindex、canonical、robotsルールを使うべきときと、そのままにすべきとき",
+      "paragraphs": [
+        "Googleのドキュメントは2つの間違いについて率直です。canonical化にrobots.txtを使わないでください。Googleはコンテンツを見ずにブロックされたURLをインデックスすることがあるからです。そして、サイト内のcanonical選択を誘導するためにnoindexを使わないでください。代わりにrel=\"canonical\"を使いましょう。",
+        "もう1つのよくある間違いは、ページネーションの過剰なnoindexです。GoogleのECページネーションガイダンスは、ページネーションされたシーケンスの最初のページをcanonicalとして使わず、各ページに独自のcanonical URLを与えるよう述べており、Dawnデモはそれを行っていました。ページ3にのみ現れる商品は、ページ3がクロール可能である必要があります。",
+        "robots.txtを変更する必要がある場合、Shopifyはrobots.txt.liquidテンプレートに対応していますが、そのヘルプセンターはこれをShopify Supportが支援できない未対応のカスタマイズと呼び、不正な使用はすべてのトラフィックを失う可能性があると警告しています。"
+      ],
+      "table": {
+        "caption": "各Shopify URLタイプへの対処",
+        "headers": ["URLタイプ", "観察されたデフォルトの動作", "推奨"],
+        "rows": [
+          [
+            "/collections/x/products/y",
+            "canonicalは/products/yを指す",
+            "canonicalを保持する。内部リンクを/products/yを使うよう修正する"
+          ],
+          [
+            "/collections/x?filter...",
+            "canonicalは/collections/xを指す。複数フィルターURLはrobots.txtで許可されていない",
+            "フィルターの組み合わせが実際の検索に一致する場合を除き、そのままにする。その場合は実際のコレクションを構築する"
+          ],
+          ["/collections/x?sort_by=...", "robots.txtで許可されていない", "そのままにする"],
+          [
+            "/collections/x/tag",
+            "自己canonical",
+            "薄いタグページはnoindexにするか、価値のあるものをコレクションに変える"
+          ],
+          ["/collections/x/tag1+tag2", "robots.txtで許可されていない", "そのままにする"],
+          [
+            "/collections/x?page=2",
+            "自己canonical",
+            "インデックス可能に保つ。決してページ1をcanonicalにしない"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "サイトマップ、Merchant Centerフィード、内部リンクを合わせる",
+      "paragraphs": [
+        "Googleはサイトマップを弱いcanonicalシグナルとして扱い、リダイレクトとcanonicalタグを強いものとして扱い、矛盾するシグナルを送らないよう推奨しています。そのため、商品URLを列挙するすべての場所で同じバージョンを使うべきです。",
+        "Shopifyはsitemap.xmlを自動的に生成し、商品、主要な商品画像、ページ、コレクション、ブログ投稿へのリンクを含みます。Dawnデモでは、商品サイトマップは/products/ URLを列挙しており、canonicalと一致していました。手作業で編集はできませんが、seo.hiddenメタフィールドでページ、商品、ブログ投稿をサイトマップと検索エンジンから除外したり、商品を非公開に設定したりできます。",
+        "商品フィードが次に確認する場所です。Google Merchant Centerや他のマーケットプレイス用のフィードアプリを使う場合、商品リンクフィールドがコレクションパスではなく/products/ URLを使うことを確認し、広告と無料リスティングが同じcanonicalを補強するようにしましょう。",
+        "別のプラットフォームから来る場合、リダイレクトも同じくらい重要です。私たちの[WooCommerceからShopifyへの移行ガイド](/blog/woocommerce-to-shopify-migration)は、古いURLを正しいcanonicalに対応させることを扱います。"
+      ]
+    },
+    {
+      "bullets": [
+        "公開前に、更新されたテーマでwithin: collectionを検索する。",
+        "コレクションから到達した商品ページのソースを表示し、canonicalが依然として/products/handleを指すことを確認する。",
+        "フィルターと並べ替えがされたコレクションURLが依然としてフィルターされていないコレクションをcanonicalとして宣言することを確認する。",
+        "ページネーションされたページが依然として独自のcanonicalを宣言し、noindexになっていないことを確認する。",
+        "再クロールし、/collections/.../products/...の内部リンクの数を前回のクロールと比較する。",
+        "yourstore.com/robots.txtを開き、誰も誤ってデフォルトを変更していないことを確認する。",
+        "公開後数週間して、主要な商品とコレクションについてURL検査を再確認する。"
+      ],
+      "callout": {
+        "body": "Canonicalの整理は、Shopifyブランド向けのPixel2Techの[SEOと検索成長の仕事](/services/seo-and-search-growth)における技術的修正の1つです。速度も監査している場合は、私たちの[ShopifyのINPとCore Web Vitals](/blog/shopify-inp-core-web-vitals)ガイドと組み合わせましょう。",
+        "title": "これがどこに位置するか"
+      },
+      "heading": "問題が再発しないためのテーマ更新チェックリスト",
+      "paragraphs": [
+        "重複コンテンツの修正は静かに後退しがちです。テーマの更新、新しいセクション、レコメンデーションアプリが、数か月後にコレクション範囲のリンクを再導入することがあります。テーマの更新のたび、商品リスティングに触れる新しいアプリのたびに、これを実行しましょう。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "label": "Google検索セントラル：canonical URLの指定方法"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+      "label": "Google検索セントラル：canonical化とは"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+      "label": "Google検索セントラル：ページネーションと段階的なページ読み込み"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/liquid/filters/within",
+      "label": "Shopify.dev：Liquid「within」フィルター"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/search-and-discovery/filters",
+      "label": "Shopifyヘルプセンター：Search & Discoveryフィルター"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/9012289",
+      "label": "Search Consoleヘルプ：URL検査ツール"
+    }
+  ],
+  "title": "Shopifyの重複コンテンツ：コレクション、タグ、フィルターURL",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

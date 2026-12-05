@@ -1,0 +1,395 @@
+{
+  "cta": {
+    "body": "Stuur ons uw winkel-URL en de problemen die u ziet. Wij controleren de checkout, herstelflow, botcontroles en app-lijst, en geven u een gedateerde fixlijst die past vóór de freeze.",
+    "title": "Zes weken tot Black Friday?"
+  },
+  "description": "Een gedateerde Shopify Black Friday-checklist voor 2026: herstel checkoutlekken, time herstel-e-mails, warm uw lijst op, blokkeer kaarttestende bots en krijg schone analytics.",
+  "faqs": [
+    {
+      "a": "Black Friday 2026 is vrijdag 27 november, de dag na Thanksgiving op donderdag 26 november. Cyber Monday is 30 november 2026. Als u zich half oktober voorbereidt, heeft u ongeveer zes weken om uw checkout te herstellen, uw e-maillijst op te warmen en botcontroles in te stellen vóór het piekverkeer.",
+      "q": "Wanneer is Black Friday 2026?"
+    },
+    {
+      "a": "Bots vullen aanmeld-, nieuwsbrief- en checkoutformulieren in om gestolen kaarten te testen, zwakke plekken te zoeken of lijsten te vervuilen. Shopify vermeldt vreemd geformatteerde namen, herhaalde klantgegevens en verkeer van cloud-datacenters als veelvoorkomende tekenen. Houd hCaptcha aan voor elk formulier en elke accountpagina, tag verdachte nieuwe klanten met Shopify Flow en onderdruk overeenkomende profielen in uw e-mailplatform.",
+      "q": "Waarom creëren bots nepklantaccounts op mijn Shopify-winkel?"
+    },
+    {
+      "a": "Zelden. Shopify's eigen lijst met bottekens omvat zwaar verkeer van cloud-datacenterlocaties, en bots kunnen routeren via proxies en datacenters in de landen waar u verkoopt. Hele regio's blokkeren blokkeert vooral echte klanten. Richt u op hCaptcha, beoordeling van orderrisico, handmatige capture waar het praktisch is, en het uit uw e-mailflows houden van botprofielen.",
+      "q": "Moet ik landen blokkeren om Shopify-bots te stoppen?"
+    },
+    {
+      "a": "Klaviyo beveelt de eerste e-mail aan twee tot vier uur nadat de checkout begint, met een tweede 20 tot 48 uur later. Een extra automatisering voor verlaten checkout in Shopify staat standaard op een wachttijd van 10 uur. Kies één tool, schakel de andere uit zodat klanten geen duplicaten krijgen, en sluit iedereen uit die al een bestelling heeft geplaatst.",
+      "q": "Hoe lang moet ik wachten voordat ik een e-mail over een verlaten checkout stuur?"
+    },
+    {
+      "a": "Gmail's regels voor bulkverzenders gelden zodra u meer dan 5.000 berichten per dag stuurt naar Gmail-accounts, wat veel winkels bereiken tijdens BFCM. Zelfs daaronder verwachten Gmail en Yahoo geauthenticeerde mail, gemakkelijke uitschrijvingen en lage spamklachten. Stel nu SPF, DKIM en DMARC in en verhoog het volume geleidelijk naar betrokken abonnees vóór de grote verzendingen.",
+      "q": "Hebben de regels van Gmail en Yahoo invloed op kleine Shopify-winkels?"
+    },
+    {
+      "a": "Shopify veranderde hoe Analytics sessies meet op 21 september 2026, waarbij standaardsessierapporten zich richten op menselijke bezoekers waar het filter Human or bot beschikbaar is. Sessieaantallen en conversieratio kunnen er daardoor anders uitzien, terwijl bestellingen en verkopen niet worden beïnvloed. Behandel gegevens vanaf die datum als een nieuwe baseline.",
+      "q": "Waarom veranderde mijn Shopify-conversieratio eind september 2026?"
+    }
+  ],
+  "heading": "Shopify Black Friday-checklist 2026: herstel de checkout, stop bots",
+  "internalLinks": [
+    {
+      "label": "Shopify-chargebacks en fraude verminderen",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    {
+      "label": "Klaviyo-flows triggeren niet",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "Shopify INP en Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Bots zijn online in de meerderheid ten opzichte van mensen",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "WordPress- & Shopify-diensten",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Social Media- & E-maildiensten",
+      "to": "/services/social-media-and-email"
+    }
+  ],
+  "intro": "Een gedateerde Shopify Black Friday-checklist voor 2026: herstel checkoutlekken, time herstel-e-mails, warm uw lijst op, blokkeer kaarttestende bots en krijg schone analytics.",
+  "keyTakeaways": [
+    "Black Friday 2026 valt op 27 november en Cyber Monday op 30 november, wat ongeveer zes weken overlaat vanaf half oktober om uw winkel te herstellen voordat het piekverkeer arriveert.",
+    "Herstel de checkout voordat u meer verkeer koopt: het onderzoek van Baymard Institute plaatst extra kosten zoals verzending, belasting en kosten bovenaan de redenen waarom shoppers de checkout verlaten, vóór trage levering, vertrouwen en gedwongen accountcreatie.",
+    "Draai één flow voor verlaten checkout, geen twee. Klaviyo beveelt een eerste e-mail aan twee tot vier uur nadat de checkout begint en vertelt Shopify-winkels om de eigen e-mails voor verlaten winkelwagentjes van het platform uit te schakelen om duplicaten te vermijden.",
+    "Gmail en Yahoo vereisen dat bulkverzenders hun domein authenticeren, uitschrijven met één klik aanbieden en spamklachten onder 0.3% houden, dus begin ongeveer twee weken vóór BFCM met het opvoeren van het e-mailvolume naar betrokken abonnees.",
+    "Bots die gestolen kaarten testen en nepaccounts creëren, kunnen niet alleen per land worden geblokkeerd. Houd hCaptcha aan, overweeg handmatige betalingscapture met Shopify Flow en houd botprofielen uit uw e-mailflows.",
+    "Shopify veranderde hoe Analytics sessies meet op 21 september 2026, dus behandel rapporten vanaf die datum als een nieuwe baseline voordat u de BFCM van dit jaar vergelijkt met die van vorig jaar."
+  ],
+  "keywords": [
+    "shopify black friday checklist 2026",
+    "shopify abandoned checkout fix",
+    "shopify bot orders card testing",
+    "fake customer accounts shopify",
+    "bfcm email deliverability",
+    "shopify conversion rate",
+    "shopify bfcm preparation"
+  ],
+  "kind": "article",
+  "nav": "Shopify Black Friday-checklist 2026: herstel de checkout, stop bots",
+  "path": "/blog/shopify-bfcm-2026-checklist",
+  "sections": [
+    {
+      "bullets": [
+        "Checkout: verwijder verrassingskosten, gedwongen inloggen en ontbrekende betaalopties, en test alles op een telefoon.",
+        "Herstel: één flow voor verlaten checkout met verstandige timing en schone filters.",
+        "E-mail: authenticatie op zijn plaats en een volume-opvoering naar betrokken abonnees vóór de grote verzendingen.",
+        "Bots: kaarttesten, nepaccounts en rommelprofielen uit bestellingen, flows en rapporten gehouden.",
+        "Analytics: een schone baseline, zodat u echte verandering van ruis kunt onderscheiden.",
+        "Advertenties: schaal alleen naar warme doelgroepen, zodra de bovenstaande stappen zijn gedaan."
+      ],
+      "definition": "Herstel de delen van uw funnel die kopers verliezen die u al heeft: checkoutwrijving, verrassingskosten, herstel-e-mails en e-maildeliverability. Verwijder daarna botruis uit uw bestellingen, lijsten en analytics. Pas daarna moet u de advertentie-uitgaven verhogen, en alleen naar warme doelgroepen.",
+      "heading": "Wat moet u eerst herstellen vóór Black Friday 2026?",
+      "paragraphs": [
+        "Thanksgiving is donderdag 26 november 2026, volgens de [federale feestdagenkalender van het U.S. Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/). Dat plaatst Black Friday op 27 november en Cyber Monday op 30 november. Als u dit half oktober leest, heeft u ongeveer zes weken.",
+        "De BFCM-voorbereidingsthreads op r/shopify en r/ecommerce dit najaar blijven om dezelfde vragen cirkelen: waarom is mijn conversieratio zo laag, waarom stapelen verlaten checkouts zich op, en waar komen al deze nepaccounts vandaan? Eén r/ecommerce-thread vroeg het duidelijk: moet u de funnel herstellen voordat u de advertentie-uitgaven opschaalt? Ja. Meer verkeer in een lekkende checkout koopt gewoon meer verlaten checkouts in de duurste tijd van het jaar.",
+        "Hier is de volgorde waarin wij zouden werken, en de rest van deze checklist volgt hem:"
+      ]
+    },
+    {
+      "definition": "De meeste vermijdbare checkoutverlating komt van kosten die de shopper niet verwachtte, gedwongen accountcreatie, een lange of gebroken checkout en te weinig betaalopties. Al deze kunnen in een middag op uw eigen telefoon worden gecontroleerd.",
+      "heading": "Waar verlaten shoppers uw checkout eigenlijk?",
+      "paragraphs": [
+        "Het [onderzoek naar winkelwagentjeverlating](https://baymard.com/lists/cart-abandonment-rate) van Baymard Institute berekent een gemiddelde gedocumenteerde verlatingsratio van 70.22% over 50 studies. Veel van die shoppers zouden nooit kopen: in Baymard's enquête zei 42% van de Amerikaanse online shoppers dat ze hadden verlaten omdat ze gewoon aan het browsen waren. Zet die opzij en de redenen die overblijven zijn meestal te herstellen."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Plaats een echte bestelling op uw telefoon via mobiele data, van een advertentielink tot de bedankpagina, en schrijf elk punt op waar u aarzelde.",
+            "Controleer of kortingscodes, cadeaukaarten en drempels voor gratis verzending nog steeds samenwerken zoals uw BFCM-aanbieding nodig heeft.",
+            "Verwijder apps die pop-ups in het winkelwagentje injecteren; onze [Shopify INP-gids](/blog/shopify-inp-core-web-vitals) laat zien hoe u scripts vindt die tikken op mobiel vertragen."
+          ],
+          "heading": "Instellingen om vandaag te controleren",
+          "paragraphs": [
+            "Open Settings > Checkout en kijk naar de opties voor klantinformatie. Shopify's [gids voor checkoutformulieropties](https://help.shopify.com/en/manual/checkout-settings/checkout-form-options) vermeldt een schakelaar genaamd 'Require customers to sign in to their account before checkout'. Als hij aan staat, zegt Shopify dat klanten alleen kunnen afrekenen met een e-mailadres en dat versnelde opties zoals Apple Pay niet worden getoond in het winkelwagentje van de webwinkel. Tenzij u een winkel alleen voor leden of een groothandelswinkel runt, is dat veel wrijving om toe te voegen in november.",
+            "Bekijk terwijl u daar bent de optionele velden. Shopify waarschuwt dat het instellen van adresregel 2 op Required of Don't include sommige klanten kan stoppen een aankoop te voltooien, en dat het vereisen van een bedrijfsnaam Apple Pay- en Google Pay-klanten kan dwingen er een in te typen.",
+            "Controleer daarna de knoppen voor versnelde checkout. Shopify's [documentatie over versnelde checkout](https://help.shopify.com/en/manual/online-store/dynamic-checkout) vermeldt gebrandeerde knoppen voor Shop Pay, Apple Pay, Google Pay, PayPal, Amazon Pay en Venmo, alleen getoond voor methoden die u heeft geactiveerd in uw betalingsinstellingen. Klanten zien verschillende knoppen afhankelijk van hun browser, apparaat en betalingsgeschiedenis, dus test op zowel een iPhone als een Android-telefoon."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Topredenen waarom Amerikaanse shoppers de checkout verlieten, exclusief 'gewoon browsen' (Baymard Institute, lijst 2026)",
+        "headers": ["Reden", "Aandeel shoppers", "Wat te controleren op Shopify"],
+        "rows": [
+          [
+            "Extra kosten te hoog (verzending, belasting, kosten)",
+            "40%",
+            "Toon verzendkosten of een drempel voor gratis verzending op product- en winkelwagentjepagina's"
+          ],
+          [
+            "Levering was te traag",
+            "20%",
+            "Toon realistische leverdata en deadlines voor de feestdagen"
+          ],
+          [
+            "Vertrouwde de site niet met kaartgegevens",
+            "19%",
+            "Duidelijke retouren, contactgegevens en vertrouwde betaalopties"
+          ],
+          [
+            "Site wilde dat ik een account creëerde",
+            "18%",
+            "Zorg ervoor dat inloggen niet vereist is bij de checkout"
+          ],
+          [
+            "Te lange of ingewikkelde checkout",
+            "17%",
+            "Verwijder optionele velden die u niet nodig heeft"
+          ],
+          [
+            "Website had fouten of crashte",
+            "17%",
+            "Test het volledige pad op mobiel na elke app-wijziging"
+          ],
+          [
+            "Kon de totale kosten niet vooraf zien",
+            "12%",
+            "Vermeld belastingen, invoerrechten en verzending vóór de checkout"
+          ],
+          ["Niet genoeg betaalmethoden", "9%", "Schakel de wallets in die uw klanten gebruiken"]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Suggesties om verlaters te bellen met AI-spraakagenten kregen een koude ontvangst in recente r/ecommerce-threads, en er is ook een juridische reden om voorzichtig te zijn. Op 8 februari 2024 [oordeelde](https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf) de FCC dat AI-gegenereerde stemmen tellen als 'kunstmatig' onder de Telephone Consumer Protection Act, die voorafgaande uitdrukkelijke schriftelijke toestemming vereist voordat consumenten worden gerobocalled voor telemarketing. Praat met een advocaat voordat u het probeert, en herstel eerst de checkout.",
+        "title": "Hoe zit het met verlaters bellen met een AI-spraakagent?"
+      },
+      "definition": "Klaviyo beveelt een eerste e-mail over een verlaten checkout aan twee tot vier uur nadat een shopper de checkout begint en een tweede 20 tot 48 uur later. In Shopify Messaging wacht een toegevoegde automatisering voor verlaten checkout standaard 10 uur. Kies één tool en schakel de andere uit.",
+      "heading": "Hoe snel moeten e-mails over verlaten checkout uitgaan?",
+      "paragraphs": [
+        "Shopify telt een checkout als verlaten wanneer hij meer dan tien minuten onvolledig blijft nadat de klant een e-mailadres invoert, volgens zijn [helppagina over verlaten checkouts](https://help.shopify.com/en/manual/orders/abandoned-checkouts). Herstel-e-mails draaien nu in Shopify Messaging. Shopify's [automatiseringsgids](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/migrate-abandoned-checkout) zegt dat migrerende winkels hun vorige instellingen behouden, een toegevoegde automatisering standaard op een wachttijd van 10 uur staat (veranderd door de workflow in Shopify Flow te bewerken), en e-mails standaard alleen naar geabonneerde klanten gaan.",
+        "Klaviyo's [gids voor verlaten winkelwagentje-flows](https://help.klaviyo.com/hc/en-us/articles/115002779411) is agressiever: zijn vooraf gebouwde flows wachten vier uur, en hij beveelt het eerste bericht aan tussen twee en vier uur nadat de checkout begint. Hij beveelt ook een filter 'Placed Order zero times since starting this flow' aan en vertelt Shopify-winkels om de standaardberichten voor verlaten winkelwagentjes van het platform uit te schakelen, zodat klanten geen duplicaten krijgen.",
+        "Dat laatste punt is belangrijker dan timing. Een veelvoorkomende fix op Reddit dit najaar was 'voeg nog een herstel-app toe'. Als de checkout zelf het lek is, stuurt nog een hersteltool gewoon meer overlappende e-mails naar dezelfde mensen. Herstel de checkout en draai daarna één flow die u begrijpt. Als uw Klaviyo-flow helemaal niet afvuurt, zie dan onze gids over [Klaviyo-flows die niet triggeren op Shopify](/blog/klaviyo-flows-not-triggering-shopify)."
+      ]
+    },
+    {
+      "definition": "Voldoe aan de regels voor bulkverzenders van Gmail en Yahoo (SPF, DKIM, DMARC, uitschrijven met één klik, spamklachten onder 0.3%), en verhoog daarna het verzendvolume geleidelijk naar betrokken abonnees in de twee weken vóór Black Friday, zodat uw grootste verzendingen niet in spam landen.",
+      "heading": "Hoe warmt u uw e-maillijst op voor BFCM-deliverability?",
+      "paragraphs": [
+        "Gmail's [richtlijnen voor e-mailverzenders](https://support.google.com/a/answer/81126?hl=en) gelden voor iedereen die meer dan 5.000 berichten per dag stuurt naar Gmail-accounts, een lijn die veel winkels overschrijden tijdens BFCM. Gmail's [FAQ voor verzenders](https://support.google.com/a/answer/14229414?hl=en) zegt dat het in november 2025 begon met het opvoeren van de handhaving op niet-conform verkeer, inclusief tijdelijke en permanente afwijzingen. Yahoo's [best practices voor verzenders](https://senders.yahooinc.com/best-practices/) stellen overeenkomende regels op."
+      ],
+      "subsections": [
+        {
+          "heading": "Een opvoering die u kunt volgen",
+          "paragraphs": [
+            "De [les over verzendvolume](https://academy.klaviyo.com/en-us/courses/land-in-the-inbox-on-black-friday-cyber-monday/lessons/land-in-the-inbox-on-bfcm-build-your-sending-volume) voor BFCM van Klaviyo Academy begint ongeveer twee weken van tevoren. Dag één gaat naar uw primaire betrokken publiek (zijn voorbeeld gebruikt een betrokken segment van 90 dagen). Elke verzending daarna groeit met ongeveer 50%, waarbij minder betrokken profielen worden toegevoegd, totdat u net onder uw totale actieve e-mailbare profielen zit. Hij beveelt daarna enkele bufferdagen aan vóór BFCM, waarin u alleen naar uw primaire betrokken segment stuurt.",
+            "Op een kalender van 2026 betekent dat beginnen rond 9 november en de opvoering afronden rond 20 november, waarbij de dagen vóór Thanksgiving overblijven voor verzendingen alleen naar betrokken. Grote lijsten hebben mogelijk langer nodig, dus begin eerder als uw lijst groot is of u dit jaar niet veel heeft gemaild.",
+            "Verwijder vóór de opvoering botaanmeldingen. Ze openen of klikken nooit, dus naar hen sturen sleept de betrokkenheid omlaag; de Klaviyo-sectie hieronder laat zien hoe."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Vereisten voor bulkverzenders van Gmail en Yahoo (uit de documentatie van elke provider, oktober 2026)",
+        "headers": ["Vereiste", "Gmail", "Yahoo"],
+        "rows": [
+          [
+            "Authenticatie",
+            "SPF, DKIM en DMARC (beleid kan none zijn)",
+            "SPF en DKIM, plus DMARC van minstens p=none"
+          ],
+          [
+            "Uitlijning",
+            "From:-domein uitgelijnd met het SPF- of DKIM-domein",
+            "From:-domein uitgelijnd met het SPF- of DKIM-domein"
+          ],
+          [
+            "Uitschrijven",
+            "Uitschrijven met één klik plus een zichtbare link; honoreren binnen 48 uur",
+            "Uitschrijven met één klik plus een zichtbare link; honoreren binnen 2 dagen"
+          ],
+          ["Spamklachtenratio", "Blijf onder 0.1%; bereik nooit 0.3% of hoger", "Houd onder 0.3%"]
+        ]
+      }
+    },
+    {
+      "definition": "Alleen nadat de checkout, herstelflow en e-maillijst op orde zijn, en meestal naar warme doelgroepen zoals eerdere kopers, abonnees en recente sitebezoekers. Koud verkeer is de duurste manier om te ontdekken dat uw checkout een lek heeft.",
+      "heading": "Moet u de advertentie-uitgaven opschalen voor Black Friday?",
+      "paragraphs": [
+        "'Schaal gewoon advertenties op' is het meest voorkomende BFCM-advies en het riskantste. Tijdens het piekseizoen biedt u tegen elke andere winkel die hetzelfde idee had, dus elke bezoeker kost meer. Als uw checkout mensen verliest aan verrassingsverzendkosten, betaalt u die hogere prijs en verliest u nog steeds de verkoop.",
+        "Warme doelgroepen vertrouwen u al en wachten op de aanbieding. Bouw ze nu op uit eerdere kopers, abonnees en recente bezoekers die producten bekeken of de checkout begonnen, besteed het grootste deel van het BFCM-budget daar, en houd koude prospectie op een niveau waarmee u zou kunnen leven als de conversie daalde.",
+        "Zorg ervoor dat uw aankooptracking schoon is voordat u budgetten instelt. Als uw GA4- of Meta-aankoopevents braken na Shopify's checkoutwijzigingen, herstel dat dan eerst; onze gids over [Shopify-aankooptracking na Additional Scripts](/blog/shopify-additional-scripts-removed-tracking-fix) loopt erdoorheen."
+      ]
+    },
+    {
+      "definition": "Houd Shopify's hCaptcha aan voor elk formulier en elke accountpagina, beslis of u betalingen handmatig capturet tijdens de uitverkoop, gebruik Shopify Flow om risicovolle bestellingen en verdachte nieuwe klanten te taggen en te beoordelen, en verwacht dat bots namen, e-mails en locaties blijven veranderen.",
+      "heading": "Hoe stopt u kaarttestende bots en nepklantaccounts?",
+      "paragraphs": [
+        "Dit najaar beschreven eigenaren op r/shopify honderden nep-aanmeldingen per dag, accounts met herhaalde generieke namen, en botwagentjes die hun e-mailflows overspoelden. Het is niet nieuw. Een [thread in de Shopify Community van begin 2024](https://community.shopify.com/t/james-james-and-the-world-of-automated-abandoned-cart-robots/293343) documenteerde een bot met de bijnaam 'James James' die checkouts begon en verliet in veel winkels. Merchants daar zeiden dat verwijderde klanten simpelweg opnieuw werden gecreëerd, en app-ontwikkelaars vertelden hen dat ze het niet volledig konden herstellen. Behandel elke claim 'deze app herstelde het 100%' met scepsis.",
+        "Shopify's gids over [het identificeren van botactiviteit](https://help.shopify.com/en/manual/intro-to-shopify/bots/identifying-bot-activity) vermeldt de tekenen: hoge volumes van bestellingen van $0, veel checkout- en betalingspogingen met herhaalde of verdachte details, nieuwe klantprofielen met vreemd geformatteerde namen, sessiepieken en zwaar verkeer van cloud-datacenterlocaties. Dat laatste is waarom 'blokkeer het land' zelden werkt. Botverkeer kan komen van datacenters en proxies op veel plekken, inclusief de landen waar u verkoopt, en hele regio's blokkeren blokkeert vooral echte klanten."
+      ],
+      "subsections": [
+        {
+          "heading": "Controles ingebouwd in Shopify",
+          "paragraphs": [
+            "Shopify zegt dat hCaptcha standaard op alle winkels is geactiveerd. Ga naar Online Store > Preferences > Spam protection en bevestig dat het is aangevinkt voor contact-, nieuwsbrief- en commentaarformulieren en voor login-, accountcreatie- en wachtwoordherstelpagina's, zoals vermeld in Shopify's [voorkeurengids](https://help.shopify.com/en/manual/online-store/setting-up/preferences). Shopify merkt op dat hCaptcha niet compatibel is met maatwerkcode of apps van derden die een CAPTCHA toevoegen, dus verwijder die als u er een heeft toegevoegd.",
+            "Sinds [16 juni 2026](https://changelog.shopify.com/posts/reduced-bot-noise-in-abandoned-checkouts) creëert Shopify geen verlaten checkout meer wanneer bots gestolen kaartnummers testen zonder de betaling te voltooien. Zijn helpcenter zegt nog steeds dat niet alle geautomatiseerde activiteit wordt gefilterd, dus sommige verlaten checkouts kunnen nog steeds van bots komen. Op Shopify Plus kan [checkout-botbescherming](https://help.shopify.com/en/manual/checkout-settings/bot-protection) worden gepland voor tot 60 minuten rond een lancering, maar Shopify zegt dat hij is gebouwd voor drops met beperkte voorraad en geen fraudepreventietool is."
+          ]
+        },
+        {
+          "heading": "Handmatige capture en Shopify Flow",
+          "paragraphs": [
+            "Onder Settings > Payments > Payment capture method kunt u overschakelen naar handmatige capture. Shopify's [gids voor betalingscapture](https://help.shopify.com/en/manual/payments/payment-authorization) legt uit dat bestellingen daarna als Authorized blijven staan totdat u ze capturet, wat u tijd geeft om te beoordelen voordat u wordt betaald. De keerzijde voor BFCM: Shopify Payments geeft u een autorisatieperiode van 7 dagen, en capturen daarna voegt een kost van 1.75% toe bovenop de standaard kaartkosten. Schakel niet over naar handmatige capture, tenzij iemand de wachtrij elke dag leegmaakt tot en met Cyber Monday.",
+            "Shopify Flow maakt die wachtrij beheersbaar. Zijn [triggerlijst](https://help.shopify.com/en/manual/shopify-flow/reference/triggers) omvat 'Order risk analyzed' en 'Customer created', en zijn [acties](https://help.shopify.com/en/manual/shopify-flow/reference/actions) omvatten 'Capture payment', 'Add order tags', 'Hold fulfillment order', 'Add customer tags' en 'Delete customer'. U zou bijvoorbeeld laag-risico bestellingen automatisch kunnen capturen en de rest taggen voor beoordeling, of nieuwe klanten taggen van wie de voor- en achternaam overeenkomen. Beoordeel getagde klanten voordat u iets verwijdert; verwijderen stopt een bot niet om terug te komen.",
+            "Chargebacks, AVS- en CVV-controles, 3-D Secure en fraude-apps worden behandeld in onze gids over [het verminderen van Shopify-chargebacks en fraude](/blog/reduce-shopify-chargebacks-and-fraud). Zie voor het bredere plaatje over geautomatiseerd verkeer [waarom bots nu online in de meerderheid zijn ten opzichte van mensen](/blog/bots-outnumber-humans-online-2026-website-security)."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Gebruik dubbele opt-in op aanmeldformulieren, bouw een segment dat overeenkomt met de patronen van uw bots, onderdruk het vóór BFCM-verzendingen, en voeg flowfilters toe zodat verdachte profielen geen welkomst- of verlaten checkout-flows binnenkomen.",
+      "heading": "Hoe houdt u botprofielen uit Klaviyo?",
+      "paragraphs": [
+        "Bots bereiken uw e-mailplatform op twee manieren: via aanmeldformulieren en via checkouts. Klaviyo's [artikel over dubbele opt-in](https://help.klaviyo.com/hc/en-us/articles/115005251108) legt uit dat met dubbele opt-in alleen abonnees die bevestigen aan de lijst worden toegevoegd. Niet-bevestigde aanmeldingen via Klaviyo-formulieren krijgen een leeg profiel dat op geen enkele lijst staat. Maar dubbele opt-in beheert alleen lijstlidmaatschap. Flows voor verlaten checkout worden getriggerd door het event Started Checkout, niet door lijstlidmaatschap, dus een bot die een e-mail invoert bij de checkout kan nog steeds in de flow landen.",
+        "Kijk naar uw recente nepprofielen en vind wat ze delen: overeenkomende voor- en achternamen, hetzelfde aanmeldformulier, een cluster van locaties, of nul opens en kliks sinds het lid worden. Bouw een segment op die eigenschappen en onderdruk zijn leden voordat uw volume-opvoering begint. Klaviyo's ontwikkelaarsdocumentatie bevestigt dat onderdrukte profielen geen e-mailmarketing kunnen ontvangen, wat hun toestemmingsstatus ook is, en biedt een [endpoint voor bulk-onderdrukking](https://developers.klaviyo.com/en/reference/bulk_suppress_profiles) als u het liever script. Vergeet niet ook de overeenkomende klantrecords in Shopify op te schonen.",
+        "Voeg daarna een flowfilter toe aan uw welkomst- en verlaten checkout-flows dat profielen in dat segment uitsluit. Als u stuurt met Shopify's eigen e-mailtools, zegt Shopify's changelog dat [door bots gegenereerde abonnees automatisch worden uitgefilterd](https://changelog.shopify.com/posts/shopify-email-now-automatically-filters-out-bot-generated-subscribers-from-email-lists) op het moment van levering, hoewel ze in uw klantenlijst blijven."
+      ]
+    },
+    {
+      "bullets": [
+        "Noteer nu uw baseline na 21 september: wekelijkse sessies, conversieratio en bestellingen, met het filter Human or bot toegepast.",
+        "Schrijf elke thema-, app- en prijswijziging op tussen nu en BFCM met een datum, zodat u bewegingen later kunt uitleggen.",
+        "Controleer of GA4- en advertentieplatform-aankoopcounts uw Shopify-bestellingen volgen in een stabiele verhouding voordat u erop vertrouwt voor budgetbeslissingen."
+      ],
+      "definition": "Shopify veranderde hoe het sessies meet op 21 september 2026. Standaardsessierapporten richten zich nu op menselijke bezoekers waar het filter Human or bot beschikbaar is, dus conversieratio en sessieaantallen vóór en na die datum zijn niet direct vergelijkbaar.",
+      "heading": "Hoe krijgt u schone analytics vóór BFCM?",
+      "paragraphs": [
+        "Shopify's [changelog-item van 21 september 2026](https://changelog.shopify.com/posts/shopify-analytics-session-measurement-improvements) zegt dat sessiegebaseerde metrics zoals sessies, conversieratio, bounceratio en paginaweergaven per sessie er na de verandering anders uit kunnen zien, terwijl bestellingen, verkopen en klantenaantallen niet worden beïnvloed. Shopify suggereert rapporten van na de verandering te behandelen als een nieuwe baseline. Het filter 'Human or bot session' zelf arriveerde in [oktober 2025](https://changelog.shopify.com/posts/filter-out-bot-traffic-in-your-sessions-related-reports).",
+        "Voor BFCM betekent dat twee dingen. Als uw conversieratio eind september sprong, controleer dan of het de meetverandering is voordat u feestviert. En wanneer u BFCM 2026 vergelijkt met BFCM 2025, vergelijk dan bestellingen en omzet, die niet veranderden, in plaats van sessieconversieratio, die wel veranderde."
+      ]
+    },
+    {
+      "bullets": [
+        "Vermeld elke app die de productpagina, het winkelwagentje of de checkout aanraakt, en vraag elke leverancier hoe ze piekverkeer behandelen en wat er met uw winkel gebeurt als hun dienst uitvalt.",
+        "Verwijder apps die u niet meer gebruikt en [ruim de code op die ze achterlieten](/blog/remove-leftover-shopify-app-code).",
+        "Bouw BFCM-themawijzigingen op een duplicaatthema, test op mobiel, publiceer tegen half november en bevries daarna tot december.",
+        "Voer een volledige testbestelling uit na elke app-update, niet alleen na thema-bewerkingen."
+      ],
+      "definition": "Shopify runt uw storefront- en checkoutinfrastructuur, dus de nuttige tests vóór BFCM zijn op de delen die u toevoegt: apps, themacode en diensten van derden. We konden geen Shopify-documentatie vinden die merchants uitnodigt om hun eigen storefront te load-testen, dus vraag Shopify-support voordat u er een load-testingtool op richt.",
+      "heading": "Kunt u een Shopify-winkel load-testen vóór Black Friday?",
+      "paragraphs": [
+        "Shopify's gids over [omgaan met bots](https://help.shopify.com/en/manual/intro-to-shopify/bots/dealing-with-bots) zegt dat Cloudflare's firewall en DDoS-bescherming automatisch op elke winkel draaien, en dat bezoekers af en toe een verificatie-uitdaging zien. Een vloed van synthetisch verkeer is precies wat die laag bestaat om uit te dagen. Breng op Plus elke begeleide test eerst ter sprake bij Plus-support.",
+        "Mislukkingen van kleine winkels tijdens BFCM komen meestal van add-ons: een upsell-app waarvan de server vertraagt, een widget die de pagina blokkeert, of een thema-bewerking die de avond ervoor is gemaakt. Shopify's botgids beveelt ook aan uw thema en apps bijgewerkt te houden. Doe die updates in oktober, niet in november."
+      ]
+    },
+    {
+      "heading": "Een week-tot-week BFCM-plan van nu tot Cyber Monday",
+      "paragraphs": [
+        "Dit plan neemt aan dat u begint in de week van 12 oktober 2026. Als u later begint, comprimeer dan de eerste drie weken maar behoud de e-mailopvoering en de freeze; die twee datums zijn het moeilijkst te verplaatsen."
+      ],
+      "table": {
+        "caption": "Shopify BFCM 2026-plan, 12 oktober tot 6 december",
+        "headers": ["Datums", "Focus", "Taken"],
+        "rows": [
+          [
+            "12-18 okt",
+            "Audit",
+            "Testbestelling per telefoon; beoordeel checkout-inlog- en veldinstellingen; bevestig hCaptcha op elke locatie; controleer SPF, DKIM en DMARC; noteer de analytics-baseline na 21 september"
+          ],
+          [
+            "19-25 okt",
+            "Checkout en herstel",
+            "Toon verzendkosten vroeg; schakel ontbrekende wallets in; kies één tool voor verlaten checkout, stel timing en filters in, schakel de andere uit"
+          ],
+          [
+            "26 okt-1 nov",
+            "Bots en fraude",
+            "Bouw het botsegment en onderdruk het; beslis over betalingscapture; stel Flow-regels in voor risicovolle bestellingen en verdachte klanten"
+          ],
+          [
+            "2-8 nov",
+            "Aanbieding en apps",
+            "Bouw BFCM-pagina's en kortingen op een duplicaatthema; update apps en verwijder ongebruikte; bouw warme advertentiedoelgroepen; testbestellingen"
+          ],
+          [
+            "9-15 nov",
+            "E-mailopvoering begint",
+            "Dag één naar uw betrokken segment, laat daarna elke verzending met ongeveer 50% groeien; kijk dagelijks naar spamklachten en bounces"
+          ],
+          [
+            "16-22 nov",
+            "Opvoering en freeze",
+            "Rond de opvoering af rond 20 november; publiceer het BFCM-thema; bevries thema- en app-wijzigingen"
+          ],
+          [
+            "23-26 nov",
+            "Buffer",
+            "Stuur alleen naar uw betrokken segment; laatste testbestelling op elk apparaat; brief wie de risicowachtrij leegmaakt"
+          ],
+          [
+            "27-30 nov",
+            "Black Friday tot Cyber Monday",
+            "Kijk naar checkouts, de risicowachtrij en de Gmail-spamratio in Postmaster Tools; capture geautoriseerde bestellingen binnen het venster van 7 dagen"
+          ],
+          [
+            "1-6 dec",
+            "Review",
+            "Capture of annuleer resterende geautoriseerde bestellingen; vergelijk bestellingen en omzet met vorig jaar; noteer wat u moet herstellen vóór het volgende seizoen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hulp krijgen vóór de freeze",
+      "paragraphs": [
+        "Het grootste deel van deze lijst is instellingen en discipline, geen nieuwe software. Zie voor een bredere controle van de winkelgezondheid [10 veelvoorkomende Shopify-problemen en hoe u ze oplost](/blog/shopify-issues-and-how-to-fix-them).",
+        "Als u een extra paar handen wilt vóór de freeze, kan het [WordPress- & Shopify-team](/services/wordpress-and-shopify) bij Pixel2Tech met u door de checkout-, app- en botitems werken, en het [Social Media- & Email-team](/services/social-media-and-email) kan de segmentopschoning en de volume-opvoering behandelen. Begin hoe dan ook deze week; november is om naar de cijfers te kijken, niet om de winkel te veranderen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "label": "OPM: Federale feestdagen (Thanksgiving 2026)"
+    },
+    {
+      "href": "https://baymard.com/lists/cart-abandonment-rate",
+      "label": "Baymard Institute: Statistieken over winkelwagentjeverlatingsratio"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-form-options",
+      "label": "Shopify Help Center: Opties voor checkoutformulieren"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts",
+      "label": "Shopify Help Center: Verlaten checkouts"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411",
+      "label": "Klaviyo Help Center: Creëer een flow voor verlaten winkelwagentjes"
+    },
+    {
+      "href": "https://support.google.com/a/answer/81126?hl=en",
+      "label": "Google: Richtlijnen voor e-mailverzenders"
+    },
+    {
+      "href": "https://senders.yahooinc.com/best-practices/",
+      "label": "Yahoo Sender Hub: Best practices voor verzenders"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/bots/identifying-bot-activity",
+      "label": "Shopify Help Center: Botactiviteit identificeren"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/payment-authorization",
+      "label": "Shopify Help Center: Betalingscapture"
+    },
+    {
+      "href": "https://changelog.shopify.com/posts/shopify-analytics-session-measurement-improvements",
+      "label": "Shopify Changelog: Verbeteringen in sessiemeting van Shopify Analytics"
+    }
+  ],
+  "title": "Shopify Black Friday-checklist 2026: herstel de checkout, stop bots",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

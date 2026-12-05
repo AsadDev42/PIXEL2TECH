@@ -1,0 +1,277 @@
+{
+  "cta": {
+    "body": "把你舊 Additional Scripts 的副本和 Customer events 的存取發送給我們。我們將把每個標籤對應其新居所，移除重複，並以 GA4 和 Meta 中的測試訂單確認修復。",
+    "title": "在結賬限期後失去購買數據？"
+  },
+  "description": "Shopify 2026 年 8 月 26 日的限期為非 Plus 商店結束了 Additional Scripts。找出損壞的 GA4 和 Meta 購買追蹤，並以像素重建它。",
+  "faqs": [
+    {
+      "a": "如你的商店在非 Plus 計劃上，最可能的原因是 Thank you 和 Order status 頁面升級，其限期為 2026 年 8 月 26 日。升級取代舊頁面及其自訂，所以放在 Additional Scripts 的購買標籤不再運行。檢查 Settings > Customer events 和你的渠道應用程式，然後以應用程式像素或自訂像素重建追蹤。",
+      "q": "為何我的 Shopify 購買追蹤停止運作？"
+    },
+    {
+      "a": "像素和區塊。追蹤移至由 Google & YouTube 和 Facebook & Instagram 渠道等應用程式安裝的應用程式像素，或你於 Settings > Customer events 下加入的自訂像素。Thank-you 頁面上的可見內容，如調查或訊息，移至新 Thank you 和 Order status 頁面上的區塊，通常由應用程式提供。",
+      "q": "Shopify 上甚麼取代了 Additional Scripts？"
+    },
+    {
+      "a": "標準 GA4 電子商貿追蹤不需要。Shopify 建議其內置 Google 整合，因為它已處理電子商貿數據，並警告同時透過 Tag Manager 加入 GA 可製造重複。Tag Manager 仍可透過自訂像素使用，如你需要渠道應用程式不提供的標籤，如較小廣告平台或自訂事件。",
+      "q": "我仍需要在 Shopify 上使用 Google Tag Manager 嗎？"
+    },
+    {
+      "a": "Shopify 記錄每張訂單，GA4 只記錄瀏覽器報告的購買。拒絕 cookie、使用廣告攔截器或從未載入 thank-you 頁面的購物者不會出現，不同時區把訂單移至不同日子。POS 和人手訂單永不到達 GA4。追蹤 GA4 購買對網上商店訂單的每週比率，並調查突然變化。",
+      "q": "為何 GA4 與我的 Shopify 訂單不符？"
+    },
+    {
+      "a": "Plus 商店在較早的時間表上。Shopify 於 2025 年 8 月 28 日把 Additional Scripts 區段變成唯讀，腳本標籤同日在 Plus 商店的 Order status 頁面停止運行。如你在 Plus 上仍看到差距，同一診斷適用：找出每個標籤在哪裏觸發，並把追蹤移進像素。",
+      "q": "這改變影響 Shopify Plus 商店嗎？"
+    }
+  ],
+  "heading": "Shopify Additional Scripts 被移除：修復 GA4 和 Meta 追蹤",
+  "internalLinks": [
+    {
+      "label": "移除殘留的 Shopify 應用程式程式碼",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Klaviyo 流程不觸發",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "小預算 Meta 廣告創意測試",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "Shopify INP 和 Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "WordPress 和 Shopify 服務",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "Shopify 2026 年 8 月 26 日的限期為非 Plus 商店結束了 Additional Scripts。找出損壞的 GA4 和 Meta 購買追蹤，並以像素重建它。",
+  "keyTakeaways": [
+    "2026 年 8 月 26 日是 Shopify 給非 Plus 商店移至新 Thank you 和 Order status 頁面的限期。升級取代舊頁面及其自訂，包括 Additional Scripts，Shopify 同日停止為非 Plus 商店運行 Order status 腳本標籤。",
+    "購買追蹤現屬於 Settings > Customer events 下管理的像素：先用來自 Google & YouTube 和 Facebook & Instagram 渠道的應用程式像素，只在沒有應用程式能做時才用自訂像素。",
+    "當你轉至應用程式像素時，從你的主題和標籤管理器移除舊 GA4 和 Meta 程式碼。Shopify 的遷移指南表示多次追蹤同一事件是常見問題。",
+    "GA4 永不會與 Shopify 訂單完全相符。同意選擇、廣告攔截器、時區和從未載入 thank-you 頁面的顧客都製造差距，所以看趨勢而不是單日。",
+    "以 Shopify Pixel Helper、GA4 DebugView 和 Meta Events Manager 中的真實測試訂單核實每個修復，並保持一份有日期的更改日誌。"
+  ],
+  "keywords": [
+    "Shopify additional scripts removed",
+    "Shopify purchase tracking not working",
+    "Shopify custom pixel GA4",
+    "Meta pixel Shopify checkout",
+    "GA4 not matching Shopify orders",
+    "Shopify customer events"
+  ],
+  "kind": "article",
+  "nav": "Shopify Additional Scripts 被移除：修復 GA4 和 Meta 追蹤",
+  "path": "/blog/shopify-additional-scripts-removed-tracking-fix",
+  "sections": [
+    {
+      "definition": "2026 年 8 月 26 日是 Shopify 給非 Plus 計劃商店升級其 Thank you 和 Order status 頁面的限期。升級取代舊頁面和其上的任何自訂，包括 Additional Scripts 方框中的程式碼，Shopify 同日停止為非 Plus 商店在 Order status 頁面運行腳本標籤。",
+      "heading": "2026 年 8 月 26 日非 Plus 商店改變了甚麼？",
+      "paragraphs": [
+        "這是 Shopify 已推出一段時間的改變的最後一步。其 [升級指南](https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade) 解說當頁面升級時，現有 Thank you 和 Order status 頁面及其自訂被新版本取代。自訂必須以區塊和網頁像素重建，追蹤移至應用程式像素。",
+        "對許多商店而言，Additional Scripts 方框保存 GA4、Google Ads 和 Meta 的購買標籤，另加聯盟回傳和調查腳本。在新頁面上那程式碼不運行，所以任何未重建的東西便停止報告。Pause and Build 計劃的商店被自動升級，Shopify 指出該升級在商店取消暫停後仍保留。",
+        "你可看到以往運行的：Settings > Checkout 中的 Additional Scripts 區段自 2025 年 8 月 28 日起已是唯讀。在做任何其他事前把它複製進一份文件。它是你需要新居所的東西的清單。"
+      ],
+      "table": {
+        "caption": "Shopify Thank you 和 Order status 追蹤的時間線（日期來自 Shopify 文件，截至 2026 年 9 月）",
+        "headers": ["日期", "發生甚麼"],
+        "rows": [
+          ["2025 年 2 月 1 日", "應用程式不能再為 Order status 頁面建立腳本標籤"],
+          [
+            "2025 年 8 月 28 日",
+            "Additional Scripts 變成唯讀；腳本標籤在 Plus 商店的 Order status 頁面停止運行"
+          ],
+          [
+            "2026 年 8 月 26 日",
+            "非 Plus 商店的升級限期；腳本標籤在所有其他商店的 Order status 頁面停止運行"
+          ],
+          ["2026 年 10 月 1 日", "應用程式不能再建立或更新店面腳本標籤"],
+          ["2027 年 3 月 1 日", "Shopify 計劃完全停止注入店面腳本標籤"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "GA4 購買跌至零或接近零，而 Shopify 訂單如常繼續。",
+        "Meta Events Manager 顯示 Purchase 事件在某個具體日期下跌。",
+        "Meta 或 Google Ads 報告的 ROAS 一夜下跌，開支或創意沒有改變。",
+        "相反的問題：每張訂單兩個購買事件，因為舊標籤和新像素都觸發。",
+        "你的聯盟網絡停止收到轉化，或夥伴問為何佣金枯竭。",
+        "購後調查、訂單確認訊息或貨到付款驗證步驟從 thank-you 頁面消失。"
+      ],
+      "heading": "症狀：損壞的 Shopify 追蹤是甚麼樣子",
+      "paragraphs": [
+        "損壞的追蹤很少自我宣告。訂單繼續在 Shopify 到達，而廣告平台和分析悄悄漂移。這些是我們在結賬改變後最常看到的跡象。"
+      ]
+    },
+    {
+      "callout": {
+        "body": "在我們觸碰商店的追蹤前，我們把唯讀的 Additional Scripts 方框貼進一份有日期的文件，並標籤每個區塊：GA4、Google Ads、Meta、聯盟、調查或未知。任何東西都不重建，直至每個「未知」有負責人，我們記下哪些區塊我們故意不重建及為何。那份文件成為更改日誌。",
+        "title": "來自工作室"
+      },
+      "definition": "列出標籤可觸發的每個地方：渠道應用程式、Customer events 像素、主題程式碼、Google Tag Manager 和第三方應用程式。缺失購買通常意味其中一個地方被移除；膨脹數字通常意味其中兩個觸發同一事件。",
+      "heading": "快速診斷：你的 GA4 和 Meta 標籤安裝在哪裏？",
+      "paragraphs": [
+        "走過以下地方，GA4 和 Meta 分開寫下，今天的頁面瀏覽、加入購物車和購買事件來自哪裏。你想要每個平台每個事件恰好一個來源。"
+      ],
+      "table": {
+        "caption": "Shopify 追蹤可在哪裏，以及要找甚麼",
+        "headers": ["在哪裏看", "如何檢查", "你可能找到甚麼"],
+        "rows": [
+          [
+            "Settings > Customer events",
+            "檢視應用程式像素和自訂像素清單及其已連接狀態",
+            "來自舊代理公司的自訂 GA4 或 Meta 像素，或兩個像素做同一工作"
+          ],
+          [
+            "銷售渠道：Google & YouTube、Facebook & Instagram",
+            "確認帳戶連接、GA4 資源和 Meta 數據共享層級",
+            "一個你不知道的已在發送購買的渠道像素"
+          ],
+          [
+            "主題程式碼（theme.liquid 和片段）",
+            "在程式碼編輯器搜尋 gtag(、G-、fbq( 和 GTM-",
+            "現於店面頁面重複應用程式像素的舊標籤"
+          ],
+          [
+            "Google Tag Manager 容器",
+            "列出在購買或 thank-you 頁面觸發器上觸發的標籤",
+            "一個等待不再存在的 data layer 的 GA4 購買標籤"
+          ],
+          [
+            "Settings > Checkout > Additional Scripts（唯讀）",
+            "複製舊程式碼並按負責人標籤每個區塊",
+            "無人重建的聯盟、調查和驗證腳本"
+          ],
+          [
+            "其他應用程式（評價、聯盟、調查）",
+            "檢查每個應用程式設定中的像素或 thank-you 頁面區塊",
+            "你未開啟的應用程式更新版本"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "先以官方渠道應用程式修復它",
+      "paragraphs": [
+        "Shopify 的像素文件建議盡可能使用應用程式像素，因為它們更安全並自動更新，只在沒有應用程式像素滿足你需要時才用自訂像素。對 GA4 和 Meta 而言，官方渠道涵蓋標準電子商貿事件。",
+        "Google：在你的管理員中，打開 Sales channels > Google & YouTube，連接你的 Google 帳戶並選擇你的 GA4 資源。Shopify 表示某些電子商貿事件然後自動被追蹤。其 Google Tag Manager 幫助頁面亦建議內置整合用於 Google Analytics，因為它已包含電子商貿數據的邏輯，並警告把它與 Tag Manager 中的 GA 實施一同運行可雙重計算。",
+        "Meta：Facebook & Instagram 渠道提供三個數據共享層級。根據 Shopify 幫助中心，Standard 只使用 Meta 像素，瀏覽器廣告攔截器可阻止它。Enhanced 和 Maximum 加入 Meta 的 Conversions API，它伺服器對伺服器發送事件，瀏覽器廣告攔截器無法阻止。",
+        "Meta 只在瀏覽器和伺服器事件共享相同事件名稱和事件 ID 時才去重複，且只在 48 小時內，根據 [Meta 的去重複文件](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events)。一個你在渠道應用程式旁人手加入的像素不會與應用程式的伺服器事件共享事件 ID，所以你會把購買計算兩次。每個平台選一個設定。"
+      ]
+    },
+    {
+      "bullets": [
+        "去 Settings > Customer events，加入一個名稱清晰的自訂像素，如「聯盟網絡：購買」。",
+        "只訂閱該工具需要的事件，通常 checkout_completed，有時 page_viewed 或 product_added_to_cart。",
+        "從事件數據發送訂單 ID、總額和貨幣，而不是從頁面抓取的值。",
+        "從主題程式碼和 Tag Manager 移除同一標籤的舊版本，如 Shopify 遷移指南指示。",
+        "保存、連接像素，並在依賴它前測試它。"
+      ],
+      "definition": "自訂像素是你在 Settings > Customer events 下加入的 JavaScript，它訂閱 Shopify 的標準事件，如 checkout_completed，並把它們轉發給第三方工具。只在沒有應用程式像素能做你需要的事時使用一個。",
+      "heading": "透過 Customer events 的自訂像素：何時和如何",
+      "paragraphs": [
+        "自訂像素在 Shopify 稱為 lax sandbox 的環境運行，設計給你控制你發送給第三方的東西。Shopify 指出不是所有像素功能在 sandbox 中運作，加入和使用自訂像素不受 Shopify 支持，合規、同意、程式碼安全和更新是你的責任。",
+        "你最在乎的事件是 checkout_completed。Shopify 開發人員文件表示它每次結賬觸發一次，通常在 Thank you 頁面。如你使用購後追加銷售，它改在第一個追加銷售頁面觸發，不再在 Thank you 頁面觸發。如它應觸發的頁面載入失敗，它完全不觸發。",
+        "對 GA4 而言，把 checkout_completed 對應至 purchase 事件，並發送 Shopify 訂單 ID 作 transaction_id。Google 的 [電子商貿文件](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce) 表示 purchases 需要 transaction_id，當你發送值時必須設定 currency。舊 Additional Scripts 片段往往把標籤包在 first_time_accessed 檢查中以免計算重訪；像素事件的每次結賬一次行為處理了這一點。",
+        "如你需要渠道應用程式不涵蓋的標籤，如小眾廣告平台，Shopify 亦透過自訂像素支持 Google Tag Manager。把 GA4 本身保持在 Google & YouTube 渠道，以避免 Shopify 警告的雙重計算。"
+      ]
+    },
+    {
+      "heading": "移走其他腳本：聯盟、COD 驗證器和購後調查",
+      "paragraphs": [
+        "回到你舊 Additional Scripts 的副本，處理每個非分析區塊。Shopify 升級指南表示自訂可以內置 Shopify 功能、Shopify App Store 的應用程式或自訂應用程式取代。",
+        "聯盟和夥伴追蹤：檢查該網絡是否有附應用程式像素的 Shopify 應用程式。如沒有，checkout_completed 上的自訂像素可傳遞網絡需要的訂單 ID 和值。",
+        "購後調查和自訂 thank-you 內容：這些需要可見介面，所以它們移至新 Thank you 頁面上的區塊，通常由調查應用程式或自訂應用程式提供。像素不能在頁面上繪畫任何東西。",
+        "貨到付款驗證和訂單訊息：任何確認或標記訂單的東西，在訂單建立時在伺服器運行比在 thank-you 頁面作腳本更安全，因為頁面可能永不載入。一個聆聽新訂單的應用程式或自動化，無論顧客是否看到確認屏幕都繼續運作。",
+        "如你的主題仍有你已取代工具的追蹤程式碼或應用程式片段，在複製主題上清理它們；我們關於 [移除殘留 Shopify 應用程式程式碼](/blog/remove-leftover-shopify-app-code) 的指南涵蓋安全做法。Klaviyo 的訂單事件來自其自己的 Shopify 整合，但如你的電郵流程在相若時間變安靜，查看 [為何 Klaviyo 流程在 Shopify 上停止觸發](/blog/klaviyo-flows-not-triggering-shopify)。"
+      ]
+    },
+    {
+      "definition": "Shopify 計算每張訂單；GA4 只計算瀏覽器成功報告的購買。同意選擇、廣告攔截器、時區差異、沒有網頁像素渠道的訂單，以及從未載入 thank-you 頁面的顧客，都擴大差距。",
+      "heading": "為何 GA4 與你的 Shopify 訂單不符？",
+      "paragraphs": [
+        "Shopify 自己的幫助中心列出其數字與 Google Analytics 等工具不同的原因：阻擋 cookie 或 JavaScript 的訪客、阻擋追蹤的瀏覽器擴展、不同的報告時區和不同的追蹤方法。其私隱設定文件補充，在需要 cookie 橫額的地方，非必要數據只在同意後收集，這減少分析中的工作階段和轉化。",
+        "沒有官方的「正常」差距。有用的訊號是變化：每週追蹤 GA4 購買除以 Shopify 網上商店訂單。一個穩定的比率突然下跌指向追蹤損壞；高於 1 的比率指向重複。"
+      ],
+      "table": {
+        "caption": "GA4 和 Shopify 訂單數不同的常見原因",
+        "headers": ["原因", "為何它製造差距", "要檢查甚麼"],
+        "rows": [
+          ["同意和 cookie 橫額", "在需要同意的地方，非必要追蹤等待它", "按國家或地區比較差距"],
+          [
+            "廣告和追蹤攔截器",
+            "瀏覽器擴展可完全阻擋 Google Analytics",
+            "接受一些損失；對 Meta 而言，透過 Conversions API 的伺服器端事件有幫助"
+          ],
+          ["時區", "午夜附近的訂單落在不同日子", "把 GA4 資源時區設定為與你的商店相符"],
+          [
+            "缺失或重複的 transaction_id",
+            "沒有唯一 ID，GA4 無法分辨訂單",
+            "確認每個購買事件帶 Shopify 訂單 ID"
+          ],
+          [
+            "Thank-you 頁面未載入",
+            "如其頁面載入失敗，checkout_completed 不觸發",
+            "預期小量、穩定的損失；把關鍵動作移至伺服器端"
+          ],
+          ["貨幣", "每當發送值時 GA4 需要貨幣", "以每次購買發送結賬的貨幣代碼"],
+          [
+            "網上商店以外的訂單",
+            "POS 和人手建立的訂單永不經過網頁像素",
+            "只把 GA4 與網上商店訂單比較"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Shopify Pixel Helper：在 Settings > Customer events 中，打開像素並點擊 Test。Shopify 表示綠點意味事件已被訂閱且回呼已運行。當你導覽至新頁面時事件日誌清除。",
+        "GA4 DebugView：在 GA4 中，去 Admin > Data display > DebugView 並啟用除錯模式或 Tag Assistant。Google 指出如同意模式開啟而未給予同意，事件不會在除錯模式出現，所以在你的測試中接受 cookie 橫額。",
+        "Meta Events Manager：使用測試事件工具確認每張訂單一個 Purchase，並檢查瀏覽器和伺服器事件正被去重複。",
+        "檢查值：每張訂單一次購買、正確總額和貨幣，以及交易或事件 ID 欄位中的訂單 ID。",
+        "一至兩天後再看標準報告，因為它們可落後即時和除錯檢視。"
+      ],
+      "heading": "核實修復：測試訂單、DebugView 和 Events Manager",
+      "paragraphs": [
+        "在你看過一張真實訂單流過每個工具前，不要說它已修復。下一個你可退款的低價值真實訂單，或使用你付款供應商的測試模式，並檢查以下每步。",
+        "把結果寫進你的更改日誌：日期、改變了甚麼、誰作更改，以及測試訂單編號。當下月報告的 ROAS 移動時，你會知道是追蹤改變還是表現改變。乾淨的購買數據在你作預算決定時最重要，例如決定在 [小預算 Meta 創意測試](/blog/meta-ads-creative-testing-small-budget) 中擴展哪些廣告。",
+        "如你寧願把重建交給別人，Pixel2Tech 的 [WordPress 和 Shopify 團隊](/services/wordpress-and-shopify) 從同一清單工作：每個舊腳本被標籤，每個移至應用程式像素、自訂像素或應用程式區塊，每個在我們簽核前以測試訂單核實。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade",
+      "label": "Shopify 幫助中心：升級 Thank you 和 Order status 頁面"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels",
+      "label": "Shopify 幫助中心：自訂像素"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/web-pixels-api",
+      "label": "Shopify.dev：Web Pixels API"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/blocking-script-tags",
+      "label": "Shopify.dev：Order status 頁面腳本標籤棄用"
+    },
+    {
+      "href": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce",
+      "label": "Google Analytics：量度電子商貿"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+      "label": "Meta for Developers：去重複像素和伺服器事件"
+    }
+  ],
+  "title": "Shopify Additional Scripts 被移除：修復 GA4 和 Meta 追蹤",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

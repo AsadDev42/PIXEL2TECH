@@ -1,0 +1,276 @@
+{
+  "cta": {
+    "body": "Stuur ons het land van uw winkel, uw Shopify-plan, uw belangrijkste markten en de betaalmethoden die u wilt. Wij bevelen een setup aan, configureren Shopify Payments, PayPal en BNPL en voeren de testbestellingen met u uit voordat klanten het zien.",
+    "title": "Laat uw betalingsinstelling controleren vóór de lancering"
+  },
+  "description": "Shopify Payments-tarieven in USD, GBP en EUR, de extra kosten op gateways van derden, en waar PayPal, Klarna, Apple Pay, iDEAL en SCA passen voor uw winkel.",
+  "disclosure": "Pixel2Tech is een ontwerp- en ontwikkelstudio in Lahore, Pakistan die werkt met klanten in de VS, het VK en Europa, en biedt de Shopify-setupdiensten die hier worden besproken.",
+  "faqs": [
+    {
+      "a": "Voor de meeste winkels is het Shopify Payments, omdat het Shopify's transactiekosten voor derden vermijdt, Shop Pay en verkopen in meerdere valuta's ondersteunt, en lokale Europese methoden zoals iDEAL en Bancontact omvat. Voeg PayPal en één optie voor nu kopen, later betalen toe. Gebruik alleen een kaartgateway van derden als Shopify Payments niet beschikbaar is in uw land of uw bedrijf niet accepteert.",
+      "q": "Wat is de beste payment gateway voor Shopify in de VS, het VK en de EU?"
+    },
+    {
+      "a": "Per september 2026 zijn de online tarieven in het VK voor standaardkaarten 2% + 25p op Basic, 1.7% + 25p op Grow, 1.5% + 25p op Advanced en 1.3% + 25p op Plus. American Express en internationale kaarten kosten 3.1% + 25p op Basic, dalend naar 2.3% + 25p op Plus. Tarieven in persoon zijn 1.7% tot 1.5% zonder vaste kosten.",
+      "q": "Hoeveel rekent Shopify Payments in het VK?"
+    },
+    {
+      "a": "Ja. Bestellingen betaald via een kaartgateway van derden dragen een Shopify-transactiekost van 2% op Basic, 1% op Grow, 0.6% op Advanced en 0.2% op Plus, per september 2026, bovenop de eigen kosten van de gateway. De kosten worden niet teruggegeven bij terugbetalingen. Handmatige methoden, en PayPal Express Checkout wanneer Shopify Payments actief is, zijn vrijgesteld.",
+      "q": "Rekent Shopify kosten als ik Shopify Payments niet gebruik?"
+    },
+    {
+      "a": "Niet als aparte gateway in landen waar Shopify Payments beschikbaar is. Shopify Payments is gebouwd op Stripe, en Shopify's helpcenter zegt dat Stripe daar niet apart wordt vermeld, wat de VS, het VK en het grootste deel van de EU dekt. In de praktijk geeft het activeren van Shopify Payments u Stripe's verwerking binnen Shopify, geprijsd tegen Shopify's tarieven.",
+      "q": "Kan ik Stripe direct gebruiken op Shopify?"
+    },
+    {
+      "a": "Ja, maar niet via Shopify Payments. Klarna's Shopify Payments-integratie dekt het VK en een lijst van Europese landen, niet de VS. Amerikaanse winkels installeren de Klarna-app uit de Shopify App Store. Shopify's Klarna-gids van augustus 2026 vermeldt Amerikaanse kosten van 3.29% tot 5.99% plus 30¢ per transactie en $15 per geschil.",
+      "q": "Kunnen Amerikaanse Shopify-winkels Klarna aanbieden?"
+    },
+    {
+      "a": "Ja. PSD2 sterke klantauthenticatie geldt in de hele EER en het VK, en online kaartbetalingen voldoen eraan via 3-D Secure. Shopify Payments past het automatisch toe en alleen wanneer de bank van de klant het vereist. Als u een kaartgateway van derden gebruikt, bevestig dan dat hij 3-D Secure op Shopify ondersteunt voordat u overstapt.",
+      "q": "Hebben Shopify-winkels in het VK en de EU 3-D Secure nodig?"
+    }
+  ],
+  "heading": "Beste Shopify payment gateways voor winkels in de VS, het VK & de EU (2026)",
+  "internalLinks": [
+    {
+      "label": "WordPress- en Shopify-diensten",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Hoeveel een Shopify-winkel kost",
+      "to": "/blog/shopify-store-cost"
+    },
+    {
+      "label": "Internationaal verkopen op Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Shopify-chargebacks en fraude verminderen",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    }
+  ],
+  "intro": "Shopify Payments-tarieven in USD, GBP en EUR, de extra kosten op gateways van derden, en waar PayPal, Klarna, Apple Pay, iDEAL en SCA passen voor uw winkel.",
+  "keyTakeaways": [
+    "Voor de meeste winkels in de VS, het VK en de EU is Shopify Payments de beste hoofdgateway: het vermijdt Shopify's transactiekosten voor derden en geeft u Shop Pay, verkopen in meerdere valuta's en lokale betaalmethoden.",
+    "Per september 2026 beginnen de online kaarttarieven van Shopify Payments bij 2.9% + 30¢ op Basic in de VS, 2% + 25p in het VK en 2% + €0.25 (excl. btw) in Ierland, dalend op hogere plannen.",
+    "Als u in plaats daarvan een kaartgateway van derden gebruikt, voegt Shopify 2% toe op Basic, 1% op Grow, 0.6% op Advanced en 0.2% op Plus, bovenop de eigen kosten van de gateway. De kosten worden niet teruggegeven bij terugbetalingen.",
+    "Voeg PayPal en één optie voor nu kopen, later betalen toe bovenop kaarten. Met Shopify Payments actief draagt PayPal Express Checkout geen Shopify-kosten, maar PayPal rekent nog steeds zijn eigen tarief.",
+    "Winkels in het VK en de EU moeten 3-D Secure ondersteunen onder PSD2 sterke klantauthenticatie. Shopify Payments behandelt dit automatisch; controleer het bij elke provider van derden voordat u overstapt."
+  ],
+  "keywords": [
+    "Shopify payment gateways",
+    "best payment gateway for Shopify",
+    "Shopify Payments fees UK",
+    "Shopify transaction fees",
+    "Shopify Payments rates Europe",
+    "Klarna Shopify",
+    "PayPal Shopify fees",
+    "Shopify iDEAL Bancontact"
+  ],
+  "kind": "article",
+  "nav": "Beste Shopify payment gateways voor winkels in de VS, het VK & de EU (2026)",
+  "path": "/blog/shopify-payment-gateways-us-uk-eu",
+  "sections": [
+    {
+      "definition": "Voor de meeste winkels in de VS, het VK en de EU is de beste Shopify payment gateway Shopify Payments. Het vermijdt Shopify's transactiekosten voor derden van 2%, 1% of 0.6% en geeft u Shop Pay, verkopen in meerdere valuta's en lokale methoden. Voeg PayPal en een optie voor nu kopen, later betalen toe, en gebruik alleen een kaartgateway van derden wanneer Shopify Payments uw bedrijf niet accepteert.",
+      "heading": "Welke payment gateway moet een Shopify-winkel in de VS, het VK of de EU gebruiken?",
+      "paragraphs": [
+        "Shopify Payments is beschikbaar in de VS, het VK en de meeste EU-landen, volgens Shopify's [lijst met ondersteunde landen](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) per september 2026. Slowakije is het opvallende EU-gat, dus winkels die daar zijn gevestigd, hebben vanaf het begin een provider van derden nodig.",
+        "De rest van deze gids behandelt wat elke optie per plan kost in dollars, ponden en euro's, waar PayPal, Stripe en Klarna passen, welke lokale Europese methoden u kunt inschakelen, en de kaartauthenticatieregels in het VK en de EU die de checkout beïnvloeden."
+      ]
+    },
+    {
+      "bullets": [
+        "Planprijzen, maandelijks gefactureerd: Basic $25, £25 of €32; Grow $65, £65 of €92; Advanced $399, £344 of €384; Plus vanaf $2.300, £1.800 of €2.100.",
+        "Jaarlijks gefactureerd kosten dezelfde plannen $19, $49 en $299 in de VS, £19, £49 en £259 in het VK, en €24, €69 en €289 in Ierland per maand.",
+        "Kaarttarieven in persoon zijn lager: 2.6% tot 2.4% + 10¢ in de VS, 1.7% tot 1.5% zonder vaste kosten in het VK en Ierland.",
+        "Een ruwe upgradetest: op standaardkaarten in het VK bespaart Grow 0.3 punten ten opzichte van Basic, of £300 per £100.000 aan kaartverkopen, tegen £40 per maand meer aan plankosten bij maandelijkse facturering."
+      ],
+      "definition": "Shopify Payments rekent een percentage plus een vaste kost per online kaartbetaling, en het tarief daalt naarmate u naar een duurder Shopify-plan gaat.",
+      "heading": "Wat kost Shopify Payments op elk plan?",
+      "paragraphs": [
+        "Tarieven verschillen per markt. De prijspagina's van het VK en Ierland publiceren volledige tarieftabellen, en we gebruiken Ierland als het EU-voorbeeld omdat het in euro's en Engels prijst. Andere EU-landen kunnen licht verschillen, dus controleer de prijspagina van uw eigen land voordat u budgetteert.",
+        "Shopify's Amerikaanse prijspagina vermeldt planprijzen maar, toen we in september 2026 controleerden, geen kaarttarieven. De Amerikaanse cijfers hieronder komen uit Shopify's eigen [payment gateway-gids van juni 2026](https://www.shopify.com/blog/ecommerce-payment-gateway). In de VS worden zakelijke kaarten en alle American Express-kaarten geprijsd als premiumkaarten, en Shopify's helpcenter zegt dat er extra kosten gelden voor internationale kaarten."
+      ],
+      "table": {
+        "caption": "Online kaarttarieven van Shopify Payments per plan (per september 2026; tarieven voor Ierland zijn exclusief btw)",
+        "headers": [
+          "Plan",
+          "VS, online kaart",
+          "VK, standaardkaart",
+          "VK, Amex en internationaal",
+          "Ierland (EU), standaardkaart",
+          "Ierland (EU), Amex en internationaal"
+        ],
+        "rows": [
+          ["Basic", "2.9% + 30¢", "2% + 25p", "3.1% + 25p", "2% + €0.25", "3.1% + €0.25"],
+          ["Grow", "2.6% + 30¢", "1.7% + 25p", "2.7% + 25p", "1.7% + €0.25", "2.7% + €0.25"],
+          ["Advanced", "2.4% + 30¢", "1.5% + 25p", "2.5% + 25p", "1.5% + €0.25", "2.5% + €0.25"],
+          ["Plus", "Maatwerktarieven", "1.3% + 25p", "2.3% + 25p", "1.4% + €0.25", "2.4% + €0.25"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Vrijgesteld wanneer u Shopify Payments gebruikt: Shopify Payments zelf, Shop Pay, Shop Pay Installments, PayPal Express Checkout en handmatige methoden zoals bankoverschrijving of betaling bij levering.",
+        "Plus-winkels die Shopify Payments als hun enige provider gebruiken, hebben transactiekosten voor derden kwijtgescholden, ook op store credit- en cadeaukaarttransacties.",
+        "Shopify Payments draaien naast een directe provider van derden verandert de rekensom. Shopify's [kostenpagina](https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/cost-of-shopify-payments) zegt dat Shop Pay en lokale betaalmethoden dan worden gerekend tegen standaardtarieven plus een premie van 1.25%.",
+        "Verkopen in meerdere valuta's heeft Shopify Payments nodig, dus een kaartgateway van derden betekent meestal dat u internationale kopers rekent in uw winkelvaluta."
+      ],
+      "definition": "Shopify rekent een transactiekost voor derden op elke bestelling die via een externe kaartgateway wordt betaald, bovenop wat die gateway rekent.",
+      "heading": "Wat gebeurt er als u een payment gateway van derden gebruikt?",
+      "paragraphs": [
+        "Het tarief is hetzelfde in alle drie de markten per september 2026: 2% op Basic, 1% op Grow, 0.6% op Advanced en 0.2% op Plus. Shopify's [pagina over transactiekosten voor derden](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees) stelt ook dat de kosten niet worden teruggegeven wanneer u een bestelling terugbetaalt.",
+        "Hier is een illustratieve bestelling van $100 op het Amerikaanse Basic-plan. Via Shopify Payments kost hij $3.20 (2.9% + 30¢). Via een hypothetische externe gateway die dezelfde 2.9% + 30¢ rekent, kost hij $5.20, omdat Shopify $2.00 toevoegt. Dat gat is waarom een overstap weg van Shopify Payments een sterke reden nodig heeft."
+      ]
+    },
+    {
+      "bullets": [
+        "US PayPal Checkout: 3.49% + $0.49 per binnenlandse transactie, plus 1.5% op internationale transacties. PayPal Pay Later is 4.99% + $0.49 (kostenpagina van PayPal US, bijgewerkt op 1 september 2026).",
+        "UK PayPal: 2.9% + 30p binnenlands, plus 1.29% wanneer de koper in de EER is en 1.99% voor andere internationale kopers, volgens [PayPal UK's kostenpagina](https://www.paypal.com/uk/business/paypal-business-fees) per september 2026.",
+        "Ierland PayPal: 3.40% + €0.35 binnenlands, geen extra kosten voor EER-kopers en 1.99% voor andere internationale kopers (kostenpagina van PayPal Ierland, bijgewerkt op 7 september 2026)."
+      ],
+      "heading": "Waar passen PayPal en Stripe?",
+      "paragraphs": [
+        "Elke nieuwe Shopify-winkel krijgt automatisch een PayPal Express Checkout-account. Houd het ingeschakeld, tenzij u een reden heeft om dat niet te doen, omdat sommige shoppers liever geen kaartgegevens invoeren in een winkel die ze nooit hebben gebruikt. Met Shopify Payments actief voegt Shopify zijn transactiekosten niet toe, maar PayPal rekent zijn eigen kosten.",
+        "Stripe is een ander geval. Shopify Payments draait op Stripe, en Shopify's helpcenter zegt dat in landen waar Shopify Payments beschikbaar is, Stripe niet als aparte gateway wordt vermeld. Stand-alone [Stripe-prijzen](https://stripe.com/pricing) (2.9% + 30¢ voor Amerikaanse binnenlandse kaarten, 1.5% + 20p voor standaardkaarten in het VK, 1.5% + €0.25 voor standaard EER-kaarten in Ierland) zijn alleen van belang voor betalingen die u buiten Shopify's checkout aanneemt, zoals aanbetalingen op een aparte boekingstool."
+      ]
+    },
+    {
+      "definition": "Shop Pay Installments, Klarna en Afterpay (Clearpay in het VK) zijn de drie BNPL-opties waaruit de meeste Shopify-winkels in de VS, het VK en de EU kiezen, en welke u kunt gebruiken hangt af van waar uw bedrijf is geregistreerd.",
+      "heading": "Welke opties voor nu kopen, later betalen werken op Shopify?",
+      "paragraphs": [
+        "Begin met één BNPL-optie, niet drie. Elk voegt een knop, een set regels en nog een geschillenproces toe dat uw team moet leren.",
+        "Klarna is het duidelijkste voorbeeld van de landsplitsing. In het VK en een groot deel van Europa is het een [lokale betaalmethode binnen Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods/klarna), met betalen binnen 30 dagen, volledig betalen en betalen in 3. De VS staat niet op die lijst, dus Amerikaanse winkels installeren Klarna's eigen app en verbinden hem met API-inloggegevens."
+      ],
+      "table": {
+        "caption": "Nu kopen, later betalen op Shopify per markt (per september 2026)",
+        "headers": ["Optie", "Markten", "Hoe u het toevoegt", "Gepubliceerde merchantkosten"],
+        "rows": [
+          [
+            "Shop Pay Installments",
+            "VS (USD, bestellingen van $35 tot $30.000), VK (GBP, £50 tot £30.000), Canada",
+            "Ingebouwd; heeft Shopify Payments en Shop Pay nodig",
+            "Niet op de helppagina die we controleerden; vrijgesteld van de kosten voor derden"
+          ],
+          [
+            "Klarna via Shopify Payments",
+            "VK en een lijst van Europese landen",
+            "Lokale betaalmethode in Shopify Payments",
+            "VK 4.99% + 30p (Plus 3.79% + 30p); Ierland 4.99% + €0.35 excl. btw (Plus 3.99%)"
+          ],
+          [
+            "Klarna-app",
+            "VS",
+            "Klarna-app uit de Shopify App Store",
+            "3.29% tot 5.99% + 30¢, en $15 per geschil (volgens Shopify's Klarna-gids van augustus 2026)"
+          ],
+          [
+            "Afterpay / Clearpay-app",
+            "VS, VK, Frankrijk, Spanje en anderen",
+            "Afterpay- en Clearpay-app uit de Shopify App Store",
+            "Ingesteld door Afterpay/Clearpay: een minimale jaarlijkse kost plus volumegerelateerde kosten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Kosten Apple Pay, Google Pay en Shop Pay extra?",
+      "paragraphs": [
+        "Nee. Shopify's helppagina's voor Apple Pay en Google Pay zeggen beide dat u geen extra kosten betaalt om ze te accepteren; u betaalt het normale verwerkingstarief van uw betalingsprovider. Met Shopify Payments verschijnen ze in de sectie Wallets van uw betalingsinstellingen.",
+        "Twee voorwaarden vangen winkels. Apple Pay heeft SSL nodig op uw winkeldomein en compliance met Apple's richtlijnen voor acceptabel gebruik. Google Pay werkt met Shopify Payments in alle regio's behalve Frankrijk, dus Franse winkels hebben een provider van derden nodig die het vermeldt.",
+        "Shop Pay is Shopify's eigen versnelde checkout. Het is vrijgesteld van de kosten voor derden wanneer u Shopify Payments gebruikt, en het is de gateway naar Shop Pay Installments in de VS en het VK."
+      ]
+    },
+    {
+      "bullets": [
+        "Nederland: iDEAL | Wero.",
+        "België: Bancontact.",
+        "Oostenrijk: EPS, voor klanten die in euro's betalen.",
+        "Polen: BLIK en Przelewy24.",
+        "Portugal: MB WAY en Multibanco.",
+        "Noordse landen en Italië: MobilePay (Denemarken, Finland), Swish (Zweden), Satispay (Italië)."
+      ],
+      "definition": "Shopify Payments ondersteunt meerdere Europese lokale methoden, waaronder iDEAL | Wero in Nederland, Bancontact in België, EPS in Oostenrijk, BLIK en Przelewy24 in Polen, en Klarna in veel landen.",
+      "heading": "Welke lokale betaalmethoden kunnen EU-winkels aanbieden?",
+      "paragraphs": [
+        "Elke methode toont alleen wanneer de klant in een ondersteund land is en betaalt in een in aanmerking komende valuta. Als u vanuit Duitsland in Nederland verkoopt, moet Nederland bijvoorbeeld als markt zijn ingesteld voordat iDEAL verschijnt.",
+        "Ierlands tarieven per september 2026: iDEAL kost 2.2% + €0.25 op Basic, 1.9% op Grow, 1.6% op Advanced en 1.4% op Plus, exclusief btw. Bancontact is hetzelfde behalve Plus, dat op 1.6% blijft. Winkels in het VK betalen 2.2% + 20p voor beide op Basic.",
+        "SEPA Direct Debit staat per september 2026 niet op Shopify Payments' [lijst met lokale betaalmethoden](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods). Als uw EU-kopers erom vragen, zoek dan een provider die het in uw admin vermeldt, en weeg dat af tegen de hierboven beschreven kosten voor het draaien van een provider van derden naast Shopify Payments."
+      ]
+    },
+    {
+      "definition": "Sterke klantauthenticatie onder PSD2 geldt in de hele Europese Economische Ruimte en het VK, en online kaartbetalingen voldoen eraan via 3-D Secure, een extra controle bij de kaartuitgever.",
+      "heading": "Hoe beïnvloeden SCA en 3-D Secure de checkout in het VK en de EU?",
+      "paragraphs": [
+        "Shopify's [gids over PSD2 en 3-D Secure](https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout) zegt dat de richtlijn op 14 september 2019 van kracht werd. Shopify Payments gebruikt automatisch een 3-D Secure-checkoutflow en is ingesteld om hem alleen te triggeren wanneer de bank van de klant het vereist.",
+        "Geauthenticeerde betalingen krijgen ook een aansprakelijkheidsverschuiving: fraude-chargebacks gaan van u naar de kaartuitgever. Shopify merkt op dat kaartnetwerken dit kunnen intrekken als uw chargebackniveaus te hoog oplopen, dus authenticatie vervangt fraudescreening niet. Onze gids over [het verminderen van Shopify-chargebacks en fraude](/blog/reduce-shopify-chargebacks-and-fraud) behandelt de rest.",
+        "Als u een winkel in het VK of de EU verplaatst naar een kaartgateway van derden, bevestig dan schriftelijk dat hij 3-D Secure op Shopify ondersteunt voordat u overstapt. Amerikaanse winkels hebben niet dezelfde wettelijke vereiste."
+      ]
+    },
+    {
+      "bullets": [
+        "Staat uw bedrijfslocatie op Shopify's lijst met ondersteunde landen, en accepteert Shopify Payments wat u verkoopt?",
+        "Op welk Shopify-plan zit u, en bij welk maandelijks kaartvolume zou het lagere tarief van het volgende plan zichzelf terugbetalen?",
+        "Waar zijn uw klanten? Grensoverschrijdende kopers betalen het hogere internationale tarief, en meerdere valuta's hebben Shopify Payments nodig.",
+        "Welke ene BNPL-optie past bij uw markten: Shop Pay Installments, Klarna of Afterpay/Clearpay?",
+        "Welke lokale methoden verwachten uw top-EU-landen, en zijn die landen ingesteld als markten?",
+        "Staat PayPal aan, en heeft u zijn kosten gecontroleerd voor uw land en voor internationale kopers?",
+        "Ondersteunt voor winkels in het VK en de EU elke kaartroute 3-D Secure?",
+        "Wie behandelt geschillen, en wat rekent elke provider per geschil?"
+      ],
+      "callout": {
+        "body": "Wanneer wij betalingen instellen voor een winkel, schakelen we eerst Shopify Payments, PayPal en één BNPL-optie in, en voegen we daarna lokale methoden alleen toe voor de landen die al bestellingen sturen. Vóór de lancering plaatsen we een testbestelling voor elke methode op een iPhone en een Android-telefoon, voeren we één terugbetaling uit en matchen we beide met het uitbetalingsrapport. Elke extra methode is nog iets om af te stemmen, dus we voegen ze toe op bewijs, niet op giswerk.",
+        "title": "Vanuit de studio"
+      },
+      "heading": "Hoe u uw betalingsstack kiest",
+      "paragraphs": [
+        "Gebruik deze checklist vóór de lancering of voordat u van provider verandert. Krijg antwoorden schriftelijk waar een provider bij betrokken is."
+      ]
+    },
+    {
+      "bullets": [
+        "Eén succesvolle betaling per methode, op mobiele data net als op wifi.",
+        "Eén geweigerde kaart en één verlaten 3-D Secure-uitdaging, om te zien wat de klant wordt getoond.",
+        "Eén terugbetaling, en bevestig daarna wanneer hij op het uitbetalingsrapport verschijnt.",
+        "Orderbevestigingsmails tonen de juiste betaalmethode en status.",
+        "Walletknoppen (Apple Pay, Google Pay, Shop Pay) verschijnen op de apparaten en browsers waar ze horen."
+      ],
+      "heading": "Checkout testen voordat u live gaat",
+      "paragraphs": [
+        "Shopify's [gids voor testbestellingen](https://help.shopify.com/en/manual/checkout-settings/test-orders) biedt Shopify's test-payment gateway, de testmodus van Shopify Payments, of een echte transactie die u annuleert en terugbetaalt. De laatste route kan verwerkingskosten kosten, en klanten kunnen geen live bestellingen plaatsen terwijl uw providers in testmodus zijn, dus plan tests buiten drukke uren.",
+        "Als u nog een plan kiest, toont onze uitsplitsing van [wat een Shopify-winkel kost](/blog/shopify-store-cost) hoe kaarttarieven en planprijzen op elkaar inwerken. Verkopen over grenzen voegt vragen over valuta, invoerrechten en belasting toe, behandeld in [hoe u internationaal verkoopt op Shopify](/blog/sell-internationally-on-shopify). Pixel2Tech's [WordPress- en Shopify-team](/services/wordpress-and-shopify) kan de hele betalingsinstelling met u configureren en testen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.shopify.com/uk/pricing",
+      "label": "Shopify UK — Prijzen (Shopify Payments-tarieven in GBP)"
+    },
+    {
+      "href": "https://www.shopify.com/ie/pricing",
+      "label": "Shopify Ierland — Prijzen (Shopify Payments-tarieven in EUR)"
+    },
+    {
+      "href": "https://www.shopify.com/blog/ecommerce-payment-gateway",
+      "label": "Shopify Blog — Een e-commerce payment gateway kiezen (Amerikaanse tarieven, juni 2026)"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "label": "Shopify Help Center — Transactiekosten voor derden"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopify Help Center — PSD2 en 3D Secure-checkout begrijpen"
+    },
+    {
+      "href": "https://www.paypal.com/us/business/paypal-business-fees",
+      "label": "PayPal US — Merchantkosten"
+    }
+  ],
+  "title": "Beste Shopify payment gateways voor winkels in de VS, het VK & de EU (2026)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

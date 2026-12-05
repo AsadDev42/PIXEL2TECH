@@ -1,0 +1,280 @@
+{
+  "cta": {
+    "body": "Deel uw Search Console-toegang of enkele probleem-URL's. Wij vergelijken gedeclareerde en door Google geselecteerde canonicals, traceren waar de dubbele links vandaan komen en geven u een fixlijst die uw ontwikkelaar kan toepassen op een duplicaatthema.",
+    "title": "Kiest Google de verkeerde URL's op uw winkel?"
+  },
+  "description": "Shopify creëert dubbele URL's by design: productlinks met collectiescope, tagpagina's en filterparameters. Bekijk welke URL Google koos en herstel de rest.",
+  "faqs": [
+    {
+      "a": "Ja. Elk product is bereikbaar op /products/handle en op een pad met collectiescope voor elke collectie waartoe het behoort, en collecties creëren extra URL's voor tags, filters, sorteervolgordes en paginering. Shopify-thema's voegen doorgaans canonical tags toe die duplicaten naar de hoofdversie wijzen, en Google zegt dat enige dubbele content normaal is. De fixes gaan over consistente signalen, niet over het vermijden van een penalty.",
+      "q": "Creëert Shopify dubbele content?"
+    },
+    {
+      "a": "In de meeste gevallen wel, in productkaartlinks. Het vervangen van product.url | within: collection door product.url laat uw interne links wijzen naar de canonieke /products/-URL, wat Google aanbeveelt. De afweging is het verliezen van collectiebewuste breadcrumbs op productpagina's. Maak de wijziging op een duplicaatthema en doorzoek elke snippet en sectie, niet alleen de hoofdproductkaart.",
+      "q": "Moet ik 'within: collection' uit mijn Shopify-thema verwijderen?"
+    },
+    {
+      "a": "Noindex tagpagina's die dunne kopieën zijn van hun bovenliggende collectie zonder unieke titel of copy. Als een tagpagina overeenkomt met echte zoekvraag, zoals een stijl of materiaal waar mensen naar zoeken, verander hem dan in plaats daarvan in een echte collectie met zijn eigen titel, beschrijving en introtekst. Combinaties van meerdere tags verbonden met een plusteken worden meestal al geblokkeerd door Shopify's standaard robots.txt.",
+      "q": "Moet ik Shopify-tagpagina's noindexen?"
+    },
+    {
+      "a": "Google behandelt canonical tags als een sterke hint, geen commando, en weegt andere signalen zoals interne links, redirects en sitemaps. Als uw thema duizenden keren linkt naar product-URL's met collectiescope terwijl het de /products/-URL als canonical declareert, kan Google het oneens zijn. Lijn interne links, sitemaps en feeds uit met uw gedeclareerde canonical en inspecteer de URL daarna opnieuw.",
+      "q": "Waarom koos Google een andere canonical dan mijn Shopify-winkel?"
+    },
+    {
+      "a": "Meestal niet, omdat Shopify's standaarden gefilterde collectie-URL's naar de ongefilterde collectie wijzen als canonical en URL's met meerdere filters en gesorteerde URL's blokkeren in robots.txt. Problemen beginnen wanneer een winkel robots.txt bewerkt, zwaar linkt naar gefilterde URL's, of wil dat een filtercombinatie rankt. Bouw in dat laatste geval een speciale collectie met unieke content in plaats van te proberen de filter-URL te indexeren.",
+      "q": "Schaden Shopify-filter-URL's de SEO?"
+    }
+  ],
+  "heading": "Shopify dubbele content: collectie-, tag- & filter-URL's",
+  "internalLinks": [
+    {
+      "label": "WooCommerce naar Shopify-migratie",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Shopify INP en Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Grootste SEO-fouten in 2026",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "Veelvoorkomende Shopify-problemen en oplossingen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "SEO- & Search Growth-diensten",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "Shopify creëert dubbele URL's by design: productlinks met collectiescope, tagpagina's en filterparameters. Bekijk welke URL Google koos en herstel de rest.",
+  "keyTakeaways": [
+    "Shopify creëert dubbele URL's by design: een product kan laden op /products/handle en op /collections/any-collection/products/handle, en tags, filters, sorteervolgordes en paginering voegen meer collectie-URL's toe.",
+    "Shopify-thema's wijzen de canonical tag doorgaans naar de schone /products/-URL, dus het grotere probleem is interne links. Als productkaarten het Liquid-filter 'within' gebruiken, blijft uw eigen site linken naar de duplicaten.",
+    "Voordat u iets verandert, draait u de URL-inspectietool van Search Console en vergelijkt u de door de gebruiker gedeclareerde canonical met de door Google geselecteerde canonical.",
+    "Wijs gepagineerde collectiepagina's niet naar pagina 1 en gebruik robots.txt niet als canonical-tool. Google raadt beide af.",
+    "Controleer opnieuw na elke thema-update, omdat een nieuwe themaversie of app productlinks met collectiescope kan terugbrengen."
+  ],
+  "keywords": [
+    "shopify duplicate content",
+    "shopify canonical tags",
+    "shopify collections products url",
+    "within collection liquid filter",
+    "shopify filter urls seo",
+    "shopify tag pages noindex",
+    "google chose different canonical shopify"
+  ],
+  "kind": "article",
+  "nav": "Shopify dubbele content: collectie-, tag- & filter-URL's",
+  "path": "/blog/shopify-duplicate-content-collection-urls",
+  "sections": [
+    {
+      "definition": "Ja, by design. Een Shopify-product kan laden op /products/handle en op /collections/any-collection/products/handle, en collecties spawnen extra URL's voor tags, filters, sorteervolgordes en pagina's. Shopify-thema's voegen canonical tags toe aan de meeste hiervan, dus het echte werk is controleren welke URL Google koos en uw interne links opschonen.",
+      "heading": "Creëert Shopify dubbele content?",
+      "paragraphs": [
+        "Dubbele URL's zijn geen penalty. Google's documentatie over canonicalisatie zegt dat enige dubbele content op een site normaal is en geen schending van zijn spambeleid. Google groepeert duplicaten, kiest één URL als de canonical en toont die meestal in de resultaten.",
+        "De kosten zijn minder dramatisch maar echt. Signalen zoals links worden verdeeld over meerdere URL's, tenzij u ze consolideert. Crawlers besteden tijd aan variaties in plaats van nieuwe producten. En soms kiest Google een URL die u niet wilde, zoals een productpad met collectiescope, als de canonical.",
+        "Om te zien wat een standaardsetup doet, controleerden we in september 2026 Shopify's publieke demo-winkel van het Dawn-thema. Een product-URL met collectiescope declareerde de gewone /products/-URL als zijn canonical. Een collectie-URL met een filter en een sorteervolgorde declareerde de ongefilterde collectie als canonical. Pagina 2 van een collectie declareerde zichzelf canonical. Een collectie-URL met één tag declareerde ook zichzelf canonical. Uw thema kan verschillen, dus controleer het uwe door de paginabron te bekijken en te zoeken naar rel=\"canonical\"."
+      ]
+    },
+    {
+      "heading": "Type 1: /collections/x/products/y productpaden",
+      "paragraphs": [
+        "Shopify's Liquid-filter 'within' genereert een product-URL in de context van een collectie, bijvoorbeeld /collections/sale-potions/products/draught-of-immortality. Shopify's eigen referentie waarschuwt dat de standaard productpagina en de versie met collectiescope dezelfde content hebben op aparte URL's, en vraagt ontwikkelaars de SEO-implicaties te overwegen.",
+        "Veel thema's gebruiken het in productkaarten, zodat de productpagina een collectiebewuste breadcrumb of een link 'terug naar collectie' kan tonen. Het neveneffect: elk product dat in vijf collecties staat, heeft vijf extra URL's, en uw interne links wijzen ernaar.",
+        "In een typisch thema wijst de canonical tag op die pagina's nog steeds naar /products/handle, wat u wilt. Maar Google's documentatie over het consolideren van dubbele URL's behandelt canonicals als één signaal onder meerdere en beveelt aan intern te linken naar de canonieke URL. Wanneer duizenden interne links naar de collectiepaden wijzen, stuurt u gemengde signalen.",
+        "Variantlinks zijn een gerelateerd geval. Het selecteren van een maat of kleur voegt meestal ?variant= en een variant-ID toe aan de product-URL. In de Dawn-demo declareerde een variant-URL de gewone product-URL als zijn canonical, dus Google moet hem als dezelfde pagina behandelen. Controleer of uw thema hetzelfde doet, vooral als een ontwikkelaar het producttemplate heeft aangepast of een app zijn eigen variantlinks bouwt.",
+        "Een snelle manier om het probleem in uw eigen winkel te meten: open een collectiepagina, beweeg over enkele productkaarten en kijk naar de link in de statusbalk van uw browser. Als hij begint met /collections/, gebruiken uw productkaarten het filter 'within'."
+      ]
+    },
+    {
+      "heading": "Type 2: taggefilterde collectiepagina's",
+      "paragraphs": [
+        "Producttags creëren collectie-URL's zoals /collections/shirts/linen. Het combineren van tags verbindt ze met een plusteken, zoals in /collections/all/handbag+tote. In de Dawn-demo declareerden pagina's met één tag zichzelf canonical, dus elk is een kandidaat voor indexering, hoewel het meestal een subset is van de bovenliggende collectie.",
+        "De versies met meerdere tags zijn minder zorgelijk. De standaard robots.txt op de Shopify-winkels die we in september 2026 controleerden, waaronder de Dawn-demo, stond collectie-URL's met een plusteken niet toe, dus crawlers halen die combinaties niet op.",
+        "Pagina's met één tag hebben een beslissing nodig. Als een tagpagina overeenkomt met iets waar mensen naar zoeken en u hem een unieke titel, beschrijving en introtekst kunt geven, verander hem dan in een echte collectie. Als het slechts een navigatiegemak is, houd hem dan uit de index met een noindex-regel in theme.liquid. Liquid's object current_tags is beschikbaar op collectietemplates, dus een ontwikkelaar kan de noindex-tag alleen toevoegen wanneer tags zijn toegepast."
+      ]
+    },
+    {
+      "heading": "Type 3: storefront-filter- en sorteerparameters",
+      "paragraphs": [
+        "Shopify's Search & Discovery-filters laten shoppers collectie- en zoekpagina's verfijnen op beschikbaarheid, prijs, producttype, leverancier, tags, variantopties en metafields. Elk filter voegt een URL-parameter toe, zoals filter.p.product_type=shoes of filter.v.option.color=red, en sorteren voegt sort_by toe.",
+        "Per september 2026 staat Shopify tot 25 filters per winkel toe, en collecties met meer dan 5.000 producten tonen geen filters. Zelfs binnen die limieten tellen de combinaties snel op.",
+        "Shopify's standaarden handelen het meeste hiervan af. In de Dawn-demo declareerde een gefilterde en gesorteerde URL de gewone collectie als canonical. Shopify's helpcenter zegt dat de standaard robots.txt het crawlen van gefilterde en gesorteerde collectiepagina's blokkeert om dubbele content te vermijden, en op de winkels die we controleerden stond hij sort_by-URL's en URL's met meer dan één filterparameter niet toe. Google's eigen [richtlijnen voor gefacetteerde navigatie](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation) ondersteunen het blokkeren van gefacetteerde URL's met robots.txt wanneer het indexeren ervan weinig waarde toevoegt."
+      ]
+    },
+    {
+      "bullets": [
+        "Kies een steekproef: best verkopende producten, hoofdcollecties, één tagpagina, één gefilterde URL en één product-URL met collectiescope.",
+        "Inspecteer elk in URL Inspection en noteer de door de gebruiker gedeclareerde en door Google geselecteerde canonicals.",
+        "Voer voor elke mismatch de live test uit om te zien of de huidige pagina nog steeds dezelfde signalen stuurt.",
+        "Open het rapport Pagina-indexering en exporteer de voorbeelden onder elke duplicaatgerelateerde status.",
+        "Zoek naar patronen: zijn de mismatches allemaal producten in één collectie, allemaal tagpagina's, of allemaal URL's gelinkt vanuit één menu?",
+        "Herstel het patroon, niet de individuele URL, en inspecteer daarna enkele voorbeelden opnieuw nadat Google ze opnieuw heeft gecrawld."
+      ],
+      "definition": "Open de URL-inspectietool van Search Console, voer een product- of collectie-URL in en vergelijk de 'Door gebruiker gedeclareerde canonical' met de 'Door Google geselecteerde canonical'. Als ze overeenkomen, accepteerde Google uw voorkeur. Als ze verschillen, controleer dan interne links, sitemaps en content voordat u tags aanraakt.",
+      "heading": "Hoe controleert u welke URL Google daadwerkelijk koos?",
+      "paragraphs": [
+        "Inspecteer een steekproef: vijf best verkopende producten, vijf hoofdcollecties, één tagpagina en één gefilterde URL. Het geïndexeerde resultaat toont gegevens van de laatste crawl, terwijl de live test toont wat Google nu ziet, wat nuttig is direct na een fix.",
+        "Open daarna het rapport Pagina-indexering en kijk naar de redenen waarom pagina's niet worden geïndexeerd. De statussen die ertoe doen voor Shopify-duplicaten staan hieronder.",
+        "Vertrouw niet op een site:-zoekopdracht in Google om duplicaten te beoordelen. Het toont een steekproef van wat is geïndexeerd, niet welke URL Google als canonical behandelt voor elk product. URL Inspection beantwoordt die vraag direct, één URL tegelijk."
+      ],
+      "table": {
+        "caption": "Statussen voor pagina-indexering die u op Shopify-winkels zult zien, en wat te doen",
+        "headers": [
+          "Status in Search Console",
+          "Wat het betekent",
+          "Typische Shopify-oorzaak",
+          "Actie"
+        ],
+        "rows": [
+          [
+            "Alternatieve pagina met juiste canonical tag",
+            "Google vond een duplicaat dat correct wijst naar een geïndexeerde canonical",
+            "/collections/x/products/y wijzend naar /products/y",
+            "Niets; dit werkt zoals bedoeld"
+          ],
+          [
+            "Duplicaat zonder door gebruiker geselecteerde canonical",
+            "Geen canonical gedeclareerd, dus Google koos er een",
+            "Een maatwerktemplate of app-pagina die de canonical tag mist",
+            "Controleer of het thema een canonical tag uitvoert op dat template"
+          ],
+          [
+            "Duplicaat, Google koos andere canonical dan gebruiker",
+            "Google indexeerde een andere URL in plaats van degene die u declareerde",
+            "Interne links, sitemaps of feeds die een andere URL bevoordelen",
+            "Lijn interne links en sitemaps uit met uw canonical"
+          ],
+          [
+            "URL gemarkeerd als 'noindex'",
+            "Google vond een noindex-richtlijn",
+            "Tagpagina's of zoekpagina's die u heeft genoindexd",
+            "Prima als het bedoeld is; een probleem op gepagineerde of hoofdcollecties"
+          ],
+          [
+            "URL geblokkeerd door robots.txt",
+            "Google crawlde de URL niet",
+            "Sorteer-, multi-tag- en multi-filter-URL's",
+            "Prima voor die; een probleem op alles wat u geïndexeerd wilt hebben"
+          ],
+          [
+            "Geïndexeerd, hoewel geblokkeerd door robots.txt",
+            "Geïndexeerd vanuit links ondanks de blokkade",
+            "Iemand linkte naar een geblokkeerde filter-URL",
+            "Robots.txt is geen noindex; herstel het linken of laat het"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Voordat wij een productkaart bewerken, crawlen we de storefront met een desktopcrawler en exporteren we elke interne link waarvan de URL zowel /collections/ als /products/ bevat. Dat geeft ons een aantal om te vergelijken na de fix, en het brengt links aan het licht uit menu's, apps en metafields die een zoekopdracht in themacode mist.",
+        "title": "Vanuit de studio"
+      },
+      "heading": "Interne links herstellen in uw thema (het filter 'within')",
+      "paragraphs": [
+        "Dupliceer eerst uw thema. Doorzoek daarna de code op within: collection. Het verschijnt meestal in de snippet voor productkaarten die op collectiepagina's wordt gebruikt, en soms in secties met uitgelichte collecties, gerelateerde producten of quick-view-code.",
+        "Vervang product.url | within: collection door gewone product.url in die links. In de Dawn-demo linken productkaarten al naar /products/-URL's, dus als u op een recent thema zit, vindt u mogelijk niets om te veranderen.",
+        "Er is een afweging. Het verwijderen van het filter betekent dat de productpagina niet langer weet uit welke collectie de shopper kwam, dus collectiebewuste breadcrumbs en links 'terug naar collectie' stoppen met werken. De meeste winkels kunnen zonder leven, of ze opnieuw opbouwen op een manier die de URL van de productlink niet verandert.",
+        "Thema's zijn niet de enige bron. Menu's, rich-text-blokken, metafields, apps die productaanbevelingen renderen en e-mailtemplates kunnen allemaal links met collectiescope bevatten."
+      ]
+    },
+    {
+      "definition": "Gebruik canonical tags en interne links om tussen duplicaten te kiezen, noindex om dunne pagina's uit de index te houden, en robots.txt alleen om crawlen te besparen op eindeloze variaties. Gebruik noindex of robots.txt niet om een canonical te kiezen.",
+      "heading": "Wanneer noindex, canonicals of robots-regels gebruiken, en wanneer dingen met rust laten",
+      "paragraphs": [
+        "Google's documentatie is direct over twee fouten. Gebruik robots.txt niet voor canonicalisatie, omdat Google een geblokkeerde URL nog steeds kan indexeren zonder zijn content te zien. En gebruik noindex niet om canonicalselectie binnen uw site te sturen; gebruik in plaats daarvan rel=\"canonical\".",
+        "De andere veelvoorkomende fout is het overmatig noindexen van paginering. Google's richtlijnen voor e-commercepaginering zeggen dat u de eerste pagina van een gepagineerde reeks niet als canonical moet gebruiken en elke pagina zijn eigen canonieke URL moet geven, wat de Dawn-demo deed. Producten die alleen op pagina 3 verschijnen, hebben pagina 3 nodig om crawlbaar te zijn.",
+        "Als u robots.txt wel moet veranderen, ondersteunt Shopify een template robots.txt.liquid, maar zijn helpcenter noemt dit een niet-ondersteunde aanpassing waar Shopify Support niet mee kan helpen, en waarschuwt dat onjuist gebruik al uw verkeer kan verliezen."
+      ],
+      "table": {
+        "caption": "Wat te doen met elk Shopify-URL-type",
+        "headers": ["URL-type", "Standaardgedrag dat we observeerden", "Aanbevolen"],
+        "rows": [
+          [
+            "/collections/x/products/y",
+            "Canonical wijst naar /products/y",
+            "Behoud de canonical; herstel interne links om /products/y te gebruiken"
+          ],
+          [
+            "/collections/x?filter...",
+            "Canonical wijst naar /collections/x; URL's met meerdere filters niet toegestaan in robots.txt",
+            "Laat met rust, tenzij een filtercombinatie overeenkomt met echte zoekopdrachten; bouw dan een echte collectie"
+          ],
+          ["/collections/x?sort_by=...", "Niet toegestaan in robots.txt", "Laat met rust"],
+          [
+            "/collections/x/tag",
+            "Zelf-canonical",
+            "Noindex dunne tagpagina's, of verander waardevolle in collecties"
+          ],
+          ["/collections/x/tag1+tag2", "Niet toegestaan in robots.txt", "Laat met rust"],
+          [
+            "/collections/x?page=2",
+            "Zelf-canonical",
+            "Houd indexeerbaar; nooit canonical naar pagina 1"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Uw sitemap, Merchant Center-feed en interne links uitlijnen",
+      "paragraphs": [
+        "Google behandelt sitemaps als een zwak canonicalsignaal en redirects en canonical tags als sterke, en het beveelt aan geen conflicterende signalen te sturen. Dus elke plek waar u product-URL's vermeldt, moet dezelfde versie gebruiken.",
+        "Shopify genereert uw sitemap.xml automatisch, met links naar producten, primaire productafbeeldingen, pagina's, collecties en blogposts. In de Dawn-demo vermeldde de productsitemap /products/-URL's, wat overeenkomt met de canonical. U kunt hem niet met de hand bewerken, maar u kunt een pagina, product of blogpost uit de sitemap en zoekmachines houden met het metafield seo.hidden, of een product instellen op Unlisted.",
+        "Productfeeds zijn de volgende plek om te controleren. Als u een feed-app gebruikt voor Google Merchant Center of andere marktplaatsen, bevestig dan dat het veld voor de productlink de /products/-URL gebruikt in plaats van een collectiepad, zodat advertenties en gratis vermeldingen dezelfde canonical versterken.",
+        "Als u van een ander platform komt, zijn redirects net zo belangrijk; onze [migratiegids van WooCommerce naar Shopify](/blog/woocommerce-to-shopify-migration) behandelt het in kaart brengen van oude URL's naar de juiste canonical."
+      ]
+    },
+    {
+      "bullets": [
+        "Doorzoek het bijgewerkte thema op within: collection voordat u het publiceert.",
+        "Bekijk de bron op een productpagina die vanuit een collectie is bereikt en bevestig dat de canonical nog steeds wijst naar /products/handle.",
+        "Bevestig dat gefilterde en gesorteerde collectie-URL's nog steeds de ongefilterde collectie als canonical declareren.",
+        "Controleer of gepagineerde pagina's nog steeds hun eigen canonical declareren en niet zijn genoindexd.",
+        "Crawl opnieuw en vergelijk het aantal interne links /collections/.../products/... met uw laatste crawl.",
+        "Open yourstore.com/robots.txt en bevestig dat niemand per ongeluk de standaarden heeft veranderd.",
+        "Controleer URL Inspection opnieuw voor uw topproducten en -collecties enkele weken na publicatie."
+      ],
+      "callout": {
+        "body": "Canonical-opschoning is een van de technische fixes in Pixel2Tech's [SEO & Search Growth-werk](/services/seo-and-search-growth) voor Shopify-merken. Als u ook snelheid controleert, combineer het dan met onze gids over [Shopify INP en Core Web Vitals](/blog/shopify-inp-core-web-vitals).",
+        "title": "Waar dit past"
+      },
+      "heading": "Een checklist voor thema-updates zodat het probleem niet terugkomt",
+      "paragraphs": [
+        "Fixes voor dubbele content regresseren vaak stilletjes. Een thema-update, een nieuwe sectie of een aanbevelingen-app kan maanden later links met collectiescope opnieuw introduceren. Voer dit uit na elke thema-update en elke nieuwe app die productvermeldingen aanraakt."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "label": "Google Search Central: Hoe u een canonieke URL specificeert"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+      "label": "Google Search Central: Wat is canonicalisatie"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+      "label": "Google Search Central: Paginering en incrementeel laden van pagina's"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/liquid/filters/within",
+      "label": "Shopify.dev: Liquid-filter 'within'"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/search-and-discovery/filters",
+      "label": "Shopify Help Center: Search & Discovery-filters"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/9012289",
+      "label": "Search Console Help: Tool voor URL-inspectie"
+    }
+  ],
+  "title": "Shopify dubbele content: collectie-, tag- & filter-URL's",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

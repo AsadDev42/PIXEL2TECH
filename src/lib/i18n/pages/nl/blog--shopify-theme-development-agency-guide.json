@@ -1,0 +1,303 @@
+{
+  "cta": {
+    "body": "Deel uw ontwerpbestanden of huidige thema, de templates die u nodig heeft en uw lanceringsdatum. Wij reageren met een afgebakend voorstel dat deliverables, aannames en de supportperiode vermeldt.",
+    "title": "Stuur ons uw themabrief"
+  },
+  "description": "Huurt u een Shopify-themaontwikkelingsbureau in? Bekijk de deliverables die u kunt verwachten, de vragen die u moet stellen, hoe u voorstellen vergelijkt en wat het contract moet dekken.",
+  "disclosure": "Pixel2Tech is een studio in Lahore, Pakistan die werkt met klanten wereldwijd, waaronder de VS, het VK, Canada en de EU. Wij bouwen Shopify-thema's, dus wij zijn een van de bureaus die een lezer zou kunnen inhuren. De details over Shopify-tools hieronder zijn in november 2026 gecontroleerd op Shopify's eigen documentatie.",
+  "faqs": [
+    {
+      "a": "Vraag om de themacode in een GitHub-repository die uw bedrijf bezit, secties en blokken die uw team kan bewerken in de thema-editor, globale instellingen voor kleuren en lettertypen, thematekst in vertaalbestanden, Theme Check-resultaten, testnotities en een korte editorgids. Schrijf deze in het contract, zodat de overdracht onderdeel is van het project en geen extra.",
+      "q": "Wat levert een Shopify-themaontwikkelingsbureau?"
+    },
+    {
+      "a": "Ja, als u een collaborator-account gebruikt in plaats van uw eigen login. U geeft het bureau een aanvraagcode, kiest de machtigingen die het nodig heeft en verwijdert de toegang wanneer het werk eindigt. Shopify zegt dat collaborators niet meetellen voor de gebruikerslimiet van uw winkel. Genereer na het project een nieuwe aanvraagcode, zodat oude codes stoppen met werken.",
+      "q": "Is het veilig om een bureau toegang te geven tot mijn Shopify-winkel?"
+    },
+    {
+      "a": "Alleen u, als het contract dat zegt. In het VK zegt het Intellectual Property Office dat een opdrachtnemer meestal het auteursrecht behoudt, tenzij er een overeenkomst van het tegendeel is. Neem een schriftelijke overdracht van de themacode op, controleer of onderaannemers hun rechten aan het bureau overdragen en houd de repository en een eventuele betaalde themalicentie op naam van uw bedrijf.",
+      "q": "Wie bezit de themacode die een bureau bouwt?"
+    },
+    {
+      "a": "Het houdt het thema in uw admin gesynchroniseerd met een branch in GitHub. Wijzigingen die naar de branch worden gepusht, werken het thema bij, en bewerkingen in de thema-editor worden terug gecommit naar de branch. U krijgt een volledige geschiedenis van elke wijziging, en een andere ontwikkelaar kan het werk later oppakken zonder te raden wat er is gedaan.",
+      "q": "Waarom zou een bureau de Shopify GitHub-integratie gebruiken?"
+    },
+    {
+      "a": "Stuur elk bureau dezelfde brief en vergelijk daarna de scope regel voor regel. Controleer de inbegrepen templates en secties, het aantal ontwerprondes, wie content en vertalingen levert, de betalingsmijlpalen en de supportperiode na lancering. Lees de aannames en uitsluitingen aandachtig, omdat daar twee vergelijkbare prijzen vaak verschillende projecten blijken te beschrijven.",
+      "q": "Hoe vergelijk ik offertes van Shopify-themabureaus?"
+    }
+  ],
+  "heading": "Een Shopify-themaontwikkelingsbureau inhuren: wat u moet vragen en wat u krijgt",
+  "internalLinks": [
+    {
+      "label": "Shopify-ontwikkelingsbureau",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "WordPress- en Shopify-dienst",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Shopify-themaaanpassing vs maatwerkthema",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Shopify-ontwikkelaarstarieven",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Checklist voor website-eigendom",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "White-label webontwikkeling",
+      "to": "/white-label-web-development"
+    }
+  ],
+  "intro": "Huurt u een Shopify-themaontwikkelingsbureau in? Bekijk de deliverables die u kunt verwachten, de vragen die u moet stellen, hoe u voorstellen vergelijkt en wat het contract moet dekken.",
+  "keyTakeaways": [
+    "Een Shopify-themaontwikkelingsbureau moet een thema overdragen dat uw team kan bewerken in de thema-editor, met code in een GitHub-repository die uw bedrijf bezit.",
+    "Vraag wie het thema zal bouwen, of er werk wordt uitbesteed en wie uw dagelijkse contactpersoon is.",
+    "Geef bureaus toegang via Shopify collaborator-accounts met een aanvraagcode. Collaborators tellen niet mee voor de gebruikerslimiet van uw winkel.",
+    "Vergelijk voorstellen op dezelfde brief en lees de aannames en uitsluitingen net zo aandachtig als de prijs.",
+    "In het VK behoudt een opdrachtnemer meestal het auteursrecht, tenzij het contract anders zegt, dus zet code-eigendom en de themalicentie op schrift."
+  ],
+  "keywords": [
+    "shopify theme development agency",
+    "hire shopify theme developer",
+    "shopify theme development services",
+    "custom shopify theme agency",
+    "shopify theme handover",
+    "shopify theme proposal"
+  ],
+  "kind": "article",
+  "nav": "Een Shopify-themaontwikkelingsbureau inhuren: wat u moet vragen en wat u krijgt",
+  "path": "/blog/shopify-theme-development-agency-guide",
+  "sections": [
+    {
+      "definition": "Een Shopify-thema is de set Liquid-, JSON-, CSS- en JavaScript-bestanden die bepaalt hoe uw webwinkel eruitziet en wat uw team kan bewerken in de thema-editor.",
+      "heading": "Wat doet een Shopify-themaontwikkelingsbureau?",
+      "paragraphs": [
+        "Een Shopify-themaontwikkelingsbureau ontwerpt, bouwt of breidt het thema van uw winkel uit en draagt het daarna over in een vorm die uw team kan runnen. Een goed bureau geeft u secties die u zonder ontwikkelaar kunt bewerken, code opgeslagen in een repository die u bezit, en een schriftelijk overzicht van wat er is gebouwd en getest. U betaalt voor een team, een proces en een overdracht, niet alleen voor de code.",
+        "Deze gids gaat over inhuren. Als u nog niet heeft besloten of u een thema aanpast of een maatwerkthema bouwt, lees dan eerst onze gids over [Shopify-themaaanpassing vs een maatwerkthema](/blog/shopify-theme-customization-vs-custom-theme). Zie voor uurtarieven en prijsmodellen onze post over [Shopify-ontwikkelaarstarieven](/blog/shopify-developer-rates)."
+      ]
+    },
+    {
+      "heading": "Moet u een bureau of een solo-ontwikkelaar inhuren?",
+      "paragraphs": [
+        "Een solo-ontwikkelaar kan een goede match zijn voor een kleine, duidelijke wijziging, zoals een nieuwe sectie of een fix op één template. Een bureau past bij werk dat ontwerp, ontwikkeling, testen en projectmanagement samen nodig heeft, of een lanceringsdatum die u niet kunt verschuiven.",
+        "Hoe groter het themaproject, hoe meer de extra rollen ertoe doen. Een ontwerper die weet hoe Shopify-secties werken, bespaart later herwerk. Een tester die elk template op een telefoon controleert, vindt problemen voordat uw klanten dat doen. Een projectmanager houdt feedback op één plek, zodat de bouw niet vastloopt terwijl mensen op antwoorden wachten."
+      ]
+    },
+    {
+      "heading": "Wat moet u krijgen aan het einde van een themaproject?",
+      "paragraphs": [
+        "Spreek de deliverables af voordat het project begint en schrijf ze in het contract. De tabel vermeldt waar u om moet vragen en hoe u elk item zelf kunt controleren."
+      ],
+      "table": {
+        "caption": "Deliverables die u kunt verwachten van een Shopify-thematraject",
+        "headers": ["Deliverable", "Wat het is", "Hoe u het controleert"],
+        "rows": [
+          [
+            "Themacode in GitHub",
+            "Het volledige thema in een repository onder het account van uw bedrijf",
+            "Shopify's GitHub-integratie kan een branch verbinden met een thema in uw admin"
+          ],
+          [
+            "Bewerkbare secties en blokken",
+            "Contentmodules die uw team kan toevoegen, verwijderen en herschikken",
+            "Open de thema-editor en bouw één pagina zelf opnieuw op"
+          ],
+          [
+            "Thema-instellingen",
+            "Kleuren, lettertypen en andere globale keuzes opgeslagen in de configuratiebestanden",
+            "Verander een merkkleur in de editor en controleer of hij overal wordt bijgewerkt"
+          ],
+          [
+            "Vertaalbestanden",
+            "Thematekst bewaard in de locales-map, niet in templates getypt",
+            "Vraag waar een knoplabel leeft en hoe u het verandert"
+          ],
+          [
+            "Theme Check-resultaten",
+            "Output van Shopify's linter voor Liquid en JSON",
+            "Vraag om het rapport en wat er aan elke waarschuwing is gedaan"
+          ],
+          [
+            "Testnotities",
+            "De apparaten, browsers en templates die vóór de lancering zijn getest",
+            "Vergelijk de lijst met de pagina's die uw klanten het meest gebruiken"
+          ],
+          [
+            "Editorgids",
+            "Korte instructies of video's voor uw team",
+            "Laat een teamlid hem zonder hulp volgen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Werk moet gebeuren op een niet-gepubliceerd thema dat is verbonden met GitHub, nooit op het live thema.",
+        "Theme Check moet bij elke wijziging draaien, met een notitie over hoe elke waarschuwing is behandeld.",
+        "Secties, blokken en instellingen moeten uw team in staat stellen pagina's zonder code te bewerken.",
+        "Thematekst moet in vertaalbestanden zitten, wat ertoe doet als u in meer dan één taal verkoopt."
+      ],
+      "heading": "Welke Shopify-tools moet het bureau gebruiken?",
+      "paragraphs": [
+        "U hoeft geen ontwikkelaar te zijn om naar tools te vragen, en de antwoorden vertellen u veel over hoe het bureau werkt.",
+        "Shopify's GitHub-integratie houdt een thema in uw admin gesynchroniseerd met een branch in GitHub. Wanneer de branch verandert, wordt het thema bijgewerkt, en bewerkingen in de thema-editor of code-editor worden terug gecommit naar de branch. Alleen branches die Shopify's standaard mapstructuur voor thema's volgen, kunnen worden verbonden. Een team dat op deze manier werkt, geeft u een volledige geschiedenis van elke wijziging.",
+        "Theme Check is Shopify's open source linter voor thema's. Het vindt syntaxisfouten, ontbrekende templates, ongebruikte variabelen en snippets, onbekende of verouderde tags en enkele prestatieproblemen. Het kan draaien in een code-editor, via Shopify CLI of in een geautomatiseerde controle bij elke wijziging."
+      ]
+    },
+    {
+      "heading": "Hoe verloopt een themaproject meestal?",
+      "paragraphs": [
+        "Bureaus noemen hun fasen anders, maar de meeste themaprojecten doorlopen dezelfde stappen. Ze kennen helpt u de tijd van uw eigen team te plannen, omdat elke fase iets van u nodig heeft."
+      ],
+      "subsections": [
+        {
+          "heading": "Ontdekking en scope",
+          "paragraphs": [
+            "Het bureau bekijkt uw huidige winkel, apps, analytics en doelen, en schrijft daarna de templates, secties en integraties in scope op. Uw taak is om voorbeelden mee te brengen van winkels die u mooi vindt, een lijst van wat uw team irriteert in het huidige thema en de persoon die beslissingen zal goedkeuren."
+          ]
+        },
+        {
+          "heading": "Ontwerp",
+          "paragraphs": [
+            "Ontwerpers tekenen de belangrijkste templates, meestal de homepage, een collectiepagina, een productpagina en het winkelwagentje, voor desktop en mobiel. Goede ontwerpen laten zien welke delen secties zijn die uw team kan verplaatsen en welke instellingen ze kunnen veranderen. Beoordeel ze op een telefoon net als op een laptop, op de grootte die uw klanten gebruiken."
+          ]
+        },
+        {
+          "heading": "Bouwen, testen en lanceren",
+          "paragraphs": [
+            "Ontwikkelaars bouwen op een niet-gepubliceerd thema met uw echte producten, zodat u pagina's kunt beoordelen terwijl ze vorm krijgen. Testen dekt templates, apparaten, apps en checkout-flows. Bij de lancering publiceert het bureau het nieuwe thema, controleert redirects en tracking, en bewaart het oude thema als back-up in uw themabibliotheek."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Vragen om te stellen aan een Shopify-themaontwikkelingsbureau",
+      "paragraphs": [
+        "Stel elk bureau dezelfde vragen, schriftelijk, en bewaar de antwoorden naast het voorstel. Deze vragen richten zich op hoe het bureau zelf werkt, dus ze vullen de technische vragen in onze andere gidsen aan."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Wie zal ons thema ontwerpen en bouwen, en zijn zij werknemers of onderaannemers?",
+            "Wie is onze dagelijkse contactpersoon, en welke uren werken zij in onze tijdzone?",
+            "Hoeveel projecten zal dit team tegelijk met het onze draaien?",
+            "Kunnen we twee live winkels zien die dit team heeft gebouwd, en met een van die klanten praten?"
+          ],
+          "heading": "Over het team",
+          "paragraphs": [
+            "U wilt weten wie het werk doet en met wie u praat wanneer er iets misgaat."
+          ]
+        },
+        {
+          "bullets": [
+            "Hoeveel ontwerprondes zijn inbegrepen, en wat telt als een nieuw verzoek?",
+            "Wanneer zien we het thema voor het eerst draaien op onze eigen producten?",
+            "Hoe verzamelt u feedback, en wie aan onze kant keurt elke fase goed?",
+            "Wat gebeurt er als de lancering verschuift omdat wij te laat zijn met content?"
+          ],
+          "heading": "Over het proces",
+          "paragraphs": [
+            "U wilt een proces dat feedback op één plek houdt en vroeg vooruitgang toont."
+          ]
+        },
+        {
+          "bullets": [
+            "Hoe lang herstelt u bugs gratis na de lancering, en wat telt als een bug?",
+            "Wat kost doorlopende support, en hoe snel reageert u?",
+            "Hoe draagt u over als we het werk later naar een ander team verplaatsen?"
+          ],
+          "heading": "Over na de lancering",
+          "paragraphs": [
+            "De meeste problemen duiken op in de weken na de lancering, dus spreek support af voordat u begint."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Eén persoon die feedback geeft en elke fase goedkeurt voor uw bedrijf.",
+        "Definitieve productgegevens, foto's en copy voor de pagina's in scope, of een datum waarop ze klaar zullen zijn.",
+        "Een lijst van de apps die u gebruikt, met een notitie over welke iets op de storefront tonen.",
+        "Uw merkrichtlijnen, lettertypen en een eventuele betaalde themalicentie die u al bezit.",
+        "Toegang tot analytics, zodat het bureau kan zien welke pagina's en apparaten uw klanten gebruiken.",
+        "Een GitHub-account voor uw bedrijf, klaar voor de themarepository."
+      ],
+      "heading": "Wat moet uw team voorbereiden voordat het project begint?",
+      "paragraphs": [
+        "Bureaus bewegen sneller wanneer de klantkant klaar is. Een themaproject vertraagt vaak terwijl iemand wacht op content, een beslissing of toegang, dus regel deze zaken vóór het eerste gesprek."
+      ]
+    },
+    {
+      "heading": "Hoe geeft u het bureau toegang tot uw winkel?",
+      "paragraphs": [
+        "Deel nooit uw eigen login. Shopify collaborator-accounts zijn hiervoor gebouwd. Collaborators zijn Shopify Partners die u in uw winkel toelaat, en Shopify zegt dat ze niet meetellen voor de gebruikerslimiet van uw winkel.",
+        "U geeft het bureau een aanvraagcode, en alleen een Partner met die code kan een verzoek sturen. U kiest de machtigingen, en u kunt de collaborator op elk moment verwijderen. Het genereren van een nieuwe code stopt oude codes met werken. Geef het bureau alleen de machtigingen die het project nodig heeft en beoordeel ze wanneer het project eindigt."
+      ]
+    },
+    {
+      "bullets": [
+        "Een lijst van templates en secties in scope, met alles wat is weggelaten duidelijk benoemd.",
+        "Het aantal ontwerp- en revisierondes, en hoe extra rondes worden gefactureerd.",
+        "Wie content, productfoto's en vertalingen levert.",
+        "Welke apps zij zullen instellen, en welke zij aannemen dat al werken.",
+        "Betalingsmijlpalen gekoppeld aan duidelijke deliverables, niet alleen aan datums.",
+        "De supportperiode na de lancering en wat hij dekt."
+      ],
+      "callout": {
+        "body": "Een regel zoals \"maatwerkthemaontwikkeling\" zonder een lijst van templates geeft u niets om het project aan te houden. Vraag om de lijst. Een goed bureau zal hem graag opschrijven, omdat het hen ook beschermt.",
+        "title": "Let op vage scope"
+      },
+      "heading": "Hoe vergelijkt u bureauvoorstellen?",
+      "paragraphs": [
+        "Stuur elk bureau dezelfde brief, met uw themanaam of ontwerpbestanden, de templates in scope, de apps die u gebruikt en uw lanceringsdatum. Voorstellen die op dezelfde brief zijn gebouwd, kunnen regel voor regel worden vergeleken.",
+        "De prijs is slechts één regel. Twee voorstellen tegen een vergelijkbare prijs kunnen heel verschillende projecten beschrijven, dus lees de aannames en uitsluitingen aandachtig. Daar ontdekt u wat er niet is inbegrepen."
+      ]
+    },
+    {
+      "heading": "Wat moet het contract dekken?",
+      "paragraphs": [
+        "In het VK zegt het Intellectual Property Office dat een opdrachtnemer meestal het auteursrecht behoudt op het werk dat hij produceert, tenzij een contract anders zegt. Zet een overdracht van de themacode aan uw bedrijf in het contract en zorg ervoor dat het bureau rechten heeft van elke onderaannemer die het gebruikt.",
+        "Als het project begint vanaf een betaald thema, koop de licentie dan op uw eigen winkel. De repository moet in het GitHub-account van uw bedrijf leven, met het bureau toegevoegd als collaborator, zodat de code bij u blijft wanneer het project eindigt. Onze [checklist voor website-eigendom](/blog/website-ownership-checklist) vermeldt de andere accounts die u op uw naam moet houden."
+      ],
+      "subsections": [
+        {
+          "heading": "Waar Pixel2Tech past",
+          "paragraphs": [
+            "Wij ontwerpen en bouwen Shopify-thema's en dragen ze over in een GitHub-repository die u bezit, met een editorgids voor uw team. Bekijk onze pagina [Shopify-ontwikkelingsbureau](/shopify-development-agency) en onze [WordPress- en Shopify-dienst](/services/wordpress-and-shopify). Bureaus die themawerk doorverkopen, kunnen lezen over onze [white-label webontwikkeling](/white-label-web-development), of [contact met ons opnemen](/contact) met uw brief."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/architecture",
+      "label": "Shopify developer docs: Thema-architectuur"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/github",
+      "label": "Shopify developer docs: Shopify GitHub-integratie voor thema's"
+    },
+    {
+      "href": "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+      "label": "Shopify developer docs: Theme Check"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "label": "Shopify Help Center: Collaborator-accounts"
+    },
+    {
+      "href": "https://www.gov.uk/guidance/ownership-of-copyright-works",
+      "label": "UK Intellectual Property Office: Eigendom van auteursrechtelijk beschermde werken"
+    }
+  ],
+  "title": "Shopify-themaontwikkelingsbureau: wat u moet vragen, wat u krijgt",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

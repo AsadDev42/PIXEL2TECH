@@ -1,0 +1,269 @@
+{
+  "cta": {
+    "body": "告訴我們你的 Shopify 報告中哪個頁面類型 INP 不合格。我們將追蹤緩慢互動，在複製主題上測試應用程式嵌入，並在你的正式商店任何東西改變前給你一份按排名的修復清單。",
+    "title": "想知道哪個應用程式令你的點擊變慢？"
+  },
+  "description": "INP 是應用程式繁重的 Shopify 商店常不合格的 Core Web Vital。閱讀 Shopify 的效能報告，追蹤緩慢點擊至其腳本並修復原因。",
+  "faqs": [
+    {
+      "a": "Google 把 200 毫秒或以下的 INP 評為良好，201 至 500 毫秒為需要改善，超過 500 毫秒為欠佳，以到訪的第 75 百分位量度。Shopify 的網頁效能報告使用同一第 75 百分位方法，把每個指標標為良好、一般或欠佳。致力在產品、系列和購物車頁面達良好，因為購物者在那裏點擊最多。",
+      "q": "Shopify 商店的良好 INP 分數是甚麼？"
+    },
+    {
+      "a": "PageSpeed Insights 分數來自 Lighthouse，一個在流動網絡上以中階電話模擬一次頁面載入的實驗室測試。你的真實訪客可能有更快的裝置和連線，所以商店可感覺快速而實驗室分數看來差。相反亦會發生。使用由真實到訪建立的 Shopify 網頁效能報告，決定修復甚麼。",
+      "q": "為何我的 Shopify PageSpeed 分數低而商店載入快？"
+    },
+    {
+      "a": "有些做好具體工作，如壓縮圖片。一體化「加速器」應用程式風險較高：它們加入自己的腳本，有些把其他腳本延遲至首次點擊，這可提升實驗室分數同時把工作移進 INP 量度的互動。 在複製主題上測試任何速度應用程式，以數週的實地數據而非單次 PageSpeed 運行判斷它。",
+      "q": "Shopify 速度優化應用程式真的有效嗎？"
+    },
+    {
+      "a": "沒有通用清單，因為影響取決於每個應用程式如何建立和在哪裏運行。在每頁載入 JavaScript 的應用程式往往成本最高：即時聊天、評價小工具、追加銷售和交叉銷售彈出視窗、個人化工具和繁重追蹤標籤。透過在複製主題上逐個關閉應用程式嵌入並重複同一互動，量度你自己的商店。",
+      "q": "哪些 Shopify 應用程式最令商店變慢？"
+    },
+    {
+      "a": "Google 表示 Core Web Vitals 被其排名系統使用，但好分數不保證頂尖排名，即使頁面體驗欠佳它仍會顯示最相關頁面。把 INP 視為搜尋的決勝因素和轉化的真實因素：遲緩的變體選擇器或購物車抽屜無論是否移動排名都損失銷售。",
+      "q": "Core Web Vitals 影響 Shopify SEO 排名嗎？"
+    }
+  ],
+  "heading": "Shopify INP：當應用程式令商店變慢時通過 Core Web Vitals",
+  "internalLinks": [
+    {
+      "label": "移除殘留的 Shopify 應用程式程式碼",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "常見 Shopify 問題和修復",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "主題自訂對比自訂主題",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Shopify ADA 合規清單",
+      "to": "/blog/shopify-ada-compliance-checklist"
+    },
+    {
+      "label": "WordPress 和 Shopify 服務",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "INP 是應用程式繁重的 Shopify 商店常不合格的 Core Web Vital。閱讀 Shopify 的效能報告，追蹤緩慢點擊至其腳本並修復原因。",
+  "keyTakeaways": [
+    "INP (Interaction to Next Paint) 量度頁面回應點擊、輕觸和按鍵的速度。Google 把第 75 百分位 200 ms 或以下評為良好，超過 500 ms 為欠佳。",
+    "以 Shopify 的網頁效能報告判斷你的商店，它使用真實訪客數據，而不是 PageSpeed Insights 分數，後者來自單次模擬 Lighthouse 載入，完全不能量度 INP。",
+    "Shopify 自己的指引表示欠佳 INP 分數最可能意味來自你的主題、應用程式或標籤管理器的太多 JavaScript。",
+    "先按頁面類型找原因，然後在 Chrome DevTools 記錄緩慢互動，在複製主題上逐個關閉應用程式嵌入。",
+    "「速度加速器」應用程式是更多 JavaScript。移除或更換重型應用程式通常比加入另一個更幫助 INP。"
+  ],
+  "keywords": [
+    "shopify inp",
+    "shopify core web vitals",
+    "shopify interaction to next paint",
+    "shopify web performance report",
+    "shopify store slow apps",
+    "shopify pagespeed score low",
+    "do shopify speed apps work"
+  ],
+  "kind": "article",
+  "nav": "Shopify INP：當應用程式令商店變慢時通過 Core Web Vitals",
+  "path": "/blog/shopify-inp-core-web-vitals",
+  "sections": [
+    {
+      "definition": "Interaction to Next Paint (INP) 是量度回應性的 Core Web Vital：購物者點擊、輕觸或按鍵與瀏覽器繪畫下一格之間的延遲。Google 把 200 毫秒或以下的 INP 評為良好，超過 500 毫秒為欠佳，以頁面到訪的第 75 百分位量度。",
+      "heading": "甚麼是 INP，為何 Shopify 商店掙扎？",
+      "paragraphs": [
+        "INP 於 2024 年 3 月 12 日取代 First Input Delay (FID) 成為 Core Web Vital，根據 [Google 的 web.dev 公布](https://web.dev/blog/inp-cwv-march-12)。FID 只計時首次互動被處理前的延遲。INP 看到訪期間的每個點擊、輕觸和按鍵，報告最慢的一個，每 50 次互動忽略一個離群值。",
+        "每次互動有三部分。輸入延遲是你的程式碼開始運行前的等待，通常因為瀏覽器主線程忙於其他東西。處理時間是你的事件處理器運行。呈現延遲是瀏覽器重新計算版面並繪畫結果。緩慢輕觸可來自三者任何一個。",
+        "捲動和懸停不計算。這就是為何商店可捲動流暢仍 INP 不合格：問題在某人輕觸尺碼色板、打開購物車抽屜或應用篩選器時出現。",
+        "Shopify 商店特別暴露，因為你安裝的每個應用程式都可為每頁加入 JavaScript。Shopify 幫助中心表示當 INP 欠佳時，最可能原因是來自主題程式碼、應用程式程式碼或第三方和標籤管理器程式碼的太多 JavaScript。每個額外腳本都為你購物者輕觸需要的同一主線程競爭。"
+      ]
+    },
+    {
+      "definition": "Shopify 的網頁效能報告顯示第 75 百分位的真實訪客數據。PageSpeed Insights 效能分數是單次模擬頁面載入的 Lighthouse 實驗室測試。對顧客和 Google 而言，真實訪客數據是要修復的數字。",
+      "heading": "Shopify 網頁效能報告對比 PageSpeed Insights：哪個數字重要？",
+      "paragraphs": [
+        "你會在 Shopify 管理員的 Analytics > Reports 下找到報告，或從主題頁面的效能摘要。截至 2026 年 9 月，它把 LCP、INP 和 CLS 評為良好、一般或欠佳，涵蓋過去 90 天，可落後最多 36 小時。你可按頁面類型、個別頁面 URL 和裝置類型細分。",
+        "隨時間圖表帶有編號註釋，標示應用程式安裝、主題更新和新程式碼等事件。如 INP 在你安裝新追加銷售應用程式那週變差，圖表通常會顯示。",
+        "PageSpeed Insights 混合兩件不同的事。頂部區段顯示來自 Chrome User Experience Report (CrUX) 的實地數據，一個過去 28 天真實 Chrome 用戶的樣本。下方的大效能分數來自 Lighthouse，根據 [Google 的 PageSpeed Insights 文件](https://developers.google.com/speed/docs/insights/v5/about)，它在流動網絡上模擬中階電話。實驗室測試不輕觸任何東西，所以它報告 Total Blocking Time 作替代而不是量度 INP。",
+        "Shopify 數字亦可與 CrUX 不同，因為 Shopify 從所有 Chromium 瀏覽器和 Firefox 收集數據，CrUX 只涵蓋選擇加入的 Chrome 用戶。所以「我的 PageSpeed 分數低但商店感覺快」和「我的 PageSpeed 分數 90 但 INP 欠佳」都可能。修復真實訪客經歷的。"
+      ],
+      "table": {
+        "caption": "每個速度數字來自哪裏（截至 2026 年 9 月）",
+        "headers": ["來源", "數據類型", "誰的經歷", "量度 INP？", "最佳用途"],
+        "rows": [
+          [
+            "Shopify 網頁效能報告",
+            "實地（真實訪客）",
+            "你的訪客在 Chromium 瀏覽器和 Firefox，過去 90 天",
+            "是",
+            "追蹤趨勢、頁面類型和應用程式安裝註釋"
+          ],
+          [
+            "PageSpeed Insights 實地區段",
+            "實地 (CrUX)",
+            "選擇加入的 Chrome 用戶，過去 28 天",
+            "是，如 Google 有足夠數據",
+            "看 Google 公開數據集顯示甚麼"
+          ],
+          [
+            "PageSpeed Insights 效能分數",
+            "實驗室 (Lighthouse)",
+            "中階電話配置上的一次模擬載入",
+            "否，改用 Total Blocking Time",
+            "除錯載入問題和比較前後"
+          ],
+          [
+            "Chrome DevTools Performance 面板",
+            "本地",
+            "你，在你自己的裝置，附可選 CPU 節流",
+            "是，對你執行的互動",
+            "找出緩慢輕觸背後的確切腳本"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "按頁面類型篩選 Shopify 報告，記下哪些模板 INP 為一般或欠佳。",
+        "檢查圖表註釋，找 INP 變差日期附近的應用程式安裝或主題更新。",
+        "寫下感覺緩慢的確切互動：「選第二個尺碼」、「打開購物車抽屜」、「應用顏色篩選器」。",
+        "在 DevTools Performance 面板以 CPU 節流開啟記錄該互動。",
+        "列出互動期間工作的腳本檔案，把每個對應應用程式、主題或你的標籤管理器。",
+        "複製主題，逐個關閉應用程式嵌入，每次更改後重複同一互動。"
+      ],
+      "callout": {
+        "body": "在我們更改緩慢商店的任何程式碼前，我們寫一份簡短「互動劇本」：打開此產品，選第二個尺碼，加入購物車，打開抽屜，更改數量。我們在每次更改後以完全相同的輕觸、同一節流設定運行。如數字改善，我們知道是更改而不是某人輕觸的方式。",
+        "title": "來自工作室"
+      },
+      "definition": "由廣至窄工作：在 Shopify 報告找 INP 欠佳的頁面類型，在 Chrome DevTools 重現緩慢互動，然後在複製主題上逐個測試應用程式嵌入。",
+      "heading": "你如何找出令輕觸在你的商店變慢的原因？",
+      "paragraphs": [
+        "在網頁效能報告以頁面類型檢視開始。如 INP 在主頁良好但產品頁面欠佳，看只在那裏運行的：變體選擇器、圖片圖庫、評價小工具、「經常一起購買」區塊。如系列頁面是問題，看篩選器和快速加入按鈕。",
+        "其次，重現它。在 Chrome 打開產品頁面，打開 DevTools 去 Performance 面板。根據 [Chrome 的 DevTools 文件](https://developer.chrome.com/docs/devtools/performance/overview)，面板在你互動時顯示你的本地 INP，列出每個捕捉的互動，並可把你的本地數字與真實用戶實地數據比較。開啟 CPU 節流令你的手提電腦更像中階電話，然後在你重複緩慢互動時記錄追蹤。",
+        "在追蹤中，看互動期間的主線程，記下長工作區塊來自哪些腳本檔案。許多應用程式腳本從應用程式供應商自己的域名載入，那告訴你測試哪個應用程式。對從 Shopify CDN 提供的腳本，檢查檔案路徑和 Network 分頁的 Initiator 欄，找出哪個應用程式或主題檔案要求它們。",
+        "最後，隔離應用程式。複製你的主題（Online Store > Themes > Duplicate），在主題編輯器打開副本，從 App embeds 面板逐個關閉應用程式嵌入。預覽副本，每次更改後重複同一互動。緊記複製主題只隔離主題層級程式碼：透過其他路線載入的應用程式仍會在預覽運行。"
+      ]
+    },
+    {
+      "definition": "通常的嫌疑是購物者最常用的互動，如購物車抽屜、變體選擇器和系列篩選器，另加在每頁載入 JavaScript 的第三方小工具如聊天、評價和追加銷售。",
+      "heading": "哪些 Shopify 功能和應用程式通常導致欠佳 INP？",
+      "paragraphs": [
+        "Google 關於優化 INP 的指引解說機制。仍在載入和評估的腳本製造長任務，延遲購物者的輕觸。做太多工作的事件處理器阻擋下一格繪畫。非常大的頁面令每次重新渲染更昂貴。大多數 Shopify INP 問題是這三者之一的商店特定形式。",
+        "下表列出我們先檢查的模式。它們是你自己追蹤的起點，不是對任何特定應用程式的裁決。"
+      ],
+      "table": {
+        "caption": "Shopify 上常見 INP 麻煩點和要檢查甚麼",
+        "headers": ["互動", "常出甚麼問題", "要檢查或更改甚麼"],
+        "rows": [
+          [
+            "打開或更新購物車抽屜",
+            "整個抽屜重新渲染，追加銷售或免運費應用程式每次點擊重新計算",
+            "先顯示視覺變化，然後抓取和重新計算；限制多少應用程式聆聽購物車變化"
+          ],
+          [
+            "選擇變體或色板",
+            "價格、圖片、供應、URL 和幾個應用程式小工具在一個長處理器中全部更新",
+            "先更新購物者看到的，其餘延後；檢查多變體的產品頁面"
+          ],
+          ["應用系列篩選器", "整個產品格在長而重的頁面被取代", "每頁顯示較少產品，保持產品卡精簡"],
+          [
+            "頁面載入時輕觸任何東西",
+            "聊天、評價和個人化腳本同時評估",
+            "按意圖載入聊天（佔位按鈕），評價捲入視野時載入"
+          ],
+          ["頁面上的任何點擊", "在點擊事件觸發的標籤管理器標籤", "審核容器，移除未用或低價值標籤"]
+        ]
+      }
+    },
+    {
+      "heading": "奏效的修復：較少 JavaScript、較遲 JavaScript、較輕 JavaScript",
+      "paragraphs": [
+        "Shopify 的建議是評估每個已安裝應用程式和每段第三方程式碼，只在它製造足夠價值抵銷效能成本時保留。實際上那意味三類修復，按此次序。",
+        "較少：卸載你不用的應用程式，關閉不需要在每頁的應用程式嵌入。如應用程式提供應用程式區塊，只把它放在需要它的模板。Shopify 亦建議審核你的標籤管理器，移除未用或低價值標籤。",
+        "較遲：購物者在首幾秒不需要的任何東西，如聊天、評價輪播和社交 feed，可在它捲入視野或某人要求時載入。對你自己的主題程式碼，Google 的 [INP 優化指南](https://web.dev/articles/optimize-inp) 建議在事件處理器內做盡量少的工作，並讓出主線程，令視覺更新在背景工作繼續前繪畫。",
+        "較輕：較小頁面重新渲染更快。Shopify 建議不要在模板堆疊太多區段，Google 指出渲染工作隨頁面大小增長。如主題本身是瓶頸，可能是比較 [主題自訂與自訂主題](/blog/shopify-theme-customization-vs-custom-theme) 的時候。",
+        "當你選擇替代應用程式時，[Built for Shopify 要求](https://shopify.dev/docs/apps/launch/built-for-shopify/requirements) 是有用的篩選器。截至 2026 年 9 月，它們表示應用程式不得把店面 Lighthouse 效能分數降低多於十分，網上商店應用程式必須使用主題應用程式擴展而不是編輯主題檔案。"
+      ]
+    },
+    {
+      "heading": "為何「速度加速器」應用程式可令事情更差",
+      "paragraphs": [
+        "速度應用程式由真正有用的圖片壓縮到一體化「加速器」工具。第二組有基本問題：它是另一個應用程式，附自己的腳本，在每頁運行。",
+        "某些這些工具靠把其他腳本延遲至購物者首次捲動或輕觸來運作。那可提高 Lighthouse 分數，因為實驗室測試永不與頁面互動。但它亦把所有延遲工作移進真實購物者輕觸的一刻，正是 INP 量度的。",
+        "堆疊兩個各自嘗試控制腳本何時載入的工具亦可導致衝突，如腳本運行兩次或功能永不開始。如你試用一個，在複製主題上測試它，前後以同一互動劇本量度 INP，然後看 Shopify 實地數據幾週。第一天更好的實驗室分數證明很少。"
+      ]
+    },
+    {
+      "heading": "已卸載應用程式的殘留程式碼：快速檢查",
+      "paragraphs": [
+        "卸載應用程式不總是移除其程式碼。Shopify 幫助中心確認某些應用程式為你的主題加入不自動移除的程式碼。那程式碼可繼續為你不再付費的服務載入腳本。",
+        "快速檢查：以 DevTools Network 分頁篩選 JavaScript 打開你的店面，重新載入，列出每個第三方域名。任何你無法對應你仍使用的應用程式的域名都是線索。然後在你的主題程式碼搜尋該應用程式名稱。完整程序，包括如何安全移除，在我們關於 [移除殘留 Shopify 應用程式程式碼](/blog/remove-leftover-shopify-app-code) 的指南。",
+        "一個要記下的日期：根據 Shopify 開發人員更新日誌，截至 2026 年 9 月 Shopify 計劃於 2027 年 3 月 1 日停止注入舊版店面腳本標籤。仍依賴它們的應用程式將需要移至應用程式嵌入或網頁像素。"
+      ]
+    },
+    {
+      "bullets": [
+        "LCP：優化主視覺和產品圖片或顯示較少。Shopify 圖片 CDN 調整和壓縮圖片，所以上載合理的來源檔案，讓主題要求正確尺寸。",
+        "LCP：如頁面空白坐著然後一次過出現，Shopify 建議使用 DevTools 找出拖住它的慢載入腳本。",
+        "LCP：保持關鍵模板區段數目低，如 Shopify 建議。",
+        "CLS：比較開啟主題動畫或頁面轉場前後的報告；Shopify 指出動畫可令頁面變慢。",
+        "CLS：為評價星、徽章和公告欄等應用程式小工具預留空間，令它們載入時不推下內容。",
+        "三者：如你在舊主題上，Shopify 指向其目前免費主題，包括 Horizon 系列，為效能優化（截至 2026 年 9 月）。"
+      ],
+      "heading": "你在那裏時的 LCP 和 CLS 快速勝利",
+      "paragraphs": [
+        "Google 對其他兩個 Core Web Vitals 的目標是 LCP (Largest Contentful Paint) 在 2.5 秒內，CLS (Cumulative Layout Shift) 低於 0.1。Shopify 報告在 INP 旁追蹤兩者，所以在你打開追蹤時檢查它們。"
+      ]
+    },
+    {
+      "bullets": [
+        "打開 Shopify 網頁效能報告，按頁面類型篩選，記下任何由良好移至一般或欠佳的模板。",
+        "把任何下跌對應圖表註釋：應用程式安裝、主題更新和新程式碼。",
+        "在 DevTools 節流開啟下，在產品、系列和購物車運行你的互動劇本。",
+        "檢視應用程式清單，卸載上月無人用過的任何東西，然後清理其程式碼。",
+        "與擁有營銷標籤的人一同審核標籤管理器容器。",
+        "安裝新應用程式前，記錄基線；一週後，比較它觸碰頁面類型的 INP。",
+        "保持一行更改日誌（日期、更改、誰），令下次變慢有明顯嫌疑。"
+      ],
+      "callout": {
+        "body": "在 Pixel2Tech，我們的 [WordPress 和 Shopify 團隊](/services/wordpress-and-shopify) 在複製主題上運行這類審核，所以你的正式商店在修復被證明前沒有任何改變。帶來你 Shopify 報告的頁面類型數字和感覺最慢的互動。",
+        "title": "需要幫手？"
+      },
+      "heading": "你商店的每月效能常規",
+      "paragraphs": [
+        "INP 很少一次過壞掉。它隨應用程式、標籤和區段堆積而爬升。簡短每月常規及早捕捉它，亦是修復相同組件無障礙的好時機；購物車抽屜和模態在兩個審核都出現，如我們的 [Shopify 無障礙清單](/blog/shopify-ada-compliance-checklist) 解說。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/overview",
+      "label": "Shopify 幫助中心：網頁效能概覽"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports",
+      "label": "Shopify 幫助中心：網頁效能報告"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/web-performance/improving-web-performance",
+      "label": "Shopify 幫助中心：改善網頁效能"
+    },
+    {
+      "href": "https://web.dev/articles/inp",
+      "label": "web.dev：Interaction to Next Paint (INP)"
+    },
+    {
+      "href": "https://developers.google.com/speed/docs/insights/v5/about",
+      "label": "Google PageSpeed Insights：關於實驗室和實地數據"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/appearance/page-experience",
+      "label": "Google Search Central：了解頁面體驗"
+    }
+  ],
+  "title": "Shopify INP：當應用程式令商店變慢時通過 Core Web Vitals",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

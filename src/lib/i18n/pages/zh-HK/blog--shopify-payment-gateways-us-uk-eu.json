@@ -1,0 +1,274 @@
+{
+  "cta": {
+    "body": "把你商店的國家、Shopify 計劃、主要市場和你想要的付款方式發送給我們。我們將建議一個設定，配置 Shopify Payments、PayPal 和 BNPL，並在顧客看到前與你運行測試訂單。",
+    "title": "在上線前檢查你的付款設定"
+  },
+  "description": "Shopify Payments 以 USD、GBP 和 EUR 計的費率、第三方閘道的額外費用，以及 PayPal、Klarna、Apple Pay、iDEAL 和 SCA 在你商店的位置。",
+  "disclosure": "Pixel2Tech 是位於巴基斯坦拉合爾的設計和開發工作室，與美國、英國和歐洲客戶合作，並提供本文討論的 Shopify 設定服務。",
+  "faqs": [
+    {
+      "a": "對大多數商店是 Shopify Payments，因為它避免 Shopify 的第三方交易費，支持 Shop Pay 和多貨幣銷售，並包括 iDEAL 和 Bancontact 等歐洲本地方法。加入 PayPal 和一個先買後付選項。只在 Shopify Payments 在你的國家不可用或不接受你的業務時使用第三方卡閘道。",
+      "q": "美國、英國和歐盟 Shopify 的最佳付款閘道是甚麼？"
+    },
+    {
+      "a": "截至 2026 年 9 月，英國標準卡網上費率為 Basic 2% + 25p、Grow 1.7% + 25p、Advanced 1.5% + 25p、Plus 1.3% + 25p。American Express 和國際卡 Basic 為 3.1% + 25p，Plus 跌至 2.3% + 25p。親身費率為 1.7% 至 1.5%，沒有固定費用。",
+      "q": "Shopify Payments 在英國收費多少？"
+    },
+    {
+      "a": "是。透過第三方卡閘道支付的訂單，截至 2026 年 9 月，帶 Shopify 交易費 Basic 2%、Grow 1%、Advanced 0.6%、Plus 0.2%，在閘道自己的費用之上。費用在退款時不退還。手動方法，以及 Shopify Payments 有效時的 PayPal Express Checkout，獲豁免。",
+      "q": "如我不使用 Shopify Payments，Shopify 收費嗎？"
+    },
+    {
+      "a": "在 Shopify Payments 可用的國家不能作獨立閘道。Shopify Payments 建基於 Stripe，Shopify 幫助中心表示 Stripe 在那裏不獨立列出，涵蓋美國、英國和大多數歐盟。實際上，啟用 Shopify Payments 給你 Shopify 內的 Stripe 處理，按 Shopify 費率定價。",
+      "q": "我可直接在 Shopify 上使用 Stripe 嗎？"
+    },
+    {
+      "a": "可以，但不透過 Shopify Payments。Klarna 的 Shopify Payments 整合涵蓋英國和一列歐洲國家，不包括美國。美國商店從 Shopify App Store 安裝 Klarna 應用程式。Shopify 2026 年 8 月 Klarna 指南列出美國費用為每交易 3.29% 至 5.99% 加 30¢，每爭議 $15。",
+      "q": "美國 Shopify 商店可提供 Klarna 嗎？"
+    },
+    {
+      "a": "是。PSD2 強顧客驗證適用於整個 EEA 和英國，網上卡付款透過 3-D Secure 符合它。Shopify Payments 自動應用它，只在顧客銀行要求時。如你使用第三方卡閘道，轉換前確認它在 Shopify 上支持 3-D Secure。",
+      "q": "英國和歐盟 Shopify 商店需要 3-D Secure 嗎？"
+    }
+  ],
+  "heading": "給美國、英國和歐盟商店的最佳 Shopify 付款閘道 (2026)",
+  "internalLinks": [
+    {
+      "label": "WordPress 和 Shopify 服務",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Shopify 商店費用多少",
+      "to": "/blog/shopify-store-cost"
+    },
+    {
+      "label": "在 Shopify 上國際銷售",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "減少 Shopify 拒付和欺詐",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    }
+  ],
+  "intro": "Shopify Payments 以 USD、GBP 和 EUR 計的費率、第三方閘道的額外費用，以及 PayPal、Klarna、Apple Pay、iDEAL 和 SCA 在你商店的位置。",
+  "keyTakeaways": [
+    "對大多數美國、英國和歐盟商店，Shopify Payments 是最佳主要閘道：它避免 Shopify 的第三方交易費，給你 Shop Pay、多貨幣銷售和本地付款方法。",
+    "截至 2026 年 9 月，Shopify Payments 網上卡費率美國 Basic 起 2.9% + 30¢，英國 2% + 25p，愛爾蘭 2% + €0.25（未含 VAT），在較高計劃下跌。",
+    "如你改用第三方卡閘道，Shopify 在閘道自己的費用之上加入 Basic 2%、Grow 1%、Advanced 0.6%、Plus 0.2%。費用在退款時不退還。",
+    "在卡之上加入 PayPal 和一個先買後付選項。Shopify Payments 有效時，PayPal Express Checkout 沒有 Shopify 費用，但 PayPal 仍收取其自己的費率。",
+    "英國和歐盟商店必須在 PSD2 強顧客驗證下支持 3-D Secure。Shopify Payments 自動處理；轉換前向任何第三方供應商核查。"
+  ],
+  "keywords": [
+    "Shopify payment gateways",
+    "best payment gateway for Shopify",
+    "Shopify Payments fees UK",
+    "Shopify transaction fees",
+    "Shopify Payments rates Europe",
+    "Klarna Shopify",
+    "PayPal Shopify fees",
+    "Shopify iDEAL Bancontact"
+  ],
+  "kind": "article",
+  "nav": "給美國、英國和歐盟商店的最佳 Shopify 付款閘道 (2026)",
+  "path": "/blog/shopify-payment-gateways-us-uk-eu",
+  "sections": [
+    {
+      "definition": "對美國、英國和歐盟大多數商店，最佳 Shopify 付款閘道是 Shopify Payments。它避免 Shopify 的 2%、1% 或 0.6% 第三方交易費，給你 Shop Pay、多貨幣銷售和本地方法。在其上加入 PayPal 和先買後付選項，只在 Shopify Payments 不接受你的業務時使用第三方卡閘道。",
+      "heading": "美國、英國或歐盟 Shopify 商店應使用哪個付款閘道？",
+      "paragraphs": [
+        "Shopify Payments 在美國、英國和大多數歐盟國家可用，根據截至 2026 年 9 月 Shopify 的 [支持國家清單](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries)。斯洛伐克是顯著的歐盟缺口，所以建基於那裏的商店由開始便需要第三方供應商。",
+        "本指南其餘部分涵蓋每個選項按計劃以美元、英鎊和歐元計的成本，PayPal、Stripe 和 Klarna 的位置，你可開啟哪些歐洲本地方法，以及影響結賬的英國和歐盟卡驗證規則。"
+      ]
+    },
+    {
+      "bullets": [
+        "計劃價格，按月收費：Basic $25、£25 或 €32；Grow $65、£65 或 €92；Advanced $399、£344 或 €384；Plus 起 $2,300、£1,800 或 €2,100。",
+        "按年收費，相同計劃美國每月 $19、$49 和 $299，英國 £19、£49 和 £259，愛爾蘭 €24、€69 和 €289。",
+        "親身卡費率較低：美國 2.6% 至 2.4% + 10¢，英國和愛爾蘭 1.7% 至 1.5% 沒有固定費用。",
+        "粗略升級測試：在英國標準卡，Grow 比 Basic 節省 0.3 點，即每 £100,000 卡銷售節省 £300，對比按月收費每月多 £40 計劃費。"
+      ],
+      "definition": "Shopify Payments 就每個網上卡付款收取百分比加固定費用，費率隨你移至更昂貴 Shopify 計劃而下跌。",
+      "heading": "Shopify Payments 在每個計劃收費多少？",
+      "paragraphs": [
+        "費率因市場而異。英國和愛爾蘭定價頁面發布完整費率表，我們以愛爾蘭為歐盟例子，因為它以歐元和英語定價。其他歐盟國家可略有不同，所以預算前檢查你自己國家的定價頁面。",
+        "Shopify 美國定價頁面列出計劃價格，但我們於 2026 年 9 月檢查時沒有卡費率。以下美國數字來自 Shopify 自己的 [2026 年 6 月付款閘道指南](https://www.shopify.com/blog/ecommerce-payment-gateway)。在美國，商業卡和所有 American Express 卡定價為高級卡，Shopify 幫助中心表示國際卡有額外收費。"
+      ],
+      "table": {
+        "caption": "按計劃列出的 Shopify Payments 網上卡費率（截至 2026 年 9 月；愛爾蘭費率未含 VAT）",
+        "headers": [
+          "計劃",
+          "美國，網上卡",
+          "英國，標準卡",
+          "英國，Amex 和國際",
+          "愛爾蘭 (EU)，標準卡",
+          "愛爾蘭 (EU)，Amex 和國際"
+        ],
+        "rows": [
+          ["Basic", "2.9% + 30¢", "2% + 25p", "3.1% + 25p", "2% + €0.25", "3.1% + €0.25"],
+          ["Grow", "2.6% + 30¢", "1.7% + 25p", "2.7% + 25p", "1.7% + €0.25", "2.7% + €0.25"],
+          ["Advanced", "2.4% + 30¢", "1.5% + 25p", "2.5% + 25p", "1.5% + €0.25", "2.5% + €0.25"],
+          ["Plus", "自訂費率", "1.3% + 25p", "2.3% + 25p", "1.4% + €0.25", "2.4% + €0.25"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "使用 Shopify Payments 時豁免：Shopify Payments 本身、Shop Pay、Shop Pay Installments、PayPal Express Checkout 和銀行轉賬或貨到付款等手動方法。",
+        "以 Shopify Payments 為唯一供應商的 Plus 商店獲豁免第三方費用，包括商店信用和禮品卡交易。",
+        "把 Shopify Payments 與直接第三方供應商一同運行改變計算。Shopify 的 [費用頁面](https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/cost-of-shopify-payments) 表示 Shop Pay 和本地付款方法然後以標準費率加 1.25% 溢價收費。",
+        "以多種貨幣銷售需要 Shopify Payments，所以第三方卡閘道通常意味以你的商店貨幣向國際買家收費。"
+      ],
+      "definition": "Shopify 就透過外部卡閘道支付的每張訂單收取第三方交易費，在該閘道收取的任何費用之上。",
+      "heading": "如你使用第三方付款閘道會怎樣？",
+      "paragraphs": [
+        "截至 2026 年 9 月，三個市場費率相同：Basic 2%、Grow 1%、Advanced 0.6%、Plus 0.2%。Shopify 的 [第三方交易費頁面](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees) 亦表示費用在你退款訂單時不退還。",
+        "這是美國 Basic 計劃上一張說明性 $100 訂單。透過 Shopify Payments 它成本 $3.20 (2.9% + 30¢)。透過假設收費相同 2.9% + 30¢ 的外部閘道，它成本 $5.20，因為 Shopify 加入 $2.00。那差距是為何離開 Shopify Payments 需要強烈理由。"
+      ]
+    },
+    {
+      "bullets": [
+        "美國 PayPal Checkout：每國內交易 3.49% + $0.49，國際交易另加 1.5%。PayPal Pay Later 為 4.99% + $0.49（PayPal 美國費用頁面，2026 年 9 月 1 日更新）。",
+        "英國 PayPal：國內 2.9% + 30p，買家在 EEA 另加 1.29%，其他國際買家 1.99%，按截至 2026 年 9 月 [PayPal 英國費用頁面](https://www.paypal.com/uk/business/paypal-business-fees)。",
+        "愛爾蘭 PayPal：國內 3.40% + €0.35，EEA 買家沒有額外費用，其他國際買家 1.99%（PayPal 愛爾蘭費用頁面，2026 年 9 月 7 日更新）。"
+      ],
+      "heading": "PayPal 和 Stripe 在哪裏適合？",
+      "paragraphs": [
+        "每個新 Shopify 商店自動獲得 PayPal Express Checkout 帳戶。保持它開啟，除非你有理由不這樣，因為某些購物者寧願不把卡資料打進他們從未用過的商店。Shopify Payments 有效時，Shopify 不加入其交易費，但 PayPal 收取其自己的。",
+        "Stripe 是不同個案。Shopify Payments 在 Stripe 上運行，Shopify 幫助中心表示在 Shopify Payments 可用的國家，Stripe 不列為獨立閘道。獨立 [Stripe 定價](https://stripe.com/pricing)（美國國內卡 2.9% + 30¢，英國標準卡 1.5% + 20p，愛爾蘭標準 EEA 卡 1.5% + €0.25）只對你在 Shopify 結賬外收取的付款重要，如獨立預訂工具上的訂金。"
+      ]
+    },
+    {
+      "definition": "Shop Pay Installments、Klarna 和 Afterpay（英國 Clearpay）是大多數美國、英國和歐盟 Shopify 商店選擇的三個 BNPL 選項，你可使用哪些取決於你的業務在哪裏註冊。",
+      "heading": "哪些先買後付選項在 Shopify 上運作？",
+      "paragraphs": [
+        "以一個 BNPL 選項開始，不是三個。每個加入一個按鈕、一組規則和另一個你的團隊要學習的爭議流程。",
+        "Klarna 是國家分割的最清晰例子。在英國和歐洲大部分，它是 [Shopify Payments 內的本地付款方法](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods/klarna)，提供 30 天後付、全額付和分 3 期付。美國不在該清單，所以美國商店安裝 Klarna 自己的應用程式，以 API 憑證連接它。"
+      ],
+      "table": {
+        "caption": "按市場列出的 Shopify 先買後付（截至 2026 年 9 月）",
+        "headers": ["選項", "市場", "如何加入它", "已發布商家費用"],
+        "rows": [
+          [
+            "Shop Pay Installments",
+            "美國 (USD，$35 至 $30,000 訂單)、英國 (GBP，£50 至 £30,000)、加拿大",
+            "內置；需要 Shopify Payments 和 Shop Pay",
+            "不在我們檢查的幫助頁面；豁免第三方費用"
+          ],
+          [
+            "Klarna 透過 Shopify Payments",
+            "英國和一列歐洲國家",
+            "Shopify Payments 中的本地付款方法",
+            "英國 4.99% + 30p (Plus 3.79% + 30p)；愛爾蘭 4.99% + €0.35 未含 VAT (Plus 3.99%)"
+          ],
+          [
+            "Klarna 應用程式",
+            "美國",
+            "來自 Shopify App Store 的 Klarna 應用程式",
+            "3.29% 至 5.99% + 30¢，每爭議 $15（按 Shopify 2026 年 8 月 Klarna 指南）"
+          ],
+          [
+            "Afterpay / Clearpay 應用程式",
+            "美國、英國、法國、西班牙和其他",
+            "來自 Shopify App Store 的 Afterpay 和 Clearpay 應用程式",
+            "由 Afterpay/Clearpay 設定：最低年度費用加按量費用"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Apple Pay、Google Pay 和 Shop Pay 額外收費嗎？",
+      "paragraphs": [
+        "不。Shopify 的 Apple Pay 和 Google Pay 幫助頁面都表示你接受它們不付額外費用；你付你的付款供應商的正常處理費率。附 Shopify Payments 它們出現在你付款設定的 Wallets 區段。",
+        "兩個條件令商店出錯。Apple Pay 需要你商店域名上的 SSL 和符合 Apple 的可接受使用指引。Google Pay 在法國以外所有地區與 Shopify Payments 運作，所以法國商店需要列出它的第三方供應商。",
+        "Shop Pay 是 Shopify 自己的加速結賬。當你使用 Shopify Payments 時它豁免第三方費用，它是美國和英國 Shop Pay Installments 的閘道。"
+      ]
+    },
+    {
+      "bullets": [
+        "荷蘭：iDEAL | Wero。",
+        "比利時：Bancontact。",
+        "奧地利：EPS，給以歐元付款的顧客。",
+        "波蘭：BLIK 和 Przelewy24。",
+        "葡萄牙：MB WAY 和 Multibanco。",
+        "北歐和意大利：MobilePay（丹麥、芬蘭）、Swish（瑞典）、Satispay（意大利）。"
+      ],
+      "definition": "Shopify Payments 支持幾個歐洲本地方法，包括荷蘭的 iDEAL | Wero、比利時的 Bancontact、奧地利的 EPS、波蘭的 BLIK 和 Przelewy24，以及許多國家的 Klarna。",
+      "heading": "歐盟商店可提供哪些本地付款方法？",
+      "paragraphs": [
+        "每個方法只在顧客在支持國家並以合資格貨幣付款時顯示。如你由德國賣進荷蘭為例，荷蘭必須設定為市場，iDEAL 才出現。",
+        "愛爾蘭截至 2026 年 9 月的費率：iDEAL Basic 成本 2.2% + €0.25，Grow 1.9%，Advanced 1.6%，Plus 1.4%，未含 VAT。Bancontact 相同，只是 Plus 保持 1.6%。英國商店 Basic 兩者都付 2.2% + 20p。",
+        "SEPA Direct Debit 截至 2026 年 9 月不在 Shopify Payments 的 [本地付款方法清單](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods)。如你的歐盟買家要求它，找在你的管理員列出它的供應商，並衡量那與以上在 Shopify Payments 旁運行第三方供應商的費用。"
+      ]
+    },
+    {
+      "definition": "PSD2 下的強顧客驗證適用於整個歐洲經濟區和英國，網上卡付款透過 3-D Secure 符合它，那是與發卡機構的額外檢查。",
+      "heading": "SCA 和 3-D Secure 如何影響英國和歐盟結賬？",
+      "paragraphs": [
+        "Shopify 的 [PSD2 和 3-D Secure 指南](https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout) 表示該指令於 2019 年 9 月 14 日生效。Shopify Payments 自動使用 3-D Secure 結賬流程，設定只在顧客銀行要求時觸發它。",
+        "已驗證付款亦獲得責任轉移：欺詐拒付由你移至發卡機構。Shopify 指出如你的拒付水平太高，卡網絡可撤銷這一點，所以驗證不取代欺詐篩查。我們關於 [減少 Shopify 拒付和欺詐](/blog/reduce-shopify-chargebacks-and-fraud) 的指南涵蓋其餘。",
+        "如你把英國或歐盟商店移至第三方卡閘道，轉換前以書面確認它在 Shopify 上支持 3-D Secure。美國商店不面對相同法律要求。"
+      ]
+    },
+    {
+      "bullets": [
+        "你的業務地點在 Shopify 支持國家清單上嗎，Shopify Payments 接受你賣的東西嗎？",
+        "你在哪個 Shopify 計劃上，每月卡量多少時下一個計劃的較低費率能自付？",
+        "你的顧客在哪裏？跨境買家付較高國際費率，多貨幣需要 Shopify Payments。",
+        "哪一個 BNPL 選項符合你的市場：Shop Pay Installments、Klarna 還是 Afterpay/Clearpay？",
+        "你的頂尖歐盟國家預期哪些本地方法，那些國家設定為市場了嗎？",
+        "PayPal 開啟了嗎，你檢查了它對你的國家和國際買家的費用嗎？",
+        "對英國和歐盟商店，每條卡路線支持 3-D Secure 嗎？",
+        "誰處理爭議，每個供應商每爭議收費多少？"
+      ],
+      "callout": {
+        "body": "當我們為商店設定付款時，我們先開啟 Shopify Payments、PayPal 和一個 BNPL 選項，然後只為已發送訂單的國家加入本地方法。上線前我們在 iPhone 和 Android 電話為每個方法下測試訂單，運行一次退款，並把兩者對應支出報告。每個額外方法多一件要對賬的事，所以我們按證據加入它們，不是猜測。",
+        "title": "來自工作室"
+      },
+      "heading": "如何選擇你的付款組合",
+      "paragraphs": ["在上線前或更改供應商前使用本清單。在涉及供應商時以書面取得答案。"]
+    },
+    {
+      "bullets": [
+        "每個方法一次成功付款，在流動數據和 Wi-Fi 上。",
+        "一張被拒卡和一個被棄置的 3-D Secure 挑戰，看顧客被顯示甚麼。",
+        "一次退款，然後確認它何時出現在支出報告。",
+        "訂單確認電郵顯示正確付款方法和狀態。",
+        "錢包按鈕（Apple Pay、Google Pay、Shop Pay）出現在它們應在的裝置和瀏覽器。"
+      ],
+      "heading": "上線前測試結賬",
+      "paragraphs": [
+        "Shopify 的 [測試訂單指南](https://help.shopify.com/en/manual/checkout-settings/test-orders) 提供 Shopify 的測試付款閘道、Shopify Payments 測試模式，或你取消和退款的真實交易。最後路線可能成本處理費，顧客在你的供應商處於測試模式時不能下正式訂單，所以在非繁忙時間安排測試。",
+        "如你仍在選擇計劃，我們關於 [Shopify 商店費用多少](/blog/shopify-store-cost) 的分解展示卡費率和計劃價格如何互動。跨境銷售加入貨幣、關稅和稅務問題，涵蓋於 [如何在 Shopify 上國際銷售](/blog/sell-internationally-on-shopify)。Pixel2Tech 的 [WordPress 和 Shopify 團隊](/services/wordpress-and-shopify) 可與你配置和測試整個付款設定。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.shopify.com/uk/pricing",
+      "label": "Shopify 英國 — 定價（GBP 的 Shopify Payments 費率）"
+    },
+    {
+      "href": "https://www.shopify.com/ie/pricing",
+      "label": "Shopify 愛爾蘭 — 定價（EUR 的 Shopify Payments 費率）"
+    },
+    {
+      "href": "https://www.shopify.com/blog/ecommerce-payment-gateway",
+      "label": "Shopify 網誌 — 選擇電子商貿付款閘道（美國費率，2026 年 6 月）"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "label": "Shopify 幫助中心 — 第三方交易費"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopify 幫助中心 — 了解 PSD2 和 3D Secure 結賬"
+    },
+    {
+      "href": "https://www.paypal.com/us/business/paypal-business-fees",
+      "label": "PayPal 美國 — 商家費用"
+    }
+  ],
+  "title": "給美國、英國和歐盟商店的最佳 Shopify 付款閘道 (2026)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

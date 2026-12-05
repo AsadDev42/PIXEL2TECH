@@ -1,0 +1,276 @@
+{
+  "cta": {
+    "body": "ストアの国、Shopifyプラン、主要なマーケット、希望する決済方法をお送りください。設定を推奨し、Shopify Payments、PayPal、BNPLを設定し、顧客が見る前にテスト注文を一緒に実行します。",
+    "title": "公開前に決済設定を確認しましょう"
+  },
+  "description": "USD、GBP、EURでのShopify Paymentsの料金、サードパーティゲートウェイの追加料金、PayPal、Klarna、Apple Pay、iDEAL、SCAがストアにどう位置付くかをご紹介します。",
+  "disclosure": "Pixel2Techはパキスタンのラホールにあるデザインと開発のスタジオで、米国、英国、ヨーロッパのクライアントと仕事をし、ここで議論するShopify設定サービスを提供しています。",
+  "faqs": [
+    {
+      "a": "ほとんどのストアではShopify Paymentsです。Shopifyのサードパーティ取引手数料を回避し、Shop Payと複数通貨での販売に対応し、iDEALやBancontactのようなヨーロッパのローカル方法を含むからです。PayPalと後払いオプションを1つ追加しましょう。Shopify Paymentsがあなたの国で利用できない場合、またはビジネスを受け入れない場合にのみ、サードパーティのカードゲートウェイを使いましょう。",
+      "q": "米国、英国、EUでShopifyに最適な決済ゲートウェイは何ですか？"
+    },
+    {
+      "a": "2026年9月時点で、英国の標準カードのオンライン料金は、Basicで2% + 25p、Growで1.7% + 25p、Advancedで1.5% + 25p、Plusで1.3% + 25pです。American Expressと国際カードはBasicで3.1% + 25p、Plusで2.3% + 25pまで下がります。対面料金は固定手数料なしで1.7%から1.5%です。",
+      "q": "Shopify Paymentsは英国でいくら請求しますか？"
+    },
+    {
+      "a": "はい。サードパーティのカードゲートウェイで支払われた注文には、2026年9月時点で、ゲートウェイ自身の手数料に加えて、Basicで2%、Growで1%、Advancedで0.6%、Plusで0.2%のShopify取引手数料がかかります。この手数料は返金では戻りません。手動の方法と、Shopify Paymentsが有効な場合のPayPal Express Checkoutは免除されます。",
+      "q": "Shopify Paymentsを使わない場合、Shopifyは手数料を請求しますか？"
+    },
+    {
+      "a": "Shopify Paymentsが利用可能な国では、別のゲートウェイとしては使えません。Shopify PaymentsはStripe上に構築されており、Shopifyのヘルプセンターは、Stripeはそこで別途列挙されていないと述べています。これは米国、英国、EUのほとんどをカバーします。実際には、Shopify Paymentsを有効化すると、Shopifyの料金でShopify内にStripeの処理が得られます。",
+      "q": "ShopifyでStripeを直接使えますか？"
+    },
+    {
+      "a": "はい、ただしShopify Payments経由ではありません。KlarnaのShopify Payments連携は英国とヨーロッパ諸国のリストをカバーし、米国は含まれません。米国のストアはShopify App StoreからKlarnaアプリをインストールします。Shopifyの2026年8月のKlarnaガイドは、米国の手数料を取引ごとに3.29%から5.99%プラス30¢、紛争ごとに$15と列挙しています。",
+      "q": "米国のShopifyストアはKlarnaを提供できますか？"
+    },
+    {
+      "a": "はい。PSD2の強い顧客認証はEEA全体と英国に適用され、オンラインカード決済は3-D Secureを通じてそれを満たします。Shopify Paymentsは自動的に、かつ顧客の銀行が要求する場合にのみそれを適用します。サードパーティのカードゲートウェイを使う場合は、切り替える前にShopifyで3-D Secureに対応しているか確認しましょう。",
+      "q": "英国とEUのShopifyストアには3-D Secureが必要ですか？"
+    }
+  ],
+  "heading": "米国、英国、EUストア向けの最適なShopify決済ゲートウェイ（2026年）",
+  "internalLinks": [
+    {
+      "label": "WordPressとShopifyのサービス",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Shopifyストアの費用はいくらか",
+      "to": "/blog/shopify-store-cost"
+    },
+    {
+      "label": "Shopifyで国際的に販売する",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Shopifyのチャージバックと詐欺を減らす",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    }
+  ],
+  "intro": "USD、GBP、EURでのShopify Paymentsの料金、サードパーティゲートウェイの追加料金、PayPal、Klarna、Apple Pay、iDEAL、SCAがストアにどう位置付くかをご紹介します。",
+  "keyTakeaways": [
+    "米国、英国、EUのほとんどのストアでは、Shopify Paymentsが最適なメインゲートウェイです。Shopifyのサードパーティ取引手数料を回避し、Shop Pay、複数通貨での販売、ローカル決済方法を提供します。",
+    "2026年9月時点で、Shopify Paymentsのオンラインカード料金は、米国のBasicで2.9% + 30¢、英国で2% + 25p、アイルランドで2% + €0.25（VAT除く）から始まり、上位プランで下がります。",
+    "代わりにサードパーティのカードゲートウェイを使う場合、Shopifyはゲートウェイ自身の手数料に加えて、Basicで2%、Growで1%、Advancedで0.6%、Plusで0.2%を追加します。この手数料は返金では戻りません。",
+    "カードの上にPayPalと後払いオプションを1つ追加しましょう。Shopify Paymentsが有効な場合、PayPal Express CheckoutにはShopifyの手数料はかかりませんが、PayPalは依然として独自の料金を請求します。",
+    "英国とEUのストアは、PSD2の強い顧客認証の下で3-D Secureに対応しなければなりません。Shopify Paymentsはこれを自動的に処理します。サードパーティプロバイダーについては、切り替える前に確認しましょう。"
+  ],
+  "keywords": [
+    "Shopify payment gateways",
+    "best payment gateway for Shopify",
+    "Shopify Payments fees UK",
+    "Shopify transaction fees",
+    "Shopify Payments rates Europe",
+    "Klarna Shopify",
+    "PayPal Shopify fees",
+    "Shopify iDEAL Bancontact"
+  ],
+  "kind": "article",
+  "nav": "米国、英国、EUストア向けの最適なShopify決済ゲートウェイ（2026年）",
+  "path": "/blog/shopify-payment-gateways-us-uk-eu",
+  "sections": [
+    {
+      "definition": "米国、英国、EUのほとんどのストアでは、最適なShopify決済ゲートウェイはShopify Paymentsです。Shopifyの2%、1%、0.6%のサードパーティ取引手数料を回避し、Shop Pay、複数通貨での販売、ローカル方法を提供します。その上にPayPalと後払いオプションを1つ追加し、Shopify Paymentsがビジネスを受け入れない場合にのみサードパーティのカードゲートウェイを使いましょう。",
+      "heading": "米国、英国、EUのShopifyストアはどの決済ゲートウェイを使うべきですか？",
+      "paragraphs": [
+        "2026年9月時点のShopifyの[対応国リスト](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries)によると、Shopify Paymentsは米国、英国、EU諸国のほとんどで利用できます。スロバキアがEUの顕著な空白であるため、そこを拠点とするストアは最初からサードパーティプロバイダーが必要です。",
+        "このガイドの残りでは、各オプションがプランごとにドル、ポンド、ユーロでいくらかかるか、PayPal、Stripe、Klarnaがどこに位置付くか、オンにできるヨーロッパのローカル方法、チェックアウトに影響する英国とEUのカード認証ルールを扱います。"
+      ]
+    },
+    {
+      "bullets": [
+        "プラン価格、月額請求：Basic $25、£25、€32。Grow $65、£65、€92。Advanced $399、£344、€384。Plus $2,300、£1,800、€2,100から。",
+        "年額請求では、同じプランは米国で月額$19、$49、$299、英国で£19、£49、£259、アイルランドで€24、€69、€289。",
+        "対面カード料金はより低く、米国で2.6%から2.4% + 10¢、英国とアイルランドで固定手数料なしで1.7%から1.5%。",
+        "大まかなアップグレードテスト：英国の標準カードでは、GrowはBasicより0.3ポイント節約し、カード売上£100,000あたり£300となり、月額請求で月額£40多いプラン料金と比較できる。"
+      ],
+      "definition": "Shopify Paymentsは、オンラインカード決済ごとに割合と固定手数料を請求し、より高価なShopifyプランへ移るにつれて料金は下がります。",
+      "heading": "Shopify Paymentsは各プランでいくらかかりますか？",
+      "paragraphs": [
+        "料金はマーケットによって異なります。英国とアイルランドの価格ページは完全な料金表を公開しており、ユーロと英語で価格設定されているため、アイルランドをEUの例として使います。他のEU諸国はわずかに異なることがあるため、予算を立てる前に自分の国の価格ページを確認してください。",
+        "Shopifyの米国の価格ページはプラン価格を列挙していますが、2026年9月に確認した時点ではカード料金は列挙していませんでした。以下の米国の数値は、Shopify自身の[2026年6月の決済ゲートウェイガイド](https://www.shopify.com/blog/ecommerce-payment-gateway)から来ています。米国では、ビジネスカードとすべてのAmerican Expressカードはプレミアムカードとして価格設定され、Shopifyのヘルプセンターは国際カードに追加料金が適用されると述べています。"
+      ],
+      "table": {
+        "caption": "プラン別Shopify Paymentsオンラインカード料金（2026年9月時点。アイルランドの料金はVAT除く）",
+        "headers": [
+          "プラン",
+          "米国、オンラインカード",
+          "英国、標準カード",
+          "英国、Amexと国際",
+          "アイルランド（EU）、標準カード",
+          "アイルランド（EU）、Amexと国際"
+        ],
+        "rows": [
+          ["Basic", "2.9% + 30¢", "2% + 25p", "3.1% + 25p", "2% + €0.25", "3.1% + €0.25"],
+          ["Grow", "2.6% + 30¢", "1.7% + 25p", "2.7% + 25p", "1.7% + €0.25", "2.7% + €0.25"],
+          ["Advanced", "2.4% + 30¢", "1.5% + 25p", "2.5% + 25p", "1.5% + €0.25", "2.5% + €0.25"],
+          ["Plus", "カスタム料金", "1.3% + 25p", "2.3% + 25p", "1.4% + €0.25", "2.4% + €0.25"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Shopify Paymentsを使う場合は免除：Shopify Payments自体、Shop Pay、Shop Pay Installments、PayPal Express Checkout、銀行振込や代金引換のような手動の方法。",
+        "Shopify Paymentsを唯一のプロバイダーとして使うPlusストアは、ストアクレジットとギフトカードの取引を含め、サードパーティ手数料が免除される。",
+        "Shopify Paymentsと直接のサードパーティプロバイダーを並行して運営すると計算が変わる。Shopifyの[手数料ページ](https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/cost-of-shopify-payments)は、Shop Payとローカル決済方法はその場合、標準料金に1.25%のプレミアムを加えて請求されると述べている。",
+        "複数通貨での販売にはShopify Paymentsが必要なため、サードパーティのカードゲートウェイは通常、国際的な買い手にストア通貨で請求することを意味する。"
+      ],
+      "definition": "Shopifyは、外部のカードゲートウェイで支払われたすべての注文に、そのゲートウェイが請求するものに加えて、サードパーティ取引手数料を請求します。",
+      "heading": "サードパーティ決済ゲートウェイを使うとどうなりますか？",
+      "paragraphs": [
+        "2026年9月時点で、料金は3つのマーケットすべてで同じです。Basicで2%、Growで1%、Advancedで0.6%、Plusで0.2%です。Shopifyの[サードパーティ取引手数料ページ](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees)は、この手数料は注文を返金しても戻らないとも述べています。",
+        "米国のBasicプランでの$100の注文の例を紹介します。Shopify Payments経由では$3.20（2.9% + 30¢）かかります。同じ2.9% + 30¢を請求する仮の外部ゲートウェイ経由では、Shopifyが$2.00を追加するため、$5.20かかります。その差が、Shopify Paymentsから離れる切り替えに強い理由が必要な理由です。"
+      ]
+    },
+    {
+      "bullets": [
+        "米国PayPal Checkout：国内取引ごとに3.49% + $0.49、国際取引に1.5%を追加。PayPal Pay Laterは4.99% + $0.49（PayPal米国の手数料ページ、2026年9月1日更新）。",
+        "英国PayPal：国内2.9% + 30p、買い手がEEAにいる場合は1.29%を追加、その他の国際的な買い手は1.99%を追加。2026年9月時点の[PayPal UKの手数料ページ](https://www.paypal.com/uk/business/paypal-business-fees)による。",
+        "アイルランドPayPal：国内3.40% + €0.35、EEAの買い手に追加手数料なし、その他の国際的な買い手は1.99%（PayPalアイルランドの手数料ページ、2026年9月7日更新）。"
+      ],
+      "heading": "PayPalとStripeはどこに位置付きますか？",
+      "paragraphs": [
+        "新しいShopifyストアはすべて、自動的にPayPal Express Checkoutアカウントを得ます。理由がない限りオンにしたままにしましょう。一部の買い物客は、使ったことのないストアにカード詳細を入力したくないからです。Shopify Paymentsが有効な場合、Shopifyは取引手数料を追加しませんが、PayPalは独自の料金を請求します。",
+        "Stripeは異なるケースです。Shopify PaymentsはStripe上で動作し、Shopifyのヘルプセンターは、Shopify Paymentsが利用可能な国では、Stripeは別のゲートウェイとして列挙されていないと述べています。単独の[Stripeの価格](https://stripe.com/pricing)（米国の国内カードで2.9% + 30¢、英国の標準カードで1.5% + 20p、アイルランドの標準EEAカードで1.5% + €0.25）は、別の予約ツールのデポジットなど、Shopifyのチェックアウト外で受け取る支払いにのみ関係します。"
+      ]
+    },
+    {
+      "definition": "Shop Pay Installments、Klarna、Afterpay（英国ではClearpay）は、米国、英国、EUのShopifyストアが選ぶ3つのBNPLオプションであり、どれが使えるかはビジネスが登録されている場所によります。",
+      "heading": "Shopifyでどの後払いオプションが動作しますか？",
+      "paragraphs": [
+        "BNPLオプションは3つではなく1つから始めましょう。それぞれがボタン、ルールのセット、チームが学ばなければならない別の紛争プロセスを追加します。",
+        "Klarnaは国の分割の最も明確な例です。英国とヨーロッパの多くでは、[Shopify Payments内のローカル決済方法](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods/klarna)であり、30日後払い、全額払い、3回払いを提供します。米国はそのリストにないため、米国のストアはKlarna自身のアプリをインストールし、API認証情報で接続します。"
+      ],
+      "table": {
+        "caption": "マーケット別Shopifyの後払い（2026年9月時点）",
+        "headers": ["オプション", "マーケット", "追加方法", "公開されたマーチャント手数料"],
+        "rows": [
+          [
+            "Shop Pay Installments",
+            "米国（USD、$35〜$30,000の注文）、英国（GBP、£50〜£30,000）、カナダ",
+            "組み込み。Shopify PaymentsとShop Payが必要",
+            "確認したヘルプページにはない。サードパーティ手数料から免除"
+          ],
+          [
+            "Shopify Payments経由のKlarna",
+            "英国とヨーロッパ諸国のリスト",
+            "Shopify Paymentsのローカル決済方法",
+            "英国 4.99% + 30p（Plus 3.79% + 30p）。アイルランド 4.99% + €0.35 VAT除く（Plus 3.99%）"
+          ],
+          [
+            "Klarnaアプリ",
+            "米国",
+            "Shopify App StoreのKlarnaアプリ",
+            "3.29%〜5.99% + 30¢、紛争ごとに$15（Shopifyの2026年8月のKlarnaガイドによる）"
+          ],
+          [
+            "Afterpay / Clearpayアプリ",
+            "米国、英国、フランス、スペインなど",
+            "Shopify App StoreのAfterpayとClearpayアプリ",
+            "Afterpay/Clearpayが設定：最低年間手数料とボリュームベースの手数料"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Apple Pay、Google Pay、Shop Payは追加費用がかかりますか？",
+      "paragraphs": [
+        "いいえ。Apple PayとGoogle Payに関するShopifyのヘルプページはどちらも、それらを受け付けるために追加手数料は支払わず、決済プロバイダーの通常の処理料金を支払うと述べています。Shopify Paymentsでは、それらは決済設定のWalletsセクションに表示されます。",
+        "2つの条件がストアを困らせます。Apple PayにはストアドメインのSSLと、Appleの許容使用ガイドラインへの準拠が必要です。Google Payはフランスを除くすべての地域でShopify Paymentsと動作するため、フランスのストアにはそれを列挙するサードパーティプロバイダーが必要です。",
+        "Shop PayはShopify自身の加速チェックアウトです。Shopify Paymentsを使う場合はサードパーティ手数料から免除され、米国と英国のShop Pay Installmentsへのゲートウェイです。"
+      ]
+    },
+    {
+      "bullets": [
+        "オランダ：iDEAL | Wero。",
+        "ベルギー：Bancontact。",
+        "オーストリア：EPS、ユーロで支払う顧客向け。",
+        "ポーランド：BLIKとPrzelewy24。",
+        "ポルトガル：MB WAYとMultibanco。",
+        "北欧とイタリア：MobilePay（デンマーク、フィンランド）、Swish（スウェーデン）、Satispay（イタリア）。"
+      ],
+      "definition": "Shopify Paymentsは、オランダのiDEAL | Wero、ベルギーのBancontact、オーストリアのEPS、ポーランドのBLIKとPrzelewy24、多くの国のKlarnaを含む、いくつかのヨーロッパのローカル方法に対応しています。",
+      "heading": "EUストアはどのローカル決済方法を提供できますか？",
+      "paragraphs": [
+        "各方法は、顧客が対応国にいて、対象通貨で支払う場合にのみ表示されます。例えばドイツからオランダへ販売する場合、iDEALが表示される前にオランダをマーケットとして設定しなければなりません。",
+        "2026年9月時点のアイルランドの料金：iDEALはBasicで2.2% + €0.25、Growで1.9%、Advancedで1.6%、Plusで1.4%（VAT除く）。BancontactはPlusを除いて同じで、Plusは1.6%のままです。英国のストアはBasicで両方とも2.2% + 20pを支払います。",
+        "SEPA Direct Debitは、2026年9月時点でShopify Paymentsの[ローカル決済方法リスト](https://help.shopify.com/en/manual/payments/shopify-payments/local-payment-methods)にありません。EUの買い手がそれを求める場合は、管理画面でそれを列挙するプロバイダーを探し、Shopify Paymentsの隣でサードパーティプロバイダーを運営することについて上記で説明した手数料と比較検討しましょう。"
+      ]
+    },
+    {
+      "definition": "PSD2の下での強い顧客認証は、欧州経済領域全体と英国に適用され、オンラインカード決済はカード発行会社による追加チェックである3-D Secureを通じてそれを満たします。",
+      "heading": "SCAと3-D Secureは英国とEUのチェックアウトにどう影響しますか？",
+      "paragraphs": [
+        "Shopifyの[PSD2と3-D Secureガイド](https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout)は、この指令は2019年9月14日に発効したと述べています。Shopify Paymentsは3-D Secureチェックアウトフローを自動的に使い、顧客の銀行が要求する場合にのみそれをトリガーするよう設定されています。",
+        "認証された支払いは責任の移転も得ます。不正なチャージバックはあなたからカード発行会社へ移ります。Shopifyは、チャージバックのレベルが高くなりすぎるとカードネットワークがこれを取り消すことがあると述べているため、認証は不正スクリーニングの代わりにはなりません。私たちの[Shopifyのチャージバックと詐欺を減らす](/blog/reduce-shopify-chargebacks-and-fraud)ガイドは残りを扱います。",
+        "英国またはEUのストアをサードパーティのカードゲートウェイへ移す場合は、切り替える前に、Shopifyで3-D Secureに対応していることを書面で確認しましょう。米国のストアは同じ法的要件に直面しません。"
+      ]
+    },
+    {
+      "bullets": [
+        "あなたのビジネスの所在地はShopifyの対応国リストにあり、Shopify Paymentsはあなたが販売するものを受け入れますか？",
+        "どのShopifyプランにいて、月間のカード量がどれくらいになれば次のプランのより低い料金が元を取りますか？",
+        "顧客はどこにいますか？国境を越えた買い手はより高い国際料金を支払い、複数通貨にはShopify Paymentsが必要です。",
+        "どの1つのBNPLオプションがあなたのマーケットに合いますか：Shop Pay Installments、Klarna、Afterpay/Clearpay？",
+        "主要なEU諸国はどのローカル方法を期待し、それらの国はマーケットとして設定されていますか？",
+        "PayPalはオンになっており、あなたの国と国際的な買い手に対するその手数料を確認しましたか？",
+        "英国とEUのストアについては、すべてのカード経路が3-D Secureに対応していますか？",
+        "誰が紛争を処理し、各プロバイダーは紛争ごとにいくら請求しますか？"
+      ],
+      "callout": {
+        "body": "ストアの決済を設定するとき、私たちはまずShopify Payments、PayPal、BNPLオプション1つをオンにし、次にすでに注文を送っている国についてのみローカル方法を追加します。公開前に、iPhoneとAndroidフォンで各方法のテスト注文を行い、返金を1回実行し、両方を支払レポートと照合します。追加の方法はそれぞれ照合すべきものが1つ増えるため、推測ではなく証拠に基づいて追加します。",
+        "title": "スタジオから"
+      },
+      "heading": "決済スタックの選び方",
+      "paragraphs": [
+        "公開前、またはプロバイダーを変更する前に、このチェックリストを使いましょう。プロバイダーが関わる場合は、書面で回答を得てください。"
+      ]
+    },
+    {
+      "bullets": [
+        "Wi-Fiだけでなくモバイルデータでも、方法ごとに成功した支払いを1回。",
+        "顧客に何が表示されるかを見るため、拒否されたカード1回と、放棄された3-D Secureチャレンジ1回。",
+        "返金を1回行い、次にそれが支払レポートにいつ表示されるかを確認する。",
+        "注文確認メールが正しい決済方法とステータスを表示する。",
+        "ウォレットボタン（Apple Pay、Google Pay、Shop Pay）が表示されるべきデバイスとブラウザに表示される。"
+      ],
+      "heading": "公開前にチェックアウトをテストする",
+      "paragraphs": [
+        "Shopifyの[テスト注文ガイド](https://help.shopify.com/en/manual/checkout-settings/test-orders)は、Shopifyのテスト決済ゲートウェイ、Shopify Paymentsのテストモード、またはキャンセルして返金する実際の取引を提供します。最後の経路は処理手数料がかかることがあり、プロバイダーがテストモードの間は顧客はライブ注文を行えないため、忙しくない時間帯にテストを予定しましょう。",
+        "まだプランを選んでいる場合は、私たちの[Shopifyストアの費用](/blog/shopify-store-cost)の内訳は、カード料金とプラン価格がどう相互作用するかを示しています。国境を越えた販売は通貨、関税、税金の疑問を加えます。[Shopifyで国際的に販売する方法](/blog/sell-internationally-on-shopify)で扱います。Pixel2Techの[WordPressとShopifyのチーム](/services/wordpress-and-shopify)が、決済設定全体をあなたと一緒に設定しテストできます。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.shopify.com/uk/pricing",
+      "label": "Shopify UK — 価格（GBPでのShopify Payments料金）"
+    },
+    {
+      "href": "https://www.shopify.com/ie/pricing",
+      "label": "Shopify Ireland — 価格（EURでのShopify Payments料金）"
+    },
+    {
+      "href": "https://www.shopify.com/blog/ecommerce-payment-gateway",
+      "label": "Shopifyブログ — EC決済ゲートウェイの選択（米国の料金、2026年6月）"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "label": "Shopifyヘルプセンター — サードパーティ取引手数料"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/transactions/psd2-and-3d-secure-checkout",
+      "label": "Shopifyヘルプセンター — PSD2と3D Secureチェックアウトの理解"
+    },
+    {
+      "href": "https://www.paypal.com/us/business/paypal-business-fees",
+      "label": "PayPal US — マーチャント手数料"
+    }
+  ],
+  "title": "米国、英国、EUストア向けの最適なShopify決済ゲートウェイ（2026年）",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

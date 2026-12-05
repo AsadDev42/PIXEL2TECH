@@ -1,0 +1,295 @@
+{
+  "cta": {
+    "body": "Stuur ons een kopie van uw oude Additional Scripts en toegang tot Customer events. Wij brengen elke tag in kaart naar zijn nieuwe thuis, verwijderen duplicaten en bevestigen de fix met een testbestelling in GA4 en Meta.",
+    "title": "Aankoopgegevens verloren na de checkoutdeadline?"
+  },
+  "description": "Shopify's deadline van 26 augustus 2026 beëindigde Additional Scripts voor niet-Plus-winkels. Vind gebroken GA4- en Meta-aankooptracking en bouw het opnieuw op met pixels.",
+  "faqs": [
+    {
+      "a": "Als uw winkel op een niet-Plus-plan zit, is de meest waarschijnlijke oorzaak de upgrade van de Thank you- en Order status-pagina's, met zijn deadline van 26 augustus 2026. Upgraden vervangt de oude pagina's en hun aanpassingen, dus aankooptags die in Additional Scripts leefden, draaien niet meer. Controleer Settings > Customer events en uw kanaalapps, en bouw daarna de tracking opnieuw op met app-pixels of een custom pixel.",
+      "q": "Waarom stopte mijn Shopify-aankooptracking met werken?"
+    },
+    {
+      "a": "Pixels en blokken. Tracking verhuist naar app-pixels die zijn geïnstalleerd door apps zoals de Google & YouTube- en Facebook & Instagram-kanalen, of naar custom pixels die u toevoegt onder Settings > Customer events. Zichtbare content op de bedankpagina, zoals enquêtes of berichten, verhuist naar blokken op de nieuwe Thank you- en Order status-pagina's, meestal geleverd door apps.",
+      "q": "Wat verving Additional Scripts op Shopify?"
+    },
+    {
+      "a": "Niet voor standaard GA4 e-commerce tracking. Shopify beveelt zijn ingebouwde Google-integratie aan omdat hij e-commercegegevens al verwerkt, en waarschuwt dat het ook toevoegen van GA via Tag Manager duplicaten kan creëren. Tag Manager is nog steeds beschikbaar via een custom pixel als u tags nodig heeft die de kanaalapps niet leveren, zoals kleinere advertentieplatforms of custom events.",
+      "q": "Heb ik Google Tag Manager nog nodig op Shopify?"
+    },
+    {
+      "a": "Shopify registreert elke bestelling, terwijl GA4 alleen aankopen registreert die een browser rapporteert. Shoppers die cookies weigeren, adblockers gebruiken of de bedankpagina nooit laden, verschijnen niet, en verschillende tijdzones verschuiven bestellingen tussen dagen. POS- en handmatige bestellingen bereiken GA4 nooit. Volg de wekelijkse verhouding van GA4-aankopen tot online winkelbestellingen en onderzoek plotselinge veranderingen.",
+      "q": "Waarom komt GA4 niet overeen met mijn Shopify-bestellingen?"
+    },
+    {
+      "a": "Plus-winkels zaten op een eerder schema. Shopify maakte de sectie Additional Scripts alleen-lezen op 28 augustus 2025, en scripttags stopten diezelfde dag met draaien op de Order status-pagina voor Plus-winkels. Als u op Plus zit en nog steeds gaten ziet, geldt dezelfde diagnose: vind waar elke tag afvuurt en verplaats de tracking naar pixels.",
+      "q": "Heeft deze wijziging invloed op Shopify Plus-winkels?"
+    }
+  ],
+  "heading": "Shopify Additional Scripts verwijderd: herstel GA4- & Meta-tracking",
+  "internalLinks": [
+    {
+      "label": "Verwijder achtergebleven Shopify-appcode",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Klaviyo-flows triggeren niet",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "Meta-advertentiecreatie testen met een klein budget",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "Shopify INP en Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "WordPress- & Shopify-diensten",
+      "to": "/services/wordpress-and-shopify"
+    }
+  ],
+  "intro": "Shopify's deadline van 26 augustus 2026 beëindigde Additional Scripts voor niet-Plus-winkels. Vind gebroken GA4- en Meta-aankooptracking en bouw het opnieuw op met pixels.",
+  "keyTakeaways": [
+    "26 augustus 2026 was Shopify's deadline voor niet-Plus-winkels om over te stappen naar de nieuwe Thank you- en Order status-pagina's. Upgraden vervangt de oude pagina's en hun aanpassingen, waaronder Additional Scripts, en Shopify stopte die dag met het draaien van Order status-scripttags voor niet-Plus-winkels.",
+    "Aankooptracking hoort nu in pixels die worden beheerd onder Settings > Customer events: eerst app-pixels van de Google & YouTube- en Facebook & Instagram-kanalen, custom pixels alleen wanneer geen app het werk doet.",
+    "Wanneer u overstapt naar app-pixels, verwijder dan de oude GA4- en Meta-code uit uw thema en tagmanager. Shopify's migratiegids zegt dat het meer dan eens tracken van hetzelfde event een veelvoorkomend probleem is.",
+    "GA4 zal nooit exact overeenkomen met Shopify-bestellingen. Toestemmingskeuzes, adblockers, tijdzones en klanten die de bedankpagina nooit laden, creëren allemaal gaten, dus kijk naar de trend in plaats van naar afzonderlijke dagen.",
+    "Verifieer elke fix met een echte testbestelling in Shopify's Pixel Helper, GA4 DebugView en Meta Events Manager, en houd een gedateerd wijzigingslogboek bij."
+  ],
+  "keywords": [
+    "Shopify additional scripts removed",
+    "Shopify purchase tracking not working",
+    "Shopify custom pixel GA4",
+    "Meta pixel Shopify checkout",
+    "GA4 not matching Shopify orders",
+    "Shopify customer events"
+  ],
+  "kind": "article",
+  "nav": "Shopify Additional Scripts verwijderd: herstel GA4- & Meta-tracking",
+  "path": "/blog/shopify-additional-scripts-removed-tracking-fix",
+  "sections": [
+    {
+      "definition": "26 augustus 2026 was Shopify's deadline voor winkels op niet-Plus-plannen om hun Thank you- en Order status-pagina's te upgraden. Upgraden vervangt de oude pagina's en eventuele aanpassingen erop, inclusief code in het vak Additional Scripts, en Shopify stopte die dag met het draaien van scripttags op de Order status-pagina voor niet-Plus-winkels.",
+      "heading": "Wat veranderde er op 26 augustus 2026 voor niet-Plus-winkels?",
+      "paragraphs": [
+        "Dit was de laatste stap van een verandering die Shopify al een tijdje uitrolde. Zijn [upgradegids](https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade) legt uit dat wanneer de pagina's upgraden, de bestaande Thank you- en Order status-pagina's en hun aanpassingen worden vervangen door de nieuwe versies. Aanpassingen moeten opnieuw worden opgebouwd met blokken en webpixels, en tracking verhuist naar app-pixels.",
+        "Voor veel winkels bevatte het vak Additional Scripts de aankooptags voor GA4, Google Ads en Meta, plus affiliate-postbacks en enquêtescripts. Op de nieuwe pagina's draait die code niet, dus alles wat niet opnieuw was opgebouwd, stopte simpelweg met rapporteren. Winkels op het Pause and Build-plan werden automatisch geüpgraded, en Shopify merkt op dat deze upgrade van kracht blijft nadat de winkel is gedepauzeerd.",
+        "U kunt zien wat er vroeger draaide: de sectie Additional Scripts in Settings > Checkout is sinds 28 augustus 2025 alleen-lezen. Kopieer hem in een document voordat u iets anders doet. Het is uw inventaris van wat een nieuw thuis nodig heeft."
+      ],
+      "table": {
+        "caption": "Shopify's tijdlijn voor Thank you- en Order status-tracking (datums uit Shopify's documentatie, per september 2026)",
+        "headers": ["Datum", "Wat er gebeurde"],
+        "rows": [
+          [
+            "1 februari 2025",
+            "Apps konden geen scripttags meer creëren voor de Order status-pagina"
+          ],
+          [
+            "28 augustus 2025",
+            "Additional Scripts werd alleen-lezen; scripttags stopten met draaien op de Order status-pagina voor Plus-winkels"
+          ],
+          [
+            "26 augustus 2026",
+            "Upgrade-deadline voor niet-Plus-winkels; scripttags stopten met draaien op de Order status-pagina voor alle andere winkels"
+          ],
+          ["1 oktober 2026", "Apps kunnen geen storefront-scripttags meer creëren of bijwerken"],
+          [
+            "1 maart 2027",
+            "Shopify is van plan te stoppen met het volledig injecteren van storefront-scripttags"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "GA4-aankopen dalen naar nul, of dicht daarbij, terwijl Shopify-bestellingen normaal doorgaan.",
+        "Meta Events Manager toont het Purchase-event dat op een specifieke datum wegvalt.",
+        "Gerapporteerde ROAS in Meta of Google Ads daalt van de ene op de andere dag zonder verandering in uitgaven of creatie.",
+        "Het tegenovergestelde probleem: twee purchase-events per bestelling, omdat zowel een oude tag als een nieuwe pixel afvuurt.",
+        "Uw affiliate-netwerk stopt met het ontvangen van conversies, of partners vragen waarom commissies opdroogden.",
+        "Een enquête na aankoop, orderbevestigingsbericht of verificatiestap voor betaling bij levering verdwijnt van de bedankpagina."
+      ],
+      "heading": "Symptomen: hoe gebroken Shopify-tracking eruitziet",
+      "paragraphs": [
+        "Gebroken tracking kondigt zichzelf zelden aan. Bestellingen blijven binnenkomen in Shopify terwijl de advertentieplatforms en analytics stilletjes afdrijven. Dit zijn de tekenen die we het vaakst zien na een checkoutwijziging."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Voordat wij de tracking van een winkel aanraken, plakken we het alleen-lezen vak Additional Scripts in een gedateerd document en labelen we elk blok: GA4, Google Ads, Meta, affiliate, enquête of onbekend. Niets wordt opnieuw opgebouwd totdat elke 'onbekend' een eigenaar heeft, en we noteren welke blokken we bewust niet opnieuw opbouwen en waarom. Dat document wordt het wijzigingslogboek.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Vermeld elke plek waar een tag kan afvuren: kanaalapps, Customer events-pixels, themacode, Google Tag Manager en apps van derden. Ontbrekende aankopen betekenen meestal dat een van die plekken is verwijderd; opgeblazen cijfers betekenen meestal dat twee ervan hetzelfde event afvuren.",
+      "heading": "Snelle diagnose: waar zijn uw GA4- en Meta-tags geïnstalleerd?",
+      "paragraphs": [
+        "Werk de onderstaande plekken door en schrijf op, voor GA4 en voor Meta apart, waar page views, add-to-cart- en purchase-events vandaag vandaan komen. U wilt precies één bron per event per platform."
+      ],
+      "table": {
+        "caption": "Waar Shopify-tracking kan leven, en waar u op moet letten",
+        "headers": ["Waar te kijken", "Hoe te controleren", "Wat u kunt vinden"],
+        "rows": [
+          [
+            "Settings > Customer events",
+            "Bekijk de lijst met app-pixels en custom pixels en hun status Connected",
+            "Een custom GA4- of Meta-pixel van een oud bureau, of twee pixels die hetzelfde werk doen"
+          ],
+          [
+            "Verkoopkanalen: Google & YouTube, Facebook & Instagram",
+            "Bevestig de accountverbinding, de GA4-property en het Meta-niveau voor gegevensdeling",
+            "Een kanaalpixel die al aankopen stuurt waarvan u niet wist"
+          ],
+          [
+            "Themacode (theme.liquid en snippets)",
+            "Doorzoek de code-editor op gtag(, G-, fbq( en GTM-",
+            "Oude tags die nu de app-pixels dupliceren op storefrontpagina's"
+          ],
+          [
+            "Google Tag Manager-container",
+            "Vermeld tags die afvuren op aankoop of op triggers van de bedankpagina",
+            "Een GA4-aankooptag die wacht op een data layer die niet meer bestaat"
+          ],
+          [
+            "Settings > Checkout > Additional Scripts (alleen-lezen)",
+            "Kopieer de oude code en label elk blok op eigenaar",
+            "Affiliate-, enquête- en verificatiescripts die nog niemand opnieuw heeft opgebouwd"
+          ],
+          [
+            "Andere apps (reviews, affiliates, enquêtes)",
+            "Controleer de instellingen van elke app op een pixel of bedankpaginablok",
+            "Een bijgewerkte versie van de app die u nog niet heeft ingeschakeld"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Herstel het eerst met de officiële kanaalapps",
+      "paragraphs": [
+        "Shopify's pixeldocumentatie beveelt app-pixels aan waar mogelijk, omdat ze veiliger zijn en automatisch worden bijgewerkt, en custom pixels alleen wanneer geen app-pixel aan uw behoeften voldoet. Voor GA4 en Meta dekken de officiële kanalen de standaard e-commerce-events.",
+        "Google: open in uw admin Sales channels > Google & YouTube, verbind uw Google-account en selecteer uw GA4-property. Shopify zegt dat bepaalde e-commerce-events daarna automatisch worden getrackt. Zijn helppagina over Google Tag Manager beveelt ook de ingebouwde integratie voor Google Analytics aan, omdat hij de logica voor e-commercegegevens al bevat, en waarschuwt dat hem draaien naast een GA-implementatie in Tag Manager dubbel kan tellen.",
+        "Meta: het Facebook & Instagram-kanaal biedt drie niveaus voor gegevensdeling. Volgens Shopify's helpcenter gebruikt Standard alleen de Meta-pixel, die browser-adblockers kunnen stoppen. Enhanced en Maximum voegen Meta's Conversions API toe, die events server-naar-server stuurt waar browser-adblockers ze niet kunnen blokkeren.",
+        "Meta dedupliceert browser- en serverevents alleen wanneer ze dezelfde eventnaam en event-ID delen, en alleen binnen 48 uur, volgens [Meta's deduplicatiedocumentatie](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events). Een pixel die u met de hand toevoegt naast de kanaalapp zal geen event-ID's delen met de serverevents van de app, dus u telt aankopen twee keer. Kies één setup per platform."
+      ]
+    },
+    {
+      "bullets": [
+        "Ga naar Settings > Customer events en voeg een custom pixel toe met een duidelijke naam, zoals 'Affiliate-netwerk: aankoop'.",
+        "Abonneer u alleen op de events die de tool nodig heeft, meestal checkout_completed en soms page_viewed of product_added_to_cart.",
+        "Stuur de order-ID, het totaal en de valuta uit de eventdata, geen waarden die van de pagina zijn geschraapt.",
+        "Verwijder de oude versie van dezelfde tag uit themacode en Tag Manager, zoals Shopify's migratiegids voorschrijft.",
+        "Sla op, verbind de pixel en test hem voordat u erop vertrouwt."
+      ],
+      "definition": "Een custom pixel is JavaScript die u toevoegt onder Settings > Customer events en die zich abonneert op Shopify's standaardevents, zoals checkout_completed, en ze doorstuurt naar een tool van derden. Gebruik er alleen een wanneer geen app-pixel doet wat u nodig heeft.",
+      "heading": "Custom pixels via Customer events: wanneer en hoe",
+      "paragraphs": [
+        "Custom pixels draaien in wat Shopify een lax sandbox noemt, ontworpen om u controle te geven over wat u naar derden stuurt. Shopify merkt op dat niet alle pixelfunctionaliteit in de sandbox werkt, dat het toevoegen en gebruiken van custom pixels niet door Shopify wordt ondersteund, en dat compliance, toestemming, codebeveiliging en updates uw verantwoordelijkheid zijn.",
+        "Het event waar u het meest om geeft is checkout_completed. Shopify's ontwikkelaarsdocumentatie zegt dat het één keer per checkout afvuurt, meestal op de Thank you-pagina. Als u een upsell na aankoop gebruikt, vuurt het in plaats daarvan af op de eerste upsellpagina en niet opnieuw op de Thank you-pagina. Als de pagina waarop het moet afvuren niet laadt, vuurt het helemaal niet.",
+        "Voor GA4 koppelt u checkout_completed aan een purchase-event en stuurt u de Shopify-order-ID als transaction_id. Google's [e-commercedocumentatie](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce) zegt dat transaction_id vereist is voor aankopen, en dat currency moet worden ingesteld wanneer u een waarde stuurt. Oude Additional Scripts-snippets wikkelden tags vaak in een first_time_accessed-controle om herbezoeken niet te tellen; het gedrag van het pixel-event van één keer per checkout regelt dat.",
+        "Shopify ondersteunt ook Google Tag Manager via een custom pixel als u tags nodig heeft die de kanaalapps niet dekken, zoals een niche advertentieplatform. Houd GA4 zelf in het Google & YouTube-kanaal om de dubbeltelling te vermijden waar Shopify voor waarschuwt."
+      ]
+    },
+    {
+      "heading": "Andere scripts verplaatsen: affiliates, COD-validators en enquêtes na aankoop",
+      "paragraphs": [
+        "Ga terug naar uw kopie van de oude Additional Scripts en behandel elk niet-analyticsblok. Shopify's upgradegids zegt dat aanpassingen kunnen worden vervangen door ingebouwde Shopify-functies, apps uit de Shopify App Store of custom apps.",
+        "Affiliate- en partnertracking: controleer of het netwerk een Shopify-app heeft met een app-pixel. Zo niet, dan kan een custom pixel op checkout_completed de order-ID en waarde doorgeven die het netwerk nodig heeft.",
+        "Enquêtes na aankoop en custom bedankcontent: deze hebben zichtbare interface nodig, dus ze verhuizen naar blokken op de nieuwe Thank you-pagina, meestal geleverd door de enquête-app of een custom app. Een pixel kan niets op de pagina tekenen.",
+        "Verificatie voor betaling bij levering en orderberichten: alles wat een bestelling bevestigt of markeert, is veiliger als het op de server draait wanneer een bestelling wordt gecreëerd dan als een script op de bedankpagina, omdat de pagina mogelijk nooit laadt. Een app of automatisering die luistert naar nieuwe bestellingen blijft werken, of de klant het bevestigingsscherm nu wel of niet ziet.",
+        "Als uw thema nog steeds trackingcode of app-snippets heeft van tools die u heeft vervangen, ruim ze dan op op een duplicaatthema; onze gids over [het verwijderen van achtergebleven Shopify-appcode](/blog/remove-leftover-shopify-app-code) behandelt de veilige manier om dat te doen. Klaviyo's order-events komen uit zijn eigen Shopify-integratie, maar als uw e-mailflows rond dezelfde tijd stil werden, zie dan [waarom Klaviyo-flows stoppen met triggeren op Shopify](/blog/klaviyo-flows-not-triggering-shopify)."
+      ]
+    },
+    {
+      "definition": "Shopify telt elke bestelling; GA4 telt alleen aankopen die een browser succesvol heeft gerapporteerd. Toestemmingskeuzes, adblockers, tijdzoneverschillen, bestellingen uit kanalen zonder webpixel en klanten die de bedankpagina nooit laden, vergroten allemaal het gat.",
+      "heading": "Waarom komt GA4 niet overeen met uw Shopify-bestellingen?",
+      "paragraphs": [
+        "Shopify's eigen helpcenter vermeldt redenen waarom zijn cijfers verschillen van tools zoals Google Analytics: bezoekers die cookies of JavaScript blokkeren, browserextensies die tracking blokkeren, verschillende rapportagetijdzones en verschillende trackingmethoden. Zijn documentatie over privacyinstellingen voegt toe dat waar een cookiebanner vereist is, niet-essentiële gegevens alleen na toestemming worden verzameld, wat sessies en conversies in analytics vermindert.",
+        "Er is geen officieel 'normaal' gat. Het nuttige signaal is verandering: volg elke week GA4-aankopen gedeeld door Shopify online winkelbestellingen. Een stabiele verhouding die plotseling daalt, wijst op een trackingbreuk; een verhouding boven 1 wijst op duplicaten."
+      ],
+      "table": {
+        "caption": "Veelvoorkomende redenen waarom GA4- en Shopify-orderaantallen verschillen",
+        "headers": ["Oorzaak", "Waarom het een gat creëert", "Wat te controleren"],
+        "rows": [
+          [
+            "Toestemming en cookiebanners",
+            "Waar toestemming vereist is, wacht niet-essentiële tracking erop",
+            "Vergelijk het gat per land of regio"
+          ],
+          [
+            "Advertentie- en trackingblockers",
+            "Browserextensies kunnen Google Analytics volledig blokkeren",
+            "Accepteer enig verlies; voor Meta helpen server-side events via de Conversions API"
+          ],
+          [
+            "Tijdzones",
+            "Bestellingen rond middernacht landen op verschillende dagen",
+            "Stel de tijdzone van de GA4-property in op die van uw winkel"
+          ],
+          [
+            "Ontbrekende of herhaalde transaction_id",
+            "GA4 kan bestellingen niet onderscheiden zonder een unieke ID",
+            "Bevestig dat elk purchase-event de Shopify-order-ID draagt"
+          ],
+          [
+            "Bedankpagina niet geladen",
+            "checkout_completed vuurt niet als zijn pagina niet laadt",
+            "Verwacht een klein, stabiel verlies; verplaats kritieke acties naar de server"
+          ],
+          [
+            "Valuta",
+            "GA4 heeft een valuta nodig wanneer een waarde wordt gestuurd",
+            "Stuur de valutacode van de checkout mee met elke aankoop"
+          ],
+          [
+            "Bestellingen buiten de webwinkel",
+            "POS- en handmatig gecreëerde bestellingen passeren nooit een webpixel",
+            "Vergelijk GA4 alleen met online winkelbestellingen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Shopify Pixel Helper: open in Settings > Customer events de pixel en klik op Test. Shopify zegt dat een groene stip betekent dat het event was geabonneerd en de callback draaide. Het eventlogboek wist wanneer u naar een nieuwe pagina navigeert.",
+        "GA4 DebugView: ga in GA4 naar Admin > Data display > DebugView en schakel de debugmodus of Tag Assistant in. Google merkt op dat events niet in de debugmodus verschijnen als de toestemmingsmodus aan staat en er geen toestemming is gegeven, dus accepteer de cookiebanner in uw test.",
+        "Meta Events Manager: gebruik de tool voor testevents om één Purchase per bestelling te bevestigen, en controleer of browser- en serverevents worden gededupliceerd.",
+        "Controleer de waarden: één aankoop per bestelling, correct totaal en valuta, en de order-ID in het veld voor transaction- of event-ID.",
+        "Kijk een dag of twee later opnieuw naar de standaardrapporten, omdat ze kunnen achterlopen op realtime- en debugweergaven."
+      ],
+      "heading": "De fix verifiëren: testbestellingen, DebugView en Events Manager",
+      "paragraphs": [
+        "Noem het niet hersteld totdat u een echte bestelling door elke tool heeft zien stromen. Plaats een echte bestelling met lage waarde die u kunt terugbetalen, of gebruik de testmodus van uw betalingsprovider, en controleer elke stap hieronder.",
+        "Schrijf het resultaat in uw wijzigingslogboek: datum, wat er veranderde, wie de wijziging maakte, en het testordernummer. Wanneer de gerapporteerde ROAS volgende maand beweegt, weet u of de tracking veranderde of de prestaties. Schone aankoopgegevens zijn het belangrijkst wanneer u budgetbeslissingen neemt, zoals beslissen welke advertenties u opschaalt in [Meta-creatietesten met een klein budget](/blog/meta-ads-creative-testing-small-budget).",
+        "Als u de herbouw liever aan iemand anders overlaat, werkt het [WordPress- & Shopify-team](/services/wordpress-and-shopify) bij Pixel2Tech vanuit dezelfde inventaris: elk oud script gelabeld, elk verplaatst naar een app-pixel, custom pixel of app-blok, en elk geverifieerd met een testbestelling voordat we het aftekenen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade",
+      "label": "Shopify Help Center: Thank you- en Order status-pagina's upgraden"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels",
+      "label": "Shopify Help Center: Custom pixels"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/web-pixels-api",
+      "label": "Shopify.dev: Web Pixels API"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/online-store/blocking-script-tags",
+      "label": "Shopify.dev: Deprecatie van scripttags op de Order status-pagina"
+    },
+    {
+      "href": "https://developers.google.com/analytics/devguides/collection/ga4/ecommerce",
+      "label": "Google Analytics: E-commerce meten"
+    },
+    {
+      "href": "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events",
+      "label": "Meta for Developers: Pixel- en serverevents dedupliceren"
+    }
+  ],
+  "title": "Shopify Additional Scripts verwijderd: herstel GA4- & Meta-tracking",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

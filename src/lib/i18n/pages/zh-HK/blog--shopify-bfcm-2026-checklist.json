@@ -1,0 +1,359 @@
+{
+  "cta": {
+    "body": "把你的商店 URL 和你看到的問題發送給我們。我們將檢查結賬、挽回流程、機械人控制和應用程式清單，並給你一份配合凍結前時間的有日期修復清單。",
+    "title": "距離黑色星期五六週？"
+  },
+  "description": "一份有日期的 2026 年 Shopify 黑色星期五清單：修復結賬洩漏、為挽回電郵計時、預熱你的清單、阻擋試卡機械人和獲得乾淨分析。",
+  "faqs": [
+    {
+      "a": "2026 年黑色星期五是 11 月 27 日星期五，感恩節 11 月 26 日星期四的翌日。網絡星期一是 2026 年 11 月 30 日。如你在 10 月中準備，你有約六週在高峰流量前修復結賬、預熱電郵清單和設定機械人控制。",
+      "q": "2026 年黑色星期五是何時？"
+    },
+    {
+      "a": "機械人填寫登記、通訊和結賬表格以測試被盜卡、探測弱點或污染清單。Shopify 把格式奇怪的名字、重複顧客詳情和來自雲端數據中心的流量列為常見跡象。為每個表格和帳戶頁面保持 hCaptcha 開啟，以 Shopify Flow 標籤可疑新顧客，並在你的電郵平台抑制相符檔案。",
+      "q": "為何機械人在我的 Shopify 商店建立假顧客帳戶？"
+    },
+    {
+      "a": "很少。Shopify 自己的機械人跡象清單包括來自雲端數據中心地點的繁重流量，機械人可透過你銷售國家的代理和數據中心路由。阻擋整個地區大多阻擋真實顧客。聚焦 hCaptcha、訂單風險檢視、在可行處人手捕獲，以及把機械人檔案保持在你的電郵流程外。",
+      "q": "我應阻擋國家來阻止 Shopify 機械人嗎？"
+    },
+    {
+      "a": "Klaviyo 建議第一封電郵在結賬開始後兩至四小時，第二封在 20 至 48 小時後。Shopify 中額外的棄置結賬自動化預設等待 10 小時。選擇一個工具，關閉另一個令顧客不收到重複，並排除已下訂單的任何人。",
+      "q": "我應等多久才發送棄置結賬電郵？"
+    },
+    {
+      "a": "Gmail 的批量發送者規則在你每天向 Gmail 帳戶發送多於 5,000 封訊息時適用，許多商店在 BFCM 期間達到。甚至低於那，Gmail 和 Yahoo 預期已驗證郵件、容易取消訂閱和低垃圾投訴。現在設定 SPF、DKIM 和 DMARC，並在大發送前向已參與訂閱者逐步增加量。",
+      "q": "Gmail 和 Yahoo 規則影響小型 Shopify 商店嗎？"
+    },
+    {
+      "a": "Shopify 於 2026 年 9 月 21 日改變 Analytics 量度工作階段的方式，在 Human or bot 篩選器可用處把預設工作階段報告聚焦人類訪客。工作階段數和轉化率因此可能看來不同，訂單和銷售不受影響。把該日期起的數據視為新基線。",
+      "q": "為何我的 Shopify 轉化率在 2026 年 9 月底改變？"
+    }
+  ],
+  "heading": "Shopify 黑色星期五清單 2026：修復結賬、阻止機械人",
+  "internalLinks": [
+    {
+      "label": "減少 Shopify 拒付和欺詐",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    {
+      "label": "Klaviyo 流程不觸發",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "Shopify INP 和 Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "機械人在網上比人類多",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "WordPress 和 Shopify 服務",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "社交媒體和電郵服務",
+      "to": "/services/social-media-and-email"
+    }
+  ],
+  "intro": "一份有日期的 2026 年 Shopify 黑色星期五清單：修復結賬洩漏、為挽回電郵計時、預熱你的清單、阻擋試卡機械人和獲得乾淨分析。",
+  "keyTakeaways": [
+    "2026 年黑色星期五在 11 月 27 日，網絡星期一在 11 月 30 日，由 10 月中起約有六週在高峰流量到達前修復你的商店。",
+    "在你買更多流量前修復結賬：Baymard Institute 的研究把運費、稅和費用等額外成本放在購物者棄置結賬原因之首，先於慢送貨、信任和強迫建立帳戶。",
+    "運行一個棄置結賬流程，不是兩個。Klaviyo 建議第一封電郵在結賬開始後兩至四小時，並告訴 Shopify 商店關閉平台自己的棄置購物車電郵以避免重複。",
+    "Gmail 和 Yahoo 要求批量發送者驗證其域名、提供一鍵取消訂閱並把垃圾投訴保持在 0.3% 以下，所以在 BFCM 前約兩週開始向已參與訂閱者逐步增加電郵量。",
+    "測試被盜卡和建立假帳戶的機械人不能只靠國家阻擋。保持 hCaptcha 開啟，考慮以 Shopify Flow 人手捕獲付款，並把機械人檔案保持在你的電郵流程外。",
+    "Shopify 於 2026 年 9 月 21 日改變 Analytics 量度工作階段的方式，所以在你把今年 BFCM 與去年比較前，把該日期起的報告視為新基線。"
+  ],
+  "keywords": [
+    "shopify black friday checklist 2026",
+    "shopify abandoned checkout fix",
+    "shopify bot orders card testing",
+    "fake customer accounts shopify",
+    "bfcm email deliverability",
+    "shopify conversion rate",
+    "shopify bfcm preparation"
+  ],
+  "kind": "article",
+  "nav": "Shopify 黑色星期五清單 2026：修復結賬、阻止機械人",
+  "path": "/blog/shopify-bfcm-2026-checklist",
+  "sections": [
+    {
+      "bullets": [
+        "結賬：移除驚訝成本、強迫登入和缺失付款選項，並在電話上測試一切。",
+        "挽回：一個有合理時間和乾淨篩選器的棄置結賬流程。",
+        "電郵：驗證就位，在大發送前向已參與訂閱者逐步增加量。",
+        "機械人：試卡、假帳戶和垃圾檔案保持在訂單、流程和報告外。",
+        "分析：乾淨基線，令你可分辨真實變化與噪音。",
+        "廣告：只在以上步驟完成後，才向已認識你的人擴展。"
+      ],
+      "definition": "修復你漏斗中失去你已有買家的部分：結賬阻力、驚訝成本、挽回電郵和電郵送達率。然後從你的訂單、清單和分析移除機械人噪音。只有其後你才應提高廣告開支，且只向溫暖受眾。",
+      "heading": "黑色星期五 2026 前你應先修復甚麼？",
+      "paragraphs": [
+        "感恩節是 2026 年 11 月 26 日星期四，根據 [美國人事管理局的聯邦假期日曆](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/)。那把黑色星期五放在 11 月 27 日，網絡星期一放在 11 月 30 日。如你在 10 月中閱讀，你有約六週。",
+        "今秋 r/shopify 和 r/ecommerce 上的 BFCM 準備帖子不斷圍繞相同問題：為何我的轉化率這麼低、為何棄置結賬堆積、這些假帳戶來自哪裏？一條 r/ecommerce 帖子直言：你應在擴展廣告開支前修復漏斗嗎？是。更多流量進入洩漏的結賬，只是在一年中最昂貴的時候買更多棄置結賬。",
+        "這是我們工作的次序，本清單其餘部分跟隨它："
+      ]
+    },
+    {
+      "definition": "大多數可避免的結賬棄置來自購物者未預期的成本、強迫建立帳戶、長或損壞的結賬和太少付款選項。這些都可在一個下午在你自己的電話上檢查。",
+      "heading": "購物者實際在哪裏離開你的結賬？",
+      "paragraphs": [
+        "Baymard Institute 的 [購物車棄置研究](https://baymard.com/lists/cart-abandonment-rate) 計算 50 項研究中平均記錄棄置率為 70.22%。許多那些購物者從未打算買：在 Baymard 的調查中，42% 美國網上購物者說他們棄置因為只是在瀏覽。把那些放一邊，餘下原因大多可修復。"
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "在流動數據上以你的電話由廣告連結到 thank-you 頁面下一個真實訂單，寫下你猶豫的每一點。",
+            "檢查折扣碼、禮品卡和免運費門檻仍按你的 BFCM 優惠需要的方式一同運作。",
+            "移除把彈出視窗注入購物車的應用程式；我們的 [Shopify INP 指南](/blog/shopify-inp-core-web-vitals) 展示如何找出令流動點擊變慢的腳本。"
+          ],
+          "heading": "今天要檢查的設定",
+          "paragraphs": [
+            "打開 Settings > Checkout，看顧客資訊選項。Shopify 的 [結賬表格選項指南](https://help.shopify.com/en/manual/checkout-settings/checkout-form-options) 列出一個名為「要求顧客在結賬前登入其帳戶」的切換。如它開啟，Shopify 表示顧客只能以電郵地址結賬，加速選項如 Apple Pay 不在網上商店購物車顯示。除非你運行只限會員或批發商店，那是在 11 月加入的大量阻力。",
+            "在那裏時，檢視可選欄位。Shopify 警告把地址行 2 設定為 Required 或 Don't include 可阻止某些顧客完成購買，要求公司名稱可迫使 Apple Pay 和 Google Pay 顧客輸入它。",
+            "然後檢查加速結賬按鈕。Shopify 的 [加速結賬文件](https://help.shopify.com/en/manual/online-store/dynamic-checkout) 列出 Shop Pay、Apple Pay、Google Pay、PayPal、Amazon Pay 和 Venmo 的品牌按鈕，只顯示你在付款設定啟用的方法。顧客按其瀏覽器、裝置和付款歷史看到不同按鈕，所以在 iPhone 和 Android 電話都測試。"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "美國購物者棄置結賬的頂尖原因，不包括「只是在瀏覽」（Baymard Institute，2026 清單）",
+        "headers": ["原因", "購物者份額", "在 Shopify 上檢查甚麼"],
+        "rows": [
+          ["額外成本太高（運費、稅、費用）", "40%", "在產品和購物車頁面顯示運費或免運費門檻"],
+          ["送貨太慢", "20%", "顯示現實送貨日期和假期截止"],
+          ["不信任網站處理卡資料", "19%", "清晰退貨、聯絡詳情和熟悉付款選項"],
+          ["網站要我建立帳戶", "18%", "確保結賬不要求登入"],
+          ["結賬太長或複雜", "17%", "移除你不需要的可選欄位"],
+          ["網站有錯誤或崩潰", "17%", "每次應用程式更改後在流動裝置測試完整路徑"],
+          ["無法預先看到總成本", "12%", "在結賬前說明稅、關稅和運費"],
+          ["付款方法不足", "9%", "開啟你的顧客使用的錢包"]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "以 AI 語音代理致電棄置者的建議在近期 r/ecommerce 帖子得到冷淡反應，亦有法律理由要小心。2024 年 2 月 8 日 FCC [裁定](https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf) AI 產生的聲音在 Telephone Consumer Protection Act 下算作「人工」，該法要求在為電話營銷自動致電消費者前取得事先明示書面同意。嘗試前諮詢律師，並先修復結賬。",
+        "title": "以 AI 語音代理致電棄置者又如何？"
+      },
+      "definition": "Klaviyo 建議第一封棄置結賬電郵在購物者開始結賬後兩至四小時，第二封在 20 至 48 小時後。在 Shopify Messaging 中，加入的棄置結賬自動化預設等待 10 小時。選一個工具，關閉另一個。",
+      "heading": "棄置結賬電郵應多快發出？",
+      "paragraphs": [
+        "Shopify 把結賬計為棄置，當它在顧客輸入電郵地址後保持未完成多於十分鐘，根據其 [棄置結賬幫助頁面](https://help.shopify.com/en/manual/orders/abandoned-checkouts)。挽回電郵現在 Shopify Messaging 中運行。Shopify 的 [自動化指南](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/migrate-abandoned-checkout) 表示遷移商店保持其先前設定，加入的自動化預設等待 10 小時（透過在 Shopify Flow 編輯工作流程更改），電郵預設只發送給已訂閱顧客。",
+        "Klaviyo 的 [棄置購物車流程指南](https://help.klaviyo.com/hc/en-us/articles/115002779411) 更進取：其預建流程等待四小時，建議第一封訊息在結賬開始後兩至四小時之間。它亦建議「自開始此流程起下訂單零次」篩選器，並告訴 Shopify 商店關閉平台預設棄置購物車訊息，令顧客不收到重複。",
+        "最後一點比時間更重要。今秋 Reddit 上常見修復是「加入另一個挽回應用程式」。如結賬本身是洩漏，另一個挽回工具只向相同的人發送更多重疊電郵。修復結賬，然後運行一個你了解的流程。如你的 Klaviyo 流程完全不觸發，查看我們關於 [Klaviyo 流程在 Shopify 上不觸發](/blog/klaviyo-flows-not-triggering-shopify) 的指南。"
+      ]
+    },
+    {
+      "definition": "符合 Gmail 和 Yahoo 的批量發送者規則（SPF、DKIM、DMARC、一鍵取消訂閱、垃圾投訴低於 0.3%），然後在黑色星期五前兩週逐步向已參與訂閱者提高發送量，令你最大的發送不落入垃圾郵件。",
+      "heading": "你如何為 BFCM 送達率預熱電郵清單？",
+      "paragraphs": [
+        "Gmail 的 [電郵發送者指引](https://support.google.com/a/answer/81126?hl=en) 適用於每天向 Gmail 帳戶發送多於 5,000 封訊息的任何人，許多商店在 BFCM 期間跨越這線。Gmail 的 [發送者 FAQ](https://support.google.com/a/answer/14229414?hl=en) 表示它於 2025 年 11 月開始加強對不合規流量的執行，包括臨時和永久拒絕。Yahoo 的 [發送者最佳實踐](https://senders.yahooinc.com/best-practices/) 列出相符規則。"
+      ],
+      "subsections": [
+        {
+          "heading": "你可跟隨的逐步增加",
+          "paragraphs": [
+            "Klaviyo Academy 的 BFCM [發送量課程](https://academy.klaviyo.com/en-us/courses/land-in-the-inbox-on-black-friday-cyber-monday/lessons/land-in-the-inbox-on-bfcm-build-your-sending-volume) 由約兩週前開始。第一天去你的主要已參與受眾（其例子使用 90 天已參與分段）。其後每次發送增長約 50%，加入較少參與檔案，直至你剛低於你的總有效可電郵檔案。然後它建議 BFCM 前幾天緩衝，只向你的主要已參與分段發送。",
+            "在 2026 年日曆上，那意味約 11 月 9 日開始，約 11 月 20 日完成逐步增加，感恩節前的日子留給只向已參與者發送。大型清單可能需要更長，所以如你的清單大或你今年未多發電郵，提早開始。",
+            "在逐步增加前，移除機械人登記。它們永不打開或點擊，所以向它們發送拖低參與；以下 Klaviyo 區段展示如何。"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Gmail 和 Yahoo 批量發送者要求（來自每個供應商文件，2026 年 10 月）",
+        "headers": ["要求", "Gmail", "Yahoo"],
+        "rows": [
+          ["驗證", "SPF、DKIM 和 DMARC（政策可為 none）", "SPF 和 DKIM，另加至少 p=none 的 DMARC"],
+          ["對齊", "From: 域名與 SPF 或 DKIM 域名對齊", "From: 域名與 SPF 或 DKIM 域名對齊"],
+          [
+            "取消訂閱",
+            "一鍵取消訂閱加可見連結；48 小時內履行",
+            "一鍵取消訂閱加可見連結；2 天內履行"
+          ],
+          ["垃圾投訴率", "保持低於 0.1%；永不達 0.3% 或更高", "保持低於 0.3%"]
+        ]
+      }
+    },
+    {
+      "definition": "只在結賬、挽回流程和電郵清單就緒後，且大多向溫暖受眾如過去買家、訂閱者和近期網站訪客。冷流量是發現你的結賬有洩漏的最昂貴方法。",
+      "heading": "你應為黑色星期五擴展廣告開支嗎？",
+      "paragraphs": [
+        "「只擴展廣告」是最常見 BFCM 建議亦最冒險。高峰季節你與有相同想法的每間其他商店競投，所以每位訪客成本更高。如你的結賬因驚訝運費失去人，你付更高價格仍失去銷售。",
+        "溫暖受眾已信任你並等待優惠。現在由過去買家、訂閱者和看過產品或開始結賬的近期訪客建立它們，把大多數 BFCM 預算花在那裏，冷開發保持在轉化下跌你仍可承受的水平。",
+        "在你設定預算前確保購買追蹤乾淨。如你的 GA4 或 Meta 購買事件在 Shopify 結賬改變後損壞，先修復它；我們關於 [Additional Scripts 後 Shopify 購買追蹤](/blog/shopify-additional-scripts-removed-tracking-fix) 的指南走過它。"
+      ]
+    },
+    {
+      "definition": "為每個表格和帳戶頁面保持 Shopify 的 hCaptcha 開啟，決定銷售期間是否人手捕獲付款，使用 Shopify Flow 標籤和檢視高風險訂單和可疑新顧客，並預期機械人不斷改變名字、電郵和地點。",
+      "heading": "你如何阻止試卡機械人和假顧客帳戶？",
+      "paragraphs": [
+        "今秋，r/shopify 店主描述每天數百個假登記、重複通用名字的帳戶，以及湧入其電郵流程的機械人購物車。這不新。一個 [2024 年初的 Shopify Community 帖子](https://community.shopify.com/t/james-james-and-the-world-of-automated-abandoned-cart-robots/293343) 記錄了一個暱稱「James James」的機械人在許多商店開始和棄置結賬。那裏商家說被刪除顧客只是被重新建立，應用程式開發人員告訴他們不能完全修復它。以懷疑看待任何「此應用程式 100% 修復它」聲稱。",
+        "Shopify 的 [辨認機械人活動指南](https://help.shopify.com/en/manual/intro-to-shopify/bots/identifying-bot-activity) 列出跡象：大量 $0 訂單、許多附重複或可疑詳情的結賬和付款嘗試、格式奇怪名字的新顧客檔案、工作階段激增，以及來自雲端數據中心地點的繁重流量。最後一個是為何「阻擋國家」很少奏效。機械人流量可來自許多地方的數據中心和代理，包括你銷售的國家，阻擋整個地區大多阻擋真實顧客。"
+      ],
+      "subsections": [
+        {
+          "heading": "Shopify 內置控制",
+          "paragraphs": [
+            "Shopify 表示 hCaptcha 在所有商店預設啟用。去 Online Store > Preferences > Spam protection，確認它為聯絡、通訊和評論表格以及登入、建立帳戶和密碼恢復頁面勾選，如 Shopify 的 [偏好指南](https://help.shopify.com/en/manual/online-store/setting-up/preferences) 列出。Shopify 指出 hCaptcha 與加入 CAPTCHA 的自訂程式碼或第三方應用程式不相容，所以如你加入了一個便移除它們。",
+            "自 [2026 年 6 月 16 日](https://changelog.shopify.com/posts/reduced-bot-noise-in-abandoned-checkouts) 起，Shopify 在機械人未完成付款下測試被盜卡號時不再建立棄置結賬。其幫助中心仍表示不是所有自動活動都被篩選，所以某些棄置結賬仍可能來自機械人。在 Shopify Plus 上，[結賬機械人保護](https://help.shopify.com/en/manual/checkout-settings/bot-protection) 可在上線周圍安排最多 60 分鐘，但 Shopify 表示它為限量庫存發售而設，不是防欺詐工具。"
+          ]
+        },
+        {
+          "heading": "人手捕獲和 Shopify Flow",
+          "paragraphs": [
+            "在 Settings > Payments > Payment capture method 下你可轉至人手捕獲。Shopify 的 [付款捕獲指南](https://help.shopify.com/en/manual/payments/payment-authorization) 解說訂單然後坐為 Authorized，直至你捕獲它們，給你時間在收款前檢視。BFCM 的代價：Shopify Payments 給你 7 天授權期，其後捕獲在標準卡費之上加入 1.75% 收費。除非有人每天清理隊列直至網絡星期一，不要轉至人手捕獲。",
+            "Shopify Flow 令那隊列可管理。其 [觸發器清單](https://help.shopify.com/en/manual/shopify-flow/reference/triggers) 包括「Order risk analyzed」和「Customer created」，其 [動作](https://help.shopify.com/en/manual/shopify-flow/reference/actions) 包括「Capture payment」、「Add order tags」、「Hold fulfillment order」、「Add customer tags」和「Delete customer」。例如，你可自動捕獲低風險訂單，標籤其餘作檢視，或標籤名字和姓氏相符的新顧客。刪除任何東西前檢視被標籤顧客；刪除不阻止機械人回來。",
+            "拒付、AVS 和 CVV 檢查、3-D Secure 和欺詐應用程式涵蓋於我們關於 [減少 Shopify 拒付和欺詐](/blog/reduce-shopify-chargebacks-and-fraud) 的指南。關於自動流量的更廣圖景，查看 [為何機械人現在在網上比人類多](/blog/bots-outnumber-humans-online-2026-website-security)。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "在登記表格使用雙重選擇加入，建立符合你的機械人模式的分段，在 BFCM 發送前抑制它，並加入流程篩選器令可疑檔案不進入歡迎或棄置結賬流程。",
+      "heading": "你如何把機械人檔案保持在 Klaviyo 外？",
+      "paragraphs": [
+        "機械人以兩種方式到達你的電郵平台：透過登記表格和透過結賬。Klaviyo 的 [雙重選擇加入文章](https://help.klaviyo.com/hc/en-us/articles/115005251108) 解說附雙重選擇加入，只有確認的訂閱者被加入清單。未確認 Klaviyo 表格登記獲得不在任何清單的空白檔案。但雙重選擇加入只控制清單成員資格。棄置結賬流程由 Started Checkout 事件觸發，不是清單成員資格，所以在結賬輸入電郵的機械人仍可落入流程。",
+        "看你近期假檔案，找它們共享甚麼：相符的名字和姓氏、同一登記表格、一簇地點，或加入後零打開和點擊。在那些特徵上建立分段，在你的量逐步增加開始前抑制其成員。Klaviyo 開發人員文件確認被抑制檔案無論其同意狀態都不能收到電郵營銷，並提供 [批量抑制端點](https://developers.klaviyo.com/en/reference/bulk_suppress_profiles)，如你寧願以腳本做。緊記亦在 Shopify 清理相符顧客記錄。",
+        "然後為你的歡迎和棄置結賬流程加入流程篩選器，排除該分段的檔案。如你以 Shopify 自己的電郵工具發送，Shopify 更新日誌表示 [機械人產生的訂閱者在交付時自動被篩選出](https://changelog.shopify.com/posts/shopify-email-now-automatically-filters-out-bot-generated-subscribers-from-email-lists)，儘管它們留在你的顧客清單。"
+      ]
+    },
+    {
+      "bullets": [
+        "現在記錄你 9 月 21 日後的基線：每週工作階段、轉化率和訂單，應用 Human or bot 篩選器。",
+        "寫下現在至 BFCM 之間每個主題、應用程式和定價更改附日期，令你之後可解說移動。",
+        "在你依賴 GA4 和廣告平台購買數作預算決定前，檢查它們以穩定比率追蹤你的 Shopify 訂單。"
+      ],
+      "definition": "Shopify 於 2026 年 9 月 21 日改變它量度工作階段的方式。預設工作階段報告現在在 Human or bot 篩選器可用處聚焦人類訪客，所以該日期前後的轉化率和工作階段數不直接可比。",
+      "heading": "你如何在 BFCM 前獲得乾淨分析？",
+      "paragraphs": [
+        "Shopify 的 [2026 年 9 月 21 日更新日誌條目](https://changelog.shopify.com/posts/shopify-analytics-session-measurement-improvements) 表示工作階段、工作階段轉化率、跳出率和每工作階段頁面瀏覽等基於工作階段的指標在改變後可能看來不同，訂單、銷售和顧客數不受影響。Shopify 建議把改變後的報告視為新基線。「Human or bot session」篩選器本身於 [2025 年 10 月](https://changelog.shopify.com/posts/filter-out-bot-traffic-in-your-sessions-related-reports) 到達。",
+        "對 BFCM 而言，那意味兩件事。如你的轉化率在 9 月底跳升，在慶祝前檢查它是否量度改變。當你把 BFCM 2026 與 BFCM 2025 比較時，比較沒有改變的訂單和收入，而不是改變了的工作階段轉化率。"
+      ]
+    },
+    {
+      "bullets": [
+        "列出觸碰產品頁面、購物車或結賬的每個應用程式，問每個供應商他們如何處理高峰流量，如其服務停機你的商店會怎樣。",
+        "移除你不再使用的應用程式並 [清理它們留下的程式碼](/blog/remove-leftover-shopify-app-code)。",
+        "在複製主題上建立 BFCM 主題更改，在流動裝置測試，11 月中前發布，然後凍結至 12 月。",
+        "每次應用程式更新後運行完整測試訂單，不只是主題編輯後。"
+      ],
+      "definition": "Shopify 運行你的店面和結賬基礎設施，所以有用的 BFCM 前測試在你加入的部分：應用程式、主題程式碼和第三方服務。我們找不到邀請商家負載測試其自己店面的 Shopify 文件，所以把負載測試工具指向它前先問 Shopify 支援。",
+      "heading": "你可在黑色星期五前負載測試 Shopify 商店嗎？",
+      "paragraphs": [
+        "Shopify 的 [處理機械人指南](https://help.shopify.com/en/manual/intro-to-shopify/bots/dealing-with-bots) 表示 Cloudflare 的防火牆和 DDoS 保護在每個商店自動運行，訪客偶爾看到驗證挑戰。合成流量洪水正是那層存在要挑戰的。在 Plus 上，先與 Plus 支援提出任何受監督測試。",
+        "小型商店 BFCM 失敗傾向來自附加組件：伺服器變慢的追加銷售應用程式、阻擋頁面的小工具，或前一晚作的主題編輯。Shopify 機械人指南亦建議保持你的主題和應用程式更新。在 10 月做那些更新，不是 11 月。"
+      ]
+    },
+    {
+      "heading": "由現在至網絡星期一的逐週 BFCM 計劃",
+      "paragraphs": [
+        "本計劃假設你在 2026 年 10 月 12 日那週開始。如你較遲開始，壓縮首三週但保持電郵逐步增加和凍結；那兩個日期最難移動。"
+      ],
+      "table": {
+        "caption": "Shopify BFCM 2026 計劃，10 月 12 日至 12 月 6 日",
+        "headers": ["日期", "聚焦", "工作"],
+        "rows": [
+          [
+            "Oct 12-18",
+            "審核",
+            "電話測試訂單；檢視結賬登入和欄位設定；確認每個地點的 hCaptcha；檢查 SPF、DKIM 和 DMARC；記錄 9 月 21 日後分析基線"
+          ],
+          [
+            "Oct 19-25",
+            "結賬和挽回",
+            "及早顯示運費；開啟缺失錢包；選一個棄置結賬工具，設定時間和篩選器，關閉另一個"
+          ],
+          [
+            "Oct 26-Nov 1",
+            "機械人和欺詐",
+            "建立機械人分段並抑制它；決定付款捕獲；為高風險訂單和可疑顧客設定 Flow 規則"
+          ],
+          [
+            "Nov 2-8",
+            "優惠和應用程式",
+            "在複製主題上建立 BFCM 頁面和折扣；更新應用程式並移除未用的；建立溫暖廣告受眾；測試訂單"
+          ],
+          [
+            "Nov 9-15",
+            "電郵逐步增加開始",
+            "第一天去你的已參與分段，然後每次發送增長約 50%；每天看垃圾投訴和退回"
+          ],
+          [
+            "Nov 16-22",
+            "逐步增加和凍結",
+            "約 11 月 20 日完成逐步增加；發布 BFCM 主題；凍結主題和應用程式更改"
+          ],
+          [
+            "Nov 23-26",
+            "緩衝",
+            "只向你的已參與分段發送；每個裝置最終測試訂單；簡報清理風險隊列的人"
+          ],
+          [
+            "Nov 27-30",
+            "黑色星期五至網絡星期一",
+            "在 Postmaster Tools 看結賬、風險隊列和 Gmail 垃圾率；在 7 天窗口內捕獲已授權訂單"
+          ],
+          [
+            "Dec 1-6",
+            "檢視",
+            "捕獲或取消餘下已授權訂單；把訂單和收入與去年比較；記下下季前要修復甚麼"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "凍結前獲得幫助",
+      "paragraphs": [
+        "本清單大多是設定和紀律，不是新軟件。關於更廣泛商店健康檢查，查看 [10 個常見 Shopify 問題及修復方法](/blog/shopify-issues-and-how-to-fix-them)。",
+        "如你想凍結前多一雙手，Pixel2Tech 的 [WordPress 和 Shopify 團隊](/services/wordpress-and-shopify) 可與你走過結賬、應用程式和機械人項目，[社交媒體和電郵團隊](/services/social-media-and-email) 可處理分段清理和量逐步增加。無論如何，今週開始；11 月是看數字，不是改變商店。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "label": "OPM：聯邦假期（2026 感恩節）"
+    },
+    {
+      "href": "https://baymard.com/lists/cart-abandonment-rate",
+      "label": "Baymard Institute：購物車棄置率統計"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/checkout-settings/checkout-form-options",
+      "label": "Shopify 幫助中心：結賬表格選項"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts",
+      "label": "Shopify 幫助中心：棄置結賬"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411",
+      "label": "Klaviyo 幫助中心：建立棄置購物車流程"
+    },
+    {
+      "href": "https://support.google.com/a/answer/81126?hl=en",
+      "label": "Google：電郵發送者指引"
+    },
+    {
+      "href": "https://senders.yahooinc.com/best-practices/",
+      "label": "Yahoo Sender Hub：發送者最佳實踐"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/intro-to-shopify/bots/identifying-bot-activity",
+      "label": "Shopify 幫助中心：辨認機械人活動"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/payment-authorization",
+      "label": "Shopify 幫助中心：付款捕獲"
+    },
+    {
+      "href": "https://changelog.shopify.com/posts/shopify-analytics-session-measurement-improvements",
+      "label": "Shopify 更新日誌：Shopify Analytics 工作階段量度改善"
+    }
+  ],
+  "title": "Shopify 黑色星期五清單 2026：修復結賬、阻止機械人",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

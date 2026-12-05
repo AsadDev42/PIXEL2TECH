@@ -1,0 +1,135 @@
+{
+  "cta": {
+    "body": "Wij kunnen helpen een representatieve evaluatie te definiëren, integratiebehoeften te beoordelen en een praktische pilot te plannen voordat u zich aan een model verbindt.",
+    "title": "Kies een AI-workflow met bewijs"
+  },
+  "description": "Vergelijk Claude Sonnet 5, GPT-6 Astra en Gemini 4 Argon met officiële modelinformatie, prijscontext en een taakgebaseerd evaluatieplan voor uw team.",
+  "disclosure": "Onderzoek gecontroleerd op 28 oktober 2026. Dit is een vergelijking van providerdocumentatie en een voorgestelde evaluatiemethode, geen Pixel2Tech-benchmark of een onafhankelijke meting van modelprestaties. De onderstaande prijzen zijn standaard niet-gecachete API-tokentarieven; chatabonnementen, tools en andere kosten verschillen.",
+  "faqs": [
+    {
+      "a": "De documentatie die voor dit artikel is gecontroleerd, labelt Sonnet 5 als legacy en wijst naar Sonnet 5.5. Controleer de huidige modellevenscyclus voordat u een nieuwe implementatie begint.",
+      "q": "Is Sonnet 5 het huidige Sonnet-model?"
+    },
+    {
+      "a": "Dit artikel rapporteert geen coderingsbenchmark. Test representatieve wijzigingen in uw eigen codebase, inclusief correctheid, regressiecontroles, reviewinspanning en kosten.",
+      "q": "Welke is het beste voor coderen?"
+    },
+    {
+      "a": "Bij standaard niet-gecachete API-tarieven, gecontroleerd op 28 oktober 2026, was Claude Sonnet 5 $2 input en $10 output per miljoen tokens, en GPT-6 Astra was $10 input en $50 output. Gemini 4 Argon had introductietarieven van $2 en $10 tot en met 30 november 2026, met aangekondigde tarieven van $4 en $20 vanaf 1 december 2026. Deze cijfers sluiten cachingkortingen en extra kosten uit.",
+      "q": "Hoeveel kosten Sonnet 5, GPT-6 Astra en Gemini 4 Argon per miljoen tokens?"
+    },
+    {
+      "a": "Anthropic vermeldt Sonnet 5 met een contextvenster van 1M tokens en een maximale output van 128K tokens. Google documenteert Gemini 4 Argon met een uniform contextvenster van 1M tokens, lange output en configureerbare denkniveaus. OpenAI positioneert GPT-6 Astra voor veeleisend redeneren, software-engineering en toolgebruik. Dit zijn gedocumenteerde functies en beoogde toepassingen, geen bewijs van welk model het beste presteert op uw taken.",
+      "q": "Welke contextvensters ondersteunen Sonnet 5 en Gemini 4 Argon?"
+    },
+    {
+      "a": "Voer een kleine, eerlijke evaluatie uit op representatieve taken met dezelfde inputs en acceptatiecriteria, en noteer of elk resultaat werd geaccepteerd, wat de reviewer corrigeerde, de tijd tot een bruikbare uitkomst en de gefactureerde kosten. Kies het model met de laagste betrouwbare kosten per geaccepteerde uitkomst. Een team kan ook een economische standaard gebruiken voor gewoon werk en moeilijke gevallen escaleren naar een ander model.",
+      "q": "Hoe moet een team kiezen tussen Sonnet 5, GPT-6 Astra en Gemini 4 Argon?"
+    }
+  ],
+  "heading": "Sonnet 5 vs Astra vs Argon: welke LLM moet u gebruiken?",
+  "internalLinks": [
+    {
+      "label": "Kan AI ontwikkelaars vervangen?",
+      "to": "/blog/can-ai-replace-developers"
+    },
+    {
+      "label": "AI- en automatiseringsdiensten",
+      "to": "/services/ai-solutions"
+    }
+  ],
+  "intro": "Vergelijk Claude Sonnet 5, GPT-6 Astra en Gemini 4 Argon met officiële modelinformatie, prijscontext en een taakgebaseerd evaluatieplan voor uw team.",
+  "keyTakeaways": [
+    "Kies op basis van geaccepteerde resultaten op uw taken, inclusief reviewtijd en operationele kosten.",
+    "Sonnet 5 blijft beschikbaar, terwijl Anthropic nu aanbeveelt Sonnet 5.5 te overwegen.",
+    "De introductietarieven van Argon hebben een einddatum, dus budgetteer met zowel de huidige als de latere prijzen."
+  ],
+  "kind": "article",
+  "nav": "Sonnet 5 vs Astra vs Argon: welke LLM moet u gebruiken?",
+  "path": "/blog/sonnet-5-vs-gpt-6-astra-vs-gemini-4-argon",
+  "quickVerdict": {
+    "body": "Probeer voor routinewerk eerst een goedkopere kandidaat in uw bestaande omgeving. Voeg Astra toe voor moeilijke taken waarbij betere geaccepteerde resultaten zijn hogere standaard tokentarief zouden kunnen rechtvaardigen. Test Argon wanneer zijn context- en outputmogelijkheden passen bij een echte vereiste. Dit zijn proefprioriteiten, geen gemeten prestatieranglijsten.",
+    "label": "Een praktisch selectiekader",
+    "title": "Begin met de workflow die u al begrijpt"
+  },
+  "sections": [
+    {
+      "heading": "Identificeer eerst de exacte modellen",
+      "paragraphs": [
+        "De namen in deze vergelijking verwijzen naar Claude Sonnet 5, OpenAI GPT-6 Astra en Google Gemini 4 Argon. Het zijn verschillende aanbiedingen met verschillende levenscyclus- en prijscontexten. Vermijd het vergelijken van de standaardinstelling van een chatinterface met een vastgepind API-model alsof het dezelfde configuratie was.",
+        "De documentatie van Anthropic voor Sonnet 5 labelt het nu als een legacy-model en beveelt aan Sonnet 5.5 te overwegen. Sonnet 5 kan nog steeds van belang zijn voor een bestaande workflow, maar een nieuwe evaluatie moet ook de huidige Sonnet-optie omvatten. Noteer de exacte modelidentifier, datum en instellingen, zodat uw resultaat interpreteerbaar blijft na een update."
+      ]
+    },
+    {
+      "heading": "Vergelijk gedocumenteerde mogelijkheden zonder een winnaar te verzinnen",
+      "paragraphs": [
+        "Anthropic vermeldt Sonnet 5 met een contextvenster van 1M tokens en een maximale output van 128K tokens. OpenAI positioneert Astra voor veeleisend redeneren, software-engineering en toolgebruik. Google documenteert Argon met een uniform contextvenster van 1M tokens, lange output en configureerbare denkniveaus.",
+        "Die beschrijvingen stellen functies en beoogd gebruik vast; ze bewijzen niet welk model uw beste landingspagina, codewijziging of onderzoeksbrief zal produceren. Tooltoegang, taakinstructies, contextkwaliteit en reviewnormen kunnen allemaal de uitkomst veranderen. Vergelijk complete workflows wanneer dat is wat het team daadwerkelijk zal gebruiken."
+      ]
+    },
+    {
+      "heading": "Zet API-tarieven en hun datums in dezelfde tabel",
+      "paragraphs": [
+        "De onderstaande tarieven zijn gecontroleerd tegen de gelinkte providerpagina's. Ze sluiten cachingkortingen en extra kosten uit. Gebruik ze niet als een vaste projectofferte."
+      ],
+      "table": {
+        "caption": "Standaard niet-gecachete API-tarieven gecontroleerd op 28 oktober 2026, per miljoen tokens",
+        "headers": ["Model", "Input", "Output", "Prijscontext"],
+        "rows": [
+          ["Claude Sonnet 5", "$2", "$10", "Legacy-model; evalueer ook de huidige Sonnet-optie"],
+          ["GPT-6 Astra", "$10", "$50", "Standaardverwerking; Fast-modus heeft een ander tarief"],
+          ["Gemini 4 Argon", "$2", "$10", "Introductie tot en met 30 november 2026"],
+          [
+            "Gemini 4 Argon vanaf 1 december 2026",
+            "$4",
+            "$20",
+            "Aangekondigde daaropvolgende standaardtarieven"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Meet de kosten van een geaccepteerd resultaat",
+      "paragraphs": [
+        "Een goedkoper tokentarief produceert niet automatisch een goedkopere voltooide taak. Volg retries, gefactureerd redeneren of output, toolcalls, menselijke review en correcties. Een model dat meerdere pogingen nodig heeft, kan meer middelen gebruiken dan zijn eerste reactie suggereert.",
+        "Ter illustratie: een taak die 20.000 niet-gecachete inputtokens en 5.000 gefactureerde outputtokens gebruikt, zou alleen-tokenkosten hebben van $0.09 bij de tarieven van $2/$10, $0.45 bij $10/$50 en $0.18 bij $4/$20. Dit zijn rekenvoorbeelden, geen voorspellingen van echt gebruik. De werkelijke taallengte en extra facturering kunnen aanzienlijk verschillen."
+      ]
+    },
+    {
+      "bullets": [
+        "Pin het model vast en noteer denksettings en toolmachtigingen.",
+        "Houd vertrouwelijke inputs binnen de goedgekeurde verwerkingsregels van de organisatie.",
+        "Gebruik pass/fail-vereisten naast kwalitatief oordeel."
+      ],
+      "heading": "Voer een kleine, eerlijke evaluatie uit op echte taken",
+      "paragraphs": [
+        "Bouw een set representatieve taken voordat u een model kiest. Neem voor coderen een bugfix op met een betekenisvolle regressiecontrole. Gebruik voor creatief werk een echte brief met expliciete merkbeperkingen. Vereis voor onderzoek bronnen die de claims daadwerkelijk ondersteunen.",
+        "Gebruik dezelfde essentiële inputs en acceptatiecriteria. Noteer of het resultaat werd geaccepteerd, wat de reviewer corrigeerde, de tijd tot een bruikbare uitkomst en de gefactureerde kosten. Herhaal belangrijke taken, omdat één reactie ongewoon sterk of zwak kan zijn. Label niet-geteste mogelijkheden als niet-getest in plaats van een claim van een leverancier in uw eigen resultaat te veranderen."
+      ]
+    },
+    {
+      "heading": "Kies een standaard en een escalatieroute",
+      "paragraphs": [
+        "Een team heeft geen één universele winnaar nodig. Het kan een vertrouwde, economische standaard gebruiken voor gewoon werk en een ander model voor moeilijke gevallen, mits de routing eenvoudig genoeg is om te onderhouden. Stel een escalatietrigger in, zoals herhaald falen tegen een specifieke acceptatietest.",
+        "Onze aanbeveling is om het model te kiezen dat de laagste betrouwbare kosten per geaccepteerde uitkomst in uw omgeving levert. Waar resultaten dicht bij elkaar liggen, kunnen integratie- en revieweenvoud de keuze bepalen. Herzie de beslissing wanneer modellen, tarieven of uw takenmix veranderen. Er wordt in dit artikel geen onafhankelijke proef van deze drie modellen geclaimd."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://platform.claude.com/docs/en/models/sonnet-5/overview",
+      "label": "Anthropic: documentatie van het Claude Sonnet 5-model"
+    },
+    {
+      "href": "https://openai.com/index/gpt-6-astra/",
+      "label": "OpenAI: aankondiging en API-prijzen van GPT-6 Astra"
+    },
+    {
+      "href": "https://ai.google.dev/gemini-api/docs/latest-model",
+      "label": "Google: model- en prijsgids van Gemini 4 Argon"
+    }
+  ],
+  "title": "Sonnet 5 vs Astra vs Argon: welke LLM moet u gebruiken?",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
