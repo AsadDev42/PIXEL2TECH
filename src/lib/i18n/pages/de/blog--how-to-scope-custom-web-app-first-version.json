@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech entwirft und baut maßgeschneiderte Plattformen für Dienstleistungsunternehmen, von Kundenportalen bis zu Buchungs- und Angebotstools, beginnend mit einer Version eins, die pünktlich ausliefert. Wenn Ihr Team eine lange Liste von Funktionen und kein Startdatum hat, ist eine Sitzung zur Abgrenzung ein praktischer Ausgangspunkt.",
+    "title": "Grenzen Sie eine Version eins ab, die pünktlich ausliefert"
+  },
+  "description": "Eine maßgeschneiderte Web-App liefert pünktlich aus, wenn Version eins klein und konkret ist. Wie Sie die erste Version abgrenzen, entscheiden, was Sie weglassen, und den Bau ehrlich halten.",
+  "faqs": [
+    {
+      "a": "Klein genug, dass das Team sie in einem Absatz beschreiben und in Wochen bauen kann, nicht in Monaten. Wenn Version eins ein langes Dokument braucht, um sie zu erklären, sind es wahrscheinlich zwei Versionen, die vorgeben, eine zu sein.",
+      "q": "Wie klein sollte Version eins sein?"
+    },
+    {
+      "a": "Zeigen Sie den Tausch in Zeit und Kosten, nicht in Argumenten. Eine Version mit allem dauert so lange und kostet so viel. Eine Version mit der Kernaufgabe dauert so lange und kostet so viel. Die meisten Kunden wählen die kleinere Version, sobald der Tausch konkret ist.",
+      "q": "Was, wenn der Kunde auf jeder Funktion in Version eins besteht?"
+    },
+    {
+      "a": "Nur die Admin-Funktionen, die der Start braucht: Buchungen oder Bestellungen ansehen, sie bestätigen und den Kunden kontaktieren. Ein vollständiges Admin-System mit Rollen, Berichten und Einstellungen ist in den meisten Fällen Arbeit für Version zwei.",
+      "q": "Sollte Version eins ein Admin-Panel enthalten?"
+    },
+    {
+      "a": "Wenn ein Standard-Tool die Aufgabe bereits gut erledigt und die Unterschiede Vorlieben statt echte Bedürfnisse sind. Ein maßgeschneiderter Bau verdient seine Kosten, wenn der Arbeitsablauf konkret für das Unternehmen ist und kein Standard-Tool zu ihm passt.",
+      "q": "Wann ist eine maßgeschneiderte App die falsche Wahl?"
+    },
+    {
+      "a": "Schreiben Sie die Aufgabe, die die App erledigt, in einem Satz aus der Sicht des Nutzers und listen Sie jede Person auf, die sie nutzt, mit der einen Sache, die sie tun können muss. Testen Sie jede vorgeschlagene Funktion, indem Sie fragen, wer sie nutzt, was geschieht, wenn sie am Starttag fehlt, und ob sie später hinzugefügt werden kann. Legen Sie dann das Startdatum fest, schreiben Sie auf, was Version eins nicht tun wird, und gehen Sie den Umfang durch, bevor Sie bauen.",
+      "q": "Wie grenzen Sie eine maßgeschneiderte Web-App ab?"
+    }
+  ],
+  "heading": "Wie man eine maßgeschneiderte Web-App so abgrenzt, dass die erste Version pünktlich ausliefert",
+  "internalLinks": [
+    {
+      "label": "Eine maßgeschneiderte Buchungsplattform vs. Standardsoftware: Ein Entscheidungsleitfaden für Dienstleistungsunternehmen",
+      "to": "/blog/custom-booking-platform-vs-off-the-shelf-software"
+    },
+    {
+      "label": "Ein Kundenportal, das Kunden tatsächlich nutzen: Was in Version eins gehört",
+      "to": "/blog/customer-portal-customers-actually-use"
+    }
+  ],
+  "intro": "Eine maßgeschneiderte Web-App liefert pünktlich aus, wenn Version eins klein und konkret ist. Wie Sie die erste Version abgrenzen, entscheiden, was Sie weglassen, und den Bau ehrlich halten.",
+  "keyTakeaways": [
+    "Version eins sollte eine Aufgabe gut lösen. Alles andere ist Version zwei.",
+    "Ein Umfang, der als Nutzeraufgaben geschrieben ist, nicht als Funktionen, ist leichter zu kürzen und leichter zu testen.",
+    "Jede Funktion in Version eins braucht einen Inhaber, einen Grund und eine Art zu wissen, dass sie funktioniert.",
+    "Ein festes Datum mit einem kleineren Umfang schlägt einen festen Umfang mit einem sich bewegenden Datum.",
+    "Schreiben Sie auf, was Version eins NICHT tun wird. Diese Liste schützt die Frist."
+  ],
+  "keywords": [
+    "wie man eine maßgeschneiderte Web-App abgrenzt",
+    "maßgeschneiderte Web-App Version eins",
+    "Leitfaden zur Abgrenzung einer Web-App",
+    "erste Version einer maßgeschneiderten App",
+    "Pixel2Tech maßgeschneiderte Plattformen"
+  ],
+  "kind": "article",
+  "nav": "Wie man eine maßgeschneiderte Web-App abgrenzt, damit Version eins ausliefert",
+  "path": "/blog/how-to-scope-custom-web-app-first-version",
+  "sections": [
+    {
+      "heading": "Beschreiben Sie die Aufgabe, nicht die Funktionen",
+      "paragraphs": [
+        "Die meisten maßgeschneiderten Web-Apps scheitern nicht, weil der Bau schwer war. Sie scheitern, weil Version eins versuchte, alles zu tun. Ein Kundenportal, ein Buchungs-Tool oder ein Angebotsrechner, der in acht Wochen ausliefert, schlägt ein perfektes System, das nie ausliefert. Abgrenzung ist die Arbeit zu entscheiden, was Version eins tun muss, worauf sie warten kann und was sie nie tun sollte. Dieser Leitfaden zeigt, wie Sie diese Entscheidungen treffen, bevor der Bau beginnt.",
+        "Beginnen Sie damit, die Aufgabe zu schreiben, die die App erledigt, in einem Satz, aus der Sicht des Nutzers. „Ein Kunde bucht eine Dienstleistung, zahlt eine Anzahlung und erhält eine Bestätigung, ohne uns anzurufen.“ Dieser Satz ist der Umfang. Jede Funktion, die ihm nicht dient, ist ein Kandidat für Version zwei. Funktionen, die als Liste geschrieben sind, ohne die Aufgabe angehängt, wachsen ohne Grenze, weil jede Funktion für sich nützlich klingt.",
+        "Listen Sie die Menschen auf, die die App nutzen, und die eine Sache, die jeder von ihnen tun können muss. Ein Kunde bucht. Ein Mitarbeiter bestätigt. Ein Admin sieht die Buchungen des Tages. Wenn eine Person keine klare Aufgabe in Version eins hat, ist sie kein Nutzer von Version eins. Das klingt offensichtlich, aber die meisten aufgeblähten Umfänge kommen daher, Nutzer und ihre Wünsche hinzuzufügen, bevor der erste Nutzer bedient ist. Für einen Entscheidungsleitfaden zu maßgeschneidert vs. Standard lesen Sie [Eine maßgeschneiderte Buchungsplattform vs. Standardsoftware](/blog/custom-booking-platform-vs-off-the-shelf-software)."
+      ]
+    },
+    {
+      "heading": "Kürzen Sie mit einem einfachen Test für jede Funktion",
+      "paragraphs": [
+        "Nehmen Sie jede vorgeschlagene Funktion und stellen Sie drei Fragen. Wer nutzt sie, und wie oft? Was geschieht, wenn sie am Starttag fehlt? Kann sie später hinzugefügt werden, ohne die App neu zu bauen? Wenn eine Funktion selten genutzt wird, wenn der Start ohne sie funktioniert und wenn sie später hinzugefügt werden kann, gehört sie in Version zwei. Berichte, Admin-Einstellungen, zusätzliche Benachrichtigungen und Wäre-schön-Filter scheitern in der Regel an diesem Test. Sie fühlen sich in einem Treffen wesentlich an und werden im ersten Monat selten vermisst.",
+        "Seien Sie ehrlich bei den Funktionen, die wirklich um Komfort gehen, nicht um Bedarf. Ein Dashboard mit zehn Diagrammen sieht in einer Demo beeindruckend aus und wird im täglichen Gebrauch ignoriert. Eine Zahl, die das Team jeden Morgen prüft, ist mehr wert als zehn, die sie nie öffnen. Kürzen Sie die komfortablen Funktionen früh, solange Kürzen günstig ist. Sie auf halbem Weg durch den Bau zu kürzen kostet zweimal Zeit: einmal, um sie zu bauen, einmal, um sie zu entfernen."
+      ]
+    },
+    {
+      "heading": "Legen Sie das Datum fest und passen Sie dann den Umfang daran an",
+      "paragraphs": [
+        "Wählen Sie ein Startdatum, das zählt, eine Saison, eine Kampagne oder einen Vertragsbeginn, und passen Sie den Umfang an dieses Datum an. Ein festes Datum erzwingt ehrliche Entscheidungen. Ein Umfang, der weiter wächst, während das Datum sich weiter bewegt, ist, wie Projekte sechs Monate zu spät laufen. Wenn das Datum festgelegt ist, stellt das Team die richtige Frage: Was muss am ersten Tag funktionieren, und was kann ehrlich warten?",
+        "Vereinbaren Sie das Datum mit den Menschen, die die App nutzen werden, nicht nur mit den Menschen, die sie bauen. Nutzer akzeptieren eine kleinere erste Version, wenn sie das Datum kennen und wissen, was als Nächstes kommt. Sie akzeptieren keine kleinere Version, die sie am Starttag entdecken. Teilen Sie die Liste für Version eins und die Liste für Version zwei offen und holen Sie sich die Zustimmung schriftlich, bevor der Bau beginnt."
+      ]
+    },
+    {
+      "heading": "Schreiben Sie auf, was Version eins NICHT tun wird",
+      "paragraphs": [
+        "Die nützlichste Seite in einem Umfangsdokument ist die Liste der Dinge, die Version eins nicht tun wird. Sie stoppt die leisen Ergänzungen, die während des Baus hereinschleichen: ein weiteres Feld in einem Formular, eine weitere E-Mail, ein weiterer Bericht. Jede Ergänzung klingt für sich klein. Zusammen bewegen sie den Start um Wochen.",
+        "Prüfen Sie die Liste der Nicht-Ziele bei jedem Check-in. Wenn eine neue Anfrage eintrifft, kommt sie auf die Liste für Version zwei, sofern nicht etwas anderes von Version eins herunterkommt. Dieser Tausch ist die Disziplin, die ein Projekt pünktlich hält. Teams, die ihn überspringen, enden mit einer langen Liste halbfertiger Funktionen und einem Startdatum, dem niemand glaubt."
+      ]
+    },
+    {
+      "heading": "Testen Sie den Umfang mit einem Durchlauf, bevor Sie bauen",
+      "paragraphs": [
+        "Bevor irgendein Code geschrieben wird, gehen Sie Version eins durch, wie ein Nutzer es tun würde. Klicken Sie sich durch einen einfachen Prototyp oder sogar eine Reihe von Bildschirmen, die auf Papier gezeichnet sind. Buchen Sie die Dienstleistung, bestätigen Sie sie, stornieren Sie sie und prüfen Sie, was der Admin sieht. Der Durchlauf findet die fehlenden Schritte, die eine Funktionsliste versteckt: die Bestätigungsnachricht, den Fehler, wenn ein Zeitfenster voll ist, die E-Mail, die der Kunde erhält.",
+        "Beheben Sie diese Lücken im Umfang, nicht während des Baus. Ein fehlender Schritt, der in einem Durchlauf gefunden wird, kostet eine Stunde. Derselbe Schritt, der nach dem Start gefunden wird, kostet einen Neubau des Ablaufs. Der Durchlauf gibt außerdem dem ganzen Team dasselbe Bild davon, was ausliefert, was Argumente über den Umfang später stoppt."
+      ]
+    }
+  ],
+  "title": "Wie man eine maßgeschneiderte Web-App abgrenzt, damit Version eins ausliefert",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

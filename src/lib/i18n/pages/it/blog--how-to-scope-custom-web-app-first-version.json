@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech progetta e costruisce piattaforme personalizzate per aziende di servizi, da portali clienti a strumenti di prenotazione e preventivi, iniziando con una versione uno che viene distribuita in tempo. Se il tuo team ha un lungo elenco di funzioni e nessuna data di lancio, una sessione di definizione dell'ambito è un punto di partenza pratico.",
+    "title": "Definisci una versione uno che viene distribuita in tempo"
+  },
+  "description": "Un'app web personalizzata viene distribuita in tempo quando la versione uno è piccola e specifica. Come definire l'ambito della prima versione, decidere cosa lasciare fuori e mantenere onesta la costruzione.",
+  "faqs": [
+    {
+      "a": "Abbastanza piccola che il team possa descriverla in un paragrafo e costruirla in settimane, non mesi. Se la versione uno ha bisogno di un lungo documento per essere spiegata, probabilmente sono due versioni che fingono di essere una.",
+      "q": "Quanto piccola dovrebbe essere la versione uno?"
+    },
+    {
+      "a": "Mostra lo scambio in tempo e costi, non in argomentazioni. Una versione con tutto richiede questo tempo e costa questo. Una versione con il compito centrale richiede questo tempo e costa questo. La maggior parte dei clienti sceglie la versione più piccola una volta che lo scambio è concreto.",
+      "q": "E se il cliente insiste su ogni funzione nella versione uno?"
+    },
+    {
+      "a": "Solo le funzioni amministrative di cui il lancio ha bisogno: vedere prenotazioni o ordini, confermarli e contattare il cliente. Un sistema amministrativo completo con ruoli, report e impostazioni è lavoro da versione due nella maggior parte dei casi.",
+      "q": "La versione uno dovrebbe includere un pannello di amministrazione?"
+    },
+    {
+      "a": "Quando uno strumento pronto fa già bene il lavoro e le differenze sono preferenze piuttosto che bisogni reali. Una costruzione personalizzata guadagna il suo costo quando il flusso di lavoro è specifico per l'attività e nessuno strumento standard vi si adatta.",
+      "q": "Quando un'app personalizzata è la scelta sbagliata?"
+    },
+    {
+      "a": "Scrivi il compito che l'app svolge in una frase dal lato dell'utente ed elenca ogni persona che la usa con l'unica cosa che deve poter fare. Testa ogni funzione proposta chiedendo chi la usa, cosa succede se manca il giorno del lancio e se può essere aggiunta dopo. Poi fissa la data di lancio, scrivi cosa la versione uno non farà e percorri l'ambito prima di costruire.",
+      "q": "Come si definisce l'ambito di un'app web personalizzata?"
+    }
+  ],
+  "heading": "Come definire l'ambito di un'app web personalizzata in modo che la prima versione venga distribuita in tempo",
+  "internalLinks": [
+    {
+      "label": "Una piattaforma di prenotazione personalizzata vs software pronto all'uso: una guida decisionale per aziende di servizi",
+      "to": "/blog/custom-booking-platform-vs-off-the-shelf-software"
+    },
+    {
+      "label": "Un portale clienti che i clienti usano davvero: cosa includere nella versione uno",
+      "to": "/blog/customer-portal-customers-actually-use"
+    }
+  ],
+  "intro": "Un'app web personalizzata viene distribuita in tempo quando la versione uno è piccola e specifica. Come definire l'ambito della prima versione, decidere cosa lasciare fuori e mantenere onesta la costruzione.",
+  "keyTakeaways": [
+    "La versione uno dovrebbe risolvere bene un compito. Tutto il resto è versione due.",
+    "Un ambito scritto come compiti dell'utente, non funzioni, è più facile da tagliare e più facile da testare.",
+    "Ogni funzione nella versione uno ha bisogno di un proprietario, un motivo e un modo per sapere che funziona.",
+    "Una data fissa con un ambito più piccolo batte un ambito fisso con una data che si sposta.",
+    "Scrivi cosa la versione uno NON farà. Quell'elenco protegge la scadenza."
+  ],
+  "keywords": [
+    "come definire l'ambito di un'app web personalizzata",
+    "versione uno app web personalizzata",
+    "guida definizione ambito app web",
+    "prima versione app personalizzata",
+    "Pixel2Tech piattaforme personalizzate"
+  ],
+  "kind": "article",
+  "nav": "Come definire l'ambito di un'app web personalizzata in modo che la prima versione venga distribuita in tempo",
+  "path": "/blog/how-to-scope-custom-web-app-first-version",
+  "sections": [
+    {
+      "heading": "Descrivi il compito, non le funzioni",
+      "paragraphs": [
+        "La maggior parte delle app web personalizzate non fallisce perché la costruzione era difficile. Fallisce perché la versione uno ha cercato di fare tutto. Un portale clienti, uno strumento di prenotazione o un calcolatore di preventivi che viene distribuito in otto settimane batte un sistema perfetto che non viene distribuito mai. Definire l'ambito è il lavoro di decidere cosa la versione uno deve fare, cosa può aspettare e cosa non dovrebbe mai fare. Questa guida mostra come prendere quelle decisioni prima che la costruzione inizi.",
+        "Inizia scrivendo il compito che l'app svolge, in una frase, dal lato dell'utente. \"Un cliente prenota un servizio, paga un deposito e riceve una conferma, senza chiamarci.\" Quella frase è l'ambito. Qualsiasi funzione che non la serve è una candidata per la versione due. Le funzioni scritte come un elenco, senza il compito allegato, crescono senza limite, perché ogni funzione sembra utile da sola.",
+        "Elenca le persone che usano l'app e l'unica cosa che ciascuna deve poter fare. Un cliente prenota. Un membro del personale conferma. Un amministratore vede le prenotazioni del giorno. Se una persona non ha un compito chiaro nella versione uno, non è un utente della versione uno. Sembra ovvio, ma la maggior parte degli ambiti gonfiati deriva dall'aggiungere utenti e i loro desideri prima che il primo utente sia servito. Per una guida decisionale su personalizzato vs pronto all'uso, leggi [Una piattaforma di prenotazione personalizzata vs software pronto all'uso](/blog/custom-booking-platform-vs-off-the-shelf-software)."
+      ]
+    },
+    {
+      "heading": "Taglia con un semplice test per ogni funzione",
+      "paragraphs": [
+        "Prendi ogni funzione proposta e fai tre domande. Chi la usa, e quanto spesso? Cosa succede se manca il giorno del lancio? Può essere aggiunta dopo senza ricostruire l'app? Se una funzione è usata raramente, se il lancio funziona senza di essa e se può essere aggiunta dopo, appartiene alla versione due. Report, impostazioni amministrative, notifiche extra e filtri facoltativi di solito falliscono questo test. Sembrano essenziali in una riunione e raramente mancano nel primo mese.",
+        "Sii onesto sulle funzioni che riguardano davvero il comfort, non il bisogno. Una dashboard con dieci grafici sembra impressionante in una demo e viene ignorata nell'uso quotidiano. Un numero che il team controlla ogni mattina vale più di dieci che non aprono mai. Taglia presto le funzioni comode, mentre tagliare è economico. Tagliarle a metà costruzione costa tempo due volte: una per costruirle, una per rimuoverle."
+      ]
+    },
+    {
+      "heading": "Fissa la data, poi adatta l'ambito a essa",
+      "paragraphs": [
+        "Scegli una data di lancio che conta, una stagione, una campagna o l'inizio di un contratto, e adatta l'ambito a quella data. Una data fissa forza decisioni oneste. Un ambito che continua a crescere mentre la data continua a spostarsi è il modo in cui i progetti arrivano con sei mesi di ritardo. Quando la data è fissa, il team si pone la domanda giusta: cosa deve funzionare il primo giorno e cosa può onestamente aspettare?",
+        "Concorda la data con le persone che useranno l'app, non solo con le persone che la costruiscono. Gli utenti accettano una prima versione più piccola quando conoscono la data e sanno cosa viene dopo. Non accettano una versione più piccola che scoprono il giorno del lancio. Condividi apertamente l'elenco della versione uno e l'elenco della versione due, e ottieni l'accordo per iscritto prima che la costruzione inizi."
+      ]
+    },
+    {
+      "heading": "Scrivi cosa la versione uno NON farà",
+      "paragraphs": [
+        "La pagina più utile in un documento di ambito è l'elenco delle cose che la versione uno non farà. Ferma le aggiunte silenziose che si insinuano durante la costruzione: un campo in più su un modulo, un'e-mail in più, un report in più. Ogni aggiunta sembra piccola da sola. Insieme spostano il lancio di settimane.",
+        "Rivedi l'elenco delle cose da non fare a ogni controllo. Se arriva una nuova richiesta, va nell'elenco della versione due a meno che qualcos'altro non esca dalla versione uno. Quello scambio è la disciplina che mantiene un progetto in tempo. I team che lo saltano finiscono con un lungo elenco di funzioni mezze finite e una data di lancio a cui nessuno crede."
+      ]
+    },
+    {
+      "heading": "Testa l'ambito con un percorso prima di costruire",
+      "paragraphs": [
+        "Prima che venga scritto qualsiasi codice, percorri la versione uno come farebbe un utente. Clicca attraverso un semplice prototipo o persino un insieme di schermate disegnate su carta. Prenota il servizio, confermalo, cancellalo e controlla cosa vede l'amministratore. Il percorso trova i passaggi mancanti che un elenco di funzioni nasconde: il messaggio di conferma, l'errore quando uno slot è pieno, l'e-mail che riceve il cliente.",
+        "Correggi quelle lacune nell'ambito, non durante la costruzione. Un passaggio mancante trovato in un percorso costa un'ora. Lo stesso passaggio trovato dopo il lancio costa una ricostruzione del flusso. Il percorso dà anche a tutto il team la stessa immagine di ciò che viene distribuito, che è ciò che ferma le discussioni sull'ambito in seguito."
+      ]
+    }
+  ],
+  "title": "Come definire l'ambito di un'app web personalizzata in modo che la versione uno venga distribuita",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

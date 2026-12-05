@@ -1,0 +1,281 @@
+{
+  "cta": {
+    "body": "Dites-nous quel CRM ou logiciel de cabinet vous utilisez. Pixel2Tech cartographiera un flux d'avis rythmé déclenché par les travaux terminés, avec des plafonds quotidiens, un suivi et un interrupteur de pause, et vérifiera le texte par rapport à la politique d'avis de Google.",
+    "title": "Vous voulez des demandes d'avis qui ne déclenchent jamais le filtre anti-spam de Google ?"
+  },
+  "description": "Google met désormais en pause les nouveaux avis quand il détecte un pic d'avis spam. Pourquoi les campagnes authentiques déclenchent le filtre et comment automatiser des demandes d'avis rythmées.",
+  "faqs": [
+    {
+      "a": "Google envoie un e-mail aux propriétaires quand il détecte un pic d'avis spam sur un profil. Il supprime les avis qu'il signale et met temporairement en pause les nouvelles notes, avis et contributions jusqu'à ce qu'il considère le risque atténué, ce qui, selon lui, prend généralement quelques jours. Google n'a pas publié quel volume compte comme un pic.",
+      "q": "Pourquoi Google a-t-il mis en pause les avis sur mon profil d'entreprise ?"
+    },
+    {
+      "a": "L'e-mail dit que la pause est généralement levée en quelques jours. Google n'a pas publié de durée exacte. Arrêtez les demandes d'avis sortantes pendant ce temps pour que la nouvelle activité n'ajoute pas au schéma.",
+      "q": "Combien de temps dure une pause des avis Google ?"
+    },
+    {
+      "a": "L'e-mail dit que si vous croyez que des avis légitimes ont été supprimés par erreur, vous pouvez demander un réexamen. Gardez une trace des clients qui les ont laissés et de quand ils ont été servis, et ne demandez pas à ces clients de publier à nouveau tout de suite.",
+      "q": "Puis-je récupérer des avis légitimes après que Google les a supprimés ?"
+    },
+    {
+      "a": "Non. Google encourage les entreprises à rappeler aux clients de laisser des avis et à partager un lien d'avis ou un code QR. Ce qu'il interdit est d'offrir des incitations, de ne demander qu'aux clients satisfaits, de fixer des quotas au personnel, de demander un contenu précis et de faire pression sur les gens pour qu'ils laissent un avis sur place.",
+      "q": "Est-ce contraire aux règles de Google de demander des avis aux clients ?"
+    },
+    {
+      "a": "Google n'a pas publié de limite. Un plafond sensé est proche de votre nombre normal de travaux terminés ou de rendez-vous par jour, pour que l'activité d'avis suive votre vraie entreprise au lieu d'arriver par rafales.",
+      "q": "Combien de demandes d'avis puis-je envoyer par jour ?"
+    },
+    {
+      "a": "Ne payez pas et ne vous engagez pas. Capturez les demandes avec les dates et les détails de l'expéditeur, signalez l'incident via le formulaire de signalement d'extorsion pour les commerçants de Google et signalez les avis eux-mêmes via l'outil de gestion des avis.",
+      "q": "Que devrais-je faire si quelqu'un demande de l'argent pour supprimer de faux avis ?"
+    }
+  ],
+  "heading": "Avis Google en pause ? Comment demander sans signalements de spam",
+  "internalLinks": [
+    { "label": "Services d'automatisation et de CRM", "to": "/services/automation-and-crm" },
+    {
+      "label": "Services de SEO et de croissance dans la recherche",
+      "to": "/services/seo-and-search-growth"
+    },
+    { "label": "Comment automatiser le suivi des leads", "to": "/blog/automate-lead-follow-up" },
+    {
+      "label": "Fiches de praticiens Google Business Profile",
+      "to": "/blog/google-business-profile-practitioner-listings"
+    },
+    { "label": "Combien coûte l'automatisation n8n", "to": "/blog/n8n-automation-cost" }
+  ],
+  "intro": "Google met désormais en pause les nouveaux avis quand il détecte un pic d'avis spam. Pourquoi les campagnes authentiques déclenchent le filtre et comment automatiser des demandes d'avis rythmées.",
+  "keyTakeaways": [
+    "Depuis au moins le 22 septembre 2026, Google envoie un e-mail à certains propriétaires de profils d'entreprise disant qu'il a détecté un pic d'avis spam, les a supprimés et a mis en pause les nouvelles notes, avis et contributions, généralement pour quelques jours.",
+    "Google n'a pas publié ce qui compte comme un pic. Un envoi en une journée à toute votre liste de clients produit le type de rafale soudaine qu'un système anti-spam est conçu pour attraper, donc il comporte désormais un risque réel.",
+    "Si vous avez reçu l'e-mail, arrêtez les demandes d'avis sortantes jusqu'à la levée de la pause, puis utilisez le lien de demande de réexamen dans l'e-mail pour tout avis authentique que vous croyez supprimé par erreur.",
+    "La configuration plus sûre est un flux CRM qui demande à chaque client une fois, peu après un travail terminé ou un rendez-vous honoré, avec un plafond quotidien et un suivi. N'offrez jamais d'incitations et n'envoyez pas seulement les clients heureux.",
+    "Pour les attaques de faux avis une étoile ou les demandes d'extorsion, ne payez pas et ne vous engagez pas. Signalez les avis via l'outil de gestion des avis et utilisez le formulaire de signalement d'extorsion pour les commerçants de Google."
+  ],
+  "keywords": [
+    "avis google en pause",
+    "pic d'avis spam google business profile",
+    "google a supprimé des avis légitimes",
+    "comment demander des avis google sans être signalé",
+    "crm de demande d'avis automatisée",
+    "arnaque d'extorsion d'avis google",
+    "politique d'avis google incitations filtrage des avis"
+  ],
+  "kind": "article",
+  "nav": "Avis Google en pause ? Comment demander sans signalements de spam",
+  "path": "/blog/google-reviews-paused-spam-filter",
+  "sections": [
+    {
+      "definition": "Avis Google en pause signifie que Google a détecté ce qu'il considère comme un pic d'avis spam sur votre profil d'entreprise, a supprimé les avis signalés et a temporairement arrêté les nouvelles notes, avis et contributions. Les propriétaires reçoivent un e-mail intitulé « Protéger votre profil d'entreprise contre les avis spam ». Google dit que la pause se lève généralement en quelques jours.",
+      "heading": "Que signifie le fait que Google mette vos avis en pause ?",
+      "paragraphs": [
+        "Search Engine Roundtable a signalé les e-mails le 22 septembre 2026. Le message dit aux propriétaires que Google a détecté un pic d'avis spam, les a supprimés pour qu'ils n'affectent pas la note, et a mis en pause les nouvelles contributions jusqu'à ce que le risque soit atténué. Il ajoute qu'aucune action n'est requise, et que si vous croyez que des avis légitimes ont été supprimés par erreur, vous pouvez demander un réexamen.",
+        "Deux choses restent inconnues. Google n'a pas publié le seuil qui déclenche une pause, et au moment de l'écriture, nous n'avons pas trouvé de page d'aide Google qui documente la fonctionnalité. Ce que nous savons vient de l'e-mail lui-même.",
+        "Pour la plupart des entreprises, quelques jours sans nouveaux avis sont un inconvénient. Pour un cabinet dentaire ou une entreprise de toiture qui vient de lancer une campagne d'avis, cela peut anéantir la semaine que la campagne devait rentabiliser, et cela peut emporter de vrais avis avec elle."
+      ]
+    },
+    {
+      "bullets": [
+        "Envois en masse à une ancienne liste. Des clients d'il y a trois ans qui laissent soudainement un avis le même après-midi ne ressemblent pas à une activité normale.",
+        "Rafales d'un jour. Les campagnes du jour de lancement, les concours « semaine des avis » pour le personnel et les envois des fêtes compressent tous les avis dans une fenêtre étroite.",
+        "Avis publiés depuis un seul endroit. Une tablette au bureau ou un code QR à l'accueil à la caisse signifie de nombreux avis depuis le même appareil et le même réseau. La politique de Google dit aussi que les entreprises ne devraient pas exiger ou faire pression sur les gens pour qu'ils laissent des avis pendant qu'ils sont sur place.",
+        "Quotas du personnel. La politique de Google sur les faux engagements mentionne spécifiquement les commerçants demandant au personnel de solliciter un certain nombre d'avis."
+      ],
+      "definition": "Un filtre anti-spam voit des schémas, pas des intentions. Une campagne qui envoie une demande à chaque ancien client le même jour crée la même rafale soudaine d'avis qu'une ferme d'avis payés.",
+      "heading": "Pourquoi une campagne d'avis authentique peut-elle déclencher le filtre anti-spam ?",
+      "paragraphs": [
+        "Le spam d'avis a une forme : un profil qui reçoit normalement une poignée d'avis par mois en reçoit soudainement des dizaines en un jour ou deux. C'est aussi ce qui se passe quand un responsable de bureau exporte 2 000 e-mails de patients et envoie un message « Dites-nous comment ça s'est passé » à 9 h un mardi.",
+        "Un commentateur sur l'article de Search Engine Roundtable a soulevé la même inquiétude au sujet des nouveaux emplacements qui recueillent un flux régulier d'avis. Google n'a pas dit comment il sépare les deux, donc l'hypothèse la plus sûre est que le volume et le moment comptent tous les deux. Voici les habitudes de campagne que nous retirerions en premier :"
+      ]
+    },
+    {
+      "definition": "Mettez en pause toute demande d'avis sortante, laissez le profil se calmer, puis demandez à Google de revérifier tout avis authentique qui a disparu.",
+      "heading": "Que devriez-vous faire si vous avez reçu l'e-mail de spam d'avis Google ?",
+      "paragraphs": [
+        "Commencez par éteindre tout ce qui envoie encore : SMS d'avis automatisés, séquences d'e-mails, scripts du personnel et cartes QR imprimées à l'accueil. Envoyer plus de demandes dans un profil en pause ne gagne rien, et une nouvelle activité pendant la pause est la dernière chose que vous voulez que Google voie.",
+        "Ensuite, déterminez quels avis ont été supprimés. Comparez votre liste d'avis actuelle avec un export ou une capture d'écran récente, ou avec votre outil de surveillance des avis si vous en utilisez un. Si les avis supprimés venaient de vrais clients, utilisez l'option de demande de réexamen dans l'e-mail de Google et gardez une liste de ces clients et de leurs dates de travail ou de visite au cas où vous auriez besoin de montrer que les avis étaient authentiques.",
+        "Regardez ensuite ce qui a causé le pic. Si c'était votre propre campagne, la correction est le rythme couvert ci-dessous. Si vous n'avez rien envoyé et qu'une vague d'avis inconnus est apparue, traitez-la comme une attaque et allez à la section sur les faux avis.",
+        "Ne demandez pas aux clients dont les avis ont été supprimés de publier à nouveau tout de suite. Une deuxième rafale des mêmes noms risque de sembler pire, pas mieux."
+      ]
+    },
+    {
+      "definition": "Google vous laisse demander à tout client un avis honnête. Il interdit les incitations, le fait de ne demander qu'aux clients heureux, les quotas du personnel, les avis d'initiés et la pression pour laisser un avis sur place.",
+      "heading": "Quelles demandes d'avis Google autorise-t-il, et qu'interdit-il ?",
+      "paragraphs": [
+        "La propre page d'aide de Google encourage les entreprises à rappeler aux clients de laisser des avis et à partager un lien d'avis ou un code QR. Les limites se trouvent dans la politique de contenu généré par les utilisateurs de Maps et dans le centre d'aide Google Business Profile, et les entreprises américaines ont aussi la règle de la FTC sur les faux avis, annoncée le 14 août 2024, qui interdit l'achat d'avis positifs ou négatifs, les avis d'initiés non divulgués et la suppression d'avis par des menaces ou de l'intimidation."
+      ],
+      "table": {
+        "caption": "Demandes d'avis : autorisé contre non autorisé",
+        "headers": ["Pratique", "Autorisé ?", "D'où cela vient"],
+        "rows": [
+          [
+            "Demander à chaque client un avis honnête par SMS ou e-mail",
+            "Oui",
+            "Google encourage à rappeler aux clients et à partager un lien d'avis ou un code QR"
+          ],
+          [
+            "Réductions, cartes-cadeaux ou participations à un tirage pour laisser un avis",
+            "Non",
+            "Google qualifie les incitations de contenu faux et trompeur ; la règle de la FTC interdit de payer pour des avis d'un sentiment particulier"
+          ],
+          [
+            "Envoyer une enquête « Comment ça s'est passé ? » et ne transmettre que les répondants 5 étoiles à Google (filtrage des avis)",
+            "Non",
+            "La politique de Google interdit de solliciter sélectivement des avis positifs"
+          ],
+          [
+            "Avis de propriétaires, d'employés ou de leurs proches",
+            "Non",
+            "Google interdit le contenu en conflit d'intérêts ; la règle de la FTC vise les avis d'initiés non divulgués"
+          ],
+          [
+            "Objectifs du personnel pour le nombre d'avis recueillis",
+            "Non",
+            "Google le nomme dans sa politique sur les faux engagements"
+          ],
+          [
+            "Demander aux clients de mentionner un service ou un mot-clé",
+            "Non",
+            "Google dit que les entreprises ne devraient pas demander qu'un contenu précis soit inclus"
+          ],
+          [
+            "Menacer ou faire pression sur les auteurs d'avis pour qu'ils suppriment les avis négatifs",
+            "Non",
+            "La règle de la FTC interdit la suppression d'avis par des menaces légales ou de l'intimidation"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Déclenchez sur un événement réel. Utilisez « travail terminé », « rendez-vous honoré » ou « dossier clos », pas « contact créé ». Les absences et les annulations n'entrent jamais dans le flux.",
+        "Attendez avant d'envoyer. Un délai de quelques heures après un travail de services à domicile, ou le lendemain matin après une visite dentaire, donne au client le temps de rentrer chez lui et de se souvenir encore de la visite.",
+        "Mettez en file, puis libérez sous un plafond quotidien. Les demandes entrent dans une file et une étape programmée en envoie jusqu'à votre plafond chaque jour, réparties sur les heures de bureau. Si un samedi chargé crée 30 demandes, certaines partent dimanche et lundi.",
+        "Un suivi, puis arrêtez. Un seul rappel deux ou trois jours plus tard sur l'autre canal (e-mail après SMS, ou l'inverse) suffit. Toute personne qui clique sur le lien ou répond quitte le flux.",
+        "Demandez à chaque personne une fois. Stockez la date de demande sur le contact et sautez toute personne demandée au cours de l'année écoulée, pour que les clients réguliers ne soient pas demandés après chaque visite.",
+        "Gardez un interrupteur d'arrêt. Un champ ou un paramètre qui met en pause tous les envois vous permet d'arrêter le flux en quelques minutes si l'e-mail de Google arrive."
+      ],
+      "callout": {
+        "body": "Avant d'activer toute automatisation d'avis, nous extrayons les 90 derniers jours de travaux ou de rendez-vous terminés et les avis arrivés dans la même fenêtre. Cela nous donne le volume quotidien normal du client, et nous fixons le plafond proche de celui-ci plutôt que de deviner. Nous vérifions aussi le texte du message par rapport à la politique de Google ligne par ligne : pas de réductions, pas de filtres « si vous nous avez aimés », pas de demandes de mentionner un service. Pour les clients dentaires, de spas médicaux et juridiques, le message reste générique et ne nomme jamais un traitement ou un dossier.",
+        "title": "Depuis le studio"
+      },
+      "definition": "Un flux d'avis rythmé demande à chaque client une fois, peu après un événement de service réel, et libère les demandes à un rythme quotidien régulier au lieu de rafales.",
+      "heading": "Comment construire un flux de demande d'avis rythmé ?",
+      "paragraphs": [
+        "L'objectif est que votre activité d'avis suive votre vraie entreprise. Si vous terminez huit travaux par jour, environ huit demandes par jour partent, et les avis arrivent à un rythme qui correspond à votre calendrier. Google n'a pas publié de nombre sûr, donc le plafond est quelque chose que vous fixez à partir de votre propre historique, pas un chiffre magique.",
+        "Voici le flux que nous construirions dans la plupart des CRM :"
+      ],
+      "table": {
+        "caption": "Avant et après : passer d'une rafale à un flux rythmé",
+        "headers": ["Paramètre", "Campagne en rafale", "Flux CRM rythmé"],
+        "rows": [
+          [
+            "Qui est demandé",
+            "Tout le monde sur la liste",
+            "Clients avec un travail terminé ou une visite honorée"
+          ],
+          ["Quand", "Un jour, à la même heure", "Quelques heures à un jour après le service"],
+          [
+            "Volume",
+            "Toute la liste en une fois",
+            "Plafond quotidien basé sur le volume normal de travaux"
+          ],
+          ["Suivi", "Rafales répétées", "Un rappel, puis arrêt"],
+          ["Contrôle de pause", "Aucun", "Un interrupteur arrête tous les envois"]
+        ]
+      }
+    },
+    {
+      "definition": "Tout système qui sait quand un travail ou un rendez-vous s'est terminé peut déclencher la demande ; la différence est le contrôle qu'il vous donne sur le moment et le volume.",
+      "heading": "Quels outils peuvent exécuter des demandes d'avis rythmées ?",
+      "paragraphs": [
+        "Commencez par le système qui enregistre déjà l'événement de service. Ajouter une application d'avis séparée qui fonctionne à partir d'un téléversement CSV recrée le problème de l'envoi par lots."
+      ],
+      "subsections": [
+        {
+          "heading": "HubSpot",
+          "paragraphs": [
+            "Un flux de travail peut inscrire un contact quand une affaire passe à une étape gagnée ou terminée, attendre, puis envoyer l'e-mail d'avis. Pour les plafonds quotidiens, vous aurez généralement besoin d'une propriété de file et d'une étape programmée, car un flux simple envoie dès que les contacts se qualifient."
+          ]
+        },
+        {
+          "heading": "HighLevel",
+          "paragraphs": [
+            "HighLevel a une action de flux de travail de demande d'avis avec des options SMS et e-mail, et sa propre documentation d'aide utilise « Rendez-vous terminé » comme exemple de déclencheur. Ses paramètres de réputation vous permettent de fixer un délai initial et un nombre limité de suivis."
+          ]
+        },
+        {
+          "heading": "Logiciels de gestion de cabinet et de services sur le terrain",
+          "paragraphs": [
+            "De nombreuses plateformes dentaires, de spas médicaux et de services à domicile incluent une fonctionnalité intégrée de demande d'avis. Elle a les meilleures données de déclenchement, car elle sait qui s'est réellement présenté. Vérifiez si elle vous permet de fixer un délai et de limiter le volume ; certaines envoient à tout le monde dès qu'une visite se termine."
+          ]
+        },
+        {
+          "heading": "n8n ou un autre outil de flux de travail",
+          "paragraphs": [
+            "Quand les données de service se trouvent dans un système et la messagerie dans un autre, un outil de flux de travail comme n8n peut les connecter : un webhook ou un sondage récupère les travaux terminés, une table de file les garde, et un déclencheur programmé libère un lot plafonné chaque heure. Nous détaillons les coûts d'hébergement et de construction dans notre article sur [combien coûte l'automatisation n8n](/blog/n8n-automation-cost)."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Recueillez les preuves. Capturez chaque message demandant un paiement, y compris la date, l'heure et l'expéditeur, qu'il soit venu par e-mail, WhatsApp, Telegram ou une autre application. Sauvegardez les liens vers les avis suspects et notez quand ils sont apparus.",
+        "Signalez la demande. Le centre d'aide de Google renvoie vers un formulaire de signalement d'extorsion pour les commerçants pour ces cas, et Google dit qu'il enquête et vous envoie le résultat par e-mail.",
+        "Signalez les avis. Signalez chacun depuis votre profil d'entreprise ou via l'outil de gestion des avis, qui affiche un statut comme « Décision en attente » ou « Signalement examiné - aucune violation de politique ». Si un avis reste en ligne, l'outil permet un appel unique."
+      ],
+      "definition": "Signalez les avis via les outils de Google, signalez toute demande d'argent via le formulaire d'extorsion pour les commerçants de Google, et ne payez pas ni ne répondez à l'attaquant.",
+      "heading": "Comment gérer les faux avis et les attaques d'extorsion ?",
+      "paragraphs": [
+        "Google décrit l'extorsion d'avis comme une augmentation soudaine d'avis 1 étoile et 2 étoiles suivie de quelqu'un demandant de l'argent, des biens ou des services pour les supprimer. Ses conseils sont directs : ne vous engagez pas avec les personnes derrière cela et ne les payez pas, car payer peut encourager d'autres tentatives et ne garantit pas la suppression.",
+        "La réponse comporte trois parties :"
+      ],
+      "subsections": [
+        {
+          "heading": "N'enterrez pas l'attaque avec une campagne d'avis",
+          "paragraphs": [
+            "L'instinct est de demander à chaque client heureux de publier en une fois pour repousser les avis une étoile vers le bas. Avec la nouvelle détection de pics, c'est le geste le plus susceptible de mettre votre profil en pause au milieu d'une attaque. Gardez votre flux rythmé à son rythme normal et laissez les signalements travailler.",
+            "Répondez publiquement seulement si vous pouvez le faire brièvement et calmement, et ne confirmez jamais qu'un auteur d'avis est un patient ou un client. Google met aussi en garde contre le signalement d'avis simplement parce que vous n'êtes pas d'accord avec eux, donc réservez les signalements aux violations claires de politique."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Demandez de l'aide quand vos données de service et votre messagerie vivent dans des systèmes différents, quand vous gérez plusieurs emplacements, ou quand une pause ou une attaque s'est déjà produite une fois.",
+      "heading": "Quand devriez-vous demander de l'aide pour automatiser les avis en toute sécurité ?",
+      "paragraphs": [
+        "Une entreprise à un seul emplacement avec un système de gestion de cabinet qui soutient les délais peut souvent configurer cela en un après-midi. Cela devient plus difficile quand les travaux se terminent dans une application de services sur le terrain, que les contacts vivent dans un CRM, que les SMS passent par un troisième outil, et que chaque emplacement a son propre profil d'entreprise, comme les profils de praticiens séparés que nous avons couverts dans notre guide sur les [fiches de praticiens Google Business Profile](/blog/google-business-profile-practitioner-listings).",
+        "Pixel2Tech construit ce type d'automatisation pour les cabinets dentaires, cabinets d'avocats, spas médicaux et entreprises de services à domicile américains via notre travail d'[automatisation et de CRM](/services/automation-and-crm) : des déclencheurs liés aux travaux terminés, des files avec plafonds quotidiens, un suivi et un interrupteur de pause. La demande d'avis se place généralement à côté du reste de votre messagerie post-travail, que nous couvrons dans [comment automatiser le suivi des leads](/blog/automate-lead-follow-up). Si les avis font partie d'une campagne plus large de classement local, notre équipe SEO gère aussi le côté profil d'entreprise."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-business-profiles-spike-in-spam-reviews-42123.html",
+      "label": "Search Engine Roundtable : notifications par e-mail des profils d'entreprise Google pour la détection d'un pic d'avis spam (22 septembre 2026)"
+    },
+    {
+      "href": "https://support.google.com/contributionpolicy/answer/7400114",
+      "label": "Google : politique de contenu généré par les utilisateurs de Maps, contenu interdit et restreint"
+    },
+    {
+      "href": "https://support.google.com/business/answer/3474122",
+      "label": "Aide Google Business Profile : conseils pour obtenir plus d'avis"
+    },
+    {
+      "href": "https://support.google.com/business/answer/4596773",
+      "label": "Aide Google Business Profile : signaler les avis inappropriés"
+    },
+    {
+      "href": "https://support.google.com/business/answer/16404809",
+      "label": "Aide Google Business Profile : signaler les arnaques d'extorsion d'avis négatifs"
+    },
+    {
+      "href": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+      "label": "FTC : règle finale interdisant les faux avis et témoignages (14 août 2024)"
+    }
+  ],
+  "title": "Avis Google en pause ? Comment demander sans signalements de spam",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

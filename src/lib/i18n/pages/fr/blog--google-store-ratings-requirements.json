@@ -1,0 +1,316 @@
+{
+  "cta": {
+    "body": "Envoyez-nous l'URL de votre boutique. Nous vérifierons votre nombre d'avis américains et ce qui expire dans les six prochains mois, confirmerons que votre application d'avis alimente les notes de boutique Google, et configurerons un flux d'avis Klaviyo ou SMS rythmé sur la livraison.",
+    "title": "Découvrez si vos étoiles de vendeur survivent à la saison des fêtes"
+  },
+  "description": "Les exigences des notes de boutique Google : environ 100 avis, une moyenne de 3,5 étoiles pour les annonces et une fenêtre de 24 mois. Comment les marques Shopify gardent des étoiles sur les annonces Shopping.",
+  "faqs": [
+    {
+      "a": "La page d'aide des notes de boutique de Google dit qu'un commerçant a généralement besoin d'au moins 100 avis éligibles et uniques pour que Google calcule une note fiable. Les avis doivent être post-exécution, provenir des 24 derniers mois et provenir de clients du pays où la note est affichée. La page d'aide de Google Ads dit que la plupart des commerçants obtiennent une note après avoir recueilli 100 avis éligibles ou plus.",
+      "q": "Combien d'avis faut-il pour les notes de boutique Google ?"
+    },
+    {
+      "a": "Pour les annonces textuelles et Shopping payantes, Google dit que votre boutique doit maintenir un score composite moyen d'au moins 3,5 sur 5 étoiles. Si votre moyenne tombe sous 3,5, les notes de boutique cessent de s'afficher sur vos annonces jusqu'à ce qu'elle se rétablisse, même si votre boutique peut encore avoir une note ailleurs.",
+      "q": "Quelle note en étoiles faut-il pour que les étoiles s'affichent sur les annonces Google Shopping ?"
+    },
+    {
+      "a": "Les causes courantes sont une moyenne inférieure à 3,5, ou un nombre tombé sous environ 100 à mesure que les anciens avis sortaient de la fenêtre de 24 mois. Une autre est que la plupart de vos avis proviennent de clients en dehors du pays que vos annonces ciblent, car les notes sont calculées par pays. Vérifiez google.com/storepages avec votre domaine et le paramètre c pour le pays, puis vérifiez la page Qualité de la boutique dans Merchant Center.",
+      "q": "Pourquoi mes notes de boutique ont-elles disparu de Google Ads ?"
+    },
+    {
+      "a": "Pas par eux-mêmes. Les avis produits alimentent le programme séparé de notes de produits de Google, qui nécessite au moins 50 avis sur vos produits. Les notes de boutique nécessitent des avis post-achat de votre boutique, recueillis via Google Customer Reviews ou un partenaire d'avis approuvé comme Yotpo, Trustpilot, Feefo ou Bazaarvoice.",
+      "q": "Les avis produits Shopify comptent-ils pour les notes de boutique Google ?"
+    },
+    {
+      "a": "Non. Les conseils de la FTC disent que demander seulement aux clients que vous attendez heureux de laisser des avis serait trompeur si cela fausse substantiellement la favorabilité des avis. Ils disent aussi que vous ne pouvez pas rendre une incitation dépendante d'un avis positif. Demandez à chaque client, et offrez un lien d'assistance à côté du lien d'avis pour que les personnes ayant des problèmes puissent les faire corriger.",
+      "q": "Puis-je envoyer seulement les clients heureux laisser un avis ?"
+    }
+  ],
+  "heading": "Exigences des notes de boutique Google : 100 avis, 3,5 étoiles",
+  "internalLinks": [
+    {
+      "label": "Services de médias sociaux et de marketing par e-mail",
+      "to": "/services/social-media-and-email"
+    },
+    { "label": "Développement WordPress et Shopify", "to": "/services/wordpress-and-shopify" },
+    { "label": "Services d'automatisation et de CRM", "to": "/services/automation-and-crm" },
+    {
+      "label": "Le flux Klaviyo ne se déclenche pas sur Shopify ? Une liste de contrôle pour le corriger",
+      "to": "/blog/klaviyo-flows-not-triggering-shopify"
+    },
+    {
+      "label": "Problèmes Shopify courants et comment les corriger",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    }
+  ],
+  "intro": "Les exigences des notes de boutique Google : environ 100 avis, une moyenne de 3,5 étoiles pour les annonces et une fenêtre de 24 mois. Comment les marques Shopify gardent des étoiles sur les annonces Shopping.",
+  "keyTakeaways": [
+    "La page d'aide des notes de boutique de Google liste désormais des exigences explicites : une boutique a généralement besoin d'au moins 100 avis éligibles et uniques, et les annonces textuelles et Shopping payantes n'affichent des étoiles que tant que la moyenne est d'au moins 3,5 sur 5.",
+    "Seuls les avis d'une fenêtre glissante de 24 mois comptent, et les notes sont calculées séparément pour chaque pays. Pour une boutique américaine, seuls les avis des clients américains comptent pour la note américaine.",
+    "Les avis expirant de la fenêtre peuvent silencieusement pousser une boutique sous 100. Les avis des fêtes de fin 2024 sortent entre octobre et décembre 2026, ce qui est en plein milieu du quatrième trimestre.",
+    "Seuls les avis post-exécution comptent. Ils proviennent de Google Customer Reviews ou d'un partenaire d'avis approuvé comme Yotpo, Trustpilot, Feefo ou Bazaarvoice. Les avis produits seuls ne construisent pas une note de boutique.",
+    "La correction durable est une demande d'avis rythmée sur la livraison, envoyée à chaque client, plus la correction des problèmes d'expédition et d'assistance derrière les notes basses."
+  ],
+  "keywords": [
+    "exigences des notes de boutique google",
+    "notes de vendeur google 100 avis",
+    "notes de boutique 3,5 étoiles annonces shopping",
+    "fenêtre de 24 mois des notes de boutique google",
+    "avis clients google shopify",
+    "flux de demande d'avis klaviyo",
+    "notes de vendeur shopify google ads"
+  ],
+  "kind": "article",
+  "nav": "Exigences des notes de boutique Google : 100 avis, 3,5 étoiles",
+  "path": "/blog/google-store-ratings-requirements",
+  "sections": [
+    {
+      "definition": "Les exigences des notes de boutique de Google disent qu'une boutique a généralement besoin d'au moins 100 avis post-achat éligibles et uniques. Ces avis sont comptés sur une fenêtre glissante de 24 mois et calculés séparément pour chaque pays. Les étoiles s'affichent sur les annonces textuelles et Shopping payantes seulement tant que la moyenne reste à 3,5 ou plus.",
+      "heading": "Qu'a publié Google sur les exigences des notes de boutique ?",
+      "paragraphs": [
+        "Le 22 septembre 2026, Search Engine Roundtable a signalé que Google avait ajouté une section d'exigences à sa page d'aide Merchant Center sur les notes de boutique environ une semaine plus tôt. La plupart des autres modifications de la page ont simplement déplacé le contenu existant. La nouvelle section est la partie qui compte, car pour la première fois les règles sont au même endroit, en chiffres simples.",
+        "Voici ce que dit la [vue d'ensemble des notes de boutique](https://support.google.com/merchants/answer/190657) mise à jour :"
+      ],
+      "table": {
+        "caption": "Exigences des notes de boutique Google, telles que documentées en septembre 2026",
+        "headers": [
+          "Exigence",
+          "Ce que dit Google",
+          "Ce que cela signifie pour une marque Shopify"
+        ],
+        "rows": [
+          [
+            "Volume d'avis",
+            "Un commerçant a généralement besoin d'au moins 100 avis éligibles et uniques",
+            "Traitez 100 comme le plancher, pas l'objectif. Google l'appelle un guide général, pas un interrupteur."
+          ],
+          [
+            "Score pour les annonces",
+            "Un score composite moyen d'au moins 3,5 sur 5 pour les annonces textuelles et Shopping payantes",
+            "À 3,4 vous pouvez encore avoir une note, mais elle ne s'affichera pas sur vos annonces."
+          ],
+          [
+            "Fenêtre de temps",
+            "Avis recueillis dans une fenêtre glissante de 24 mois",
+            "Les anciens avis sortent chaque mois, donc le volume doit continuer d'arriver."
+          ],
+          [
+            "Géographie",
+            "Les notes sont calculées séparément pour chaque pays, pas mondialement",
+            "Les avis d'acheteurs canadiens ou britanniques n'aident pas vos annonces américaines."
+          ],
+          [
+            "Type d'avis",
+            "Avis post-exécution, souvent étiquetés vérifiés ou post-achat par les partenaires d'avis",
+            "Les avis recueillis avant la livraison, ou sans commande derrière eux, ne comptent pas."
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Les notes de boutique apparaissent à côté de vos annonces et de vos fiches gratuites. Google dit qu'elles augmentent le taux de clic moyen des annonces textuelles de 2 %, et vous ne payez rien de plus pour elles.",
+      "heading": "Pourquoi les étoiles de vendeur comptent-elles à l'approche du quatrième trimestre ?",
+      "paragraphs": [
+        "Les notes de boutique s'affichent à côté du nom de votre entreprise sur les annonces textuelles de recherche, les annonces Shopping, YouTube, les fiches produits gratuites et certains résultats enrichis. Quand les données sont disponibles, elles peuvent inclure un qualificatif, comme votre temps de livraison moyen. Google Ads les traite comme un actif automatisé. Vous ne les activez pas, et vous n'êtes pas facturé pour elles au-delà du coût normal d'un clic.",
+        "La [page d'aide Ads sur les notes de boutique](https://support.google.com/google-ads/answer/2375474) de Google dit que les annonces textuelles avec des notes de boutique entraînent une amélioration de 2 % du taux de clic en moyenne sur le réseau de recherche. Deux pour cent semble petit jusqu'à ce que vous l'appliquiez à un budget de novembre et décembre où chaque concurrent sur la page de résultats enchère plus fort.",
+        "Il y a aussi un problème plus aigu. Les acheteurs comparant trois annonces Shopping pour le même produit verront lesquelles ont des étoiles et lesquelles n'en ont pas. Perdre des étoiles à la mi-novembre, parce que le nombre est passé sous 100 ou que la moyenne est tombée sous 3,5, est le type de changement qui apparaît dans vos chiffres avant que quiconque dans l'équipe sache pourquoi."
+      ]
+    },
+    {
+      "bullets": [
+        "Ouvrez google.com/storepages?q=yourstore.com&c=US. Le paramètre c fixe le pays. Cela montre la note que Google détient pour votre boutique aux États-Unis, et si elle en a une du tout.",
+        "Dans Merchant Center, ouvrez la page Qualité de la boutique. Son tableau de bord peut aussi montrer l'expédition, les retours, les prix compétitifs et les options de paiement, et c'est là qu'il faut regarder en premier quand votre score change.",
+        "Dans Google Ads, ouvrez le rapport des actifs automatisés au niveau du compte. Google dit que les performances des notes de boutique ne sont rapportées que pour les annonces textuelles, donc c'est là que vous confirmez que les étoiles sont diffusées sur la recherche.",
+        "Dans votre application d'avis, exportez les avis de boutique (pas de produits) avec les dates et le pays du client. Filtrez sur les clients américains des 24 derniers mois. Ce nombre est plus proche de ce que Google compte que le total sur votre widget d'avis.",
+        "Confirmez que votre application d'avis envoie les avis de boutique à Google via un partenaire approuvé. De nombreuses applications envoient des avis produits à Google, et c'est un programme séparé."
+      ],
+      "definition": "Vérifiez votre page de boutique publique sur Google pour votre pays, puis la page Qualité de la boutique dans Merchant Center, puis comptez vos avis post-achat américains des 24 derniers mois.",
+      "heading": "Comment vérifier où se situe votre boutique ?",
+      "paragraphs": [
+        "La plupart des marques ne découvrent qu'elles ont perdu des étoiles que quand quelqu'un remarque que les annonces semblent différentes. Faites cette vérification avant que le budget des fêtes soit mis en ligne :"
+      ],
+      "subsections": [
+        {
+          "heading": "Lire le résultat",
+          "paragraphs": [
+            "Votre widget pourrait dire 1 200 avis tandis que votre nombre d'avis de boutique américains pour la fenêtre est de 130. Le premier nombre est un texte marketing. Le second est le nombre dont dépendent vos annonces du quatrième trimestre. Google note aussi que les avis ne sont pas ajoutés en temps réel, donc attendez-vous à un décalage entre un nouvel avis et un changement de votre note."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Chaque mois, les avis de plus de 24 mois sortent du calcul. Si de nouveaux avis ne les remplacent pas, le nombre peut tomber sous 100 sans aucun changement dans votre façon de fonctionner.",
+      "heading": "La falaise des 24 mois : comment les avis expirants peuvent supprimer vos étoiles",
+      "paragraphs": [
+        "C'est la partie de la nouvelle documentation que la plupart des marques manqueront. Une fenêtre glissante signifie que votre nombre d'avis se comporte comme un seau qui fuit. Les avis d'un grand lancement ou d'une forte saison des fêtes aident pendant exactement deux ans, puis partent tous en une fois.",
+        "Le moment cette année est maladroit. Fin septembre 2026, la fenêtre remonte à environ septembre 2024. Les avis de la ruée des fêtes d'octobre à décembre 2024 sortiront entre octobre et décembre 2026, les mêmes semaines où vous dépensez le plus en annonces.",
+        "Un exemple hypothétique avec des chiffres ronds montre comment cela se joue :"
+      ],
+      "subsections": [
+        {
+          "heading": "Quoi faire à ce sujet",
+          "paragraphs": [
+            "Ajoutez une colonne d'expiration à votre export d'avis : la date à laquelle chaque avis atteint 24 mois. Comptez ensuite combien partent dans chacun des six prochains mois. Si la réponse vous rapproche de 100, le flux d'avis dans les sections ci-dessous n'est pas un atout pour ce trimestre. C'est ce qui garde vos étoiles."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Boutique américaine hypothétique : comment les avis des fêtes qui vieillissent affectent le nombre",
+        "headers": [
+          "Scénario",
+          "Avis américains dans la fenêtre, sept. 2026",
+          "Sortie oct. à déc. 2026",
+          "Nouveaux avis nécessaires pour rester à 100"
+        ],
+        "rows": [
+          ["Boutique régulière", "140", "20", "Aucun"],
+          ["Boutique axée sur les fêtes", "140", "60", "Au moins 20 d'ici décembre"],
+          [
+            "Boutique qui a mis en pause les demandes d'avis en 2025",
+            "110",
+            "55",
+            "Au moins 45 d'ici décembre"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Les notes de boutique proviennent de Google Customer Reviews, de partenaires d'avis approuvés et de la propre recherche shopping de Google. Un avis sur votre propre site qui n'atteint jamais l'une de ces sources ne compte pas.",
+      "heading": "Quelles sources d'avis alimentent les notes de boutique Google ?",
+      "paragraphs": [
+        "Google liste trois sources. La première est Google Customer Reviews, un programme gratuit exploité dans Merchant Center. La deuxième est les avis shopping de partenaires soutenus et d'utilisateurs de la recherche Google. La troisième est les métriques de performance recueillies via la propre recherche shopping de Google. Google dit qu'il travaille avec plus de 30 sites d'avis indépendants, y compris Yotpo, Trustpilot, Feefo et Bazaarvoice.",
+        "Ne confondez pas les avis de boutique avec les avis produits. Le programme de [notes de produits](https://support.google.com/merchants/answer/14620705) de Google met des étoiles sur des produits individuels et nécessite au moins 50 avis sur votre catalogue. Les notes de boutique notent l'entreprise dans son ensemble : livraison, service, expérience de commande. Une application d'avis Shopify qui syndique les avis produits peut vous laisser avec des produits étoilés et une boutique sans étoiles."
+      ],
+      "subsections": [
+        {
+          "heading": "Obtenez la bonne date de livraison estimée",
+          "paragraphs": [
+            "Le [module d'adhésion](https://support.google.com/merchants/answer/14629205) de Google nécessite une estimated_delivery_date, et Google envoie l'enquête après cette date. Si votre boutique transmet une date trop optimiste, les clients sont invités à noter une commande qui n'est pas encore arrivée. C'est un moyen fiable de recueillir des avis une étoile sur un colis encore en transit."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Sources d'avis pour une boutique Shopify",
+        "headers": ["Source", "Alimente les notes de boutique ?", "Notes de configuration"],
+        "rows": [
+          [
+            "Google Customer Reviews",
+            "Oui",
+            "Adhésion sur la page de confirmation de commande ; Google envoie une enquête par e-mail après la date de livraison estimée. Sur Shopify, elle est configurée via les widgets de boutique de l'application Google & YouTube."
+          ],
+          [
+            "Partenaire d'avis approuvé (avis de boutique)",
+            "Oui, si post-achat et vérifié",
+            "Vérifiez que le partenaire est sur la liste de Google et que les avis de boutique, pas seulement les avis produits, sont syndiqués."
+          ],
+          [
+            "Application d'avis envoyant seulement des avis produits",
+            "Non, c'est les notes de produits",
+            "Utile pour les étoiles produits, mais elle ne corrigera pas une note de vendeur manquante."
+          ],
+          [
+            "Avis Google Business Profile",
+            "Non listé comme source",
+            "Bon à avoir pour la recherche locale, mais ne comptez pas dessus pour les étoiles des annonces Shopping."
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Avant de construire le flux, passez une vraie commande test et lisez la source de la page de confirmation de commande pour voir quelle date de livraison estimée reçoit l'adhésion Google Customer Reviews. Comparez-la avec les temps de transit réels de votre transporteur pour votre zone américaine la plus lente. Configurez ensuite une feuille partagée avec les avis de boutique par mois, par pays et par mois d'expiration. Mettez-la à jour le premier de chaque mois. C'est un travail de dix minutes qui vous dit trois mois à l'avance si vos étoiles sont à risque.",
+        "title": "Depuis le studio"
+      },
+      "definition": "Un bon flux d'avis demande à chaque client son expérience de commande une fois le colis arrivé, fait un suivi une fois, et donne à toute personne ayant un problème un chemin direct vers l'assistance.",
+      "heading": "Comment construire un flux d'avis post-achat dans Klaviyo ou par SMS",
+      "paragraphs": [
+        "Google Customer Reviews ne couvre que les clients qui cochent la case d'adhésion. Un flux depuis votre propre plateforme d'e-mail et de SMS atteint le reste et les envoie vers votre partenaire d'avis approuvé. Voici la structure que nous configurerions :"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Déclenchez sur la livraison, pas sur l'achat",
+          "paragraphs": [
+            "Les [conseils de flux d'avis](https://help.klaviyo.com/hc/en-us/articles/115002779391) de Klaviyo utilisent Commande exécutée comme déclencheur, avec un délai plus long que votre temps de livraison moyen ; son exemple est de 14 jours. Si votre outil d'avis peut se déclencher sur la livraison réelle, utilisez-le. Le propre produit Avis de Klaviyo, par exemple, envoie des demandes 7 jours après la livraison par défaut sur Shopify. Si le déclencheur ne se déclenche pas, parcourez notre [liste de contrôle de dépannage des flux Klaviyo](/blog/klaviyo-flows-not-triggering-shopify) avant de changer le moment."
+          ]
+        },
+        {
+          "heading": "2. Demandez au sujet de la boutique, pas seulement du produit",
+          "paragraphs": [
+            "L'e-mail devrait lier vers le formulaire d'avis de boutique de votre partenaire approuvé par Google. Demandez au sujet de la commande avec des mots simples : est-elle arrivée quand nous l'avons dit, était-elle bien emballée, avons-nous répondu à vos questions ? Un bouton, une question, pas de long préambule."
+          ]
+        },
+        {
+          "heading": "3. Un suivi, puis arrêtez",
+          "paragraphs": [
+            "Envoyez un rappel quelques jours plus tard aux clients qui n'ont pas laissé d'avis. Utilisez le SMS seulement pour les personnes qui ont adhéré aux SMS, et gardez le message court avec un seul lien. Excluez les commandes avec un retour ou un ticket d'assistance ouvert, et mettez le flux en pause pour toute commande expédiée en retard jusqu'à ce que le client l'ait eue depuis un moment."
+          ]
+        },
+        {
+          "heading": "4. Un chemin de retour qui n'est pas du filtrage d'avis",
+          "paragraphs": [
+            "Mettez un lien visible vers l'assistance dans chaque message, à côté du lien d'avis. Ce que vous ne pouvez pas faire est de demander comment s'est passée la commande puis d'envoyer seulement les clients heureux laisser un avis public. Les [questions-réponses des guides d'endossement](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) de la FTC disent que demander seulement aux clients que vous attendez heureux serait trompeur si cela fausse substantiellement les avis. La même page dit que vous ne pouvez pas rendre une réduction dépendante d'un avis positif. Demandez à tout le monde, et donnez aux clients mécontents un moyen plus rapide de faire corriger leur problème."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Affichez des estimations de livraison sur les pages produits et à la caisse qui correspondent à ce que vos transporteurs réalisent réellement, et transmettez la même date réaliste à Google Customer Reviews.",
+        "Envoyez un e-mail aux clients en premier quand une commande est retardée, avant qu'ils aient à demander.",
+        "Fixez un objectif de temps de réponse pour l'assistance et suivez-le chaque semaine pendant le quatrième trimestre.",
+        "Rendez la politique de retours facile à trouver et le processus rapide. Les retours sont l'une des métriques que le tableau de bord Qualité de la boutique peut montrer.",
+        "Répondez aux avis négatifs là où votre plateforme d'avis le permet, avec une correction plutôt qu'une excuse modèle."
+      ],
+      "definition": "Plus de demandes d'avis augmentent le nombre, mais elles n'augmentent pas la moyenne. La moyenne bouge quand les choses dont les clients se plaignent sont corrigées.",
+      "heading": "Rester au-dessus de 3,5 : corrigez les causes, pas seulement le volume",
+      "paragraphs": [
+        "Envoyer plus de demandes à une boutique avec un problème de livraison recueille surtout plus d'avis sur les livraisons en retard. Avant de mettre le flux à l'échelle, lisez chaque avis de boutique d'une et deux étoiles des six derniers mois et étiquetez chacun par cause. Livraison en retard ou inexacte, articles erronés ou endommagés, réponses lentes et friction des remboursements couvrent généralement la plupart d'entre eux.",
+        "Corrigez ensuite les causes derrière ces étiquettes :"
+      ],
+      "subsections": [
+        {
+          "heading": "Vérifiez aussi la boutique elle-même",
+          "paragraphs": [
+            "Certaines notes basses remontent au site : une page de suivi cassée, un code de réduction qui échoue à la caisse, un article en rupture de stock qui prend encore des commandes. Notre guide sur les [problèmes Shopify courants et comment les corriger](/blog/shopify-issues-and-how-to-fix-them) couvre ceux que nous voyons le plus souvent."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quand faire appel à une équipe e-mail et Shopify",
+      "paragraphs": [
+        "Vous pouvez effectuer les vérifications ci-dessus en un après-midi. Demandez de l'aide quand les chiffres montrent un écart que vous ne pouvez pas combler avec votre configuration actuelle : votre nombre d'avis américains est proche de 100 avec un gros bloc expirant ce trimestre, votre application d'avis ne syndique que les avis produits, l'adhésion Google Customer Reviews transmet la mauvaise date de livraison, ou vos flux Klaviyo ne se déclenchent pas de manière fiable.",
+        "L'[équipe e-mail et SMS](/services/social-media-and-email) de Pixel2Tech construit des flux d'avis rythmés sur la livraison dans Klaviyo et par SMS. Nos [développeurs Shopify](/services/wordpress-and-shopify) corrigent le module d'adhésion, les estimations de livraison et la configuration de l'application d'avis. Pour les marques qui veulent que le nombre mensuel et le suivi des expirations fonctionnent seuls, notre travail d'[automatisation et de CRM](/services/automation-and-crm) peut rassembler les données d'avis dans un rapport et signaler le risque avant qu'il atteigne vos annonces."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-merchant-center-google-store-ratings-42125.html",
+      "label": "Search Engine Roundtable : exigences des notes de boutique Google (22 septembre 2026)"
+    },
+    {
+      "href": "https://support.google.com/merchants/answer/190657#Requirements",
+      "label": "Aide Google Merchant Center : vue d'ensemble et exigences des notes de boutique Google"
+    },
+    {
+      "href": "https://support.google.com/google-ads/answer/2375474",
+      "label": "Aide Google Ads : à propos des notes de boutique"
+    },
+    {
+      "href": "https://support.google.com/merchants/answer/14629205",
+      "label": "Aide Google Merchant Center : intégrer le module d'adhésion à l'enquête Google Customer Reviews"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779391",
+      "label": "Centre d'aide Klaviyo : comment créer un flux d'avis produits tiers"
+    },
+    {
+      "href": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+      "label": "FTC : guides d'endossement de la FTC, ce que les gens demandent"
+    }
+  ],
+  "title": "Exigences des notes de boutique Google : 100 avis, 3,5 étoiles",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

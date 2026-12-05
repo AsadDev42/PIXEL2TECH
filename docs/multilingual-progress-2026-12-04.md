@@ -5,19 +5,19 @@
 There are 579 English source URLs: 338 non-blog URLs and 241 articles.
 English plus 9 translated languages are configured. The original 20-language objective is not complete: 10 further languages still need to be selected, configured and translated.
 
-Across the nine configured translation languages, 4041/5211 page-language combinations are present (77.5%); 1170 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
+Across the nine configured translation languages, 4185/5211 page-language combinations are present (80.3%); 1026 remain. This percentage covers the configured nine only, not the original 20-language goal. A page translated into two languages counts twice.
 
-| Language                    | Non-blog ready | Blog ready | Total ready | Missing |
-| --------------------------- | -------------: | ---------: | ----------: | ------: |
-| Spanish (es)                |        338/338 |    111/241 |         449 |     130 |
-| German (de)                 |        338/338 |    111/241 |         449 |     130 |
-| French (fr)                 |        338/338 |    111/241 |         449 |     130 |
-| Italian (it)                |        338/338 |    111/241 |         449 |     130 |
-| Dutch (nl)                  |        338/338 |    111/241 |         449 |     130 |
-| Japanese (ja)               |        338/338 |    111/241 |         449 |     130 |
-| Chinese (Hong Kong) (zh-HK) |        338/338 |    111/241 |         449 |     130 |
-| Russian (ru)                |        338/338 |    111/241 |         449 |     130 |
-| Arabic (ar)                 |        338/338 |    111/241 |         449 |     130 |
+| Language | Non-blog ready | Blog ready | Total ready | Missing |
+| --- | ---: | ---: | ---: | ---: |
+| Spanish (es) | 338/338 | 127/241 | 465 | 114 |
+| German (de) | 338/338 | 127/241 | 465 | 114 |
+| French (fr) | 338/338 | 127/241 | 465 | 114 |
+| Italian (it) | 338/338 | 127/241 | 465 | 114 |
+| Dutch (nl) | 338/338 | 127/241 | 465 | 114 |
+| Japanese (ja) | 338/338 | 127/241 | 465 | 114 |
+| Chinese (Hong Kong) (zh-HK) | 338/338 | 127/241 | 465 | 114 |
+| Russian (ru) | 338/338 | 127/241 | 465 | 114 |
+| Arabic (ar) | 338/338 | 127/241 | 465 | 114 |
 
 ## Current batch: 41 articles per language
 

@@ -1,0 +1,95 @@
+{
+  "cta": {
+    "body": "Pixel2Tech construit des plateformes sur mesure et des outils internes, y compris des bases de connaissances et des portails clients que les équipes utilisent vraiment. Si les questions répétées mangent le temps de votre équipe, une petite plateforme interne est un point de départ pratique.",
+    "title": "Donnez à votre équipe une base de connaissances qui fait gagner du temps"
+  },
+  "description": "Les mêmes questions continuent d'arriver à votre équipe parce que les réponses vivent dans la tête des gens. Une base de connaissances interne simple corrige cela.",
+  "faqs": [
+    {
+      "a": "Utilisez l'outil que votre équipe ouvre déjà chaque jour, que ce soit un wiki, un système de documents partagés ou un portail sur mesure. Le meilleur outil est celui que les gens rechercheront réellement, pas celui avec le plus de fonctionnalités.",
+      "q": "Quel outil devrions-nous utiliser pour une base de connaissances ?"
+    },
+    {
+      "a": "Assez courte pour répondre à la question en une lecture, généralement quelques paragraphes courts ou une liste numérotée d'étapes. Si une page devient longue, divisez-la en deux pages avec des titres clairs.",
+      "q": "Quelle longueur devrait avoir chaque page ?"
+    },
+    {
+      "a": "La personne qui connaît le mieux la réponse écrit le premier brouillon, et le responsable de la page la garde actuelle. Une écriture courte et simple compte plus qu'une écriture polie, car le lecteur a besoin de la réponse, pas de la prose.",
+      "q": "Qui devrait écrire les pages ?"
+    },
+    {
+      "a": "Rendez la base facile d'accès, répondez avec des liens quand une question y trouve déjà sa réponse, et ajoutez une page pour toute question posée deux fois. Les habitudes changent quand la base se révèle plus rapide que d'attendre une réponse.",
+      "q": "Et si l'équipe continue de demander dans le chat au lieu de chercher ?"
+    }
+  ],
+  "heading": "Une base de connaissances interne qui arrête les questions répétées : un guide de construction simple",
+  "internalLinks": [
+    {
+      "label": "Un suivi des leads qui ne dépend pas de la mémoire : une routine CRM simple pour les petites équipes",
+      "to": "/blog/lead-follow-up-crm-routine-small-teams"
+    },
+    {
+      "label": "Un portail client que les clients utilisent vraiment : quoi inclure en version un",
+      "to": "/blog/customer-portal-customers-actually-use"
+    }
+  ],
+  "intro": "Les mêmes questions continuent d'arriver à votre équipe parce que les réponses vivent dans la tête des gens. Une base de connaissances interne simple corrige cela.",
+  "keyTakeaways": [
+    "Une base de connaissances transforme les questions répétées en réponses consultables, pour que l'équipe cesse d'interrompre les mêmes personnes.",
+    "Commencez par les questions que votre équipe pose réellement, pas par un grand plan pour tout documenter.",
+    "Une page courte par sujet vaut mieux qu'un long document que personne ne peut consulter.",
+    "Donnez à chaque page un responsable et une date d'examen, ou les réponses deviendront silencieusement dépassées.",
+    "Lancez petit, avec les dix questions les plus posées, et faites-la grandir à partir de l'usage réel."
+  ],
+  "keywords": [
+    "base de connaissances interne",
+    "arrêter les questions répétées de l'équipe",
+    "guide de construction de base de connaissances",
+    "configuration de base de connaissances d'équipe",
+    "plateformes sur mesure Pixel2Tech"
+  ],
+  "kind": "article",
+  "nav": "Base de connaissances interne : arrêter les questions répétées",
+  "path": "/blog/internal-knowledge-base-stop-repeat-questions",
+  "sections": [
+    {
+      "heading": "Commencez par les questions que votre équipe pose réellement",
+      "paragraphs": [
+        "Chaque équipe a des questions qui sont posées encore et encore : comment gérons-nous cette demande client, où est ce fichier, quel est le processus pour cette tâche ? Quand les réponses vivent seulement dans la tête des gens, chaque nouveau membre pose les mêmes choses et chaque journée chargée interrompt la seule personne qui sait. Une base de connaissances interne corrige cela. C'est un endroit où l'équipe écrit comment les choses fonctionnent, pour que la réponse soit trouvée dans une recherche plutôt que dans un message.",
+        "Ne commencez pas par essayer de documenter toute l'entreprise. Commencez par lister les questions que l'équipe pose le plus souvent. Demandez à tout le monde de noter les questions auxquelles ils répondent plus d'une fois par semaine pendant quinze jours. La liste est généralement courte et très pratique : comment traiter un remboursement, comment configurer un nouveau client, où vivent les fichiers de marque, quoi dire quand un client demande une réduction.",
+        "Écrivez d'abord les réponses à ces questions. Dix bonnes pages qui résolvent de vraies interruptions valent plus qu'une centaine de pages que personne ne lit. Si une question est posée souvent mais n'a pas de réponse claire, écrire la page force l'équipe à se mettre d'accord sur une, ce qui est un bénéfice en soi."
+      ]
+    },
+    {
+      "heading": "Une page courte par sujet, écrite pour être trouvée",
+      "paragraphs": [
+        "Une base de connaissances fonctionne quand une personne peut trouver la réponse en moins d'une minute. Cela signifie une page par sujet, avec un titre clair qui correspond aux mots que les gens recherchent réellement. « Comment traiter un remboursement » vaut mieux que « Procédures financières, section 4 ». Écrivez les étapes dans l'ordre, en langage simple, et gardez chaque page assez courte pour être lue sans faire défiler loin.",
+        "Ajoutez les détails qui évitent une question de suivi : qui contacter si les étapes ne fonctionnent pas, un lien vers le bon formulaire ou fichier, et la date à laquelle la page a été vérifiée pour la dernière fois. Une page qui répond à la question et à la question suivante est une page à laquelle l'équipe fera confiance. Pour la réflexion de transfert derrière cela, lisez [Un suivi des leads qui ne dépend pas de la mémoire](/blog/lead-follow-up-crm-routine-small-teams)."
+      ]
+    },
+    {
+      "heading": "Donnez à chaque page un responsable et une date d'examen",
+      "paragraphs": [
+        "La raison la plus courante pour laquelle une base de connaissances échoue est les réponses périmées. Un processus change, personne ne met à jour la page, et l'équipe cesse de faire confiance à tout le système. Prévenez cela en donnant à chaque page un responsable et une date d'examen. Le responsable n'a pas à écrire chaque mot, mais il est responsable de vérifier que la page est toujours correcte.",
+        "Fixez un rythme simple : chaque responsable examine ses pages une fois par trimestre, ou chaque fois que le processus change. Une courte note au bas de chaque page, « Dernière vérification : novembre 2026, par Sarah », dit au lecteur que la réponse est actuelle. Les pages sans responsable et sans date sont celles qui deviennent périmées en premier, donc ne publiez pas une page tant que les deux ne sont pas fixés."
+      ]
+    },
+    {
+      "heading": "Faites-en l'endroit le plus facile pour trouver une réponse",
+      "paragraphs": [
+        "Une base de connaissances ne fonctionne que si la consulter est plus facile que d'envoyer un message à un collègue. Mettez la boîte de recherche là où l'équipe travaille déjà : sur la page d'accueil de l'intranet, dans l'outil de chat, ou comme lien épinglé. Si trouver la base demande plus d'efforts que de demander dans le chat, les gens continueront de demander dans le chat.",
+        "Encouragez l'habitude doucement. Quand quelqu'un répond dans le chat à une question que la base couvre déjà, répondez avec le lien ainsi que la réponse. Quand une nouvelle question revient deux fois, ajoutez-y une page la même semaine. La base grandit à partir de vraies questions, et l'équipe apprend à la vérifier d'abord parce qu'elle continue de leur faire gagner du temps."
+      ]
+    },
+    {
+      "heading": "Lancez petit et grandissez à partir de l'usage réel",
+      "paragraphs": [
+        "Une base de connaissances n'a pas besoin d'un grand lancement. Choisissez les dix questions les plus posées, écrivez ces pages, et dites à l'équipe où les trouver. Observez ensuite ce que les gens recherchent et quelles pages sont utilisées. Les recherches qui ne trouvent rien sont vos prochaines pages à écrire. Les pages que personne n'ouvre ont peut-être besoin d'un meilleur titre ou ne sont simplement pas nécessaires.",
+        "Mesurez la chose la plus simple : les questions répétées diminuent-elles ? Demandez une fois par mois à l'équipe ce qu'elle doit encore demander à un collègue. Chaque réponse qui entre dans la base est du temps rendu à toute l'équipe. Une petite base qui grandit à partir de l'usage durera bien plus longtemps qu'une grande base écrite en une seule poussée et jamais mise à jour."
+      ]
+    }
+  ],
+  "title": "Base de connaissances interne : arrêter les questions répétées",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

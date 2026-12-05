@@ -1,0 +1,99 @@
+{
+  "nav": "Cómo definir el alcance de una app web personalizada para que la primera versión se entregue a tiempo",
+  "title": "Cómo definir el alcance de una app web personalizada para que la primera versión se entregue a tiempo",
+  "description": "Una app web personalizada se entrega a tiempo cuando la versión uno es pequeña y específica. Cómo definir el alcance de la primera versión, decidir qué dejar fuera y mantener la creación honesta.",
+  "heading": "Cómo definir el alcance de una app web personalizada para que la primera versión se entregue a tiempo",
+  "intro": "Una app web personalizada se entrega a tiempo cuando la versión uno es pequeña y específica. Cómo definir el alcance de la primera versión, decidir qué dejar fuera y mantener la creación honesta.",
+  "keywords": [
+    "how to scope a custom web app",
+    "custom web app version one",
+    "web app scoping guide",
+    "custom app first version",
+    "Pixel2Tech custom platforms"
+  ],
+  "keyTakeaways": [
+    "La versión uno debería resolver bien un trabajo. Todo lo demás es versión dos.",
+    "Un alcance escrito como trabajos de usuario, no como funciones, es más fácil de recortar y más fácil de probar.",
+    "Cada función de la versión uno necesita un propietario, una razón y una forma de saber que funciona.",
+    "Una fecha fija con un alcance más pequeño supera a un alcance fijo con una fecha que se mueve.",
+    "Escribe lo que la versión uno NO hará. Esa lista protege la fecha límite."
+  ],
+  "sections": [
+    {
+      "heading": "Describe el trabajo, no las funciones",
+      "paragraphs": [
+        "La mayoría de las apps web personalizadas no fracasan porque la creación fuera difícil. Fracasan porque la versión uno intentó hacerlo todo. Un portal de clientes, una herramienta de reservas o una calculadora de presupuestos que se entrega en ocho semanas supera a un sistema perfecto que no se entrega nunca. Definir el alcance es el trabajo de decidir qué debe hacer la versión uno, qué puede esperar y qué no debería hacer nunca. Esta guía muestra cómo tomar esas decisiones antes de que empiece la creación.",
+        "Empieza escribiendo el trabajo que hace la app, en una frase, desde el lado del usuario. «Un cliente reserva un servicio, paga un depósito y recibe una confirmación, sin llamarnos». Esa frase es el alcance. Cualquier función que no la sirva es candidata a la versión dos. Las funciones escritas como una lista, sin el trabajo adjunto, crecen sin límite, porque cada función suena útil por sí sola.",
+        "Enumera las personas que usan la app y la única cosa que cada una debe poder hacer. Un cliente reserva. Un miembro del personal confirma. Un administrador ve las reservas del día. Si una persona no tiene un trabajo claro en la versión uno, no es un usuario de la versión uno. Esto suena evidente, pero la mayoría de los alcances inflados proceden de añadir usuarios y sus deseos antes de que el primer usuario esté servido. Para una guía de decisión sobre personalizado frente a estándar, lee [A Custom Booking Platform vs Off the Shelf Software](/blog/custom-booking-platform-vs-off-the-shelf-software)."
+      ]
+    },
+    {
+      "heading": "Recorta con una prueba sencilla para cada función",
+      "paragraphs": [
+        "Toma cada función propuesta y haz tres preguntas. ¿Quién la usa y con qué frecuencia? ¿Qué ocurre si falta el día del lanzamiento? ¿Puede añadirse después sin reconstruir la app? Si una función se usa rara vez, si el lanzamiento funciona sin ella y si puede añadirse después, pertenece a la versión dos. Los informes, los ajustes de administración, las notificaciones extra y los filtros agradables de tener suelen fallar esta prueba. Se sienten esenciales en una reunión y rara vez se echan de menos en el primer mes.",
+        "Sé honesto sobre las funciones que en realidad tratan de comodidad, no de necesidad. Un panel con diez gráficos se ve impresionante en una demostración y se ignora en el uso diario. Una cifra que el equipo comprueba cada mañana vale más que diez que nunca abren. Recorta pronto las funciones cómodas, mientras recortar es barato. Recortarlas a mitad de la creación cuesta tiempo dos veces: una para crearlas y otra para eliminarlas."
+      ]
+    },
+    {
+      "heading": "Fija la fecha y después ajusta el alcance a ella",
+      "paragraphs": [
+        "Elige una fecha de lanzamiento que importe —una temporada, una campaña o el inicio de un contrato— y ajusta el alcance a esa fecha. Una fecha fija obliga a tomar decisiones honestas. Un alcance que sigue creciendo mientras la fecha sigue moviéndose es cómo los proyectos se retrasan seis meses. Cuando la fecha está fija, el equipo hace la pregunta correcta: ¿qué debe funcionar el primer día y qué puede esperar honestamente?",
+        "Acuerda la fecha con las personas que usarán la app, no solo con las personas que la crean. Los usuarios aceptan una primera versión más pequeña cuando conocen la fecha y saben qué viene después. No aceptan una versión más pequeña que descubren el día del lanzamiento. Comparte abiertamente la lista de la versión uno y la lista de la versión dos, y obtén el acuerdo por escrito antes de que empiece la creación."
+      ]
+    },
+    {
+      "heading": "Escribe lo que la versión uno NO hará",
+      "paragraphs": [
+        "La página más útil de un documento de alcance es la lista de cosas que la versión uno no hará. Detiene las adiciones silenciosas que se cuelan durante la creación: un campo más en un formulario, un correo más, un informe más. Cada adición suena pequeña por sí sola. Juntas mueven el lanzamiento semanas.",
+        "Revisa la lista de lo que no se hará en cada comprobación. Si llega una solicitud nueva, va a la lista de la versión dos a menos que otra cosa salga de la versión uno. Ese intercambio es la disciplina que mantiene un proyecto a tiempo. Los equipos que se lo saltan terminan con una lista larga de funciones a medio terminar y una fecha de lanzamiento en la que nadie cree."
+      ]
+    },
+    {
+      "heading": "Prueba el alcance con un recorrido antes de crear",
+      "paragraphs": [
+        "Antes de que se escriba código, recorre la versión uno como lo haría un usuario. Haz clic en un prototipo sencillo o incluso en un conjunto de pantallas dibujadas en papel. Reserva el servicio, confírmalo, cancélalo y comprueba lo que ve el administrador. El recorrido encuentra los pasos que faltan y que una lista de funciones esconde: el mensaje de confirmación, el error cuando un hueco está lleno, el correo que recibe el cliente.",
+        "Corrige esas brechas en el alcance, no durante la creación. Un paso que falta encontrado en un recorrido cuesta una hora. El mismo paso encontrado después del lanzamiento cuesta una reconstrucción del flujo. El recorrido también da a todo el equipo la misma imagen de lo que se entrega, que es lo que detiene las discusiones sobre el alcance después."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo de pequeña debería ser la versión uno?",
+      "a": "Lo bastante pequeña para que el equipo pueda describirla en un párrafo y crearla en semanas, no en meses. Si la versión uno necesita un documento largo para explicarse, probablemente son dos versiones fingiendo ser una."
+    },
+    {
+      "q": "¿Y si el cliente insiste en todas las funciones en la versión uno?",
+      "a": "Muestra el intercambio en tiempo y coste, no en argumentos. Una versión con todo tarda esto y cuesta esto. Una versión con el trabajo central tarda esto y cuesta esto. La mayoría de los clientes eligen la versión más pequeña una vez que el intercambio es concreto."
+    },
+    {
+      "q": "¿La versión uno debería incluir un panel de administración?",
+      "a": "Solo las funciones de administración que el lanzamiento necesita: ver reservas o pedidos, confirmarlos y contactar con el cliente. Un sistema de administración completo con roles, informes y ajustes es trabajo de la versión dos en la mayoría de los casos."
+    },
+    {
+      "q": "¿Cuándo es una app personalizada la elección equivocada?",
+      "a": "Cuando una herramienta estándar ya hace bien el trabajo y las diferencias son preferencias en lugar de necesidades reales. Una creación personalizada gana su coste cuando el flujo de trabajo es específico del negocio y ninguna herramienta estándar encaja con él."
+    },
+    {
+      "q": "¿Cómo se define el alcance de una app web personalizada?",
+      "a": "Escribe el trabajo que hace la app en una frase desde el lado del usuario y enumera a cada persona que la usa con la única cosa que debe poder hacer. Prueba cada función propuesta preguntando quién la usa, qué ocurre si falta el día del lanzamiento y si puede añadirse después. Después fija la fecha de lanzamiento, escribe lo que la versión uno no hará y recorre el alcance antes de crear."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Una plataforma de reservas personalizada frente al software estándar: una guía de decisión para empresas de servicios",
+      "to": "/blog/custom-booking-platform-vs-off-the-shelf-software"
+    },
+    {
+      "label": "Un portal de clientes que los clientes realmente usan: qué incluir en la versión uno",
+      "to": "/blog/customer-portal-customers-actually-use"
+    }
+  ],
+  "cta": {
+    "title": "Define una versión uno que se entregue a tiempo",
+    "body": "Pixel2Tech diseña y crea plataformas personalizadas para empresas de servicios, desde portales de clientes hasta herramientas de reservas y presupuestos, empezando con una versión uno que se entrega a tiempo. Si tu equipo tiene una lista larga de funciones y ninguna fecha de lanzamiento, una sesión de definición de alcance es un lugar práctico para empezar."
+  },
+  "kind": "article",
+  "path": "/blog/how-to-scope-custom-web-app-first-version",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

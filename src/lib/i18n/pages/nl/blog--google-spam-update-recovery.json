@@ -1,0 +1,310 @@
+{
+  "title": "Google spam-update september 2026: diagnosticeren en herstellen",
+  "nav": "Herstel van de Google spam-update",
+  "heading": "Getroffen door Google's spam-update van september 2026? Hoe u deze diagnosticeert",
+  "description": "Google's spam-update van september 2026 loopt door tot begin oktober. Hoe u een treffer van een spam-update onderscheidt van andere dalingen, welke tactieken risico lopen en hoe u herstelt.",
+  "intro": "Google's spam-update van september 2026 begon op 24 september. Stem de data van uw daling af, ontdek wat uw SEO-leverancier bouwde en plan een realistische opruiming.",
+  "keywords": [
+    "herstel van Google spam-update",
+    "Google spam-update september 2026",
+    "verkeersdaling na Google spam-update",
+    "herstel van misbruik met geschaalde content",
+    "Google-penalty voor doorway-pagina's",
+    "spam-update versus core-update",
+    "wanneer u Google's disavow-tool gebruikt"
+  ],
+  "keyTakeaways": [
+    "Google startte de spam-update van september 2026 op 24 september 2026. Deze is wereldwijd, zal naar verwachting ongeveer twee weken duren en is de vierde spam-update van 2026.",
+    "Stem de eerste dag van uw daling af op de uitrolvensters: vanaf 24 september wijst naar deze update, 18 tot 21 augustus naar de spam-update van augustus, en 21 mei tot 2 juni naar de core-update van mei. Een daling in analytics met stabiele klikken in Search Console is meestal een trackingprobleem.",
+    "De pagina's die het meeste risico lopen, zijn degenen die goedkope SEO-pakketten produceren: massa-AI-artikelen, bijna-duplicaat stadspagina's, content op gekochte verlopen domeinen en betaalde links.",
+    "Herstel komt van het repareren of verwijderen van wat Google's spambeleid breekt, niet van een disavow-bestand. Google raadt disavowen alleen aan wanneer u veel spammy links hebt en een handmatige actie waarschijnlijk is of al plaatsvindt.",
+    "Google zegt dat zijn systemen over een periode van maanden leren dat een site voldoet, dus plan voor een langzaam herstel en beoordeel vooruitgang per maand, niet per dag."
+  ],
+  "sections": [
+    {
+      "heading": "Wat bracht Google uit in september 2026?",
+      "definition": "Google's spam-update van september 2026 is een geautomatiseerde verandering in hoe Google Search pagina's detecteert die zijn spambeleid breken. Deze begon op 24 september 2026, geldt voor alle regio's en talen, en Google verwacht dat deze ongeveer twee weken duurt om te voltooien, dus deze loopt door tot begin oktober.",
+      "paragraphs": [
+        "Google plaatste de update op 24 september op zijn [Search Status Dashboard](https://status.search.google.com/summary), en Search Engine Roundtable meldde de start rond het middaguur Eastern. Het is de vierde spam-update van het jaar, na de spam-updates van maart, juni en augustus.",
+        "De timing doet ertoe voor de diagnose. De spam-update van augustus 2026 begon op 18 augustus en het dashboard toont dat deze in minder dan drie dagen eindigde. De core-update van mei 2026 begon op 21 mei en duurde bijna 12 dagen. Drie afzonderlijke Google-veranderingen in vier maanden betekent dat een daling die vanzelfsprekend lijkt vaak een andere oorzaak heeft dan de eigenaar aanneemt.",
+        "Een spam-update verschilt van een core-update. Een core-update beoordeelt opnieuw hoe nuttig en relevant pagina's zijn op het hele web. Een spam-update richt zich op pagina's die specifieke regels breken. Als deze u trof, is de oplossing stoppen met die regels te breken, en dat betekent meestal werk ongedaan maken waar iemand voor werd betaald."
+      ]
+    },
+    {
+      "heading": "Is het de spam-update, of iets anders?",
+      "definition": "Stem de eerste dag van de daling in Search Console af op Google's uitroldatums, en sluit vervolgens tracking, sitewijzigingen en seizoensinvloeden uit voordat u de update de schuld geeft.",
+      "paragraphs": [
+        "Open het Prestatierapport in Search Console, stel het bereik in op de laatste 16 maanden en vind de eerste dag waarop klikken en vertoningen daalden. Google's eigen gids voor het [debuggen van dalingen in Google Search-verkeer](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) raadt die weergave van 16 maanden aan, omdat deze laat zien of dezelfde dip vorig jaar gebeurde.",
+        "Vergelijk die datum vervolgens met wat er aan uw kant nog meer gebeurde. Een nieuw thema, een plugin-update, een migratie of een overstap naar een nieuwe analytics-opzet kunnen allemaal een daling produceren die toevallig samenvalt met een update. Als u onlangs opnieuw ontwierp, dekt onze [checklist voor verkeersherstel na herontwerp](/blog/website-traffic-drop-after-redesign) dat geval."
+      ],
+      "table": {
+        "caption": "Diagnose op datum voor dalingen in 2026",
+        "headers": ["Wat u ziet", "Meest waarschijnlijke oorzaak", "Wat u vervolgens controleert"],
+        "rows": [
+          [
+            "Klikken en vertoningen dalen vanaf 24 september, geconcentreerd op groepen vergelijkbare pagina's",
+            "Spam-update september 2026",
+            "Welke paginatypen het meest verloren: stadspagina's, blogbatches, pagina's over niet-gerelateerde onderwerpen"
+          ],
+          [
+            "Daling begint tussen 18 en 21 augustus",
+            "Spam-update augustus 2026",
+            "Zelfde controle van paginatypen; deze uitrol was al klaar vóór september"
+          ],
+          [
+            "Geleidelijke glijding tussen 21 mei en begin juni",
+            "Core-update mei 2026",
+            "Contentkwaliteit en concurrenten, geen spamopruiming"
+          ],
+          [
+            "Analytics toont minder bezoeken maar klikken in Search Console zijn stabiel",
+            "Wijziging in tracking of toestemmingsbanner",
+            "Tagopzet, toestemmingsmodus en recente scriptwijzigingen"
+          ],
+          [
+            "Daling begint op de dag van een lancering, migratie of plugin-update",
+            "Technisch of herontwerpprobleem",
+            "Redirects, noindex-tags, robots.txt en indexeringsrapport"
+          ],
+          [
+            "Dezelfde dip verschijnt in dezelfde weken vorig jaar",
+            "Seizoensinvloeden",
+            "Google Trends voor uw kerndiensten en uw jaar-op-jaar weergave"
+          ],
+          [
+            "Bericht in het rapport Handmatige acties",
+            "Handmatige actie door een Google-reviewer",
+            "Los het vermelde probleem op en dien vervolgens een heroverwegingsverzoek in"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Handel niet totdat de uitrol klaar is",
+          "paragraphs": [
+            "Rankings bewegen tijdens een uitrol. Een batch pagina's verwijderen op dag drie omdat het verkeer dipte, kan pagina's verwijderen die prima zouden zijn geweest. Gebruik de uitrolperiode om gegevens te verzamelen en de onderstaande paginainventaris op te bouwen, en neem vervolgens beslissingen zodra het dashboard de update als voltooid toont."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Welke tactieken worden het meest waarschijnlijk getroffen?",
+      "definition": "Spam-updates handhaven Google's geschreven spambeleid, en een handvol van die beleidsregels komt bijna exact overeen met wat goedkope SEO-pakketten leveren.",
+      "paragraphs": [
+        "Google's [spambeleid](https://developers.google.com/search/docs/essentials/spam-policies) is specifiek. Misbruik met geschaalde content wordt bijvoorbeeld gedefinieerd als veel pagina's die voornamelijk zijn gegenereerd om rankings te manipuleren in plaats van gebruikers te helpen, of ze nu zijn geschreven door AI, door mensen of door beide. De methode is niet het probleem. Het doel en de waarde zijn dat.",
+        "Hier leest u hoe elk relevant beleid overeenkomt met wat een typische leverancier bouwt voor een lokaal bedrijf of een kleine winkel."
+      ],
+      "table": {
+        "caption": "Google spambeleid versus wat een goedkoop SEO-pakket meestal levert",
+        "headers": [
+          "Spambeleid",
+          "Wat de leverancier daadwerkelijk bouwde",
+          "Risicotekenen op uw site"
+        ],
+        "rows": [
+          [
+            "Misbruik met geschaalde content",
+            "Tientallen AI-blogberichten per maand over losjes gerelateerde zoekwoorden, gepubliceerd zonder review",
+            "Berichten die niemand in uw team heeft gelezen; veel dekken onderwerpen die u niet verkoopt"
+          ],
+          [
+            "Doorway-misbruik",
+            "Eén pagina per stad of buitenwijk met dezelfde tekst en een verwisselde plaatsnaam",
+            "Tientallen locatiepagina's die alleen verschillen in de plaatsnaam en een stockfoto"
+          ],
+          [
+            "Misbruik van verlopen domeinen",
+            "Een gekocht oud domein, soms een voormalige non-profit of school, gevuld met content die naar u wijst",
+            "Backlinks van een site wiens geschiedenis niets te maken heeft met uw branche"
+          ],
+          [
+            "Misbruik van sitereputatie",
+            "Betaalde berichten op grote sites van derden die voornamelijk bestaan om hun rankingsignalen te lenen",
+            "Uw dienst beschreven op een nieuws- of couponsite in pagina's die de host niet schreef"
+          ],
+          [
+            "Linkspam",
+            "Maandelijkse linkpakketten, gastberichten op blogs die links verkopen, uitwisselingen en forumhandtekeningen",
+            "Facturen die een aantal links per maand vermelden"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Stadspagina's en AI-content zijn de veelvoorkomende gevallen voor lokale bedrijven",
+          "paragraphs": [
+            "Voor aannemers, advocatenkantoren en tandartspraktijken zijn de twee patronen die het vaakst opduiken bijna-duplicaat locatiepagina's en blogvolume dat niemand leest. Google's doorway-beleid beschrijft pagina's die zijn gebouwd om te ranken voor vergelijkbare zoekopdrachten die mensen naar één bestemming leiden. Onze gids voor [servicegebiedpagina's die doorway-patronen vermijden](/blog/service-area-pages-for-contractors) laat zien wat een verdedigbare locatiepagina bevat, en [waarom AI-content vaak niet rankt](/blog/ai-seo-mistakes) dekt het volumeprobleem."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wat bouwde uw SEO-leverancier daadwerkelijk?",
+      "definition": "Voordat u iets kunt opruimen, hebt u een volledige lijst nodig van de pagina's en links die namens u zijn gemaakt. Vraag uw leverancier deze week schriftelijk om deze.",
+      "paragraphs": [
+        "Veel eigenaren hebben nooit de volledige output van hun SEO-retainer gezien. Maandelijkse rapporten tonen rankings en een verkeersgrafiek, niet de afzonderlijke berichten of de linklijst erachter. Stuur uw leverancier een kort, specifiek verzoek:"
+      ],
+      "bullets": [
+        "Elke URL die ze op uw site maakten of herschreven, met de publicatiedatum en of AI-tools de eerste versie produceerden.",
+        "Elke locatie- of servicegebiedpagina, met een notitie over wat uniek is aan elk.",
+        "Een lijst van elke backlink die ze bouwden of waarvoor ze betaalden, met het linkende domein, de datum en de kosten als deze betaald was.",
+        "Alle domeinen die ze kochten of draaien die naar u linken, inclusief private blognetwerken.",
+        "Alle content geplaatst op sites van derden onder uw naam.",
+        "Beheerderstoegang tot uw Search Console-property, als u deze nog niet hebt."
+      ],
+      "subsections": [
+        {
+          "heading": "Bouw parallel uw eigen inventaris",
+          "paragraphs": [
+            "Vertrouw niet alleen op het antwoord van de leverancier. Exporteer alle pagina's met klikken en vertoningen uit Search Console voor de zes maanden vóór 24 september en de periode sindsdien. Voeg een kolom toe voor paginatype, één voor wie het schreef en één voor de verandering in klikken. Het patroon wordt meestal binnen een middag duidelijk: de verliezen zitten in één of twee paginatypen.",
+            "Exporteer voor links het Links-rapport in Search Console. Het zal niet alles vermelden, maar een lange staart van domeinen zonder verbinding met uw branche, of ankertekst die exact overeenkomt met uw geldzoekwoorden, bevestigt wat de leverancier deed."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Opruimprioriteiten: consolideren, verbeteren of verwijderen",
+      "definition": "Behandel elk paginatype als een groep. Behoud en verbeter pagina's die echte klanten bedienen, voeg bijna-duplicaten samen tot sterkere pagina's en verwijder pagina's die alleen bestaan om te ranken.",
+      "paragraphs": [
+        "Een nuttige test voor elke pagina: zou u een klant er doelbewust naartoe sturen? Als het antwoord nee is, moet deze waarschijnlijk niet worden geïndexeerd."
+      ],
+      "bullets": [
+        "Verbeter locatiepagina's voor gebieden die u daadwerkelijk bedient door echte details toe te voegen: daar voltooide klussen, lokale vergunningen, reistijden, foto's uit dat gebied en medewerkers die het dekken.",
+        "Consolideer bijna-duplicaat stadspagina's tot één servicegebiedpagina of een paar regionale pagina's, en redirect de oude URL's naar de dichtstbijzijnde match.",
+        "Verwijder AI-berichten over onderwerpen die u niet verkoopt of waarover u niet met autoriteit kunt spreken. Geef een 404 of 410 terug, of redirect alleen wanneer een echt equivalente pagina bestaat.",
+        "Herschrijf de berichten die echte leads aantrekken, met details uit eerste hand die uw team kan leveren, en zet er een genoemde auteur op.",
+        "Stop onmiddellijk elke maandelijkse linkaankoop, en vraag om betaalde plaatsingen te verwijderen of te markeren met rel=\"sponsored\"."
+      ],
+      "callout": {
+        "title": "Vanuit de studio",
+        "body": "Wanneer we een opruiming draaien, sorteren we de paginainventaris in behouden, samenvoegen en verwijderen voordat iemand het CMS aanraakt, en we laten de eigenaar de verwijderlijst goedkeuren. Eigenaren weten welke pagina's echte gesprekken opleveren. Vervolgens maken we de wijzigingen in één batch, werken we de sitemap bij en loggen we de datum zodat het herstel ertegen kan worden gemeten. Verspreide bewerkingen over zes weken maken het onmogelijk te zeggen wat hielp."
+      },
+      "subsections": [
+        {
+          "heading": "Wanneer u de disavow-tool gebruikt",
+          "paragraphs": [
+            "De meeste sites die door een algoritmische spam-update worden getroffen, hebben deze niet nodig. Google's [disavow-richtlijnen](https://support.google.com/webmasters/answer/2648487) zeggen deze alleen te gebruiken wanneer u een aanzienlijk aantal spammy, kunstmatige of laagwaardige links hebt en deze een handmatige actie hebben veroorzaakt, of waarschijnlijk zullen veroorzaken. Google waarschuwt ook dat het de prestaties kan schaden als het verkeerd wordt gebruikt.",
+            "Controleer dus eerst het rapport Handmatige acties. Als er een linkgerelateerde handmatige actie is, of u hebt duidelijk bewijs van een betaald linkschema, is een disavow-bestand redelijk. Als geen van beide er is, besteed de tijd dan in plaats daarvan aan uw pagina's."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hoe ziet herstel eruit, en waarom kan het maanden duren?",
+      "definition": "Herstel gebeurt wanneer Google's geautomatiseerde systemen na verloop van tijd zien dat de site nu voldoet aan zijn spambeleid. Google zegt dat dat leren een periode van maanden duurt, en verloren linkwaarde komt niet terug.",
+      "paragraphs": [
+        "Google's pagina over [spam-updates](https://developers.google.com/search/updates/spam-updates) is hier direct over. Wijzigingen aanbrengen kan een site helpen verbeteren als zijn geautomatiseerde systemen over een periode van maanden leren dat de site voldoet aan het spambeleid. Dat is het realistische kader: maanden, niet een week nadat u pagina's verwijdert.",
+        "Twee andere punten die eigenaren vaak missen. Ten eerste, wanneer een linkspam-update gekochte links neutraliseert, zegt Google dat elk rankingvoordeel van die links niet kan worden herwonnen. De rankings die ze ondersteunden, waren niet echt van u. Ten tweede stuurt een algoritmische degradatie u geen bericht. Het rapport Handmatige acties blijft leeg, en niemand bij Google dient namens u een heroverwegingsverzoek in.",
+        "Hoe vooruitgang er meestal uitziet: vertoningen stabiliseren eerst, daarna beginnen de pagina's die u verbeterde weer zoekopdrachten op te pikken. Volg de behouden pagina's als hun eigen groep in Search Console, en negeer dagelijkse schommelingen."
+      ]
+    },
+    {
+      "heading": "Vragen om te stellen voordat u iemand inhuurt om een penalty te repareren",
+      "definition": "Iedereen die een snelle verwijdering van een penalty belooft na een algoritmische spam-update leest het probleem verkeerd of verkoopt een nieuwe shortcut.",
+      "paragraphs": [
+        "Sommige leveranciers zullen nu herstel verkopen aan dezelfde bedrijven die hun pakketten in gevaar brachten. Stel deze vragen voordat u tekent:"
+      ],
+      "bullets": [
+        "Is dit een handmatige actie of een algoritmische verandering, en hoe bevestigde u dat?",
+        "Welk specifiek spambeleid denkt u dat de site breekt, en op welke pagina's?",
+        "Wat zult u verwijderen, samenvoegen of herschrijven, en wie schrijft de vervangende content?",
+        "Bent u van plan nieuwe links te bouwen tijdens het herstel? Zo ja, hoe, en wie betaalt de linkende sites?",
+        "Welke tijdlijn verwacht u, en hoe komt deze overeen met Google's verklaring dat herstel maanden kan duren?",
+        "Zal ik eigenaar zijn van de paginainventaris, de linkexport en het wijzigingslogboek wanneer het werk eindigt?"
+      ],
+      "subsections": [
+        {
+          "heading": "Rode vlaggen",
+          "paragraphs": [
+            "Een gegarandeerde hersteldatum. Een disavow-bestand als het belangrijkste deliverable zonder handmatige actie. Een plan dat verwijderde stadspagina's vervangt door een nieuwe batch van hetzelfde. Elke reparatie die een nieuw domein omvat of ernaar redirect."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wanneer u een professionele audit voor spamherstel inschakelt",
+      "paragraphs": [
+        "Doe het zelf als de daling klein is, de getroffen pagina's vanzelfsprekend zijn en uw team de vervangende content kan schrijven. Schakel hulp in wanneer de daling uw leadpagina's raakt, wanneer u geen duidelijk antwoord van uw leverancier kunt krijgen over wat er werd gebouwd, wanneer links van gekochte domeinen betrokken zijn, of wanneer u moet beslissen of u de site herstructureert in plaats van deze op te lappen.",
+        "Het [SEO en zoekgroei](/services/seo-and-search-growth)-team van Pixel2Tech voert audits op spambeleid uit voor Amerikaanse dienstverlenende bedrijven en winkels: een volledige paginainventaris, een linkreview, een plan voor behouden-samenvoegen-verwijderen en een gedateerd wijzigingslogboek. Wanneer het juiste antwoord een herbouwde servicegebiedstructuur is, kan ons [websiteontwikkeling](/services/website-development)-team deze op hetzelfde plan bouwen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wanneer begon de Google spam-update van september 2026?",
+      "a": "Deze begon op 24 september 2026, volgens Google's Search Status Dashboard. Google zei dat het ongeveer twee weken zou duren om uit te rollen en dat het wereldwijd geldt. Het is de vierde spam-update van 2026, na de spam-updates van maart, juni en augustus."
+    },
+    {
+      "q": "Hoe weet ik of de spam-update mijn site trof?",
+      "a": "Vind de eerste dag waarop uw klikken en vertoningen daalden in het Prestatierapport van Search Console. Als de daling begint op of na 24 september en geconcentreerd is op een type pagina, zoals stadspagina's of een batch AI-artikelen, is de spam-update de waarschijnlijke oorzaak. Sluit eerst trackingwijzigingen, sitelanceringen en seizoensinvloeden uit."
+    },
+    {
+      "q": "Hoe lang duurt het om te herstellen van een Google spam-update?",
+      "a": "Google zegt dat wijzigingen een site kunnen helpen verbeteren als zijn geautomatiseerde systemen over een periode van maanden leren dat de site voldoet aan zijn spambeleid. Plan in maanden. Rankings die afhankelijk waren van links die Google heeft geneutraliseerd, komen niet terug, omdat Google zegt dat dat voordeel niet kan worden herwonnen."
+    },
+    {
+      "q": "Moet ik links disavowen na een spam-update?",
+      "a": "Meestal niet. Google raadt de disavow-tool alleen aan wanneer u een aanzienlijk aantal spammy, kunstmatige of laagwaardige links hebt en deze een handmatige actie hebben veroorzaakt of waarschijnlijk zullen veroorzaken. Controleer eerst het rapport Handmatige acties, en verwijder slechte links bij de bron waar u kunt."
+    },
+    {
+      "q": "Is AI-geschreven content automatisch in strijd met Google's spambeleid?",
+      "a": "Nee. Google's beleid voor misbruik met geschaalde content richt zich op veel pagina's die voornamelijk zijn gegenereerd om rankings te manipuleren in plaats van gebruikers te helpen, hoe ze ook werden geproduceerd. AI-content wordt een probleem wanneer deze in bulk wordt gepubliceerd met weinig waarde. Beoordeelde, nuttige content geschreven met AI-hulp is niet het doelwit."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Search Engine Roundtable: Google spam-update september 2026 rolt uit",
+      "href": "https://www.seroundtable.com/google-september-2026-spam-update-42163.html"
+    },
+    {
+      "label": "Google Search Status Dashboard: samenvatting van ranking-updates",
+      "href": "https://status.search.google.com/summary"
+    },
+    {
+      "label": "Google Search Central: spambeleid voor Google webzoeken",
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "label": "Google Search Central: Google Search spam-updates en uw site",
+      "href": "https://developers.google.com/search/updates/spam-updates"
+    },
+    {
+      "label": "Google Search Console Help: links naar uw site disavowen",
+      "href": "https://support.google.com/webmasters/answer/2648487"
+    },
+    {
+      "label": "Google Search Central: dalingen in Google Search-verkeer debuggen",
+      "href": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "SEO en zoekgroei diensten",
+      "to": "/services/seo-and-search-growth"
+    },
+    {
+      "label": "Websiteontwikkeling diensten",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Servicegebiedpagina's voor aannemers zonder doorway-pagina's",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    {
+      "label": "Waarom uw AI-content niet rankt",
+      "to": "/blog/ai-seo-mistakes"
+    },
+    {
+      "label": "Verkeer gedaald na een website-herontwerp? Een herstelchecklist",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    }
+  ],
+  "cta": {
+    "title": "Niet zeker wat uw SEO-leverancier bouwde?",
+    "body": "Deel uw Search Console-toegang en de rapporten van uw leverancier. Wij inventariseren de pagina's en links, stemmen uw daling af op Google's updatedatums en geven u een plan voor behouden, samenvoegen en verwijderen waar u naar kunt handelen."
+  },
+  "kind": "article",
+  "path": "/blog/google-spam-update-recovery",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,106 @@
+{
+  "cta": {
+    "body": "Pixel2Tech aide les entreprises de services à développer leur visibilité dans la recherche avec un travail SEO pratique, y compris la structure du site, les liens internes et un contenu qui soutient les services que vous vendez réellement. Si vos pages semblent déconnectées, une structure en hubs est un point de départ sensé.",
+    "title": "Commencez par une structure en hubs"
+  },
+  "description": "Les liens internes guident les visiteurs vers la prochaine page utile et aident Google à comprendre vos services. Une structure en hubs simple pour les sites de services, avec des règles claires.",
+  "faqs": [
+    {
+      "a": "Les liens internes sont les liens entre les pages de votre propre site web. Ils aident les visiteurs à trouver la prochaine page utile à lire ou sur laquelle agir, et ils montrent à Google comment vos pages sont liées entre elles et lesquelles comptent le plus. Parce qu'elle utilise un contenu que vous avez déjà, corriger les liens internes est l'une des améliorations SEO les moins chères qu'une entreprise de services puisse faire.",
+      "q": "Qu'est-ce que les liens internes sur un site de services ?"
+    },
+    {
+      "a": "Il n'y a pas de nombre fixe. Une page courte peut n'avoir besoin que de deux ou trois liens internes, tandis qu'un long guide peut en avoir besoin de plus. Ajoutez des liens là où ils aident un lecteur plutôt que pour remplir un quota, et posez une question simple pour chacun : un vrai lecteur voudrait-il ce lien à ce stade ? Sinon, laissez-le de côté.",
+      "q": "Combien de liens internes une page devrait-elle avoir ?"
+    },
+    {
+      "a": "Une page hub est la page principale pour un service, comme une page de service de conception web. Les pages de soutien autour d'elle, comme un guide de prix, un modèle de brief de projet, des études de cas et des articles de blog liés, renvoient chacune vers le hub, et le hub renvoie vers les plus utiles d'entre elles. Cela aide les visiteurs à avancer vers une demande et aide Google à voir quelle page est centrale pour le sujet.",
+      "q": "Qu'est-ce qu'une page hub dans une structure de liens internes ?"
+    },
+    {
+      "a": "Le texte du lien devrait décrire la destination, pour qu'un lecteur sache ce qu'il obtiendra avant de cliquer. Une phrase comme « lisez notre guide pour rédiger un brief de site web » est claire, tandis que « cliquez ici » ne dit rien au lecteur ni à Google. Vous n'avez pas besoin de forcer des mots-clés dans chaque lien, car des descriptions claires et honnêtes fonctionnent mieux et se lisent mieux.",
+      "q": "Que devrait dire le texte d'un lien interne ?"
+    },
+    {
+      "a": "Les pages orphelines sont des pages sans liens internes pointant vers elles, ce qui les rend difficiles à trouver pour les visiteurs et difficiles à valoriser pour Google. Vos outils de site web ou un simple crawl du site peuvent montrer les pages sans liens internes entrants. Donnez à chaque page orpheline utile un lien depuis une page pertinente, ou décidez si elle devrait être supprimée ou fusionnée.",
+      "q": "Comment trouver et corriger les pages orphelines ?"
+    }
+  ],
+  "heading": "Liens internes pour les sites de services : une structure simple qui aide les visiteurs et Google",
+  "internalLinks": [
+    {
+      "label": "Les plus grandes erreurs SEO que les entreprises font encore en 2026",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "Les erreurs SEO IA qui empêchent votre contenu de se classer en 2026",
+      "to": "/blog/ai-seo-mistakes"
+    }
+  ],
+  "intro": "Les liens internes guident les visiteurs vers la prochaine page utile et aident Google à comprendre vos services. Une structure en hubs simple pour les sites de services, avec des règles claires.",
+  "keyTakeaways": [
+    "Construisez une structure en hubs autour de chaque page de service principale, avec des pages de soutien qui renvoient vers elle et entre elles",
+    "Placez les liens dans le texte principal, en utilisant un texte de lien descriptif qui explique la destination",
+    "Corrigez les pages orphelines, les liens répétés vers la même page et les liens brisés, et ne vous fiez pas seulement à la navigation",
+    "Faites des liens internes une partie de chaque nouvelle publication, en liant chaque nouvel article à une page de service pertinente et à un article lié",
+    "Mesurez si les visiteurs des articles de blog atteignent les pages de services plus souvent, et déplacez ou réécrivez les liens qui envoient presque aucun visiteur vers leur hub"
+  ],
+  "keywords": ["liens internes", "sites de services", "SEO", "structure du site", "liens internes"],
+  "kind": "article",
+  "nav": "Liens internes pour les sites de services",
+  "path": "/blog/internal-linking-service-websites",
+  "sections": [
+    {
+      "heading": "Ce que font réellement les liens internes",
+      "paragraphs": [
+        "Les liens internes sont les liens entre les pages de votre propre site web. Ils font deux travaux à la fois. Pour les visiteurs, ils répondent à la question suivante : que devrais-je lire ou faire maintenant ? Pour Google, ils montrent comment vos pages sont liées entre elles et quelles pages comptent le plus.",
+        "De nombreux sites de services échouent dans les deux travaux. Les pages restent seules, sans chemin clair vers l'avant. Un visiteur lit un article de blog, ne trouve rien de pertinent à cliquer, et part. Google voit une collection plate de pages plutôt qu'une structure claire. Corriger les liens internes est l'une des améliorations SEO les moins chères qu'une entreprise de services puisse faire, car elle utilise un contenu que vous avez déjà."
+      ]
+    },
+    {
+      "heading": "Pensez en hubs, pas en liste de pages",
+      "paragraphs": [
+        "Une façon utile d'organiser un site de services est par hubs. Chaque service principal obtient une page hub, et les pages liées renvoient vers elle et entre elles.",
+        "Par exemple, une page de service de conception web pourrait être le hub. Autour d'elle se trouvent des pages de soutien : un guide de prix, un modèle de brief de projet, des études de cas, et des articles de blog sur des sujets de design. Chaque page de soutien renvoie vers le hub, et le hub renvoie vers les pages de soutien les plus utiles.",
+        "Cette structure aide un visiteur qui arrive sur n'importe quelle page du groupe. Il peut aller vers la page de service quand il est prêt à faire une demande, ou vers une étude de cas quand il veut une preuve. Elle aide aussi Google à comprendre que la page de service est la page centrale pour ce sujet."
+      ]
+    },
+    {
+      "heading": "Liez depuis les mots que les gens lisent réellement",
+      "paragraphs": [
+        "Les meilleurs liens internes se trouvent dans le texte principal d'une page, là où un lecteur est déjà engagé. Un lien dans une phrase qui explique pourquoi la page suivante est utile sera cliqué bien plus souvent qu'un lien enfoui dans une liste de pied de page.",
+        "Utilisez un texte de lien qui décrit la destination. Lire notre guide pour rédiger un brief de site web dit au lecteur ce qu'il obtiendra. Cliquez ici ne lui dit rien, et ne dit rien à Google non plus. Vous n'avez pas besoin de forcer des mots-clés dans chaque lien. Des descriptions claires et honnêtes fonctionnent mieux et se lisent mieux.",
+        "Ajoutez des liens là où ils aident, pas là où ils remplissent un quota. Une page courte peut n'avoir besoin que de deux ou trois liens internes. Un long guide peut en avoir besoin de plus. Le test est simple : un vrai lecteur voudrait-il ce lien à ce stade ? Si la réponse est non, laissez-le de côté."
+      ]
+    },
+    {
+      "heading": "Corrigez les erreurs courantes",
+      "paragraphs": [
+        "Plusieurs erreurs de liens internes apparaissent encore et encore sur les sites de services :",
+        "Pages orphelines. Des pages sans liens internes pointant vers elles. Elles sont difficiles à trouver pour les visiteurs et difficiles à valoriser pour Google. Chaque page importante devrait être accessible depuis au moins une autre page.",
+        "Liens vers la même page trop souvent. Répéter le même lien de nombreuses fois sur une page ajoute peu de valeur. Un lien clair suffit généralement.",
+        "Liens brisés. Les liens vers des pages qui n'existent plus frustrent les visiteurs et gaspillent la valeur de la page qui lie. Vérifiez les liens quand vous renommez, déplacez ou supprimez des pages, et configurez des redirections pour les pages qui ont été déplacées.",
+        "Navigation seulement. Se fier seulement au menu principal ne suffit pas. Les menus montrent les sections principales, mais ils ne montrent pas la relation entre un article de blog et le service qu'il soutient."
+      ]
+    },
+    {
+      "heading": "Une routine pratique pour les sites existants",
+      "paragraphs": [
+        "Vous n'avez pas besoin de reconstruire votre site pour améliorer les liens internes. Commencez par vos pages les plus visitées et vos pages de services les plus importantes.",
+        "D'abord, listez vos pages de services principales. Ce sont vos hubs. Ensuite, pour chaque hub, listez les articles de blog, études de cas et guides qui s'y rapportent. Ajoutez ensuite des liens dans les deux directions : de chaque page de soutien vers son hub, et du hub vers les pages de soutien les plus fortes.",
+        "Après cela, vérifiez les pages orphelines. Vos outils de site web ou un simple crawl du site peuvent montrer les pages sans liens internes entrants. Donnez à chaque page orpheline utile un lien depuis une page pertinente, ou décidez que la page devrait être supprimée ou fusionnée.",
+        "Enfin, faites des liens internes une partie de la publication. Chaque nouvel article de blog devrait lier à au moins une page de service pertinente et un article lié. Chaque nouvelle page de service devrait lier à son meilleur contenu de soutien. Cette habitude garde la structure forte à mesure que le site grandit."
+      ]
+    },
+    {
+      "heading": "Mesurez ce qui a changé",
+      "paragraphs": [
+        "Les améliorations des liens internes prennent du temps à apparaître dans les résultats de recherche, mais le comportement des visiteurs change plus tôt. Observez si les visiteurs des articles de blog atteignent les pages de services plus souvent, et s'ils passent plus de temps sur le site. Si une page de soutien envoie presque aucun visiteur vers son hub, le lien est peut-être au mauvais endroit, ou le texte du lien n'explique peut-être pas pourquoi le hub vaut la peine d'être visité.",
+        "De bons liens internes ne sont pas une astuce. C'est une bonne organisation, rendue visible. Quand les visiteurs peuvent passer facilement d'une question à une réponse puis à une demande, eux et Google comprennent mieux votre entreprise."
+      ]
+    }
+  ],
+  "title": "Liens internes pour les sites de services",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

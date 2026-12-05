@@ -1,0 +1,278 @@
+{
+  "cta": {
+    "body": "Dicci quale CRM o software per lo studio usi. Pixel2Tech mapperà un flusso di recensioni cadenzato attivato dai lavori completati, con limiti giornalieri, un follow-up e un interruttore di pausa, e controllerà il testo rispetto alle norme sulle recensioni di Google.",
+    "title": "Vuoi richieste di recensione che non attivano mai il filtro antispam di Google?"
+  },
+  "description": "Google ora mette in pausa le nuove recensioni quando rileva un picco di recensioni spam. Perché le campagne genuine attivano il filtro e come automatizzare richieste di recensione cadenzate.",
+  "faqs": [
+    {
+      "a": "Google invia un'e-mail ai proprietari quando rileva un picco di recensioni spam su un profilo. Rimuove le recensioni che segnala e mette temporaneamente in pausa nuove valutazioni, recensioni e contributi finché non ritiene il rischio mitigato, cosa che dice richiedere in genere alcuni giorni. Google non ha pubblicato quale volume conta come picco.",
+      "q": "Perché Google ha messo in pausa le recensioni sul mio Profilo dell'attività?"
+    },
+    {
+      "a": "L'e-mail dice che la pausa in genere si solleva entro alcuni giorni. Google non ha pubblicato una durata esatta. Interrompi le richieste di recensione in uscita in quel periodo, in modo che la nuova attività non si aggiunga allo schema.",
+      "q": "Quanto dura una pausa delle recensioni Google?"
+    },
+    {
+      "a": "L'e-mail dice che, se ritieni che recensioni legittime siano state rimosse per errore, puoi richiedere una revisione. Conserva un registro di quali clienti le hanno lasciate e quando sono stati serviti, e non chiedere subito a quei clienti di pubblicarle di nuovo.",
+      "q": "Posso recuperare recensioni legittime dopo che Google le ha rimosse?"
+    },
+    {
+      "a": "No. Google incoraggia le aziende a ricordare ai clienti di lasciare recensioni e a condividere un link o un codice QR per le recensioni. Ciò che vieta è offrire incentivi, chiedere solo ai clienti soddisfatti, impostare quote per il personale, richiedere contenuti specifici e fare pressione sulle persone affinché recensiscano mentre sono nei locali.",
+      "q": "È contrario alle regole di Google chiedere recensioni ai clienti?"
+    },
+    {
+      "a": "Google non ha pubblicato un limite. Un limite sensato è vicino al tuo normale numero di lavori completati o appuntamenti al giorno, in modo che l'attività di recensioni segua la tua attività reale invece di arrivare a raffiche.",
+      "q": "Quante richieste di recensione posso inviare al giorno?"
+    },
+    {
+      "a": "Non pagare e non interagire. Fai screenshot delle richieste con date e dettagli del mittente, segnala l'incidente tramite il modulo di segnalazione estorsioni per commercianti di Google e segnala le recensioni stesse tramite lo Strumento di gestione delle recensioni.",
+      "q": "Cosa dovrei fare se qualcuno chiede denaro per rimuovere recensioni false?"
+    }
+  ],
+  "heading": "Recensioni Google in pausa? Come chiederle senza attivare i filtri antispam",
+  "internalLinks": [
+    { "label": "Servizi di automazione e CRM", "to": "/services/automation-and-crm" },
+    { "label": "Servizi SEO e crescita nella ricerca", "to": "/services/seo-and-search-growth" },
+    { "label": "Come automatizzare il follow-up dei lead", "to": "/blog/automate-lead-follow-up" },
+    {
+      "label": "Elenchi dei professionisti nel Profilo dell'attività Google",
+      "to": "/blog/google-business-profile-practitioner-listings"
+    },
+    { "label": "Quanto costa l'automazione con n8n", "to": "/blog/n8n-automation-cost" }
+  ],
+  "intro": "Google ora mette in pausa le nuove recensioni quando rileva un picco di recensioni spam. Perché le campagne genuine attivano il filtro e come automatizzare richieste di recensione cadenzate.",
+  "keyTakeaways": [
+    "Almeno dal 22 settembre 2026, Google invia e-mail ad alcuni proprietari di Profili dell'attività dicendo di aver rilevato un picco di recensioni spam, di averle rimosse e di aver messo in pausa nuove valutazioni, recensioni e contributi, in genere per alcuni giorni.",
+    "Google non ha pubblicato cosa conta come picco. Un invio in un solo giorno a tutta la lista dei clienti produce il tipo di raffica improvvisa che un sistema antispam è progettato per intercettare, quindi ora comporta un rischio reale.",
+    "Se hai ricevuto l'e-mail, interrompi le richieste di recensione in uscita finché la pausa non si solleva, poi usa il link richiedi-una-revisione nell'e-mail per eventuali recensioni genuine che ritieni siano state rimosse per errore.",
+    "La configurazione più sicura è un flusso CRM che chiede a ogni cliente una sola volta, poco dopo un lavoro completato o un appuntamento effettuato, con un limite giornaliero e un solo follow-up. Non offrire mai incentivi e non inviare solo i clienti soddisfatti.",
+    "Per attacchi con finte recensioni a una stella o richieste di estorsione, non pagare e non interagire. Segnala le recensioni tramite lo Strumento di gestione delle recensioni e usa il modulo di segnalazione estorsioni per commercianti di Google."
+  ],
+  "keywords": [
+    "recensioni google in pausa",
+    "picco di recensioni spam profilo dell'attività google",
+    "google ha rimosso recensioni legittime",
+    "come chiedere recensioni google senza essere segnalati",
+    "crm per richieste di recensione automatizzate",
+    "truffa di estorsione con recensioni google",
+    "norme google sulle recensioni incentivi e selezione delle recensioni"
+  ],
+  "kind": "article",
+  "nav": "Recensioni Google in pausa? Come chiederle senza attivare i filtri antispam",
+  "path": "/blog/google-reviews-paused-spam-filter",
+  "sections": [
+    {
+      "definition": "Recensioni Google in pausa significa che Google ha rilevato quello che considera un picco di recensioni spam sul tuo Profilo dell'attività, ha rimosso le recensioni segnalate e ha temporaneamente interrotto nuove valutazioni, recensioni e contributi. I proprietari ricevono un'e-mail intitolata \"Protezione del tuo Profilo dell'attività dalle recensioni spam\". Google dice che la pausa in genere si solleva entro alcuni giorni.",
+      "heading": "Cosa significa quando Google mette in pausa le tue recensioni?",
+      "paragraphs": [
+        "Search Engine Roundtable ha riportato le e-mail il 22 settembre 2026. Il messaggio dice ai proprietari che Google ha rilevato un picco di recensioni spam, le ha rimosse in modo che non influiscano sulla valutazione e ha messo in pausa i nuovi contributi finché il rischio non è mitigato. Aggiunge che non è richiesta alcuna azione e che, se ritieni che recensioni legittime siano state rimosse per errore, puoi richiedere una revisione.",
+        "Due cose sono ancora sconosciute. Google non ha pubblicato la soglia che attiva una pausa e, al momento in cui scriviamo, non abbiamo trovato una pagina di assistenza Google che documenti la funzione. Ciò che sappiamo viene dall'e-mail stessa.",
+        "Per la maggior parte delle aziende, alcuni giorni senza nuove recensioni sono un inconveniente. Per uno studio dentistico o un'azienda di coperture che ha appena lanciato una campagna di recensioni, può cancellare la settimana in cui la campagna avrebbe dovuto dare i suoi frutti, e può portare via con sé recensioni genuine."
+      ]
+    },
+    {
+      "bullets": [
+        "Invii in massa a una vecchia lista. Clienti di tre anni fa che improvvisamente recensiscono lo stesso pomeriggio non sembrano attività normale.",
+        "Raffica in un solo giorno. Lanci, concorsi \"settimana delle recensioni\" per il personale e invii festivi comprimono tutti le recensioni in una finestra ristretta.",
+        "Recensioni pubblicate da un unico luogo. Un tablet in ufficio o un codice QR alla reception al momento del pagamento significa molte recensioni dallo stesso dispositivo e dalla stessa rete. Le norme di Google dicono anche che le aziende non dovrebbero richiedere o fare pressione sulle persone affinché lascino recensioni mentre si trovano nei locali.",
+        "Quote per il personale. La norma di Google sul falso coinvolgimento cita specificamente i commercianti che chiedono al personale di sollecitare un certo numero di recensioni."
+      ],
+      "definition": "Un filtro antispam vede schemi, non intenzioni. Una campagna che invia a ogni cliente passato una richiesta lo stesso giorno crea la stessa raffica improvvisa di recensioni che crea una fattoria di recensioni a pagamento.",
+      "heading": "Perché una campagna di recensioni genuine può attivare il filtro antispam?",
+      "paragraphs": [
+        "Lo spam di recensioni ha una forma: un profilo che normalmente riceve una manciata di recensioni al mese ne riceve improvvisamente decine in un giorno o due. È anche ciò che accade quando un responsabile d'ufficio esporta 2.000 e-mail di pazienti e invia un unico messaggio \"Raccontaci com'è andata\" alle 9 di un martedì.",
+        "Un commentatore sul post di Search Engine Roundtable ha sollevato la stessa preoccupazione per le nuove sedi che raccolgono un flusso costante di recensioni. Google non ha detto come distingue le due cose, quindi l'ipotesi più sicura è che contino sia il volume sia la tempistica. Queste sono le abitudini di campagna che ritireremmo per prime:"
+      ]
+    },
+    {
+      "definition": "Metti in pausa ogni richiesta di recensione in uscita, lascia che il profilo si stabilizzi, poi chiedi a Google di ricontrollare eventuali recensioni genuine scomparse.",
+      "heading": "Cosa dovresti fare se hai ricevuto l'e-mail di Google sulle recensioni spam?",
+      "paragraphs": [
+        "Inizia disattivando tutto ciò che sta ancora inviando: messaggi automatici per le recensioni, sequenze e-mail, script del personale e schede QR stampate alla reception. Inviare altre richieste a un profilo in pausa non serve a nulla, e nuova attività durante la pausa è l'ultima cosa che vuoi che Google veda.",
+        "Poi, scopri quali recensioni sono state rimosse. Confronta la tua lista attuale di recensioni con un'esportazione o uno screenshot recente, o con il tuo strumento di monitoraggio delle recensioni se ne usi uno. Se le recensioni rimosse provenivano da clienti reali, usa l'opzione richiedi-una-revisione nell'e-mail di Google e conserva un elenco di quei clienti e delle date dei loro lavori o visite, nel caso tu debba dimostrare che le recensioni erano genuine.",
+        "Poi guarda cosa ha causato il picco. Se è stata la tua campagna, la soluzione è la cadenza trattata qui sotto. Se non hai inviato nulla ed è apparsa un'ondata di recensioni sconosciute, trattala come un attacco e vai alla sezione sulle recensioni false.",
+        "Non chiedere subito ai clienti le cui recensioni sono state rimosse di pubblicarle di nuovo. Una seconda raffica con gli stessi nomi rischia di sembrare peggiore, non migliore."
+      ]
+    },
+    {
+      "definition": "Google ti consente di chiedere a qualsiasi cliente una recensione onesta. Vieta incentivi, chiedere solo ai clienti soddisfatti, quote per il personale, recensioni da parte di interni e pressioni per recensire in sede.",
+      "heading": "Quali richieste di recensione consente Google e cosa vieta?",
+      "paragraphs": [
+        "La pagina di assistenza di Google incoraggia le aziende a ricordare ai clienti di lasciare recensioni e a condividere un link o un codice QR per le recensioni. I limiti sono nelle norme sui contenuti generati dagli utenti di Maps e nel centro assistenza del Profilo dell'attività, e le aziende USA hanno anche la regola della FTC sulle recensioni false, annunciata il 14 agosto 2024, che vieta l'acquisto di recensioni positive o negative, le recensioni di interni non dichiarate e la soppressione delle recensioni tramite minacce o intimidazioni."
+      ],
+      "table": {
+        "caption": "Richieste di recensione: consentite e non consentite",
+        "headers": ["Pratica", "Consentita?", "Da dove viene"],
+        "rows": [
+          [
+            "Chiedere a ogni cliente una recensione onesta via SMS o e-mail",
+            "Sì",
+            "Google incoraggia a ricordare ai clienti e a condividere un link o un codice QR per le recensioni"
+          ],
+          [
+            "Sconti, gift card o partecipazioni a estrazioni per lasciare una recensione",
+            "No",
+            "Google definisce gli incentivi contenuti falsi e fuorvianti; la regola della FTC vieta di pagare per recensioni di un determinato tenore"
+          ],
+          [
+            "Inviare un sondaggio \"Com'è andata?\" e inoltrare a Google solo chi ha dato 5 stelle (selezione delle recensioni)",
+            "No",
+            "Le norme di Google vietano di sollecitare selettivamente recensioni positive"
+          ],
+          [
+            "Recensioni da proprietari, dipendenti o loro parenti",
+            "No",
+            "Google vieta i contenuti con conflitto di interessi; la regola della FTC prende di mira le recensioni di interni non dichiarate"
+          ],
+          [
+            "Obiettivi per il personale sul numero di recensioni raccolte",
+            "No",
+            "Google lo cita nella sua norma sul falso coinvolgimento"
+          ],
+          [
+            "Chiedere ai clienti di menzionare un servizio o una parola chiave",
+            "No",
+            "Google dice che le aziende non dovrebbero richiedere che vengano inclusi contenuti specifici"
+          ],
+          [
+            "Minacciare o fare pressione sui recensori affinché rimuovano recensioni negative",
+            "No",
+            "La regola della FTC vieta la soppressione delle recensioni tramite minacce legali o intimidazioni"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Attivazione su un evento reale. Usa \"lavoro completato\", \"appuntamento effettuato\" o \"pratica chiusa\", non \"contatto creato\". Chi non si presenta e le cancellazioni non entrano mai nel flusso.",
+        "Attendi prima di inviare. Un ritardo di alcune ore dopo un lavoro di servizi domestici, o la mattina successiva dopo una visita dentistica, dà al cliente il tempo di tornare a casa e ricordare ancora la visita.",
+        "Metti in coda, poi rilascia sotto un limite giornaliero. Le richieste entrano in una coda e un passaggio programmato ne invia fino al tuo limite ogni giorno, distribuite nelle ore lavorative. Se un sabato intenso crea 30 richieste, alcune escono domenica e lunedì.",
+        "Un follow-up, poi stop. Un unico promemoria due o tre giorni dopo sull'altro canale (e-mail dopo SMS, o viceversa) è sufficiente. Chiunque clicchi il link o risponda esce dal flusso.",
+        "Chiedi a ogni persona una sola volta. Memorizza la data della richiesta sul contatto e salta chiunque sia stato interpellato nell'ultimo anno, in modo che i clienti abituali non vengano interpellati dopo ogni visita.",
+        "Tieni un interruttore di emergenza. Un campo o un'impostazione che mette in pausa tutti gli invii ti consente di fermare il flusso in pochi minuti se arriva l'e-mail di Google."
+      ],
+      "callout": {
+        "body": "Prima di attivare qualsiasi automazione per le recensioni, estraiamo gli ultimi 90 giorni di lavori o appuntamenti completati e le recensioni arrivate nella stessa finestra. Questo ci dà il normale volume giornaliero del cliente e impostiamo il limite vicino a esso invece di tirare a indovinare. Controlliamo anche il testo del messaggio rispetto alle norme di Google riga per riga: niente sconti, niente filtri \"se ci hai amato\", niente richieste di menzionare un servizio. Per i clienti dentisti, med spa e legali, il messaggio resta generico e non nomina mai un trattamento o una causa.",
+        "title": "Dallo studio"
+      },
+      "definition": "Un flusso di richieste cadenzato chiede a ogni cliente una sola volta, poco dopo un evento di servizio reale, e rilascia le richieste a un ritmo giornaliero costante invece che a raffiche.",
+      "heading": "Come si costruisce un flusso di richieste di recensione cadenzato?",
+      "paragraphs": [
+        "L'obiettivo è che la tua attività di recensioni segua la tua attività reale. Se completi otto lavori al giorno, escono circa otto richieste al giorno e le recensioni arrivano a un ritmo che corrisponde al tuo calendario. Google non ha pubblicato un numero sicuro, quindi il limite è qualcosa che stabilisci dalla tua storia, non una cifra magica.",
+        "Ecco il flusso che costruiremmo nella maggior parte dei CRM:"
+      ],
+      "table": {
+        "caption": "Prima e dopo: passare da un invio a raffica a un flusso cadenzato",
+        "headers": ["Impostazione", "Campagna a raffica", "Flusso CRM cadenzato"],
+        "rows": [
+          [
+            "Chi viene interpellato",
+            "Tutti nella lista",
+            "Clienti con un lavoro completato o una visita effettuata"
+          ],
+          ["Quando", "Un giorno, alla stessa ora", "Da ore a un giorno dopo il servizio"],
+          [
+            "Volume",
+            "Tutta la lista in una volta",
+            "Limite giornaliero basato sul normale volume di lavori"
+          ],
+          ["Follow-up", "Invii ripetuti a raffica", "Un promemoria, poi stop"],
+          ["Controllo pausa", "Nessuno", "Un interruttore ferma tutti gli invii"]
+        ]
+      }
+    },
+    {
+      "definition": "Qualsiasi sistema che sa quando un lavoro o un appuntamento è terminato può attivare la richiesta; la differenza è quanto controllo ti dà su tempistiche e volume.",
+      "heading": "Quali strumenti possono gestire richieste di recensione cadenzate?",
+      "paragraphs": [
+        "Parti dal sistema che registra già l'evento di servizio. Aggiungere un'app separata per le recensioni che funziona da un caricamento CSV ricrea il problema dell'invio in massa."
+      ],
+      "subsections": [
+        {
+          "heading": "HubSpot",
+          "paragraphs": [
+            "Un workflow può iscrivere un contatto quando un affare passa a una fase vinta o completata, attendere, poi inviare l'e-mail di recensione. Per i limiti giornalieri, di solito serve una proprietà coda e un passaggio programmato, perché un workflow semplice invia non appena i contatti si qualificano."
+          ]
+        },
+        {
+          "heading": "HighLevel",
+          "paragraphs": [
+            "HighLevel ha un'azione di workflow Richiesta di recensione con opzioni SMS ed e-mail, e la sua documentazione di assistenza usa \"Appointment Completed\" come trigger di esempio. Le sue impostazioni di reputazione ti consentono di impostare un ritardo iniziale e un numero limitato di follow-up."
+          ]
+        },
+        {
+          "heading": "Software di gestione studi e servizi sul campo",
+          "paragraphs": [
+            "Molte piattaforme per dentisti, med spa e servizi domestici includono una funzione integrata di richiesta di recensione. Ha i migliori dati di attivazione, perché sa chi si è presentato davvero. Verifica se ti consente di impostare un ritardo e limitare il volume; alcune inviano a tutti non appena una visita si chiude."
+          ]
+        },
+        {
+          "heading": "n8n o un altro strumento di workflow",
+          "paragraphs": [
+            "Quando i dati del servizio sono in un sistema e la messaggistica in un altro, uno strumento di workflow come n8n può collegarli: un webhook o un polling rileva i lavori completati, una tabella coda li conserva e un trigger programmato rilascia un lotto limitato ogni ora. Analizziamo hosting e costi di costruzione nel nostro post su [quanto costa l'automazione con n8n](/blog/n8n-automation-cost)."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Raccogli prove. Fai screenshot di ogni messaggio che chiede un pagamento, inclusi data, ora e mittente, che sia arrivato via e-mail, WhatsApp, Telegram o un'altra app. Salva i link alle recensioni sospette e annota quando sono apparse.",
+        "Segnala la richiesta. Il centro assistenza di Google rimanda a un modulo di segnalazione estorsioni per commercianti per questi casi, e Google dice di indagare e di inviarti il risultato via e-mail.",
+        "Segnala le recensioni. Segnala ciascuna dal tuo Profilo dell'attività o tramite lo Strumento di gestione delle recensioni, che mostra uno stato come \"Decisione in sospeso\" o \"Segnalazione esaminata - nessuna violazione delle norme\". Se una recensione resta visibile, lo strumento consente un unico ricorso."
+      ],
+      "definition": "Segnala le recensioni tramite gli strumenti di Google, segnala qualsiasi richiesta di denaro tramite il modulo di estorsione per commercianti di Google e non pagare né rispondere all'attaccante.",
+      "heading": "Come dovresti gestire recensioni false e attacchi di estorsione?",
+      "paragraphs": [
+        "Google descrive l'estorsione tramite recensioni come un improvviso aumento di recensioni a 1 e 2 stelle seguito da qualcuno che chiede denaro, beni o servizi per rimuoverle. La sua indicazione è diretta: non interagire né pagare le persone dietro l'attacco, perché pagare può incoraggiare altri tentativi e non garantisce la rimozione.",
+        "La risposta ha tre parti:"
+      ],
+      "subsections": [
+        {
+          "heading": "Non seppellire l'attacco con una campagna di recensioni",
+          "paragraphs": [
+            "L'istinto è chiedere a ogni cliente soddisfatto di pubblicare subito per spingere giù le recensioni a una stella. Con il nuovo rilevamento dei picchi, è la mossa con più probabilità di mettere in pausa il tuo profilo nel mezzo di un attacco. Mantieni il tuo flusso cadenzato al suo ritmo normale e lascia che le segnalazioni facciano il loro lavoro.",
+            "Rispondi pubblicamente solo se puoi farlo brevemente e con calma, e non confermare mai che un recensore è un paziente o un cliente. Google avverte anche di non segnalare recensioni solo perché non sei d'accordo con esse, quindi riserva le segnalazioni a chiare violazioni delle norme."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Chiedi aiuto quando i dati del servizio e la messaggistica vivono in sistemi diversi, quando gestisci più sedi o quando una pausa o un attacco sono già accaduti una volta.",
+      "heading": "Quando dovresti chiedere aiuto per automatizzare le recensioni in sicurezza?",
+      "paragraphs": [
+        "Un'azienda con una sola sede e un sistema di gestione dello studio che supporta i ritardi spesso può configurare tutto in un pomeriggio. Diventa più difficile quando i lavori si chiudono in un'app per servizi sul campo, i contatti vivono in un CRM, gli SMS passano da uno strumento terzo e ogni sede ha il suo Profilo dell'attività, come i profili separati dei professionisti che abbiamo trattato nella nostra guida agli [elenchi dei professionisti nel Profilo dell'attività Google](/blog/google-business-profile-practitioner-listings).",
+        "Pixel2Tech costruisce questo tipo di automazione per studi dentistici, studi legali, med spa e aziende di servizi domestici negli USA tramite il nostro [lavoro su automazione e CRM](/services/automation-and-crm): trigger legati ai lavori completati, code con limiti giornalieri, un follow-up e un interruttore di pausa. La richiesta di recensione di solito si trova accanto al resto della messaggistica post-lavoro, che trattiamo in [come automatizzare il follow-up dei lead](/blog/automate-lead-follow-up). Se le recensioni fanno parte di una spinta più ampia al posizionamento locale, il nostro team SEO gestisce anche il lato Profilo dell'attività."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-business-profiles-spike-in-spam-reviews-42123.html",
+      "label": "Search Engine Roundtable: notifiche e-mail dei Profili dell'attività Google per il rilevamento di picchi di recensioni spam (22 settembre 2026)"
+    },
+    {
+      "href": "https://support.google.com/contributionpolicy/answer/7400114",
+      "label": "Google: norme sui contenuti generati dagli utenti di Maps, contenuti vietati e soggetti a restrizioni"
+    },
+    {
+      "href": "https://support.google.com/business/answer/3474122",
+      "label": "Assistenza Profilo dell'attività Google: consigli per ottenere più recensioni"
+    },
+    {
+      "href": "https://support.google.com/business/answer/4596773",
+      "label": "Assistenza Profilo dell'attività Google: segnalare recensioni inappropriate"
+    },
+    {
+      "href": "https://support.google.com/business/answer/16404809",
+      "label": "Assistenza Profilo dell'attività Google: segnalare truffe di estorsione con recensioni negative"
+    },
+    {
+      "href": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+      "label": "FTC: regola finale che vieta recensioni e testimonianze false (14 agosto 2024)"
+    }
+  ],
+  "title": "Recensioni Google in pausa? Come chiederle senza attivare i filtri antispam",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

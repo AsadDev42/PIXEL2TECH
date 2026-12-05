@@ -1,0 +1,284 @@
+{
+  "nav": "GPT-6 frente a Claude Opus 5.5: qué proyectos de IA dan retorno",
+  "title": "GPT-6 frente a Claude Opus 5.5: qué proyectos de IA dan retorno",
+  "description": "GPT-6 y Claude Opus 5.5 se lanzaron el 22 de septiembre de 2026 con precios más bajos. Qué proyectos de IA para pequeñas empresas dan retorno ahora y cómo elegir el modelo adecuado.",
+  "heading": "GPT-6 frente a Claude Opus 5.5: qué proyectos de IA dan retorno",
+  "intro": "GPT-6 y Claude Opus 5.5 se lanzaron el 22 de septiembre de 2026 con precios más bajos. Qué proyectos de IA para pequeñas empresas dan retorno ahora y cómo elegir el modelo adecuado.",
+  "keywords": [
+    "gpt-6 vs claude opus 5.5",
+    "gpt-6 sol and luna pricing",
+    "claude opus 5.5 pricing",
+    "ai cost per task small business",
+    "which ai model for small business",
+    "re-benchmark ai model migration",
+    "ai document extraction cost"
+  ],
+  "keyTakeaways": [
+    "Ambos se lanzaron el 22 de septiembre de 2026. GPT-6 Sol cuesta 2 $/10 $ por millón de tokens de entrada/salida y GPT-6 Luna 0,10 $/0,50 $, la mitad que GPT-5.6 Sol. Claude Opus 5.5 cuesta 4 $/20 $, frente a los 5 $/25 $ de Opus 5.",
+    "No elijas un único ganador. Usa Luna para trabajo administrativo de alto volumen, Sol para el razonamiento cotidiano y prueba Opus 5.5 en tareas de agentes y uso de ordenador, donde Anthropic informa de las mayores mejoras.",
+    "Para un resumen de admisión típico, GPT-6 Sol cuesta ahora unos 11 $ por cada 1.000 tareas y Luna unos 0,55 $. Las tarifas del modelo rara vez eran el verdadero obstáculo. Lo que cambió es que el nivel mejor y los trabajos largos de varios pasos ahora son asequibles.",
+    "Proyectos que ahora dan retorno: resúmenes de admisión, extracción de documentos, clasificación de soporte, notas en el CRM y agentes de back-office con aprobación humana. Las tareas de bajo volumen y las decisiones de cara al cliente sin supervisión siguen sin darlo.",
+    "Si ya ejecutas una función de IA, vuelve a probarla con 50 a 100 de tus propios casos anteriores en precisión, velocidad y coste antes de cambiar. No te limites a cambiar el nombre del modelo."
+  ],
+  "sections": [
+    {
+      "heading": "¿Qué se lanzó el 22 de septiembre de 2026?",
+      "definition": "El 22 de septiembre de 2026, Anthropic lanzó Claude Opus 5.5 a 4 $ por millón de tokens de entrada y 20 $ por millón de tokens de salida. Unos 90 minutos después, OpenAI lanzó GPT-6 Sol (2 $/10 $) y GPT-6 Luna (0,10 $/0,50 $), aproximadamente la mitad del precio de las versiones GPT-5.6. Para la mayoría de las pequeñas empresas, los niveles mejores cuestan ahora lo que costaban los más baratos hace un mes.",
+      "paragraphs": [
+        "[TechCrunch informó](https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/) de que el lanzamiento de Anthropic llegó unos 90 minutos antes que el de OpenAI, y de que OpenAI dice que la serie 6 cuesta la mitad que la serie 5.6. Estos son los precios de lista publicados, uno al lado del otro:"
+      ],
+      "table": {
+        "caption": "Precios de lista de la API por millón de tokens, según se publicaron en el lanzamiento (22 de septiembre de 2026)",
+        "headers": ["Modelo", "Entrada", "Salida", "Versión anterior", "Posicionado para"],
+        "rows": [
+          [
+            "GPT-6 Luna",
+            "$0.10",
+            "$0.50",
+            "GPT-5.6 Luna: $0.20 / $1.20",
+            "Resumen, extracción, preguntas sencillas"
+          ],
+          [
+            "GPT-6 Sol",
+            "$2.00",
+            "$10.00",
+            "GPT-5.6 Sol: $4 / $20",
+            "Crear funciones, revisar código, analizar datos"
+          ],
+          [
+            "Claude Opus 5.5",
+            "$4.00",
+            "$20.00",
+            "Claude Opus 5: $5 / $25",
+            "Trabajo de agentes, programación, uso de ordenador"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Los detalles que afectan a tu factura",
+          "paragraphs": [
+            "OpenAI dijo a [VentureBeat](https://venturebeat.com/technology/openai-releases-gpt-6-sol-and-luna-models-slashing-api-costs-50-or-more) que las nuevas tarifas son permanentes, no una oferta introductoria, y que la entrada en caché se factura con un descuento del 90 %. La [página de Opus 5.5](https://www.anthropic.com/claude-opus-5-5) de Anthropic indica lecturas de caché a 0,20 $ por millón de tokens y escrituras de caché a 5 $. También dice que el modelo usa menos tokens por tarea que Opus 5, lo que según afirma supone una caída del coste del 40 % en cargas de trabajo típicas.",
+            "Opus 5.5 también tiene ajustes de esfuerzo de bajo a máximo, y el coste sube con el esfuerzo. Para un trabajo administrativo, ese ajuste puede importar tanto como qué modelo elijas."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Qué significa «mitad de precio» para tu factura real?",
+      "definition": "El coste por tarea es (tokens de entrada x precio de entrada) + (tokens de salida x precio de salida). Las bajadas de precio importan más en trabajos con mucha entrada, alto volumen o muchos pasos.",
+      "paragraphs": [
+        "Estos son dos trabajos habituales. Los recuentos de tokens son suposiciones con fines ilustrativos, no mediciones, así que sustitúyelos por los tuyos. Un resumen de admisión lee unos 3.000 tokens (una transcripción de llamada o un formulario web largo) y escribe unos 500. Una extracción de documentos lee unos 12.000 tokens (un contrato de varias páginas o un formulario de reclamación) y devuelve unos 1.000 tokens de campos estructurados."
+      ],
+      "table": {
+        "caption": "Coste a precio de lista por cada 1.000 tareas, antes de descuentos por caché o por lotes",
+        "headers": [
+          "Modelo",
+          "Resumen de admisión (3k entrada / 500 salida)",
+          "Extracción de documentos (12k entrada / 1k salida)"
+        ],
+        "rows": [
+          ["GPT-5.6 Sol (antes)", "$22.00", "$68.00"],
+          ["GPT-6 Sol (ahora)", "$11.00", "$34.00"],
+          ["GPT-5.6 Luna (antes)", "$1.20", "$3.60"],
+          ["GPT-6 Luna (ahora)", "$0.55", "$1.70"],
+          ["Claude Opus 5 (antes)", "$27.50", "$85.00"],
+          ["Claude Opus 5.5 (ahora)", "$22.00", "$68.00"]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "La lectura honesta de esa tabla",
+          "paragraphs": [
+            "Con 1.000 admisiones al mes, incluso la fila más cara cuesta menos que una comida de equipo. Si aparcaste un proyecto de admisión el trimestre pasado, las tarifas del modelo probablemente no fueron la razón. Fue más probable la creación, la integración con tu CRM o la falta de confianza en el resultado. Cubrimos esos costes en nuestro [AI chatbot cost breakdown](/blog/ai-chatbot-cost-small-business).",
+            "La bajada de precio importa en tres situaciones. Primero, ahora puedes permitirte el nivel más fuerte para trabajo en el que un error es caro. Segundo, el volumen se acumula: 50.000 extracciones al mes en Sol pasaron de 3.400 $ a 1.700 $. Tercero, los trabajos de agentes que leen cientos de miles de tokens en muchos pasos se abarataron en dólares absolutos, y ahí es donde las cuentas antiguas fallaban con más frecuencia."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Qué modelo encaja con qué trabajo?",
+      "definition": "Envía cada tarea al modelo más barato que cumpla tu nivel de precisión en tus propios casos de prueba. La mayoría de las empresas acaban usando dos niveles, no uno.",
+      "paragraphs": [
+        "Los benchmarks de los proveedores apuntan en una dirección, pero no deciden por ti. Según se informó, Opus 5.5 obtuvo un 40,0 % en AutomationBench frente al 33,2 % de Sol, y Anthropic informa de un 81,8 % en el benchmark de uso de ordenador OSWorld 2.0, frente al 74,0 % de Opus 5. OpenAI dice que Sol comete aproximadamente la mitad de errores que su predecesor. Cada empresa realizó sus propias pruebas con sus propios ajustes, así que usa estas cifras para crear una lista corta, no para tomar la decisión final."
+      ],
+      "table": {
+        "caption": "Matriz de decisión: puntos de partida para probar, no respuestas finales",
+        "headers": ["Tipo de tarea", "Ejemplos", "Empieza probando con", "Por qué"],
+        "rows": [
+          [
+            "Administrativo de alto volumen",
+            "Etiquetar correos, extraer campos de facturas, resúmenes cortos",
+            "GPT-6 Luna",
+            "Posicionado para extracción y resumen a 0,10 $ / 0,50 $"
+          ],
+          [
+            "Criterio y razonamiento",
+            "Redactar respuestas a partir de una política, comparar presupuestos, analizar datos",
+            "GPT-6 Sol, con Opus 5.5 como retador",
+            "Precio de nivel medio, y OpenAI afirma que comete menos errores"
+          ],
+          [
+            "Agentes de varios pasos",
+            "Conciliar pedidos, actualizar registros del CRM entre herramientas",
+            "Claude Opus 5.5, con Sol como retador",
+            "Puntuación más alta informada en AutomationBench"
+          ],
+          [
+            "Uso de ordenador",
+            "Trabajar en portales sin API: aseguradoras, proveedores, sitios de condados",
+            "Claude Opus 5.5",
+            "81,8 % informado en OSWorld 2.0"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cinco proyectos para pymes que ahora dan retorno, y dos que aún no",
+      "definition": "Un proyecto da retorno cuando las horas que ahorra valen más que la creación, el coste de funcionamiento y el tiempo dedicado a revisar su resultado.",
+      "paragraphs": [
+        "Estos son los proyectos en los que los nuevos precios cambian la respuesta. Las cuentas generales de retorno están en [is AI worth the investment](/blog/is-ai-worth-the-investment). A continuación, las aplicamos a trabajos concretos."
+      ],
+      "bullets": [
+        "Resúmenes de admisión. Bufetes de abogados, clínicas dentales y empresas de servicios a domicilio pueden convertir llamadas y formularios web en un resumen estructurado con indicadores de urgencia antes de que nadie abra el expediente. Luna o Sol cubren esto por céntimos por cada cien.",
+        "Extracción de documentos. Facturas, formularios de reclamación, contratos de alquiler y órdenes de compra entran en tu software de contabilidad o de clínica como campos, con una persona comprobando todo lo que el modelo marque como de baja confianza.",
+        "Clasificación de soporte. El modelo etiqueta, dirige y redacta las primeras respuestas para tu bandeja de entrada o mesa de ayuda. El personal edita y envía. El alto volumen y las salidas cortas hacen que esto encaje bien con el nivel más barato.",
+        "Notas de llamadas de ventas y servicio en el CRM. Las transcripciones se convierten en próximos pasos, campos de negocios y tareas de seguimiento. El trabajo principal aquí es la integración, no las tarifas del modelo.",
+        "Agentes de back-office con aprobación. Ejemplos: conciliar pedidos de Shopify con los pagos, perseguir documentación que falta o introducir datos en un portal de proveedores. Estos trabajos necesitan muchos pasos y mucho contexto, así que fueron los que más ganaron con la bajada de precio y con los resultados de uso de ordenador de Opus 5.5."
+      ],
+      "subsections": [
+        {
+          "heading": "Todavía no merece la pena",
+          "paragraphs": [
+            "Tareas de bajo volumen. Si procesas 20 documentos al mes, la creación y el mantenimiento costarán más que el tiempo que ahorras durante años, sea cual sea el precio por token. Usa una herramienta estándar o sigue haciéndolo a mano.",
+            "Decisiones de cara al cliente sin supervisión. Eso incluye reembolsos, orientación legal o clínica y promesas de precios. El coste nunca fue el problema con estas. La responsabilidad sí. Mantén a una persona en el proceso hasta que tengas meses de datos de precisión registrados."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Ya ejecutas una función de IA? Vuelve a evaluarla antes de cambiar",
+      "definition": "Volver a evaluar significa ejecutar tus prompts actuales y tus propios casos anteriores en los modelos nuevos, y después comparar la precisión, la velocidad y el coste por tarea con lo que ejecutas hoy.",
+      "paragraphs": [
+        "Si tu sistema aún funciona con un modelo 5.x u Opus 5, probablemente estás pagando más de lo necesario. Aun así, no te limites a cambiar el nombre del modelo en producción. Los prompts ajustados para un modelo a menudo se comportan de forma diferente en el siguiente, especialmente en el formato de salida."
+      ],
+      "bullets": [
+        "Crea un conjunto de prueba de 50 a 100 casos anteriores reales con respuestas correctas conocidas, incluidos los complicados.",
+        "Puntúa cada candidato en precisión, en si sigue tu formato de salida (JSON válido, campos obligatorios presentes), en tiempo de respuesta y en coste real por tarea a partir de los registros de uso.",
+        "Prueba más de un ajuste. En Opus 5.5, un esfuerzo bajo o medio puede cumplir tu nivel a un coste menor que el alto.",
+        "Ejecuta el ganador en modo sombra junto al modelo actual durante una o dos semanas antes de cambiar el tráfico.",
+        "Mantén la configuración antigua a un indicador de distancia para poder revertir el mismo día."
+      ],
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Cuando volvemos a evaluar la función de IA de un cliente, el conjunto de prueba va primero y la lista de modelos después. Pedimos al responsable de operaciones casos reales sobre los que su equipo discutió, no solo los fáciles, y congelamos ese conjunto antes de que nadie mire los resultados. Seguimos el coste desde los registros de uso del proveedor en lugar de estimaciones, porque los recuentos de tokens en documentos reales casi siempre son más altos que en las muestras. Y escribimos el paso de reversión antes del cambio, no después."
+      }
+    },
+    {
+      "heading": "¿Cómo evitas quedar atrapado con un proveedor de IA?",
+      "definition": "Construye de forma que el modelo sea un ajuste, no una base. Los prompts, los esquemas y el enrutamiento deberían vivir en tu código, donde cambiar de proveedor es un cambio de configuración.",
+      "paragraphs": [
+        "Este día de lanzamiento mostró por qué. Dos proveedores bajaron los precios con unos 90 minutos de diferencia, y el modelo que hoy va por delante puede no ir por delante el próximo trimestre. Las mismas decisiones de diseño que hacen barato el cambio también mantienen baja tu factura mensual."
+      ],
+      "bullets": [
+        "Una interfaz interna para las llamadas al modelo, para que el resto de la app nunca hable directamente con un SDK de un proveedor.",
+        "Prompts y elecciones de modelo en una configuración con versiones, no dispersos por el código.",
+        "Validación de esquemas en cada salida estructurada. Si una respuesta falla, reinténtala o envíala a una persona.",
+        "Caché de prompts para las partes que no cambian, como instrucciones, políticas y documentos de referencia. Las lecturas de caché de Opus 5.5 cuestan 0,20 $ por millón de tokens frente a 4 $ por la entrada normal, y OpenAI factura la entrada en caché con un descuento del 90 %.",
+        "Un modelo de reserva del otro proveedor para tiempos de espera e interrupciones. Anthropic dice que Opus 5.5 también está disponible a través de Amazon Web Services, Google Cloud y Microsoft Azure, lo que ayuda si ya trabajas en uno de ellos."
+      ]
+    },
+    {
+      "heading": "Conceptos básicos de gobernanza: datos, revisión y registros",
+      "definition": "La gobernanza para un equipo pequeño se reduce a tres cosas: saber adónde van tus datos, decidir qué resultados debe aprobar una persona y guardar un registro de lo que hizo el modelo.",
+      "paragraphs": [
+        "No necesitas un comité. Sí necesitas respuestas escritas a unas pocas preguntas antes del lanzamiento, especialmente en trabajo legal, dental y financiero, donde se aplican los datos de clientes y las normas profesionales."
+      ],
+      "bullets": [
+        "Gestión de datos: qué proveedor y región procesa los datos, cuánto tiempo los conserva según los términos de tu plan y si necesitas un acuerdo firmado (como un acuerdo de asociado comercial de HIPAA) antes de enviar registros de pacientes o clientes.",
+        "Minimiza las entradas: elimina los identificadores que la tarea no necesita antes de que un documento llegue al modelo.",
+        "Revisión humana: establece umbrales de confianza y nombra quién aprueba todo lo que va a un cliente o cambia dinero, registros o citas.",
+        "Registro: guarda la referencia de la entrada, la versión del modelo, la salida y el revisor de cada tarea, para poder auditar errores y repetir pruebas después.",
+        "Permisos de los agentes: da a los agentes de uso de ordenador y de back-office el acceso más restringido que aún funcione, y exige aprobación para todo lo irreversible."
+      ]
+    },
+    {
+      "heading": "Cuándo incorporar a un socio de desarrollo de IA",
+      "definition": "Incorpora a un socio cuando el modelo es la parte fácil y las partes difíciles son la integración, el conjunto de prueba, los controles de coste y el flujo de revisión.",
+      "paragraphs": [
+        "Si tu necesidad es una persona resumiendo documentos en una ventana de chat, una suscripción a ChatGPT o Claude es suficiente. Una vez que el trabajo toca tu CRM, tu sistema de gestión de clínica, tu tienda Shopify o tu software de contabilidad, o se ejecuta miles de veces al mes, la ingeniería en torno al modelo importa más que el modelo.",
+        "El equipo de [AI solutions](/services/ai-solutions) de Pixel2Tech puede volver a evaluar un sistema existente frente a GPT-6 y Opus 5.5, o volver a definir el alcance de un proyecto aparcado a los nuevos precios. Cuando el trabajo necesita un back end adecuado, un panel de revisión o conexiones con otros sistemas, nuestro equipo de [custom platforms and apps](/services/custom-platforms-and-apps) crea esa capa. Si el trabajo consiste sobre todo en mover datos entre herramientas, un flujo más ligero puede ser suficiente. Nuestra guía de [n8n automation cost](/blog/n8n-automation-cost) cubre esa opción."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es mejor GPT-6 o Claude Opus 5.5 para una pequeña empresa?",
+      "a": "Depende de la tarea. GPT-6 Luna es la opción de bajo coste para resumen y extracción de alto volumen a 0,10 $/0,50 $ por millón de tokens. GPT-6 Sol (2 $/10 $) es el nivel de razonamiento cotidiano. Claude Opus 5.5 (4 $/20 $) informó de resultados más fuertes en agentes y uso de ordenador. Prueba los dos candidatos más probables con 50 a 100 de tus propios casos antes de comprometerte."
+    },
+    {
+      "q": "¿Cuánto más barato es GPT-6 que GPT-5.6?",
+      "a": "GPT-6 Sol cuesta 2 $ por millón de tokens de entrada y 10 $ por millón de tokens de salida, la mitad de los 4 $ y 20 $ de GPT-5.6 Sol. GPT-6 Luna cuesta 0,10 $ y 0,50 $, frente a 0,20 $ y 1,20 $. OpenAI dijo que estos son precios permanentes, y que la entrada en caché se factura con un descuento del 90 %."
+    },
+    {
+      "q": "¿Cuánto cuesta Claude Opus 5.5 en comparación con Opus 5?",
+      "a": "Opus 5.5 tiene un precio de lista de 4 $ por millón de tokens de entrada y 20 $ por millón de tokens de salida, frente a 5 $ y 25 $ de Opus 5. Las lecturas de caché bajaron de 0,50 $ a 0,20 $ por millón. Anthropic dice que menos tokens por tarea más las tarifas más bajas suman una caída del coste de alrededor del 40 % en cargas de trabajo típicas."
+    },
+    {
+      "q": "¿Debería trasladar mi función de IA existente a los modelos nuevos de inmediato?",
+      "a": "No de inmediato. Vuelve a evaluarla primero. Ejecuta tus prompts actuales en un conjunto fijo de casos anteriores reales y después compara precisión, cumplimiento del formato, velocidad y coste por tarea. Ejecuta el ganador en modo sombra antes de cambiar el tráfico y mantén una reversión con un solo indicador. Los prompts ajustados para modelos antiguos a menudo necesitan ajustes."
+    },
+    {
+      "q": "¿Cuánto cuesta ahora un resumen de admisión con IA por tarea?",
+      "a": "Supón 3.000 tokens de entrada y 500 de salida. A precio de lista, eso es unos 0,011 $ por resumen en GPT-6 Sol, 0,00055 $ en GPT-6 Luna y 0,022 $ en Claude Opus 5.5, antes de descuentos por caché. Tus propios recuentos de tokens diferirán, así que mídelos en transcripciones reales."
+    }
+  ],
+  "sources": [
+    {
+      "label": "TechCrunch: OpenAI launches GPT-6 Sol and Luna (September 22, 2026)",
+      "href": "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/"
+    },
+    {
+      "label": "Anthropic: Claude Opus 5.5",
+      "href": "https://www.anthropic.com/claude-opus-5-5"
+    },
+    {
+      "label": "VentureBeat: OpenAI releases GPT-6 Sol and Luna models, slashing API costs",
+      "href": "https://venturebeat.com/technology/openai-releases-gpt-6-sol-and-luna-models-slashing-api-costs-50-or-more"
+    },
+    {
+      "label": "Digital Applied: GPT-6 Sol and Luna API prices, benchmarks and trade-offs",
+      "href": "https://www.digitalapplied.com/blog/gpt-6-sol-luna-launch-pricing-benchmarks-2026"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Soluciones de IA",
+      "to": "/services/ai-solutions"
+    },
+    {
+      "label": "Plataformas y aplicaciones personalizadas",
+      "to": "/services/custom-platforms-and-apps"
+    },
+    {
+      "label": "Coste de un chatbot con IA para pequeñas empresas",
+      "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "¿Merece la pena la inversión en IA?",
+      "to": "/blog/is-ai-worth-the-investment"
+    },
+    {
+      "label": "Coste de la automatización con n8n",
+      "to": "/blog/n8n-automation-cost"
+    }
+  ],
+  "cta": {
+    "title": "¿Aparcaste un proyecto de IA por el coste? Volvamos a hacer los números",
+    "body": "Dinos la tarea, tu volumen mensual y unos documentos de ejemplo. Pixel2Tech probará GPT-6 y Claude Opus 5.5 con tus casos reales y te enviará la precisión, el coste por tarea y una estimación de creación. Tú decides qué hacer después."
+  },
+  "kind": "article",
+  "path": "/blog/gpt-6-vs-claude-opus-5-5-for-business",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,301 @@
+{
+  "cta": {
+    "body": "Condividi il tuo accesso a Search Console e i report del tuo fornitore. Inventarieremo le pagine e i link, abbineremo il tuo calo alle date degli aggiornamenti di Google e ti daremo un piano mantieni, unisci e rimuovi su cui puoi agire.",
+    "title": "Non sei sicuro di cosa ha costruito il tuo fornitore SEO?"
+  },
+  "description": "L'aggiornamento antispam di Google di settembre 2026 prosegue fino a inizio ottobre. Come distinguere un colpo da aggiornamento antispam da altri cali, quali tattiche sono a rischio e come recuperare.",
+  "faqs": [
+    {
+      "a": "È iniziato il 24 settembre 2026, secondo la Search Status Dashboard di Google. Google ha detto che avrebbe richiesto circa due settimane per il rollout e che si applica a livello globale. È il quarto aggiornamento antispam del 2026, dopo gli aggiornamenti antispam di marzo, giugno e agosto.",
+      "q": "Quando è iniziato l'aggiornamento antispam di Google di settembre 2026?"
+    },
+    {
+      "a": "Trova il primo giorno in cui i tuoi clic e le tue impressioni sono calati nel report Rendimento di Search Console. Se il calo inizia il 24 settembre o dopo ed è concentrato su un tipo di pagina, come pagine città o un lotto di articoli IA, la causa probabile è l'aggiornamento antispam. Prima escludi modifiche al tracciamento, lanci del sito e stagionalità.",
+      "q": "Come faccio a sapere se l'aggiornamento antispam ha colpito il mio sito?"
+    },
+    {
+      "a": "Google dice che le modifiche possono aiutare un sito a migliorare se i suoi sistemi automatizzati apprendono nel corso di mesi che il sito rispetta le sue norme antispam. Pianifica in mesi. I posizionamenti che dipendevano da link che Google ha neutralizzato non torneranno, perché Google dice che quel beneficio non può essere recuperato.",
+      "q": "Quanto tempo serve per recuperare da un aggiornamento antispam di Google?"
+    },
+    {
+      "a": "Di solito no. Google raccomanda lo strumento di disavow solo quando hai un numero considerevole di link spam, artificiali o di bassa qualità e questi hanno causato o rischiano di causare un'azione manuale. Controlla prima il report Azioni manuali e rimuovi i link cattivi alla fonte dove puoi.",
+      "q": "Dovrei rifiutare i link dopo un aggiornamento antispam?"
+    },
+    {
+      "a": "No. La norma di Google sull'abuso di contenuti su larga scala prende di mira molte pagine generate principalmente per manipolare i posizionamenti piuttosto che aiutare gli utenti, comunque siano state prodotte. I contenuti IA diventano un problema quando vengono pubblicati in massa con poco valore. Contenuti rivisti e utili scritti con assistenza IA non sono l'obiettivo.",
+      "q": "I contenuti scritti con l'IA sono automaticamente contrari alle norme antispam di Google?"
+    }
+  ],
+  "heading": "Aggiornamento antispam di Google di settembre 2026: diagnosi e recupero",
+  "internalLinks": [
+    { "label": "Servizi SEO e crescita nella ricerca", "to": "/services/seo-and-search-growth" },
+    { "label": "Servizi di sviluppo siti web", "to": "/services/website-development" },
+    {
+      "label": "Pagine di area di servizio per imprese senza pagine doorway",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    { "label": "Perché i tuoi contenuti IA non si posizionano", "to": "/blog/ai-seo-mistakes" },
+    {
+      "label": "Traffico calato dopo un restyling del sito? Una checklist di recupero",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    }
+  ],
+  "intro": "L'aggiornamento antispam di Google di settembre 2026 prosegue fino a inizio ottobre. Come distinguere un colpo da aggiornamento antispam da altri cali, quali tattiche sono a rischio e come recuperare.",
+  "keyTakeaways": [
+    "Google ha avviato l'aggiornamento antispam di settembre 2026 il 24 settembre 2026. È globale, dovrebbe richiedere circa due settimane ed è il quarto aggiornamento antispam del 2026.",
+    "Abbina il primo giorno del tuo calo alle finestre di rollout: dal 24 settembre in poi indica questo aggiornamento, dal 18 al 21 agosto l'aggiornamento antispam di agosto e dal 21 maggio al 2 giugno l'aggiornamento core di maggio. Un calo nelle analytics con clic stabili in Search Console è di solito un problema di tracciamento.",
+    "Le pagine più a rischio sono quelle che producono i pacchetti SEO economici: articoli IA in massa, pagine città quasi duplicate, contenuti su domini scaduti acquistati e link a pagamento.",
+    "Il recupero viene dal correggere o rimuovere ciò che viola le norme antispam di Google, non da un file di disavow. Google raccomanda il disavow solo quando hai molti link spam e un'azione manuale è probabile o già in atto.",
+    "Google dice che i suoi sistemi apprendono nel corso di mesi che un sito è conforme, quindi pianifica un recupero lento e valuta i progressi in mesi, non in giorni."
+  ],
+  "keywords": [
+    "recupero aggiornamento antispam google",
+    "aggiornamento antispam google settembre 2026",
+    "calo di traffico dopo aggiornamento antispam google",
+    "recupero abuso di contenuti su larga scala",
+    "penalità google pagine doorway",
+    "aggiornamento antispam vs aggiornamento core",
+    "quando usare lo strumento disavow di google"
+  ],
+  "kind": "article",
+  "nav": "Aggiornamento antispam di Google di settembre 2026: diagnosi e recupero",
+  "path": "/blog/google-spam-update-recovery",
+  "sections": [
+    {
+      "definition": "L'aggiornamento antispam di Google di settembre 2026 è una modifica automatizzata al modo in cui Google Search rileva le pagine che violano le sue norme antispam. È iniziato il 24 settembre 2026, si applica a tutte le regioni e lingue e Google prevede che richiederà circa due settimane per completarsi, quindi prosegue fino a inizio ottobre.",
+      "heading": "Cosa ha rilasciato Google a settembre 2026?",
+      "paragraphs": [
+        "Google ha pubblicato l'aggiornamento sulla sua [Search Status Dashboard](https://status.search.google.com/summary) il 24 settembre e Search Engine Roundtable ha riportato l'inizio intorno a mezzogiorno, ora della costa orientale. È il quarto aggiornamento antispam dell'anno, dopo gli aggiornamenti antispam di marzo, giugno e agosto.",
+        "La tempistica conta per la diagnosi. L'aggiornamento antispam di agosto 2026 è iniziato il 18 agosto e la dashboard mostra che si è concluso in meno di tre giorni. L'aggiornamento core di maggio 2026 è iniziato il 21 maggio e ha richiesto quasi 12 giorni. Tre modifiche separate di Google in quattro mesi significano che un calo che sembra ovvio spesso ha una causa diversa da quella che il proprietario presume.",
+        "Un aggiornamento antispam è diverso da un aggiornamento core. Un aggiornamento core rivaluta quanto le pagine sono utili e pertinenti in tutto il web. Un aggiornamento antispam prende di mira le pagine che violano regole specifiche. Se questo ti ha colpito, la soluzione è smettere di violare quelle regole, e di solito significa disfare lavoro per cui qualcuno è stato pagato."
+      ]
+    },
+    {
+      "definition": "Abbina il primo giorno del calo in Search Console alle date di rollout di Google, poi escludi tracciamento, modifiche al sito e stagionalità prima di incolpare l'aggiornamento.",
+      "heading": "È l'aggiornamento antispam o qualcos'altro?",
+      "paragraphs": [
+        "Apri il report Rendimento in Search Console, imposta l'intervallo sugli ultimi 16 mesi e trova il primo giorno in cui clic e impressioni sono calati. La guida di Google alla [diagnosi dei cali di traffico di ricerca](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) raccomanda quella vista a 16 mesi, perché mostra se lo stesso calo è accaduto l'anno scorso.",
+        "Poi confronta quella data con cos'altro è accaduto dalla tua parte. Un nuovo tema, un aggiornamento di plugin, una migrazione o un passaggio a una nuova configurazione di analytics possono tutti produrre un calo che coincide con un aggiornamento per coincidenza. Se hai fatto un restyling di recente, la nostra [checklist di recupero del traffico dopo un restyling](/blog/website-traffic-drop-after-redesign) copre quel caso."
+      ],
+      "subsections": [
+        {
+          "heading": "Non agire finché il rollout non è finito",
+          "paragraphs": [
+            "I posizionamenti si muovono durante un rollout. Eliminare un lotto di pagine al terzo giorno perché il traffico è calato può rimuovere pagine che sarebbero andate bene. Usa il periodo di rollout per raccogliere dati e costruire l'inventario delle pagine qui sotto, poi prendi decisioni quando la dashboard mostra l'aggiornamento come completo."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Diagnosi basata sulle date per i cali nel 2026",
+        "headers": ["Cosa vedi", "Causa più probabile", "Cosa controllare dopo"],
+        "rows": [
+          [
+            "Clic e impressioni calano dal 24 settembre in poi, concentrati su gruppi di pagine simili",
+            "Aggiornamento antispam di settembre 2026",
+            "Quali tipi di pagina hanno perso di più: pagine città, lotti di blog, pagine su argomenti non correlati"
+          ],
+          [
+            "Il calo inizia tra il 18 e il 21 agosto",
+            "Aggiornamento antispam di agosto 2026",
+            "Stesso controllo per tipo di pagina; questo rollout era già finito prima di settembre"
+          ],
+          [
+            "Scivolamento graduale tra il 21 maggio e inizio giugno",
+            "Aggiornamento core di maggio 2026",
+            "Qualità dei contenuti e concorrenti, non pulizia antispam"
+          ],
+          [
+            "Le analytics mostrano meno visite ma i clic in Search Console sono stabili",
+            "Modifica al tracciamento o al banner di consenso",
+            "Configurazione dei tag, modalità di consenso e modifiche recenti agli script"
+          ],
+          [
+            "Il calo inizia il giorno di un lancio, migrazione o aggiornamento di plugin",
+            "Problema tecnico o di restyling",
+            "Redirect, tag noindex, robots.txt e report di indicizzazione"
+          ],
+          [
+            "Lo stesso calo appare nelle stesse settimane dell'anno scorso",
+            "Stagionalità",
+            "Google Trends per i tuoi servizi principali e la vista anno su anno"
+          ],
+          [
+            "Messaggio nel report Azioni manuali",
+            "Azione manuale da parte di un revisore Google",
+            "Correggi il problema elencato, poi invia una richiesta di riconsiderazione"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Gli aggiornamenti antispam applicano le norme antispam scritte di Google, e alcune di quelle norme corrispondono quasi esattamente a ciò che offrono i pacchetti SEO a basso costo.",
+      "heading": "Quali tattiche rischiano di più di essere colpite?",
+      "paragraphs": [
+        "Le [norme antispam](https://developers.google.com/search/docs/essentials/spam-policies) di Google sono specifiche. L'abuso di contenuti su larga scala, per esempio, è definito come molte pagine generate principalmente per manipolare i posizionamenti piuttosto che aiutare gli utenti, siano esse scritte dall'IA, da persone o da entrambi. Il metodo non è il problema. Lo sono lo scopo e il valore.",
+        "Ecco come ogni norma rilevante si mappa su ciò che un tipico fornitore costruisce per un'azienda locale o un piccolo negozio."
+      ],
+      "subsections": [
+        {
+          "heading": "Pagine città e contenuti IA sono i casi più comuni per le aziende locali",
+          "paragraphs": [
+            "Per imprese edili, studi legali e studi dentistici, i due schemi che appaiono più spesso sono pagine di località quasi duplicate e volumi di blog che nessuno legge. La norma doorway di Google descrive pagine costruite per posizionarsi per ricerche simili che incanalano le persone verso un'unica destinazione. La nostra guida alle [pagine di area di servizio che evitano gli schemi doorway](/blog/service-area-pages-for-contractors) mostra cosa contiene una pagina di località difendibile, e [perché i contenuti IA spesso non si posizionano](/blog/ai-seo-mistakes) copre il problema del volume."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Norme antispam di Google vs ciò che un pacchetto SEO economico di solito offre",
+        "headers": [
+          "Norma antispam",
+          "Cosa ha costruito davvero il fornitore",
+          "Segnale di rischio sul tuo sito"
+        ],
+        "rows": [
+          [
+            "Abuso di contenuti su larga scala",
+            "Decine di post di blog IA al mese su parole chiave vagamente correlate, pubblicati senza revisione",
+            "Post che nessuno del tuo team ha letto; molti coprono argomenti che non vendi"
+          ],
+          [
+            "Abuso doorway",
+            "Una pagina per città o sobborgo con lo stesso testo e un nome di luogo sostituito",
+            "Decine di pagine di località che differiscono solo per il nome della città e una foto stock"
+          ],
+          [
+            "Abuso di domini scaduti",
+            "Un vecchio dominio acquistato, a volte un'ex organizzazione non profit o scuola, pieno di contenuti che puntano a te",
+            "Backlink da un sito la cui storia non ha nulla a che fare con il tuo mestiere"
+          ],
+          [
+            "Abuso della reputazione del sito",
+            "Post a pagamento su grandi siti di terze parti che esistono principalmente per prendere in prestito i loro segnali di posizionamento",
+            "Il tuo servizio descritto su un sito di notizie o coupon in pagine che l'host non ha scritto"
+          ],
+          [
+            "Spam di link",
+            "Pacchetti di link mensili, guest post su blog che vendono link, scambi e firme nei forum",
+            "Fatture che elencano un numero di link al mese"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Ogni URL creato o riscritto sul tuo sito, con la data di pubblicazione e se strumenti IA hanno prodotto la prima bozza.",
+        "Ogni pagina di località o area di servizio, con una nota su cosa è unico in ciascuna.",
+        "Un elenco di ogni backlink costruito o pagato, con il dominio di collegamento, la data e il costo se è stato pagato.",
+        "Eventuali domini acquistati o gestiti che linkano a te, incluse reti private di blog.",
+        "Eventuali contenuti collocati su siti di terze parti a tuo nome.",
+        "Accesso amministratore alla tua proprietà Search Console, se non ce l'hai già."
+      ],
+      "definition": "Prima di poter pulire qualsiasi cosa, ti serve un elenco completo delle pagine e dei link creati per tuo conto. Chiedilo al tuo fornitore per iscritto questa settimana.",
+      "heading": "Cosa ha costruito davvero il tuo fornitore SEO?",
+      "paragraphs": [
+        "Molti proprietari non hanno mai visto l'intero output del loro contratto SEO. I report mensili mostrano posizionamenti e un grafico del traffico, non i singoli post o l'elenco dei link dietro di essi. Invia al tuo fornitore una richiesta breve e specifica:"
+      ],
+      "subsections": [
+        {
+          "heading": "Costruisci il tuo inventario in parallelo",
+          "paragraphs": [
+            "Non affidarti solo alla risposta del fornitore. Esporta tutte le pagine con clic e impressioni da Search Console per i sei mesi prima del 24 settembre e per il periodo successivo. Aggiungi una colonna per il tipo di pagina, una per chi l'ha scritta e una per la variazione dei clic. Lo schema di solito diventa chiaro in un pomeriggio: le perdite si concentrano in uno o due tipi di pagina.",
+            "Per i link, esporta il report Link in Search Console. Non elencherà tutto, ma una lunga coda di domini senza alcun legame con il tuo settore, o testi di ancoraggio che corrispondono esattamente alle tue parole chiave commerciali, conferma cosa stava facendo il fornitore."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Migliora le pagine di località per le aree che servi davvero aggiungendo dettagli reali: lavori completati lì, permessi locali, tempi di viaggio, foto di quell'area e personale che la copre.",
+        "Consolida le pagine città quasi duplicate in un'unica pagina di area di servizio o in alcune pagine regionali e reindirizza i vecchi URL alla corrispondenza più vicina.",
+        "Rimuovi i post IA su argomenti che non vendi o su cui non puoi parlare con autorità. Restituisci un 404 o un 410, o reindirizza solo quando esiste una pagina genuinamente equivalente.",
+        "Riscrivi i post che attirano lead reali, con dettagli di prima mano che il tuo team può fornire, e metti un autore con nome su di essi.",
+        "Interrompi immediatamente qualsiasi acquisto mensile di link e chiedi che i posizionamenti a pagamento vengano rimossi o marcati con rel=\"sponsored\"."
+      ],
+      "callout": {
+        "body": "Quando eseguiamo una pulizia, ordiniamo l'inventario delle pagine in mantieni, unisci e rimuovi prima che qualcuno tocchi il CMS, e facciamo approvare al proprietario l'elenco delle rimozioni. I proprietari sanno quali pagine portano chiamate reali. Poi facciamo le modifiche in un unico lotto, aggiorniamo la sitemap e registriamo la data in modo che il recupero possa essere misurato rispetto a essa. Modifiche sparse in sei settimane rendono impossibile dire cosa ha aiutato.",
+        "title": "Dallo studio"
+      },
+      "definition": "Tratta ogni tipo di pagina come un gruppo. Mantieni e migliora le pagine che servono clienti reali, unisci i quasi duplicati in pagine più forti e rimuovi le pagine che esistono solo per posizionarsi.",
+      "heading": "Priorità di pulizia: consolida, migliora o rimuovi",
+      "paragraphs": [
+        "Un test utile per ogni pagina: la invieresti di proposito a un cliente? Se la risposta è no, probabilmente non dovrebbe essere indicizzata."
+      ],
+      "subsections": [
+        {
+          "heading": "Quando usare lo strumento di disavow",
+          "paragraphs": [
+            "La maggior parte dei siti colpiti da un aggiornamento antispam algoritmico non ne ha bisogno. Le [indicazioni sul disavow](https://support.google.com/webmasters/answer/2648487) di Google dicono di usarlo solo quando hai un numero considerevole di link spam, artificiali o di bassa qualità e questi hanno causato, o rischiano di causare, un'azione manuale. Google avverte anche che può danneggiare le prestazioni se usato in modo errato.",
+            "Quindi controlla prima il report Azioni manuali. Se c'è un'azione manuale legata ai link, o hai prove chiare di uno schema di link a pagamento, un file di disavow è ragionevole. Se non c'è né l'una né l'altra cosa, spendi il tempo sulle tue pagine."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Il recupero avviene quando i sistemi automatizzati di Google vedono nel tempo che il sito ora rispetta le sue norme antispam. Google dice che quell'apprendimento richiede un periodo di mesi, e il valore dei link persi non torna.",
+      "heading": "Come si presenta il recupero e perché può richiedere mesi?",
+      "paragraphs": [
+        "La pagina di Google sugli [aggiornamenti antispam](https://developers.google.com/search/updates/spam-updates) è diretta su questo. Fare modifiche può aiutare un sito a migliorare se i suoi sistemi automatizzati apprendono nel corso di mesi che il sito rispetta le norme antispam. Questa è la cornice realistica: mesi, non una settimana dopo aver eliminato le pagine.",
+        "Altri due punti che i proprietari spesso perdono. Primo, quando un aggiornamento sullo spam di link neutralizza i link acquistati, Google dice che qualsiasi beneficio di posizionamento da quei link non può essere recuperato. I posizionamenti che sostenevano non erano davvero tuoi. Secondo, una retrocessione algoritmica non ti invia un messaggio. Il report Azioni manuali resta vuoto e nessuno in Google invia una richiesta di riconsiderazione per te.",
+        "Come si presenta di solito il progresso: le impressioni si stabilizzano per prime, poi le pagine che hai migliorato iniziano a raccogliere di nuovo query. Monitora le pagine mantenute come gruppo a sé in Search Console e ignora le oscillazioni giornaliere."
+      ]
+    },
+    {
+      "bullets": [
+        "Si tratta di un'azione manuale o di una modifica algoritmica, e come l'hai confermato?",
+        "Quale specifica norma antispam pensi che il sito violi, e su quali pagine?",
+        "Cosa rimuoverai, unirai o riscriverai, e chi scrive i contenuti sostitutivi?",
+        "Hai intenzione di costruire nuovi link durante il recupero? Se sì, come, e chi paga i siti che linkano?",
+        "Quale tempistica prevedi, e come si allinea con l'affermazione di Google che il recupero può richiedere mesi?",
+        "Possiederò l'inventario delle pagine, l'esportazione dei link e il registro delle modifiche quando il lavoro finisce?"
+      ],
+      "definition": "Chiunque prometta una rimozione rapida della penalità dopo un aggiornamento antispam algoritmico sta leggendo male il problema o sta vendendo un'altra scorciatoia.",
+      "heading": "Domande da fare prima di assumere qualcuno per correggere una penalità",
+      "paragraphs": [
+        "Alcuni fornitori ora venderanno il recupero alle stesse aziende che i loro pacchetti hanno messo a rischio. Fai queste domande prima di firmare:"
+      ],
+      "subsections": [
+        {
+          "heading": "Segnali di allarme",
+          "paragraphs": [
+            "Una data di recupero garantita. Un file di disavow come deliverable principale senza un'azione manuale in atto. Un piano che sostituisce le pagine città eliminate con un nuovo lotto delle stesse. Qualsiasi soluzione che coinvolga un nuovo dominio o un redirect verso di esso."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quando chiedere un audit professionale di recupero antispam",
+      "paragraphs": [
+        "Fallo da solo se il calo è piccolo, le pagine colpite sono ovvie e il tuo team può scrivere i contenuti sostitutivi. Chiedi aiuto quando il calo colpisce le tue pagine lead, quando non riesci a ottenere una risposta chiara dal tuo fornitore su cosa è stato costruito, quando sono coinvolti link da domini acquistati, o quando devi decidere se ristrutturare il sito invece di rattopparlo.",
+        "Il team [SEO e crescita nella ricerca](/services/seo-and-search-growth) di Pixel2Tech esegue audit sulle norme antispam per aziende di servizi e negozi negli USA: un inventario completo delle pagine, una revisione dei link, un piano mantieni-unisci-rimuovi e un registro delle modifiche datato. Quando la risposta giusta è una struttura di aree di servizio ricostruita, il nostro team di [sviluppo siti web](/services/website-development) può costruirla sullo stesso piano."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-september-2026-spam-update-42163.html",
+      "label": "Search Engine Roundtable: rollout dell'aggiornamento antispam di Google di settembre 2026"
+    },
+    {
+      "href": "https://status.search.google.com/summary",
+      "label": "Google Search Status Dashboard: riepilogo degli aggiornamenti di posizionamento"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "label": "Google Search Central: norme antispam per la ricerca web di Google"
+    },
+    {
+      "href": "https://developers.google.com/search/updates/spam-updates",
+      "label": "Google Search Central: aggiornamenti antispam di Google Search e il tuo sito"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/2648487",
+      "label": "Assistenza Search Console: rifiutare i link al tuo sito"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "label": "Google Search Central: diagnosi dei cali di traffico di Google Search"
+    }
+  ],
+  "title": "Aggiornamento antispam di Google di settembre 2026: diagnosi e recupero",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

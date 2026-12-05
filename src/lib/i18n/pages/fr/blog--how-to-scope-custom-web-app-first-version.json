@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech conçoit et construit des plateformes sur mesure pour les entreprises de services, des portails clients aux outils de réservation et de devis, en commençant par une version un qui est livrée à temps. Si votre équipe a une longue liste de fonctionnalités et aucune date de lancement, une session de cadrage est un point de départ pratique.",
+    "title": "Cadrez une version un qui est livrée à temps"
+  },
+  "description": "Une application web sur mesure est livrée à temps quand la version un est petite et précise. Comment cadrer la première version, décider quoi laisser de côté, et garder la construction honnête.",
+  "faqs": [
+    {
+      "a": "Assez petite pour que l'équipe puisse la décrire en un paragraphe et la construire en semaines, pas en mois. Si la version un a besoin d'un long document pour être expliquée, c'est probablement deux versions qui prétendent n'en être qu'une.",
+      "q": "Quelle taille devrait avoir la version un ?"
+    },
+    {
+      "a": "Montrez l'arbitrage en temps et en coût, pas en argument. Une version avec tout prend ce temps et coûte ce montant. Une version avec le travail central prend ce temps et coûte ce montant. La plupart des clients choisissent la version plus petite une fois l'arbitrage concret.",
+      "q": "Et si le client insiste pour que chaque fonctionnalité soit dans la version un ?"
+    },
+    {
+      "a": "Seulement les fonctions d'administration dont le lancement a besoin : voir les réservations ou les commandes, les confirmer, et contacter le client. Un système d'administration complet avec rôles, rapports et paramètres est un travail de version deux dans la plupart des cas.",
+      "q": "La version un devrait-elle inclure un panneau d'administration ?"
+    },
+    {
+      "a": "Quand un outil prêt à l'emploi fait déjà bien le travail, et que les différences sont des préférences plutôt que de vrais besoins. Une construction sur mesure justifie son coût quand le flux de travail est spécifique à l'entreprise et qu'aucun outil standard ne lui correspond.",
+      "q": "Quand une application sur mesure est-elle le mauvais choix ?"
+    },
+    {
+      "a": "Écrivez le travail que l'application fait en une phrase du côté de l'utilisateur, et listez chaque personne qui l'utilise avec la seule chose qu'elle doit pouvoir faire. Testez chaque fonctionnalité proposée en demandant qui l'utilise, ce qui se passe si elle manque le jour du lancement et si elle peut être ajoutée plus tard. Fixez ensuite la date de lancement, écrivez ce que la version un ne fera pas, et parcourez le périmètre avant de construire.",
+      "q": "Comment cadrer une application web sur mesure ?"
+    }
+  ],
+  "heading": "Comment cadrer une application web sur mesure pour que la première version soit livrée à temps",
+  "internalLinks": [
+    {
+      "label": "Une plateforme de réservation sur mesure contre un logiciel prêt à l'emploi : un guide de décision pour les entreprises de services",
+      "to": "/blog/custom-booking-platform-vs-off-the-shelf-software"
+    },
+    {
+      "label": "Un portail client que les clients utilisent vraiment : quoi inclure en version un",
+      "to": "/blog/customer-portal-customers-actually-use"
+    }
+  ],
+  "intro": "Une application web sur mesure est livrée à temps quand la version un est petite et précise. Comment cadrer la première version, décider quoi laisser de côté, et garder la construction honnête.",
+  "keyTakeaways": [
+    "La version un devrait résoudre un travail bien. Tout le reste est la version deux.",
+    "Un périmètre écrit comme des travaux d'utilisateur, pas des fonctionnalités, est plus facile à réduire et plus facile à tester.",
+    "Chaque fonctionnalité de la version un a besoin d'un responsable, d'une raison, et d'un moyen de savoir qu'elle fonctionne.",
+    "Une date fixe avec un périmètre plus petit vaut mieux qu'un périmètre fixe avec une date qui bouge.",
+    "Écrivez ce que la version un ne fera PAS. Cette liste protège la date limite."
+  ],
+  "keywords": [
+    "comment cadrer une application web sur mesure",
+    "application web sur mesure version un",
+    "guide de cadrage d'application web",
+    "première version d'application sur mesure",
+    "plateformes sur mesure Pixel2Tech"
+  ],
+  "kind": "article",
+  "nav": "Comment cadrer une application web sur mesure pour que la version un soit livrée",
+  "path": "/blog/how-to-scope-custom-web-app-first-version",
+  "sections": [
+    {
+      "heading": "Décrivez le travail, pas les fonctionnalités",
+      "paragraphs": [
+        "La plupart des applications web sur mesure n'échouent pas parce que la construction était difficile. Elles échouent parce que la version un a essayé de tout faire. Un portail client, un outil de réservation ou un calculateur de devis qui est livré en huit semaines vaut mieux qu'un système parfait qui n'est jamais livré. Le cadrage est le travail de décider ce que la version un doit faire, ce qu'elle peut attendre, et ce qu'elle ne devrait jamais faire. Ce guide montre comment prendre ces décisions avant le début de la construction.",
+        "Commencez par écrire le travail que l'application fait, en une phrase, du côté de l'utilisateur. « Un client réserve un service, paie un acompte, et reçoit une confirmation, sans nous appeler. » Cette phrase est le périmètre. Toute fonctionnalité qui ne la sert pas est candidate pour la version deux. Les fonctionnalités écrites comme une liste, sans le travail attaché, grandissent sans limite, car chaque fonctionnalité semble utile à elle seule.",
+        "Listez les personnes qui utilisent l'application et la seule chose que chacune d'elles doit pouvoir faire. Un client réserve. Un membre du personnel confirme. Un administrateur voit les réservations du jour. Si une personne n'a pas de travail clair dans la version un, elle n'est pas un utilisateur de la version un. Cela semble évident, mais la plupart des périmètres gonflés viennent de l'ajout d'utilisateurs et de leurs souhaits avant que le premier utilisateur soit servi. Pour un guide de décision sur le sur mesure contre le prêt à l'emploi, lisez [Une plateforme de réservation sur mesure contre un logiciel prêt à l'emploi](/blog/custom-booking-platform-vs-off-the-shelf-software)."
+      ]
+    },
+    {
+      "heading": "Réduisez avec un test simple pour chaque fonctionnalité",
+      "paragraphs": [
+        "Prenez chaque fonctionnalité proposée et posez trois questions. Qui l'utilise, et à quelle fréquence ? Que se passe-t-il si elle manque le jour du lancement ? Peut-elle être ajoutée plus tard sans reconstruire l'application ? Si une fonctionnalité est rarement utilisée, si le lancement fonctionne sans elle, et si elle peut être ajoutée plus tard, elle appartient à la version deux. Les rapports, les paramètres d'administration, les notifications supplémentaires et les filtres facultatifs échouent généralement à ce test. Ils semblent essentiels en réunion et manquent rarement pendant le premier mois.",
+        "Soyez honnête sur les fonctionnalités qui relèvent vraiment du confort, pas du besoin. Un tableau de bord avec dix graphiques semble impressionnant en démonstration et est ignoré dans l'usage quotidien. Un chiffre que l'équipe vérifie chaque matin vaut plus que dix qu'elle n'ouvre jamais. Réduisez les fonctionnalités de confort tôt, pendant que réduire coûte peu. Les réduire au milieu de la construction coûte du temps deux fois : une fois pour les construire, une fois pour les retirer."
+      ]
+    },
+    {
+      "heading": "Fixez la date, puis adaptez le périmètre à celle-ci",
+      "paragraphs": [
+        "Choisissez une date de lancement qui compte, une saison, une campagne ou un début de contrat, et adaptez le périmètre à cette date. Une date fixe force des décisions honnêtes. Un périmètre qui grandit sans cesse pendant que la date bouge sans cesse est la façon dont les projets prennent six mois de retard. Quand la date est fixe, l'équipe pose la bonne question : qu'est-ce qui doit fonctionner le premier jour, et qu'est-ce qui peut honnêtement attendre ?",
+        "Convenez de la date avec les personnes qui utiliseront l'application, pas seulement avec celles qui la construisent. Les utilisateurs acceptent une première version plus petite quand ils connaissent la date et savent ce qui vient ensuite. Ils n'acceptent pas une version plus petite qu'ils découvrent le jour du lancement. Partagez ouvertement la liste de la version un et la liste de la version deux, et obtenez un accord écrit avant le début de la construction."
+      ]
+    },
+    {
+      "heading": "Écrivez ce que la version un ne fera PAS",
+      "paragraphs": [
+        "La page la plus utile d'un document de périmètre est la liste des choses que la version un ne fera pas. Elle arrête les ajouts silencieux qui s'infiltrent pendant la construction : un champ de plus sur un formulaire, un e-mail de plus, un rapport de plus. Chaque ajout semble petit à lui seul. Ensemble, ils déplacent le lancement de plusieurs semaines.",
+        "Examinez la liste des choses à ne pas faire à chaque point de contrôle. Si une nouvelle demande arrive, elle va sur la liste de la version deux, sauf si quelque chose d'autre sort de la version un. Cet arbitrage est la discipline qui garde un projet à temps. Les équipes qui le sautent se retrouvent avec une longue liste de fonctionnalités à moitié terminées et une date de lancement à laquelle personne ne croit."
+      ]
+    },
+    {
+      "heading": "Testez le périmètre avec un parcours avant de construire",
+      "paragraphs": [
+        "Avant qu'un code soit écrit, parcourez la version un comme le ferait un utilisateur. Cliquez à travers un prototype simple ou même un ensemble d'écrans dessinés sur papier. Réservez le service, confirmez-le, annulez-le, et vérifiez ce que l'administrateur voit. Le parcours trouve les étapes manquantes qu'une liste de fonctionnalités cache : le message de confirmation, l'erreur quand un créneau est plein, l'e-mail que le client reçoit.",
+        "Corrigez ces écarts dans le périmètre, pas pendant la construction. Une étape manquante trouvée dans un parcours coûte une heure. La même étape trouvée après le lancement coûte une reconstruction du flux. Le parcours donne aussi à toute l'équipe la même image de ce qui est livré, ce qui arrête les disputes sur le périmètre plus tard."
+      ]
+    }
+  ],
+  "title": "Comment cadrer une application web sur mesure pour que la version un soit livrée",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

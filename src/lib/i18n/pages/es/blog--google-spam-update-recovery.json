@@ -1,0 +1,310 @@
+{
+  "nav": "Actualización de spam de Google de septiembre de 2026: diagnosticar y recuperarse",
+  "title": "Actualización de spam de Google de septiembre de 2026: diagnosticar y recuperarse",
+  "description": "La actualización de spam de Google de septiembre de 2026 se extiende hasta principios de octubre. Cómo distinguir un impacto de la actualización de spam de otras caídas, qué tácticas están en riesgo y cómo recuperarse.",
+  "heading": "Actualización de spam de Google de septiembre de 2026: diagnosticar y recuperarse",
+  "intro": "La actualización de spam de Google de septiembre de 2026 se extiende hasta principios de octubre. Cómo distinguir un impacto de la actualización de spam de otras caídas, qué tácticas están en riesgo y cómo recuperarse.",
+  "keywords": [
+    "google spam update recovery",
+    "google september 2026 spam update",
+    "traffic drop after google spam update",
+    "scaled content abuse recovery",
+    "doorway pages google penalty",
+    "spam update vs core update",
+    "when to use google disavow tool"
+  ],
+  "keyTakeaways": [
+    "Google inició la actualización de spam de septiembre de 2026 el 24 de septiembre de 2026. Es global, se espera que tarde unas dos semanas y es la cuarta actualización de spam de 2026.",
+    "Haz coincidir el primer día de tu caída con las ventanas de despliegue: desde el 24 de septiembre apunta a esta actualización, del 18 al 21 de agosto a la actualización de spam de agosto, y del 21 de mayo al 2 de junio a la actualización principal de mayo. Una caída en analíticas con clics estables en Search Console suele ser un problema de seguimiento.",
+    "Las páginas con más riesgo son las que producen los paquetes SEO baratos: artículos de IA en masa, páginas de ciudades casi duplicadas, contenido en dominios caducados comprados y enlaces pagados.",
+    "La recuperación procede de corregir o eliminar lo que incumple las políticas de spam de Google, no de un archivo de desautorización. Google solo recomienda desautorizar cuando tienes muchos enlaces spam y es probable una acción manual o ya está en vigor.",
+    "Google dice que sus sistemas aprenden durante un periodo de meses que un sitio cumple, así que planifica una recuperación lenta y juzga el progreso por meses, no por días."
+  ],
+  "sections": [
+    {
+      "heading": "¿Qué lanzó Google en septiembre de 2026?",
+      "definition": "La actualización de spam de Google de septiembre de 2026 es un cambio automatizado en cómo Google Search detecta las páginas que incumplen sus políticas de spam. Comenzó el 24 de septiembre de 2026, se aplica a todas las regiones e idiomas, y Google espera que tarde unas dos semanas en terminar, así que se extiende hasta principios de octubre.",
+      "paragraphs": [
+        "Google publicó la actualización en su [Search Status Dashboard](https://status.search.google.com/summary) el 24 de septiembre, y Search Engine Roundtable informó del inicio alrededor del mediodía, hora del Este. Es la cuarta actualización de spam del año, después de las de marzo, junio y agosto.",
+        "El momento importa para el diagnóstico. La actualización de spam de agosto de 2026 comenzó el 18 de agosto y el panel muestra que terminó en menos de tres días. La actualización principal de mayo de 2026 comenzó el 21 de mayo y tardó casi 12 días. Tres cambios separados de Google en cuatro meses significa que una caída que parece evidente a menudo tiene una causa distinta de la que supone el propietario.",
+        "Una actualización de spam es diferente de una actualización principal. Una actualización principal reevalúa lo útiles y relevantes que son las páginas en toda la web. Una actualización de spam se dirige a páginas que incumplen normas específicas. Si esta te afectó, la solución es dejar de incumplir esas normas, y eso suele significar deshacer trabajo por el que se pagó a alguien."
+      ]
+    },
+    {
+      "heading": "¿Es la actualización de spam u otra cosa?",
+      "definition": "Haz coincidir el primer día de la caída en Search Console con las fechas de despliegue de Google, y después descarta el seguimiento, los cambios en el sitio y la estacionalidad antes de culpar a la actualización.",
+      "paragraphs": [
+        "Abre el informe de Rendimiento en Search Console, establece el rango en los últimos 16 meses y encuentra el primer día en que cayeron los clics y las impresiones. La propia guía de Google para [debugging search traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) recomienda esa vista de 16 meses, porque muestra si la misma caída ocurrió el año pasado.",
+        "Después compara esa fecha con lo que más ocurrió por tu parte. Un tema nuevo, una actualización de un plugin, una migración o un cambio a una nueva configuración de analíticas pueden producir una caída que coincide con una actualización por casualidad. Si rediseñaste hace poco, nuestra [redesign traffic recovery checklist](/blog/website-traffic-drop-after-redesign) cubre ese caso."
+      ],
+      "table": {
+        "caption": "Diagnóstico por fechas para caídas en 2026",
+        "headers": ["Lo que ves", "Causa más probable", "Qué comprobar después"],
+        "rows": [
+          [
+            "Los clics y las impresiones caen desde el 24 de septiembre, concentrados en grupos de páginas similares",
+            "Actualización de spam de septiembre de 2026",
+            "Qué tipos de páginas perdieron más: páginas de ciudades, lotes de blog, páginas sobre temas no relacionados"
+          ],
+          [
+            "La caída comienza entre el 18 y el 21 de agosto",
+            "Actualización de spam de agosto de 2026",
+            "La misma comprobación por tipo de página; este despliegue ya había terminado antes de septiembre"
+          ],
+          [
+            "Deslizamiento gradual entre el 21 de mayo y principios de junio",
+            "Actualización principal de mayo de 2026",
+            "Calidad del contenido y competidores, no limpieza de spam"
+          ],
+          [
+            "Analíticas muestra menos visitas pero los clics de Search Console se mantienen estables",
+            "Cambio en el seguimiento o en el banner de consentimiento",
+            "Configuración de etiquetas, modo de consentimiento y cambios recientes en scripts"
+          ],
+          [
+            "La caída comienza el día de un lanzamiento, migración o actualización de plugin",
+            "Problema técnico o de rediseño",
+            "Redirecciones, etiquetas noindex, robots.txt e informe de indexación"
+          ],
+          [
+            "La misma caída aparece en las mismas semanas del año pasado",
+            "Estacionalidad",
+            "Google Trends para tus servicios principales y tu vista interanual"
+          ],
+          [
+            "Mensaje en el informe de Acciones manuales",
+            "Acción manual de un revisor de Google",
+            "Corrige el problema indicado y después presenta una solicitud de reconsideración"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "No actúes hasta que termine el despliegue",
+          "paragraphs": [
+            "Las posiciones se mueven durante un despliegue. Eliminar un lote de páginas el tercer día porque el tráfico bajó puede eliminar páginas que habrían estado bien. Usa el periodo de despliegue para recoger datos y crear el inventario de páginas siguiente, y después toma decisiones una vez que el panel muestre la actualización como completa."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Qué tácticas tienen más probabilidades de ser afectadas?",
+      "definition": "Las actualizaciones de spam hacen cumplir las políticas de spam escritas de Google, y algunas de esas políticas coinciden casi exactamente con lo que entregan los paquetes SEO de bajo coste.",
+      "paragraphs": [
+        "Las [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) de Google son específicas. El abuso de contenido a gran escala, por ejemplo, se define como muchas páginas generadas principalmente para manipular las posiciones en lugar de ayudar a los usuarios, estén escritas por IA, por personas o por ambas. El método no es el problema. El propósito y el valor lo son.",
+        "Así es como cada política relevante se corresponde con lo que un proveedor típico crea para una empresa local o una tienda pequeña."
+      ],
+      "table": {
+        "caption": "Política de spam de Google frente a lo que suele entregar un paquete SEO barato",
+        "headers": [
+          "Política de spam",
+          "Lo que el proveedor creó realmente",
+          "Señal de riesgo en tu sitio"
+        ],
+        "rows": [
+          [
+            "Abuso de contenido a gran escala",
+            "Docenas de artículos de blog con IA al mes sobre palabras clave vagamente relacionadas, publicados sin revisión",
+            "Artículos que nadie de tu equipo ha leído; muchos cubren temas que no vendes"
+          ],
+          [
+            "Abuso de páginas puerta (doorway)",
+            "Una página por ciudad o suburbio con el mismo texto y un nombre de lugar cambiado",
+            "Docenas de páginas de ubicaciones que solo difieren en el nombre del pueblo y una foto de archivo"
+          ],
+          [
+            "Abuso de dominios caducados",
+            "Un dominio antiguo comprado, a veces de una antigua organización sin ánimo de lucro o escuela, lleno de contenido que apunta a ti",
+            "Enlaces entrantes de un sitio cuya historia no tiene nada que ver con tu sector"
+          ],
+          [
+            "Abuso de la reputación del sitio",
+            "Artículos pagados en sitios grandes de terceros que existen principalmente para tomar prestadas sus señales de posicionamiento",
+            "Tu servicio descrito en un sitio de noticias o cupones en páginas que el anfitrión no escribió"
+          ],
+          [
+            "Spam de enlaces",
+            "Paquetes mensuales de enlaces, artículos invitados en blogs que venden enlaces, intercambios y firmas en foros",
+            "Facturas que indican un número de enlaces al mes"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Las páginas de ciudades y el contenido con IA son los casos habituales en empresas locales",
+          "paragraphs": [
+            "Para contratistas, bufetes de abogados y clínicas dentales, los dos patrones que aparecen con más frecuencia son las páginas de ubicaciones casi duplicadas y un volumen de blog que nadie lee. La política de páginas puerta de Google describe páginas creadas para posicionar en búsquedas similares que canalizan a las personas a un destino. Nuestra guía de [service area pages that avoid doorway patterns](/blog/service-area-pages-for-contractors) muestra lo que contiene una página de ubicación defendible, y [why AI content often fails to rank](/blog/ai-seo-mistakes) cubre el problema del volumen."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Qué creó realmente tu proveedor de SEO?",
+      "definition": "Antes de poder limpiar nada, necesitas una lista completa de las páginas y enlaces creados en tu nombre. Pídesela a tu proveedor por escrito esta semana.",
+      "paragraphs": [
+        "Muchos propietarios nunca han visto el resultado completo de su contrato de SEO. Los informes mensuales muestran posiciones y un gráfico de tráfico, no los artículos individuales ni la lista de enlaces que hay detrás. Envía a tu proveedor una solicitud corta y específica:"
+      ],
+      "bullets": [
+        "Cada URL que creó o reescribió en tu sitio, con la fecha de publicación y si las herramientas de IA produjeron el primer borrador.",
+        "Cada página de ubicación o área de servicio, con una nota sobre qué es único en cada una.",
+        "Una lista de cada enlace entrante que creó o pagó, con el dominio que enlaza, la fecha y el coste si fue pagado.",
+        "Cualquier dominio que haya comprado o gestione que enlace a ti, incluidas las redes privadas de blogs.",
+        "Cualquier contenido colocado en sitios de terceros bajo tu nombre.",
+        "Acceso de administrador a tu propiedad de Search Console, si aún no lo tienes."
+      ],
+      "subsections": [
+        {
+          "heading": "Crea tu propio inventario en paralelo",
+          "paragraphs": [
+            "No dependas solo de la respuesta del proveedor. Exporta todas las páginas con clics e impresiones de Search Console de los seis meses anteriores al 24 de septiembre y del periodo desde entonces. Añade una columna para el tipo de página, otra para quién la escribió y otra para el cambio en clics. El patrón suele quedar claro en una tarde: las pérdidas se sitúan en uno o dos tipos de páginas.",
+            "Para los enlaces, exporta el informe de Enlaces de Search Console. No lo enumerará todo, pero una larga cola de dominios sin conexión con tu sector, o un texto de anclaje que coincide exactamente con tus palabras clave comerciales, confirma lo que estaba haciendo el proveedor."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prioridades de limpieza: consolidar, mejorar o eliminar",
+      "definition": "Trata cada tipo de página como un grupo. Conserva y mejora las páginas que sirven a clientes reales, fusiona las casi duplicadas en páginas más fuertes y elimina las páginas que existen solo para posicionar.",
+      "paragraphs": [
+        "Una prueba útil para cada página: ¿enviarías a un cliente a ella a propósito? Si la respuesta es no, probablemente no debería estar indexada."
+      ],
+      "bullets": [
+        "Mejora las páginas de ubicaciones de áreas a las que realmente sirves añadiendo detalle real: trabajos completados allí, permisos locales, tiempos de desplazamiento, fotos de esa área y personal que la cubre.",
+        "Consolida las páginas de ciudades casi duplicadas en una sola página de área de servicio o en unas pocas páginas regionales, y redirige las URL antiguas a la coincidencia más cercana.",
+        "Elimina los artículos con IA sobre temas que no vendes o de los que no puedes hablar con autoridad. Devuelve un 404 o 410, o redirige solo cuando exista una página genuinamente equivalente.",
+        "Reescribe los artículos que atraen leads reales, con detalle de primera mano que tu equipo pueda aportar, y ponles un autor con nombre.",
+        "Detén de inmediato cualquier compra mensual de enlaces y pide que las colocaciones pagadas se eliminen o se marquen con rel=\"sponsored\"."
+      ],
+      "subsections": [
+        {
+          "heading": "Cuándo usar la herramienta de desautorización",
+          "paragraphs": [
+            "La mayoría de los sitios afectados por una actualización de spam algorítmica no la necesitan. La [disavow guidance](https://support.google.com/webmasters/answer/2648487) de Google dice que se use solo cuando tienes un número considerable de enlaces spam, artificiales o de baja calidad y han causado, o es probable que causen, una acción manual. Google también advierte de que puede perjudicar el rendimiento si se usa incorrectamente.",
+            "Así que comprueba primero el informe de Acciones manuales. Si hay una acción manual relacionada con enlaces, o tienes pruebas claras de un esquema de enlaces pagados, un archivo de desautorización es razonable. Si no hay ninguna de las dos cosas, dedica el tiempo a tus páginas."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Cuando hacemos una limpieza, ordenamos el inventario de páginas en conservar, fusionar y eliminar antes de que nadie toque el CMS, y pedimos al propietario que apruebe la lista de eliminaciones. Los propietarios saben qué páginas traen llamadas reales. Después hacemos los cambios en un solo lote, actualizamos el sitemap y registramos la fecha para que la recuperación pueda medirse frente a ella. Los cambios dispersos durante seis semanas hacen imposible saber qué ayudó."
+      }
+    },
+    {
+      "heading": "¿Cómo es la recuperación y por qué puede tardar meses?",
+      "definition": "La recuperación ocurre cuando los sistemas automatizados de Google ven con el tiempo que el sitio ahora cumple sus políticas de spam. Google dice que ese aprendizaje tarda un periodo de meses, y el valor de enlaces perdido no vuelve.",
+      "paragraphs": [
+        "La página de Google sobre [spam updates](https://developers.google.com/search/updates/spam-updates) es directa al respecto. Hacer cambios puede ayudar a un sitio a mejorar si sus sistemas automatizados aprenden durante un periodo de meses que el sitio cumple las políticas de spam. Ese es el marco realista: meses, no una semana después de eliminar páginas.",
+        "Dos puntos más que los propietarios suelen pasar por alto. Primero, cuando una actualización de spam de enlaces neutraliza los enlaces comprados, Google dice que cualquier beneficio de posicionamiento de esos enlaces no puede recuperarse. Las posiciones que sostenían no eran realmente tuyas. Segundo, una degradación algorítmica no te envía un mensaje. El informe de Acciones manuales permanece vacío y nadie en Google presenta una solicitud de reconsideración por ti.",
+        "Cómo suele ser el progreso: las impresiones se estabilizan primero, y después las páginas que mejoraste empiezan a recoger consultas de nuevo. Sigue las páginas conservadas como su propio grupo en Search Console e ignora las oscilaciones diarias."
+      ]
+    },
+    {
+      "heading": "Preguntas que hacer antes de contratar a alguien para corregir una penalización",
+      "definition": "Cualquiera que prometa una eliminación rápida de una penalización después de una actualización de spam algorítmica está malinterpretando el problema o vendiendo otro atajo.",
+      "paragraphs": [
+        "Algunos proveedores venderán ahora la recuperación a las mismas empresas que sus paquetes pusieron en riesgo. Haz estas preguntas antes de firmar:"
+      ],
+      "bullets": [
+        "¿Es esto una acción manual o un cambio algorítmico, y cómo lo confirmaste?",
+        "¿Qué política de spam específica crees que incumple el sitio, y en qué páginas?",
+        "¿Qué eliminarás, fusionarás o reescribirás, y quién escribe el contenido de sustitución?",
+        "¿Planeas crear enlaces nuevos durante la recuperación? Si es así, ¿cómo, y quién paga a los sitios que enlazan?",
+        "¿Qué plazo esperas, y cómo encaja con la afirmación de Google de que la recuperación puede tardar meses?",
+        "¿Seré propietario del inventario de páginas, la exportación de enlaces y el registro de cambios cuando termine el trabajo?"
+      ],
+      "subsections": [
+        {
+          "heading": "Señales de alarma",
+          "paragraphs": [
+            "Una fecha de recuperación garantizada. Un archivo de desautorización como entregable principal sin una acción manual en vigor. Un plan que sustituye las páginas de ciudades eliminadas por un lote nuevo de lo mismo. Cualquier solución que implique un dominio nuevo o redirigir a uno."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cuándo pedir una auditoría profesional de recuperación de spam",
+      "paragraphs": [
+        "Hazlo tú mismo si la caída es pequeña, las páginas afectadas son evidentes y tu equipo puede escribir el contenido de sustitución. Pide ayuda cuando la caída afecte a tus páginas de leads, cuando no puedas obtener una respuesta clara de tu proveedor sobre lo que se creó, cuando estén implicados enlaces de dominios comprados o cuando necesites decidir si reestructurar el sitio en lugar de parchearlo.",
+        "El equipo de [SEO and search growth](/services/seo-and-search-growth) de Pixel2Tech realiza auditorías de políticas de spam para empresas de servicios y tiendas de EE. UU.: un inventario completo de páginas, una revisión de enlaces, un plan de conservar-fusionar-eliminar y un registro de cambios con fechas. Cuando la respuesta correcta es una estructura de áreas de servicio reconstruida, nuestro equipo de [website development](/services/website-development) puede crearla sobre el mismo plan."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuándo comenzó la actualización de spam de Google de septiembre de 2026?",
+      "a": "Comenzó el 24 de septiembre de 2026, según el Search Status Dashboard de Google. Google dijo que tardaría unas dos semanas en desplegarse y que se aplica globalmente. Es la cuarta actualización de spam de 2026, después de las de marzo, junio y agosto."
+    },
+    {
+      "q": "¿Cómo sé si la actualización de spam afectó a mi sitio?",
+      "a": "Encuentra el primer día en que cayeron tus clics e impresiones en el informe de Rendimiento de Search Console. Si la caída comienza el 24 de septiembre o después y se concentra en un tipo de página, como páginas de ciudades o un lote de artículos con IA, la actualización de spam es la causa probable. Descarta primero los cambios de seguimiento, los lanzamientos del sitio y la estacionalidad."
+    },
+    {
+      "q": "¿Cuánto se tarda en recuperarse de una actualización de spam de Google?",
+      "a": "Google dice que los cambios pueden ayudar a un sitio a mejorar si sus sistemas automatizados aprenden durante un periodo de meses que el sitio cumple sus políticas de spam. Planifica en meses. Las posiciones que dependían de enlaces que Google ha neutralizado no volverán, porque Google dice que ese beneficio no puede recuperarse."
+    },
+    {
+      "q": "¿Debería desautorizar enlaces después de una actualización de spam?",
+      "a": "Normalmente no. Google recomienda la herramienta de desautorización solo cuando tienes un número considerable de enlaces spam, artificiales o de baja calidad y han causado o es probable que causen una acción manual. Comprueba primero el informe de Acciones manuales y elimina los enlaces malos en su origen cuando puedas."
+    },
+    {
+      "q": "¿El contenido escrito con IA va automáticamente contra las políticas de spam de Google?",
+      "a": "No. La política de abuso de contenido a gran escala de Google se dirige a muchas páginas generadas principalmente para manipular las posiciones en lugar de ayudar a los usuarios, se hayan producido como se hayan producido. El contenido con IA se convierte en un problema cuando se publica en masa con poco valor. El contenido revisado y útil escrito con ayuda de IA no es el objetivo."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Search Engine Roundtable: Google September 2026 spam update rolling out",
+      "href": "https://www.seroundtable.com/google-september-2026-spam-update-42163.html"
+    },
+    {
+      "label": "Google Search Status Dashboard: Ranking updates summary",
+      "href": "https://status.search.google.com/summary"
+    },
+    {
+      "label": "Google Search Central: Spam policies for Google web search",
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "label": "Google Search Central: Google Search spam updates and your site",
+      "href": "https://developers.google.com/search/updates/spam-updates"
+    },
+    {
+      "label": "Google Search Console Help: Disavow links to your site",
+      "href": "https://support.google.com/webmasters/answer/2648487"
+    },
+    {
+      "label": "Google Search Central: Debugging drops in Google Search traffic",
+      "href": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Servicios de SEO y crecimiento en búsquedas",
+      "to": "/services/seo-and-search-growth"
+    },
+    {
+      "label": "Servicios de desarrollo web",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Páginas de área de servicio para contratistas sin páginas puerta",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    {
+      "label": "Por qué tu contenido con IA no posiciona",
+      "to": "/blog/ai-seo-mistakes"
+    },
+    {
+      "label": "¿Cayó el tráfico después de un rediseño web? Una lista de recuperación",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    }
+  ],
+  "cta": {
+    "title": "¿No estás seguro de lo que creó tu proveedor de SEO?",
+    "body": "Comparte tu acceso a Search Console y los informes de tu proveedor. Inventariaremos las páginas y los enlaces, haremos coincidir tu caída con las fechas de actualización de Google y te daremos un plan de conservar, fusionar y eliminar sobre el que puedas actuar."
+  },
+  "kind": "article",
+  "path": "/blog/google-spam-update-recovery",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

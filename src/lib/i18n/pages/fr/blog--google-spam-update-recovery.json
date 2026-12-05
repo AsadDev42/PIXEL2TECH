@@ -1,0 +1,304 @@
+{
+  "cta": {
+    "body": "Partagez votre accès Search Console et les rapports de votre fournisseur. Nous inventorierons les pages et les liens, ferons correspondre votre baisse aux dates de mise à jour de Google, et vous donnerons un plan garder, fusionner et supprimer sur lequel vous pouvez agir.",
+    "title": "Vous ne savez pas ce que votre fournisseur SEO a construit ?"
+  },
+  "description": "La mise à jour anti-spam de septembre 2026 de Google se poursuit jusqu'au début octobre. Comment distinguer un impact de mise à jour anti-spam d'autres baisses, quelles tactiques sont à risque et comment récupérer.",
+  "faqs": [
+    {
+      "a": "Elle a commencé le 24 septembre 2026, selon le tableau de bord de l'état de la recherche de Google. Google a dit qu'elle prendrait environ deux semaines à se déployer et qu'elle s'applique mondialement. C'est la quatrième mise à jour anti-spam de 2026, après les mises à jour anti-spam de mars, juin et août.",
+      "q": "Quand la mise à jour anti-spam Google de septembre 2026 a-t-elle commencé ?"
+    },
+    {
+      "a": "Trouvez le premier jour où vos clics et impressions ont chuté dans le rapport Performance de Search Console. Si la baisse commence le 24 septembre ou après et se concentre sur un type de page, comme des pages de villes ou un lot d'articles IA, la mise à jour anti-spam est la cause probable. Écartez d'abord les changements de suivi, les lancements de site et la saisonnalité.",
+      "q": "Comment savoir si la mise à jour anti-spam a touché mon site ?"
+    },
+    {
+      "a": "Google dit que les changements peuvent aider un site à s'améliorer si ses systèmes automatisés apprennent sur une période de mois que le site respecte ses politiques anti-spam. Planifiez en mois. Les classements qui dépendaient de liens que Google a neutralisés ne reviendront pas, car Google dit que cet avantage ne peut pas être regagné.",
+      "q": "Combien de temps faut-il pour récupérer d'une mise à jour anti-spam Google ?"
+    },
+    {
+      "a": "Généralement non. Google recommande l'outil de désaveu seulement quand vous avez un nombre considérable de liens spam, artificiels ou de faible qualité et qu'ils ont causé ou risquent de causer une action manuelle. Vérifiez d'abord le rapport Actions manuelles, et supprimez les mauvais liens à la source quand vous le pouvez.",
+      "q": "Devrais-je désavouer des liens après une mise à jour anti-spam ?"
+    },
+    {
+      "a": "Non. La politique de Google sur l'abus de contenu à grande échelle vise de nombreuses pages générées principalement pour manipuler les classements plutôt que pour aider les utilisateurs, quelle que soit la façon dont elles ont été produites. Le contenu IA devient un problème quand il est publié en masse avec peu de valeur. Un contenu examiné et utile écrit avec l'aide de l'IA n'est pas la cible.",
+      "q": "Le contenu écrit par l'IA est-il automatiquement contraire aux politiques anti-spam de Google ?"
+    }
+  ],
+  "heading": "Mise à jour anti-spam Google de septembre 2026 : diagnostiquer et récupérer",
+  "internalLinks": [
+    {
+      "label": "Services de SEO et de croissance dans la recherche",
+      "to": "/services/seo-and-search-growth"
+    },
+    { "label": "Services de développement de sites web", "to": "/services/website-development" },
+    {
+      "label": "Pages de zone de service pour les entrepreneurs sans pages portes",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    { "label": "Pourquoi votre contenu IA ne se classe pas", "to": "/blog/ai-seo-mistakes" },
+    {
+      "label": "Trafic en baisse après une refonte de site web ? Une liste de contrôle de récupération",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    }
+  ],
+  "intro": "La mise à jour anti-spam de septembre 2026 de Google se poursuit jusqu'au début octobre. Comment distinguer un impact de mise à jour anti-spam d'autres baisses, quelles tactiques sont à risque et comment récupérer.",
+  "keyTakeaways": [
+    "Google a commencé la mise à jour anti-spam de septembre 2026 le 24 septembre 2026. Elle est mondiale, devrait prendre environ deux semaines, et c'est la quatrième mise à jour anti-spam de 2026.",
+    "Faites correspondre le premier jour de votre baisse aux fenêtres de déploiement : à partir du 24 septembre pointe vers cette mise à jour, du 18 au 21 août vers la mise à jour anti-spam d'août, et du 21 mai au 2 juin vers la mise à jour principale de mai. Une baisse dans les analyses avec des clics Search Console stables est généralement un problème de suivi.",
+    "Les pages les plus à risque sont celles que produisent les forfaits SEO bon marché : articles IA en masse, pages de villes presque dupliquées, contenu sur des domaines expirés achetés et liens payés.",
+    "La récupération vient de la correction ou de la suppression de ce qui enfreint les politiques anti-spam de Google, pas d'un fichier de désaveu. Google ne recommande le désaveu que lorsque vous avez de nombreux liens spam et qu'une action manuelle est probable ou déjà en place.",
+    "Google dit que ses systèmes apprennent sur une période de mois qu'un site est conforme, donc planifiez une récupération lente et jugez les progrès par mois, pas par jours."
+  ],
+  "keywords": [
+    "récupération mise à jour anti-spam google",
+    "mise à jour anti-spam google septembre 2026",
+    "baisse de trafic après la mise à jour anti-spam google",
+    "récupération abus de contenu à grande échelle",
+    "pénalité google pages portes",
+    "mise à jour anti-spam contre mise à jour principale",
+    "quand utiliser l'outil de désaveu google"
+  ],
+  "kind": "article",
+  "nav": "Mise à jour anti-spam Google de septembre 2026 : diagnostiquer et récupérer",
+  "path": "/blog/google-spam-update-recovery",
+  "sections": [
+    {
+      "definition": "La mise à jour anti-spam de septembre 2026 de Google est un changement automatisé de la façon dont la recherche Google détecte les pages qui enfreignent ses politiques anti-spam. Elle a commencé le 24 septembre 2026, s'applique à toutes les régions et langues, et Google s'attend à ce qu'elle prenne environ deux semaines pour se terminer, donc elle se poursuit jusqu'au début octobre.",
+      "heading": "Qu'a publié Google en septembre 2026 ?",
+      "paragraphs": [
+        "Google a publié la mise à jour sur son [tableau de bord de l'état de la recherche](https://status.search.google.com/summary) le 24 septembre, et Search Engine Roundtable a signalé le début vers midi, heure de l'Est. C'est la quatrième mise à jour anti-spam de l'année, après les mises à jour anti-spam de mars, juin et août.",
+        "Le moment compte pour le diagnostic. La mise à jour anti-spam d'août 2026 a commencé le 18 août et le tableau de bord montre qu'elle s'est terminée en moins de trois jours. La mise à jour principale de mai 2026 a commencé le 21 mai et a pris presque 12 jours. Trois changements Google séparés en quatre mois signifient qu'une baisse qui semble évidente a souvent une cause différente de celle que le propriétaire suppose.",
+        "Une mise à jour anti-spam diffère d'une mise à jour principale. Une mise à jour principale réévalue l'utilité et la pertinence des pages sur le web. Une mise à jour anti-spam vise les pages qui enfreignent des règles précises. Si celle-ci vous a touché, la correction est d'arrêter d'enfreindre ces règles, et cela signifie généralement défaire un travail pour lequel quelqu'un a été payé."
+      ]
+    },
+    {
+      "definition": "Faites correspondre le premier jour de la baisse dans Search Console aux dates de déploiement de Google, puis écartez le suivi, les changements de site et la saisonnalité avant de blâmer la mise à jour.",
+      "heading": "Est-ce la mise à jour anti-spam, ou autre chose ?",
+      "paragraphs": [
+        "Ouvrez le rapport Performance dans Search Console, fixez la plage aux 16 derniers mois, et trouvez le premier jour où les clics et les impressions ont chuté. Le propre guide de Google pour [déboguer les baisses de trafic de recherche](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) recommande cette vue de 16 mois, car elle montre si la même baisse s'est produite l'année dernière.",
+        "Comparez ensuite cette date à ce qui s'est passé d'autre de votre côté. Un nouveau thème, une mise à jour de plugin, une migration ou un passage à une nouvelle configuration d'analyse peuvent tous produire une baisse qui coïncide avec une mise à jour par hasard. Si vous avez récemment refait votre site, notre [liste de contrôle de récupération de trafic après refonte](/blog/website-traffic-drop-after-redesign) couvre ce cas."
+      ],
+      "subsections": [
+        {
+          "heading": "N'agissez pas avant la fin du déploiement",
+          "paragraphs": [
+            "Les classements bougent pendant un déploiement. Supprimer un lot de pages au troisième jour parce que le trafic a baissé peut supprimer des pages qui auraient été correctes. Utilisez la période de déploiement pour recueillir des données et construire l'inventaire de pages ci-dessous, puis prenez des décisions une fois que le tableau de bord montre la mise à jour comme terminée."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Diagnostic par correspondance de dates pour les baisses en 2026",
+        "headers": ["Ce que vous voyez", "Cause la plus probable", "Quoi vérifier ensuite"],
+        "rows": [
+          [
+            "Les clics et impressions chutent à partir du 24 septembre, concentrés sur des groupes de pages similaires",
+            "Mise à jour anti-spam de septembre 2026",
+            "Quels types de pages ont le plus perdu : pages de villes, lots de blog, pages sur des sujets sans rapport"
+          ],
+          [
+            "La baisse commence entre le 18 et le 21 août",
+            "Mise à jour anti-spam d'août 2026",
+            "Même vérification par type de page ; ce déploiement était déjà terminé avant septembre"
+          ],
+          [
+            "Glissement graduel entre le 21 mai et le début juin",
+            "Mise à jour principale de mai 2026",
+            "Qualité du contenu et concurrents, pas le nettoyage du spam"
+          ],
+          [
+            "Les analyses montrent moins de visites mais les clics Search Console sont stables",
+            "Changement de suivi ou de bandeau de consentement",
+            "Configuration des balises, mode de consentement et changements récents de scripts"
+          ],
+          [
+            "La baisse commence le jour d'un lancement, d'une migration ou d'une mise à jour de plugin",
+            "Problème technique ou de refonte",
+            "Redirections, balises noindex, robots.txt et rapport d'indexation"
+          ],
+          [
+            "La même baisse apparaît dans les mêmes semaines l'année dernière",
+            "Saisonnalité",
+            "Google Trends pour vos services principaux et votre vue d'une année sur l'autre"
+          ],
+          [
+            "Message dans le rapport Actions manuelles",
+            "Action manuelle par un examinateur Google",
+            "Corrigez le problème listé, puis déposez une demande de réexamen"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Les mises à jour anti-spam appliquent les politiques anti-spam écrites de Google, et quelques-unes de ces politiques correspondent presque exactement à ce que livrent les forfaits SEO à bas coût.",
+      "heading": "Quelles tactiques sont les plus susceptibles d'être touchées ?",
+      "paragraphs": [
+        "Les [politiques anti-spam](https://developers.google.com/search/docs/essentials/spam-policies) de Google sont précises. L'abus de contenu à grande échelle, par exemple, est défini comme de nombreuses pages générées principalement pour manipuler les classements plutôt que pour aider les utilisateurs, qu'elles soient écrites par l'IA, par des personnes ou par les deux. La méthode n'est pas le problème. Le but et la valeur le sont.",
+        "Voici comment chaque politique pertinente correspond à ce qu'un fournisseur typique construit pour une entreprise locale ou une petite boutique."
+      ],
+      "subsections": [
+        {
+          "heading": "Les pages de villes et le contenu IA sont les cas courants des entreprises locales",
+          "paragraphs": [
+            "Pour les entrepreneurs, les cabinets d'avocats et les cabinets dentaires, les deux schémas qui apparaissent le plus souvent sont les pages d'emplacement presque dupliquées et le volume de blog que personne ne lit. La politique de Google sur les pages portes décrit des pages construites pour se classer sur des recherches similaires qui dirigent les gens vers une destination. Notre guide sur les [pages de zone de service qui évitent les schémas de pages portes](/blog/service-area-pages-for-contractors) montre ce que contient une page d'emplacement défendable, et [pourquoi le contenu IA échoue souvent à se classer](/blog/ai-seo-mistakes) couvre le problème de volume."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Politique anti-spam de Google contre ce que livre généralement un forfait SEO bon marché",
+        "headers": [
+          "Politique anti-spam",
+          "Ce que le fournisseur a réellement construit",
+          "Signe de risque sur votre site"
+        ],
+        "rows": [
+          [
+            "Abus de contenu à grande échelle",
+            "Des dizaines d'articles de blog IA par mois sur des mots-clés vaguement liés, publiés sans examen",
+            "Des articles que personne de votre équipe n'a lus ; beaucoup couvrent des sujets que vous ne vendez pas"
+          ],
+          [
+            "Abus de pages portes",
+            "Une page par ville ou banlieue avec le même texte et un nom de lieu échangé",
+            "Des dizaines de pages d'emplacement qui ne diffèrent que par le nom de la ville et une photo d'archive"
+          ],
+          [
+            "Abus de domaine expiré",
+            "Un ancien domaine acheté, parfois un ancien organisme sans but lucratif ou une école, rempli de contenu pointant vers vous",
+            "Des liens retour d'un site dont l'histoire n'a rien à voir avec votre métier"
+          ],
+          [
+            "Abus de réputation de site",
+            "Des articles payés sur de grands sites tiers qui existent principalement pour emprunter leurs signaux de classement",
+            "Votre service décrit sur un site d'actualités ou de coupons dans des pages que l'hôte n'a pas écrites"
+          ],
+          [
+            "Spam de liens",
+            "Forfaits de liens mensuels, articles invités sur des blogs vendeurs de liens, échanges et signatures de forum",
+            "Des factures qui listent un nombre de liens par mois"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Chaque URL qu'ils ont créée ou réécrite sur votre site, avec la date de publication et si des outils IA ont produit le premier brouillon.",
+        "Chaque page d'emplacement ou de zone de service, avec une note sur ce qui est unique à chacune.",
+        "Une liste de chaque lien retour qu'ils ont construit ou payé, avec le domaine liant, la date et le coût s'il a été payé.",
+        "Tout domaine qu'ils ont acheté ou qu'ils exploitent et qui renvoie vers vous, y compris les réseaux de blogs privés.",
+        "Tout contenu placé sur des sites tiers sous votre nom.",
+        "L'accès administrateur à votre propriété Search Console, si vous ne l'avez pas déjà."
+      ],
+      "definition": "Avant de pouvoir nettoyer quoi que ce soit, vous avez besoin d'une liste complète des pages et des liens créés en votre nom. Demandez-la à votre fournisseur par écrit cette semaine.",
+      "heading": "Qu'est-ce que votre fournisseur SEO a réellement construit ?",
+      "paragraphs": [
+        "De nombreux propriétaires n'ont jamais vu la production complète de leur forfait SEO. Les rapports mensuels montrent des classements et un graphique de trafic, pas les articles individuels ou la liste de liens derrière eux. Envoyez à votre fournisseur une demande courte et précise :"
+      ],
+      "subsections": [
+        {
+          "heading": "Construisez votre propre inventaire en parallèle",
+          "paragraphs": [
+            "Ne vous fiez pas seulement à la réponse du fournisseur. Exportez toutes les pages avec clics et impressions depuis Search Console pour les six mois avant le 24 septembre et la période depuis. Ajoutez une colonne pour le type de page, une pour qui l'a écrite, et une pour le changement de clics. Le schéma devient généralement clair en un après-midi : les pertes se situent dans un ou deux types de pages.",
+            "Pour les liens, exportez le rapport Liens dans Search Console. Il ne listera pas tout, mais une longue traîne de domaines sans lien avec votre secteur, ou un texte d'ancrage qui correspond exactement à vos mots-clés monétaires, confirme ce que le fournisseur faisait."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Améliorez les pages d'emplacement pour les zones que vous servez réellement en ajoutant de vrais détails : travaux terminés là-bas, permis locaux, temps de trajet, photos de cette zone et personnel qui la couvre.",
+        "Consolidez les pages de villes presque dupliquées en une seule page de zone de service ou quelques pages régionales, et redirigez les anciennes URL vers la correspondance la plus proche.",
+        "Supprimez les articles IA sur des sujets que vous ne vendez pas ou sur lesquels vous ne pouvez pas parler avec autorité. Renvoyez un 404 ou un 410, ou redirigez seulement quand une page véritablement équivalente existe.",
+        "Réécrivez les articles qui attirent de vrais leads, avec des détails de première main que votre équipe peut fournir, et mettez un auteur nommé dessus.",
+        "Arrêtez immédiatement tout achat mensuel de liens, et demandez que les placements payés soient supprimés ou marqués avec rel=\"sponsored\"."
+      ],
+      "callout": {
+        "body": "Quand nous effectuons un nettoyage, nous trions l'inventaire des pages en garder, fusionner et supprimer avant que quiconque touche le CMS, et nous faisons signer la liste de suppression par le propriétaire. Les propriétaires savent quelles pages apportent de vrais appels. Ensuite, nous faisons les changements en un seul lot, mettons à jour le plan du site, et enregistrons la date pour que la récupération puisse être mesurée par rapport à celle-ci. Des modifications éparses sur six semaines rendent impossible de dire ce qui a aidé.",
+        "title": "Depuis le studio"
+      },
+      "definition": "Traitez chaque type de page comme un groupe. Gardez et améliorez les pages qui servent de vrais clients, fusionnez les quasi-doublons en pages plus fortes, et supprimez les pages qui n'existent que pour se classer.",
+      "heading": "Priorités de nettoyage : consolider, améliorer ou supprimer",
+      "paragraphs": [
+        "Un test utile pour chaque page : enverriez-vous un client vers elle exprès ? Si la réponse est non, elle ne devrait probablement pas être indexée."
+      ],
+      "subsections": [
+        {
+          "heading": "Quand utiliser l'outil de désaveu",
+          "paragraphs": [
+            "La plupart des sites touchés par une mise à jour anti-spam algorithmique n'en ont pas besoin. Les [conseils de désaveu](https://support.google.com/webmasters/answer/2648487) de Google disent de l'utiliser seulement quand vous avez un nombre considérable de liens spam, artificiels ou de faible qualité et qu'ils ont causé, ou risquent de causer, une action manuelle. Google avertit aussi qu'il peut nuire aux performances s'il est utilisé incorrectement.",
+            "Vérifiez donc d'abord le rapport Actions manuelles. S'il y a une action manuelle liée aux liens, ou si vous avez des preuves claires d'un schéma de liens payés, un fichier de désaveu est raisonnable. S'il n'y a ni l'un ni l'autre, passez le temps sur vos pages à la place."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "La récupération se produit quand les systèmes automatisés de Google voient au fil du temps que le site respecte désormais ses politiques anti-spam. Google dit que cet apprentissage prend une période de mois, et que la valeur de lien perdue ne revient pas.",
+      "heading": "À quoi ressemble la récupération, et pourquoi peut-elle prendre des mois ?",
+      "paragraphs": [
+        "La page de Google sur les [mises à jour anti-spam](https://developers.google.com/search/updates/spam-updates) est directe à ce sujet. Faire des changements peut aider un site à s'améliorer si ses systèmes automatisés apprennent sur une période de mois que le site respecte les politiques anti-spam. C'est le cadre réaliste : des mois, pas une semaine après la suppression des pages.",
+        "Deux autres points que les propriétaires manquent souvent. D'abord, quand une mise à jour anti-spam de liens neutralise les liens achetés, Google dit que tout avantage de classement de ces liens ne peut pas être regagné. Les classements qu'ils soutenaient n'étaient pas vraiment les vôtres. Ensuite, une rétrogradation algorithmique ne vous envoie pas de message. Le rapport Actions manuelles reste vide, et personne chez Google ne dépose une demande de réexamen pour vous.",
+        "À quoi ressemblent généralement les progrès : les impressions se stabilisent d'abord, puis les pages que vous avez améliorées commencent à reprendre des requêtes. Suivez les pages gardées comme leur propre groupe dans Search Console, et ignorez les fluctuations quotidiennes."
+      ]
+    },
+    {
+      "bullets": [
+        "S'agit-il d'une action manuelle ou d'un changement algorithmique, et comment l'avez-vous confirmé ?",
+        "Quelle politique anti-spam précise pensez-vous que le site enfreint, et sur quelles pages ?",
+        "Qu'allez-vous supprimer, fusionner ou réécrire, et qui écrit le contenu de remplacement ?",
+        "Prévoyez-vous de construire de nouveaux liens pendant la récupération ? Si oui, comment, et qui paie les sites liants ?",
+        "Quel calendrier attendez-vous, et comment correspond-il à la déclaration de Google selon laquelle la récupération peut prendre des mois ?",
+        "Posséderai-je l'inventaire des pages, l'export de liens et le journal des changements quand le travail se termine ?"
+      ],
+      "definition": "Quiconque promet une suppression rapide de pénalité après une mise à jour anti-spam algorithmique lit mal le problème ou vend un autre raccourci.",
+      "heading": "Questions à poser avant d'embaucher quelqu'un pour corriger une pénalité",
+      "paragraphs": [
+        "Certains fournisseurs vendront désormais la récupération aux mêmes entreprises que leurs forfaits ont mises à risque. Posez ces questions avant de signer :"
+      ],
+      "subsections": [
+        {
+          "heading": "Signaux d'alerte",
+          "paragraphs": [
+            "Une date de récupération garantie. Un fichier de désaveu comme livrable principal sans action manuelle en place. Un plan qui remplace les pages de villes supprimées par un nouveau lot des mêmes. Toute correction qui implique un nouveau domaine ou une redirection vers un."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quand obtenir un audit professionnel de récupération anti-spam",
+      "paragraphs": [
+        "Faites-le vous-même si la baisse est petite, si les pages touchées sont évidentes, et si votre équipe peut écrire le contenu de remplacement. Demandez de l'aide quand la baisse touche vos pages de leads, quand vous ne pouvez pas obtenir une réponse claire de votre fournisseur sur ce qui a été construit, quand des liens de domaines achetés sont impliqués, ou quand vous devez décider de restructurer le site plutôt que de le corriger.",
+        "L'équipe [SEO et croissance dans la recherche](/services/seo-and-search-growth) de Pixel2Tech effectue des audits de politique anti-spam pour les entreprises de services et les boutiques américaines : un inventaire complet des pages, un examen des liens, un plan garder-fusionner-supprimer et un journal des changements daté. Quand la bonne réponse est une structure de zone de service reconstruite, notre équipe de [développement de sites web](/services/website-development) peut la construire sur le même plan."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-september-2026-spam-update-42163.html",
+      "label": "Search Engine Roundtable : déploiement de la mise à jour anti-spam Google de septembre 2026"
+    },
+    {
+      "href": "https://status.search.google.com/summary",
+      "label": "Tableau de bord de l'état de la recherche Google : résumé des mises à jour de classement"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "label": "Google Search Central : politiques anti-spam pour la recherche web Google"
+    },
+    {
+      "href": "https://developers.google.com/search/updates/spam-updates",
+      "label": "Google Search Central : mises à jour anti-spam de la recherche Google et votre site"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/2648487",
+      "label": "Aide Search Console Google : désavouer les liens vers votre site"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "label": "Google Search Central : déboguer les baisses de trafic de la recherche Google"
+    }
+  ],
+  "title": "Mise à jour anti-spam Google de septembre 2026 : diagnostiquer et récupérer",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

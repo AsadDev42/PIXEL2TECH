@@ -1,0 +1,308 @@
+{
+  "cta": {
+    "body": "Teilen Sie Ihren Zugang zur Search Console und die Berichte Ihres Anbieters. Wir werden die Seiten und Links inventarisieren, Ihren Rückgang mit Googles Update-Daten abgleichen und Ihnen einen Plan zum Behalten, Zusammenführen und Entfernen geben, nach dem Sie handeln können.",
+    "title": "Nicht sicher, was Ihr SEO-Anbieter gebaut hat?"
+  },
+  "description": "Googles Spam-Update vom September 2026 läuft bis Anfang Oktober. Wie Sie einen Treffer durch ein Spam-Update von anderen Rückgängen unterscheiden, welche Taktiken gefährdet sind und wie Sie sich erholen.",
+  "faqs": [
+    {
+      "a": "Es begann am 24. September 2026, laut Googles Search Status Dashboard. Google sagte, die Einführung werde etwa zwei Wochen dauern und gelte weltweit. Es ist das vierte Spam-Update des Jahres 2026, nach den Spam-Updates vom März, Juni und August.",
+      "q": "Wann begann Googles Spam-Update vom September 2026?"
+    },
+    {
+      "a": "Finden Sie den ersten Tag, an dem Ihre Klicks und Impressionen im Leistungsbericht der Search Console fielen. Wenn der Rückgang am oder nach dem 24. September beginnt und sich auf einen Seitentyp konzentriert, etwa Stadtseiten oder eine Charge von KI-Artikeln, ist das Spam-Update die wahrscheinliche Ursache. Schließen Sie zuerst Tracking-Änderungen, Website-Starts und Saisonalität aus.",
+      "q": "Wie weiß ich, ob das Spam-Update meine Website getroffen hat?"
+    },
+    {
+      "a": "Google sagt, Änderungen können einer Website helfen, sich zu verbessern, wenn seine automatisierten Systeme über einen Zeitraum von Monaten lernen, dass die Website seine Spam-Richtlinien einhält. Planen Sie in Monaten. Rankings, die von Links abhingen, die Google neutralisiert hat, werden nicht zurückkehren, weil Google sagt, dass dieser Vorteil nicht zurückgewonnen werden kann.",
+      "q": "Wie lange dauert es, sich von einem Google-Spam-Update zu erholen?"
+    },
+    {
+      "a": "In der Regel nicht. Google empfiehlt das Disavow-Tool nur, wenn Sie eine beträchtliche Anzahl von spamartigen, künstlichen oder minderwertigen Links haben und diese eine manuelle Maßnahme verursacht haben oder wahrscheinlich verursachen werden. Prüfen Sie zuerst den Bericht zu manuellen Maßnahmen und entfernen Sie schlechte Links, wo möglich, an der Quelle.",
+      "q": "Sollte ich Links nach einem Spam-Update für ungültig erklären (disavow)?"
+    },
+    {
+      "a": "Nein. Googles Richtlinie zum Missbrauch skalierter Inhalte zielt auf viele Seiten, die hauptsächlich erzeugt wurden, um Rankings zu manipulieren, statt Nutzern zu helfen, egal wie sie produziert wurden. KI-Inhalte werden zum Problem, wenn sie massenhaft mit wenig Wert veröffentlicht werden. Geprüfte, nützliche Inhalte, die mit KI-Unterstützung geschrieben wurden, sind nicht das Ziel.",
+      "q": "Verstößt KI-geschriebener Inhalt automatisch gegen Googles Spam-Richtlinien?"
+    }
+  ],
+  "heading": "Von Googles Spam-Update vom September 2026 getroffen? So diagnostizieren Sie es",
+  "internalLinks": [
+    {
+      "label": "Dienstleistungen für SEO und Suchwachstum",
+      "to": "/services/seo-and-search-growth"
+    },
+    { "label": "Dienstleistungen für Website-Entwicklung", "to": "/services/website-development" },
+    {
+      "label": "Servicegebietsseiten für Handwerker ohne Doorway-Seiten",
+      "to": "/blog/service-area-pages-for-contractors"
+    },
+    { "label": "Warum Ihre KI-Inhalte nicht ranken", "to": "/blog/ai-seo-mistakes" },
+    {
+      "label": "Traffic nach einem Website-Redesign gefallen? Eine Checkliste zur Wiederherstellung",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    }
+  ],
+  "intro": "Googles Spam-Update vom September 2026 läuft bis Anfang Oktober. Wie Sie einen Treffer durch ein Spam-Update von anderen Rückgängen unterscheiden, welche Taktiken gefährdet sind und wie Sie sich erholen.",
+  "keyTakeaways": [
+    "Google startete das Spam-Update vom September 2026 am 24. September 2026. Es ist global, soll etwa zwei Wochen dauern und ist das vierte Spam-Update des Jahres 2026.",
+    "Gleichen Sie den ersten Tag Ihres Rückgangs mit den Einführungszeiträumen ab: Ab dem 24. September weist auf dieses Update hin, der 18. bis 21. August auf das Spam-Update vom August und der 21. Mai bis 2. Juni auf das Core-Update vom Mai. Ein Rückgang in der Analyse bei stabilen Klicks in der Search Console ist meist ein Tracking-Problem.",
+    "Die am stärksten gefährdeten Seiten sind die, die billige SEO-Pakete produzieren: massenhafte KI-Artikel, nahezu doppelte Stadtseiten, Inhalte auf gekauften abgelaufenen Domains und bezahlte Links.",
+    "Die Erholung kommt vom Beheben oder Entfernen dessen, was Googles Spam-Richtlinien bricht, nicht von einer Disavow-Datei. Google empfiehlt das Für-ungültig-Erklären nur, wenn Sie viele spamartige Links haben und eine manuelle Maßnahme wahrscheinlich ist oder bereits vorliegt.",
+    "Google sagt, seine Systeme lernen über einen Zeitraum von Monaten, dass eine Website die Regeln einhält, also planen Sie eine langsame Erholung und beurteilen Sie Fortschritte nach Monaten, nicht nach Tagen."
+  ],
+  "keywords": [
+    "Erholung vom Google-Spam-Update",
+    "Google Spam-Update September 2026",
+    "Traffic-Rückgang nach Google-Spam-Update",
+    "Erholung vom Missbrauch skalierter Inhalte",
+    "Doorway-Seiten Google-Strafe",
+    "Spam-Update vs. Core-Update",
+    "wann man Googles Disavow-Tool nutzt"
+  ],
+  "kind": "article",
+  "nav": "Google Spam-Update September 2026: Diagnostizieren und erholen",
+  "path": "/blog/google-spam-update-recovery",
+  "sections": [
+    {
+      "definition": "Googles Spam-Update vom September 2026 ist eine automatisierte Änderung daran, wie die Google-Suche Seiten erkennt, die seine Spam-Richtlinien brechen. Es begann am 24. September 2026, gilt für alle Regionen und Sprachen, und Google erwartet, dass es etwa zwei Wochen dauert, sodass es bis Anfang Oktober läuft.",
+      "heading": "Was hat Google im September 2026 veröffentlicht?",
+      "paragraphs": [
+        "Google veröffentlichte das Update am 24. September auf seinem [Search Status Dashboard](https://status.search.google.com/summary), und Search Engine Roundtable berichtete über den Start gegen Mittag Ostküstenzeit. Es ist das vierte Spam-Update des Jahres, nach den Spam-Updates vom März, Juni und August.",
+        "Der Zeitpunkt zählt für die Diagnose. Das Spam-Update vom August 2026 begann am 18. August, und das Dashboard zeigt, dass es in unter drei Tagen abgeschlossen war. Das Core-Update vom Mai 2026 begann am 21. Mai und dauerte fast 12 Tage. Drei separate Google-Änderungen in vier Monaten bedeuten, dass ein Rückgang, der offensichtlich aussieht, oft eine andere Ursache hat, als der Inhaber annimmt.",
+        "Ein Spam-Update unterscheidet sich von einem Core-Update. Ein Core-Update bewertet neu, wie hilfreich und relevant Seiten im gesamten Web sind. Ein Spam-Update zielt auf Seiten, die bestimmte Regeln brechen. Wenn dieses Sie getroffen hat, besteht die Lösung darin, aufzuhören, diese Regeln zu brechen, und das bedeutet in der Regel, Arbeit rückgängig zu machen, für die jemand bezahlt wurde."
+      ]
+    },
+    {
+      "definition": "Gleichen Sie den ersten Tag des Rückgangs in der Search Console mit Googles Einführungsdaten ab und schließen Sie dann Tracking, Website-Änderungen und Saisonalität aus, bevor Sie das Update beschuldigen.",
+      "heading": "Ist es das Spam-Update oder etwas anderes?",
+      "paragraphs": [
+        "Öffnen Sie den Leistungsbericht in der Search Console, stellen Sie den Zeitraum auf die letzten 16 Monate und finden Sie den ersten Tag, an dem Klicks und Impressionen fielen. Googles eigener Leitfaden zum [Debuggen von Rückgängen im Such-Traffic](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) empfiehlt diese 16-Monats-Ansicht, weil sie zeigt, ob derselbe Einbruch letztes Jahr stattfand.",
+        "Vergleichen Sie dieses Datum dann mit dem, was sonst auf Ihrer Seite passiert ist. Ein neues Theme, ein Plugin-Update, eine Migration oder ein Wechsel zu einem neuen Analyse-Setup können alle einen Rückgang erzeugen, der zufällig mit einem Update zusammenfällt. Wenn Sie kürzlich neu gestaltet haben, behandelt unsere [Checkliste zur Traffic-Wiederherstellung nach einem Redesign](/blog/website-traffic-drop-after-redesign) diesen Fall."
+      ],
+      "subsections": [
+        {
+          "heading": "Handeln Sie nicht, bis die Einführung abgeschlossen ist",
+          "paragraphs": [
+            "Rankings bewegen sich während einer Einführung. Eine Charge von Seiten am dritten Tag zu löschen, weil der Traffic einbrach, kann Seiten entfernen, die in Ordnung gewesen wären. Nutzen Sie den Einführungszeitraum, um Daten zu sammeln und das unten stehende Seiteninventar zu erstellen, und treffen Sie dann Entscheidungen, sobald das Dashboard das Update als abgeschlossen zeigt."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Diagnose nach Datum für Rückgänge im Jahr 2026",
+        "headers": [
+          "Was Sie sehen",
+          "Wahrscheinlichste Ursache",
+          "Was Sie als Nächstes prüfen sollten"
+        ],
+        "rows": [
+          [
+            "Klicks und Impressionen fallen ab dem 24. September, konzentriert auf Gruppen ähnlicher Seiten",
+            "Spam-Update vom September 2026",
+            "Welche Seitentypen am meisten verloren haben: Stadtseiten, Blog-Chargen, Seiten zu nicht zusammenhängenden Themen"
+          ],
+          [
+            "Rückgang beginnt zwischen dem 18. und 21. August",
+            "Spam-Update vom August 2026",
+            "Dieselbe Prüfung nach Seitentyp; diese Einführung war bereits vor September abgeschlossen"
+          ],
+          [
+            "Allmähliches Abgleiten zwischen dem 21. Mai und Anfang Juni",
+            "Core-Update vom Mai 2026",
+            "Inhaltsqualität und Wettbewerber, keine Spam-Bereinigung"
+          ],
+          [
+            "Die Analyse zeigt weniger Besuche, aber die Klicks in der Search Console sind stabil",
+            "Änderung an Tracking oder Consent-Banner",
+            "Tag-Einrichtung, Consent Mode und aktuelle Skriptänderungen"
+          ],
+          [
+            "Rückgang beginnt am Tag eines Starts, einer Migration oder eines Plugin-Updates",
+            "Technisches Problem oder Redesign-Problem",
+            "Weiterleitungen, Noindex-Tags, robots.txt und Indexierungsbericht"
+          ],
+          [
+            "Derselbe Einbruch erscheint in denselben Wochen des letzten Jahres",
+            "Saisonalität",
+            "Google Trends für Ihre Kerndienstleistungen und Ihre Jahresvergleichsansicht"
+          ],
+          [
+            "Nachricht im Bericht zu manuellen Maßnahmen",
+            "Manuelle Maßnahme durch einen Google-Prüfer",
+            "Beheben Sie das aufgeführte Problem und reichen Sie dann einen Antrag auf erneute Prüfung ein"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Spam-Updates setzen Googles schriftliche Spam-Richtlinien durch, und einige dieser Richtlinien decken sich fast genau mit dem, was günstige SEO-Pakete liefern.",
+      "heading": "Welche Taktiken werden am wahrscheinlichsten getroffen?",
+      "paragraphs": [
+        "Googles [Spam-Richtlinien](https://developers.google.com/search/docs/essentials/spam-policies) sind konkret. Missbrauch skalierter Inhalte ist zum Beispiel definiert als viele Seiten, die hauptsächlich erzeugt wurden, um Rankings zu manipulieren, statt Nutzern zu helfen, egal ob sie von KI, von Menschen oder von beiden geschrieben wurden. Die Methode ist nicht das Problem. Zweck und Wert sind es.",
+        "Hier ist, wie jede relevante Richtlinie dem entspricht, was ein typischer Anbieter für ein lokales Unternehmen oder einen kleinen Shop aufbaut."
+      ],
+      "subsections": [
+        {
+          "heading": "Stadtseiten und KI-Inhalte sind die häufigsten Fälle bei lokalen Unternehmen",
+          "paragraphs": [
+            "Bei Handwerkern, Anwaltskanzleien und Zahnarztpraxen sind die beiden Muster, die am häufigsten auftauchen, nahezu doppelte Standortseiten und Blogvolumen, das niemand liest. Googles Doorway-Richtlinie beschreibt Seiten, die gebaut wurden, um für ähnliche Suchanfragen zu ranken und Menschen zu einem Ziel zu leiten. Unser Leitfaden zu [Servicegebietsseiten, die Doorway-Muster vermeiden](/blog/service-area-pages-for-contractors), zeigt, was eine vertretbare Standortseite enthält, und [warum KI-Inhalte oft nicht ranken](/blog/ai-seo-mistakes) behandelt das Volumenproblem."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Google-Spam-Richtlinie vs. das, was ein billiges SEO-Paket in der Regel liefert",
+        "headers": [
+          "Spam-Richtlinie",
+          "Was der Anbieter tatsächlich gebaut hat",
+          "Risikozeichen auf Ihrer Website"
+        ],
+        "rows": [
+          [
+            "Missbrauch skalierter Inhalte",
+            "Dutzende KI-Blogbeiträge pro Monat zu lose verwandten Keywords, veröffentlicht ohne Prüfung",
+            "Beiträge, die niemand in Ihrem Team gelesen hat; viele behandeln Themen, die Sie nicht verkaufen"
+          ],
+          [
+            "Doorway-Missbrauch",
+            "Eine Seite pro Stadt oder Vorort mit demselben Text und einem ausgetauschten Ortsnamen",
+            "Dutzende Standortseiten, die sich nur im Ortsnamen und einem Stockfoto unterscheiden"
+          ],
+          [
+            "Missbrauch abgelaufener Domains",
+            "Eine gekaufte alte Domain, manchmal eine frühere gemeinnützige Organisation oder Schule, gefüllt mit Inhalten, die auf Sie zeigen",
+            "Backlinks von einer Website, deren Geschichte nichts mit Ihrem Gewerbe zu tun hat"
+          ],
+          [
+            "Missbrauch des Rufs einer Website",
+            "Bezahlte Beiträge auf großen Drittanbieter-Websites, die hauptsächlich existieren, um deren Ranking-Signale zu leihen",
+            "Ihre Dienstleistung, beschrieben auf einer Nachrichten- oder Gutscheinseite in Seiten, die der Gastgeber nicht geschrieben hat"
+          ],
+          [
+            "Link-Spam",
+            "Monatliche Linkpakete, Gastbeiträge auf linkverkaufenden Blogs, Austausche und Forumssignaturen",
+            "Rechnungen, die eine Anzahl von Links pro Monat aufführen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Jede URL, die sie auf Ihrer Website erstellt oder umgeschrieben haben, mit Veröffentlichungsdatum und der Angabe, ob KI-Tools den ersten Entwurf produziert haben.",
+        "Jede Standort- oder Servicegebietsseite, mit einer Notiz dazu, was an jeder einzelnen einzigartig ist.",
+        "Eine Liste jedes Backlinks, den sie gebaut oder bezahlt haben, mit der verlinkenden Domain, dem Datum und den Kosten, falls er bezahlt wurde.",
+        "Alle Domains, die sie gekauft haben oder betreiben und die auf Sie verlinken, einschließlich privater Blognetzwerke.",
+        "Alle Inhalte, die unter Ihrem Namen auf Drittanbieter-Websites platziert wurden.",
+        "Admin-Zugang zu Ihrer Search-Console-Property, falls Sie ihn noch nicht haben."
+      ],
+      "definition": "Bevor Sie irgendetwas bereinigen können, brauchen Sie eine vollständige Liste der Seiten und Links, die in Ihrem Namen erstellt wurden. Bitten Sie Ihren Anbieter diese Woche schriftlich darum.",
+      "heading": "Was hat Ihr SEO-Anbieter tatsächlich gebaut?",
+      "paragraphs": [
+        "Viele Inhaber haben die vollständige Ausgabe ihres SEO-Retainers nie gesehen. Monatliche Berichte zeigen Rankings und ein Traffic-Diagramm, nicht die einzelnen Beiträge oder die Linkliste dahinter. Senden Sie Ihrem Anbieter eine kurze, konkrete Anfrage:"
+      ],
+      "subsections": [
+        {
+          "heading": "Erstellen Sie parallel Ihr eigenes Inventar",
+          "paragraphs": [
+            "Verlassen Sie sich nicht nur auf die Antwort des Anbieters. Exportieren Sie aus der Search Console alle Seiten mit Klicks und Impressionen für die sechs Monate vor dem 24. September und den Zeitraum seitdem. Fügen Sie eine Spalte für den Seitentyp hinzu, eine dafür, wer sie geschrieben hat, und eine für die Veränderung der Klicks. Das Muster wird in der Regel innerhalb eines Nachmittags klar: Die Verluste sitzen in ein oder zwei Seitentypen.",
+            "Exportieren Sie für Links den Linkbericht in der Search Console. Er listet nicht alles auf, aber ein langer Schwanz von Domains ohne Verbindung zu Ihrer Branche oder Ankertexte, die genau Ihren Geld-Keywords entsprechen, bestätigen, was der Anbieter tat."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Verbessern Sie Standortseiten für Gebiete, die Sie tatsächlich bedienen, indem Sie echte Details hinzufügen: dort abgeschlossene Aufträge, lokale Genehmigungen, Fahrzeiten, Fotos aus diesem Gebiet und Mitarbeiter, die es abdecken.",
+        "Führen Sie nahezu doppelte Stadtseiten zu einer einzigen Servicegebietsseite oder wenigen regionalen Seiten zusammen und leiten Sie die alten URLs auf die nächste Übereinstimmung weiter.",
+        "Entfernen Sie KI-Beiträge zu Themen, die Sie nicht verkaufen oder zu denen Sie nicht mit Autorität sprechen können. Geben Sie einen 404 oder 410 zurück oder leiten Sie nur weiter, wenn eine wirklich gleichwertige Seite existiert.",
+        "Schreiben Sie die Beiträge um, die echte Leads anziehen, mit Detail aus erster Hand, das Ihr Team liefern kann, und setzen Sie einen namentlich genannten Autor darauf.",
+        "Stoppen Sie jeden monatlichen Linkkauf sofort und bitten Sie darum, bezahlte Platzierungen zu entfernen oder mit rel=\"sponsored\" zu kennzeichnen."
+      ],
+      "callout": {
+        "body": "Wenn wir eine Bereinigung durchführen, sortieren wir das Seiteninventar in Behalten, Zusammenführen und Entfernen, bevor jemand das CMS anfasst, und wir lassen den Inhaber die Entfernen-Liste absegnen. Inhaber wissen, welche Seiten echte Anrufe bringen. Dann nehmen wir die Änderungen in einer Charge vor, aktualisieren die Sitemap und protokollieren das Datum, damit die Erholung daran gemessen werden kann. Verstreute Bearbeitungen über sechs Wochen machen es unmöglich zu sagen, was geholfen hat.",
+        "title": "Aus dem Studio"
+      },
+      "definition": "Behandeln Sie jeden Seitentyp als Gruppe. Behalten und verbessern Sie Seiten, die echten Kunden dienen, führen Sie nahezu Doppelte zu stärkeren Seiten zusammen und entfernen Sie Seiten, die nur existieren, um zu ranken.",
+      "heading": "Prioritäten bei der Bereinigung: zusammenführen, verbessern oder entfernen",
+      "paragraphs": [
+        "Ein nützlicher Test für jede Seite: Würden Sie einen Kunden absichtlich dorthin senden? Wenn die Antwort nein lautet, sollte sie wahrscheinlich nicht indexiert sein."
+      ],
+      "subsections": [
+        {
+          "heading": "Wann man das Disavow-Tool nutzt",
+          "paragraphs": [
+            "Die meisten Websites, die von einem algorithmischen Spam-Update betroffen sind, brauchen es nicht. Googles [Disavow-Anleitung](https://support.google.com/webmasters/answer/2648487) sagt, man solle es nur nutzen, wenn man eine beträchtliche Anzahl spamartiger, künstlicher oder minderwertiger Links hat und diese eine manuelle Maßnahme verursacht haben oder wahrscheinlich verursachen werden. Google warnt außerdem, dass es die Leistung beeinträchtigen kann, wenn es falsch verwendet wird.",
+            "Prüfen Sie also zuerst den Bericht zu manuellen Maßnahmen. Wenn es eine linkbezogene manuelle Maßnahme gibt oder Sie klare Beweise für ein bezahltes Linkschema haben, ist eine Disavow-Datei vernünftig. Wenn es keines von beiden gibt, verbringen Sie die Zeit stattdessen mit Ihren Seiten."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Erholung geschieht, wenn Googles automatisierte Systeme im Laufe der Zeit sehen, dass die Website jetzt seine Spam-Richtlinien einhält. Google sagt, dieses Lernen dauert einen Zeitraum von Monaten, und verlorener Linkwert kommt nicht zurück.",
+      "heading": "Wie sieht Erholung aus, und warum kann sie Monate dauern?",
+      "paragraphs": [
+        "Googles Seite zu [Spam-Updates](https://developers.google.com/search/updates/spam-updates) ist hier direkt. Änderungen vorzunehmen kann einer Website helfen, sich zu verbessern, wenn seine automatisierten Systeme über einen Zeitraum von Monaten lernen, dass die Website die Spam-Richtlinien einhält. Das ist der realistische Rahmen: Monate, nicht eine Woche, nachdem Sie Seiten gelöscht haben.",
+        "Zwei weitere Punkte, die Inhaber oft übersehen. Erstens: Wenn ein Link-Spam-Update gekaufte Links neutralisiert, sagt Google, dass jeder Ranking-Vorteil aus diesen Links nicht zurückgewonnen werden kann. Die Rankings, die sie stützten, waren nicht wirklich Ihre. Zweitens: Eine algorithmische Herabstufung sendet Ihnen keine Nachricht. Der Bericht zu manuellen Maßnahmen bleibt leer, und niemand bei Google reicht für Sie einen Antrag auf erneute Prüfung ein.",
+        "Wie Fortschritt in der Regel aussieht: Impressionen stabilisieren sich zuerst, dann beginnen die Seiten, die Sie verbessert haben, wieder Suchanfragen aufzunehmen. Verfolgen Sie die behaltenen Seiten als eigene Gruppe in der Search Console und ignorieren Sie tägliche Schwankungen."
+      ]
+    },
+    {
+      "bullets": [
+        "Ist dies eine manuelle Maßnahme oder eine algorithmische Änderung, und wie haben Sie das bestätigt?",
+        "Welche konkrete Spam-Richtlinie bricht die Website Ihrer Meinung nach, und auf welchen Seiten?",
+        "Was werden Sie entfernen, zusammenführen oder umschreiben, und wer schreibt den Ersatzinhalt?",
+        "Planen Sie, während der Erholung neue Links aufzubauen? Wenn ja, wie, und wer bezahlt die verlinkenden Websites?",
+        "Welchen Zeitrahmen erwarten Sie, und wie passt er zu Googles Aussage, dass die Erholung Monate dauern kann?",
+        "Werde ich das Seiteninventar, den Linkexport und das Änderungsprotokoll besitzen, wenn die Arbeit endet?"
+      ],
+      "definition": "Jeder, der eine schnelle Strafentfernung nach einem algorithmischen Spam-Update verspricht, liest entweder das Problem falsch oder verkauft eine weitere Abkürzung.",
+      "heading": "Fragen, die Sie stellen sollten, bevor Sie jemanden einstellen, um eine Strafe zu beheben",
+      "paragraphs": [
+        "Einige Anbieter werden nun Erholung an dieselben Unternehmen verkaufen, die ihre Pakete gefährdet haben. Stellen Sie diese Fragen, bevor Sie unterschreiben:"
+      ],
+      "subsections": [
+        {
+          "heading": "Warnsignale",
+          "paragraphs": [
+            "Ein garantiertes Erholungsdatum. Eine Disavow-Datei als Hauptleistung, ohne dass eine manuelle Maßnahme vorliegt. Ein Plan, der gelöschte Stadtseiten durch eine neue Charge derselben ersetzt. Jede Lösung, die eine neue Domain beinhaltet oder auf eine weiterleitet."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wann Sie ein professionelles Audit zur Erholung von Spam holen sollten",
+      "paragraphs": [
+        "Machen Sie es selbst, wenn der Rückgang klein ist, die betroffenen Seiten offensichtlich sind und Ihr Team den Ersatzinhalt schreiben kann. Holen Sie Hilfe hinzu, wenn der Rückgang Ihre Lead-Seiten trifft, wenn Sie von Ihrem Anbieter keine klare Antwort darüber bekommen, was gebaut wurde, wenn Links von gekauften Domains beteiligt sind oder wenn Sie entscheiden müssen, ob Sie die Website umstrukturieren statt sie zu flicken.",
+        "Das Team von Pixel2Tech für [SEO und Suchwachstum](/services/seo-and-search-growth) führt Audits zu Spam-Richtlinien für US-Dienstleistungsunternehmen und Shops durch: ein vollständiges Seiteninventar, eine Linkprüfung, einen Plan zum Behalten, Zusammenführen und Entfernen und ein datiertes Änderungsprotokoll. Wenn die richtige Antwort eine neu aufgebaute Struktur für Servicegebiete ist, kann unser Team für [Website-Entwicklung](/services/website-development) sie nach demselben Plan bauen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.seroundtable.com/google-september-2026-spam-update-42163.html",
+      "label": "Search Engine Roundtable: Google Spam-Update September 2026 wird eingeführt"
+    },
+    {
+      "href": "https://status.search.google.com/summary",
+      "label": "Google Search Status Dashboard: Zusammenfassung der Ranking-Updates"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "label": "Google Search Central: Spam-Richtlinien für die Google-Websuche"
+    },
+    {
+      "href": "https://developers.google.com/search/updates/spam-updates",
+      "label": "Google Search Central: Google Search Spam-Updates und Ihre Website"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/2648487",
+      "label": "Google Search Console Hilfe: Links zu Ihrer Website für ungültig erklären"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "label": "Google Search Central: Rückgänge im Google-Such-Traffic debuggen"
+    }
+  ],
+  "title": "Google Spam-Update September 2026: Diagnostizieren und erholen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
