@@ -1,0 +1,284 @@
+{
+  "cta": {
+    "body": "Stuur ons uw applijst en een korte beschrijving van de workflow. Wij vertellen u of Flow, Functions, een publieke app of een maatwerkbouw de goedkoopste manier is om hem over drie jaar te dekken.",
+    "title": "Betaalt u voor meerdere apps die één probleem half oplossen?"
+  },
+  "description": "Wanneer een maatwerk Shopify-app het betalen voor publieke apps verslaat: signalen dat u er een nodig heeft, totale eigendomskosten, veelvoorkomende use cases en alternatieven zoals Functions.",
+  "faqs": [
+    {
+      "a": "Een maatwerk app is een app die exclusief voor uw winkel is gebouwd, anders dan een publieke app die voor veel merchants is gebouwd. Hij wordt geïnstalleerd via een link in plaats van de Shopify App Store, gaat niet door Shopify's appreview en kan alleen worden gedistribueerd naar één winkel of naar winkels in dezelfde Plus-organisatie. Nieuwe maatwerk apps worden aangemaakt in Shopify's Dev Dashboard.",
+      "q": "Wat is een maatwerk app op Shopify?"
+    },
+    {
+      "a": "Het hangt af van de integraties, het gegevensvolume en de betrokken bedrijfsregels, dus vergelijk de totale eigendomskosten in plaats van alleen de bouwprijs. Tel de bouwkosten, hosting en onderhoud over twee of drie jaar bij elkaar op, inclusief API-versiebeoordelingen, aangezien Shopify elk kwartaal een nieuwe versie uitbrengt. Vergelijk dat daarna met de abonnementen en de personeelstijd die de app zou vervangen.",
+      "q": "Hoeveel kost een maatwerk Shopify-app?"
+    },
+    {
+      "a": "Nee. Shopify's distributiedocumentatie zegt dat apps met maatwerkdistributie geen appreview nodig hebben, terwijl publieke apps dat wel nodig hebben. Dat maakt maatwerk apps sneller te lanceren, maar de beveiligingsreview wordt uw verantwoordelijkheid. Controleer de toegangsscopes die de app vraagt, waar credentials worden opgeslagen en wie wijzigingen kan deployen voordat u hem op uw live winkel installeert.",
+      "q": "Hebben maatwerk apps Shopify-goedkeuring nodig?"
+    },
+    {
+      "a": "Soms. Het werkt het beste wanneer de apps overlappen rond één workflow, zoals orderroutering of rapportage, en u gedrag nodig heeft dat geen van hen biedt. Het werkt slecht voor brede winkeloppervlakfuncties zoals reviews of loyaliteit, waar leveranciers de kosten over veel winkels spreiden. Controleer ook uw plan: alleen Shopify Plus-winkels kunnen maatwerk apps gebruiken die Shopify Function API's bevatten.",
+      "q": "Kan één maatwerk app meerdere betaalde apps vervangen?"
+    },
+    {
+      "a": "Dat doet u, via uw ontwikkelaar of interne team. Shopify ondersteunt elke API-versie minstens 12 maanden en brengt elk kwartaal een nieuwe uit, dus iemand moet de app beoordelen tegen nieuwe versies en alles herstellen wat verandert. Spreek vóór de lancering een onderhoudsretainer of een jaarlijkse review af, en bewaar documentatie zodat een andere ontwikkelaar het kan overnemen.",
+      "q": "Wie onderhoudt een maatwerk app na de lancering?"
+    }
+  ],
+  "heading": "Maatwerk Shopify-app versus publieke app: wanneer u uw eigen app bouwt",
+  "internalLinks": [
+    { "label": "Tarieven van Shopify-ontwikkelaars", "to": "/blog/shopify-developer-rates" },
+    {
+      "label": "Achtergebleven Shopify-appcode verwijderen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "Shopify INP en Core Web Vitals", "to": "/blog/shopify-inp-core-web-vitals" },
+    {
+      "label": "Kosten van maatwerk webapp-ontwikkeling in Pakistan",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    { "label": "Maatwerkplatforms en apps", "to": "/services/custom-platforms-and-apps" }
+  ],
+  "intro": "Wanneer een maatwerk Shopify-app het betalen voor publieke apps verslaat, wat het kost om hem te bezitten, en wat u eerst probeert: Shopify Functions, checkout-extensies en Flow.",
+  "keyTakeaways": [
+    "Een publieke app is gebouwd voor veel winkels, slaagt voor Shopify's appreview en installeert vanuit de Shopify App Store. Een maatwerk app is gebouwd voor één winkel, of winkels in één Plus-organisatie, en slaat de appreview over.",
+    "Bouw maatwerk wanneer uw workflow specifiek is voor uw bedrijf, zoals een ERP- of koerierssynchronisatie, of wanneer meerdere betaalde apps overlappen om één probleem half op te lossen.",
+    "Controleer eerst Shopify Functions, checkout-extensies en Shopify Flow. Merk op dat alleen Shopify Plus-winkels maatwerk apps kunnen gebruiken die Function API's bevatten.",
+    "Vergelijk de totale eigendomskosten over twee of drie jaar: abonnementen aan de ene kant; bouw, hosting en onderhoud aan de andere. Shopify brengt elk kwartaal een nieuwe API-versie uit, en iemand moet de app actueel houden.",
+    "Bezit de app: houd de code, hosting en het ontwikkelaarsdashboard onder de accounts van uw bedrijf, en vraag alleen de toegangsscopes die de app nodig heeft."
+  ],
+  "keywords": [
+    "maatwerk Shopify-app versus publieke app",
+    "kosten van maatwerk Shopify-appontwikkeling",
+    "een Shopify-app bouwen voor mijn winkel",
+    "Shopify private app",
+    "Shopify Functions maatwerklogica",
+    "meerdere Shopify-apps vervangen"
+  ],
+  "kind": "article",
+  "nav": "Maatwerk Shopify-app versus publieke app: wanneer u uw eigen app bouwt",
+  "path": "/blog/custom-shopify-app-vs-public-app",
+  "sections": [
+    {
+      "definition": "Een publieke app is gebouwd voor veel winkels, slaagt voor Shopify's appreview en installeert vanuit de Shopify App Store. Een maatwerk app is gebouwd voor één winkel, of voor winkels in één Plus-organisatie, slaat de appreview over en kan niet factureren via Shopify's appfacturering. Kies maatwerk wanneer uw workflow specifiek is voor uw bedrijf.",
+      "heading": "Wat is het verschil tussen een maatwerk Shopify-app en een publieke app?",
+      "paragraphs": [
+        "De oude term 'private app' duikt nog steeds op in zoekopdrachten. Vandaag beschrijft Shopify's [hulppagina over maatwerk apps](https://help.shopify.com/en/manual/apps/app-types/custom-apps) een maatwerk app als een app die u of een ontwikkelaar exclusief voor uw winkel bouwt. Nieuwe maatwerk apps worden aangemaakt en beheerd in Shopify's Dev Dashboard. Legacy maatwerk apps die vóór 1 januari 2026 in de Shopify admin zijn aangemaakt, kunnen nog steeds vanuit de admin worden beheerd.",
+        "Shopify's [documentatie over appdistributie](https://shopify.dev/docs/apps/launch/distribution) voegt twee details toe die belangrijk zijn voor de planning. Maatwerkdistributie dekt één winkel of meerdere winkels in dezelfde Plus-organisatie, en u kunt de distributiemethode van een app niet wijzigen nadat u hem heeft gekozen. Maatwerk apps kunnen merchants ook niet factureren via Shopify's appfactureringssysteem, wat er niet toe doet wanneer de merchant degene is die voor de bouw betaalt."
+      ],
+      "table": {
+        "caption": "Publieke versus maatwerk Shopify-apps (per september 2026)",
+        "headers": ["Vraag", "Publieke app", "Maatwerk app"],
+        "rows": [
+          ["Gebouwd voor", "Veel merchants", "Uw winkel, of winkels in één Plus-organisatie"],
+          ["Shopify appreview", "Vereist, vermeld of niet-vermeld", "Niet vereist"],
+          [
+            "Waar hij vandaan wordt geïnstalleerd",
+            "Shopify App Store of een directe link",
+            "Een installatielink van de ontwikkelaar"
+          ],
+          [
+            "Hoe u betaalt",
+            "Maandelijks abonnement of gebruikskosten",
+            "Bouwkosten plus hosting en onderhoud"
+          ],
+          ["Wie de roadmap beslist", "De appleverancier", "U"],
+          ["Wie API-updates afhandelt", "De appleverancier", "U of uw ontwikkelaar"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "U betaalt voor meerdere apps die overlappen, en geen van hen doet de hele taak.",
+        "Medewerkers kopiëren elke dag handmatig gegevens tussen Shopify en een ander systeem.",
+        "Uw proces hangt af van bedrijfsregels die geen publieke app ondersteunt, zoals goedkeuringsstappen of regionale prijslogica.",
+        "Een publieke app heeft meer toegang tot uw winkelgegevens nodig dan u prettig vindt om te verlenen.",
+        "Een integratiepartner, zoals een koerier of ERP-leverancier, heeft een API maar geen Shopify-app.",
+        "U heeft rapporten nodig die Shopify-gegevens combineren met gegevens uit andere systemen."
+      ],
+      "heading": "Signalen dat u een maatwerk app nodig heeft",
+      "paragraphs": [
+        "Maatwerk apps zijn zinvol wanneer de taak specifiek is voor hoe uw bedrijf draait, geen veelvoorkomende winkeloppervlakfunctie. Een reviewswidget is een opgelost probleem. Voorraad synchroniseren tussen Shopify en het magazijnsysteem dat uw bedrijf tien jaar geleden koos, is dat meestal niet.",
+        "Een snelle test: als u de taak kunt beschrijven als 'wanneer dit gebeurt in Shopify, doe dat in een ander systeem', is het een integratie, en integraties zijn waar maatwerk apps zich meestal terugverdienen. Als de beschrijving begint met 'op de productpagina', zoek dan eerst naar een publieke app of een maatwerk themasectie, omdat winkeloppervlakfuncties goedkoper in het thema te bouwen zijn."
+      ]
+    },
+    {
+      "bullets": [
+        "Kies een publieke app wanneer de functie veelvoorkomend is: reviews, abonnementen, loyaliteit, e-mailvastlegging.",
+        "Kies een publieke app wanneer u hem deze maand draaiend nodig heeft, niet volgend kwartaal.",
+        "Kies een publieke app wanneer de leverancier thema-appextensies ondersteunt, zodat hij blokken toevoegt in plaats van themacode te bewerken.",
+        "Kies een publieke app wanneer u geen ontwikkelaar stand-by heeft om maatwerkcode te onderhouden."
+      ],
+      "heading": "Wanneer een publieke app de slimmere keuze is",
+      "paragraphs": [
+        "Voor de meeste winkeloppervlakfuncties is een goed ondersteunde publieke app goedkoper en veiliger dan maatwerkcode. De leverancier spreidt de kosten voor ontwikkeling, beveiliging en API-upgrades over veel merchants, en u krijgt verbeteringen waarvoor u niet heeft betaald om ze te bouwen.",
+        "Publieke apps hebben echter een kostenpost die niet op de factuur staat. Elk kan scripts aan uw pagina's toevoegen, en sommige laten code achter nadat u ze verwijdert. Als uw winkel door meerdere apps is gegaan, zie dan [hoe u achtergebleven Shopify-appcode verwijdert](/blog/remove-leftover-shopify-app-code), en controleer wat elke app toevoegt aan interactievertraging met onze gids over [Shopify INP en Core Web Vitals](/blog/shopify-inp-core-web-vitals)."
+      ]
+    },
+    {
+      "definition": "Controleer voordat u een volledige maatwerk app laat bouwen of Shopify's eigen extensiepunten of Flow-automatiseringen de behoefte dekken; ze zijn goedkoper om te bouwen en te onderhouden.",
+      "heading": "Probeer deze eerst: Shopify Functions, checkout-extensies en Flow",
+      "paragraphs": [
+        "Shopify heeft veel maatwerklogica verplaatst naar ondersteunde extensiepunten. Volgens Shopify's [Functions-documentatie](https://shopify.dev/docs/apps/build/functions) passen Functions backendlogica aan zoals kortingen, betaal- en leveringsopties, winkelwagen- en checkoutvalidatie, orderroutering en bundels. Er is een belangrijke planlimiet: alleen winkels op een Shopify Plus-plan kunnen maatwerk apps gebruiken die Function API's bevatten, hoewel publieke apps met Functions op alle plannen werken.",
+        "[Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) is een gratis app op de Basic-, Grow-, Advanced- en Plus-plannen. Hij kijkt naar winkelgebeurtenissen en voert acties uit wanneer aan voorwaarden is voldaan, zoals bestellingen met hoog risico taggen of medewerkers waarschuwen wanneer de voorraad laag wordt. Winkels op Grow, Advanced en Plus kunnen zijn actie Send HTTP Request gebruiken, die de API van een ander systeem kan aanroepen, en dat dekt sommige integraties waarvan mensen aannemen dat ze een maatwerk app nodig hebben.",
+        "Checkout is de derde plek om te kijken. [Checkout UI-extensies](https://shopify.dev/docs/api/checkout-ui-extensions) laten apps content en velden aan de checkout toevoegen, maar Shopify beperkt extensies op de informatie-, verzend- en betaalstappen tot Plus-winkels. Als uw idee afhangt van het wijzigen van die stappen en u niet op Plus zit, heroverweeg het idee dan voordat u de app afbakent."
+      ],
+      "table": {
+        "caption": "Shopify-extensieopties en plannotities (per september 2026)",
+        "headers": ["Optie", "Wat hij afhandelt", "Plannotities"],
+        "rows": [
+          [
+            "Shopify Flow",
+            "Gebeurtenisgebaseerde automatiseringen: taggen, meldingen, eenvoudige integraties",
+            "Gratis op Basic, Grow, Advanced en Plus; Send HTTP Request op Grow en hoger"
+          ],
+          [
+            "Shopify Functions",
+            "Backendlogica voor kortingen, levering, betalingen, validatie, bundels",
+            "Maatwerk apps met Functions vereisen Plus; publieke apps met Functions werken op alle plannen"
+          ],
+          [
+            "Checkout UI-extensies",
+            "Maatwerkcontent en -velden in de checkout",
+            "Informatie-, verzend- en betaalstappen zijn alleen Plus"
+          ],
+          [
+            "Maatwerk app",
+            "Integraties, admintools, rapporten, gegevenssynchronisatie",
+            "Function API's in een maatwerk app hebben Plus nodig"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wat kost een maatwerk Shopify-app echt om te bezitten?",
+      "paragraphs": [
+        "De bouwprijs is het kleinste deel van de beslissing. Een maatwerk app heeft lopende kosten, en de meest voorspelbare is Shopify's releaseschema. Shopify's [documentatie over API-versiebeheer](https://shopify.dev/docs/api/usage/versioning) zegt dat er elke drie maanden een nieuwe API-versie uitkomt, dat elke stabiele versie minstens 12 maanden wordt ondersteund en dat opeenvolgende versies minstens negen maanden overlappen. Als een app een versie aanroept die niet langer beschikbaar is, valt Shopify terug naar de oudste ondersteunde versie, wat gedrag zonder waarschuwing kan veranderen. Budgetteer voor minstens één keer per jaar een review en vaker voor kleine wijzigingen.",
+        "Nieuwe integraties moeten de GraphQL Admin API gebruiken. Shopify's [REST Admin API](https://shopify.dev/docs/api/admin-rest) is sinds 1 oktober 2024 een legacy API, dus een ontwikkelaar die REST voorstelt voor nieuw werk voegt op dag één onderhoudsschuld toe.",
+        "Gebruik het onderstaande werkblad en vul uw eigen cijfers in. Als uitsluitend illustratief voorbeeld: drie overlappende apps van $50, $100 en $150 per maand tellen op tot $300 per maand, of $10.800 over drie jaar. Een maatwerk app die ze vervangt, moet daaronder uitkomen zodra u zijn bouwkosten, hosting en drie jaar onderhoud optelt, of iets leveren wat de apps niet kunnen, zoals uren handmatig werk per week wegnemen."
+      ],
+      "table": {
+        "caption": "Werkblad voor totale eigendomskosten (overzicht over drie jaar)",
+        "headers": ["Kostenregel", "Publieke apps", "Maatwerk app"],
+        "rows": [
+          ["Vooraf", "Installatie- en configuratietijd", "Ontdekking, ontwerp en bouw"],
+          ["Maandelijks", "Abonnementen en gebruikskosten", "Hosting, monitoring en foutlogging"],
+          [
+            "Per kwartaal",
+            "Niets rechtstreeks; de leverancier handelt API-versies af",
+            "API-versiebeoordeling en -herstellingen"
+          ],
+          [
+            "Wanneer dingen veranderen",
+            "Wachten op de leverancier, of van app wisselen",
+            "Uw ontwikkelaar betalen om het te wijzigen"
+          ],
+          [
+            "Personeelstijd",
+            "Workarounds voor ontbrekende functies",
+            "Training en interne ondersteuning"
+          ],
+          [
+            "Exitkosten",
+            "Achtergebleven code verwijderen, gegevens migreren",
+            "Documentatie en overdracht als u van ontwikkelaar wisselt"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "ERP- en voorraadsynchronisatie: bestellingen naar het ERP sturen en voorraadniveaus volgens een schema terugtrekken.",
+        "Koeriers- en 3PL-integraties: zendingen boeken bij een regionale koerier die geen Shopify-app heeft, en trackingnummers terugschrijven naar bestellingen.",
+        "Prijs- en goedkeuringsregels: logica voor handelsklanten of regionale prijslijsten die verder gaat dan kortingscodes. Controleer eerst Shopify's native B2B-catalogi.",
+        "Financiële en belastingrapportage: exports geformatteerd voor uw accountant of lokale belastingfactuurvereisten.",
+        "Interne admintools: bulkbewerkingen, gegevenscontroles of productgegevensverrijking die uw team wekelijks draait.",
+        "Gegevenspijplijnen: bestel- en klantgegevens naar een magazijn of BI-tool sturen."
+      ],
+      "heading": "Veelvoorkomende use cases voor maatwerk apps",
+      "paragraphs": [
+        "De beste maatwerk apps vervangen meestal handmatig werk dat elke dag gebeurt. Ze draaien meestal op de achtergrond, niet op uw winkeloppervlak."
+      ]
+    },
+    {
+      "bullets": [
+        "Ontdekking: de workflow geschreven als stappen, de betrokken systemen en voorbeeldgegevens van elk.",
+        "Prototype op een ontwikkelwinkel, met kopieën van echte producten en bestellingen.",
+        "Foutafhandeling: nieuwe pogingen voor mislukte aanroepen, een log van elke synchronisatie en waarschuwingen aan een benoemde persoon.",
+        "Veilig opnieuw draaien: dezelfde bestelling twee keer verwerken mag geen twee zendingen of twee facturen creëren.",
+        "Gefaseerde uitrol: begin met een subset van bestellingen of één locatie voordat u alles overschakelt.",
+        "Overdracht: documentatie, credentials in uw accounts en een datum voor de eerste API-versiebeoordeling."
+      ],
+      "heading": "Hoe een maatwerk appproject eruitziet",
+      "paragraphs": [
+        "Integratie-apps falen op stille manieren: een bestelling die het ERP nooit bereikte, een voorraadniveau dat op een zondag stopte met bijwerken. Het bouwplan moet net zoveel tijd besteden aan wat er gebeurt wanneer er iets misgaat als aan het happy path.",
+        "Een verstandig project verloopt in fasen, met een werkende versie op een ontwikkelwinkel voordat iets live bestellingen raakt. Vraag elke ontwikkelaar die u overweegt hoe hij elke onderstaande fase afhandelt, en wat u aan het einde ervan zult kunnen zien en testen."
+      ]
+    },
+    {
+      "bullets": [
+        "Code in een repository die uw bedrijf bezit, met de ontwikkelaar toegevoegd als bijdrager.",
+        "Hosting- en domeinaccounts op naam van uw bedrijf.",
+        "API-credentials opgeslagen in een secrets manager, nooit in code of chatberichten.",
+        "Toegangsscopes vermeld in de briefing en beoordeeld bij de overdracht.",
+        "Een benoemde persoon die verantwoordelijk is voor API-versiebeoordelingen.",
+        "Schriftelijke documentatie: wat de app doet, waar hij draait, hoe u hem opnieuw deployt."
+      ],
+      "callout": {
+        "body": "Wanneer een klant om een maatwerk app vraagt, schrijven wij eerst de workflow uit als stappen op één pagina: wat hem triggert, welke gegevens bewegen, wie het resultaat controleert. Soms laat die pagina zien dat Flow of een bestaande app het grootste deel kan dekken, en krimpt het maatwerkdeel tot één integratie. Wanneer wij wel bouwen, omvat de overdracht een runbook over hoe credentials te roteren, hoe opnieuw te deployen en op welke API-versie de app zich richt.",
+        "title": "Vanuit de studio"
+      },
+      "heading": "Eigendom, beveiliging en toegangsscopes",
+      "paragraphs": [
+        "Wie het ontwikkelaarsaccount, de coderepository en de hosting van de app beheert, beheert de app. Zet alle drie vanaf dag één onder de accounts van uw bedrijf, en geef uw ontwikkelaar toegang in plaats van andersom.",
+        "Vraag om de kleinste set toegangsscopes die de app nodig heeft. Een bestellingsexport heeft geen schrijftoegang tot producten nodig. In uw Shopify admin kunnen alleen mensen met de machtiging App development maatwerk apps aanmaken of beheren, dus controleer wie die heeft."
+      ]
+    },
+    {
+      "bullets": [
+        "Het probleem in één alinea, en de kosten ervan vandaag in personeelsuren of fouten.",
+        "De apps waarvoor u nu betaalt en wat elk doet.",
+        "Systemen om te verbinden, met links naar hun API-documentatie.",
+        "Gegevens die bewegen, in welke richting en hoe vaak.",
+        "Uw Shopify-plan, aangezien Function API's in maatwerk apps Plus nodig hebben.",
+        "Wie de code, hosting en het ontwikkelaarsaccount bezit.",
+        "Wie de app na de lancering onderhoudt, en het budget daarvoor."
+      ],
+      "heading": "Een maatwerk appproject afbakenen: de briefing om naar een ontwikkelaar te sturen",
+      "paragraphs": [
+        "Een duidelijke briefing houdt schattingen vergelijkbaar en stopt scope creep. Stuur dezelfde naar elke ontwikkelaar met wie u praat, en vraag elk om een schatting per regel plus hun visie op of Flow, Functions of een bestaande app een deel van de bouw zou kunnen vervangen. Zie voor hoe verschillende providers dit werk prijzen [tarieven van Shopify-ontwikkelaars](/blog/shopify-developer-rates).",
+        "Pixel2Tech bouwt winkelspecifieke integraties en interne tools via onze [dienst voor maatwerkplatforms en apps](/services/custom-platforms-and-apps). De onderstaande checklist werkt met elke ontwikkelaar."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/apps/app-types/custom-apps",
+      "label": "Shopify Help Center — Maatwerk apps"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/launch/distribution",
+      "label": "Shopify.dev — Appdistributie"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/usage/versioning",
+      "label": "Shopify.dev — API-versiebeheer"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/functions",
+      "label": "Shopify.dev — Shopify Functions"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/shopify-flow",
+      "label": "Shopify Help Center — Shopify Flow"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/checkout-ui-extensions",
+      "label": "Shopify.dev — Checkout UI-extensies"
+    }
+  ],
+  "title": "Maatwerk Shopify-app versus publieke app: wanneer u uw eigen app bouwt",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

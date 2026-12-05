@@ -1,0 +1,104 @@
+{
+  "cta": {
+    "body": "Wir können helfen, einen Prototyp zu beurteilen, Produktionsanforderungen zu definieren und die Arbeit zu planen, die für eine wartbare Einführung nötig ist.",
+    "title": "Überprüfen Sie das Produkt hinter dem generierten Code"
+  },
+  "description": "Sehen Sie, welche Entwicklungsaufgaben KI beschleunigen kann und warum Anforderungen, Überprüfung, Sicherheit, Tests und Verantwortung für die Produktion weiterhin die Softwarequalität bestimmen.",
+  "faqs": [
+    {
+      "a": "Oft ja. Halten Sie seinen Umfang klar und beurteilen Sie die zusätzliche Entwicklungs- und Betriebsarbeit, bevor Sie ihn als Produktionssystem behandeln.",
+      "q": "Kann ein Nicht-Entwickler mit KI einen Prototyp bauen?"
+    },
+    {
+      "a": "Lernen Sie, Code zu lesen, zu debuggen, Daten zu modellieren, nützliche Tests zu schreiben und Kompromisse zu erklären. Diese Fähigkeiten helfen Ihnen, generierte Arbeit zu bewerten und Urteilsvermögen zu entwickeln.",
+      "q": "Was sollten Nachwuchsentwickler lernen?"
+    },
+    {
+      "a": "KI kann Komponenten entwerfen, unbekannten Code erklären, Migrationen vorschlagen und erste Implementierungen aus einem Briefing erstellen. Sie entscheidet für sich allein nicht, ob eine Funktion das richtige Problem löst, sensible Daten korrekt behandelt oder wartbar bleibt. Die Rolle eines Entwicklers kann sich dahin verschieben, Einschränkungen zu spezifizieren, Änderungen zu überprüfen und Fehler zu diagnostizieren, und wie weit das geht, hängt vom System, vom Team und von den Kosten eines Fehlers ab.",
+      "q": "Kann KI Softwareentwickler ersetzen?"
+    },
+    {
+      "a": "Nicht so, wie die Frage nahelegt. DORAs Forschung von 2025 beschreibt KI als Verstärker der bestehenden Stärken und Schwächen einer Organisation, was bedeutet, dass Teams klare Prozesse und Feedbackschleifen brauchen, um Unterstützung in verlässliche Lieferung zu verwandeln. Sie belegt nicht, dass jedes Team schneller wird oder dass ein bestimmter Job verschwindet.",
+      "q": "Zeigt die Forschung, dass KI Entwickler ersetzen wird?"
+    },
+    {
+      "a": "Messen Sie Ihren eigenen Workflow bei ähnlichen Aufgaben. Erfassen Sie die Zeit von einer klaren Anfrage bis zu einer akzeptierten Änderung, die Menge an Nacharbeit, nach der Veröffentlichung gefundene Fehler und den Aufwand, das Ergebnis zu warten. Generierte Codezeilen oder abgeschlossene Prompts zu zählen kann Aktivität belohnen, ohne zu zeigen, ob sich das Produkt tatsächlich verbessert hat.",
+      "q": "Wie kann ein Unternehmen messen, ob KI seinen Entwicklern hilft?"
+    }
+  ],
+  "heading": "Kann KI Entwickler ersetzen? Was sich über das Schreiben von Code hinaus ändert",
+  "internalLinks": [
+    {
+      "label": "Checkliste für den Launch einer KI-gebauten App",
+      "to": "/blog/ai-built-app-launch-checklist"
+    },
+    { "label": "Entwicklungsdienstleistungen", "to": "/services" }
+  ],
+  "intro": "KI kann nützlichen Code produzieren. Verlässliche Software auszuliefern erfordert außerdem Anforderungen, Architektur, Tests, Bereitstellung und Verantwortung für das Ergebnis.",
+  "keyTakeaways": [
+    "Bewerten Sie abgeschlossene, verlässliche Arbeit statt der Menge generierten Codes.",
+    "Verwenden Sie explizite Akzeptanzkriterien und kleine Änderungen, um KI-Ergebnisse überprüfbar zu machen.",
+    "Behalten Sie einen benannten Verantwortlichen für Bereitstellung, Vorfälle und Wartung."
+  ],
+  "kind": "article",
+  "nav": "Kann KI Entwickler ersetzen?",
+  "path": "/blog/can-ai-replace-developers",
+  "sections": [
+    {
+      "heading": "KI verändert die Arbeit, aber Code ist nur ein Ergebnis",
+      "paragraphs": [
+        "KI kann helfen, eine Komponente zu entwerfen, unbekannten Code zu erklären, eine Migration vorzuschlagen oder eine erste Implementierung aus einem Briefing zu erstellen. Das sind nützliche Fähigkeiten. Sie beantworten für sich allein nicht, ob die Funktion das richtige Problem löst, sensible Daten korrekt behandelt oder nach der nächsten Änderung wartbar bleibt.",
+        "Die bessere Frage für ein Unternehmen ist, welche Arbeit es delegieren kann, während es das Ergebnis weiterhin überprüft. Die Rolle eines Entwicklers kann sich dahin verschieben, Einschränkungen zu spezifizieren, vorgeschlagene Änderungen zu überprüfen und Fehler zu diagnostizieren. Wie weit diese Verschiebung geht, hängt vom System, vom Team und von den Kosten ab, etwas falsch zu machen."
+      ]
+    },
+    {
+      "heading": "Eine Funktionsanfrage enthält Entscheidungen, die ein Prompt verbergen kann",
+      "paragraphs": [
+        "Betrachten Sie ein Buchungsformular. Eine generierte Oberfläche könnte einen Namen, eine E-Mail und eine bevorzugte Zeit erfassen. Das Produkt braucht trotzdem Entscheidungen über Zeitzonen, nicht verfügbare Slots, doppelte Anfragen, Stornierungsregeln und was geschieht, wenn ein E-Mail- oder Kalenderdienst nicht verfügbar ist.",
+        "Schreiben Sie diese Entscheidungen als Akzeptanzkriterien auf, bevor Sie um die Implementierung bitten. Zum Beispiel: Dieselbe Anfrage zweimal einzureichen darf nicht zwei Termine erzeugen, und ein nicht verfügbarer Slot muss eine nützliche Antwort hervorbringen. Konkrete Fälle decken Lücken auf, die ein Screenshot oder eine Happy-Path-Demonstration verbergen kann. Sie geben einem Prüfer auch etwas Konkretes zu bewerten."
+      ]
+    },
+    {
+      "bullets": [
+        "Halten Sie Änderungen klein genug für eine sinnvolle Überprüfung.",
+        "Verwenden Sie repräsentative Testdaten, ohne Kundengeheimnisse offenzulegen.",
+        "Prüfen Sie das bereitgestellte Verhalten ebenso wie den lokalen Build."
+      ],
+      "heading": "Nutzen Sie KI dort, wo Feedback kurz und Nachweise verfügbar sind",
+      "paragraphs": [
+        "Kleine, begrenzte Änderungen sind leichter zu prüfen als eine große generierte Anwendung. Geben Sie dem Assistenten die relevanten Dateien, bestehende Konventionen und ein präzises Ergebnis. Bitten Sie ihn, Annahmen zu erklären, überprüfen Sie dann den Patch und führen Sie Prüfungen aus, die das Verhalten ausüben, einschließlich Fehlerpfaden.",
+        "Nützliche Arbeit umfasst, eine bestehende Schnittstelle zu dokumentieren, einen Fehler nachzuverfolgen, ein begrenztes Refactoring zu entwerfen oder Tests für einen bekannten Randfall vorzuschlagen. Die Aufgabe wird riskanter, wenn niemand die generierten Abhängigkeiten, Berechtigungen oder die Infrastruktur versteht. Schnellere Ergebnisse sind nur wertvoll, wenn das Team noch erklären kann, was es ausgeliefert hat."
+      ]
+    },
+    {
+      "heading": "Lesen Sie Produktivitätsforschung, ohne sie in eine Ersetzungsbehauptung zu verwandeln",
+      "paragraphs": [
+        "DORAs Forschung von 2025 beschreibt KI als Verstärker der bestehenden Stärken und Schwächen einer Organisation. Das stützt eine praktische Interpretation: Teams brauchen klare Prozesse und Feedbackschleifen, um Unterstützung in verlässliche Lieferung zu verwandeln. Sie belegt nicht, dass jedes Team schneller wird oder dass ein bestimmter Job verschwindet.",
+        "Messen Sie Ihren eigenen Workflow. Erfassen Sie die Zeit von einer klaren Anfrage bis zu einer akzeptierten Änderung, die Menge an Nacharbeit, nach der Veröffentlichung gefundene Fehler und den Aufwand, das Ergebnis zu warten. Vergleichen Sie ähnliche Aufgaben. Generierte Zeilen oder abgeschlossene Prompts zu zählen kann Aktivität belohnen, ohne zu zeigen, ob sich das Produkt verbessert hat."
+      ]
+    },
+    {
+      "heading": "Die Produktion braucht weiterhin einen verantwortlichen Eigentümer",
+      "paragraphs": [
+        "Jemand muss entscheiden, welche Änderungen Kunden erreichen, überwachen, ob sie funktionieren, und reagieren, wenn eine Integration bricht. Dieser Eigentümer mag KI ausgiebig nutzen, aber die Verantwortung ist trotzdem konkret: den Dienst wiederherstellen, Daten schützen und erklären, was sich geändert hat.",
+        "Bevor Sie ein KI-unterstütztes Projekt starten, identifizieren Sie, wer den Bereitstellungszugang hält, wie Backups und Rollback funktionieren und wo Betriebsanleitungen liegen. Erfassen Sie auch die Abhängigkeiten und wie sie zu aktualisieren sind. Wenn niemand diese Fragen beantworten kann, ist die unmittelbare Lücke die betriebliche Verantwortung, unabhängig davon, wer oder was den Code geschrieben hat."
+      ]
+    },
+    {
+      "heading": "Wählen Sie ein Zusammenarbeitsmodell, das zum Risiko passt",
+      "paragraphs": [
+        "Für einen Prototyp mag ein Gründer sich wohlfühlen, KI zu nutzen, um eine Idee zu erkunden und das Ergebnis später zu verwerfen. Für eine kundenorientierte Anwendung kombinieren Sie Implementierungsunterstützung mit einem Prüfer, der das System versteht. Für Änderungen, die Geld, Zugang oder wichtige Datensätze betreffen, verwenden Sie einen bewussteren Freigabe- und Verifizierungsprozess.",
+        "KI kann den für bestimmte Aufgaben erforderlichen Aufwand reduzieren und verändern, wofür Teams einstellen. Ein stärkeres Einstellungs- oder Outsourcing-Briefing fragt daher neben Programmierfähigkeit nach Nachweisen für Problemlösung, Tests und Wartung. Kaufen Sie ein Ergebnis mit einem klaren Verantwortlichen, statt anzunehmen, ein Tool lasse diese Verantwortlichkeiten verschwinden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://dora.dev/research/2025/dora-report/",
+      "label": "DORA: 2025 State of AI-assisted Software Development"
+    }
+  ],
+  "title": "Kann KI Entwickler ersetzen? Code vs. Produktverantwortung",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,104 @@
+{
+  "cta": {
+    "body": "Wij kunnen helpen een prototype te beoordelen, productievereisten te definiëren en het werk te plannen dat nodig is voor een onderhoudbare lancering.",
+    "title": "Bekijk het product achter de gegenereerde code"
+  },
+  "description": "Bekijk welke ontwikkeltaken AI kan versnellen en waarom vereisten, review, beveiliging, testen en productie-eigenaarschap nog steeds de softwarekwaliteit bepalen.",
+  "faqs": [
+    {
+      "a": "Vaak wel, ja. Houd de scope duidelijk en beoordeel het extra engineering- en operationele werk voordat u het als een productiesysteem behandelt.",
+      "q": "Kan een niet-ontwikkelaar met AI een prototype bouwen?"
+    },
+    {
+      "a": "Leer code lezen, debuggen, gegevens modelleren, nuttige tests schrijven en afwegingen uitleggen. Deze vaardigheden helpen u gegenereerd werk te evalueren en oordeelsvermogen te ontwikkelen.",
+      "q": "Wat moeten junior ontwikkelaars leren?"
+    },
+    {
+      "a": "AI kan componenten opstellen, onbekende code uitleggen, migraties voorstellen en eerste implementaties maken op basis van een briefing. Het beslist op zichzelf niet of een functie het juiste probleem oplost, gevoelige gegevens correct verwerkt of onderhoudbaar blijft. De rol van een ontwikkelaar kan verschuiven naar het specificeren van beperkingen, het beoordelen van wijzigingen en het diagnosticeren van storingen, en hoe ver dat gaat hangt af van het systeem, het team en de kosten van een fout.",
+      "q": "Kan AI softwareontwikkelaars vervangen?"
+    },
+    {
+      "a": "Niet op de manier die de vraag suggereert. Het onderzoek van DORA uit 2025 beschrijft AI als een versterker van de bestaande sterke en zwakke punten van een organisatie, wat betekent dat teams duidelijke processen en feedbackloops nodig hebben om assistentie om te zetten in betrouwbare levering. Het stelt niet vast dat elk team sneller wordt of dat een bepaalde baan verdwijnt.",
+      "q": "Toont onderzoek aan dat AI ontwikkelaars zal vervangen?"
+    },
+    {
+      "a": "Meet uw eigen workflow op vergelijkbare taken. Leg de tijd vast van een duidelijke aanvraag tot een geaccepteerde wijziging, de hoeveelheid herwerk, defecten die na release worden gevonden en de inspanning die nodig is om het resultaat te onderhouden. Het tellen van gegenereerde coderegels of voltooide prompts kan activiteit belonen zonder te laten zien of het product daadwerkelijk is verbeterd.",
+      "q": "Hoe kan een bedrijf meten of AI zijn ontwikkelaars helpt?"
+    }
+  ],
+  "heading": "Kan AI ontwikkelaars vervangen? Wat er verandert voorbij het schrijven van code",
+  "internalLinks": [
+    {
+      "label": "Checklist voor de lancering van een met AI gebouwde app",
+      "to": "/blog/ai-built-app-launch-checklist"
+    },
+    { "label": "Ontwikkeldiensten", "to": "/services" }
+  ],
+  "intro": "AI kan nuttige code produceren. Betrouwbare software leveren vereist ook vereisten, architectuur, testen, deployment en eigenaarschap van het resultaat.",
+  "keyTakeaways": [
+    "Evalueer voltooid, betrouwbaar werk in plaats van het volume aan gegenereerde code.",
+    "Gebruik expliciete acceptatiecriteria en kleine wijzigingen om AI-output beoordeelbaar te maken.",
+    "Houd een benoemde eigenaar voor deployment, incidenten en onderhoud."
+  ],
+  "kind": "article",
+  "nav": "Kan AI ontwikkelaars vervangen?",
+  "path": "/blog/can-ai-replace-developers",
+  "sections": [
+    {
+      "heading": "AI verandert het werk, maar code is slechts één output",
+      "paragraphs": [
+        "AI kan helpen een component op te stellen, onbekende code uit te leggen, een migratie voor te stellen of een eerste implementatie te maken op basis van een briefing. Dat zijn nuttige mogelijkheden. Ze beantwoorden op zichzelf niet of de functie het juiste probleem oplost, gevoelige gegevens correct verwerkt of onderhoudbaar blijft na de volgende wijziging.",
+        "De betere vraag voor een bedrijf is welk werk het kan delegeren terwijl het de uitkomst nog steeds verifieert. De rol van een ontwikkelaar kan verschuiven naar het specificeren van beperkingen, het beoordelen van voorgestelde wijzigingen en het diagnosticeren van storingen. Hoe ver die verschuiving gaat, hangt af van het systeem, het team en de kosten van een fout."
+      ]
+    },
+    {
+      "heading": "Een functieaanvraag bevat beslissingen die een prompt kan verbergen",
+      "paragraphs": [
+        "Neem een boekingsformulier. Een gegenereerde interface kan een naam, e-mail en voorkeurstijd verzamelen. Het product heeft nog steeds beslissingen nodig over tijdzones, niet-beschikbare tijdslots, dubbele aanvragen, annuleringsregels en wat er gebeurt wanneer een e-mail- of agendadienst niet beschikbaar is.",
+        "Schrijf deze beslissingen als acceptatiecriteria voordat u om implementatie vraagt. Bijvoorbeeld: dezelfde aanvraag twee keer indienen mag geen twee afspraken creëren, en een niet-beschikbaar tijdslot moet een nuttig antwoord opleveren. Concrete gevallen leggen gaten bloot die een screenshot of een happy-path-demonstratie kan verbergen. Ze geven een reviewer ook iets specifieks om te evalueren."
+      ]
+    },
+    {
+      "bullets": [
+        "Houd wijzigingen klein genoeg voor een zinvolle review.",
+        "Gebruik representatieve testgegevens zonder klantgeheimen bloot te stellen.",
+        "Controleer het gedeployde gedrag net zo goed als de lokale build."
+      ],
+      "heading": "Gebruik AI waar feedback kort is en bewijs beschikbaar is",
+      "paragraphs": [
+        "Kleine, afgebakende wijzigingen zijn gemakkelijker te inspecteren dan een grote gegenereerde applicatie. Geef de assistent de relevante bestanden, bestaande conventies en een precieze uitkomst. Vraag hem aannames uit te leggen, beoordeel vervolgens de patch en voer controles uit die gedrag testen, inclusief faalpaden.",
+        "Nuttig werk omvat het documenteren van een bestaande interface, het traceren van een fout, het opstellen van een beperkte refactor of het voorstellen van tests voor een bekende edge case. De taak wordt riskanter wanneer niemand de gegenereerde afhankelijkheden, machtigingen of infrastructuur begrijpt. Snellere output is alleen waardevol als het team nog steeds kan uitleggen wat het heeft opgeleverd."
+      ]
+    },
+    {
+      "heading": "Lees productiviteitsonderzoek zonder er een vervangingsclaim van te maken",
+      "paragraphs": [
+        "Het onderzoek van DORA uit 2025 beschrijft AI als een versterker van de bestaande sterke en zwakke punten van een organisatie. Dat ondersteunt een praktische interpretatie: teams hebben duidelijke processen en feedbackloops nodig om assistentie om te zetten in betrouwbare levering. Het stelt niet vast dat elk team sneller wordt of dat een bepaalde baan verdwijnt.",
+        "Meet uw eigen workflow. Leg de tijd vast van een duidelijke aanvraag tot een geaccepteerde wijziging, de hoeveelheid herwerk, defecten die na release worden gevonden en de inspanning die nodig is om het resultaat te onderhouden. Vergelijk vergelijkbare taken. Het tellen van gegenereerde regels of voltooide prompts kan activiteit belonen zonder te onthullen of het product is verbeterd."
+      ]
+    },
+    {
+      "heading": "Productie heeft nog steeds een verantwoordelijke eigenaar nodig",
+      "paragraphs": [
+        "Iemand moet beslissen welke wijzigingen klanten bereiken, monitoren of ze werken en reageren wanneer een integratie breekt. Die eigenaar kan AI uitgebreid gebruiken, maar de verantwoordelijkheid blijft concreet: de dienst herstellen, gegevens beschermen en uitleggen wat er is veranderd.",
+        "Identificeer vóór de lancering van een AI-ondersteund project wie de deploymenttoegang heeft, hoe back-ups en rollback werken en waar de operationele instructies staan. Leg ook de afhankelijkheden vast en hoe u ze bijwerkt. Als niemand die vragen kan beantwoorden, is het directe gat operationeel eigenaarschap, ongeacht wie of wat de code schreef."
+      ]
+    },
+    {
+      "heading": "Kies een samenwerkingsmodel dat past bij het risico",
+      "paragraphs": [
+        "Voor een prototype kan een oprichter het prettig vinden om AI te gebruiken om een idee te verkennen en het resultaat later weg te gooien. Voor een klantgerichte applicatie combineert u implementatie-assistentie met een reviewer die het systeem begrijpt. Voor wijzigingen waarbij geld, toegang of belangrijke records betrokken zijn, gebruikt u een zorgvuldiger goedkeurings- en verificatieproces.",
+        "AI kan de inspanning voor bepaalde taken verminderen en veranderen waarvoor teams aannemen. Een sterkere aanname- of uitbestedingsbriefing vraagt daarom om bewijs van probleemoplossing, testen en onderhoud, naast programmeervaardigheid. Koop een uitkomst met een duidelijke eigenaar, in plaats van aan te nemen dat een tool die verantwoordelijkheden laat verdwijnen."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://dora.dev/research/2025/dora-report/",
+      "label": "DORA: 2025 State of AI-assisted Software Development"
+    }
+  ],
+  "title": "Kan AI ontwikkelaars vervangen? Code versus producteigenaarschap",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,291 @@
+{
+  "cta": {
+    "body": "Senden Sie uns Ihre App-Liste und eine kurze Beschreibung des Workflows. Wir sagen Ihnen, ob Flow, Functions, eine öffentliche App oder ein maßgeschneiderter Bau der billigste Weg ist, ihn über drei Jahre abzudecken.",
+    "title": "Zahlen Sie für mehrere Apps, die ein Problem halb lösen?"
+  },
+  "description": "Wann eine individuelle Shopify-App das Zahlen für öffentliche Apps schlägt: Zeichen, dass Sie eine brauchen, Gesamtbetriebskosten, häufige Anwendungsfälle und Alternativen wie Functions.",
+  "faqs": [
+    {
+      "a": "Eine individuelle App ist eine App, die exklusiv für Ihren Store gebaut wurde, anders als eine öffentliche App, die für viele Händler gebaut ist. Sie wird über einen Link installiert statt über den Shopify App Store, durchläuft nicht Shopifys App-Prüfung und kann nur an einen einzelnen Store oder an Stores in derselben Plus-Organisation verteilt werden. Neue individuelle Apps werden in Shopifys Dev Dashboard erstellt.",
+      "q": "Was ist eine individuelle App auf Shopify?"
+    },
+    {
+      "a": "Es hängt von den Integrationen, dem Datenvolumen und den beteiligten Geschäftsregeln ab, also vergleichen Sie die Gesamtbetriebskosten statt nur das Bauangebot. Addieren Sie Baukosten, Hosting und Wartung über zwei oder drei Jahre, einschließlich API-Versionsprüfungen, denn Shopify veröffentlicht jedes Quartal eine neue Version. Vergleichen Sie das dann mit den Abonnements und der Mitarbeiterzeit, die die App ersetzen würde.",
+      "q": "Wie viel kostet eine individuelle Shopify-App?"
+    },
+    {
+      "a": "Nein. Shopifys Vertriebsdokumentation sagt, dass Apps mit individuellem Vertrieb keine App-Prüfung brauchen, während öffentliche Apps sie brauchen. Das macht individuelle Apps schneller zu starten, aber die Sicherheitsprüfung wird Ihre Verantwortung. Prüfen Sie die Zugriffsbereiche, die die App anfordert, wo Anmeldedaten gespeichert werden und wer Änderungen bereitstellen kann, bevor Sie sie auf Ihrem Live-Store installieren.",
+      "q": "Brauchen individuelle Apps eine Shopify-Freigabe?"
+    },
+    {
+      "a": "Manchmal. Es funktioniert am besten, wenn die Apps sich um einen Workflow überschneiden, etwa Auftragsweiterleitung oder Reporting, und Sie ein Verhalten brauchen, das keine von ihnen bietet. Es funktioniert schlecht für breite Storefront-Funktionen wie Bewertungen oder Treueprogramme, wo Anbieter die Kosten über viele Stores verteilen. Prüfen Sie auch Ihren Plan: Nur Shopify-Plus-Stores können individuelle Apps nutzen, die Shopify Function APIs enthalten.",
+      "q": "Kann eine individuelle App mehrere kostenpflichtige Apps ersetzen?"
+    },
+    {
+      "a": "Sie tun es, über Ihren Entwickler oder Ihr internes Team. Shopify unterstützt jede API-Version mindestens 12 Monate und veröffentlicht jedes Quartal eine neue, also muss jemand die App gegen neue Versionen prüfen und alles reparieren, was sich ändert. Vereinbaren Sie vor dem Launch einen Wartungs-Retainer oder eine jährliche Prüfung und bewahren Sie Dokumentation auf, damit ein anderer Entwickler übernehmen könnte.",
+      "q": "Wer wartet eine individuelle App nach dem Launch?"
+    }
+  ],
+  "heading": "Individuelle Shopify-App vs. öffentliche App: Wann Sie Ihre eigene bauen",
+  "internalLinks": [
+    { "label": "Sätze für Shopify-Entwickler", "to": "/blog/shopify-developer-rates" },
+    {
+      "label": "Übrig gebliebenen Shopify-App-Code entfernen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "Shopify INP und Core Web Vitals", "to": "/blog/shopify-inp-core-web-vitals" },
+    {
+      "label": "Kosten der individuellen Web-App-Entwicklung in Pakistan",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    {
+      "label": "Maßgeschneiderte Plattformen und Apps",
+      "to": "/services/custom-platforms-and-apps"
+    }
+  ],
+  "intro": "Wann eine individuelle Shopify-App das Zahlen für öffentliche Apps schlägt, welche Zeichen darauf hindeuten, dass Sie eine brauchen, die Gesamtbetriebskosten, häufige Anwendungsfälle und Alternativen wie Functions.",
+  "keyTakeaways": [
+    "Eine öffentliche App ist für viele Stores gebaut, besteht Shopifys App-Prüfung und wird aus dem Shopify App Store installiert. Eine individuelle App ist für einen Store gebaut, oder Stores in einer Plus-Organisation, und überspringt die App-Prüfung.",
+    "Bauen Sie individuell, wenn Ihr Workflow spezifisch für Ihr Unternehmen ist, etwa eine ERP- oder Kurier-Synchronisierung, oder wenn mehrere kostenpflichtige Apps sich überschneiden, um ein Problem halb zu lösen.",
+    "Prüfen Sie zuerst Shopify Functions, Checkout-Erweiterungen und Shopify Flow. Beachten Sie, dass nur Shopify-Plus-Stores individuelle Apps nutzen können, die Function APIs enthalten.",
+    "Vergleichen Sie die Gesamtbetriebskosten über zwei oder drei Jahre: Abonnements auf der einen Seite; Bau, Hosting und Wartung auf der anderen. Shopify liefert jedes Quartal eine neue API-Version, und jemand muss die App aktuell halten.",
+    "Besitzen Sie die App: Halten Sie Code, Hosting und Entwickler-Dashboard unter den Konten Ihres Unternehmens und fordern Sie nur die Zugriffsbereiche an, die die App braucht."
+  ],
+  "keywords": [
+    "individuelle Shopify-App vs. öffentliche App",
+    "Kosten der Entwicklung einer individuellen Shopify-App",
+    "eine Shopify-App für meinen Store bauen",
+    "Shopify private App",
+    "Shopify Functions individuelle Logik",
+    "mehrere Shopify-Apps ersetzen"
+  ],
+  "kind": "article",
+  "nav": "Individuelle Shopify-App vs. öffentliche App",
+  "path": "/blog/custom-shopify-app-vs-public-app",
+  "sections": [
+    {
+      "definition": "Eine öffentliche App ist für viele Stores gebaut, besteht Shopifys App-Prüfung und wird aus dem Shopify App Store installiert. Eine individuelle App ist für einen Store gebaut, oder für Stores in einer Plus-Organisation, überspringt die App-Prüfung und kann nicht über Shopifys App-Abrechnung abrechnen. Wählen Sie individuell, wenn Ihr Workflow spezifisch für Ihr Unternehmen ist.",
+      "heading": "Was ist der Unterschied zwischen einer individuellen Shopify-App und einer öffentlichen App?",
+      "paragraphs": [
+        "Der alte Begriff ‚private App‘ taucht in Suchen immer noch auf. Heute beschreibt Shopifys [Hilfeseite zu individuellen Apps](https://help.shopify.com/en/manual/apps/app-types/custom-apps) eine individuelle App als eine, die Sie oder ein Entwickler exklusiv für Ihren Store bauen. Neue individuelle Apps werden in Shopifys Dev Dashboard erstellt und verwaltet. Ältere individuelle Apps, die vor dem 1. Januar 2026 in der Shopify-Verwaltung erstellt wurden, können weiterhin aus der Verwaltung verwaltet werden.",
+        "Shopifys [Dokumentation zum App-Vertrieb](https://shopify.dev/docs/apps/launch/distribution) fügt zwei Details hinzu, die für die Planung zählen. Individueller Vertrieb deckt einen einzelnen Store oder mehrere Stores in derselben Plus-Organisation ab, und Sie können die Vertriebsmethode einer App nicht ändern, nachdem Sie sie gewählt haben. Individuelle Apps können Händler auch nicht über Shopifys App-Abrechnungssystem abrechnen, was keine Rolle spielt, wenn der Händler derjenige ist, der für den Bau zahlt."
+      ],
+      "table": {
+        "caption": "Öffentliche vs. individuelle Shopify-Apps (Stand September 2026)",
+        "headers": ["Frage", "Öffentliche App", "Individuelle App"],
+        "rows": [
+          ["Gebaut für", "Viele Händler", "Ihr Store oder Stores in einer Plus-Organisation"],
+          ["Shopify App-Prüfung", "Erforderlich, gelistet oder ungelistet", "Nicht erforderlich"],
+          [
+            "Woher sie installiert wird",
+            "Shopify App Store oder ein direkter Link",
+            "Ein Installationslink vom Entwickler"
+          ],
+          [
+            "Wie Sie zahlen",
+            "Monatliches Abonnement oder Nutzungsgebühren",
+            "Baukosten plus Hosting und Wartung"
+          ],
+          ["Wer die Roadmap entscheidet", "Der App-Anbieter", "Sie"],
+          ["Wer API-Updates erledigt", "Der App-Anbieter", "Sie oder Ihr Entwickler"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Sie zahlen für mehrere Apps, die sich überschneiden, und keine erledigt den ganzen Auftrag.",
+        "Mitarbeiter kopieren Daten jeden Tag von Hand zwischen Shopify und einem anderen System.",
+        "Ihr Prozess hängt von Geschäftsregeln ab, die keine öffentliche App unterstützt, etwa Freigabeschritte oder regionale Preislogik.",
+        "Eine öffentliche App braucht mehr Zugang zu Ihren Store-Daten, als Sie zu gewähren bereit sind.",
+        "Ein Integrationspartner, etwa ein Kurier- oder ERP-Anbieter, hat eine API, aber keine Shopify-App.",
+        "Sie brauchen Berichte, die Shopify-Daten mit Daten aus anderen Systemen kombinieren."
+      ],
+      "heading": "Zeichen, dass Sie eine individuelle App brauchen",
+      "paragraphs": [
+        "Individuelle Apps ergeben Sinn, wenn der Auftrag spezifisch dafür ist, wie Ihr Unternehmen läuft, keine häufige Storefront-Funktion. Ein Bewertungs-Widget ist ein gelöstes Problem. Bestand zwischen Shopify und dem Lagersystem zu synchronisieren, das Ihr Unternehmen vor zehn Jahren gewählt hat, ist es in der Regel nicht.",
+        "Ein schneller Test: Wenn Sie den Auftrag beschreiben können als ‚wenn das in Shopify geschieht, tu jenes in einem anderen System‘, ist es eine Integration, und Integrationen sind dort, wo individuelle Apps sich tendenziell zurückzahlen. Wenn die Beschreibung mit ‚auf der Produktseite‘ beginnt, suchen Sie zuerst nach einer öffentlichen App oder einem individuellen Theme-Abschnitt, denn Storefront-Funktionen sind im Theme billiger zu bauen."
+      ]
+    },
+    {
+      "bullets": [
+        "Wählen Sie eine öffentliche App, wenn die Funktion häufig ist: Bewertungen, Abonnements, Treue, E-Mail-Erfassung.",
+        "Wählen Sie eine öffentliche App, wenn Sie sie diesen Monat laufend brauchen, nicht nächstes Quartal.",
+        "Wählen Sie eine öffentliche App, wenn der Anbieter Theme-App-Erweiterungen unterstützt, sodass sie Blöcke hinzufügt statt Theme-Code zu bearbeiten.",
+        "Wählen Sie eine öffentliche App, wenn Sie keinen Entwickler auf Abruf haben, um individuellen Code zu warten."
+      ],
+      "heading": "Wann eine öffentliche App die klügere Wahl ist",
+      "paragraphs": [
+        "Für die meisten Storefront-Funktionen ist eine gut unterstützte öffentliche App billiger und sicherer als individueller Code. Der Anbieter verteilt Entwicklungs-, Sicherheits- und API-Upgrade-Kosten über viele Händler, und Sie erhalten Verbesserungen, für deren Bau Sie nicht gezahlt haben.",
+        "Öffentliche Apps haben jedoch Kosten, die nicht auf der Rechnung erscheinen. Jede kann Skripte zu Ihren Seiten hinzufügen, und manche hinterlassen Code, nachdem Sie sie deinstalliert haben. Wenn Ihr Store mehrere Apps durchlaufen hat, sehen Sie [wie übrig gebliebener Shopify-App-Code entfernt wird](/blog/remove-leftover-shopify-app-code), und prüfen Sie, was jede App zur Interaktionsverzögerung hinzufügt, mit unserem Leitfaden zu [Shopify INP und Core Web Vitals](/blog/shopify-inp-core-web-vitals)."
+      ]
+    },
+    {
+      "definition": "Bevor Sie eine vollständige individuelle App beauftragen, prüfen Sie, ob Shopifys eigene Erweiterungspunkte oder Flow-Automatisierungen den Bedarf abdecken; sie sind billiger zu bauen und zu warten.",
+      "heading": "Probieren Sie diese zuerst: Shopify Functions, Checkout-Erweiterungen und Flow",
+      "paragraphs": [
+        "Shopify hat viel individuelle Logik in unterstützte Erweiterungspunkte verlagert. Laut Shopifys [Functions-Dokumentation](https://shopify.dev/docs/apps/build/functions) passen Functions Backend-Logik an, etwa Rabatte, Zahlungs- und Lieferoptionen, Warenkorb- und Checkout-Validierung, Auftragsweiterleitung und Bundles. Es gibt eine wichtige Plan-Grenze: Nur Stores auf einem Shopify-Plus-Plan können individuelle Apps nutzen, die Function APIs enthalten, obwohl öffentliche Apps mit Functions auf allen Plänen funktionieren.",
+        "[Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) ist eine kostenlose App auf den Plänen Basic, Grow, Advanced und Plus. Es beobachtet Store-Ereignisse und führt Aktionen aus, wenn Bedingungen erfüllt sind, etwa Bestellungen mit hohem Risiko zu kennzeichnen oder Mitarbeiter zu alarmieren, wenn der Bestand niedrig wird. Stores auf Grow, Advanced und Plus können seine Aktion „HTTP-Anfrage senden“ nutzen, die die API eines anderen Systems aufrufen kann, und das deckt manche Integrationen ab, von denen Menschen annehmen, sie bräuchten eine individuelle App.",
+        "Checkout ist der dritte Ort, an dem Sie schauen sollten. [Checkout-UI-Erweiterungen](https://shopify.dev/docs/api/checkout-ui-extensions) lassen Apps Inhalte und Felder zum Checkout hinzufügen, aber Shopify begrenzt Erweiterungen auf den Informations-, Versand- und Zahlungsschritten auf Plus-Stores. Wenn Ihre Idee davon abhängt, diese Schritte zu ändern, und Sie nicht auf Plus sind, überdenken Sie die Idee, bevor Sie die App umreißen."
+      ],
+      "table": {
+        "caption": "Shopify-Erweiterungsoptionen und Plan-Hinweise (Stand September 2026)",
+        "headers": ["Option", "Was sie erledigt", "Plan-Hinweise"],
+        "rows": [
+          [
+            "Shopify Flow",
+            "Ereignisbasierte Automatisierungen: Kennzeichnung, Benachrichtigungen, einfache Integrationen",
+            "Kostenlos auf Basic, Grow, Advanced und Plus; HTTP-Anfrage senden auf Grow und darüber"
+          ],
+          [
+            "Shopify Functions",
+            "Backend-Logik für Rabatte, Lieferung, Zahlungen, Validierung, Bundles",
+            "Individuelle Apps mit Functions erfordern Plus; öffentliche Apps mit Functions funktionieren auf allen Plänen"
+          ],
+          [
+            "Checkout-UI-Erweiterungen",
+            "Individuelle Inhalte und Felder im Checkout",
+            "Informations-, Versand- und Zahlungsschritte sind nur Plus"
+          ],
+          [
+            "Individuelle App",
+            "Integrationen, Admin-Tools, Berichte, Datensynchronisierung",
+            "Function APIs in einer individuellen App brauchen Plus"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Was kostet es wirklich, eine individuelle Shopify-App zu besitzen?",
+      "paragraphs": [
+        "Das Bauangebot ist der kleinste Teil der Entscheidung. Eine individuelle App hat laufende Kosten, und die vorhersehbarste ist Shopifys Veröffentlichungsplan. Shopifys [Dokumentation zur API-Versionierung](https://shopify.dev/docs/api/usage/versioning) sagt, eine neue API-Version erscheint alle drei Monate, jede stabile Version wird mindestens 12 Monate unterstützt, und aufeinanderfolgende Versionen überschneiden sich um mindestens neun Monate. Wenn eine App eine Version aufruft, die nicht mehr verfügbar ist, fällt Shopify auf die älteste unterstützte Version vor, was das Verhalten ohne Warnung ändern kann. Budgetieren Sie eine Prüfung mindestens einmal im Jahr und kleine Änderungen öfter.",
+        "Neue Integrationen sollten die GraphQL Admin API verwenden. Shopifys [REST Admin API](https://shopify.dev/docs/api/admin-rest) ist seit dem 1. Oktober 2024 eine Legacy-API, also fügt ein Entwickler, der REST für neue Arbeit vorschlägt, am ersten Tag Wartungsschulden hinzu.",
+        "Verwenden Sie das Arbeitsblatt unten und tragen Sie Ihre eigenen Zahlen ein. Nur als veranschaulichendes Beispiel: Drei sich überschneidende Apps zu $50, $100 und $150 im Monat summieren sich auf $300 im Monat, oder $10,800 über drei Jahre. Eine individuelle App, die sie ersetzt, muss darunter liegen, sobald Sie ihre Baukosten, ihr Hosting und drei Jahre Wartung hinzufügen, oder etwas liefern, was die Apps nicht können, etwa Stunden manueller Arbeit jede Woche zu beseitigen."
+      ],
+      "table": {
+        "caption": "Arbeitsblatt zu den Gesamtbetriebskosten (Dreijahres-Ansicht)",
+        "headers": ["Kostenzeile", "Öffentliche Apps", "Individuelle App"],
+        "rows": [
+          ["Vorab", "Einrichtungs- und Konfigurationszeit", "Entdeckung, Design und Bau"],
+          [
+            "Monatlich",
+            "Abonnements und Nutzungsgebühren",
+            "Hosting, Überwachung und Fehlerprotokollierung"
+          ],
+          [
+            "Vierteljährlich",
+            "Keine direkt; der Anbieter erledigt API-Versionen",
+            "API-Versionsprüfung und Korrekturen"
+          ],
+          [
+            "Wenn sich Dinge ändern",
+            "Auf den Anbieter warten oder Apps wechseln",
+            "Ihren Entwickler zahlen, um es zu ändern"
+          ],
+          [
+            "Mitarbeiterzeit",
+            "Umgehungslösungen für fehlende Funktionen",
+            "Schulung und interner Support"
+          ],
+          [
+            "Austrittskosten",
+            "Übrig gebliebenen Code entfernen, Daten migrieren",
+            "Dokumentation und Übergabe, wenn Sie den Entwickler wechseln"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "ERP- und Bestandssynchronisierung: Bestellungen ans ERP schieben und Bestandsniveaus nach einem Zeitplan zurückholen.",
+        "Kurier- und 3PL-Integrationen: Sendungen bei einem regionalen Kurier buchen, der keine Shopify-App hat, und Sendungsnummern an Bestellungen zurückschreiben.",
+        "Preis- und Freigaberegeln: Logik für Handelskunden oder regionale Preislisten, die über Rabattcodes hinausgeht. Prüfen Sie zuerst Shopifys native B2B-Kataloge.",
+        "Finanz- und Steuerberichte: Exporte, formatiert für Ihren Buchhalter oder lokale Steuerrechnungsanforderungen.",
+        "Interne Admin-Tools: Massenbearbeitungen, Datenprüfungen oder Produktdaten-Anreicherung, die Ihr Team wöchentlich ausführt.",
+        "Datenpipelines: Bestell- und Kundendaten an ein Warehouse- oder BI-Tool senden."
+      ],
+      "heading": "Häufige Anwendungsfälle für individuelle Apps",
+      "paragraphs": [
+        "Die besten individuellen Apps ersetzen in der Regel manuelle Arbeit, die jeden Tag geschieht. Sie laufen tendenziell im Hintergrund, nicht auf Ihrer Storefront."
+      ]
+    },
+    {
+      "bullets": [
+        "Entdeckung: der Workflow als Schritte aufgeschrieben, die beteiligten Systeme und Beispieldaten von jedem.",
+        "Prototyp auf einem Entwicklungs-Store, mit Kopien echter Produkte und Bestellungen.",
+        "Fehlerbehandlung: Wiederholungen für fehlgeschlagene Aufrufe, ein Protokoll jeder Synchronisierung und Alarme an eine benannte Person.",
+        "Sichere Wiederholungen: Dieselbe Bestellung zweimal zu verarbeiten sollte nicht zwei Sendungen oder zwei Rechnungen erzeugen.",
+        "Gestufter Rollout: Beginnen Sie mit einer Teilmenge von Bestellungen oder einem Standort, bevor Sie alles umstellen.",
+        "Übergabe: Dokumentation, Anmeldedaten in Ihren Konten und ein Datum für die erste API-Versionsprüfung."
+      ],
+      "heading": "Wie ein Projekt für eine individuelle App aussieht",
+      "paragraphs": [
+        "Integrations-Apps scheitern auf leise Weise: eine Bestellung, die das ERP nie erreicht hat, ein Bestandsniveau, das an einem Sonntag aufhörte sich zu aktualisieren. Der Bauplan sollte ebenso viel Zeit damit verbringen, was geschieht, wenn etwas schiefgeht, wie mit dem Happy Path.",
+        "Ein sinnvolles Projekt läuft in Phasen, mit einer funktionierenden Version auf einem Entwicklungs-Store, bevor irgendetwas Live-Bestellungen berührt. Fragen Sie jeden Entwickler, den Sie in Betracht ziehen, wie er jede Phase unten handhabt und was Sie am Ende davon sehen und testen können werden."
+      ]
+    },
+    {
+      "bullets": [
+        "Code in einem Repository, das Ihrem Unternehmen gehört, mit dem Entwickler als Mitarbeiter hinzugefügt.",
+        "Hosting- und Domain-Konten auf den Namen Ihres Unternehmens.",
+        "API-Anmeldedaten, gespeichert in einem Secrets Manager, niemals in Code oder Chat-Nachrichten.",
+        "Zugriffsbereiche, im Briefing aufgelistet und bei der Übergabe überprüft.",
+        "Eine benannte Person, verantwortlich für API-Versionsprüfungen.",
+        "Schriftliche Dokumentation: was die App tut, wo sie läuft, wie sie erneut bereitzustellen ist."
+      ],
+      "callout": {
+        "body": "Wenn ein Kunde um eine individuelle App bittet, schreiben wir zuerst den Workflow als Schritte auf einer Seite auf: was ihn auslöst, welche Daten sich bewegen, wer das Ergebnis prüft. Manchmal zeigt diese Seite, dass Flow oder eine bestehende App den größten Teil abdecken kann, und der individuelle Teil schrumpft auf eine einzige Integration. Wenn wir bauen, enthält die Übergabe ein Runbook, das abdeckt, wie Anmeldedaten rotiert werden, wie erneut bereitzustellen ist und welche API-Version die App anzielt.",
+        "title": "Aus dem Studio"
+      },
+      "heading": "Eigentum, Sicherheit und Zugriffsbereiche",
+      "paragraphs": [
+        "Wer das Entwicklerkonto, das Code-Repository und das Hosting der App kontrolliert, kontrolliert die App. Setzen Sie alle drei von Tag eins an unter die Konten Ihres Unternehmens und geben Sie Ihrem Entwickler Zugang, statt umgekehrt.",
+        "Bitten Sie um den kleinsten Satz von Zugriffsbereichen, den die App braucht. Ein Bestellexport braucht keinen Schreibzugang zu Produkten. In Ihrer Shopify-Verwaltung können nur Personen mit der Berechtigung zur App-Entwicklung individuelle Apps erstellen oder verwalten, also prüfen Sie, wer sie hat."
+      ]
+    },
+    {
+      "bullets": [
+        "Das Problem in einem Absatz und seine Kosten heute in Mitarbeiterstunden oder Fehlern.",
+        "Die Apps, für die Sie jetzt zahlen, und was jede tut.",
+        "Zu verbindende Systeme, mit Links zu ihrer API-Dokumentation.",
+        "Daten, die sich bewegen, in welche Richtung und wie oft.",
+        "Ihr Shopify-Plan, denn Function APIs in individuellen Apps brauchen Plus.",
+        "Wem Code, Hosting und Entwicklerkonto gehören.",
+        "Wer die App nach dem Launch wartet, und das Budget dafür."
+      ],
+      "heading": "Ein Projekt für eine individuelle App umreißen: das Briefing, das Sie einem Entwickler senden",
+      "paragraphs": [
+        "Ein klares Briefing hält Schätzungen vergleichbar und stoppt Scope Creep. Senden Sie dasselbe an jeden Entwickler, mit dem Sie sprechen, und bitten Sie jeden um eine Schätzung nach Positionen plus ihre Ansicht, ob Flow, Functions oder eine bestehende App einen Teil des Baus ersetzen könnte. Wie verschiedene Anbieter diese Arbeit bepreisen, sehen Sie in [Sätze für Shopify-Entwickler](/blog/shopify-developer-rates).",
+        "Pixel2Tech baut store-spezifische Integrationen und interne Tools über unseren [Service für maßgeschneiderte Plattformen und Apps](/services/custom-platforms-and-apps). Die Checkliste unten funktioniert mit jedem Entwickler."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/apps/app-types/custom-apps",
+      "label": "Shopify Help Center — Individuelle Apps"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/launch/distribution",
+      "label": "Shopify.dev — App-Vertrieb"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/usage/versioning",
+      "label": "Shopify.dev — API-Versionierung"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/functions",
+      "label": "Shopify.dev — Shopify Functions"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/shopify-flow",
+      "label": "Shopify Help Center — Shopify Flow"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/checkout-ui-extensions",
+      "label": "Shopify.dev — Checkout-UI-Erweiterungen"
+    }
+  ],
+  "title": "Individuelle Shopify-App vs. öffentliche App: Wann Sie Ihre eigene bauen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,336 @@
+{
+  "kind": "article",
+  "path": "/blog/compare-website-development-quotes",
+  "nav": "Cómo comparar presupuestos de desarrollo web",
+  "title": "Cómo comparar presupuestos de sitios web: un método línea por línea",
+  "description": "¿Tienes presupuestos de sitios web con precios muy distintos? Normaliza el alcance, compara línea por línea, detecta costes ocultos y puntúa cada agencia con una matriz.",
+  "heading": "Cómo comparar presupuestos de desarrollo web (manzanas con manzanas)",
+  "intro": "Una plantilla de brief, una tabla de comparación línea por línea, una visión de costes a tres años y una matriz de puntuación ponderada para juzgar propuestas de sitios web con precios muy distintos.",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine",
+  "disclosure": "Pixel2Tech es un estudio de diseño y desarrollo en Lahore, Pakistán, que trabaja con clientes en EE. UU., el Reino Unido y Europa, y ofrece los servicios de desarrollo de sitios web tratados aquí.",
+  "sections": [
+    {
+      "heading": "¿Cómo se comparan los presupuestos de desarrollo web?",
+      "definition": "Compara los presupuestos de sitios web haciendo que cada agencia presupueste el mismo alcance escrito, y después alinea las ofertas fase por fase: descubrimiento, diseño, construcción, contenido, migración SEO, accesibilidad, pruebas, lanzamiento y soporte. Añade tres años de costes recurrentes, comprueba las condiciones de propiedad y puntúa cada propuesta con criterios ponderados en lugar de elegir el total más bajo.",
+      "paragraphs": [
+        "Tres propuestas para el mismo sitio web pueden diferir varias veces, y nadie tiene que ser deshonesto para que eso ocurra. Cada agencia leyó el mismo correo corto y rellenó los huecos con sus propias suposiciones.",
+        "La solución es un proceso, no una negociación. Dale a todo el mundo el mismo brief, obliga a cada presupuesto a entrar en la misma estructura, añade los costes que aparecen después y puntúa lo que queda. Los pasos siguientes llevan una tarde y te evitan comparar un sitio de plantilla con una construcción personalizada como si fueran el mismo producto."
+      ]
+    },
+    {
+      "heading": "¿Por qué los presupuestos de sitios web son tan distintos?",
+      "definition": "Los presupuestos varían porque describen proyectos distintos, construidos por equipos distintos, con cantidades distintas de riesgo incluidas en el precio.",
+      "paragraphs": [
+        "Antes de juzgar cualquier cifra, averigua cuál de estas causas está detrás de la brecha:"
+      ],
+      "bullets": [
+        "Suposiciones de alcance: una agencia supuso un tema y tu texto existente; otra supuso un diseño personalizado y texto nuevo para cada página.",
+        "Equipo y proceso: una propuesta con talleres de descubrimiento, una fase de UX y pruebas formales cuesta más que una que va directa a construir.",
+        "Ubicación y gastos generales: las tarifas reflejan los costes laborales locales, los costes de oficina y cuánto del tiempo del equipo puede facturarse.",
+        "Margen de riesgo: un brief vago hace que las agencias cuidadosas añadan contingencia, y permite que las descuidadas presupuesten por debajo y recuperen la diferencia mediante solicitudes de cambio.",
+        "Exclusiones: el alojamiento, las licencias, la entrada de contenido, las redirecciones y la formación a menudo se quedan fuera sin decirlo."
+      ],
+      "subsections": [
+        {
+          "heading": "Qué suele significar una brecha grande",
+          "paragraphs": [
+            "Cuando un presupuesto está muy por debajo de los demás, suele ser una construcción con plantilla, un alcance más pequeño o un presupuesto que te deja a ti las partes difíciles (contenido, redirecciones, integraciones). Cuando uno está muy por encima, a menudo incluye estrategia, redacción o funcionalidad personalizada que los demás se saltaron. Ninguno es erróneo por sí solo. La brecha solo se vuelve útil cuando sabes qué líneas la causaron."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Normaliza primero el alcance: un brief de una página contra el que presupuesta cada agencia",
+      "definition": "Un brief compartido convierte tres suposiciones en tres precios para el mismo trabajo.",
+      "paragraphs": [
+        "Envía a cada agencia el mismo documento. No necesita ser largo; necesita responder a las preguntas que las agencias, si no, responden por ti. Copia esta plantilla y rellénala:"
+      ],
+      "bullets": [
+        "Empresa y objetivo: qué haces, para quién es el sitio y la acción o las dos acciones que un visitante debería hacer (llamar, reservar, pedir un presupuesto).",
+        "Sitio actual: URL, plataforma y qué le pasa, con tus propias palabras.",
+        "Mapa del sitio: cada página, agrupada por plantilla (inicio, servicio, ubicación, biografía, entrada de blog, contacto, página de destino).",
+        "Contenido: quién escribe el texto nuevo, quién suministra fotos y vídeo, y cuántas páginas y entradas existentes deben trasladarse.",
+        "Funcionalidad: formularios, reservas, pagos, búsqueda, áreas de miembros, más de un idioma.",
+        "Integraciones: CRM, marketing por correo, seguimiento de llamadas, chat, analítica.",
+        "Plataforma: obligatoria, preferida o abierta a recomendación.",
+        "Accesibilidad: WCAG 2.2 Nivel AA como objetivo.",
+        "Rendimiento: Core Web Vitals en el rango «bueno» de Google en móvil.",
+        "SEO: mantener los rankings durante el lanzamiento, con un mapa de URL y una redirección 301 para cada URL cambiada.",
+        "Propiedad: el dominio, el alojamiento, las cuentas de la plataforma y los derechos del código pertenecen a tu empresa.",
+        "Soporte: qué ayuda esperas después del lanzamiento y durante cuánto tiempo.",
+        "Rango de presupuesto y fecha límite."
+      ],
+      "subsections": [
+        {
+          "heading": "Por qué incluir un rango de presupuesto",
+          "paragraphs": [
+            "Los propietarios a menudo ocultan el presupuesto para ver quién llega más bajo. Eso suele salir mal: sin un rango, las agencias adivinan el nivel de acabado que esperas, y sus suposiciones separan aún más los presupuestos. Un rango permite que cada agencia te diga qué entregaría por ese dinero, lo cual es mucho más fácil de comparar.",
+            "Si aún no has fijado un presupuesto, nuestra guía sobre [costes de rediseño de sitios web](/blog/website-redesign-cost-small-business) recorre cada partida antes de que lleguen los presupuestos."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compara los presupuestos línea por línea, no total contra total",
+      "definition": "Pon las fases de cada presupuesto una junto a otra y marca cada línea como incluida, excluida o poco clara. Las líneas poco claras son donde se esconde la verdadera diferencia de precio.",
+      "paragraphs": [
+        "Usa esta tabla como plantilla. Todo lo que un presupuesto no indique va en la columna de la derecha como pregunta para esa agencia."
+      ],
+      "table": {
+        "caption": "Plantilla de comparación línea por línea",
+        "headers": ["Fase", "Qué indica un presupuesto completo", "Si falta, pregunta"],
+        "rows": [
+          [
+            "Descubrimiento",
+            "Llamadas o talleres, entregables como un mapa del sitio y un documento de requisitos, horas",
+            "¿Qué se decidirá antes de que empiece el diseño?"
+          ],
+          [
+            "Diseño",
+            "Número de plantillas, diseños móviles, rondas de revisión, entrega de archivos de diseño",
+            "¿Cuántas plantillas y cuántas rondas de cambios?"
+          ],
+          [
+            "Construcción",
+            "Plataforma, configuración del CMS, formularios, integraciones, comportamiento adaptable",
+            "¿Qué funciones son personalizadas y cuáles vienen de un tema o plugin?"
+          ],
+          [
+            "Contenido",
+            "Quién escribe, edita, sube y formatea; cuántas páginas se migran",
+            "¿Quién introduce el contenido en el CMS y está presupuestado?"
+          ],
+          [
+            "Migración SEO",
+            "Mapa de URL, redirecciones 301, títulos, metadescripciones, datos estructurados, mapa del sitio",
+            "¿Cada URL cambiada recibirá una redirección permanente?"
+          ],
+          [
+            "Accesibilidad",
+            "Estándar objetivo, método de prueba, todo lo excluido",
+            "¿Qué nivel WCAG y cómo lo probarás?"
+          ],
+          [
+            "QA y lanzamiento",
+            "Navegadores y dispositivos probados, pruebas de formularios, comprobaciones de analítica",
+            "¿Qué se prueba antes del lanzamiento y quién lo hace?"
+          ],
+          [
+            "Formación",
+            "Formación de editores, documentación escrita",
+            "¿Puede mi equipo añadir una página sin ti después?"
+          ],
+          [
+            "Soporte",
+            "Periodo de garantía, tiempos de respuesta, plan de cuidado mensual",
+            "¿Qué está cubierto gratis después del lanzamiento y durante cuánto tiempo?"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Añade los costes ocultos y recurrentes a lo largo de tres años",
+      "definition": "El coste total de propiedad es el precio de construcción más todo lo que pagarás por operar y cambiar el sitio. Tres años es una ventana práctica para comparar presupuestos.",
+      "paragraphs": [
+        "Los costes recurrentes rara vez aparecen en la primera página de una propuesta. Busca alojamiento, suscripciones a la plataforma, licencias de temas o plugins premium, un plan de mantenimiento o cuidado, y la tarifa por hora para solicitudes de cambio después del lanzamiento. Después comprueba a qué tarjeta se factura cada uno: una licencia o un plan de alojamiento pagado a través de la agencia es un coste, y también una dependencia si alguna vez cambias.",
+        "Ejemplo ilustrativo, con cifras inventadas: el presupuesto A es de $8,000 por la construcción más un plan de cuidado mensual de $150, lo que suma $13,400 en tres años. El presupuesto B es de $11,000 e incluye el primer año de soporte, y después $50 al mes, lo que suma $12,200. El presupuesto que parecía $3,000 más caro es $1,200 más barato en tres años.",
+        "Pregunta también cómo se facturan las solicitudes de cambio. Un precio fijo bajo con una tarifa cara por solicitudes de cambio cuesta más que un precio más alto con un alcance claro, una vez que llega la primera ronda de «pequeños retoques» después del lanzamiento."
+      ]
+    },
+    {
+      "heading": "Señales de calidad que importan más que el precio",
+      "definition": "La mejor señal temprana de un proyecto fluido es una agencia que hace preguntas específicas sobre tu empresa antes de presupuestar.",
+      "paragraphs": [
+        "El precio te dice lo que cuesta un proyecto. Estas señales te dicen si se terminará bien:"
+      ],
+      "bullets": [
+        "Portafolio relevante: sitios para empresas como la tuya, con enlaces en vivo que puedes probar en tu propio teléfono.",
+        "Referencias: un cliente anterior al que puedas llamar, idealmente uno cuyo proyecto terminó hace más de un año.",
+        "Quién hace el trabajo: roles con nombre, y si parte de él se subcontrata.",
+        "Objetivos de rendimiento medibles: los umbrales «buenos» de Core Web Vitals de Google son Largest Contentful Paint en 2.5 segundos, Interaction to Next Paint de 200 milisegundos o menos, y Cumulative Layout Shift de 0.1 o menos, medidos en el percentil 75 de las cargas de página.",
+        "Accesibilidad: un objetivo WCAG 2.2 AA declarado y un método de prueba, no solo un plugin.",
+        "Realismo en SEO: la guía de inicio de SEO de Google dice que algunos cambios surten efecto en unas horas mientras que otros pueden tardar varios meses, así que trata los rankings garantizados como una señal de advertencia.",
+        "Condiciones de propiedad: por escrito, antes de firmar."
+      ],
+      "subsections": [
+        {
+          "heading": "Lee la cláusula de propiedad con atención",
+          "paragraphs": [
+            "La [Circular 30](https://www.copyright.gov/circs/circ30.pdf) de la Oficina de Derechos de Autor de EE. UU. explica que una obra encargada solo cuenta como «obra creada por encargo» si entra en una de las nueve categorías enumeradas y ambas partes firman un acuerdo escrito que lo diga. Si no cumple alguno de esos requisitos, no es una obra creada por encargo.",
+            "Un sitio web no encaja obviamente en esas categorías, así que una frase de «obra por encargo» por sí sola puede no hacer lo que esperas. Pide una cláusula que asigne los derechos de autor del diseño y el código personalizados a tu empresa tras el pago final, y haz que un abogado la revise. Nuestra [lista de comprobación de propiedad del sitio web](/blog/website-ownership-checklist) cubre el lado de las cuentas de la propiedad."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Presupuestos locales frente a externos: cómo comparar con justicia",
+      "definition": "Compara un presupuesto externo con uno local por el coste total, incluido tu propio tiempo de gestión y el riesgo, no por la tarifa por hora.",
+      "paragraphs": [
+        "Los estudios externos suelen presupuestar menos porque sus costes laborales y generales son más bajos. Esa brecha es real, y también lo son los costes que asumes tú: coordinar entre zonas horarias, escribir briefs más claros y trabajar con un contrato a través de fronteras. Comprueba esto antes de comparar los totales:"
+      ],
+      "bullets": [
+        "Solapamiento de zonas horarias: cuántas horas laborables se solapan cada día y cuándo ocurrirán tus llamadas.",
+        "Comunicación: un responsable de proyecto con nombre, actualizaciones de estado escritas y un tablero de tareas compartido.",
+        "Estructura de pago: hitos vinculados a entregables que puedes ver, no al paso del tiempo.",
+        "Contrato: ley aplicable, asignación de propiedad intelectual y qué ocurre si alguna parte termina el proyecto antes de tiempo.",
+        "Cuentas: dominio, alojamiento y cuentas de plataforma creados a tu nombre desde el primer día.",
+        "Tu tiempo: una hora a la semana de tu tiempo de revisión durante tres meses forma parte del precio real."
+      ],
+      "subsections": [
+        {
+          "heading": "Dónde encajan bien los presupuestos externos",
+          "paragraphs": [
+            "Los equipos externos suelen funcionar mejor cuando el brief está escrito, las decisiones se toman según un calendario y el proyecto se divide en hitos con algo que revisar en cada uno. Si tu proceso depende de talleres presenciales largos y decisiones rápidas tomadas en la sala, da más peso a la comunicación en tu puntuación.",
+            "Para una mirada más larga sobre trabajar con un equipo en Pakistán, consulta nuestra guía sobre [externalizar el desarrollo web](/blog/how-to-outsource-web-development)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Una matriz de puntuación ponderada que puedes copiar",
+      "definition": "Puntúa cada propuesta de 1 a 5 en cada criterio, multiplícalo por el peso y suma los resultados.",
+      "paragraphs": [
+        "Los pesos siguientes son un punto de partida. Muévelos para que encajen con lo que te importa, pero fíjalos antes de abrir los presupuestos, para que las puntuaciones no se doblen hacia un favorito."
+      ],
+      "table": {
+        "caption": "Pesos de ejemplo; ajústalos a tus prioridades",
+        "headers": [
+          "Criterio",
+          "Peso",
+          "Presupuesto A (1-5)",
+          "Presupuesto B (1-5)",
+          "Presupuesto C (1-5)"
+        ],
+        "rows": [
+          ["Completitud del alcance (cada fase incluida)", "25%", "", "", ""],
+          ["Coste total a tres años", "20%", "", "", ""],
+          ["Portafolio relevante y referencias", "15%", "", "", ""],
+          ["Proceso y comunicación", "15%", "", "", ""],
+          ["Condiciones de propiedad y contrato", "15%", "", "", ""],
+          ["Soporte tras el lanzamiento", "10%", "", "", ""]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Un ejemplo resuelto",
+          "paragraphs": [
+            "Puntuación ilustrativa: una agencia que obtiene 4 en alcance (0.25 x 4 = 1.0), 3 en coste (0.6), 5 en portafolio (0.75), 4 en proceso (0.6), 5 en propiedad (0.75) y 3 en soporte (0.3) suma 4.0 de 5.",
+            "Trata todo lo que esté dentro de unas décimas de punto como un empate. Desempata con una llamada a una referencia y una reunión corta con la persona que gestionaría tu proyecto en el día a día."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Preguntas para devolver a cada agencia antes de firmar",
+      "definition": "Envía las mismas preguntas a cada agencia preseleccionada, por escrito, y compara las respuestas con el mismo cuidado que los precios.",
+      "paragraphs": ["Copia esta lista en un correo por agencia:"],
+      "bullets": [
+        "¿Qué elementos de mi brief no están incluidos en este precio?",
+        "¿Cuántas horas has estimado para cada fase?",
+        "¿Quién escribe, sube y formatea el contenido?",
+        "¿Cada URL cambiada recibirá una redirección 301 y quién construye el mapa?",
+        "¿A qué nivel WCAG construirás y cómo lo probarás?",
+        "¿A qué resultados de Core Web Vitals aspirarás en móvil?",
+        "¿A nombre de quién estarán las cuentas de dominio, alojamiento, plataforma y licencias?",
+        "¿El contrato asigna los derechos de autor del diseño y el código personalizados a nosotros tras el pago final?",
+        "¿Qué cubre el soporte tras el lanzamiento, durante cuánto tiempo y a qué tarifa después?",
+        "¿Cómo se presupuestan y aprueban las solicitudes de cambio?",
+        "¿Con quién hablaremos semana a semana y en qué zona horaria?"
+      ],
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Cuando alinees presupuestos, comprueba primero si todos suponen que la misma persona escribe el texto. Esa sola suposición mueve más dinero que el estilo de diseño o el número de páginas. Haz que «quién escribe y suministra el contenido» sea la primera línea de tu brief, y pide a cualquier agencia que lo haya omitido que vuelva a presupuestar."
+      }
+    },
+    {
+      "heading": "Tomar la decisión final",
+      "paragraphs": [
+        "El presupuesto correcto es el que tiene el alcance más completo a un coste total que puedas sostener durante tres años, de un equipo en el que confías para decirte cuándo algo está fuera del alcance. A veces ese es la oferta más barata. Los precios bajos solo son un problema cuando vienen de líneas que faltan.",
+        "Si quieres una segunda opinión, el equipo de [desarrollo web](/services/website-development) de Pixel2Tech leerá tus propuestas frente a tu brief y señalará lo que cada una omite, incluida la nuestra si hemos presupuestado."
+      ]
+    }
+  ],
+  "keywords": [
+    "cómo comparar presupuestos de sitios web",
+    "desglose de un presupuesto de sitio web",
+    "por qué varían los presupuestos de sitios web",
+    "comparación de propuestas de diseño web",
+    "qué debería incluir un presupuesto de sitio web",
+    "lista de comprobación para presupuestos de sitios web",
+    "plantilla de brief de diseño web"
+  ],
+  "keyTakeaways": [
+    "Los presupuestos de sitios web difieren sobre todo porque cada agencia rellena los huecos de tu solicitud con sus propias suposiciones. Envía a cada agencia el mismo brief de una página y el mismo mapa del sitio.",
+    "Compara fase por fase (descubrimiento, diseño, construcción, contenido, migración SEO, accesibilidad, QA, lanzamiento, soporte) y marca cada línea como incluida, excluida o poco clara.",
+    "Añade tres años de costes recurrentes, como alojamiento, licencias, planes de cuidado y solicitudes de cambio, antes de comparar los totales.",
+    "Comprueba las condiciones de propiedad por escrito. Según las normas de derechos de autor de EE. UU., el trabajo encargado solo cuenta como creado por encargo en nueve categorías con un acuerdo firmado, así que pide una cláusula de asignación explícita.",
+    "Puntúa las propuestas con criterios ponderados, y después usa las llamadas a referencias para desempatar puntuaciones cercanas. El presupuesto más barato está bien solo cuando su alcance es completo."
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué los presupuestos de sitios web son tan distintos?",
+      "a": "Sobre todo porque cada agencia presupuestó un proyecto distinto. Una supuso una plantilla y tu texto existente, otra supuso un diseño personalizado y contenido nuevo. El tamaño del equipo, el proceso, la ubicación, los gastos generales y cuánto riesgo incluyen también importan. Enviar a cada agencia el mismo brief escrito y el mismo mapa del sitio elimina la mayor parte de la brecha, y lo que queda te dice algo real sobre cada equipo."
+    },
+    {
+      "q": "¿Qué debería incluir un presupuesto de sitio web?",
+      "a": "Un presupuesto completo enumera el descubrimiento, el diseño (con el número de plantillas y rondas de revisión), la construcción, las responsabilidades de contenido, la migración SEO con redirecciones, el objetivo de accesibilidad y las pruebas, QA, el lanzamiento, la formación y el soporte. También debería indicar los costes recurrentes como el alojamiento y las licencias, cómo se facturan las solicitudes de cambio, el calendario de pagos y quién posee el dominio, las cuentas y el código."
+    },
+    {
+      "q": "¿Es el presupuesto más barato alguna vez la elección correcta?",
+      "a": "Sí, cuando su alcance coincide línea por línea con los demás y el equipo sale bien en portafolio, referencias y condiciones de propiedad. El presupuesto más barato es un problema cuando el ahorro viene de trabajo que falta, como redirecciones, entrada de contenido, pruebas o soporte, que acabarás pagando después mediante solicitudes de cambio o tráfico perdido."
+    },
+    {
+      "q": "¿Debería pedir un precio fijo o facturación por horas?",
+      "a": "Un precio fijo encaja con un alcance bien definido, porque pone el riesgo de la estimación en la agencia y hace los presupuestos comparables. La facturación por horas o por anticipo encaja con trabajo que aún se está descubriendo o que cambiará a menudo. Muchos proyectos combinan ambas: un precio fijo para la construcción definida y una tarifa por hora acordada para cambios fuera del brief."
+    },
+    {
+      "q": "¿Cuántos presupuestos de sitios web debería obtener?",
+      "a": "Tres suele ser suficiente para ver un patrón sin ahogarte en propuestas. Menos hace difícil saber qué presupuesto es el atípico; muchos más te cuesta tiempo en llamadas y preguntas de seguimiento. Preselecciona agencias cuyos portafolios encajen con tu tipo de empresa antes de enviar el brief, para que cada presupuesto merezca la pena leerse."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Search Central: Guía de inicio de SEO",
+      "href": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "label": "web.dev: Web Vitals",
+      "href": "https://web.dev/articles/vitals"
+    },
+    {
+      "label": "W3C: Pautas de Accesibilidad al Contenido Web (WCAG) 2.2",
+      "href": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "label": "Oficina de Derechos de Autor de EE. UU.: Circular 30, Obras creadas por encargo",
+      "href": "https://www.copyright.gov/circs/circ30.pdf"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Coste de rediseño de un sitio web para pequeñas empresas",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Lista de comprobación de propiedad del sitio web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "WordPress frente a Webflow frente a Squarespace para empresas de servicios",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Externalizar el desarrollo web a Pakistán",
+      "to": "/blog/how-to-outsource-web-development"
+    },
+    {
+      "label": "Servicios de desarrollo web",
+      "to": "/services/website-development"
+    }
+  ],
+  "cta": {
+    "title": "¿Quieres una segunda opinión sobre los presupuestos que tienes?",
+    "body": "Envíanos las propuestas y tu brief. Marcaremos lo que cada una incluye, lo que omite y lo que probablemente costará en tres años."
+  }
+}

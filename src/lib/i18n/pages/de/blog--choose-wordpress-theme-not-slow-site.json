@@ -1,0 +1,95 @@
+{
+  "cta": {
+    "body": "Pixel2Tech baut und pflegt schnelle WordPress-Websites, von der Theme-Auswahl und Einrichtung bis zu laufenden Geschwindigkeitsprüfungen und Plugin-Pflege. Wenn sich Ihre Seite langsam anfühlt und das Theme die wahrscheinliche Ursache ist, ist eine WordPress-Überprüfung ein praktischer Anfang.",
+    "title": "Eine schnelle WordPress-Website bauen und pflegen"
+  },
+  "description": "Ein WordPress-Theme entscheidet über einen großen Teil der Geschwindigkeit Ihrer Seite, bevor Sie ein einziges Plugin hinzufügen. Hier erfahren Sie, wie Sie eines wählen, das schnell bleibt.",
+  "faqs": [
+    {
+      "a": "Nicht unbedingt. Manche kostenlosen Themes sind sehr leicht und schnell, und manche kostenpflichtigen Themes sind schwer. Beurteilen Sie ein Theme danach, was seine Demo lädt und wie es gebaut ist, nicht nach seinem Preis.",
+      "q": "Ist ein kostenloses Theme langsamer als ein kostenpflichtiges?"
+    },
+    {
+      "a": "Nicht immer, aber sie fügen in der Regel mehr Code hinzu als ein Theme, das für den Standard-Editor gebaut wurde. Wenn Sie einen Builder brauchen, wählen Sie einen leichten und nutzen Sie ihn nur dort, wo das Design ihn braucht, nicht auf jeder Seite.",
+      "q": "Verlangsamen Page-Builder-Themes eine Seite immer?"
+    },
+    {
+      "a": "Es gibt keine feste Zahl, denn ein kleines, gut gebautes Plugin kostet weniger als ein großes, schlecht gebautes. Als Richtwert: Wenn Ihre Liste über etwa fünfzehn aktive Plugins hinauswächst, überprüfen Sie jedes und entfernen Sie alles, was die Seite nicht nutzt.",
+      "q": "Wie viele Plugins sind zu viele?"
+    },
+    {
+      "a": "Ihre Beiträge und Seiten bleiben, denn sie leben in WordPress, nicht im Theme. Menüs, Widgets und manche theme-spezifischen Einstellungen müssen vielleicht neu aufgebaut werden, also sichern Sie die Seite und testen Sie die Änderung zuerst an einer Kopie.",
+      "q": "Kann ich das Theme später wechseln, ohne Inhalte zu verlieren?"
+    }
+  ],
+  "heading": "Wie Sie ein WordPress-Theme wählen, das Ihre Seite nicht verlangsamt",
+  "internalLinks": [
+    {
+      "label": "WordPress-Plugin-Updates, ohne Ihre Seite zu beschädigen: Eine sichere wöchentliche Routine",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WordPress-Wartung: Die monatlichen Aufgaben, die verhindern, dass kleine Probleme zu Ausfallzeiten werden",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "Ein WordPress-Theme entscheidet über einen großen Teil der Geschwindigkeit Ihrer Seite, bevor Sie ein einziges Plugin hinzufügen. Hier erfahren Sie, wie Sie eines wählen, das schnell bleibt.",
+  "keyTakeaways": [
+    "Ein Theme steuert einen großen Teil der Geschwindigkeit Ihrer Seite, also testen Sie es, bevor Sie sich festlegen, nicht nach dem Launch.",
+    "Bevorzugen Sie ein leichtes Theme mit den Funktionen, die Sie brauchen, nicht ein schweres Theme mit Funktionen, die Sie nie nutzen werden.",
+    "Prüfen Sie die Theme-Demo mit einem Geschwindigkeitstest und schauen Sie, was sie lädt, nicht nur, wie sie aussieht.",
+    "Halten Sie Plugins wenige und zweckgerichtet: Ein schweres Theme plus viele Plugins ist die übliche Ursache einer langsamen Seite.",
+    "Aktualisieren Sie das Theme und testen Sie die Geschwindigkeit nach jeder größeren Änderung, damit eine Verlangsamung früh erkannt wird."
+  ],
+  "keywords": [
+    "WordPress-Theme wählen",
+    "schnelles WordPress-Theme",
+    "WordPress-Seitengeschwindigkeit",
+    "leichtes WordPress-Theme",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Ein WordPress-Theme wählen, das Ihre Seite nicht verlangsamt",
+  "path": "/blog/choose-wordpress-theme-not-slow-site",
+  "sections": [
+    {
+      "heading": "Testen Sie die Demo, bevor Sie kaufen oder installieren",
+      "paragraphs": [
+        "Ein WordPress-Theme legt die Geschwindigkeit Ihrer Seite fest, bevor Sie ein Wort schreiben oder ein Plugin installieren. Ein schweres Theme lädt auf jeder Seite zusätzliche Skripte, Schriften und Funktionen, und kein noch so großes Caching macht das vollständig rückgängig. Ein leichtes, gut gebautes Theme lädt nur, was die Seite braucht. Wählen Sie das Theme von Anfang an mit Geschwindigkeit im Sinn, und Ihre Seite bleibt schnell, während sie wächst.",
+        "Eine Theme-Demo ist der beste Geschwindigkeitsbeweis, den Sie bekommen, bevor Sie sich festlegen. Lassen Sie die Demo durch einen Seitengeschwindigkeitstest laufen und betrachten Sie die Ergebnisse mit frischen Augen. Achten Sie darauf, wie viel die Seite lädt und wie lange sie braucht, um nutzbar zu werden, nicht nur auf die Schlagzeilen-Punktzahl. Eine Demo, die auf dem eigenen Server des Theme-Herstellers langsam lädt, wird auch auf Ihrem langsam laden.",
+        "Öffnen Sie die Demo auch auf einem Telefon. Die meisten Ihrer Besucher werden mobil ankommen, und ein Theme, das sich auf einem Desktop gut anfühlt, kann sich auf einem kleineren Bildschirm schwer anfühlen. Scrollen Sie hindurch, tippen Sie auf das Menü und bemerken Sie, ob etwas beim Laden ruckelt oder springt. Wenn sich die Demo langsam anfühlt, wählen Sie ein anderes Theme. Aussehen kann neu aufgebaut werden; ein schweres Fundament ist viel schwerer zu reparieren."
+      ]
+    },
+    {
+      "heading": "Bevorzugen Sie ein leichtes Theme mit den Funktionen, die Sie brauchen",
+      "paragraphs": [
+        "Themes, die alles versprechen, liefern oft eine langsame Seite. Page Builder, Slider, Animationen, Popups und Dutzende Demo-Layouts fügen alle Code hinzu, und dieser Code lädt, ob Sie die Funktion nutzen oder nicht. Ein Theme, das eine Aufgabe gut erledigt und Ihnen erlaubt, die Extras hinzuzufügen, die Sie tatsächlich brauchen, ist fast immer schneller.",
+        "Listen Sie die Funktionen auf, die Ihre Seite wirklich braucht, bevor Sie einkaufen: ein Blog, ein Kontaktformular, eine Buchungsseite, ein Shop. Finden Sie dann ein Theme, das diese Liste abdeckt und wenig mehr. Wenn ein Theme fünfzig Funktionen bewirbt und Sie fünf brauchen, zahlen Sie für die anderen fünfundvierzig bei jedem Besuch mit Ladezeit. Eine Routine, die eine WordPress-Seite nach dem Launch gesund hält, lesen Sie in [WordPress-Plugin-Updates, ohne Ihre Seite zu beschädigen](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Schauen Sie, was das Theme lädt, nicht nur, wie es aussieht",
+      "paragraphs": [
+        "Zwei Themes können ähnlich aussehen und sehr unterschiedlich laden. Eines lädt ein einziges Stylesheet und ein kleines Skript. Das andere lädt mehrere Schriftdateien, eine Slider-Bibliothek, ein Icon-Set und ein Page-Builder-Framework, bevor der Besucher irgendetwas sieht. Der Unterschied zeigt sich bei jedem Seitenaufruf, auf jedem Gerät.",
+        "Prüfen Sie vor der Wahl die Theme-Details: wann es zuletzt aktualisiert wurde, ob es mit der aktuellen WordPress-Version funktioniert und was andere Nutzer über seine Geschwindigkeit sagen. Ein Theme, das lange nicht aktualisiert wurde, ist ein Risiko, kein Schnäppchen. Prüfen Sie auch, ob es den Editor unterstützt, den Sie nutzen möchten, damit Sie nicht in einen schweren Builder gezwungen werden, nur um eine Seite zu bearbeiten."
+      ]
+    },
+    {
+      "heading": "Halten Sie Plugins wenige und zweckgerichtet",
+      "paragraphs": [
+        "Ein schnelles Theme kann eine Seite nicht retten, die von Plugins beschwert wird. Jedes Plugin fügt Code hinzu, und manche fügen ihn zu jeder Seite hinzu, selbst wenn sie nur auf einer gebraucht werden. Das übliche Muster ist ein schweres Theme plus ein Dutzend Plugins, und dann Überraschung, wenn die Seite langsam ist. Halten Sie die Plugin-Liste kurz: ein Formular-Plugin, ein SEO-Plugin, ein Sicherheits-Plugin, ein Backup-Plugin und nur die Extras, die das Unternehmen tatsächlich nutzt.",
+        "Überprüfen Sie die Plugin-Liste alle paar Monate und entfernen Sie alles Ungenutzte. Wenn zwei Plugins dieselbe Aufgabe erledigen, behalten Sie eines. Wenn ein Plugin lange nicht aktualisiert wurde, ersetzen Sie es. Eine kleine, aktuelle Plugin-Liste ist einer der billigsten Geschwindigkeitsgewinne, die eine WordPress-Seite hat."
+      ]
+    },
+    {
+      "heading": "Aktualisieren Sie das Theme und testen Sie die Geschwindigkeit nach Änderungen erneut",
+      "paragraphs": [
+        "Geschwindigkeit ist keine einmalige Entscheidung. Theme-Updates, neue Plugins, neue Bilder und neue Seiten verändern alle, wie schnell die Seite lädt. Testen Sie die Geschwindigkeit nach jeder größeren Änderung und mindestens einmal im Monat als Routine. Wenn die Seite langsamer wird, prüfen Sie zuerst die jüngste Änderung: ein neues Plugin, ein großes Bild oder eine Theme-Einstellung, die eine schwere Funktion eingeschaltet hat.",
+        "Halten Sie Bilder vor dem Hochladen klein, nutzen Sie die Bildgrößen, die WordPress erzeugt, und vermeiden Sie es, Fotos in voller Größe direkt von einer Kamera hochzuladen. Die Theme-Wahl ist das Fundament, aber die Gewohnheiten darum entscheiden, ob die Seite schnell bleibt. Eine monatliche Prüfung dauert kurz und verhindert, dass kleine Verlangsamungen zu einer Seite werden, die Besucher verlassen."
+      ]
+    }
+  ],
+  "title": "Ein WordPress-Theme wählen, das schnell bleibt",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

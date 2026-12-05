@@ -1,0 +1,296 @@
+{
+  "cta": {
+    "body": "Inviaci l'elenco delle tue app e una breve descrizione del flusso di lavoro. Ti diremo se Flow, Functions, un'app pubblica o una costruzione personalizzata è il modo più economico per coprirlo in tre anni.",
+    "title": "Stai pagando diverse app che risolvono a metà un unico problema?"
+  },
+  "description": "Quando un'app Shopify personalizzata batte il pagamento per app pubbliche: segnali che ne hai bisogno, costo totale di proprietà, casi d'uso comuni e alternative come Functions.",
+  "faqs": [
+    {
+      "a": "Un'app personalizzata è un'app costruita esclusivamente per il tuo negozio, a differenza di un'app pubblica costruita per molti commercianti. Si installa da un link invece che dallo Shopify App Store, non passa attraverso la revisione delle app di Shopify e può essere distribuita solo a un singolo negozio o a negozi nella stessa organizzazione Plus. Le nuove app personalizzate vengono create nella Dev Dashboard di Shopify.",
+      "q": "Cos'è un'app personalizzata su Shopify?"
+    },
+    {
+      "a": "Dipende dalle integrazioni, dal volume di dati e dalle regole aziendali coinvolte, quindi confronta il costo totale di proprietà invece del solo preventivo di costruzione. Somma costo di costruzione, hosting e manutenzione in due o tre anni, incluse le revisioni delle versioni API, poiché Shopify rilascia una nuova versione ogni trimestre. Poi confronta questo con gli abbonamenti e il tempo del personale che l'app sostituirebbe.",
+      "q": "Quanto costa un'app Shopify personalizzata?"
+    },
+    {
+      "a": "No. La documentazione sulla distribuzione di Shopify dice che le app con distribuzione personalizzata non hanno bisogno della revisione delle app, mentre le app pubbliche sì. Questo rende le app personalizzate più veloci da lanciare, ma la revisione della sicurezza diventa una tua responsabilità. Controlla gli ambiti di accesso che l'app richiede, dove sono archiviate le credenziali e chi può distribuire modifiche prima di installarla sul tuo negozio live.",
+      "q": "Le app personalizzate hanno bisogno dell'approvazione di Shopify?"
+    },
+    {
+      "a": "A volte. Funziona meglio quando le app si sovrappongono intorno a un unico flusso di lavoro, come l'instradamento degli ordini o il reporting, e hai bisogno di un comportamento che nessuna di esse offre. Funziona male per ampie funzionalità della vetrina come recensioni o fedeltà, dove i fornitori distribuiscono i costi su molti negozi. Controlla anche il tuo piano: solo i negozi Shopify Plus possono usare app personalizzate che contengono le API di Shopify Functions.",
+      "q": "Un'app personalizzata può sostituire diverse app a pagamento?"
+    },
+    {
+      "a": "Lo fai tu, attraverso il tuo sviluppatore o il team interno. Shopify supporta ogni versione API per almeno 12 mesi e ne rilascia una nuova ogni trimestre, quindi qualcuno deve rivedere l'app rispetto alle nuove versioni e correggere tutto ciò che cambia. Accorda un retainer di manutenzione o una revisione annuale prima del lancio e conserva la documentazione, così un altro sviluppatore potrebbe subentrare.",
+      "q": "Chi mantiene un'app personalizzata dopo il lancio?"
+    }
+  ],
+  "heading": "App Shopify personalizzata vs app pubblica: quando costruire la tua",
+  "internalLinks": [
+    { "label": "Tariffe degli sviluppatori Shopify", "to": "/blog/shopify-developer-rates" },
+    {
+      "label": "Rimuovere il codice residuo delle app Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "INP di Shopify e Core Web Vitals", "to": "/blog/shopify-inp-core-web-vitals" },
+    {
+      "label": "Costo dello sviluppo di app web personalizzate in Pakistan",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    { "label": "Piattaforme e app personalizzate", "to": "/services/custom-platforms-and-apps" }
+  ],
+  "intro": "Quando un'app Shopify personalizzata batte il pagamento per app pubbliche, cosa costa possederla e cosa provare prima: Shopify Functions, estensioni del checkout e Flow.",
+  "keyTakeaways": [
+    "Un'app pubblica è costruita per molti negozi, passa la revisione delle app di Shopify e si installa dallo Shopify App Store. Un'app personalizzata è costruita per un negozio, o negozi in un'organizzazione Plus, e salta la revisione delle app.",
+    "Costruisci su misura quando il tuo flusso di lavoro è specifico per la tua azienda, come una sincronizzazione ERP o corrieri, o quando diverse app a pagamento si sovrappongono per risolvere a metà un problema.",
+    "Controlla prima Shopify Functions, le estensioni del checkout e Shopify Flow. Nota che solo i negozi Shopify Plus possono usare app personalizzate che contengono API di Functions.",
+    "Confronta il costo totale di proprietà in due o tre anni: abbonamenti da un lato; costruzione, hosting e manutenzione dall'altro. Shopify distribuisce una nuova versione API ogni trimestre e qualcuno deve mantenere aggiornata l'app.",
+    "Possiedi l'app: mantieni codice, hosting e dashboard dello sviluppatore sotto gli account della tua azienda e richiedi solo gli ambiti di accesso di cui l'app ha bisogno."
+  ],
+  "keywords": [
+    "app Shopify personalizzata vs app pubblica",
+    "costo dello sviluppo di app Shopify personalizzate",
+    "costruire un'app Shopify per il mio negozio",
+    "app privata Shopify",
+    "logica personalizzata Shopify Functions",
+    "sostituire più app Shopify"
+  ],
+  "kind": "article",
+  "nav": "App Shopify personalizzata vs app pubblica: quando costruire la tua",
+  "path": "/blog/custom-shopify-app-vs-public-app",
+  "sections": [
+    {
+      "definition": "Un'app pubblica è costruita per molti negozi, passa la revisione delle app di Shopify e si installa dallo Shopify App Store. Un'app personalizzata è costruita per un negozio, o per negozi in un'organizzazione Plus, salta la revisione delle app e non può addebitare tramite la fatturazione app di Shopify. Scegli su misura quando il tuo flusso di lavoro è specifico per la tua azienda.",
+      "heading": "Qual è la differenza tra un'app Shopify personalizzata e un'app pubblica?",
+      "paragraphs": [
+        "Il vecchio termine 'app privata' appare ancora nelle ricerche. Oggi, la [pagina di aiuto sulle app personalizzate](https://help.shopify.com/en/manual/apps/app-types/custom-apps) di Shopify descrive un'app personalizzata come una che tu o uno sviluppatore costruite esclusivamente per il tuo negozio. Le nuove app personalizzate vengono create e gestite nella Dev Dashboard di Shopify. Le app personalizzate legacy create nell'amministrazione Shopify prima del 1° gennaio 2026 possono ancora essere gestite dall'amministrazione.",
+        "La [documentazione sulla distribuzione delle app](https://shopify.dev/docs/apps/launch/distribution) di Shopify aggiunge due dettagli che contano per la pianificazione. La distribuzione personalizzata copre un singolo negozio o più negozi nella stessa organizzazione Plus, e non puoi cambiare il metodo di distribuzione di un'app dopo averlo scelto. Le app personalizzate inoltre non possono addebitare ai commercianti tramite il sistema di fatturazione app di Shopify, cosa che non conta quando il commerciante è quello che paga la costruzione."
+      ],
+      "table": {
+        "caption": "App Shopify pubbliche vs personalizzate (a settembre 2026)",
+        "headers": ["Domanda", "App pubblica", "App personalizzata"],
+        "rows": [
+          [
+            "Costruita per",
+            "Molti commercianti",
+            "Il tuo negozio, o negozi in un'organizzazione Plus"
+          ],
+          ["Revisione app Shopify", "Obbligatoria, elencata o non elencata", "Non obbligatoria"],
+          [
+            "Da dove si installa",
+            "Shopify App Store o un link diretto",
+            "Un link di installazione dallo sviluppatore"
+          ],
+          [
+            "Come paghi",
+            "Abbonamento mensile o tariffe d'uso",
+            "Costo di costruzione più hosting e manutenzione"
+          ],
+          ["Chi decide la roadmap", "Il fornitore dell'app", "Tu"],
+          [
+            "Chi gestisce gli aggiornamenti API",
+            "Il fornitore dell'app",
+            "Tu o il tuo sviluppatore"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Stai pagando diverse app che si sovrappongono e nessuna fa l'intero lavoro.",
+        "Il personale copia dati tra Shopify e un altro sistema a mano ogni giorno.",
+        "Il tuo processo dipende da regole aziendali che nessuna app pubblica supporta, come passi di approvazione o logica di prezzi regionali.",
+        "Un'app pubblica ha bisogno di più accesso ai dati del tuo negozio di quanto tu sia a tuo agio a concedere.",
+        "Un partner di integrazione, come un corriere o un fornitore ERP, ha un'API ma nessuna app Shopify.",
+        "Hai bisogno di report che combinano dati Shopify con dati di altri sistemi."
+      ],
+      "heading": "Segnali che hai bisogno di un'app personalizzata",
+      "paragraphs": [
+        "Le app personalizzate hanno senso quando il lavoro è specifico per come funziona la tua azienda, non una funzionalità comune della vetrina. Un widget per le recensioni è un problema risolto. Sincronizzare le scorte tra Shopify e il sistema di magazzino che la tua azienda ha scelto dieci anni fa di solito non lo è.",
+        "Un test rapido: se puoi descrivere il lavoro come 'quando questo accade in Shopify, fai quello in un altro sistema', è un'integrazione, e le integrazioni sono dove le app personalizzate tendono a ripagare. Se la descrizione inizia con 'sulla pagina del prodotto', cerca prima un'app pubblica o una sezione personalizzata del tema, perché le funzionalità della vetrina sono più economiche da costruire nel tema."
+      ]
+    },
+    {
+      "bullets": [
+        "Scegli un'app pubblica quando la funzionalità è comune: recensioni, abbonamenti, fedeltà, cattura e-mail.",
+        "Scegli un'app pubblica quando ne hai bisogno in funzione questo mese, non il prossimo trimestre.",
+        "Scegli un'app pubblica quando il fornitore supporta le estensioni app del tema, così aggiunge blocchi invece di modificare il codice del tema.",
+        "Scegli un'app pubblica quando non hai uno sviluppatore a chiamata per mantenere il codice personalizzato."
+      ],
+      "heading": "Quando un'app pubblica è la scelta più intelligente",
+      "paragraphs": [
+        "Per la maggior parte delle funzionalità della vetrina, un'app pubblica ben supportata è più economica e sicura del codice personalizzato. Il fornitore distribuisce i costi di sviluppo, sicurezza e aggiornamento API su molti commercianti, e ottieni miglioramenti che non hai pagato per costruire.",
+        "Le app pubbliche hanno però un costo che non appare sulla fattura. Ognuna può aggiungere script alle tue pagine, e alcune lasciano codice dietro di sé dopo che le disinstalli. Se il tuo negozio ha attraversato diverse app, vedi [come rimuovere il codice residuo delle app Shopify](/blog/remove-leftover-shopify-app-code), e controlla cosa aggiunge ogni app al ritardo di interazione usando la nostra guida a [INP di Shopify e Core Web Vitals](/blog/shopify-inp-core-web-vitals)."
+      ]
+    },
+    {
+      "definition": "Prima di commissionare un'app personalizzata completa, controlla se i punti di estensione di Shopify o le automazioni Flow coprono il bisogno; sono più economici da costruire e mantenere.",
+      "heading": "Prova prima questi: Shopify Functions, estensioni del checkout e Flow",
+      "paragraphs": [
+        "Shopify ha spostato molta logica personalizzata in punti di estensione supportati. Secondo la [documentazione Functions](https://shopify.dev/docs/apps/build/functions) di Shopify, le Functions personalizzano la logica di backend come sconti, opzioni di pagamento e consegna, convalida di carrello e checkout, instradamento degli ordini e bundle. C'è un limite di piano importante: solo i negozi con piano Shopify Plus possono usare app personalizzate che contengono API di Functions, anche se le app pubbliche con Functions funzionano su tutti i piani.",
+        "[Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) è un'app gratuita sui piani Basic, Grow, Advanced e Plus. Osserva gli eventi del negozio ed esegue azioni quando le condizioni sono soddisfatte, come etichettare ordini ad alto rischio o avvisare il personale quando le scorte si esauriscono. I negozi Grow, Advanced e Plus possono usare la sua azione Send HTTP Request, che può chiamare l'API di un altro sistema, e questo copre alcune integrazioni che le persone presumono abbiano bisogno di un'app personalizzata.",
+        "Il checkout è il terzo luogo da guardare. Le [estensioni UI del checkout](https://shopify.dev/docs/api/checkout-ui-extensions) lasciano che le app aggiungano contenuti e campi al checkout, ma Shopify limita le estensioni sui passi di informazioni, spedizione e pagamento ai negozi Plus. Se la tua idea dipende dal cambiare quei passi e non sei su Plus, ripensa l'idea prima di definire l'ambito dell'app."
+      ],
+      "table": {
+        "caption": "Opzioni di estensione Shopify e note sui piani (a settembre 2026)",
+        "headers": ["Opzione", "Cosa gestisce", "Note sul piano"],
+        "rows": [
+          [
+            "Shopify Flow",
+            "Automazioni basate su eventi: etichettatura, notifiche, integrazioni semplici",
+            "Gratuito su Basic, Grow, Advanced e Plus; Send HTTP Request su Grow e superiori"
+          ],
+          [
+            "Shopify Functions",
+            "Logica di backend per sconti, consegna, pagamenti, convalida, bundle",
+            "Le app personalizzate con Functions richiedono Plus; le app pubbliche con Functions funzionano su tutti i piani"
+          ],
+          [
+            "Estensioni UI del checkout",
+            "Contenuti e campi personalizzati nel checkout",
+            "I passi di informazioni, spedizione e pagamento sono solo Plus"
+          ],
+          [
+            "App personalizzata",
+            "Integrazioni, strumenti di amministrazione, report, sincronizzazione dati",
+            "Le API di Functions dentro un'app personalizzata hanno bisogno di Plus"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Quanto costa davvero possedere un'app Shopify personalizzata?",
+      "paragraphs": [
+        "Il preventivo di costruzione è la parte più piccola della decisione. Un'app personalizzata ha costi correnti, e il più prevedibile è il calendario di rilascio di Shopify. La [documentazione sul versioning API](https://shopify.dev/docs/api/usage/versioning) di Shopify dice che una nuova versione API viene distribuita ogni tre mesi, ogni versione stabile è supportata per almeno 12 mesi e le versioni consecutive si sovrappongono di almeno nove mesi. Se un'app chiama una versione non più disponibile, Shopify passa alla versione supportata più vecchia, il che può cambiare il comportamento senza avviso. Prevedi un budget per una revisione almeno una volta all'anno e piccole modifiche più spesso.",
+        "Le nuove integrazioni dovrebbero usare l'API GraphQL Admin. L'[API REST Admin](https://shopify.dev/docs/api/admin-rest) di Shopify è un'API legacy dal 1° ottobre 2024, quindi uno sviluppatore che propone REST per un nuovo lavoro aggiunge debito di manutenzione dal primo giorno.",
+        "Usa il foglio di lavoro qui sotto e inserisci i tuoi numeri. Solo come esempio illustrativo: tre app sovrapposte a $50, $100 e $150 al mese sommano a $300 al mese, o $10.800 in tre anni. Un'app personalizzata che le sostituisce deve stare sotto quella cifra una volta aggiunti il suo costo di costruzione, hosting e tre anni di manutenzione, o consegnare qualcosa che le app non possono, come rimuovere ore di lavoro manuale ogni settimana."
+      ],
+      "table": {
+        "caption": "Foglio di lavoro sul costo totale di proprietà (vista su tre anni)",
+        "headers": ["Voce di costo", "App pubbliche", "App personalizzata"],
+        "rows": [
+          ["Iniziale", "Tempo di configurazione e impostazione", "Scoperta, design e costruzione"],
+          [
+            "Mensile",
+            "Abbonamenti e tariffe d'uso",
+            "Hosting, monitoraggio e registrazione degli errori"
+          ],
+          [
+            "Trimestrale",
+            "Nulla direttamente; il fornitore gestisce le versioni API",
+            "Revisione delle versioni API e correzioni"
+          ],
+          [
+            "Quando le cose cambiano",
+            "Aspettare il fornitore o cambiare app",
+            "Pagare il tuo sviluppatore per cambiarla"
+          ],
+          [
+            "Tempo del personale",
+            "Soluzioni alternative per funzionalità mancanti",
+            "Formazione e supporto interno"
+          ],
+          [
+            "Costo di uscita",
+            "Rimuovere codice residuo, migrare dati",
+            "Documentazione e passaggio di consegne se cambi sviluppatore"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Sincronizzazione ERP e inventario: inviare ordini all'ERP e recuperare i livelli di scorte secondo un calendario.",
+        "Integrazioni con corrieri e 3PL: prenotare spedizioni con un corriere regionale che non ha un'app Shopify e scrivere i numeri di tracciamento negli ordini.",
+        "Regole di prezzi e approvazione: logica per clienti commerciali o listini regionali che va oltre i codici sconto. Controlla prima i cataloghi B2B nativi di Shopify.",
+        "Reporting finanziario e fiscale: esportazioni formattate per il tuo commercialista o per i requisiti locali delle fatture fiscali.",
+        "Strumenti di amministrazione interni: modifiche in blocco, controlli dei dati o arricchimento dei dati di prodotto che il tuo team esegue settimanalmente.",
+        "Pipeline di dati: inviare dati di ordini e clienti a un magazzino o a uno strumento BI."
+      ],
+      "heading": "Casi d'uso comuni per app personalizzate",
+      "paragraphs": [
+        "Le migliori app personalizzate di solito sostituiscono lavoro manuale che accade ogni giorno. Tendono a funzionare in background, non sulla tua vetrina."
+      ]
+    },
+    {
+      "bullets": [
+        "Scoperta: il flusso di lavoro scritto come passi, i sistemi coinvolti e dati di esempio da ciascuno.",
+        "Prototipo su un negozio di sviluppo, usando copie di prodotti e ordini reali.",
+        "Gestione degli errori: nuovi tentativi per chiamate fallite, un registro di ogni sincronizzazione e avvisi a una persona nominata.",
+        "Riesecuzioni sicure: elaborare lo stesso ordine due volte non dovrebbe creare due spedizioni o due fatture.",
+        "Lancio graduale: partire da un sottoinsieme di ordini o da una sede prima di cambiare tutto.",
+        "Passaggio di consegne: documentazione, credenziali nei tuoi account e una data per la prima revisione delle versioni API."
+      ],
+      "heading": "Come appare un progetto di app personalizzata",
+      "paragraphs": [
+        "Le app di integrazione falliscono in modi silenziosi: un ordine che non ha mai raggiunto l'ERP, un livello di scorte che ha smesso di aggiornarsi una domenica. Il piano di costruzione dovrebbe spendere tanto tempo su cosa succede quando qualcosa va storto quanto sul percorso felice.",
+        "Un progetto sensato procede per fasi, con una versione funzionante su un negozio di sviluppo prima che qualsiasi cosa tocchi gli ordini live. Chiedi a qualsiasi sviluppatore che stai considerando come gestisce ogni fase qui sotto e cosa potrai vedere e testare alla fine di essa."
+      ]
+    },
+    {
+      "bullets": [
+        "Codice in un repository che la tua azienda possiede, con lo sviluppatore aggiunto come collaboratore.",
+        "Account di hosting e dominio a nome della tua azienda.",
+        "Credenziali API archiviate in un gestore di segreti, mai nel codice o nei messaggi di chat.",
+        "Ambiti di accesso elencati nel brief e rivisti al passaggio di consegne.",
+        "Una persona nominata responsabile delle revisioni delle versioni API.",
+        "Documentazione scritta: cosa fa l'app, dove funziona, come ridistribuirla."
+      ],
+      "callout": {
+        "body": "Quando un cliente chiede un'app personalizzata, prima scriviamo il flusso di lavoro come passi su una pagina: cosa lo attiva, quali dati si muovono, chi controlla il risultato. A volte quella pagina mostra che Flow o un'app esistente può coprire la maggior parte, e la parte personalizzata si riduce a una singola integrazione. Quando costruiamo, il passaggio di consegne include un runbook che copre come ruotare le credenziali, come ridistribuire e quale versione API punta l'app.",
+        "title": "Dallo studio"
+      },
+      "heading": "Proprietà, sicurezza e ambiti di accesso",
+      "paragraphs": [
+        "Chi controlla l'account sviluppatore dell'app, il repository del codice e l'hosting controlla l'app. Metti tutti e tre sotto gli account della tua azienda dal primo giorno e dai accesso al tuo sviluppatore invece del contrario.",
+        "Chiedi l'insieme più piccolo di ambiti di accesso di cui l'app ha bisogno. Un'esportazione di ordini non ha bisogno di accesso in scrittura ai prodotti. Nella tua amministrazione Shopify, solo le persone con il permesso Sviluppo app possono creare o gestire app personalizzate, quindi controlla chi lo detiene."
+      ]
+    },
+    {
+      "bullets": [
+        "Il problema in un paragrafo e il suo costo oggi in ore del personale o errori.",
+        "Le app che stai pagando ora e cosa fa ciascuna.",
+        "Sistemi da collegare, con link alla loro documentazione API.",
+        "Dati che si muovono, in quale direzione e ogni quanto.",
+        "Il tuo piano Shopify, poiché le API di Functions nelle app personalizzate hanno bisogno di Plus.",
+        "Chi possiede codice, hosting e account sviluppatore.",
+        "Chi mantiene l'app dopo il lancio e il budget per essa."
+      ],
+      "heading": "Definire l'ambito di un progetto di app personalizzata: il brief da inviare a uno sviluppatore",
+      "paragraphs": [
+        "Un brief chiaro mantiene i preventivi confrontabili e ferma l'espansione dell'ambito. Invia lo stesso a ogni sviluppatore con cui parli e chiedi a ciascuno una stima per voce più la sua opinione se Flow, Functions o un'app esistente potrebbe sostituire parte della costruzione. Per come fornitori diversi prezzano questo lavoro, vedi [Tariffe degli sviluppatori Shopify](/blog/shopify-developer-rates).",
+        "Pixel2Tech costruisce integrazioni specifiche per negozi e strumenti interni attraverso il nostro [servizio di piattaforme e app personalizzate](/services/custom-platforms-and-apps). La checklist qui sotto funziona con qualsiasi sviluppatore."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/apps/app-types/custom-apps",
+      "label": "Centro assistenza Shopify — App personalizzate"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/launch/distribution",
+      "label": "Shopify.dev — Distribuzione delle app"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/usage/versioning",
+      "label": "Shopify.dev — Versioning API"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/functions",
+      "label": "Shopify.dev — Shopify Functions"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/shopify-flow",
+      "label": "Centro assistenza Shopify — Shopify Flow"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/checkout-ui-extensions",
+      "label": "Shopify.dev — Estensioni UI del checkout"
+    }
+  ],
+  "title": "App Shopify personalizzata vs app pubblica: quando costruire la tua",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

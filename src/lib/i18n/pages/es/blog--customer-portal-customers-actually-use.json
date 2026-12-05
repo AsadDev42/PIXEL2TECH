@@ -1,0 +1,94 @@
+{
+  "kind": "article",
+  "path": "/blog/customer-portal-customers-actually-use",
+  "nav": "Un portal de clientes que los clientes realmente usan",
+  "title": "Un portal de clientes que los clientes realmente usan",
+  "description": "Un portal de clientes solo se gana su lugar cuando los clientes vuelven a él. Qué incluir en la versión uno, qué dejar fuera y cómo lanzarlo sin una construcción larga.",
+  "heading": "Un portal de clientes que los clientes realmente usan: qué incluir en la versión uno",
+  "intro": "Un portal de clientes solo se gana su lugar cuando los clientes vuelven a él. Qué incluir en la versión uno, qué dejar fuera y cómo lanzarlo sin una construcción larga.",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine",
+  "sections": [
+    {
+      "heading": "Empieza con las tareas que los clientes repiten",
+      "paragraphs": [
+        "Un portal de clientes debería ahorrar tiempo a todo el mundo. Los clientes deberían poder comprobar un pedido, encontrar un documento, pagar una factura o plantear una solicitud sin enviar otro correo. El personal debería responder a menos preguntas repetidas y dedicar más tiempo al trabajo que importa. Sin embargo, muchos portales se lanzan con buenas intenciones y después se ignoran en silencio. Los clientes los prueban una vez, no encuentran lo que necesitan y vuelven al correo y a las llamadas. El problema rara vez es la tecnología. Suele ser una versión uno que intenta hacer demasiado, o que pierde las pocas tareas que los clientes quieren de verdad. Esta guía expone qué pertenece a la versión uno y qué puede esperar.",
+        "Antes de elegir cualquier función, enumera las preguntas que tu equipo responde una y otra vez. Ejemplos habituales son: dónde está mi pedido, cuándo llegará, puedo tener una copia de mi factura y cómo informo de un problema. Esas son las tareas que tu portal debe gestionar primero. Si una función propuesta no coincide con una tarea repetida del cliente, puede esperar. Esto mantiene la construcción corta y les da a los clientes una razón inmediata para volver."
+      ]
+    },
+    {
+      "heading": "Haz que el inicio de sesión sea sencillo y seguro",
+      "paragraphs": [
+        "Nada desanima el uso más rápido que un inicio de sesión difícil. Los clientes deberían iniciar sesión con una dirección de correo y una contraseña, recuperar el acceso fácilmente y mantenerse conectados en un dispositivo de confianza cuando proceda. La seguridad sigue importando, así que usa reglas de contraseñas fuertes, protección frente a intentos fallidos repetidos y una forma clara de informar de una cuenta sospechosa. El objetivo es un equilibrio: lo bastante seguro para proteger la información del cliente, lo bastante sencillo para que nadie necesite instrucciones para entrar."
+      ]
+    },
+    {
+      "heading": "Muestra el estado con claridad, en lenguaje sencillo",
+      "paragraphs": [
+        "Los clientes abren un portal porque quieren una respuesta, no un rompecabezas. El estado del pedido, el progreso del proyecto, los detalles de las citas y el estado de los pagos deberían ser visibles en cuanto inician sesión. Usa palabras sencillas que un cliente usaría, y evita códigos internos o jerga. Si una entrega se retrasa, dilo y di qué ocurre después. Si un documento está listo, muéstralo donde el cliente espera encontrarlo. Cuando los clientes confían en lo que ven, dejan de perseguir actualizaciones por correo."
+      ]
+    },
+    {
+      "heading": "Mantén los documentos y los pagos en un solo lugar",
+      "paragraphs": [
+        "Un portal se vuelve útil cuando elimina la búsqueda de papeles. Las facturas, los presupuestos, los contratos y los informes deberían agruparse por pedido, proyecto o fecha, y cada archivo debería tener un nombre claro. Los clientes deberían descargar lo que necesitan sin pedir a tu equipo que lo reenvíe. Los pagos pertenecen al mismo lugar, con una vista clara de qué se debe, qué se ha pagado y qué está vencido."
+      ]
+    },
+    {
+      "heading": "Ofrece ayuda y deja el resto para la versión dos",
+      "paragraphs": [
+        "Incluso un buen portal no puede responder a todas las preguntas, así que una opción de ayuda clara es esencial. Un formulario de solicitud sencillo, con unos pocos campos para el tema y un mensaje, funciona bien para la versión uno. Muestra al cliente que la solicitud se recibió y déjale ver las respuestas y actualizaciones en el portal. Evita añadir chat en vivo, chatbots y categorías de tickets complejas en la versión uno a menos que los clientes las hayan pedido. La misma contención se aplica en otros lugares: los informes avanzados y los permisos complejos pueden esperar hasta que sepas qué usan los clientes de verdad."
+      ]
+    }
+  ],
+  "keywords": [
+    "portal de clientes",
+    "funciones de un portal de clientes",
+    "plataformas personalizadas",
+    "portal de autoservicio para clientes",
+    "versión uno de un portal"
+  ],
+  "keyTakeaways": [
+    "Un portal se gana las visitas repetidas haciendo muy bien un número pequeño de tareas cotidianas.",
+    "La versión uno debería centrarse en el estado, los documentos, los pagos y pedir ayuda.",
+    "Un inicio de sesión claro, una navegación sencilla y páginas adaptadas al móvil importan más que las funciones extra.",
+    "Lanza con un grupo pequeño de clientes reales, observa cómo lo usan y mejora desde ahí.",
+    "Un portal debería reducir los correos y las llamadas, no simplemente trasladar la misma confusión a internet."
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuánto debería tardar en construirse la versión uno?",
+      "a": "Depende de tus sistemas, pero una versión uno enfocada con inicio de sesión, estado, documentos, pagos y un formulario de ayuda es mucho más rápida que un portal que intenta cubrirlo todo. Mantener el alcance pequeño es el factor principal."
+    },
+    {
+      "q": "¿Debería obligarse a los clientes a usar el portal?",
+      "a": "No. Compártelo en el momento adecuado, por ejemplo cuando se confirma un pedido o se envía una factura, y explica la única tarea que facilita."
+    },
+    {
+      "q": "¿Y si los clientes no se sienten cómodos con la tecnología?",
+      "a": "Mantén las páginas sencillas, usa botones grandes y claros, y prueba con unos pocos clientes reales antes de un lanzamiento más amplio."
+    },
+    {
+      "q": "¿Cómo sabemos si el portal funciona?",
+      "a": "Observa las visitas repetidas y las tareas completadas, y cuenta las consultas repetidas sobre los mismos temas. Las visitas repetidas y menos solicitudes de estado muestran que funciona."
+    },
+    {
+      "q": "¿Qué funciones debería incluir un portal de clientes en la versión uno?",
+      "a": "Céntrate en las tareas cotidianas que los clientes repiten: comprobar el estado, encontrar documentos, pagar facturas y pedir ayuda. Añade un inicio de sesión sencillo y seguro y páginas adaptadas al móvil, y muestra el estado del pedido o del proyecto en lenguaje sencillo. Deja el chat en vivo, los chatbots, las categorías de tickets complejas, los informes avanzados y los permisos complejos para después, a menos que los clientes los hayan pedido."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Una plataforma de reservas personalizada frente al software estándar: una guía de decisión para empresas de servicios",
+      "to": "/blog/custom-booking-platform-vs-off-the-shelf-software"
+    },
+    {
+      "label": "Coste de desarrollo de una aplicación web personalizada en 2026: tarifas en EE. UU., Reino Unido y la UE",
+      "to": "/blog/custom-web-app-development-cost"
+    }
+  ],
+  "cta": {
+    "title": "¿Planeas un portal de clientes?",
+    "body": "Un portal de clientes no necesita ser grande para ser útil. Necesita responder a las preguntas que los clientes hacen más, en un lugar que puedan encontrar fácilmente, en cualquier dispositivo. Pixel2Tech crea plataformas y aplicaciones personalizadas para empresas que quieren herramientas prácticas que sus clientes usarán de verdad. Si estás planeando un portal, habla con el equipo sobre qué debería incluir la versión uno para tus clientes."
+  }
+}

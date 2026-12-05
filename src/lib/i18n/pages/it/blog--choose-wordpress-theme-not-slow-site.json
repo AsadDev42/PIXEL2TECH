@@ -1,0 +1,95 @@
+{
+  "cta": {
+    "body": "Pixel2Tech costruisce e mantiene siti web WordPress veloci, dalla scelta del tema e configurazione ai controlli continui di velocità e alla cura dei plugin. Se il tuo sito sembra lento e il tema è la causa probabile, una revisione WordPress è un punto di partenza pratico.",
+    "title": "Costruisci e mantieni un sito web WordPress veloce"
+  },
+  "description": "Un tema WordPress decide gran parte della velocità del tuo sito prima che tu aggiunga un singolo plugin. Ecco come sceglierne uno che resti veloce.",
+  "faqs": [
+    {
+      "a": "Non necessariamente. Alcuni temi gratuiti sono molto leggeri e veloci, e alcuni temi a pagamento sono pesanti. Valuta un tema da cosa carica la sua demo e da come è costruito, non dal suo prezzo.",
+      "q": "Un tema gratuito è più lento di un tema a pagamento?"
+    },
+    {
+      "a": "Non sempre, ma di solito aggiungono più codice di un tema costruito per l'editor standard. Se hai bisogno di un builder, scegline uno leggero e usalo solo dove il design ne ha bisogno, non su ogni pagina.",
+      "q": "I temi con page builder rallentano sempre un sito?"
+    },
+    {
+      "a": "Non esiste un numero fisso, perché un plugin piccolo e ben costruito costa meno di uno grande e mal costruito. Come guida, se il tuo elenco cresce oltre circa quindici plugin attivi, rivedi ciascuno e rimuovi tutto ciò che il sito non usa.",
+      "q": "Quanti plugin sono troppi?"
+    },
+    {
+      "a": "I tuoi post e le tue pagine restano, perché vivono in WordPress, non nel tema. Menu, widget e alcune impostazioni specifiche del tema potrebbero dover essere ricostruiti, quindi fai il backup del sito e prova il cambiamento prima su una copia.",
+      "q": "Posso cambiare tema in seguito senza perdere contenuti?"
+    }
+  ],
+  "heading": "Come scegliere un tema WordPress che non rallenti il tuo sito",
+  "internalLinks": [
+    {
+      "label": "Aggiornamenti dei plugin WordPress senza rompere il sito: una routine settimanale sicura",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "Manutenzione WordPress: le attività mensili che impediscono ai piccoli problemi di diventare downtime",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "Un tema WordPress decide gran parte della velocità del tuo sito prima che tu aggiunga un singolo plugin. Ecco come sceglierne uno che resti veloce.",
+  "keyTakeaways": [
+    "Un tema controlla gran parte della velocità del tuo sito, quindi testalo prima di impegnarti, non dopo il lancio.",
+    "Preferisci un tema leggero con le funzionalità di cui hai bisogno, non un tema pesante con funzionalità che non userai mai.",
+    "Controlla la demo del tema con un test di velocità e guarda cosa carica, non solo come appare.",
+    "Mantieni i plugin pochi e con uno scopo: un tema pesante più molti plugin è la causa abituale di un sito lento.",
+    "Aggiorna il tema e testa la velocità dopo ogni cambiamento importante, così un rallentamento viene individuato presto."
+  ],
+  "keywords": [
+    "scegliere un tema WordPress",
+    "tema WordPress veloce",
+    "velocità del sito WordPress",
+    "tema WordPress leggero",
+    "WordPress Pixel2Tech"
+  ],
+  "kind": "article",
+  "nav": "Come scegliere un tema WordPress che non rallenti il tuo sito",
+  "path": "/blog/choose-wordpress-theme-not-slow-site",
+  "sections": [
+    {
+      "heading": "Testa la demo prima di comprare o installare",
+      "paragraphs": [
+        "Un tema WordPress imposta la velocità del tuo sito prima che tu scriva una parola o installi un plugin. Un tema pesante carica script, font e funzionalità extra su ogni pagina, e nessuna quantità di caching annulla del tutto questo. Un tema leggero e ben costruito carica solo ciò di cui la pagina ha bisogno. Scegli il tema pensando alla velocità dall'inizio, e il tuo sito resterà veloce man mano che cresce.",
+        "La demo di un tema è la migliore prova di velocità che otterrai prima di impegnarti. Fai passare la demo attraverso un test di velocità della pagina e guarda i risultati con occhi nuovi. Presta attenzione a quanto carica la pagina e quanto tempo impiega a diventare utilizzabile, non solo al punteggio in evidenza. Una demo che carica lentamente sul server stesso del creatore del tema caricherà lentamente anche sul tuo.",
+        "Apri anche la demo su un telefono. La maggior parte dei tuoi visitatori arriverà da mobile, e un tema che sembra a posto su desktop può sembrare pesante su uno schermo più piccolo. Scorri, tocca il menu e nota se qualcosa balbetta o salta mentre carica. Se la demo sembra lenta, scegli un altro tema. L'aspetto può essere ricostruito; una base pesante è molto più difficile da correggere."
+      ]
+    },
+    {
+      "heading": "Preferisci un tema leggero con le funzionalità di cui hai bisogno",
+      "paragraphs": [
+        "I temi che promettono tutto spesso consegnano un sito lento. Page builder, slider, animazioni, popup e decine di layout demo aggiungono tutti codice, e quel codice carica che tu usi o meno la funzionalità. Un tema che fa bene un lavoro, e ti lascia aggiungere gli extra di cui hai davvero bisogno, è quasi sempre più veloce.",
+        "Elenca le funzionalità di cui il tuo sito ha davvero bisogno prima di fare shopping: un blog, un modulo di contatto, una pagina di prenotazione, un negozio. Poi trova un tema che copra quell'elenco e poco altro. Se un tema pubblicizza cinquanta funzionalità e te ne servono cinque, stai pagando le altre quarantacinque in tempo di caricamento a ogni visita. Per una routine che mantiene sano un sito WordPress dopo il lancio, leggi [Aggiornamenti dei plugin WordPress senza rompere il sito](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Guarda cosa carica il tema, non solo come appare",
+      "paragraphs": [
+        "Due temi possono sembrare simili e caricare in modo molto diverso. Uno carica un singolo foglio di stile e un piccolo script. L'altro carica diversi file di font, una libreria slider, un set di icone e un framework di page builder prima che il visitatore veda qualcosa. La differenza si mostra in ogni caricamento di pagina, su ogni dispositivo.",
+        "Prima di scegliere, controlla i dettagli del tema: quando è stato aggiornato l'ultima volta, se funziona con la versione attuale di WordPress e cosa dicono gli altri utenti sulla sua velocità. Un tema che non viene aggiornato da molto tempo è un rischio, non un affare. Controlla anche se supporta l'editor che intendi usare, così non sei costretto a un builder pesante solo per modificare una pagina."
+      ]
+    },
+    {
+      "heading": "Mantieni i plugin pochi e con uno scopo",
+      "paragraphs": [
+        "Un tema veloce non può salvare un sito appesantito dai plugin. Ogni plugin aggiunge codice, e alcuni lo aggiungono a ogni pagina anche quando servono solo su una. Lo schema abituale è un tema pesante più una dozzina di plugin, e poi la sorpresa quando il sito è lento. Mantieni breve l'elenco dei plugin: un plugin per i moduli, uno per la SEO, uno per la sicurezza, uno per il backup e solo gli extra che l'azienda usa davvero.",
+        "Rivedi l'elenco dei plugin ogni pochi mesi e rimuovi tutto ciò che è inutilizzato. Se due plugin fanno lo stesso lavoro, tienine uno. Se un plugin non viene aggiornato da molto tempo, sostituiscilo. Un elenco di plugin piccolo e attuale è uno dei guadagni di velocità più economici che un sito WordPress ha."
+      ]
+    },
+    {
+      "heading": "Aggiorna il tema e ritesta la velocità dopo i cambiamenti",
+      "paragraphs": [
+        "La velocità non è una scelta una tantum. Aggiornamenti del tema, nuovi plugin, nuove immagini e nuove pagine cambiano tutti quanto velocemente carica il sito. Testa la velocità dopo ogni cambiamento importante, e almeno una volta al mese come routine. Se il sito diventa più lento, controlla prima il cambiamento più recente: un nuovo plugin, un'immagine grande o un'impostazione del tema che ha attivato una funzionalità pesante.",
+        "Mantieni le immagini piccole prima del caricamento, usa le dimensioni di immagine che WordPress genera ed evita di caricare foto a dimensione piena direttamente da una fotocamera. La scelta del tema è la base, ma le abitudini intorno ad essa decidono se il sito resta veloce. Un controllo mensile richiede poco tempo e impedisce ai piccoli rallentamenti di diventare un sito che i visitatori abbandonano."
+      ]
+    }
+  ],
+  "title": "Scegli un tema WordPress che resti veloce",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

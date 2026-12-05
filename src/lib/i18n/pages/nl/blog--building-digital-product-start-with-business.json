@@ -1,0 +1,143 @@
+{
+  "cta": {
+    "body": "Wij helpen bedrijven producten te plannen en te bouwen rond de uitkomst die ze nodig hebben, niet rond een techstack.",
+    "title": "Heeft u een bedrijfsprobleem dat u met technologie wilt oplossen?"
+  },
+  "description": "De meeste oprichters beginnen niet met een technologieprobleem — ze beginnen met een bedrijfsprobleem. Waarom succesvolle producten worden gebouwd rond uitkomsten in plaats van functies.",
+  "faqs": [
+    {
+      "a": "Beginnen met de technologie of een specifieke functielijst in plaats van met het bedrijfsprobleem. Dit leidt er vaak toe dat er te veel wordt gebouwd aan dingen die de kernfrictie niet echt oplossen.",
+      "q": "Wat is de meest voorkomende fout die oprichters maken bij het bouwen van een product?"
+    },
+    {
+      "a": "Een functie is 'wat' de software doet (bijvoorbeeld een dashboard). Een uitkomst is 'waarom' u het heeft gebouwd (bijvoorbeeld de manager 5 uur rapportagetijd per week besparen).",
+      "q": "Hoe definieer ik een 'bedrijfsuitkomst' versus een 'functie'?"
+    },
+    {
+      "a": "Alleen wanneer u een specifieke workflow heeft geïdentificeerd waarin handmatig werk hoog is, klanten wachten of informatie moeilijk te vinden is. AI moet een duidelijk bedrijfsdoel dienen.",
+      "q": "Wanneer moet ik overwegen AI aan mijn product toe te voegen?"
+    },
+    {
+      "a": "Het houdt in dat u het huidige proces in kaart brengt, frictiepunten identificeert en vraagt hoe een digitale oplossing een specifiek doel kan bereiken, zoals kosten verlagen of snelheid verbeteren, voordat u code schrijft.",
+      "q": "Hoe ziet 'beginnen met het bedrijf' er in de praktijk uit?"
+    },
+    {
+      "a": "Een MVP (Minimum Viable Product) stelt u in staat snel van echte gebruikers te leren. Het helpt u te valideren dat u het juiste probleem oplost voordat u zwaar investeert in complexe functies.",
+      "q": "Waarom is een MVP beter dan een complete productlancering?"
+    }
+  ],
+  "heading": "Een digitaal product bouwen? Begin met het bedrijf, niet met de technologie",
+  "internalLinks": [
+    { "label": "Onze diensten", "to": "/services" },
+    { "label": "Productstrategie", "to": "/services" },
+    { "label": "AI & automatisering", "to": "/services" },
+    { "label": "Casestudies", "to": "/portfolio" },
+    { "label": "Neem contact met ons op", "to": "/contact" }
+  ],
+  "intro": "De meeste oprichters beginnen niet met een technologieprobleem — ze beginnen met een bedrijfsprobleem. Leer waarom succesvolle producten worden gebouwd rond uitkomsten in plaats van functies.",
+  "keyTakeaways": [
+    "Een digitaal product is een oplossing voor een bedrijfsprobleem, niet zomaar een app.",
+    "Focus op uitkomsten (tijd bespaard, betere ervaring) in plaats van op een lijst met functies.",
+    "Bouw eerst de kleinste nuttige versie (MVP) om het kernidee te valideren.",
+    "AI moet worden geïntegreerd om specifieke frictie weg te nemen, niet zomaar als modewoord.",
+    "Schaalbaarheid begint met nadenken over het bedrijf over drie jaar.",
+    "De beste technologie laat een bedrijf eenvoudiger aanvoelen om te runnen."
+  ],
+  "keywords": [
+    "ontwikkeling van digitale producten",
+    "bedrijfsuitkomsten",
+    "technologiestrategie",
+    "productontwerp voor startups",
+    "frictiereductie",
+    "MVP-ontwikkeling",
+    "AI-productstrategie",
+    "bedrijfssystemen",
+    "operationele efficiëntie",
+    "digitale transformatie"
+  ],
+  "kind": "article",
+  "nav": "Een digitaal product bouwen? Begin met het bedrijf, niet met de technologie",
+  "path": "/blog/building-digital-product-start-with-business",
+  "sections": [
+    {
+      "heading": "De meeste oprichters beginnen niet met een technologieprobleem",
+      "paragraphs": [
+        "Ze beginnen met een bedrijfsprobleem. Klanten hebben moeite om een proces af te ronden. Het team besteedt te veel tijd aan handmatig werk. Verschillende tools communiceren niet met elkaar. Het bedrijf groeit, maar de systemen erachter niet.",
+        "Dan komt de voor de hand liggende oplossing: 'We moeten een product bouwen.' Misschien wel. Maar voordat u de technologie kiest, is er een belangrijkere vraag: wat probeert u precies te verbeteren?"
+      ]
+    },
+    {
+      "callout": {
+        "body": "Het doel is niet software; het doel is de frictie oplossen die uw bedrijf ervan weerhoudt te schalen.",
+        "title": "Productinzicht"
+      },
+      "heading": "Een digitaal product is niet zomaar een app",
+      "paragraphs": [
+        "Het is gemakkelijk om een digitaal product te zien als schermen, functies en code. Maar een succesvol product zit in een groter bedrijfssysteem. Het verbindt mensen, processen, gegevens, technologie en klantervaring.",
+        "Een startup wil bijvoorbeeld misschien een klantenportaal bouwen. Het echte probleem kan zijn dat klanten herhaaldelijk om dezelfde informatie vragen, medewerkers handmatig records bijwerken of gegevens verspreid over verschillende tools staan. Alleen een portaal bouwen lost dit niet noodzakelijk op. De betere oplossing kan een product combineren met automatisering en betere workflows."
+      ]
+    },
+    {
+      "heading": "Functies creëren geen waarde. Uitkomsten wel.",
+      "paragraphs": [
+        "Oprichters vragen vaak: 'Welke functies moeten we bouwen?' Een betere vraag is: 'Wat moet er beter worden nadat we het hebben gebouwd?'",
+        "Misschien wilt u operationeel werk verminderen, uw team tijd besparen, de klantervaring verbeteren of meer klanten ondersteunen zonder complexiteit toe te voegen. Dit zijn bedrijfsuitkomsten. Technologie is simpelweg het mechanisme om ze te bereiken.",
+        "Bij Pixel2Tech richten we ons op uitkomsten vóór tools. Onze aanpak combineert digitale producten, AI, automatisering, systemen en klantervaring op basis van wat het bedrijf daadwerkelijk nodig heeft."
+      ]
+    },
+    {
+      "heading": "Bouw niet alles tegelijk",
+      "paragraphs": [
+        "Een andere veelvoorkomende fout is proberen het complete product vanaf dag één te bouwen. Meer functies, meer integraties, meer dashboards, meer complexiteit.",
+        "Het resultaat is vaak een duur product dat te lang duurt om te lanceren en nog steeds de belangrijkste vraag niet beantwoordt: hebben klanten dit daadwerkelijk nodig?",
+        "Een betere aanpak is om de kleinste nuttige versie van het product (MVP) te identificeren. Bouw wat het kernidee bewijst. Leer van echte gebruikers. Verbeter daarna. Uw eerste versie hoeft niet perfect te zijn; hij moet nuttig zijn."
+      ]
+    },
+    {
+      "heading": "Waar past AI?",
+      "paragraphs": [
+        "AI kan digitale producten krachtiger maken. Maar AI toevoegen simpelweg omdat iedereen erover praat, is geen strategie. Begin met de workflow.",
+        "Waar besteedt uw team repetitieve inspanning? Waar wachten klanten? Waar is informatie moeilijk te vinden? Daar kan AI waarde creëren. Het kan een AI-assistent zijn, geautomatiseerde documentverwerking of leadkwalificatie.",
+        "Het doel is niet om te zeggen 'Ons product gebruikt AI.' Het doel is om te zeggen 'Ons product maakt dit deel van het bedrijf aanzienlijk beter.'"
+      ]
+    },
+    {
+      "bullets": [
+        "Welk probleem lossen we op? (Beschrijf het zonder technologie te noemen)",
+        "Wie ervaart het probleem? (Begrijp de gebruiker of het team dat er last van heeft)",
+        "Wat gebeurt er vandaag? (Breng het huidige proces in kaart)",
+        "Waar zit de frictie? (Zoek naar vertragingen en handmatig werk)",
+        "Wat is de eenvoudigste oplossing? (Beslis pas nu tussen product, automatisering of AI)"
+      ],
+      "heading": "Een eenvoudig kader voor oprichters",
+      "paragraphs": ["Stel uzelf vijf vragen voordat u uw volgende digitale product bouwt:"]
+    },
+    {
+      "heading": "Bouw systemen die met u mee kunnen groeien",
+      "paragraphs": [
+        "De technologiebeslissingen die u vandaag neemt, kunnen uw bedrijf jarenlang beïnvloeden. Een snelle oplossing kan werken wanneer u 10 klanten heeft; bij 1.000 kan hij een probleem worden. Daarom moeten oprichters verder kijken dan de eerste lancering.",
+        "Vraag: schaalt dit? Kunnen nieuwe tools ermee integreren? Kan het systeem het bedrijf over drie jaar ondersteunen? Een goede technologiestrategie houdt rekening met de toekomst, niet alleen met de lancering."
+      ]
+    },
+    {
+      "heading": "Het beste digitale product laat het bedrijf eenvoudiger aanvoelen",
+      "paragraphs": [
+        "De sterkste producten zijn niet altijd degenen met de meeste functies. Het zijn degenen die frictie wegnemen, repetitief werk verminderen en klanten een betere ervaring geven. Ze creëren ruimte voor het bedrijf om te groeien.",
+        "Technologie moet frictie wegnemen, niet creëren. Bij Pixel2Tech helpen we bedrijven complexiteit te vereenvoudigen via AI, automatisering, systemen, digitale producten en moderne digitale ervaringen. Want het doel is niet om meer technologie te bouwen; het doel is om betere bedrijven te bouwen met technologie."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.forbes.com/",
+      "label": "Forbes — Waarom bedrijfsgestuurde technologie wint"
+    },
+    {
+      "href": "https://www.gartner.com/",
+      "label": "Gartner — De toekomst van digitaal productmanagement"
+    }
+  ],
+  "title": "Ontwikkeling van digitale producten: begin met het bedrijf",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

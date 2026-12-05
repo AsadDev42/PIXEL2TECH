@@ -1,0 +1,309 @@
+{
+  "kind": "article",
+  "path": "/blog/custom-shopify-app-vs-public-app",
+  "nav": "Aplicación de Shopify personalizada frente a pública",
+  "title": "Aplicación de Shopify personalizada frente a aplicación pública: cuándo crear la tuya",
+  "description": "Cuándo gana una aplicación de Shopify personalizada frente a pagar por aplicaciones públicas: señales de que necesitas una, coste total de propiedad, casos de uso habituales y alternativas como Functions.",
+  "heading": "Aplicación de Shopify personalizada frente a aplicación pública: cuándo crear la tuya",
+  "intro": "Cuándo gana una aplicación de Shopify personalizada frente a pagar por aplicaciones públicas, cuánto cuesta poseerla y qué probar primero: Shopify Functions, extensiones de pago y Flow.",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine",
+  "sections": [
+    {
+      "heading": "¿Cuál es la diferencia entre una aplicación de Shopify personalizada y una pública?",
+      "definition": "Una aplicación pública se crea para muchas tiendas, pasa la revisión de aplicaciones de Shopify y se instala desde la Shopify App Store. Una aplicación personalizada se crea para una tienda, o para tiendas de una misma organización Plus, se salta la revisión de aplicaciones y no puede cobrar a través de la facturación de aplicaciones de Shopify. Elige la personalizada cuando tu flujo de trabajo es específico de tu empresa.",
+      "paragraphs": [
+        "El término antiguo «aplicación privada» aún aparece en las búsquedas. Hoy, la [página de ayuda de aplicaciones personalizadas](https://help.shopify.com/en/manual/apps/app-types/custom-apps) de Shopify describe una aplicación personalizada como una que tú o un desarrollador creáis exclusivamente para tu tienda. Las aplicaciones personalizadas nuevas se crean y gestionan en el Dev Dashboard de Shopify. Las aplicaciones personalizadas heredadas creadas en el administrador de Shopify antes del 1 de enero de 2026 aún pueden gestionarse desde el administrador.",
+        "La [documentación de distribución de aplicaciones](https://shopify.dev/docs/apps/launch/distribution) de Shopify añade dos detalles que importan para la planificación. La distribución personalizada cubre una sola tienda o varias tiendas de la misma organización Plus, y no puedes cambiar el método de distribución de una aplicación después de elegirlo. Las aplicaciones personalizadas tampoco pueden cobrar a los comerciantes a través del sistema de facturación de aplicaciones de Shopify, lo que no importa cuando el comerciante es quien paga la construcción."
+      ],
+      "table": {
+        "caption": "Aplicaciones de Shopify públicas frente a personalizadas (a septiembre de 2026)",
+        "headers": ["Pregunta", "Aplicación pública", "Aplicación personalizada"],
+        "rows": [
+          [
+            "Creada para",
+            "Muchos comerciantes",
+            "Tu tienda, o tiendas de una misma organización Plus"
+          ],
+          [
+            "Revisión de aplicaciones de Shopify",
+            "Obligatoria, listada o no listada",
+            "No obligatoria"
+          ],
+          [
+            "Desde dónde se instala",
+            "Shopify App Store o un enlace directo",
+            "Un enlace de instalación del desarrollador"
+          ],
+          [
+            "Cómo pagas",
+            "Suscripción mensual o tarifas de uso",
+            "Coste de construcción más alojamiento y mantenimiento"
+          ],
+          ["Quién decide la hoja de ruta", "El proveedor de la aplicación", "Tú"],
+          [
+            "Quién gestiona las actualizaciones de la API",
+            "El proveedor de la aplicación",
+            "Tú o tu desarrollador"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Señales de que necesitas una aplicación personalizada",
+      "paragraphs": [
+        "Las aplicaciones personalizadas tienen sentido cuando el trabajo es específico de cómo funciona tu empresa, no una función habitual de la tienda. Un widget de reseñas es un problema resuelto. Sincronizar el stock entre Shopify y el sistema de almacén que tu empresa eligió hace diez años normalmente no lo es.",
+        "Una prueba rápida: si puedes describir el trabajo como «cuando esto ocurre en Shopify, haz aquello en otro sistema», es una integración, y las integraciones son donde las aplicaciones personalizadas suelen rentabilizarse. Si la descripción empieza con «en la página de producto», busca primero una aplicación pública o una sección de tema personalizada, porque las funciones de la tienda son más baratas de construir en el tema."
+      ],
+      "bullets": [
+        "Estás pagando por varias aplicaciones que se solapan, y ninguna hace el trabajo completo.",
+        "El personal copia datos entre Shopify y otro sistema a mano cada día.",
+        "Tu proceso depende de reglas de negocio que ninguna aplicación pública admite, como pasos de aprobación o lógica de precios regionales.",
+        "Una aplicación pública necesita más acceso a los datos de tu tienda del que te sientes cómodo concediendo.",
+        "Un socio de integración, como un mensajero o un proveedor de ERP, tiene una API pero no una aplicación de Shopify.",
+        "Necesitas informes que combinen datos de Shopify con datos de otros sistemas."
+      ]
+    },
+    {
+      "heading": "Cuándo una aplicación pública es la elección más inteligente",
+      "paragraphs": [
+        "Para la mayoría de las funciones de la tienda, una aplicación pública bien respaldada es más barata y segura que el código personalizado. El proveedor reparte los costes de desarrollo, seguridad y actualización de la API entre muchos comerciantes, y tú obtienes mejoras que no pagaste por construir.",
+        "Sin embargo, las aplicaciones públicas tienen un coste que no aparece en la factura. Cada una puede añadir scripts a tus páginas, y algunas dejan código tras desinstalarlas. Si tu tienda ha pasado por varias aplicaciones, consulta [cómo eliminar el código sobrante de aplicaciones de Shopify](/blog/remove-leftover-shopify-app-code), y comprueba qué añade cada aplicación al retraso de interacción usando nuestra guía sobre [INP de Shopify y Core Web Vitals](/blog/shopify-inp-core-web-vitals)."
+      ],
+      "bullets": [
+        "Elige una aplicación pública cuando la función es habitual: reseñas, suscripciones, fidelidad, captación de correos.",
+        "Elige una aplicación pública cuando la necesitas funcionando este mes, no el trimestre que viene.",
+        "Elige una aplicación pública cuando el proveedor admite extensiones de aplicaciones para temas, para que añada bloques en lugar de editar el código del tema.",
+        "Elige una aplicación pública cuando no tienes un desarrollador disponible para mantener código personalizado."
+      ]
+    },
+    {
+      "heading": "Prueba esto primero: Shopify Functions, extensiones de pago y Flow",
+      "definition": "Antes de encargar una aplicación personalizada completa, comprueba si los propios puntos de extensión de Shopify o las automatizaciones de Flow cubren la necesidad; son más baratos de construir y mantener.",
+      "paragraphs": [
+        "Shopify ha trasladado mucha lógica personalizada a puntos de extensión compatibles. Según la [documentación de Functions](https://shopify.dev/docs/apps/build/functions) de Shopify, Functions personaliza la lógica del backend como descuentos, opciones de pago y entrega, validación del carrito y del pago, enrutamiento de pedidos y paquetes. Hay un límite de plan importante: solo las tiendas con un plan Shopify Plus pueden usar aplicaciones personalizadas que contengan API de Functions, aunque las aplicaciones públicas con Functions funcionan en todos los planes.",
+        "[Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) es una aplicación gratuita en los planes Basic, Grow, Advanced y Plus. Vigila los eventos de la tienda y ejecuta acciones cuando se cumplen condiciones, como etiquetar pedidos de alto riesgo o alertar al personal cuando el stock se agota. Las tiendas en Grow, Advanced y Plus pueden usar su acción Send HTTP Request, que puede llamar a la API de otro sistema, y eso cubre algunas integraciones que la gente supone que necesitan una aplicación personalizada.",
+        "El pago es el tercer lugar donde mirar. Las [extensiones de UI de pago](https://shopify.dev/docs/api/checkout-ui-extensions) permiten que las aplicaciones añadan contenido y campos al pago, pero Shopify limita las extensiones en los pasos de información, envío y pago a las tiendas Plus. Si tu idea depende de cambiar esos pasos y no estás en Plus, replantea la idea antes de definir el alcance de la aplicación."
+      ],
+      "table": {
+        "caption": "Opciones de extensión de Shopify y notas sobre planes (a septiembre de 2026)",
+        "headers": ["Opción", "Qué gestiona", "Notas sobre el plan"],
+        "rows": [
+          [
+            "Shopify Flow",
+            "Automatizaciones basadas en eventos: etiquetado, notificaciones, integraciones sencillas",
+            "Gratuito en Basic, Grow, Advanced y Plus; Send HTTP Request en Grow y superiores"
+          ],
+          [
+            "Shopify Functions",
+            "Lógica del backend para descuentos, entrega, pagos, validación y paquetes",
+            "Las aplicaciones personalizadas con Functions requieren Plus; las aplicaciones públicas con Functions funcionan en todos los planes"
+          ],
+          [
+            "Extensiones de UI de pago",
+            "Contenido y campos personalizados en el pago",
+            "Los pasos de información, envío y pago son solo para Plus"
+          ],
+          [
+            "Aplicación personalizada",
+            "Integraciones, herramientas de administración, informes, sincronización de datos",
+            "Las API de Functions dentro de una aplicación personalizada necesitan Plus"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Cuánto cuesta realmente poseer una aplicación de Shopify personalizada?",
+      "paragraphs": [
+        "El presupuesto de construcción es la parte más pequeña de la decisión. Una aplicación personalizada tiene costes de funcionamiento, y el más predecible es el calendario de lanzamientos de Shopify. La [documentación de versionado de la API](https://shopify.dev/docs/api/usage/versioning) de Shopify dice que una nueva versión de la API sale cada tres meses, cada versión estable se admite durante al menos 12 meses y las versiones consecutivas se solapan durante al menos nueve meses. Si una aplicación llama a una versión que ya no está disponible, Shopify avanza a la versión compatible más antigua, lo que puede cambiar el comportamiento sin aviso. Presupuesta una revisión al menos una vez al año y cambios pequeños con más frecuencia.",
+        "Las integraciones nuevas deberían usar la API de administración GraphQL. La [API de administración REST](https://shopify.dev/docs/api/admin-rest) de Shopify es una API heredada desde el 1 de octubre de 2024, así que un desarrollador que proponga REST para trabajo nuevo está añadiendo deuda de mantenimiento desde el primer día.",
+        "Usa la hoja de trabajo siguiente y rellena tus propias cifras. Solo como ejemplo ilustrativo: tres aplicaciones que se solapan a $50, $100 y $150 al mes suman $300 al mes, o $10,800 en tres años. Una aplicación personalizada que las sustituya tiene que quedar por debajo de eso una vez que añadas su coste de construcción, alojamiento y tres años de mantenimiento, o entregar algo que las aplicaciones no pueden, como eliminar horas de trabajo manual cada semana."
+      ],
+      "table": {
+        "caption": "Hoja de trabajo del coste total de propiedad (visión a tres años)",
+        "headers": ["Línea de coste", "Aplicaciones públicas", "Aplicación personalizada"],
+        "rows": [
+          ["Inicial", "Tiempo de configuración y ajuste", "Descubrimiento, diseño y construcción"],
+          [
+            "Mensual",
+            "Suscripciones y tarifas de uso",
+            "Alojamiento, supervisión y registro de errores"
+          ],
+          [
+            "Trimestral",
+            "Ninguno directamente; el proveedor gestiona las versiones de la API",
+            "Revisión de la versión de la API y correcciones"
+          ],
+          [
+            "Cuando las cosas cambian",
+            "Esperar al proveedor o cambiar de aplicación",
+            "Pagar a tu desarrollador para cambiarla"
+          ],
+          [
+            "Tiempo del personal",
+            "Soluciones alternativas para funciones que faltan",
+            "Formación y soporte interno"
+          ],
+          [
+            "Coste de salida",
+            "Eliminar código sobrante, migrar datos",
+            "Documentación y entrega si cambias de desarrollador"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Casos de uso habituales de aplicaciones personalizadas",
+      "paragraphs": [
+        "Las mejores aplicaciones personalizadas suelen sustituir trabajo manual que ocurre cada día. Tienden a funcionar en segundo plano, no en tu tienda."
+      ],
+      "bullets": [
+        "Sincronización con ERP e inventario: enviar pedidos al ERP y recuperar los niveles de stock según un calendario.",
+        "Integraciones con mensajeros y 3PL: reservar envíos con un mensajero regional que no tiene aplicación de Shopify y escribir los números de seguimiento en los pedidos.",
+        "Reglas de precios y aprobación: lógica para clientes comerciales o listas de precios regionales que va más allá de los códigos de descuento. Comprueba primero los catálogos B2B nativos de Shopify.",
+        "Informes financieros y fiscales: exportaciones formateadas para tu contable o para los requisitos locales de facturas fiscales.",
+        "Herramientas internas de administración: ediciones en masa, comprobaciones de datos o enriquecimiento de datos de producto que tu equipo ejecuta cada semana.",
+        "Canalizaciones de datos: enviar datos de pedidos y clientes a un almacén o a una herramienta de BI."
+      ]
+    },
+    {
+      "heading": "Cómo es un proyecto de aplicación personalizada",
+      "paragraphs": [
+        "Las aplicaciones de integración fallan de formas silenciosas: un pedido que nunca llegó al ERP, un nivel de stock que dejó de actualizarse un domingo. El plan de construcción debería dedicar tanto tiempo a lo que ocurre cuando algo sale mal como al camino feliz.",
+        "Un proyecto sensato se ejecuta por etapas, con una versión que funciona en una tienda de desarrollo antes de que nada toque los pedidos reales. Pregunta a cualquier desarrollador que estés considerando cómo gestiona cada etapa siguiente, y qué podrás ver y probar al final de ella."
+      ],
+      "bullets": [
+        "Descubrimiento: el flujo de trabajo escrito como pasos, los sistemas implicados y datos de ejemplo de cada uno.",
+        "Prototipo en una tienda de desarrollo, usando copias de productos y pedidos reales.",
+        "Gestión de errores: reintentos para llamadas fallidas, un registro de cada sincronización y alertas a una persona con nombre.",
+        "Reejecuciones seguras: procesar el mismo pedido dos veces no debería crear dos envíos ni dos facturas.",
+        "Despliegue por etapas: empieza con un subconjunto de pedidos o una ubicación antes de cambiarlo todo.",
+        "Entrega: documentación, credenciales en tus cuentas y una fecha para la primera revisión de la versión de la API."
+      ]
+    },
+    {
+      "heading": "Propiedad, seguridad y ámbitos de acceso",
+      "paragraphs": [
+        "Quien controla la cuenta de desarrollador de la aplicación, el repositorio de código y el alojamiento controla la aplicación. Pon los tres bajo las cuentas de tu empresa desde el primer día, y dale acceso a tu desarrollador en lugar de al revés.",
+        "Pide el conjunto más pequeño de ámbitos de acceso que la aplicación necesita. Una exportación de pedidos no necesita acceso de escritura a los productos. En tu administrador de Shopify, solo las personas con el permiso de desarrollo de aplicaciones pueden crear o gestionar aplicaciones personalizadas, así que comprueba quién lo tiene."
+      ],
+      "bullets": [
+        "Código en un repositorio propiedad de tu empresa, con el desarrollador añadido como colaborador.",
+        "Cuentas de alojamiento y dominio a nombre de tu empresa.",
+        "Credenciales de la API guardadas en un gestor de secretos, nunca en el código ni en mensajes de chat.",
+        "Ámbitos de acceso enumerados en el brief y revisados en la entrega.",
+        "Una persona con nombre responsable de las revisiones de la versión de la API.",
+        "Documentación escrita: qué hace la aplicación, dónde se ejecuta, cómo volver a desplegarla."
+      ],
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Cuando un cliente pide una aplicación personalizada, primero escribimos el flujo de trabajo como pasos en una página: qué lo activa, qué datos se mueven, quién comprueba el resultado. A veces esa página muestra que Flow o una aplicación existente puede cubrir la mayor parte, y la parte personalizada se reduce a una sola integración. Cuando construimos, la entrega incluye un manual de operaciones que cubre cómo rotar las credenciales, cómo volver a desplegar y a qué versión de la API apunta la aplicación."
+      }
+    },
+    {
+      "heading": "Definir el alcance de un proyecto de aplicación personalizada: el brief para enviar a un desarrollador",
+      "paragraphs": [
+        "Un brief claro mantiene las estimaciones comparables y detiene la expansión del alcance. Envía el mismo a cada desarrollador con el que hables, y pide a cada uno una estimación por partidas más su opinión sobre si Flow, Functions o una aplicación existente podrían sustituir parte de la construcción. Para saber cómo presupuestan este trabajo los distintos proveedores, consulta [Tarifas de desarrolladores de Shopify](/blog/shopify-developer-rates).",
+        "Pixel2Tech crea integraciones específicas para tiendas y herramientas internas a través de nuestro [servicio de plataformas y aplicaciones personalizadas](/services/custom-platforms-and-apps). La lista siguiente funciona con cualquier desarrollador."
+      ],
+      "bullets": [
+        "El problema en un párrafo, y su coste hoy en horas de personal o errores.",
+        "Las aplicaciones por las que pagas ahora y qué hace cada una.",
+        "Sistemas a conectar, con enlaces a su documentación de API.",
+        "Datos que se mueven, en qué dirección y con qué frecuencia.",
+        "Tu plan de Shopify, ya que las API de Functions en aplicaciones personalizadas necesitan Plus.",
+        "Quién posee el código, el alojamiento y la cuenta de desarrollador.",
+        "Quién mantiene la aplicación después del lanzamiento, y el presupuesto para ello."
+      ]
+    }
+  ],
+  "keywords": [
+    "aplicación de Shopify personalizada frente a aplicación pública",
+    "coste de desarrollo de una aplicación de Shopify personalizada",
+    "crear una aplicación de Shopify para mi tienda",
+    "aplicación privada de Shopify",
+    "lógica personalizada con Shopify Functions",
+    "sustituir varias aplicaciones de Shopify"
+  ],
+  "keyTakeaways": [
+    "Una aplicación pública se crea para muchas tiendas, pasa la revisión de aplicaciones de Shopify y se instala desde la Shopify App Store. Una aplicación personalizada se crea para una tienda, o para tiendas de una misma organización Plus, y se salta la revisión de aplicaciones.",
+    "Crea una personalizada cuando tu flujo de trabajo es específico de tu empresa, como una sincronización con un ERP o un mensajero, o cuando varias aplicaciones de pago se solapan para resolver a medias un problema.",
+    "Comprueba primero Shopify Functions, las extensiones de pago y Shopify Flow. Ten en cuenta que solo las tiendas Shopify Plus pueden usar aplicaciones personalizadas que contengan API de Functions.",
+    "Compara el coste total de propiedad en dos o tres años: suscripciones en un lado; construcción, alojamiento y mantenimiento en el otro. Shopify lanza una nueva versión de la API cada trimestre, y alguien tiene que mantener la aplicación al día.",
+    "Posee la aplicación: mantén el código, el alojamiento y el panel de desarrollador bajo las cuentas de tu empresa, y pide solo los ámbitos de acceso que la aplicación necesita."
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué es una aplicación personalizada en Shopify?",
+      "a": "Una aplicación personalizada es una aplicación creada exclusivamente para tu tienda, a diferencia de una aplicación pública creada para muchos comerciantes. Se instala desde un enlace en lugar de desde la Shopify App Store, no pasa por la revisión de aplicaciones de Shopify y solo puede distribuirse a una sola tienda o a tiendas de la misma organización Plus. Las aplicaciones personalizadas nuevas se crean en el Dev Dashboard de Shopify."
+    },
+    {
+      "q": "¿Cuánto cuesta una aplicación de Shopify personalizada?",
+      "a": "Depende de las integraciones, el volumen de datos y las reglas de negocio implicadas, así que compara el coste total de propiedad en lugar de solo el presupuesto de construcción. Suma el coste de construcción, el alojamiento y el mantenimiento en dos o tres años, incluidas las revisiones de la versión de la API, ya que Shopify lanza una nueva versión cada trimestre. Después compáralo con las suscripciones y el tiempo del personal que la aplicación sustituiría."
+    },
+    {
+      "q": "¿Necesitan las aplicaciones personalizadas la aprobación de Shopify?",
+      "a": "No. La documentación de distribución de Shopify dice que las aplicaciones con distribución personalizada no necesitan revisión de aplicaciones, mientras que las públicas sí. Eso hace que las aplicaciones personalizadas sean más rápidas de lanzar, pero la revisión de seguridad se convierte en tu responsabilidad. Comprueba los ámbitos de acceso que pide la aplicación, dónde se guardan las credenciales y quién puede desplegar cambios antes de instalarla en tu tienda real."
+    },
+    {
+      "q": "¿Puede una aplicación personalizada sustituir a varias aplicaciones de pago?",
+      "a": "A veces. Funciona mejor cuando las aplicaciones se solapan en torno a un flujo de trabajo, como el enrutamiento de pedidos o los informes, y necesitas un comportamiento que ninguna ofrece. Funciona mal para funciones amplias de la tienda como reseñas o fidelidad, donde los proveedores reparten los costes entre muchas tiendas. Comprueba también tu plan: solo las tiendas Shopify Plus pueden usar aplicaciones personalizadas que contengan API de Shopify Functions."
+    },
+    {
+      "q": "¿Quién mantiene una aplicación personalizada después del lanzamiento?",
+      "a": "Tú, a través de tu desarrollador o tu equipo interno. Shopify admite cada versión de la API durante al menos 12 meses y lanza una nueva cada trimestre, así que alguien debe revisar la aplicación frente a las versiones nuevas y corregir lo que cambie. Acuerda un anticipo de mantenimiento o una revisión anual antes del lanzamiento, y mantén la documentación para que otro desarrollador pueda hacerse cargo."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Centro de ayuda de Shopify — Aplicaciones personalizadas",
+      "href": "https://help.shopify.com/en/manual/apps/app-types/custom-apps"
+    },
+    {
+      "label": "Shopify.dev — Distribución de aplicaciones",
+      "href": "https://shopify.dev/docs/apps/launch/distribution"
+    },
+    {
+      "label": "Shopify.dev — Versionado de la API",
+      "href": "https://shopify.dev/docs/api/usage/versioning"
+    },
+    {
+      "label": "Shopify.dev — Shopify Functions",
+      "href": "https://shopify.dev/docs/apps/build/functions"
+    },
+    {
+      "label": "Centro de ayuda de Shopify — Shopify Flow",
+      "href": "https://help.shopify.com/en/manual/shopify-flow"
+    },
+    {
+      "label": "Shopify.dev — Extensiones de UI de pago",
+      "href": "https://shopify.dev/docs/api/checkout-ui-extensions"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Tarifas de desarrolladores de Shopify",
+      "to": "/blog/shopify-developer-rates"
+    },
+    {
+      "label": "Eliminar el código sobrante de aplicaciones de Shopify",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "INP de Shopify y Core Web Vitals",
+      "to": "/blog/shopify-inp-core-web-vitals"
+    },
+    {
+      "label": "Coste de desarrollo de una aplicación web personalizada en Pakistán",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    {
+      "label": "Plataformas y aplicaciones personalizadas",
+      "to": "/services/custom-platforms-and-apps"
+    }
+  ],
+  "cta": {
+    "title": "¿Pagas por varias aplicaciones que resuelven a medias un problema?",
+    "body": "Envíanos tu lista de aplicaciones y una descripción corta del flujo de trabajo. Te diremos si Flow, Functions, una aplicación pública o una construcción personalizada es la forma más barata de cubrirlo en tres años."
+  }
+}

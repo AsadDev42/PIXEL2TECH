@@ -1,0 +1,95 @@
+{
+  "cta": {
+    "body": "Pixel2Tech bouwt en onderhoudt snelle WordPress-websites, van themakeuze en installatie tot doorlopende snelheidscontroles en pluginzorg. Als uw site traag aanvoelt en het thema de waarschijnlijke oorzaak is, is een WordPress-review een praktische plek om te beginnen.",
+    "title": "Bouw en onderhoud een snelle WordPress-website"
+  },
+  "description": "Een WordPress-thema bepaalt een groot deel van uw sitesnelheid voordat u één plugin toevoegt. Hier leest u hoe u er een kiest die snel blijft.",
+  "faqs": [
+    {
+      "a": "Niet noodzakelijk. Sommige gratis thema's zijn erg licht en snel, en sommige betaalde thema's zijn zwaar. Beoordeel een thema op wat de demo laadt en hoe het is gebouwd, niet op de prijs.",
+      "q": "Is een gratis thema trager dan een betaald thema?"
+    },
+    {
+      "a": "Niet altijd, maar ze voegen meestal meer code toe dan een thema dat is gebouwd voor de standaardeditor. Als u een builder nodig heeft, kies dan een lichte en gebruik hem alleen waar het ontwerp hem nodig heeft, niet op elke pagina.",
+      "q": "Vertragen pagebuilder-thema's een site altijd?"
+    },
+    {
+      "a": "Er is geen vast aantal, omdat een kleine, goed gebouwde plugin minder kost dan een grote, slecht gebouwde. Als richtlijn: als uw lijst groeit tot voorbij ongeveer vijftien actieve plugins, bekijk dan elk ervan en verwijder alles wat de site niet gebruikt.",
+      "q": "Hoeveel plugins zijn te veel?"
+    },
+    {
+      "a": "Uw posts en pagina's blijven, omdat ze in WordPress leven, niet in het thema. Menu's, widgets en sommige thema-specifieke instellingen moeten mogelijk opnieuw worden opgebouwd, dus maak een back-up van de site en test de wijziging eerst op een kopie.",
+      "q": "Kan ik later van thema wisselen zonder content te verliezen?"
+    }
+  ],
+  "heading": "Hoe u een WordPress-thema kiest dat uw site niet vertraagt",
+  "internalLinks": [
+    {
+      "label": "WordPress-pluginupdates zonder uw site te breken: een veilige wekelijkse routine",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WordPress-onderhoud: de maandelijkse taken die voorkomen dat kleine problemen downtime worden",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "Een WordPress-thema bepaalt een groot deel van uw sitesnelheid voordat u één plugin toevoegt. Hier leest u hoe u er een kiest die snel blijft.",
+  "keyTakeaways": [
+    "Een thema bepaalt een groot deel van uw sitesnelheid, dus test het voordat u zich vastlegt, niet na de lancering.",
+    "Geef de voorkeur aan een licht thema met de functies die u nodig heeft, niet aan een zwaar thema met functies die u nooit zult gebruiken.",
+    "Controleer de themademo met een snelheidstest en kijk naar wat hij laadt, niet alleen naar hoe hij eruitziet.",
+    "Houd plugins weinig en doelgericht: een zwaar thema plus veel plugins is de gebruikelijke oorzaak van een trage site.",
+    "Update het thema en test de snelheid na elke grote wijziging, zodat een vertraging vroeg wordt opgemerkt."
+  ],
+  "keywords": [
+    "WordPress-thema kiezen",
+    "snel WordPress-thema",
+    "WordPress-sitesnelheid",
+    "lichtgewicht WordPress-thema",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Een WordPress-thema kiezen dat uw site niet vertraagt",
+  "path": "/blog/choose-wordpress-theme-not-slow-site",
+  "sections": [
+    {
+      "heading": "Test de demo voordat u koopt of installeert",
+      "paragraphs": [
+        "Een WordPress-thema bepaalt uw sitesnelheid voordat u een woord schrijft of een plugin installeert. Een zwaar thema laadt extra scripts, lettertypen en functies op elke pagina, en geen hoeveelheid caching maakt dat volledig ongedaan. Een licht, goed gebouwd thema laadt alleen wat de pagina nodig heeft. Kies het thema vanaf het begin met snelheid in gedachten, en uw site blijft snel naarmate hij groeit.",
+        "Een themademo is het beste snelheidsbewijs dat u krijgt voordat u zich vastlegt. Voer de demo door een paginasnelheidstest en bekijk de resultaten met frisse ogen. Let op hoeveel de pagina laadt en hoe lang het duurt voordat hij bruikbaar wordt, niet alleen op de headline-score. Een demo die traag laadt op de eigen server van de themamaker, laadt ook traag op die van u.",
+        "Open de demo ook op een telefoon. De meeste van uw bezoekers komen op mobiel, en een thema dat prima aanvoelt op een desktop kan zwaar aanvoelen op een kleiner scherm. Scroll erdoorheen, tik op het menu en merk op of er iets hapert of verspringt tijdens het laden. Als de demo traag aanvoelt, kies dan een ander thema. Uiterlijk kan opnieuw worden opgebouwd; een zware basis is veel moeilijker te herstellen."
+      ]
+    },
+    {
+      "heading": "Geef de voorkeur aan een licht thema met de functies die u nodig heeft",
+      "paragraphs": [
+        "Thema's die alles beloven, leveren vaak een trage site. Pagebuilders, sliders, animaties, pop-ups en tientallen demolay-outs voegen allemaal code toe, en die code laadt of u de functie nu gebruikt of niet. Een thema dat één taak goed doet en u de extra's laat toevoegen die u daadwerkelijk nodig heeft, is bijna altijd sneller.",
+        "Maak een lijst van de functies die uw site echt nodig heeft voordat u gaat winkelen: een blog, een contactformulier, een boekingspagina, een winkel. Zoek vervolgens een thema dat die lijst dekt en weinig meer. Als een thema vijftig functies adverteert en u er vijf nodig heeft, betaalt u voor de andere vijfenveertig in laadtijd bij elk bezoek. Lees voor een routine die een WordPress-site na de lancering gezond houdt [WordPress-pluginupdates zonder uw site te breken](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Kijk naar wat het thema laadt, niet alleen naar hoe het eruitziet",
+      "paragraphs": [
+        "Twee thema's kunnen er vergelijkbaar uitzien en heel anders laden. Het ene laadt één stylesheet en een klein script. Het andere laadt meerdere lettertypebestanden, een sliderbibliotheek, een pictogrammenset en een pagebuilder-framework voordat de bezoeker iets ziet. Het verschil is zichtbaar bij elke paginalading, op elk apparaat.",
+        "Controleer voordat u kiest de themadetails: wanneer het voor het laatst is bijgewerkt, of het werkt met de huidige WordPress-versie en wat andere gebruikers zeggen over de snelheid. Een thema dat lange tijd niet is bijgewerkt, is een risico, geen koopje. Controleer ook of het de editor ondersteunt die u wilt gebruiken, zodat u niet gedwongen wordt een zware builder te gebruiken alleen om een pagina te bewerken."
+      ]
+    },
+    {
+      "heading": "Houd plugins weinig en doelgericht",
+      "paragraphs": [
+        "Een snel thema kan een site die wordt verzwaard door plugins niet redden. Elke plugin voegt code toe, en sommige voegen die toe aan elke pagina, zelfs wanneer ze maar op één pagina nodig zijn. Het gebruikelijke patroon is een zwaar thema plus een dozijn plugins, en dan verrassing wanneer de site traag is. Houd de pluginlijst kort: één formulierplugin, één SEO-plugin, één beveiligingsplugin, één back-upplugin en alleen de extra's die het bedrijf daadwerkelijk gebruikt.",
+        "Bekijk de pluginlijst om de paar maanden en verwijder alles wat ongebruikt is. Als twee plugins dezelfde taak doen, houd er dan één. Als een plugin lange tijd niet is bijgewerkt, vervang hem dan. Een kleine, actuele pluginlijst is een van de goedkoopste snelheidswinsten die een WordPress-site heeft."
+      ]
+    },
+    {
+      "heading": "Update het thema en test de snelheid opnieuw na wijzigingen",
+      "paragraphs": [
+        "Snelheid is geen eenmalige keuze. Thema-updates, nieuwe plugins, nieuwe afbeeldingen en nieuwe pagina's veranderen allemaal hoe snel de site laadt. Test de snelheid na elke grote wijziging, en minstens één keer per maand als routine. Als de site trager wordt, controleer dan eerst de meest recente wijziging: een nieuwe plugin, een grote afbeelding of een thema-instelling die een zware functie heeft ingeschakeld.",
+        "Houd afbeeldingen klein vóór het uploaden, gebruik de afbeeldingsformaten die WordPress genereert en vermijd het uploaden van foto's op volledige grootte rechtstreeks van een camera. Een themakeuze is de basis, maar de gewoonten eromheen bepalen of de site snel blijft. Een maandelijkse controle kost weinig tijd en voorkomt dat kleine vertragingen een site worden die bezoekers verlaten."
+      ]
+    }
+  ],
+  "title": "Kies een WordPress-thema dat snel blijft",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

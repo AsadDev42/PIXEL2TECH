@@ -1,0 +1,303 @@
+{
+  "cta": {
+    "body": "Envoyez-nous votre liste d'applications et une courte description du flux de travail. Nous vous dirons si Flow, Functions, une application publique ou une construction sur mesure est le moyen le moins cher de le couvrir sur trois ans.",
+    "title": "Vous payez plusieurs applications qui résolvent à moitié un seul problème ?"
+  },
+  "description": "Quand une application Shopify sur mesure bat le paiement d'applications publiques : signes que vous en avez besoin, coût total de possession, cas d'usage courants, et alternatives comme Functions.",
+  "faqs": [
+    {
+      "a": "Une application sur mesure est une application construite exclusivement pour votre boutique, contrairement à une application publique construite pour de nombreux marchands. Elle s'installe depuis un lien plutôt que depuis le Shopify App Store, ne passe pas par la revue d'applications de Shopify, et ne peut être distribuée qu'à une seule boutique ou à des boutiques de la même organisation Plus. Les nouvelles applications sur mesure sont créées dans le Dev Dashboard de Shopify.",
+      "q": "Qu'est-ce qu'une application sur mesure sur Shopify ?"
+    },
+    {
+      "a": "Cela dépend des intégrations, du volume de données et des règles métier impliquées, alors comparez le coût total de possession plutôt que le seul devis de construction. Additionnez le coût de construction, l'hébergement et la maintenance sur deux ou trois ans, y compris les revues de versions d'API, puisque Shopify publie une nouvelle version chaque trimestre. Comparez ensuite cela aux abonnements et au temps du personnel que l'application remplacerait.",
+      "q": "Combien coûte une application Shopify sur mesure ?"
+    },
+    {
+      "a": "Non. La documentation de distribution de Shopify dit que les applications avec distribution sur mesure n'ont pas besoin de revue d'applications, alors que les applications publiques en ont besoin. Cela rend les applications sur mesure plus rapides à lancer, mais la revue de sécurité devient votre responsabilité. Vérifiez les portées d'accès que l'application demande, où les identifiants sont stockés, et qui peut déployer des changements avant de l'installer sur votre boutique en direct.",
+      "q": "Les applications sur mesure ont-elles besoin de l'approbation de Shopify ?"
+    },
+    {
+      "a": "Parfois. Cela fonctionne mieux quand les applications se chevauchent autour d'un seul flux de travail, comme l'acheminement des commandes ou le reporting, et que vous avez besoin d'un comportement qu'aucune n'offre. Cela fonctionne mal pour les fonctionnalités larges de vitrine comme les avis ou la fidélité, où les fournisseurs répartissent les coûts entre de nombreuses boutiques. Vérifiez aussi votre forfait : seules les boutiques Shopify Plus peuvent utiliser des applications sur mesure contenant les API Shopify Function.",
+      "q": "Une seule application sur mesure peut-elle remplacer plusieurs applications payantes ?"
+    },
+    {
+      "a": "Vous, via votre développeur ou votre équipe interne. Shopify prend en charge chaque version d'API pendant au moins 12 mois et en publie une nouvelle chaque trimestre, donc quelqu'un doit revoir l'application par rapport aux nouvelles versions et corriger ce qui change. Convenez d'un forfait de maintenance ou d'une revue annuelle avant le lancement, et gardez la documentation pour qu'un autre développeur puisse reprendre.",
+      "q": "Qui maintient une application sur mesure après le lancement ?"
+    }
+  ],
+  "heading": "Application Shopify sur mesure contre application publique : quand construire la vôtre",
+  "internalLinks": [
+    { "label": "Tarifs des développeurs Shopify", "to": "/blog/shopify-developer-rates" },
+    {
+      "label": "Supprimer le code d'application Shopify restant",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "INP Shopify et Core Web Vitals", "to": "/blog/shopify-inp-core-web-vitals" },
+    {
+      "label": "Coût de développement d'une application web sur mesure au Pakistan",
+      "to": "/blog/custom-web-app-development-cost"
+    },
+    {
+      "label": "Plateformes et applications sur mesure",
+      "to": "/services/custom-platforms-and-apps"
+    }
+  ],
+  "intro": "Quand une application Shopify sur mesure bat le paiement d'applications publiques, ce qu'elle coûte à posséder, et quoi essayer d'abord : Shopify Functions, extensions de paiement et Flow.",
+  "keyTakeaways": [
+    "Une application publique est construite pour de nombreuses boutiques, passe la revue d'applications de Shopify et s'installe depuis le Shopify App Store. Une application sur mesure est construite pour une boutique, ou des boutiques d'une organisation Plus, et saute la revue d'applications.",
+    "Construisez sur mesure quand votre flux de travail est propre à votre entreprise, comme une synchronisation ERP ou transporteur, ou quand plusieurs applications payantes se chevauchent pour résoudre à moitié un problème.",
+    "Vérifiez d'abord Shopify Functions, les extensions de paiement et Shopify Flow. Notez que seules les boutiques Shopify Plus peuvent utiliser des applications sur mesure contenant les API Function.",
+    "Comparez le coût total de possession sur deux ou trois ans : les abonnements d'un côté ; la construction, l'hébergement et la maintenance de l'autre. Shopify publie une nouvelle version d'API chaque trimestre, et quelqu'un doit garder l'application à jour.",
+    "Possédez l'application : gardez le code, l'hébergement et le tableau de bord développeur sous les comptes de votre entreprise, et ne demandez que les portées d'accès dont l'application a besoin."
+  ],
+  "keywords": [
+    "application Shopify sur mesure contre application publique",
+    "coût de développement d'une application Shopify sur mesure",
+    "construire une application Shopify pour ma boutique",
+    "application privée Shopify",
+    "logique sur mesure Shopify Functions",
+    "remplacer plusieurs applications Shopify"
+  ],
+  "kind": "article",
+  "nav": "Application Shopify sur mesure contre application publique",
+  "path": "/blog/custom-shopify-app-vs-public-app",
+  "sections": [
+    {
+      "definition": "Une application publique est construite pour de nombreuses boutiques, passe la revue d'applications de Shopify et s'installe depuis le Shopify App Store. Une application sur mesure est construite pour une boutique, ou pour des boutiques d'une organisation Plus, saute la revue d'applications, et ne peut pas facturer via la facturation d'applications de Shopify. Choisissez le sur mesure quand votre flux de travail est propre à votre entreprise.",
+      "heading": "Quelle est la différence entre une application Shopify sur mesure et une application publique ?",
+      "paragraphs": [
+        "L'ancien terme « application privée » apparaît encore dans les recherches. Aujourd'hui, la [page d'aide sur les applications sur mesure](https://help.shopify.com/en/manual/apps/app-types/custom-apps) de Shopify décrit une application sur mesure comme une application que vous ou un développeur construisez exclusivement pour votre boutique. Les nouvelles applications sur mesure sont créées et gérées dans le Dev Dashboard de Shopify. Les anciennes applications sur mesure créées dans l'administration Shopify avant le 1er janvier 2026 peuvent encore être gérées depuis l'administration.",
+        "La [documentation sur la distribution d'applications](https://shopify.dev/docs/apps/launch/distribution) de Shopify ajoute deux détails qui comptent pour la planification. La distribution sur mesure couvre une seule boutique ou plusieurs boutiques de la même organisation Plus, et vous ne pouvez pas changer la méthode de distribution d'une application après l'avoir choisie. Les applications sur mesure ne peuvent pas non plus facturer les marchands via le système de facturation d'applications de Shopify, ce qui n'a pas d'importance quand le marchand est celui qui paie la construction."
+      ],
+      "table": {
+        "caption": "Applications Shopify publiques contre sur mesure (en septembre 2026)",
+        "headers": ["Question", "Application publique", "Application sur mesure"],
+        "rows": [
+          [
+            "Conçue pour",
+            "De nombreux marchands",
+            "Votre boutique, ou des boutiques d'une organisation Plus"
+          ],
+          ["Revue d'applications Shopify", "Requise, listée ou non listée", "Non requise"],
+          [
+            "D'où elle s'installe",
+            "Shopify App Store ou un lien direct",
+            "Un lien d'installation du développeur"
+          ],
+          [
+            "Comment vous payez",
+            "Abonnement mensuel ou frais d'utilisation",
+            "Coût de construction plus hébergement et maintenance"
+          ],
+          ["Qui décide de la feuille de route", "Le fournisseur de l'application", "Vous"],
+          [
+            "Qui gère les mises à jour d'API",
+            "Le fournisseur de l'application",
+            "Vous ou votre développeur"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Vous payez plusieurs applications qui se chevauchent, et aucune ne fait tout le travail.",
+        "Le personnel copie chaque jour à la main des données entre Shopify et un autre système.",
+        "Votre processus dépend de règles métier qu'aucune application publique ne prend en charge, comme des étapes d'approbation ou une logique de tarification régionale.",
+        "Une application publique a besoin de plus d'accès à vos données de boutique que ce que vous êtes à l'aise d'accorder.",
+        "Un partenaire d'intégration, comme un transporteur ou un fournisseur ERP, a une API mais pas d'application Shopify.",
+        "Vous avez besoin de rapports qui combinent les données Shopify avec des données d'autres systèmes."
+      ],
+      "heading": "Signes que vous avez besoin d'une application sur mesure",
+      "paragraphs": [
+        "Les applications sur mesure ont du sens quand le travail est propre à la façon dont votre entreprise fonctionne, pas une fonctionnalité courante de vitrine. Un widget d'avis est un problème résolu. Synchroniser le stock entre Shopify et le système d'entrepôt que votre entreprise a choisi il y a dix ans ne l'est généralement pas.",
+        "Un test rapide : si vous pouvez décrire le travail comme « quand ceci se passe dans Shopify, fais cela dans un autre système », c'est une intégration, et les intégrations sont là où les applications sur mesure ont tendance à être rentables. Si la description commence par « sur la page produit », cherchez d'abord une application publique ou une section de thème sur mesure, car les fonctionnalités de vitrine sont moins chères à construire dans le thème."
+      ]
+    },
+    {
+      "bullets": [
+        "Choisissez une application publique quand la fonctionnalité est courante : avis, abonnements, fidélité, capture d'e-mails.",
+        "Choisissez une application publique quand vous en avez besoin ce mois-ci, pas le trimestre prochain.",
+        "Choisissez une application publique quand le fournisseur prend en charge les extensions d'application de thème, pour qu'elle ajoute des blocs plutôt que de modifier le code du thème.",
+        "Choisissez une application publique quand vous n'avez pas de développeur disponible pour maintenir du code sur mesure."
+      ],
+      "heading": "Quand une application publique est le choix le plus intelligent",
+      "paragraphs": [
+        "Pour la plupart des fonctionnalités de vitrine, une application publique bien soutenue est moins chère et plus sûre que du code sur mesure. Le fournisseur répartit les coûts de développement, de sécurité et de mise à niveau d'API entre de nombreux marchands, et vous obtenez des améliorations que vous n'avez pas payé à construire.",
+        "Les applications publiques ont cependant un coût qui n'apparaît pas sur la facture. Chacune peut ajouter des scripts à vos pages, et certaines laissent du code derrière après leur désinstallation. Si votre boutique a enchaîné plusieurs applications, voyez [comment supprimer le code d'application Shopify restant](/blog/remove-leftover-shopify-app-code), et vérifiez ce que chaque application ajoute au délai d'interaction avec notre guide sur [l'INP Shopify et les Core Web Vitals](/blog/shopify-inp-core-web-vitals)."
+      ]
+    },
+    {
+      "definition": "Avant de commander une application sur mesure complète, vérifiez si les points d'extension propres à Shopify ou les automatisations Flow couvrent le besoin ; ils sont moins chers à construire et à maintenir.",
+      "heading": "Essayez d'abord ceci : Shopify Functions, extensions de paiement et Flow",
+      "paragraphs": [
+        "Shopify a déplacé beaucoup de logique sur mesure vers des points d'extension pris en charge. Selon la [documentation Functions](https://shopify.dev/docs/apps/build/functions) de Shopify, Functions personnalise la logique backend comme les remises, les options de paiement et de livraison, la validation du panier et du paiement, l'acheminement des commandes et les lots. Il y a une limite importante de forfait : seules les boutiques sur un forfait Shopify Plus peuvent utiliser des applications sur mesure contenant les API Function, bien que les applications publiques avec Functions fonctionnent sur tous les forfaits.",
+        "[Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) est une application gratuite sur les forfaits Basic, Grow, Advanced et Plus. Elle surveille les événements de la boutique et exécute des actions quand les conditions sont remplies, comme étiqueter les commandes à haut risque ou alerter le personnel quand le stock baisse. Les boutiques sur Grow, Advanced et Plus peuvent utiliser son action Send HTTP Request, qui peut appeler l'API d'un autre système, et cela couvre certaines intégrations que les gens supposent nécessiter une application sur mesure.",
+        "Le paiement est le troisième endroit à regarder. Les [extensions d'interface de paiement](https://shopify.dev/docs/api/checkout-ui-extensions) permettent aux applications d'ajouter du contenu et des champs au paiement, mais Shopify limite les extensions sur les étapes d'information, de livraison et de paiement aux boutiques Plus. Si votre idée dépend de la modification de ces étapes et que vous n'êtes pas sur Plus, repensez l'idée avant de délimiter l'application."
+      ],
+      "table": {
+        "caption": "Options d'extension Shopify et notes de forfait (en septembre 2026)",
+        "headers": ["Option", "Ce qu'elle gère", "Notes de forfait"],
+        "rows": [
+          [
+            "Shopify Flow",
+            "Automatisations basées sur les événements : étiquetage, notifications, intégrations simples",
+            "Gratuit sur Basic, Grow, Advanced et Plus ; Send HTTP Request sur Grow et au-dessus"
+          ],
+          [
+            "Shopify Functions",
+            "Logique backend pour remises, livraison, paiements, validation, lots",
+            "Les applications sur mesure avec Functions exigent Plus ; les applications publiques avec Functions fonctionnent sur tous les forfaits"
+          ],
+          [
+            "Extensions d'interface de paiement",
+            "Contenu et champs sur mesure dans le paiement",
+            "Les étapes d'information, de livraison et de paiement sont réservées à Plus"
+          ],
+          [
+            "Application sur mesure",
+            "Intégrations, outils d'administration, rapports, synchronisation de données",
+            "Les API Function dans une application sur mesure nécessitent Plus"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Que coûte vraiment la possession d'une application Shopify sur mesure ?",
+      "paragraphs": [
+        "Le devis de construction est la plus petite partie de la décision. Une application sur mesure a des coûts de fonctionnement, et le plus prévisible est le calendrier de publication de Shopify. La [documentation sur le versionnage d'API](https://shopify.dev/docs/api/usage/versioning) de Shopify dit qu'une nouvelle version d'API sort tous les trois mois, que chaque version stable est prise en charge pendant au moins 12 mois, et que les versions consécutives se chevauchent d'au moins neuf mois. Si une application appelle une version qui n'est plus disponible, Shopify avance vers la plus ancienne version prise en charge, ce qui peut changer le comportement sans avertissement. Budgétez une revue au moins une fois par an et de petits changements plus souvent.",
+        "Les nouvelles intégrations doivent utiliser l'API Admin GraphQL. L'[API Admin REST](https://shopify.dev/docs/api/admin-rest) de Shopify est une API héritée depuis le 1er octobre 2024, donc un développeur qui propose REST pour un nouveau travail ajoute une dette de maintenance dès le premier jour.",
+        "Utilisez la feuille de calcul ci-dessous et remplissez vos propres chiffres. À titre d'exemple illustratif seulement : trois applications qui se chevauchent à 50 $, 100 $ et 150 $ par mois totalisent 300 $ par mois, soit 10 800 $ sur trois ans. Une application sur mesure qui les remplace doit rester en dessous de cela une fois ajoutés son coût de construction, son hébergement et trois ans de maintenance, ou livrer quelque chose que les applications ne peuvent pas, comme supprimer des heures de travail manuel chaque semaine."
+      ],
+      "table": {
+        "caption": "Feuille de calcul du coût total de possession (vue sur trois ans)",
+        "headers": ["Ligne de coût", "Applications publiques", "Application sur mesure"],
+        "rows": [
+          [
+            "Au départ",
+            "Temps d'installation et de configuration",
+            "Découverte, design et construction"
+          ],
+          [
+            "Mensuel",
+            "Abonnements et frais d'utilisation",
+            "Hébergement, surveillance et journalisation des erreurs"
+          ],
+          [
+            "Trimestriel",
+            "Aucun directement ; le fournisseur gère les versions d'API",
+            "Revue de version d'API et corrections"
+          ],
+          [
+            "Quand les choses changent",
+            "Attendre le fournisseur, ou changer d'applications",
+            "Payer votre développeur pour le changer"
+          ],
+          [
+            "Temps du personnel",
+            "Contournements pour les fonctionnalités manquantes",
+            "Formation et assistance interne"
+          ],
+          [
+            "Coût de sortie",
+            "Supprimer le code restant, migrer les données",
+            "Documentation et remise si vous changez de développeur"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Synchronisation ERP et inventaire : pousser les commandes vers l'ERP et récupérer les niveaux de stock selon un calendrier.",
+        "Intégrations transporteur et 3PL : réserver des expéditions avec un transporteur régional sans application Shopify, et réécrire les numéros de suivi dans les commandes.",
+        "Règles de tarification et d'approbation : logique pour les clients professionnels ou les listes de prix régionales qui va au-delà des codes de remise. Vérifiez d'abord les catalogues B2B natifs de Shopify.",
+        "Rapports financiers et fiscaux : exports formatés pour votre comptable ou les exigences locales de factures fiscales.",
+        "Outils d'administration internes : modifications en masse, vérifications de données ou enrichissement de données produit que votre équipe exécute chaque semaine.",
+        "Pipelines de données : envoyer les données de commandes et de clients vers un entrepôt ou un outil BI."
+      ],
+      "heading": "Cas d'usage courants d'applications sur mesure",
+      "paragraphs": [
+        "Les meilleures applications sur mesure remplacent généralement un travail manuel qui se produit chaque jour. Elles ont tendance à fonctionner en arrière-plan, pas sur votre vitrine."
+      ]
+    },
+    {
+      "bullets": [
+        "Découverte : le flux de travail écrit comme étapes, les systèmes impliqués, et des exemples de données de chacun.",
+        "Prototype sur une boutique de développement, avec des copies de produits et commandes réels.",
+        "Gestion des erreurs : tentatives répétées pour les appels échoués, un journal de chaque synchronisation, et des alertes à une personne nommée.",
+        "Réexécutions sûres : traiter deux fois la même commande ne doit pas créer deux expéditions ou deux factures.",
+        "Déploiement par étapes : commencer par un sous-ensemble de commandes ou un lieu avant de tout basculer.",
+        "Remise : documentation, identifiants dans vos comptes, et une date pour la première revue de version d'API."
+      ],
+      "heading": "À quoi ressemble un projet d'application sur mesure",
+      "paragraphs": [
+        "Les applications d'intégration échouent de façon silencieuse : une commande qui n'a jamais atteint l'ERP, un niveau de stock qui a cessé de se mettre à jour un dimanche. Le plan de construction doit passer autant de temps sur ce qui se passe quand quelque chose tourne mal que sur le chemin heureux.",
+        "Un projet sensé se déroule par étapes, avec une version fonctionnelle sur une boutique de développement avant que quoi que ce soit touche les commandes en direct. Demandez à tout développeur envisagé comment il gère chaque étape ci-dessous, et ce que vous pourrez voir et tester à la fin."
+      ]
+    },
+    {
+      "bullets": [
+        "Code dans un dépôt que votre entreprise possède, avec le développeur ajouté comme collaborateur.",
+        "Comptes d'hébergement et de domaine au nom de votre entreprise.",
+        "Identifiants d'API stockés dans un gestionnaire de secrets, jamais dans le code ou les messages de chat.",
+        "Portées d'accès listées dans le brief et revues à la remise.",
+        "Une personne nommée responsable des revues de versions d'API.",
+        "Documentation écrite : ce que fait l'application, où elle fonctionne, comment la redéployer."
+      ],
+      "callout": {
+        "body": "Quand un client demande une application sur mesure, nous écrivons d'abord le flux de travail comme étapes sur une page : ce qui le déclenche, quelles données bougent, qui vérifie le résultat. Parfois cette page montre que Flow ou une application existante peut couvrir l'essentiel, et la partie sur mesure se réduit à une seule intégration. Quand nous construisons, la remise inclut un guide d'exploitation couvrant comment faire tourner les identifiants, comment redéployer, et quelle version d'API l'application cible.",
+        "title": "Depuis le studio"
+      },
+      "heading": "Propriété, sécurité et portées d'accès",
+      "paragraphs": [
+        "Quiconque contrôle le compte développeur, le dépôt de code et l'hébergement de l'application contrôle l'application. Mettez les trois sous les comptes de votre entreprise dès le premier jour, et donnez l'accès à votre développeur plutôt que l'inverse.",
+        "Demandez le plus petit ensemble de portées d'accès dont l'application a besoin. Un export de commandes n'a pas besoin d'un accès en écriture aux produits. Dans votre administration Shopify, seules les personnes avec la permission de développement d'applications peuvent créer ou gérer des applications sur mesure, alors vérifiez qui l'a."
+      ]
+    },
+    {
+      "bullets": [
+        "Le problème en un paragraphe, et son coût aujourd'hui en heures de personnel ou en erreurs.",
+        "Les applications que vous payez maintenant et ce que chacune fait.",
+        "Les systèmes à connecter, avec des liens vers leur documentation d'API.",
+        "Les données qui bougent, dans quelle direction, et à quelle fréquence.",
+        "Votre forfait Shopify, puisque les API Function dans les applications sur mesure nécessitent Plus.",
+        "Qui possède le code, l'hébergement et le compte développeur.",
+        "Qui maintient l'application après le lancement, et le budget pour cela."
+      ],
+      "heading": "Délimiter un projet d'application sur mesure : le brief à envoyer à un développeur",
+      "paragraphs": [
+        "Un brief clair garde les estimations comparables et arrête l'extension du périmètre. Envoyez le même à chaque développeur à qui vous parlez, et demandez à chacun une estimation détaillée plus son avis sur si Flow, Functions ou une application existante pourrait remplacer une partie de la construction. Pour savoir comment différents prestataires tarifent ce travail, voyez [les tarifs des développeurs Shopify](/blog/shopify-developer-rates).",
+        "Pixel2Tech construit des intégrations propres à une boutique et des outils internes via notre [service de plateformes et applications sur mesure](/services/custom-platforms-and-apps). La checklist ci-dessous fonctionne avec n'importe quel développeur."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/apps/app-types/custom-apps",
+      "label": "Centre d'aide Shopify — Applications sur mesure"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/launch/distribution",
+      "label": "Shopify.dev — Distribution d'applications"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/usage/versioning",
+      "label": "Shopify.dev — Versionnage d'API"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/functions",
+      "label": "Shopify.dev — Shopify Functions"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/shopify-flow",
+      "label": "Centre d'aide Shopify — Shopify Flow"
+    },
+    {
+      "href": "https://shopify.dev/docs/api/checkout-ui-extensions",
+      "label": "Shopify.dev — Extensions d'interface de paiement"
+    }
+  ],
+  "title": "Application Shopify sur mesure contre application publique : quand construire la vôtre",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

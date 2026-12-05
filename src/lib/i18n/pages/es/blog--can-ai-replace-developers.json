@@ -1,0 +1,107 @@
+{
+  "kind": "article",
+  "path": "/blog/can-ai-replace-developers",
+  "nav": "¿Puede la IA sustituir a los desarrolladores?",
+  "title": "¿Puede la IA sustituir a los desarrolladores? Código frente a responsabilidad sobre el producto",
+  "description": "Descubre qué tareas de desarrollo puede acelerar la IA y por qué los requisitos, la revisión, la seguridad, las pruebas y la responsabilidad en producción siguen determinando la calidad del software.",
+  "heading": "¿Puede la IA sustituir a los desarrolladores? Qué cambia más allá de escribir código",
+  "intro": "La IA puede producir código útil. Entregar software fiable también requiere requisitos, arquitectura, pruebas, despliegue y responsabilidad sobre el resultado.",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine",
+  "sections": [
+    {
+      "heading": "La IA cambia el trabajo, pero el código es solo un resultado",
+      "paragraphs": [
+        "La IA puede ayudar a redactar un componente, explicar código desconocido, sugerir una migración o crear una primera implementación a partir de un brief. Son capacidades útiles. Por sí solas, no responden a si la función resuelve el problema correcto, trata los datos sensibles correctamente o seguirá siendo mantenible después del siguiente cambio.",
+        "La pregunta mejor para una empresa es qué trabajo puede delegar sin dejar de verificar el resultado. El papel de un desarrollador puede desplazarse hacia especificar restricciones, revisar los cambios propuestos y diagnosticar fallos. Hasta dónde llega ese desplazamiento depende del sistema, del equipo y del coste de equivocarse."
+      ]
+    },
+    {
+      "heading": "Una solicitud de función contiene decisiones que un prompt puede ocultar",
+      "paragraphs": [
+        "Considera un formulario de reserva. Una interfaz generada podría recoger un nombre, un correo electrónico y una hora preferida. El producto aún necesita decisiones sobre zonas horarias, franjas no disponibles, solicitudes duplicadas, reglas de cancelación y qué ocurre cuando un servicio de correo o de calendario no está disponible.",
+        "Escribe esas decisiones como criterios de aceptación antes de pedir la implementación. Por ejemplo: enviar la misma solicitud dos veces no debe crear dos citas, y una franja no disponible debe producir una respuesta útil. Los casos concretos exponen brechas que una captura de pantalla o una demostración del camino feliz pueden ocultar. También le dan a un revisor algo específico que evaluar."
+      ]
+    },
+    {
+      "heading": "Usa la IA donde la retroalimentación es corta y hay pruebas disponibles",
+      "paragraphs": [
+        "Los cambios pequeños y acotados son más fáciles de inspeccionar que una aplicación grande generada de una vez. Dale al asistente los archivos relevantes, las convenciones existentes y un resultado preciso. Pídele que explique sus suposiciones, después revisa el parche y ejecuta comprobaciones que ejerciten el comportamiento, incluidos los caminos de fallo.",
+        "El trabajo útil incluye documentar una interfaz existente, rastrear un error, redactar una refactorización limitada o proponer pruebas para un caso límite conocido. La tarea se vuelve más arriesgada cuando nadie entiende las dependencias, los permisos o la infraestructura generados. Una salida más rápida solo es valiosa si el equipo aún puede explicar lo que ha entregado."
+      ],
+      "bullets": [
+        "Mantén los cambios lo bastante pequeños para una revisión significativa.",
+        "Usa datos de prueba representativos sin exponer secretos de clientes.",
+        "Comprueba el comportamiento desplegado además de la compilación local."
+      ]
+    },
+    {
+      "heading": "Lee la investigación sobre productividad sin convertirla en una afirmación de sustitución",
+      "paragraphs": [
+        "La investigación de DORA de 2025 describe la IA como un amplificador de las fortalezas y debilidades existentes de una organización. Eso respalda una interpretación práctica: los equipos necesitan procesos claros y bucles de retroalimentación para convertir la asistencia en una entrega fiable. No establece que todos los equipos serán más rápidos ni que un trabajo concreto desaparezca.",
+        "Mide tu propio flujo de trabajo. Registra el tiempo desde una solicitud clara hasta un cambio aceptado, la cantidad de retrabajo, los defectos encontrados después del lanzamiento y el esfuerzo necesario para mantener el resultado. Compara tareas similares. Contar líneas generadas o prompts completados puede premiar la actividad sin revelar si el producto mejoró."
+      ]
+    },
+    {
+      "heading": "La producción sigue necesitando un responsable claro",
+      "paragraphs": [
+        "Alguien debe decidir qué cambios llegan a los clientes, supervisar si funcionan y responder cuando una integración se rompe. Ese responsable puede usar la IA ampliamente, pero la responsabilidad sigue siendo concreta: restaurar el servicio, proteger los datos y explicar qué cambió.",
+        "Antes de lanzar un proyecto asistido por IA, identifica quién tiene el acceso de despliegue, cómo funcionan las copias de seguridad y la reversión, y dónde viven las instrucciones operativas. Registra también las dependencias y cómo actualizarlas. Si nadie puede responder a esas preguntas, la brecha inmediata es la responsabilidad operativa, sin importar quién o qué escribió el código."
+      ]
+    },
+    {
+      "heading": "Elige un modelo de colaboración que encaje con el riesgo",
+      "paragraphs": [
+        "Para un prototipo, un fundador puede sentirse cómodo usando la IA para explorar una idea y descartar el resultado después. Para una aplicación de cara al cliente, combina la asistencia en la implementación con un revisor que entienda el sistema. Para cambios que implican dinero, acceso o registros importantes, usa un proceso de aprobación y verificación más deliberado.",
+        "La IA puede reducir el esfuerzo necesario para tareas concretas y cambiar para qué contratan los equipos. Un brief de contratación o externalización más fuerte, por tanto, pide pruebas de resolución de problemas, pruebas y mantenimiento, además de capacidad de programación. Compra un resultado con un responsable claro, en lugar de suponer que una herramienta hace desaparecer esas responsabilidades."
+      ]
+    }
+  ],
+  "keyTakeaways": [
+    "Evalúa el trabajo completado y fiable en lugar del volumen de código generado.",
+    "Usa criterios de aceptación explícitos y cambios pequeños para que la salida de la IA sea revisable.",
+    "Mantén un responsable con nombre para el despliegue, los incidentes y el mantenimiento."
+  ],
+  "faqs": [
+    {
+      "q": "¿Puede una persona que no es desarrolladora crear un prototipo con IA?",
+      "a": "A menudo, sí. Mantén su alcance claro y evalúa el trabajo adicional de ingeniería y operación antes de tratarlo como un sistema de producción."
+    },
+    {
+      "q": "¿Qué deberían aprender los desarrolladores júnior?",
+      "a": "Aprende a leer código, depurar, modelar datos, escribir pruebas útiles y explicar compensaciones. Esas habilidades te ayudan a evaluar el trabajo generado y a desarrollar criterio."
+    },
+    {
+      "q": "¿Puede la IA sustituir a los desarrolladores de software?",
+      "a": "La IA puede redactar componentes, explicar código desconocido, sugerir migraciones y crear primeras implementaciones a partir de un brief. Por sí sola, no decide si una función resuelve el problema correcto, trata los datos sensibles correctamente o seguirá siendo mantenible. El papel de un desarrollador puede desplazarse hacia especificar restricciones, revisar cambios y diagnosticar fallos, y hasta dónde llega eso depende del sistema, del equipo y del coste de equivocarse."
+    },
+    {
+      "q": "¿Muestra la investigación que la IA sustituirá a los desarrolladores?",
+      "a": "No en el sentido que sugiere la pregunta. La investigación de DORA de 2025 describe la IA como un amplificador de las fortalezas y debilidades existentes de una organización, lo que significa que los equipos necesitan procesos claros y bucles de retroalimentación para convertir la asistencia en una entrega fiable. No establece que todos los equipos serán más rápidos ni que un trabajo concreto desaparezca."
+    },
+    {
+      "q": "¿Cómo puede una empresa medir si la IA está ayudando a sus desarrolladores?",
+      "a": "Mide tu propio flujo de trabajo en tareas similares. Registra el tiempo desde una solicitud clara hasta un cambio aceptado, la cantidad de retrabajo, los defectos encontrados después del lanzamiento y el esfuerzo necesario para mantener el resultado. Contar líneas de código generadas o prompts completados puede premiar la actividad sin mostrar si el producto mejoró de verdad."
+    }
+  ],
+  "sources": [
+    {
+      "label": "DORA: Estado del desarrollo de software asistido por IA en 2025",
+      "href": "https://dora.dev/research/2025/dora-report/"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Lista de comprobación para lanzar una aplicación creada con IA",
+      "to": "/blog/ai-built-app-launch-checklist"
+    },
+    {
+      "label": "Servicios de desarrollo",
+      "to": "/services"
+    }
+  ],
+  "cta": {
+    "title": "Revisa el producto detrás del código generado",
+    "body": "Podemos ayudarte a evaluar un prototipo, definir los requisitos de producción y planificar el trabajo necesario para un lanzamiento mantenible."
+  }
+}

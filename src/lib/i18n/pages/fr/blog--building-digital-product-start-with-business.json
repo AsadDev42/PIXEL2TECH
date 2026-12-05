@@ -1,0 +1,143 @@
+{
+  "cta": {
+    "body": "Nous aidons les entreprises à planifier et construire des produits autour du résultat dont elles ont besoin, pas autour d'une pile technologique.",
+    "title": "Vous avez un problème d'entreprise à résoudre avec la technologie ?"
+  },
+  "description": "La plupart des fondateurs commencent par un problème d'entreprise, pas un problème de technologie. Pourquoi les bons produits numériques sont construits autour de résultats et de moins de friction, pas de fonctionnalités.",
+  "faqs": [
+    {
+      "a": "Commencer par la technologie ou une liste précise de fonctionnalités au lieu du problème d'entreprise. Cela mène souvent à surconstruire des choses qui ne résolvent pas vraiment la friction centrale.",
+      "q": "Quelle est l'erreur la plus courante des fondateurs lorsqu'ils construisent un produit ?"
+    },
+    {
+      "a": "Une fonctionnalité, c'est « ce que » fait le logiciel (par exemple, un tableau de bord). Un résultat, c'est « pourquoi » vous l'avez construit (par exemple, faire gagner au manager 5 heures de reporting par semaine).",
+      "q": "Comment définir un « résultat commercial » par rapport à une « fonctionnalité » ?"
+    },
+    {
+      "a": "Uniquement lorsque vous avez identifié un flux de travail précis où l'effort manuel est élevé, où les clients attendent, ou où l'information est difficile à trouver. L'IA doit servir un objectif commercial clair.",
+      "q": "Quand dois-je envisager d'ajouter l'IA à mon produit ?"
+    },
+    {
+      "a": "Cela consiste à cartographier le processus actuel, identifier les points de friction, et demander comment une solution numérique peut atteindre un objectif précis comme réduire les coûts ou améliorer la vitesse avant d'écrire du code.",
+      "q": "À quoi ressemble « commencer par l'entreprise » en pratique ?"
+    },
+    {
+      "a": "Un MVP (produit minimum viable) vous permet d'apprendre vite auprès d'utilisateurs réels. Il vous aide à valider que vous résolvez le bon problème avant d'investir lourdement dans des fonctionnalités complexes.",
+      "q": "Pourquoi un MVP est-il meilleur qu'un lancement de produit complet ?"
+    }
+  ],
+  "heading": "Vous construisez un produit numérique ? Commencez par l'entreprise, pas par la technologie",
+  "internalLinks": [
+    { "label": "Nos services", "to": "/services" },
+    { "label": "Stratégie produit", "to": "/services" },
+    { "label": "IA et automatisation", "to": "/services" },
+    { "label": "Études de cas", "to": "/portfolio" },
+    { "label": "Contactez-nous", "to": "/contact" }
+  ],
+  "intro": "La plupart des fondateurs ne commencent pas par un problème de technologie — ils commencent par un problème d'entreprise. Découvrez pourquoi les produits qui réussissent sont construits autour de résultats plutôt que de fonctionnalités.",
+  "keyTakeaways": [
+    "Un produit numérique est une solution à un problème d'entreprise, pas juste une application.",
+    "Concentrez-vous sur les résultats (temps gagné, meilleure expérience) plutôt que sur une liste de fonctionnalités.",
+    "Construisez d'abord la plus petite version utile (MVP) pour valider l'idée centrale.",
+    "L'IA doit être intégrée pour supprimer une friction précise, pas juste comme un mot à la mode.",
+    "L'évolutivité commence par penser à l'entreprise dans trois ans.",
+    "La meilleure technologie donne l'impression qu'une entreprise est plus simple à gérer."
+  ],
+  "keywords": [
+    "développement de produit numérique",
+    "résultats commerciaux",
+    "stratégie technologique",
+    "design de produit pour startups",
+    "réduction de la friction",
+    "développement MVP",
+    "stratégie produit IA",
+    "systèmes d'entreprise",
+    "efficacité opérationnelle",
+    "transformation numérique"
+  ],
+  "kind": "article",
+  "nav": "Construire un produit numérique ? Commencez par l'entreprise, pas la technologie",
+  "path": "/blog/building-digital-product-start-with-business",
+  "sections": [
+    {
+      "heading": "La plupart des fondateurs ne commencent pas par un problème de technologie",
+      "paragraphs": [
+        "Ils commencent par un problème d'entreprise. Les clients peinent à terminer un processus. L'équipe passe trop de temps sur du travail manuel. Des outils différents ne communiquent pas entre eux. L'entreprise grandit, mais les systèmes derrière ne suivent pas.",
+        "Puis vient la solution évidente : « Nous devons construire un produit. » Peut-être. Mais avant de choisir la technologie, il y a une question plus importante : qu'essayez-vous exactement d'améliorer ?"
+      ]
+    },
+    {
+      "callout": {
+        "body": "L'objectif n'est pas le logiciel ; l'objectif est de résoudre la friction qui empêche votre entreprise de passer à l'échelle.",
+        "title": "Aperçu produit"
+      },
+      "heading": "Un produit numérique n'est pas juste une application",
+      "paragraphs": [
+        "Il est facile de penser un produit numérique comme des écrans, des fonctionnalités et du code. Mais un produit qui réussit s'inscrit dans un système d'entreprise plus large. Il relie les personnes, les processus, les données, la technologie et l'expérience client.",
+        "Par exemple, une startup peut vouloir construire un portail client. Le vrai problème peut être que les clients demandent sans cesse les mêmes informations, que les employés mettent à jour les dossiers manuellement, ou que les données sont réparties entre différents outils. Construire un portail seul ne corrigera pas forcément cela. La meilleure solution peut combiner un produit avec de l'automatisation et de meilleurs flux de travail."
+      ]
+    },
+    {
+      "heading": "Les fonctionnalités ne créent pas de valeur. Les résultats, oui.",
+      "paragraphs": [
+        "Les fondateurs demandent souvent : « Quelles fonctionnalités devons-nous construire ? » Une meilleure question est : « Qu'est-ce qui doit s'améliorer après que nous l'aurons construit ? »",
+        "Vous voulez peut-être réduire le travail opérationnel, faire gagner du temps à votre équipe, améliorer l'expérience client, ou servir plus de clients sans ajouter de complexité. Ce sont des résultats commerciaux. La technologie n'est que le mécanisme pour les atteindre.",
+        "Chez Pixel2Tech, nous nous concentrons sur les résultats avant les outils. Notre approche combine produits numériques, IA, automatisation, systèmes et expérience client selon ce dont l'entreprise a réellement besoin."
+      ]
+    },
+    {
+      "heading": "Ne construisez pas tout d'un coup",
+      "paragraphs": [
+        "Une autre erreur courante est d'essayer de construire le produit complet dès le premier jour. Plus de fonctionnalités, plus d'intégrations, plus de tableaux de bord, plus de complexité.",
+        "Le résultat est souvent un produit coûteux qui prend trop de temps à lancer et ne répond toujours pas à la question la plus importante : les clients en ont-ils réellement besoin ?",
+        "Une meilleure approche est d'identifier la plus petite version utile du produit (MVP). Construisez ce qui prouve l'idée centrale. Apprenez auprès d'utilisateurs réels. Puis améliorez. Votre première version n'a pas besoin d'être parfaite ; elle doit être utile."
+      ]
+    },
+    {
+      "heading": "Où se place l'IA ?",
+      "paragraphs": [
+        "L'IA peut rendre les produits numériques plus puissants. Mais ajouter l'IA simplement parce que tout le monde en parle n'est pas une stratégie. Commencez par le flux de travail.",
+        "Où votre équipe passe-t-elle un effort répétitif ? Où les clients attendent-ils ? Où l'information est-elle difficile à trouver ? C'est là que l'IA peut créer de la valeur. Ce peut être un assistant IA, un traitement automatisé de documents, ou la qualification de leads.",
+        "L'objectif n'est pas de dire « Notre produit utilise l'IA. » L'objectif est de dire « Notre produit rend cette partie de l'entreprise nettement meilleure. »"
+      ]
+    },
+    {
+      "bullets": [
+        "Quel problème résolvons-nous ? (Décrivez-le sans mentionner la technologie)",
+        "Qui rencontre le problème ? (Comprenez l'utilisateur ou l'équipe concernée)",
+        "Que se passe-t-il aujourd'hui ? (Cartographiez le processus actuel)",
+        "Où est la friction ? (Cherchez les retards et le travail manuel)",
+        "Quelle est la solution la plus simple ? (C'est seulement maintenant que vous choisissez entre produit, automatisation ou IA)"
+      ],
+      "heading": "Un cadre simple pour les fondateurs",
+      "paragraphs": ["Avant de construire votre prochain produit numérique, posez cinq questions :"]
+    },
+    {
+      "heading": "Construisez des systèmes qui peuvent grandir avec vous",
+      "paragraphs": [
+        "Les décisions technologiques que vous prenez aujourd'hui peuvent affecter votre entreprise pendant des années. Une solution rapide peut fonctionner avec 10 clients ; elle peut devenir un problème à 1 000. C'est pourquoi les fondateurs doivent penser au-delà du premier lancement.",
+        "Demandez : cela passera-t-il à l'échelle ? De nouveaux outils peuvent-ils s'y intégrer ? Le système peut-il soutenir l'entreprise dans trois ans ? Une bonne stratégie technologique tient compte de l'avenir, pas seulement du lancement."
+      ]
+    },
+    {
+      "heading": "Le meilleur produit numérique rend l'entreprise plus simple",
+      "paragraphs": [
+        "Les produits les plus forts ne sont pas toujours ceux qui ont le plus de fonctionnalités. Ce sont ceux qui suppriment la friction, réduisent le travail répétitif et offrent aux clients une meilleure expérience. Ils créent de l'espace pour que l'entreprise grandisse.",
+        "La technologie doit supprimer la friction, pas en créer. Chez Pixel2Tech, nous aidons les entreprises à simplifier la complexité grâce à l'IA, l'automatisation, les systèmes, les produits numériques et des expériences numériques modernes. Parce que l'objectif n'est pas de construire plus de technologie ; l'objectif est de construire de meilleures entreprises avec la technologie."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.forbes.com/",
+      "label": "Forbes — Pourquoi la technologie pilotée par l'entreprise gagne"
+    },
+    {
+      "href": "https://www.gartner.com/",
+      "label": "Gartner — L'avenir de la gestion de produit numérique"
+    }
+  ],
+  "title": "Développement de produit numérique : commencez par l'entreprise",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

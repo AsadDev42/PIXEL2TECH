@@ -1,0 +1,104 @@
+{
+  "cta": {
+    "body": "Nous pouvons vous aider à évaluer un prototype, définir les exigences de production et planifier le travail nécessaire pour un lancement maintenable.",
+    "title": "Examinez le produit derrière le code généré"
+  },
+  "description": "Voyez quelles tâches de développement l'IA peut accélérer et pourquoi les exigences, la revue, la sécurité, les tests et la responsabilité de la production déterminent encore la qualité du logiciel.",
+  "faqs": [
+    {
+      "a": "Souvent, oui. Gardez son périmètre clair et évaluez le travail d'ingénierie et d'exploitation supplémentaire avant de le traiter comme un système de production.",
+      "q": "Un non-développeur peut-il construire un prototype avec l'IA ?"
+    },
+    {
+      "a": "Apprenez à lire le code, déboguer, modéliser les données, écrire des tests utiles et expliquer les compromis. Ces compétences vous aident à évaluer le travail généré et à développer votre jugement.",
+      "q": "Que doivent apprendre les développeurs juniors ?"
+    },
+    {
+      "a": "L'IA peut rédiger des composants, expliquer du code inconnu, suggérer des migrations et créer de premières implémentations à partir d'un brief. Elle ne décide pas, à elle seule, si une fonctionnalité résout le bon problème, traite correctement les données sensibles ou restera maintenable. Le rôle d'un développeur peut évoluer vers la spécification des contraintes, la revue des changements et le diagnostic des échecs, et l'ampleur de cette évolution dépend du système, de l'équipe et du coût d'une erreur.",
+      "q": "L'IA peut-elle remplacer les développeurs logiciels ?"
+    },
+    {
+      "a": "Pas de la façon que la question suggère. La recherche 2025 de DORA décrit l'IA comme un amplificateur des forces et faiblesses existantes d'une organisation, ce qui signifie que les équipes ont besoin de processus clairs et de boucles de retour pour transformer l'assistance en livraison fiable. Elle n'établit pas que chaque équipe deviendra plus rapide ni qu'un emploi particulier disparaîtra.",
+      "q": "La recherche montre-t-elle que l'IA remplacera les développeurs ?"
+    },
+    {
+      "a": "Mesurez votre propre flux de travail sur des tâches similaires. Enregistrez le temps entre une demande claire et un changement accepté, la quantité de retouches, les défauts trouvés après la sortie et l'effort nécessaire pour maintenir le résultat. Compter les lignes de code générées ou les prompts terminés peut récompenser l'activité sans montrer si le produit s'est réellement amélioré.",
+      "q": "Comment une entreprise peut-elle mesurer si l'IA aide ses développeurs ?"
+    }
+  ],
+  "heading": "L'IA peut-elle remplacer les développeurs ? Ce qui change au-delà de l'écriture du code",
+  "internalLinks": [
+    {
+      "label": "Checklist de lancement d'une application construite par IA",
+      "to": "/blog/ai-built-app-launch-checklist"
+    },
+    { "label": "Services de développement", "to": "/services" }
+  ],
+  "intro": "L'IA peut produire du code utile. Livrer un logiciel fiable exige aussi des exigences, une architecture, des tests, un déploiement et une responsabilité du résultat.",
+  "keyTakeaways": [
+    "Évaluez le travail terminé et fiable plutôt que le volume de code généré.",
+    "Utilisez des critères d'acceptation explicites et de petits changements pour rendre la sortie de l'IA vérifiable.",
+    "Gardez un responsable nommé pour le déploiement, les incidents et la maintenance."
+  ],
+  "kind": "article",
+  "nav": "L'IA peut-elle remplacer les développeurs ? Ce qui change au-delà du code",
+  "path": "/blog/can-ai-replace-developers",
+  "sections": [
+    {
+      "heading": "L'IA change le travail, mais le code n'est qu'un livrable",
+      "paragraphs": [
+        "L'IA peut aider à rédiger un composant, expliquer du code inconnu, suggérer une migration ou créer une première implémentation à partir d'un brief. Ce sont des capacités utiles. Elles ne répondent pas, à elles seules, à la question de savoir si la fonctionnalité résout le bon problème, traite correctement les données sensibles ou restera maintenable après le prochain changement.",
+        "La meilleure question pour une entreprise est de savoir quel travail elle peut déléguer tout en vérifiant le résultat. Le rôle d'un développeur peut évoluer vers la spécification des contraintes, la revue des changements proposés et le diagnostic des échecs. L'ampleur de cette évolution dépend du système, de l'équipe et du coût d'une erreur."
+      ]
+    },
+    {
+      "heading": "Une demande de fonctionnalité contient des décisions qu'un prompt peut masquer",
+      "paragraphs": [
+        "Prenons un formulaire de réservation. Une interface générée peut recueillir un nom, un e-mail et un horaire préféré. Le produit a encore besoin de décisions sur les fuseaux horaires, les créneaux indisponibles, les demandes en double, les règles d'annulation et ce qui se passe quand un service d'e-mail ou de calendrier est indisponible.",
+        "Écrivez ces décisions comme critères d'acceptation avant de demander l'implémentation. Par exemple : soumettre deux fois la même demande ne doit pas créer deux rendez-vous, et un créneau indisponible doit produire une réponse utile. Des cas concrets révèlent des lacunes qu'une capture d'écran ou une démonstration du parcours heureux peut masquer. Ils donnent aussi à un relecteur quelque chose de précis à évaluer."
+      ]
+    },
+    {
+      "bullets": [
+        "Gardez les changements assez petits pour une revue significative.",
+        "Utilisez des données de test représentatives sans exposer les secrets des clients.",
+        "Vérifiez le comportement déployé ainsi que la version locale."
+      ],
+      "heading": "Utilisez l'IA là où le retour est court et les preuves disponibles",
+      "paragraphs": [
+        "Les petits changements délimités sont plus faciles à inspecter qu'une grande application générée. Donnez à l'assistant les fichiers pertinents, les conventions existantes et un résultat précis. Demandez-lui d'expliquer ses hypothèses, puis examinez le correctif et lancez des vérifications qui exercent le comportement, y compris les chemins d'échec.",
+        "Le travail utile inclut documenter une interface existante, tracer une erreur, rédiger un refactoring limité ou proposer des tests pour un cas limite connu. La tâche devient plus risquée quand personne ne comprend les dépendances, les permissions ou l'infrastructure générées. Une sortie plus rapide n'a de valeur que si l'équipe peut encore expliquer ce qu'elle a livré."
+      ]
+    },
+    {
+      "heading": "Lisez la recherche sur la productivité sans en faire une affirmation de remplacement",
+      "paragraphs": [
+        "La recherche 2025 de DORA décrit l'IA comme un amplificateur des forces et faiblesses existantes d'une organisation. Cela soutient une interprétation pratique : les équipes ont besoin de processus clairs et de boucles de retour pour transformer l'assistance en livraison fiable. Elle n'établit pas que chaque équipe deviendra plus rapide ni qu'un emploi particulier disparaîtra.",
+        "Mesurez votre propre flux de travail. Enregistrez le temps entre une demande claire et un changement accepté, la quantité de retouches, les défauts trouvés après la sortie et l'effort nécessaire pour maintenir le résultat. Comparez des tâches similaires. Compter les lignes générées ou les prompts terminés peut récompenser l'activité sans révéler si le produit s'est amélioré."
+      ]
+    },
+    {
+      "heading": "La production a toujours besoin d'un responsable redevable",
+      "paragraphs": [
+        "Quelqu'un doit décider quels changements atteignent les clients, surveiller s'ils fonctionnent et répondre quand une intégration casse. Ce responsable peut utiliser l'IA de façon extensive, mais la responsabilité reste concrète : restaurer le service, protéger les données et expliquer ce qui a changé.",
+        "Avant de lancer un projet assisté par IA, identifiez qui détient l'accès au déploiement, comment fonctionnent les sauvegardes et le retour arrière, et où vivent les instructions opérationnelles. Enregistrez aussi les dépendances et comment les mettre à jour. Si personne ne peut répondre à ces questions, la lacune immédiate est la responsabilité opérationnelle, quel que soit l'auteur du code."
+      ]
+    },
+    {
+      "heading": "Choisissez un modèle de collaboration adapté au risque",
+      "paragraphs": [
+        "Pour un prototype, un fondateur peut être à l'aise d'utiliser l'IA pour explorer une idée et jeter le résultat plus tard. Pour une application destinée aux clients, associez l'assistance à l'implémentation à un relecteur qui comprend le système. Pour les changements impliquant de l'argent, un accès ou des dossiers importants, utilisez un processus d'approbation et de vérification plus délibéré.",
+        "L'IA peut réduire l'effort requis pour certaines tâches et changer ce pour quoi les équipes recrutent. Un brief de recrutement ou d'externalisation plus fort demande donc des preuves de résolution de problèmes, de tests et de maintenance, en plus de la capacité à coder. Achetez un résultat avec un responsable clair, plutôt que de supposer qu'un outil fait disparaître ces responsabilités."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://dora.dev/research/2025/dora-report/",
+      "label": "DORA : 2025 State of AI-assisted Software Development"
+    }
+  ],
+  "title": "L'IA peut-elle remplacer les développeurs ? Code contre responsabilité du produit",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
