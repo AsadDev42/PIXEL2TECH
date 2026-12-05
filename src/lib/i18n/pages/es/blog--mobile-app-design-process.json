@@ -1,0 +1,198 @@
+{
+  "cta": {
+    "body": "Las buenas apps vienen de la estrategia, la investigación de usuarios, un diseño cuidadoso y una iteración constante. Ayudamos a startups y empresas a planificar, diseñar y lanzar las suyas.",
+    "title": "¿Planificando una app móvil?"
+  },
+  "description": "El proceso de diseño de apps móviles en 9 pasos: validación de la idea, investigación de usuarios, wireframes, prototipos, diseño de UI, pruebas, entrega y lanzamiento en la App Store.",
+  "faqs": [
+    {
+      "a": "Es la secuencia estructurada que convierte una idea en una app lanzada: validar el problema, investigar a los usuarios, definir la arquitectura de la información y los flujos, crear wireframes, prototipar, diseñar la UI y el sistema de diseño, probar la usabilidad, entregar a ingeniería, lanzar y seguir mejorando.",
+      "q": "¿Qué es el proceso de diseño de apps móviles?"
+    },
+    {
+      "a": "Una primera versión enfocada normalmente necesita de 6 a 14 semanas de diseño: 1–3 semanas de descubrimiento, 2–4 semanas de arquitectura y wireframes, 3–6 semanas de UI y sistema de diseño, 1–2 semanas de pruebas y entrega. Múltiples roles o plataformas amplían eso.",
+      "q": "¿Cuánto se tarda en diseñar una app móvil?"
+    },
+    {
+      "a": "Los presupuestos solo de diseño suelen ir de aproximadamente $6,000 a $40,000. El factor no es el pulido visual — es el número de pantallas, estados, roles de usuario y casos límite que la app debe gestionar.",
+      "q": "¿Cuánto cuesta el diseño de una app móvil?"
+    },
+    {
+      "a": "La UX es estructura y comportamiento: qué problema resuelve la app y cómo los usuarios llegan a un resultado. La UI es la capa visible: tipografía, color, espaciado, componentes, movimiento. Una UI fuerte sobre una UX débil aún se desinstala.",
+      "q": "¿Cuál es la diferencia entre UI y UX en el diseño de apps?"
+    },
+    {
+      "a": "De cinco a ocho participantes por ronda de pruebas moderadas detecta la mayoría de los problemas graves. Varias rondas pequeñas durante el proyecto superan a una ronda grande al final.",
+      "q": "¿Con cuántos usuarios debería probar?"
+    }
+  ],
+  "heading": "El proceso completo de diseño de apps móviles (2026): pasos de UX y UI hasta el lanzamiento",
+  "internalLinks": [
+    { "label": "Diseño UI/UX", "to": "/services" },
+    { "label": "Desarrollo web", "to": "/services" },
+    { "label": "Branding", "to": "/services" },
+    { "label": "Automatización con IA", "to": "/services" },
+    { "label": "Nuestro trabajo", "to": "/portfolio" },
+    { "label": "Sobre Pixel2Tech", "to": "/about" }
+  ],
+  "intro": "El proceso de diseño de apps móviles en 9 pasos: validación de la idea, investigación de usuarios, wireframes, prototipos, diseño de UI, pruebas, entrega y lanzamiento en la App Store.",
+  "keyTakeaways": [
+    "El proceso de diseño de apps móviles tiene cuatro fases: descubrir (validación e investigación), definir (IA, flujos, wireframes), diseñar (UI, prototipos, sistema de diseño) y entregar (pruebas, entrega, QA, beta, lanzamiento).",
+    "La validación viene antes que lo visual. La mayoría de los rediseños caros se deben a saltarse la validación del problema, no a una UI débil.",
+    "De cinco a ocho usuarios por ronda de pruebas de usabilidad saca a la luz la gran mayoría de los problemas graves — no necesitas un gran presupuesto de investigación.",
+    "Un sistema de diseño es lo que mantiene planos los costes de diseño e ingeniería a medida que la app crece; sin uno, cada pantalla nueva vuelve a litigar decisiones antiguas.",
+    "El lanzamiento es un punto de control, no la meta. Las apps más fuertes tratan la iteración de UX posterior al lanzamiento como una parte permanente de la hoja de ruta.",
+    "Rango típico: 6–14 semanas de diseño para una v1 enfocada, con el coste impulsado por el número de pantallas, el número de plataformas y cuánta investigación es genuinamente nueva."
+  ],
+  "keywords": [
+    "mobile app design process",
+    "app design process",
+    "mobile app UI UX design",
+    "mobile app development process",
+    "how to design a mobile app",
+    "app design guide",
+    "UI UX design process",
+    "mobile app wireframing",
+    "mobile app prototyping",
+    "app usability testing",
+    "design system",
+    "mobile app launch checklist",
+    "mobile app UX design process"
+  ],
+  "kind": "article",
+  "nav": "Proceso de diseño de apps móviles: 9 pasos de UX a UI (2026)",
+  "path": "/blog/mobile-app-design-process",
+  "sections": [
+    {
+      "definition": "El proceso de diseño de apps móviles es una secuencia repetible — validar, investigar, definir, diseñar, probar, lanzar, mejorar — que convierte una idea en un producto que las personas pueden usar sin instrucciones.",
+      "heading": "Respuesta rápida: ¿cuáles son los pasos del proceso de diseño de apps móviles?",
+      "paragraphs": [
+        "Funciona en cuatro fases. Descubrir valida el problema y estudia a los usuarios. Definir convierte los hallazgos en arquitectura de la información, flujos y wireframes. Diseñar produce prototipos, UI y un sistema de diseño. Entregar cubre las pruebas de usabilidad, la entrega, el QA, el lanzamiento y la iteración.",
+        "El orden importa más que las herramientas. Los equipos que saltan directamente a las pantallas normalmente lo pagan después en rediseños, tickets de soporte y abandono."
+      ]
+    },
+    {
+      "definition": "La validación demuestra que existe un problema real, frecuente y doloroso antes de diseñar una sola pantalla.",
+      "heading": "Paso 1: valida la idea antes de diseñar nada",
+      "paragraphs": [
+        "Habla con 8–12 personas de tu mercado objetivo y pregúntales qué hacen hoy, qué les cuesta y qué ya han probado. Si nadie ha intentado una solución alternativa, el problema probablemente no es urgente.",
+        "Busca pruebas, no entusiasmo: gasto existente, hojas de cálculo manuales o quejas repetidas. Escribe el único trabajo que tu app debe hacer brillantemente — todo lo que sigue depende de esa frase."
+      ]
+    },
+    {
+      "bullets": [
+        "Entrevista a 8–12 usuarios objetivo, no a amigos",
+        "Audita 3 competidores de principio a fin, incluida la cancelación",
+        "Registra citas reales — después se convierten en tu texto",
+        "Anota la solución alternativa que la gente usa hoy"
+      ],
+      "heading": "Paso 2: investiga el mercado y al usuario",
+      "paragraphs": [
+        "La investigación de mercado te dice lo que la categoría ya enseña a los usuarios. Instala los tres competidores más cercanos, completa su incorporación y anota dónde te pierden. Esos huecos son tu oportunidad.",
+        "La investigación de usuarios te dice cómo se comporta realmente la gente, que rara vez es como dice que se comporta. Entrevistas breves y unas pocas sesiones observadas suelen ser suficientes para una primera versión."
+      ]
+    },
+    {
+      "definition": "La arquitectura de la información decide dónde vive todo; los flujos de usuario deciden cómo alguien va de la intención al resultado.",
+      "heading": "Paso 3: define la estructura — IA y flujos de usuario",
+      "paragraphs": [
+        "Agrupa las funciones por objetivo del usuario, no por equipo interno. La mayoría de los problemas de navegación son problemas de estructura con un disfraz de UI.",
+        "Después mapea los tres o cuatro flujos que más importan: registro, la acción central y pago o finalización. Diseña el camino antes que la página y evitarás callejones sin salida, un comportamiento de retroceso poco claro y estados ausentes."
+      ]
+    },
+    {
+      "heading": "Paso 4: wireframe — el lugar más barato para equivocarse",
+      "paragraphs": [
+        "Los wireframes resuelven la disposición, la jerarquía y el orden del contenido sin la distracción del color. Cambiar un wireframe cuesta minutos; cambiar una pantalla construida cuesta días.",
+        "Crea también los wireframes de los estados poco glamurosos: vacío, carga, error, sin conexión y éxito. Ahí es donde las apps reales se rompen, y siempre se saltan cuando un equipo diseña desde una imagen mental."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Si un usuario necesita una explicación para terminar la tarea central, el diseño no está listo — ninguna cantidad de pulido visual corregirá un problema estructural.",
+        "title": "Regla de Pixel2Tech"
+      },
+      "definition": "Un prototipo interactivo te permite probar el producto antes de que ingeniería escriba código.",
+      "heading": "Paso 5: prototipa y prueba con personas reales",
+      "paragraphs": [
+        "Enlaza tus pantallas clave en un flujo en el que se puede hacer clic y da a cinco a ocho personas una tarea real sin instrucciones. Observa dónde dudan, tocan lo equivocado o hacen una pregunta.",
+        "Ejecuta rondas pequeñas repetidamente en lugar de un estudio grande al final. Cada ronda prueba una versión que ya absorbió las correcciones de la ronda anterior, lo que multiplica la calidad rápidamente."
+      ]
+    },
+    {
+      "bullets": [
+        "Usa una escala constante de espaciado y tipografía",
+        "Diseña componentes, no pantallas únicas",
+        "Respeta las convenciones de plataforma de iOS y Android",
+        "Documenta los estados: predeterminado, pulsado, deshabilitado, error"
+      ],
+      "heading": "Paso 6: diseño de UI y el sistema de diseño",
+      "paragraphs": [
+        "La UI hace legible la estructura: escala tipográfica, espaciado, color, iconografía y movimiento. La claridad primero, la personalidad después.",
+        "Un sistema de diseño — tokens más componentes reutilizables — es lo que mantiene planos los costes a medida que la app crece. Sin uno, cada pantalla nueva vuelve a discutir el espaciado y el comportamiento de los botones, e ingeniería reconstruye los mismos patrones repetidamente."
+      ]
+    },
+    {
+      "heading": "Paso 7: la accesibilidad es un requisito empresarial",
+      "paragraphs": [
+        "El diseño accesible amplía tu mercado que paga y reduce la carga de soporte. También es mucho más barato incorporarlo que adaptarlo después.",
+        "Apunta a un contraste de texto de 4.5:1, objetivos táctiles mínimos de 44px, etiquetas en cada control, apoyo para texto del sistema más grande y ningún significado llevado solo por el color. Prueba un flujo con un lector de pantalla antes del lanzamiento."
+      ]
+    },
+    {
+      "definition": "La entrega y el QA de diseño son donde un buen diseño normalmente se escapa de un proyecto.",
+      "heading": "Paso 8: entrega, QA y lanzamiento",
+      "paragraphs": [
+        "Da a ingeniería tokens, componentes, estados y casos límite — no solo pantallas. Después ejecuta una pasada separada de QA de diseño en la app construida para detectar desviaciones de espaciado, movimiento y estados.",
+        "Antes del envío, comprueba los metadatos de la tienda, las credenciales de demostración, las divulgaciones de privacidad, los enlaces de soporte que funcionan y una versión sin fallos. La mayoría de los rechazos son fallos de proceso, no fallos de diseño."
+      ]
+    },
+    {
+      "heading": "Paso 9: qué ocurre después del lanzamiento",
+      "paragraphs": [
+        "El lanzamiento inicia la fase de aprendizaje. Sigue la activación, la retención, el abandono del embudo, la tasa de fallos, las reseñas de la tienda y los temas de soporte.",
+        "Después ejecuta un bucle sencillo: observa, forma una hipótesis, envía un cambio pequeño, mide. Las apps que mejoran mensualmente superan a las apps que esperan un rediseño anual, porque cada corrección se multiplica sobre datos reales de uso."
+      ]
+    },
+    {
+      "heading": "Coste y plazos de un vistazo",
+      "paragraphs": [
+        "Una v1 enfocada normalmente tarda 6–14 semanas de diseño y $6,000–$40,000, según el número de pantallas, los roles de usuario, las plataformas y cuánta investigación es genuinamente nueva.",
+        "La forma más rápida de reducir ambas cifras es recortar el alcance, no las etapas. Envía un producto más pequeño que haga bien un trabajo, después amplía una vez que los usuarios reales te digan dónde está el valor."
+      ]
+    },
+    {
+      "heading": "Reflexiones finales",
+      "paragraphs": [
+        "Las grandes apps no son el resultado de un diseñador inspirado. Vienen de una secuencia: entender el problema, estructurar la solución, diseñarla con claridad, probarla con honestidad y seguir mejorando después del lanzamiento.",
+        "Puedes comprimir esa secuencia cuando los presupuestos son ajustados, pero saltarse pasos solo mueve el coste después — a rediseños, soporte y abandono. En Pixel2Tech este marco está detrás de cada producto móvil en el que trabajamos."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/",
+      "label": "Nielsen Norman Group — Why you only need to test with 5 users"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C — Web Content Accessibility Guidelines (WCAG) 2.2"
+    },
+    {
+      "href": "https://developer.apple.com/design/human-interface-guidelines",
+      "label": "Apple — Human Interface Guidelines"
+    },
+    { "href": "https://m3.material.io/", "label": "Google — Material Design 3" },
+    {
+      "href": "https://developer.apple.com/app-store/review/guidelines/",
+      "label": "Apple — App Review Guidelines"
+    },
+    {
+      "href": "https://play.google.com/about/developer-content-policy/",
+      "label": "Google Play — Developer Program Policy"
+    }
+  ],
+  "title": "Proceso de diseño de apps móviles: 9 pasos de UX a UI (2026)",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

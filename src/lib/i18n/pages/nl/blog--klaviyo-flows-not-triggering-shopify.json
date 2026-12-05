@@ -1,0 +1,264 @@
+{
+  "nav": "Klaviyo-flow triggert niet op Shopify? Een checklist om het op te lossen",
+  "title": "Klaviyo-flow triggert niet op Shopify? Een checklist om het op te lossen",
+  "description": "Klaviyo-flow live maar er wordt niets verzonden? Werk tracking, geïdentificeerde profielen, flowfilters, Smart Sending, toestemming en Shopify e-mailconflicten in volgorde af.",
+  "heading": "Klaviyo-flow triggert niet op Shopify? Een checklist om het op te lossen",
+  "intro": "Klaviyo-flow live maar er wordt niets verzonden? Werk tracking, geïdentificeerde profielen, flowfilters, Smart Sending, toestemming en Shopify e-mailconflicten in volgorde af.",
+  "keywords": [
+    "klaviyo flow not triggering",
+    "klaviyo abandoned cart not sending",
+    "klaviyo browse abandonment not working",
+    "klaviyo viewed product not tracking shopify",
+    "klaviyo started checkout not triggering",
+    "klaviyo welcome flow not sending",
+    "klaviyo shopify integration troubleshooting"
+  ],
+  "keyTakeaways": [
+    "Begin met de triggermetriek, niet met de flow. Als Klaviyo Viewed Product, Added to Cart of Started Checkout niet registreert, kan geen flow die daarop is gebouwd vuren.",
+    "Klaviyo volgt browsen alleen voor geïdentificeerde browsers, en alleen profielen met een e-mailadres of telefoonnummer kunnen flows betreden, dus anonieme bezoekers bereiken browse- of cartflows nooit.",
+    "Op Shopify hangt onsite tracking af van de Klaviyo app-embed en de instelling 'Track behavioral events'. Het installeren van een nieuw thema schakelt de embed uit totdat u deze opnieuw inschakelt.",
+    "Filters zijn de volgende verdachte: AND- versus OR-logica, 'Placed Order zero times since starting this flow', limieten voor opnieuw betreden, Smart Sending en toestemming kunnen allemaal mensen stilletjes overslaan. Het tabblad Skipped vertelt u waarom.",
+    "Flows triggeren alleen voor events die zijn geregistreerd nadat de flow live gaat, en een event dat Klaviyo 6 of meer uur te laat bereikt, zal een metriek-getriggerde flow niet triggeren."
+  ],
+  "sections": [
+    {
+      "heading": "Waarom triggert mijn Klaviyo-flow niet? Begin met de metriek",
+      "definition": "De meeste Klaviyo-flows die 'niet triggeren' zijn in orde. Of het triggerevent bereikte Klaviyo nooit, of het arriveerde voor een profiel dat Klaviyo niet kon identificeren. Controleer dat de berichten van de flow Live zijn, open vervolgens de triggermetriek en bevestig dat recente events arriveren voor echte, geïdentificeerde profielen.",
+      "paragraphs": [
+        "Ten eerste de status. Klaviyo's [gids voor probleemoplossing voor metriek-getriggerde flows](https://help.klaviyo.com/hc/en-us/articles/12278373016603) legt de drie statussen uit: Live berichten worden automatisch verzonden, Manual berichten zetten profielen in de wachtrij maar wachten tot u verzendt, en Draft berichten verzenden noch zetten in de wachtrij. Een flow met een Live trigger maar Draft e-mails ziet er actief uit en doet niets.",
+        "Zoek vervolgens naar waarschuwingen. Klaviyo toont rode of gele waarschuwingsiconen naast flows met problemen, zoals een bericht zonder geselecteerd sjabloon.",
+        "Open vervolgens de trigger: klik op de trigger in de flow builder, klik op de naam van de metriek en kijk naar de recente activiteit. Als de metriek geen recente events heeft, is het probleem tracking, en het bewerken van de flow zal niet helpen. Als deze events heeft maar de flow leeg is, is het probleem timing, identiteit of filters.",
+        "Twee timingregels verrassen mensen. Flows triggeren niet met terugwerkende kracht, dus events die zijn geregistreerd voordat de flow live ging, zullen deze niet betreden. En volgens Klaviyo, als er een vertraging van 6 uur of meer is tussen de timestamp van een event en het moment waarop Klaviyo het registreert, zal het event een metriek-getriggerde flow niet triggeren."
+      ],
+      "table": {
+        "caption": "Stem het symptoom af op de waarschijnlijke oorzaak",
+        "headers": ["Symptoom", "Waarschijnlijke oorzaak", "Waar te controleren"],
+        "rows": [
+          [
+            "Triggermetriek toont geen recente events",
+            "Onsite tracking is uit of kapot",
+            "Klaviyo Integrations > Shopify, en de app-embed in uw thema"
+          ],
+          [
+            "Metriek heeft events maar niemand betreedt de flow",
+            "Triggerfilters, events van vóór de flow live ging, of late events",
+            "Triggerinstellingen en de livegangdatum van de flow"
+          ],
+          [
+            "Profielen betreden maar berichten worden niet verzonden",
+            "Berichten in Draft of Manual, of profielen overgeslagen",
+            "Berichtstatus en het tabblad Skipped"
+          ],
+          [
+            "Sommige profielen krijgen e-mails, andere niet",
+            "Flowfilters, limieten voor opnieuw betreden, Smart Sending of toestemming",
+            "Flowfilters en redenen voor overslaan"
+          ],
+          [
+            "Klanten krijgen twee e-mails over verlaten winkelwagens",
+            "Shopify's eigen e-mails voor verlaten checkouts staan nog aan",
+            "Shopify admin: Apps > Messaging > Automations"
+          ],
+          [
+            "Tracking stopte na een herontwerp",
+            "Nieuw thema zonder de Klaviyo app-embed ingeschakeld",
+            "Thema-editor > App embeds"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tracking: de Klaviyo app-embed en gedragsevents",
+      "definition": "Op Shopify komt Klaviyo's onsite tracking van de Klaviyo app-embed in uw thema plus de instelling 'Track behavioral events' in Klaviyo's Shopify-integratie. Als een van beide uit is, stoppen Viewed Product- en Added to Cart-events met arriveren.",
+      "paragraphs": [
+        "Klaviyo's opzetstappen, per september 2026: ga in Klaviyo naar Integrations, selecteer Shopify, en vink in de sectie Onsite tracking 'Track behavioral events' aan. Klaviyo vraagt u vervolgens de app-embed in te schakelen. Open in Shopify's thema-editor App embeds, schakel Klaviyo in en sla op. Vernieuw terug in Klaviyo en zoek naar de groene succesbanner.",
+        "Klaviyo's helpcentrum zegt dat Added to Cart voor Shopify wordt ingeschakeld via een Shopify server pixel wanneer 'Track behavioral events' is aangevinkt, en dat Viewed Product-tracking inschakelt zodra de app-embed is ingeschakeld en de Viewed Product-instelling is aangevinkt.",
+        "De meest voorkomende manier waarop dit breekt, is een themawijziging. Volgens Klaviyo moet u, als u een gloednieuw thema aan uw winkel heeft toegevoegd, de app-embed daarop opnieuw inschakelen. Een herontwerp dat vorige maand live ging, is een hoofdverdachte voor een browse abandonment-flow die vorige maand stil werd.",
+        "Toestemming is de andere oorzaak. Klaviyo merkt op dat het, afhankelijk van uw Shopify-instellingen voor klantprivacy, onsite events mogelijk niet volgt voor bezoekers in de EU, EEA, het VK en Zwitserland, tenzij ze toestemming hebben gegeven. Als uw flows werken voor Amerikaanse shoppers maar niet voor Europese, controleer dan de cookiebanner vóór de flow.",
+        "Als uw thema ook handmatig geplakte Klaviyo-code van een oudere installatie bevat, vergelijk deze dan met de app-embed en verwijder de oude kopie op een dubbel thema. Onze gids voor [het verwijderen van overgebleven Shopify app-code](/blog/remove-leftover-shopify-app-code) loopt door hoe u dat veilig doet."
+      ]
+    },
+    {
+      "heading": "Identiteit: waarom anonieme bezoekers flows niet kunnen betreden",
+      "definition": "Klaviyo volgt browsen alleen voor 'bekende' browsers: browsers die zijn geïdentificeerd via een Klaviyo-formulier, een klik vanuit een Klaviyo e-mail of SMS, of maatwerktracking voor ingelogde klanten. Een eerste bezoeker die nooit een e-mail deelt, is onzichtbaar voor browse- en cartflows, hoeveel producten hij ook bekijkt.",
+      "paragraphs": [
+        "Klaviyo's documentatie over onsite tracking spelt dit uit: tracking dekt browsers die zijn geïdentificeerd, of gecookied, via een van die acties. De gids voor probleemoplossing voegt toe dat profielen moeten worden geïdentificeerd met een e-mailadres of telefoonnummer om flows te betreden.",
+        "Daarom bereikt een browse abandonment-flow slechts een deel van uw verkeer, en waarom dat werkt zoals ontworpen. Het deel groeit naarmate meer bezoekers zich aanmelden via formulieren of doorklikken vanuit uw e-mails.",
+        "Started Checkout is anders omdat checkout contactgegevens verzamelt. Klaviyo zegt dat het event triggert zodra de klant zijn contactinformatie heeft ingevuld en is doorgegaan naar de verzendstap, of de pagina opnieuw heeft geladen, afhankelijk van de integratie, en dat contactinformatie vereist is om een profiel te creëren. Een shopper die checkout opent en vertrekt voordat hij een e-mail invoert, zal het niet triggeren.",
+        "Apparaten zijn ook belangrijk. Een shopper die op zijn telefoon is geïdentificeerd, is anoniem op zijn laptop totdat hij daar ook is geïdentificeerd, dus browsen op het tweede apparaat zal niet op zijn profiel verschijnen. Klaviyo waarschuwt ook dat wanneer een e-mail wordt doorgestuurd en iemand anders erop klikt, dat apparaat wordt gekoppeld aan het profiel van de oorspronkelijke ontvanger."
+      ]
+    },
+    {
+      "heading": "Triggerfilters, flowfilters en AND-logica",
+      "definition": "Triggerfilters beslissen welke events de flow starten; flowfilters beslissen welke profielen mogen doorgaan. Filters die mensen uitsluiten hebben AND-connectoren nodig, en flowfilters worden vóór elk bericht opnieuw gecontroleerd.",
+      "paragraphs": [
+        "Klaviyo's gids voor probleemoplossing merkt op dat als u mensen uitsluit, bijvoorbeeld met 'doesn't contain', u AND-connectoren wilt, omdat OR slechts vereist dat één voorwaarde waar is. Een filtergroep die per ongeluk met OR is verbonden, kan iedereen doorlaten, of, gecombineerd met andere voorwaarden, iedereen blokkeren.",
+        "Het standaardfilter voor verlaten winkelwagens is 'Placed Order zero times since starting this flow'. Klaviyo controleert profielfilters vóór elke e-mail, dus iemand die koopt tussen e-mail één en e-mail twee valt eruit. Vergelijk dat met een filter zoals 'Placed Order zero times over all time', wat elke eerdere klant uit de flow zou uitsluiten. Dat is een gemakkelijke vergissing in de filter builder en een veelvoorkomende reden dat een flow veel minder mensen bereikt dan verwacht.",
+        "Limieten voor opnieuw betreden werken op dezelfde manier. Een filter zoals 'Has not been in this flow in the last 30 days' is verstandig, maar het betekent ook dat de shopper die vorige week een winkelwagen verliet, deze week de flow niet krijgt. Dat is het filter dat zijn werk doet, geen bug."
+      ],
+      "bullets": [
+        "Lees elk filter hardop als een zin en controleer of het zegt wat u bedoelt.",
+        "Gebruik AND tussen uitsluitingen; gebruik OR alleen wanneer één voorwaarde moet kwalificeren.",
+        "Gebruik 'since starting this flow' voor aankoopuitsluitingen in cart- en browseflows.",
+        "Controleer vensters voor opnieuw betreden tegen hoe vaak u verwacht dat mensen terugkomen.",
+        "Zoek naar filters die zijn gekopieerd uit een andere flow en niet bij deze passen.",
+        "Controleer triggerfilters apart; ze zijn van toepassing op het event, niet op het profiel."
+      ]
+    },
+    {
+      "heading": "Smart Sending, stille uren en toestemming",
+      "definition": "Als profielen een flow betreden maar e-mails niet uitgaan, open dan de Recipient activity van het bericht en het tabblad Skipped. Klaviyo vermeldt een reden voor elk overgeslagen profiel, van Smart Sending tot mislukte filters tot onderdrukte adressen.",
+      "paragraphs": [
+        "Smart Sending beperkt hoeveel berichten iemand in een bepaalde periode ontvangt. Per september 2026 is Klaviyo's standaardvenster 16 uur voor e-mail en 24 uur voor SMS. Het is ingeschakeld op flowberichten in veel vooraf gebouwde flows, en het geldt alleen voor marketingberichten; Klaviyo zegt dat transactionele berichten nooit worden overgeslagen. Als een shopper vanochtend een campagne kreeg, kan de e-mail over de verlaten winkelwagen vanmiddag worden overgeslagen.",
+        "Andere redenen voor overslaan die Klaviyo vermeldt, zijn Fails Flow Filters, Fails Additional Filters, Missing Email, Person Suppressed (uitgeschreven of hard gebounced) en, voor SMS, Missing SMS Consent. SMS-stappen kunnen ook worden vastgehouden door instellingen voor stille uren, dus een tekst die 'nooit is verzonden' wacht misschien gewoon op de ochtend.",
+        "Onderdrukte profielen die worden overgeslagen, is het systeem dat u beschermt. E-mails over verlaten winkelwagens en browsen zijn marketingberichten, en onder de [CAN-SPAM-richtlijnen](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) van de FTC moet commerciële e-mail ontvangers vertellen hoe ze zich kunnen afmelden en afmeldingen binnen 10 werkdagen honoreren. De FTC vermeldt boetes tot $53,088 voor elke e-mail die de wet overtreedt (per september 2026)."
+      ]
+    },
+    {
+      "heading": "Shopify-conflicten: native e-mails voor verlaten checkouts en andere apps",
+      "paragraphs": [
+        "Shopify kan zijn eigen e-mails voor verlaten checkouts sturen. Volgens Shopify's helpcentrum telt een checkout als verlaten wanneer deze meer dan tien minuten onvolledig blijft nadat de klant zijn e-mail heeft opgegeven, en de automatische e-mails worden beheerd in Apps > Messaging > Automations onder 'Abandoned checkout emails by Shopify'.",
+        "Klaviyo's gids voor verlaten winkelwagens raadt aan om alle berichten over verlaten winkelwagens die door uw e-commerceplatform worden verzonden uit te schakelen, zodat klanten alleen berichten van Klaviyo ontvangen. Als beide draaien, krijgen klanten twee herinneringen voor dezelfde winkelwagen, en wordt het moeilijk te zeggen welk bericht de verkoop daadwerkelijk herstelde.",
+        "Controleer ook op andere afzenders: oudere e-mail- of SMS-apps die u probeerde en nooit deïnstalleerde, en review- of loyaliteitsapps die hun eigen e-mails na aankoop sturen. Eén eigenaar per berichttype houdt zowel de klantervaring als uw rapportage schoon."
+      ],
+      "callout": {
+        "title": "Vanuit de studio",
+        "body": "Voor elke flowreparatie houden we een kort testlogboek bij: het gebruikte plus-adres, het tijdstip van elke actie op de site, wat er op de activiteitenfeed van het profiel verscheen en wat de recipient activity van de flow zei. Wanneer een test faalt, laat het logboek zien welke laag brak, of het tracking, identiteit, filters of verzending was, zodat we die laag repareren in plaats van de hele flow opnieuw te bouwen."
+      }
+    },
+    {
+      "heading": "Testen zonder gissen: tests op basis van cookies",
+      "paragraphs": [
+        "Klaviyo's eigen test voor Shopify-tracking gebruikt een URL-parameter om uw browser te identificeren. Voeg ?utm_email= gevolgd door een testadres toe aan het einde van uw homepage-URL, laad de pagina opnieuw, bezoek een productpagina, zoek vervolgens naar die e-mail in Klaviyo en controleer dat Active on Site en Viewed Product verschijnen. Voeg voor Added to Cart een product op voorraad toe aan de winkelwagen en zoek naar het event op hetzelfde profiel.",
+        "Gebruik een vers privévenster en een nieuw plus-adres voor elke run (bijvoorbeeld yourname+cart3@yourdomain.com), zodat een oude cookie of een eerdere test het resultaat niet vertroebelt. Vergeet niet dat uw eigen filters ook gelden voor testprofielen: een filter 're-entry in the last 30 days' zal uw tweede test met hetzelfde adres blokkeren.",
+        "Volg het profiel, zodra events arriveren, de flow in. De recipient activity van de flow laat zien of het profiel is gepland, wacht op een tijdvertraging, of is overgeslagen en waarom. Als een bericht vreemd rendert, open het dan in de flow-editor, klik op Preview & test en kies een recent event en profiel. De e-mail zien met echte eventdata vangt kapotte productblokken en personalisatie voordat klanten ze zien."
+      ],
+      "bullets": [
+        "Open een nieuw privévenster.",
+        "Laad de homepage met ?utm_email=your+testN@yourdomain.com.",
+        "Bekijk een product, voeg het toe aan de winkelwagen en start checkout met hetzelfde adres.",
+        "Zoek het adres in Klaviyo en controleer elk event op de activiteitenfeed van het profiel.",
+        "Open de recipient activity van de flow en bevestig dat het profiel is gepland, niet overgeslagen.",
+        "Schrijf het tijdstip van elke stap in uw testlogboek."
+      ]
+    },
+    {
+      "heading": "Notities per flow",
+      "paragraphs": [
+        "Elke veelvoorkomende Shopify-flow heeft zijn eigen zwakke plek. Hier moet u eerst kijken."
+      ],
+      "subsections": [
+        {
+          "heading": "Welkomstflow",
+          "paragraphs": [
+            "Welkomstflows worden meestal getriggerd wanneer iemand zich bij een lijst aansluit, dus bevestig eerst dat uw aanmeldformulier mensen toevoegt aan dezelfde lijst waardoor de flow wordt getriggerd. Formulieren en flows kunnen uit elkaar drijven na een herontwerp of een nieuwe popup. Als de lijst dubbele opt-in gebruikt, voegt Klaviyo mensen pas toe zodra ze bevestigen, dus iedereen die de bevestigingsmail negeert, sluit zich nooit aan bij de lijst en betreedt nooit de flow."
+          ]
+        },
+        {
+          "heading": "Verlaten winkelwagen: Started Checkout vs Added to Cart",
+          "paragraphs": [
+            "Klaviyo's standaardflow voor verlaten winkelwagens wordt getriggerd door Started Checkout, waarvoor de contactgegevens van de shopper uit checkout nodig zijn. Klaviyo biedt ook een Added to Cart-flow voor Shopify die mensen bereikt die items toevoegden maar nooit checkout startten; deze heeft de app-embed en 'Track behavioral events' nodig. Als uw Started Checkout-flow gezond maar klein is, is de Added to Cart-versie vaak het ontbrekende publiek. Houd het filter 'Placed Order zero times since starting this flow' op beide."
+          ]
+        },
+        {
+          "heading": "Browse abandonment",
+          "paragraphs": [
+            "Browse abandonment wordt getriggerd door Viewed Product, dus het hangt volledig af van onsite tracking en geïdentificeerde browsers. Klaviyo's opzetgids raadt filters aan voor 'Placed Order zero times since starting this flow' en 'Started Checkout zero times since starting this flow', zodat het niet concurreert met uw cartflow."
+          ]
+        },
+        {
+          "heading": "Na aankoop en aanvulling",
+          "paragraphs": [
+            "Deze worden getriggerd door Placed Order, wat afkomstig is van de Shopify-integratie in plaats van onsite tracking. Als ze stoppen, controleer dan eerst de Placed Order-metriek, daarna eventuele productfilters: een hernoemd product of een nieuwe variant kan buiten een filter vallen dat voor het oude is geschreven. Klaviyo's aanvullingsgids suggereert de eerste herinnering te timen op de gebruikscyclus van het product, bijvoorbeeld 25 dagen voor een voorraad van 30 dagen."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wanneer het dieper zit: headless storefronts en checkoutwijzigingen",
+      "paragraphs": [
+        "Klaviyo's Shopify onsite tracking draait via de thema app-embed. Een headless storefront gebruikt geen Shopify-thema, dus de embed laadt daar nooit, en tracking moet in de eigen code van de storefront worden gebouwd. Als u een verhuizing plant, budgetteer daarvoor; onze [headless Shopify-gids](/blog/headless-shopify-commerce-guide) dekt wat er nog meer verandert.",
+        "Als ordertracking in uw analytics of advertentieplatforms veranderde rond Shopify's deadline van 26 augustus 2026 voor de nieuwe Thank you- en Order status-pagina's, is dat een apart probleem van Klaviyo's integratie. Onze gids voor [het repareren van Shopify-tracking na Additional Scripts](/blog/shopify-additional-scripts-removed-tracking-fix) dekt het.",
+        "Als u een tweede paar ogen wilt, auditeert het [sociale media en e-mailteam](/services/social-media-and-email) bij Pixel2Tech Klaviyo-flows op dezelfde manier als dit artikel: metriek, identiteit, filters, verzending, conflicten, in die volgorde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Waarom verzendt mijn Klaviyo-flow voor verlaten winkelwagens niet?",
+      "a": "Controleer vier dingen in volgorde. Zijn de berichten van de flow Live in plaats van Draft of Manual? Registreert de Started Checkout-metriek recente events? Worden profielen overgeslagen, en om welke reden in het tabblad Skipped? En zijn filters zoals 'Placed Order zero times' ingesteld op 'since starting this flow' in plaats van over alle tijd? Schakel ook Shopify's eigen e-mails voor verlaten checkouts uit."
+    },
+    {
+      "q": "Waarom volgt Viewed Product niet in Klaviyo?",
+      "a": "Op Shopify hangt Viewed Product af van de Klaviyo app-embed die is ingeschakeld in uw huidige thema en de Viewed Product-instelling die is aangevinkt in Klaviyo's Shopify-integratie. Een nieuw thema schakelt de embed uit totdat u deze opnieuw inschakelt. Klaviyo volgt ook alleen geïdentificeerde browsers, en volgt mogelijk bezoekers in de EU, EEA, het VK of Zwitserland die geen cookietoestemming hebben gegeven niet."
+    },
+    {
+      "q": "Kunnen Klaviyo-flows triggeren voor anonieme bezoekers?",
+      "a": "Nee. Klaviyo volgt onsite activiteit alleen voor browsers die het heeft geïdentificeerd, en profielen hebben een e-mailadres of telefoonnummer nodig om een flow te betreden. Bezoekers worden identificeerbaar door een Klaviyo-formulier in te dienen, door te klikken vanuit een Klaviyo e-mail of SMS, of via maatwerktracking voor ingelogde klanten. Uw aanmeldformulieren laten groeien is hoe u browse- en cartflow-publieken laat groeien."
+    },
+    {
+      "q": "Moet ik Shopify's e-mails voor verlaten checkouts uitschakelen bij gebruik van Klaviyo?",
+      "a": "Ja, als Klaviyo cart recovery afhandelt. Klaviyo raadt aan de berichten over verlaten winkelwagens van uw platform uit te schakelen, zodat klanten geen duplicaten ontvangen. In Shopify leeft de automatisering onder Apps > Messaging > Automations als 'Abandoned checkout emails by Shopify'. Beide draaien verwart klanten en maakt het moeilijk te zeggen welk bericht de verkoop herstelde."
+    },
+    {
+      "q": "Wanneer moet een aanvullingsmail worden verzonden?",
+      "a": "Time deze op hoe lang het product meegaat. Klaviyo's aanvullingsgids geeft het voorbeeld van verzenden rond dag 25 voor een voorraad van 30 dagen, en suggereert vervolgens twee herinneringen en één follow-up nadat de verwachte koopcyclus is verstreken. Gebruik uw eigen herbestelgegevens waar u ze heeft, en filter klanten uit die al opnieuw hebben gekocht sinds ze de flow betraden."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Klaviyo Help Center: Troubleshooting a metric-triggered flow",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/12278373016603"
+    },
+    {
+      "label": "Klaviyo Help Center: How to enable onsite tracking for Shopify",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/4425956184731"
+    },
+    {
+      "label": "Klaviyo Help Center: Getting started with onsite tracking",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115005076767"
+    },
+    {
+      "label": "Klaviyo Help Center: How to create an abandoned cart flow",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411"
+    },
+    {
+      "label": "Klaviyo Help Center: Understanding Smart Sending",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779311"
+    },
+    {
+      "label": "Shopify Help Center: Abandoned checkouts",
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify-tracking repareren na Additional Scripts",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Overgebleven Shopify app-code verwijderen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Headless Shopify commerce-gids",
+      "to": "/blog/headless-shopify-commerce-guide"
+    },
+    {
+      "label": "Veelvoorkomende Shopify-problemen en oplossingen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Social Media & Email diensten",
+      "to": "/services/social-media-and-email"
+    }
+  ],
+  "cta": {
+    "title": "Klaviyo-flow nog steeds stil na deze checklist?",
+    "body": "Stuur ons de flow naam en wat u al heeft gecontroleerd. Wij traceren het door metriek, identiteit, filters en verzending, en vertellen u precies welke laag faalt en hoe u deze kunt repareren."
+  },
+  "kind": "article",
+  "path": "/blog/klaviyo-flows-not-triggering-shopify",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

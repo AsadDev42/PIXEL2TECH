@@ -1,0 +1,258 @@
+{
+  "nav": "Klaviyo 流程在 Shopify 上未有觸發？一份修復清單",
+  "title": "Klaviyo 流程在 Shopify 上未有觸發？一份修復清單",
+  "description": "Klaviyo 流程已上線但甚麼也沒有傳送？按順序檢查追蹤、已識別檔案、流程過濾器、Smart Sending、同意和 Shopify 電郵衝突。",
+  "heading": "Klaviyo 流程在 Shopify 上未有觸發？一份修復清單",
+  "intro": "Klaviyo 流程已上線但甚麼也沒有傳送？按順序檢查追蹤、已識別檔案、流程過濾器、Smart Sending、同意和 Shopify 電郵衝突。",
+  "keywords": [
+    "klaviyo flow not triggering",
+    "klaviyo abandoned cart not sending",
+    "klaviyo browse abandonment not working",
+    "klaviyo viewed product not tracking shopify",
+    "klaviyo started checkout not triggering",
+    "klaviyo welcome flow not sending",
+    "klaviyo shopify integration troubleshooting"
+  ],
+  "keyTakeaways": [
+    "從觸發指標開始，而不是流程。如 Klaviyo 未有記錄 Viewed Product、Added to Cart 或 Started Checkout，建基於它們的流程無法觸發。",
+    "Klaviyo 只為已識別的瀏覽器追蹤瀏覽，而只有附電郵或電話號碼的檔案可以進入流程，因此匿名訪客永遠不會到達瀏覽或購物車流程。",
+    "在 Shopify 上，網站追蹤取決於 Klaviyo 應用程式嵌入和「Track behavioral events」設定。安裝新主題會關閉嵌入，直至你重新啟用它。",
+    "過濾器是下一個嫌疑：AND 與 OR 邏輯、「Placed Order zero times since starting this flow」、重新進入限制、Smart Sending 和同意，都可以靜靜跳過人們。Skipped 分頁會告訴你原因。",
+    "流程只會為流程上線後記錄的事件觸發，而遲到 6 小時或以上才到達 Klaviyo 的事件，不會觸發指標觸發的流程。"
+  ],
+  "sections": [
+    {
+      "heading": "為何我的 Klaviyo 流程未有觸發？從指標開始",
+      "definition": "大多數「未有觸發」的 Klaviyo 流程本身沒有問題。要麼觸發事件從未到達 Klaviyo，要麼它到達時屬於一個 Klaviyo 無法識別的檔案。檢查流程的訊息是否為 Live，然後打開觸發指標，確認近期事件正為真實、已識別的檔案到達。",
+      "paragraphs": [
+        "首先是狀態。Klaviyo 的[指標觸發流程疑難排解指南](https://help.klaviyo.com/hc/en-us/articles/12278373016603)解釋三種狀態：Live 訊息自動傳送，Manual 訊息會排隊檔案但等待你傳送，Draft 訊息既不傳送亦不排隊。一個觸發器為 Live 但電郵為 Draft 的流程，看起來活躍卻甚麼也不做。",
+        "接著，尋找警示。Klaviyo 在有問題的流程旁顯示紅色或黃色警告圖示，例如一個未有選擇範本的訊息。",
+        "然後打開觸發器：在流程建立器中點擊觸發器，點擊指標名稱，查看它的近期活動。如指標沒有近期事件，問題在於追蹤，編輯流程不會有幫助。如它有事件但流程是空的，問題在於時間、身分或過濾器。",
+        "兩條時間規則會令人中招。流程不會追溯觸發，因此在流程上線前記錄的事件不會進入它。而據 Klaviyo 所述，如一個事件的時間戳與 Klaviyo 記錄它的時間之間延遲 6 小時或以上，該事件不會觸發指標觸發的流程。"
+      ],
+      "table": {
+        "caption": "把症狀與可能原因對應",
+        "headers": ["症狀", "可能原因", "在哪裏檢查"],
+        "rows": [
+          [
+            "觸發指標顯示沒有近期事件",
+            "網站追蹤已關閉或損壞",
+            "Klaviyo Integrations > Shopify，以及你主題中的應用程式嵌入"
+          ],
+          [
+            "指標有事件但無人進入流程",
+            "觸發器過濾器、流程上線前的事件，或遲到的事件",
+            "觸發器設定和流程的上線日期"
+          ],
+          [
+            "檔案進入但訊息不傳送",
+            "訊息處於 Draft 或 Manual，或檔案被跳過",
+            "訊息狀態和 Skipped 分頁"
+          ],
+          [
+            "部分檔案收到電郵，其他則沒有",
+            "流程過濾器、重新進入限制、Smart Sending 或同意",
+            "流程過濾器和跳過原因"
+          ],
+          [
+            "顧客收到兩封棄置購物車電郵",
+            "Shopify 自己的棄置結帳電郵仍開啟",
+            "Shopify 管理介面：Apps > Messaging > Automations"
+          ],
+          ["追蹤在重新設計後停止", "新主題未有啟用 Klaviyo 應用程式嵌入", "主題編輯器 > App embeds"]
+        ]
+      }
+    },
+    {
+      "heading": "追蹤：Klaviyo 應用程式嵌入和行為事件",
+      "definition": "在 Shopify 上，Klaviyo 的網站追蹤來自你主題中的 Klaviyo 應用程式嵌入，加上 Klaviyo 的 Shopify 整合中的「Track behavioral events」設定。如任何一個關閉，Viewed Product 和 Added to Cart 事件便停止到達。",
+      "paragraphs": [
+        "Klaviyo 的設定步驟（截至 2026 年 9 月）：在 Klaviyo 中，前往 Integrations，選擇 Shopify，在 Onsite tracking 部分勾選「Track behavioral events」。Klaviyo 然後提示你開啟應用程式嵌入。在 Shopify 的主題編輯器中，打開 App embeds，開啟 Klaviyo 並儲存。回到 Klaviyo，重新整理並尋找綠色成功橫幅。",
+        "Klaviyo 說明中心稱，當勾選「Track behavioral events」時，Shopify 的 Added to Cart 透過 Shopify 伺服器像素啟用，而 Viewed Product 追蹤在應用程式嵌入啟用並勾選 Viewed Product 設定後開啟。",
+        "這最常損壞的方式是主題更改。據 Klaviyo 所述，如你為商店加入了一個全新主題，你需要在其上重新啟用應用程式嵌入。上個月上線的重新設計，是上個月變得沉寂的瀏覽棄置流程的首要嫌疑。",
+        "同意是另一個原因。Klaviyo 指出，視乎你的 Shopify 顧客私隱設定，它可能不會為歐盟、歐洲經濟區、英國和瑞士的訪客追蹤網站事件，除非他們已給予同意。如你的流程對美國購物者運作但對歐洲購物者不運作，在檢查流程之前先檢查 cookie 橫幅。",
+        "如你的主題亦包含舊安裝時用人手貼上的 Klaviyo 程式碼，把它與應用程式嵌入比較，並在一個複製主題上移除舊副本。我們關於[移除 Shopify 殘留應用程式程式碼](/blog/remove-leftover-shopify-app-code)的指南會逐步說明如何安全地這樣做。"
+      ]
+    },
+    {
+      "heading": "身分：為何匿名訪客不能進入流程",
+      "definition": "Klaviyo 只為「已知」瀏覽器追蹤瀏覽：透過 Klaviyo 表格、點擊 Klaviyo 電郵或短訊，或已登入顧客的自訂追蹤而被識別的瀏覽器。一個從未分享電郵的首次訪客，無論查看多少產品，對瀏覽和購物車流程都是隱形的。",
+      "paragraphs": [
+        "Klaviyo 的網站追蹤文件清楚說明：追蹤涵蓋已透過其中一項行動被識別（或被 cookie 記錄）的瀏覽器。它的疑難排解指南補充，檔案必須以電郵地址或電話號碼識別，才能進入流程。",
+        "這就是為何瀏覽棄置流程只觸及你流量的一部分，而這是設計使然。隨着更多訪客透過表格註冊或從你的電郵點擊進入，這部分會增長。",
+        "Started Checkout 不同，因為結帳會收集聯絡資料。Klaviyo 稱，事件在顧客填寫聯絡資訊並進入運送步驟，或重新載入頁面後觸發（視乎整合），而建立檔案需要聯絡資訊。一個打開結帳並在輸入電郵前離開的購物者不會觸發它。",
+        "裝置亦重要。在手機上被識別的購物者，在手提電腦上是匿名的，直至他們在那裏亦被識別，因此在第二部裝置上的瀏覽不會出現在他們的檔案上。Klaviyo 亦警告，當一封電郵被轉寄而其他人點擊它時，該裝置會連結至原收件人的檔案。"
+      ]
+    },
+    {
+      "heading": "觸發器過濾器、流程過濾器和 AND 邏輯",
+      "definition": "觸發器過濾器決定哪些事件啟動流程；流程過濾器決定哪些檔案獲准繼續。排除人們的過濾器需要 AND 連接詞，而流程過濾器會在每則訊息前再次檢查。",
+      "paragraphs": [
+        "Klaviyo 的疑難排解指南指出，如你在排除人們，例如使用「doesn't contain」，你需要 AND 連接詞，因為 OR 只需一個條件為真。一個錯誤地以 OR 連接的過濾器組可以讓所有人通過，或與其他條件結合時，阻擋所有人。",
+        "標準的棄置購物車過濾器是「Placed Order zero times since starting this flow」。Klaviyo 在每封電郵前檢查檔案過濾器，因此在第一封和第二封電郵之間購買的人會退出。與之相比，如「Placed Order zero times over all time」的過濾器會把每位過去顧客排除在流程之外。這是過濾器建立器中容易犯的錯誤，亦是流程觸及人數遠低於預期的常見原因。",
+        "重新進入限制以相同方式運作。如「Has not been in this flow in the last 30 days」的過濾器合理，但它亦意味上星期棄置購物車的購物者，本星期不會得到流程。那是過濾器在履行職責，而不是錯誤。"
+      ],
+      "bullets": [
+        "把每個過濾器大聲讀成一句句子，檢查它是否表達你的意思。",
+        "在排除條件之間使用 AND；只在任何一個條件應合資格時使用 OR。",
+        "在購物車和瀏覽流程中，為購買排除使用「since starting this flow」。",
+        "把重新進入窗口與你預期人們回來的頻率對照檢查。",
+        "尋找從另一個流程複製而不適合這個流程的過濾器。",
+        "分開檢查觸發器過濾器；它們適用於事件，而不是檔案。"
+      ]
+    },
+    {
+      "heading": "Smart Sending、安靜時間和同意",
+      "definition": "如檔案進入流程但電郵不發出，打開訊息的 Recipient activity 和 Skipped 分頁。Klaviyo 為每個被跳過的檔案列出原因，從 Smart Sending 到未通過過濾器到被抑制的地址。",
+      "paragraphs": [
+        "Smart Sending 限制某人在一段設定時間內收到的訊息數量。截至 2026 年 9 月，Klaviyo 的預設窗口是電郵 16 小時、短訊 24 小時。它在許多預建流程的流程訊息上啟用，且只適用於營銷訊息；Klaviyo 稱交易訊息永遠不會被跳過。如一位購物者今早收到一個推廣活動，今午的棄置購物車電郵可能被跳過。",
+        "Klaviyo 列出的其他跳過原因包括 Fails Flow Filters、Fails Additional Filters、Missing Email、Person Suppressed（已取消訂閱或硬退回），以及短訊的 Missing SMS Consent。短訊步驟亦可被安靜時間設定暫緩——一則「從未傳送」的短訊可能只是在等候早上。",
+        "被抑制的檔案被跳過，是系統在保護你。棄置購物車和瀏覽電郵是營銷訊息，根據 FTC 的 [CAN-SPAM 指引](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)，商業電郵必須告訴收件人如何退出，並在 10 個工作日內履行退出要求。FTC 列出每封違規電郵最高 $53,088 的罰款（截至 2026 年 9 月）。"
+      ]
+    },
+    {
+      "heading": "Shopify 衝突：原生棄置結帳電郵和其他應用程式",
+      "paragraphs": [
+        "Shopify 可以傳送自己的棄置結帳電郵。據 Shopify 說明中心所述，當一個結帳在顧客提供電郵後保持未完成超過十分鐘，它便算作棄置，而自動電郵在 Apps > Messaging > Automations 的「Abandoned checkout emails by Shopify」下管理。",
+        "Klaviyo 的棄置購物車指南建議關閉你的電子商務平台傳送的任何棄置購物車訊息，令顧客只收到 Klaviyo 的訊息。如兩者都運行，顧客會為同一個購物車收到兩次提醒，而你難以判斷哪則訊息真正挽回銷售。",
+        "亦檢查其他傳送者：你試過但從未解除安裝的舊電郵或短訊應用程式，以及傳送自己購買後電郵的評論或忠誠度應用程式。每種訊息類型一個負責者，可保持顧客體驗和你的報告清晰。"
+      ],
+      "callout": {
+        "title": "來自工作室",
+        "body": "對每一次流程修復，我們保持一份簡短的測試記錄：使用的 plus 地址、在網站上每個行動的時間、檔案活動動態上出現甚麼，以及流程的收件人活動說甚麼。當測試失敗時，記錄顯示哪一層損壞——追蹤、身分、過濾器還是傳送——因此我們修復那一層，而不是重建整個流程。"
+      }
+    },
+    {
+      "heading": "不用猜測的測試：基於 cookie 的測試",
+      "paragraphs": [
+        "Klaviyo 自己測試 Shopify 追蹤的方法，使用一個 URL 參數來識別你的瀏覽器。在你的主頁 URL 末尾加入 ?utm_email=，其後跟一個測試地址，重新載入頁面，瀏覽一個產品頁面，然後在 Klaviyo 中搜尋該電郵，檢查 Active on Site 和 Viewed Product 是否出現。對 Added to Cart，把一件有庫存的產品加入購物車，並在同一檔案上尋找事件。",
+        "每次運行使用一個新的私人窗口和新的 plus 地址（例如 yourname+cart3@yourdomain.com），令舊 cookie 或較早的測試不污染結果。記住你自己的過濾器亦適用於測試檔案：「re-entry in the last 30 days」過濾器會以同一地址阻擋你的第二次測試。",
+        "事件到達後，跟隨檔案進入流程。流程的收件人活動顯示檔案是已排程、等待時間延遲，還是被跳過及原因。如一則訊息渲染異常，在流程編輯器中打開它，點擊 Preview & test，選擇一個近期事件和檔案。以真實事件數據查看電郵，可在顧客看到之前捕捉損壞的產品區塊和個人化問題。"
+      ],
+      "bullets": [
+        "打開一個新的私人窗口。",
+        "以 ?utm_email=your+testN@yourdomain.com 載入主頁。",
+        "查看一個產品、把它加入購物車，並以同一地址開始結帳。",
+        "在 Klaviyo 中搜尋該地址，檢查檔案活動動態上的每個事件。",
+        "打開流程的收件人活動，確認檔案已排程，而不是被跳過。",
+        "在你的測試記錄中寫下每個步驟的時間。"
+      ]
+    },
+    {
+      "heading": "逐個流程的筆記",
+      "paragraphs": ["每個常見的 Shopify 流程都有自己的弱點。以下是首先要查看的地方。"],
+      "subsections": [
+        {
+          "heading": "歡迎流程",
+          "paragraphs": [
+            "歡迎流程通常在某人加入名單時觸發，因此先確認你的註冊表格把人們加入流程所觸發的同一名單。表格和流程可以在重新設計或新彈出窗口後漂移。如名單使用雙重選擇加入，Klaviyo 只在人們確認後才加入他們，因此忽略確認電郵的人永遠不會加入名單，亦永遠不會進入流程。"
+          ]
+        },
+        {
+          "heading": "棄置購物車：Started Checkout 與 Added to Cart",
+          "paragraphs": [
+            "Klaviyo 的預設棄置購物車流程由 Started Checkout 觸發，它需要購物者在結帳時的聯絡資料。Klaviyo 亦為 Shopify 提供一個 Added to Cart 流程，觸及加入了物品但從未開始結帳的人；它需要應用程式嵌入和「Track behavioral events」。如你的 Started Checkout 流程健康但規模小，Added to Cart 版本往往是缺失的受眾。在兩者上保持「Placed Order zero times since starting this flow」過濾器。"
+          ]
+        },
+        {
+          "heading": "瀏覽棄置",
+          "paragraphs": [
+            "瀏覽棄置由 Viewed Product 觸發，因此它完全取決於網站追蹤和已識別的瀏覽器。Klaviyo 的設定指南建議「Placed Order zero times since starting this flow」和「Started Checkout zero times since starting this flow」過濾器，令它不與你的購物車流程競爭。"
+          ]
+        },
+        {
+          "heading": "購買後和補充購買",
+          "paragraphs": [
+            "這些由 Placed Order 觸發，它來自 Shopify 整合而非網站追蹤。如它們停止，先檢查 Placed Order 指標，然後檢查任何產品過濾器：一個改了名的產品或新款式，可能落在為舊款式編寫的過濾器之外。Klaviyo 的補充購買指南建議把第一個提醒定時至產品的使用週期，例如 30 天供應量在第 25 天。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "當問題更深：無頭店面和結帳更改",
+      "paragraphs": [
+        "Klaviyo 的 Shopify 網站追蹤透過主題應用程式嵌入運行。無頭店面不使用 Shopify 主題，因此嵌入永遠不會在那裏載入，追蹤必須建入店面自己的程式碼。如你正計劃遷移，為它預留預算；我們的[無頭 Shopify 指南](/blog/headless-shopify-commerce-guide)涵蓋還有甚麼會改變。",
+        "如你的分析或廣告平台中的訂單追蹤，在 Shopify 新 Thank you 和 Order status 頁面的 2026 年 8 月 26 日限期前後改變，那是與 Klaviyo 整合分開的問題。我們關於[在 Additional Scripts 後修復 Shopify 追蹤](/blog/shopify-additional-scripts-removed-tracking-fix)的指南涵蓋這一點。",
+        "如你想要多一雙眼睛，Pixel2Tech 的[社交媒體和電郵團隊](/services/social-media-and-email)以與本文相同的方式審核 Klaviyo 流程：指標、身分、過濾器、傳送、衝突，按這個順序。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "為何我的 Klaviyo 棄置購物車流程不傳送？",
+      "a": "按順序檢查四件事。流程的訊息是 Live 而不是 Draft 或 Manual 嗎？Started Checkout 指標有記錄近期事件嗎？檔案被跳過嗎，Skipped 分頁中的原因為何？以及如「Placed Order zero times」的過濾器是設定為「since starting this flow」而不是 over all time 嗎？亦關閉 Shopify 自己的棄置結帳電郵。"
+    },
+    {
+      "q": "為何 Viewed Product 未有在 Klaviyo 中追蹤？",
+      "a": "在 Shopify 上，Viewed Product 取決於 Klaviyo 應用程式嵌入在你目前主題中開啟，以及 Klaviyo 的 Shopify 整合中勾選 Viewed Product 設定。新主題會關閉嵌入，直至你重新啟用它。Klaviyo 亦只追蹤已識別的瀏覽器，並可能不追蹤未給予 cookie 同意的歐盟、歐洲經濟區、英國或瑞士訪客。"
+    },
+    {
+      "q": "Klaviyo 流程可以為匿名訪客觸發嗎？",
+      "a": "不可以。Klaviyo 只為它已識別的瀏覽器追蹤網站活動，而檔案需要電郵地址或電話號碼才能進入流程。訪客透過提交 Klaviyo 表格、從 Klaviyo 電郵或短訊點擊進入，或透過已登入顧客的自訂追蹤，變得可識別。增加註冊表格就是增加瀏覽和購物車流程受眾的方法。"
+    },
+    {
+      "q": "使用 Klaviyo 時，我應否關閉 Shopify 的棄置結帳電郵？",
+      "a": "應該，如 Klaviyo 正處理購物車挽回。Klaviyo 建議關閉你的平台的棄置購物車訊息，令顧客不收到重複訊息。在 Shopify 中，該自動化位於 Apps > Messaging > Automations，名為「Abandoned checkout emails by Shopify」。兩者同時運行會令顧客困惑，並難以判斷哪則訊息挽回了銷售。"
+    },
+    {
+      "q": "補充購買電郵應何時傳送？",
+      "a": "把它定時至產品的耐用時間。Klaviyo 的補充購買指南舉例，對 30 天供應量在第 25 天左右傳送，然後建議兩次提醒和在預期購買週期過去後一次跟進。在你有自己的重訂數據時使用它，並過濾掉自進入流程以來已再次購買的顧客。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Klaviyo Help Center: Troubleshooting a metric-triggered flow",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/12278373016603"
+    },
+    {
+      "label": "Klaviyo Help Center: How to enable onsite tracking for Shopify",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/4425956184731"
+    },
+    {
+      "label": "Klaviyo Help Center: Getting started with onsite tracking",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115005076767"
+    },
+    {
+      "label": "Klaviyo Help Center: How to create an abandoned cart flow",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411"
+    },
+    {
+      "label": "Klaviyo Help Center: Understanding Smart Sending",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779311"
+    },
+    {
+      "label": "Shopify Help Center: Abandoned checkouts",
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "在 Additional Scripts 後修復 Shopify 追蹤",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "移除 Shopify 殘留應用程式程式碼",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "無頭 Shopify 商務指南",
+      "to": "/blog/headless-shopify-commerce-guide"
+    },
+    {
+      "label": "常見 Shopify 問題和修復",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "社交媒體和電郵服務",
+      "to": "/services/social-media-and-email"
+    }
+  ],
+  "cta": {
+    "title": "完成這份清單後 Klaviyo 流程仍沉寂？",
+    "body": "把流程名稱和你已檢查的內容傳送給我們。我們會透過指標、身分、過濾器和傳送追蹤它，並確切告訴你哪一層失敗以及如何修復。"
+  },
+  "kind": "article",
+  "path": "/blog/klaviyo-flows-not-triggering-shopify",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

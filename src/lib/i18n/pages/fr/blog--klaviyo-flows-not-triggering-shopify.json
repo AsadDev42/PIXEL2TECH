@@ -1,0 +1,264 @@
+{
+  "nav": "Le flux Klaviyo ne se déclenche pas sur Shopify ? Une liste de contrôle pour corriger",
+  "title": "Le flux Klaviyo ne se déclenche pas sur Shopify ? Une liste de contrôle pour corriger",
+  "description": "Flux Klaviyo en ligne mais rien ne s'envoie ? Parcourez dans l'ordre le suivi, les profils identifiés, les filtres de flux, Smart Sending, le consentement et les conflits d'e-mails Shopify.",
+  "heading": "Le flux Klaviyo ne se déclenche pas sur Shopify ? Une liste de contrôle pour corriger",
+  "intro": "Flux Klaviyo en ligne mais rien ne s'envoie ? Parcourez dans l'ordre le suivi, les profils identifiés, les filtres de flux, Smart Sending, le consentement et les conflits d'e-mails Shopify.",
+  "keywords": [
+    "klaviyo flow not triggering",
+    "klaviyo abandoned cart not sending",
+    "klaviyo browse abandonment not working",
+    "klaviyo viewed product not tracking shopify",
+    "klaviyo started checkout not triggering",
+    "klaviyo welcome flow not sending",
+    "klaviyo shopify integration troubleshooting"
+  ],
+  "keyTakeaways": [
+    "Commencez par la métrique de déclenchement, pas par le flux. Si Klaviyo n'enregistre pas Viewed Product, Added to Cart ou Started Checkout, aucun flux construit dessus ne peut se déclencher.",
+    "Klaviyo ne suit la navigation que pour les navigateurs identifiés, et seuls les profils avec un e-mail ou un numéro de téléphone peuvent entrer dans les flux, donc les visiteurs anonymes n'atteignent jamais les flux de navigation ou de panier.",
+    "Sur Shopify, le suivi sur site dépend de l'intégration d'application Klaviyo et du paramètre 'Track behavioral events'. Installer un nouveau thème désactive l'intégration jusqu'à ce que vous la réactiviez.",
+    "Les filtres sont le suspect suivant : la logique AND contre OR, 'Placed Order zero times since starting this flow', les limites de réentrée, Smart Sending et le consentement peuvent tous ignorer des gens discrètement. L'onglet Skipped vous dit pourquoi.",
+    "Les flux ne se déclenchent que pour les événements enregistrés après la mise en ligne du flux, et un événement qui atteint Klaviyo avec 6 heures de retard ou plus ne déclenchera pas un flux déclenché par une métrique."
+  ],
+  "sections": [
+    {
+      "heading": "Pourquoi mon flux Klaviyo ne se déclenche-t-il pas ? Commencez par la métrique",
+      "definition": "La plupart des flux Klaviyo qui « ne se déclenchent pas » vont bien. Soit l'événement déclencheur n'a jamais atteint Klaviyo, soit il est arrivé pour un profil que Klaviyo ne pouvait pas identifier. Vérifiez que les messages du flux sont Live, puis ouvrez la métrique de déclenchement et confirmez que des événements récents arrivent pour de vrais profils identifiés.",
+      "paragraphs": [
+        "D'abord, le statut. Le [guide de dépannage des flux déclenchés par une métrique](https://help.klaviyo.com/hc/en-us/articles/12278373016603) de Klaviyo explique les trois états : les messages Live s'envoient automatiquement, les messages Manual mettent les profils en file mais attendent que vous les envoyiez, et les messages Draft ne s'envoient ni ne mettent en file. Un flux avec un déclencheur Live mais des e-mails Draft semble actif et ne fait rien.",
+        "Ensuite, cherchez les alertes. Klaviyo affiche des icônes d'avertissement rouges ou jaunes à côté des flux ayant des problèmes, comme un message sans modèle sélectionné.",
+        "Puis ouvrez le déclencheur : cliquez sur le déclencheur dans le constructeur de flux, cliquez sur le nom de la métrique, et regardez son activité récente. Si la métrique n'a aucun événement récent, le problème est le suivi, et éditer le flux n'aidera pas. Si elle a des événements mais que le flux est vide, le problème est le moment, l'identité ou les filtres.",
+        "Deux règles de timing piègent les gens. Les flux ne se déclenchent pas rétroactivement, donc les événements enregistrés avant la mise en ligne du flux n'y entreront pas. Et selon Klaviyo, s'il y a un retard de 6 heures ou plus entre l'horodatage d'un événement et le moment où Klaviyo l'enregistre, l'événement ne déclenchera pas un flux déclenché par une métrique."
+      ],
+      "table": {
+        "caption": "Associez le symptôme à la cause probable",
+        "headers": ["Symptôme", "Cause probable", "Où vérifier"],
+        "rows": [
+          [
+            "La métrique de déclenchement ne montre aucun événement récent",
+            "Le suivi sur site est désactivé ou cassé",
+            "Klaviyo Integrations > Shopify, et l'intégration d'application dans votre thème"
+          ],
+          [
+            "La métrique a des événements mais personne n'entre dans le flux",
+            "Filtres de déclenchement, événements d'avant la mise en ligne du flux, ou événements tardifs",
+            "Paramètres du déclencheur et date de mise en ligne du flux"
+          ],
+          [
+            "Les profils entrent mais les messages ne s'envoient pas",
+            "Messages en Draft ou Manual, ou profils ignorés",
+            "Statut du message et onglet Skipped"
+          ],
+          [
+            "Certains profils reçoivent des e-mails, d'autres non",
+            "Filtres de flux, limites de réentrée, Smart Sending ou consentement",
+            "Filtres de flux et raisons d'ignorance"
+          ],
+          [
+            "Les clients reçoivent deux e-mails de panier abandonné",
+            "Les e-mails de paiement abandonné de Shopify sont encore activés",
+            "Admin Shopify : Apps > Messaging > Automations"
+          ],
+          [
+            "Le suivi s'est arrêté après un redesign",
+            "Nouveau thème sans l'intégration d'application Klaviyo activée",
+            "Éditeur de thème > App embeds"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Suivi : l'intégration d'application Klaviyo et les événements comportementaux",
+      "definition": "Sur Shopify, le suivi sur site de Klaviyo vient de l'intégration d'application Klaviyo dans votre thème plus le paramètre 'Track behavioral events' dans l'intégration Shopify de Klaviyo. Si l'un ou l'autre est désactivé, les événements Viewed Product et Added to Cart cessent d'arriver.",
+      "paragraphs": [
+        "Les étapes de configuration de Klaviyo, en septembre 2026 : dans Klaviyo, allez dans Integrations, sélectionnez Shopify, et dans la section Onsite tracking cochez 'Track behavioral events'. Klaviyo vous invite alors à activer l'intégration d'application. Dans l'éditeur de thème de Shopify, ouvrez App embeds, activez Klaviyo et enregistrez. De retour dans Klaviyo, actualisez et cherchez la bannière verte de succès.",
+        "Le centre d'aide de Klaviyo dit que Added to Cart pour Shopify est activé via un pixel serveur Shopify quand 'Track behavioral events' est coché, et que le suivi Viewed Product s'active une fois que l'intégration d'application est activée et que le paramètre Viewed Product est coché.",
+        "La façon la plus courante dont cela casse est un changement de thème. Selon Klaviyo, si vous avez ajouté un tout nouveau thème à votre boutique, vous devez réactiver l'intégration d'application dessus. Un redesign mis en ligne le mois dernier est un suspect principal pour un flux d'abandon de navigation devenu silencieux le mois dernier.",
+        "Le consentement est l'autre cause. Klaviyo note que, selon vos paramètres de confidentialité client Shopify, il peut ne pas suivre les événements sur site pour les visiteurs de l'UE, de l'EEE, du Royaume-Uni et de la Suisse sauf s'ils ont donné leur consentement. Si vos flux fonctionnent pour les acheteurs américains mais pas pour les Européens, vérifiez la bannière de cookies avant le flux.",
+        "Si votre thème contient aussi du code Klaviyo collé à la main d'une ancienne installation, comparez-le avec l'intégration d'application et supprimez l'ancienne copie sur un thème dupliqué. Notre guide sur [la suppression du code d'application Shopify restant](/blog/remove-leftover-shopify-app-code) explique comment le faire en toute sécurité."
+      ]
+    },
+    {
+      "heading": "Identité : pourquoi les visiteurs anonymes ne peuvent pas entrer dans les flux",
+      "definition": "Klaviyo ne suit la navigation que pour les navigateurs « connus » : ceux identifiés via un formulaire Klaviyo, un clic depuis un e-mail ou SMS Klaviyo, ou un suivi personnalisé pour les clients connectés. Un visiteur qui vient pour la première fois et ne partage jamais d'e-mail est invisible pour les flux de navigation et de panier, quel que soit le nombre de produits qu'il consulte.",
+      "paragraphs": [
+        "La documentation de suivi sur site de Klaviyo l'explique : le suivi couvre les navigateurs qui ont été identifiés, ou cookiés, via l'une de ces actions. Son guide de dépannage ajoute que les profils doivent être identifiés avec une adresse e-mail ou un numéro de téléphone pour entrer dans les flux.",
+        "C'est pourquoi un flux d'abandon de navigation n'atteint qu'une fraction de votre trafic, et pourquoi cela fonctionne comme prévu. La fraction grandit à mesure que plus de visiteurs s'inscrivent via des formulaires ou cliquent depuis vos e-mails.",
+        "Started Checkout est différent parce que le paiement recueille les coordonnées. Klaviyo dit que l'événement se déclenche une fois que le client a rempli ses coordonnées et est passé à l'étape d'expédition, ou a rechargé la page, selon l'intégration, et que les coordonnées sont requises pour créer un profil. Un acheteur qui ouvre le paiement et part avant de saisir un e-mail ne le déclenchera pas.",
+        "Les appareils comptent aussi. Un acheteur identifié sur son téléphone est anonyme sur son ordinateur portable jusqu'à ce qu'il y soit aussi identifié, donc la navigation sur le deuxième appareil n'apparaîtra pas sur son profil. Klaviyo avertit aussi que quand un e-mail est transféré et que quelqu'un d'autre clique dessus, cet appareil est lié au profil du destinataire d'origine."
+      ]
+    },
+    {
+      "heading": "Filtres de déclenchement, filtres de flux et logique AND",
+      "definition": "Les filtres de déclenchement décident quels événements démarrent le flux ; les filtres de flux décident quels profils sont autorisés à continuer. Les filtres qui excluent des gens ont besoin de connecteurs AND, et les filtres de flux sont vérifiés à nouveau avant chaque message.",
+      "paragraphs": [
+        "Le guide de dépannage de Klaviyo note que si vous excluez des gens, par exemple avec 'doesn't contain', vous voulez des connecteurs AND, car OR exige seulement qu'une condition soit vraie. Un groupe de filtres joint par OR par erreur peut laisser passer tout le monde, ou, combiné à d'autres conditions, bloquer tout le monde.",
+        "Le filtre standard de panier abandonné est 'Placed Order zero times since starting this flow'. Klaviyo vérifie les filtres de profil avant chaque e-mail, donc quelqu'un qui achète entre l'e-mail un et l'e-mail deux sort. Comparez cela avec un filtre comme 'Placed Order zero times over all time', qui exclurait chaque ancien client du flux. C'est un glissement facile dans le constructeur de filtres et une raison courante pour laquelle un flux atteint bien moins de gens que prévu.",
+        "Les limites de réentrée fonctionnent de la même façon. Un filtre comme 'Has not been in this flow in the last 30 days' est sensé, mais cela signifie aussi que l'acheteur qui a abandonné un panier la semaine dernière n'obtiendra pas le flux cette semaine. C'est le filtre qui fait son travail, pas un bug."
+      ],
+      "bullets": [
+        "Lisez chaque filtre à voix haute comme une phrase et vérifiez qu'il dit ce que vous voulez dire.",
+        "Utilisez AND entre les exclusions ; utilisez OR seulement quand une seule condition devrait qualifier.",
+        "Utilisez 'since starting this flow' pour les exclusions d'achat dans les flux de panier et de navigation.",
+        "Vérifiez les fenêtres de réentrée par rapport à la fréquence à laquelle vous attendez que les gens reviennent.",
+        "Cherchez les filtres copiés d'un autre flux qui ne conviennent pas à celui-ci.",
+        "Vérifiez les filtres de déclenchement séparément ; ils s'appliquent à l'événement, pas au profil."
+      ]
+    },
+    {
+      "heading": "Smart Sending, heures silencieuses et consentement",
+      "definition": "Si les profils entrent dans un flux mais que les e-mails ne partent pas, ouvrez l'activité des destinataires du message et l'onglet Skipped. Klaviyo liste une raison pour chaque profil ignoré, de Smart Sending aux filtres échoués aux adresses supprimées.",
+      "paragraphs": [
+        "Smart Sending limite combien de messages quelqu'un reçoit dans une période fixée. En septembre 2026, la fenêtre par défaut de Klaviyo est de 16 heures pour les e-mails et 24 heures pour les SMS. Il est activé sur les messages de flux dans de nombreux flux pré-construits, et il ne s'applique qu'aux messages marketing ; Klaviyo dit que les messages transactionnels ne sont jamais ignorés. Si un acheteur a reçu une campagne ce matin, l'e-mail de panier abandonné cet après-midi peut être ignoré.",
+        "Les autres raisons d'ignorance que Klaviyo liste incluent Fails Flow Filters, Fails Additional Filters, Missing Email, Person Suppressed (désinscrit ou rebond dur) et, pour les SMS, Missing SMS Consent. Les étapes SMS peuvent aussi être retenues par les paramètres d'heures silencieuses, donc un texte qui « ne s'est jamais envoyé » peut simplement attendre le matin.",
+        "Les profils supprimés qui sont ignorés, c'est le système qui vous protège. Les e-mails de panier abandonné et de navigation sont des messages marketing, et selon les [conseils CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) de la FTC, les e-mails commerciaux doivent dire aux destinataires comment se désinscrire et honorer les désinscriptions sous 10 jours ouvrables. La FTC liste des pénalités allant jusqu'à $53,088 pour chaque e-mail qui viole la loi (en septembre 2026)."
+      ]
+    },
+    {
+      "heading": "Conflits Shopify : e-mails natifs de paiement abandonné et autres applications",
+      "paragraphs": [
+        "Shopify peut envoyer ses propres e-mails de paiement abandonné. Selon le centre d'aide de Shopify, un paiement compte comme abandonné quand il reste incomplet pendant plus de dix minutes après que le client a fourni son e-mail, et les e-mails automatiques sont gérés dans Apps > Messaging > Automations sous 'Abandoned checkout emails by Shopify'.",
+        "Le guide de panier abandonné de Klaviyo recommande de désactiver tout message de panier abandonné envoyé par votre plateforme e-commerce, pour que les clients ne reçoivent des messages que de Klaviyo. Si les deux fonctionnent, les clients reçoivent deux rappels pour le même panier, et il devient difficile de dire quel message a réellement récupéré la vente.",
+        "Vérifiez aussi les autres expéditeurs : d'anciennes applications d'e-mail ou de SMS que vous avez essayées et jamais désinstallées, et les applications d'avis ou de fidélité qui envoient leurs propres e-mails post-achat. Un responsable par type de message garde à la fois l'expérience client et vos rapports propres."
+      ],
+      "callout": {
+        "title": "Depuis le studio",
+        "body": "Pour chaque correction de flux, nous gardons un court journal de test : l'adresse plus utilisée, l'heure de chaque action sur le site, ce qui est apparu sur le fil d'activité du profil, et ce que l'activité des destinataires du flux a dit. Quand un test échoue, le journal montre quelle couche a cassé, que ce soit le suivi, l'identité, les filtres ou l'envoi, donc nous corrigeons cette couche au lieu de reconstruire tout le flux."
+      }
+    },
+    {
+      "heading": "Tester sans deviner : des tests basés sur les cookies",
+      "paragraphs": [
+        "Le propre test de Klaviyo pour le suivi Shopify utilise un paramètre d'URL pour identifier votre navigateur. Ajoutez ?utm_email= suivi d'une adresse de test à la fin de l'URL de votre page d'accueil, rechargez la page, visitez une page produit, puis cherchez cet e-mail dans Klaviyo et vérifiez que Active on Site et Viewed Product apparaissent. Pour Added to Cart, ajoutez un produit en stock au panier et cherchez l'événement sur le même profil.",
+        "Utilisez une nouvelle fenêtre privée et une nouvelle adresse plus pour chaque essai (par exemple, votrenom+cart3@votredomaine.com), pour qu'un ancien cookie ou un test précédent ne brouille pas le résultat. Rappelez-vous que vos propres filtres s'appliquent aussi aux profils de test : un filtre 're-entry in the last 30 days' bloquera votre deuxième test avec la même adresse.",
+        "Une fois les événements arrivés, suivez le profil dans le flux. L'activité des destinataires du flux montre si le profil est programmé, en attente d'un délai, ou ignoré et pourquoi. Si un message s'affiche bizarrement, ouvrez-le dans l'éditeur de flux, cliquez sur Preview & test, et choisissez un événement et un profil récents. Voir l'e-mail avec de vraies données d'événement repère les blocs produit cassés et la personnalisation avant que les clients les voient."
+      ],
+      "bullets": [
+        "Ouvrez une nouvelle fenêtre privée.",
+        "Chargez la page d'accueil avec ?utm_email=votre+testN@votredomaine.com.",
+        "Consultez un produit, ajoutez-le au panier, et commencez le paiement avec la même adresse.",
+        "Cherchez l'adresse dans Klaviyo et vérifiez chaque événement sur le fil d'activité du profil.",
+        "Ouvrez l'activité des destinataires du flux et confirmez que le profil est programmé, pas ignoré.",
+        "Écrivez l'heure de chaque étape dans votre journal de test."
+      ]
+    },
+    {
+      "heading": "Notes flux par flux",
+      "paragraphs": [
+        "Chaque flux Shopify courant a son propre point faible. Voici où regarder en premier."
+      ],
+      "subsections": [
+        {
+          "heading": "Flux de bienvenue",
+          "paragraphs": [
+            "Les flux de bienvenue sont généralement déclenchés quand quelqu'un rejoint une liste, donc confirmez d'abord que votre formulaire d'inscription ajoute les gens à la même liste que celle qui déclenche le flux. Les formulaires et les flux peuvent dériver après un redesign ou une nouvelle fenêtre contextuelle. Si la liste utilise le double opt-in, Klaviyo n'ajoute les gens qu'une fois qu'ils confirment, donc quiconque ignore l'e-mail de confirmation ne rejoint jamais la liste et n'entre jamais dans le flux."
+          ]
+        },
+        {
+          "heading": "Panier abandonné : Started Checkout contre Added to Cart",
+          "paragraphs": [
+            "Le flux de panier abandonné par défaut de Klaviyo est déclenché par Started Checkout, qui a besoin des coordonnées de l'acheteur depuis le paiement. Klaviyo offre aussi un flux Added to Cart pour Shopify qui atteint les gens qui ont ajouté des articles mais n'ont jamais commencé le paiement ; il a besoin de l'intégration d'application et de 'Track behavioral events'. Si votre flux Started Checkout est sain mais petit, la version Added to Cart est souvent le public manquant. Gardez le filtre 'Placed Order zero times since starting this flow' sur les deux."
+          ]
+        },
+        {
+          "heading": "Abandon de navigation",
+          "paragraphs": [
+            "L'abandon de navigation est déclenché par Viewed Product, donc il dépend entièrement du suivi sur site et des navigateurs identifiés. Le guide de configuration de Klaviyo recommande des filtres pour 'Placed Order zero times since starting this flow' et 'Started Checkout zero times since starting this flow', pour qu'il ne concurrence pas votre flux de panier."
+          ]
+        },
+        {
+          "heading": "Post-achat et réapprovisionnement",
+          "paragraphs": [
+            "Ceux-ci sont déclenchés par Placed Order, qui vient de l'intégration Shopify plutôt que du suivi sur site. S'ils s'arrêtent, vérifiez d'abord la métrique Placed Order, puis tout filtre de produit : un produit renommé ou une nouvelle variante peut tomber hors d'un filtre écrit pour l'ancien. Le guide de réapprovisionnement de Klaviyo suggère de caler le premier rappel sur le cycle d'utilisation du produit, par exemple 25 jours pour un approvisionnement de 30 jours."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quand c'est plus profond : vitrines headless et changements de paiement",
+      "paragraphs": [
+        "Le suivi sur site Shopify de Klaviyo passe par l'intégration d'application du thème. Une vitrine headless n'utilise pas de thème Shopify, donc l'intégration ne se charge jamais là, et le suivi doit être construit dans le code propre de la vitrine. Si vous planifiez un déménagement, budgétez-le ; notre [guide Shopify headless](/blog/headless-shopify-commerce-guide) couvre ce qui change d'autre.",
+        "Si le suivi des commandes dans vos analyses ou plateformes publicitaires a changé autour de l'échéance du 26 août 2026 de Shopify pour les nouvelles pages Thank you et Order status, c'est un problème séparé de l'intégration de Klaviyo. Notre guide sur [la correction du suivi Shopify après Additional Scripts](/blog/shopify-additional-scripts-removed-tracking-fix) le couvre.",
+        "Si vous voulez un deuxième regard, l'[équipe réseaux sociaux et e-mail](/services/social-media-and-email) de Pixel2Tech audite les flux Klaviyo de la même façon que cet article : métrique, identité, filtres, envoi, conflits, dans cet ordre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Pourquoi mon flux de panier abandonné Klaviyo ne s'envoie-t-il pas ?",
+      "a": "Vérifiez quatre choses dans l'ordre. Les messages du flux sont-ils Live plutôt que Draft ou Manual ? La métrique Started Checkout enregistre-t-elle des événements récents ? Les profils sont-ils ignorés, et pour quelle raison dans l'onglet Skipped ? Et les filtres comme 'Placed Order zero times' sont-ils fixés à 'since starting this flow' plutôt que sur tout le temps ? Désactivez aussi les propres e-mails de paiement abandonné de Shopify."
+    },
+    {
+      "q": "Pourquoi Viewed Product ne suit-il pas dans Klaviyo ?",
+      "a": "Sur Shopify, Viewed Product dépend de l'intégration d'application Klaviyo activée dans votre thème actuel et du paramètre Viewed Product coché dans l'intégration Shopify de Klaviyo. Un nouveau thème désactive l'intégration jusqu'à ce que vous la réactiviez. Klaviyo ne suit aussi que les navigateurs identifiés, et peut ne pas suivre les visiteurs de l'UE, de l'EEE, du Royaume-Uni ou de la Suisse qui n'ont pas donné leur consentement aux cookies."
+    },
+    {
+      "q": "Les flux Klaviyo peuvent-ils se déclencher pour les visiteurs anonymes ?",
+      "a": "Non. Klaviyo ne suit l'activité sur site que pour les navigateurs qu'il a identifiés, et les profils ont besoin d'une adresse e-mail ou d'un numéro de téléphone pour entrer dans un flux. Les visiteurs deviennent identifiables en soumettant un formulaire Klaviyo, en cliquant depuis un e-mail ou SMS Klaviyo, ou via un suivi personnalisé pour les clients connectés. Développer vos formulaires d'inscription est la façon de développer les publics des flux de navigation et de panier."
+    },
+    {
+      "q": "Devrais-je désactiver les e-mails de paiement abandonné de Shopify quand j'utilise Klaviyo ?",
+      "a": "Oui, si Klaviyo gère la récupération de panier. Klaviyo recommande de désactiver les messages de panier abandonné de votre plateforme pour que les clients ne reçoivent pas de doublons. Dans Shopify, l'automatisation se trouve sous Apps > Messaging > Automations comme 'Abandoned checkout emails by Shopify'. Faire fonctionner les deux embrouille les clients et rend difficile de dire quel message a récupéré la vente."
+    },
+    {
+      "q": "Quand un e-mail de réapprovisionnement devrait-il être envoyé ?",
+      "a": "Calez-le sur la durée du produit. Le guide de réapprovisionnement de Klaviyo donne l'exemple d'envoyer vers le jour 25 pour un approvisionnement de 30 jours, puis suggère deux rappels et un suivi après que le cycle d'achat attendu est passé. Utilisez vos propres données de récommande quand vous en avez, et filtrez les clients qui ont déjà racheté depuis leur entrée dans le flux."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Klaviyo Help Center: Troubleshooting a metric-triggered flow",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/12278373016603"
+    },
+    {
+      "label": "Klaviyo Help Center: How to enable onsite tracking for Shopify",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/4425956184731"
+    },
+    {
+      "label": "Klaviyo Help Center: Getting started with onsite tracking",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115005076767"
+    },
+    {
+      "label": "Klaviyo Help Center: How to create an abandoned cart flow",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411"
+    },
+    {
+      "label": "Klaviyo Help Center: Understanding Smart Sending",
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779311"
+    },
+    {
+      "label": "Shopify Help Center: Abandoned checkouts",
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Corriger le suivi Shopify après Additional Scripts",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Supprimer le code d'application Shopify restant",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Guide du commerce Shopify headless",
+      "to": "/blog/headless-shopify-commerce-guide"
+    },
+    {
+      "label": "Problèmes Shopify courants et corrections",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Services réseaux sociaux et e-mail",
+      "to": "/services/social-media-and-email"
+    }
+  ],
+  "cta": {
+    "title": "Le flux Klaviyo est toujours silencieux après cette liste ?",
+    "body": "Envoyez-nous le nom du flux et ce que vous avez déjà vérifié. Nous le tracerons à travers la métrique, l'identité, les filtres et l'envoi, et nous vous dirons exactement quelle couche échoue et comment la corriger."
+  },
+  "kind": "article",
+  "path": "/blog/klaviyo-flows-not-triggering-shopify",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

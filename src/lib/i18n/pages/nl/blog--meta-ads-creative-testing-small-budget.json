@@ -1,0 +1,331 @@
+{
+  "nav": "Meta Ads creative testen met een klein budget na Andromeda",
+  "title": "Meta Ads creative testen met een klein budget na Andromeda",
+  "description": "Een slank Meta creative testsysteem voor kleine budgetten: concepten vs variaties, hook- en hold rate, metingen over 7 dagen, en wanneer u een advertentie doodt, behoudt of itereert.",
+  "heading": "Meta Ads creative testen met een klein budget na Andromeda",
+  "intro": "Een slank Meta creative testsysteem voor kleine budgetten: concepten vs variaties, hook- en hold rate, metingen over 7 dagen, en wanneer u een advertentie doodt, behoudt of itereert.",
+  "keywords": [
+    "meta ads creative testing small budget",
+    "facebook ad creative testing framework",
+    "meta andromeda creative diversity",
+    "hook rate vs hold rate",
+    "how many creatives per ad set meta",
+    "meta ads creative brief",
+    "meta ads creative fatigue"
+  ],
+  "keyTakeaways": [
+    "Test met een klein budget een paar echt verschillende concepten tegelijk, geen tientallen kleine variaties. Meta's retrieval-systeem kiest uit een enorme pool advertenties, en bijna-duplicaten geven het weinig om tussen te kiezen.",
+    "Lees tests op ten minste 7 dagen data. Meta's eigen richtlijnen voor A/B-testen noemen 7 dagen het minimum voor betrouwbare resultaten, en ad sets verlaten de leerfase meestal na ongeveer 50 resultaten in een week.",
+    "Gebruik hook rate (3-seconden plays gedeeld door impressies) en hold rate (ThruPlays gedeeld door 3-seconden plays) om te vinden welk deel van een video faalt, en repareer dat deel vervolgens in een nieuwe advertentie.",
+    "Dood advertenties die uitgeven zonder te converteren, houd winnaars onaangeroerd, en itereer wanneer één fase sterk is en een andere zwak. Een live advertentie bewerken kan learning resetten.",
+    "Een duurzame cadans voor een klein team is één nieuw concept en twee of drie iteraties per week, geroteerd over statics, video in UGC-stijl, founder video en productdemo's."
+  ],
+  "sections": [
+    {
+      "heading": "Hoe moet u Meta advertentiecreative testen met een klein budget?",
+      "definition": "Test drie tot vijf echt verschillende concepten in één ad set, geef elke test ten minste zeven dagen, en beoordeel ze op kosten per resultaat plus twee videodiagnostieken: hook rate en hold rate. Houd winnaars onaangeroerd, snijd advertenties die uitgeven zonder te converteren, en verander gedeeltelijke winnaars in nieuwe iteraties in plaats van ze te bewerken.",
+      "paragraphs": [
+        "Testen met een klein budget faalt om een voorspelbare reden: het geld wordt verdeeld over te veel advertenties, en geen ervan verzamelt genoeg resultaten om iets te betekenen. De oplossing is minder, meer verschillende advertenties, gelezen over een volledige week.",
+        "Meta's advertentiebezorging veranderde op een manier die dit ondersteunt. In december 2024 beschreef Meta's engineeringteam [Andromeda](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/), het retrieval-systeem dat tientallen miljoenen kandidaat-advertenties vernauwt tot een paar duizend relevante voordat ze worden gerangschikt. Meta rapporteerde een verbetering van 6% in recall en een verbetering van 8% in advertentiekwaliteit op geselecteerde segmenten.",
+        "De praktische lezing voor adverteerders: het systeem is gebouwd om verschillende advertenties aan verschillende mensen te koppelen. Tien versies van hetzelfde idee met een nieuwe kop geven het heel weinig om tussen te kiezen. Drie concepten die verschillende kopers, problemen of momenten aanspreken, geven het echte opties."
+      ]
+    },
+    {
+      "heading": "Concept vs variatie vs iteratie: wat is het verschil?",
+      "definition": "Een concept is een afzonderlijk idee (hoek, publiek, formaat); een variatie verandert één oppervlakte-element van een concept; een iteratie is een nieuwe advertentie gebouwd om de zwakke fase van een concept dat gedeeltelijk werkte te repareren.",
+      "paragraphs": [
+        "Teams ruziën over testresultaten omdat ze nooit overeenkwamen wat ze testten. Deze drie termen houden de brief, de edit en het rapport op dezelfde pagina.",
+        "Meta's eigen richtlijnen wijzen dezelfde kant op. Wanneer een advertentie vermoeid raakt, raadt zijn [helppagina over creative fatigue](https://www.facebook.com/business/help/1346816142327858) een nieuwe afbeelding of video aan die materieel verschilt van het origineel. Jon Loomer, schrijvend over [Meta's creative testing-functie](https://www.jonloomer.com/meta-creative-testing/), maakt hetzelfde punt: subtiele tekst- of creativeverschillen produceren meestal resultaten die u niet kunt scheiden van willekeur."
+      ],
+      "bullets": [
+        "Concept: een nieuwe hoek of formaat. Voorbeeld: een founder die uitlegt waarom ze het product bouwde vs een klant die het unboxt vs een demo naast elkaar tegen de oude manier.",
+        "Variatie: hetzelfde concept met één verwisseld element, zoals een andere eerste regel, thumbnail of call to action. Nuttig zodra een concept zichzelf heeft bewezen, meestal verspild daarvoor.",
+        "Iteratie: een nieuwe advertentie die behoudt wat werkte en opnieuw bouwt wat niet werkte. Als een video mensen hookt maar ze verliest op seconde acht, behoudt de iteratie de hook en knipt het lichaam opnieuw."
+      ],
+      "subsections": [
+        {
+          "heading": "Hoe een eerste ronde concepten eruit kan zien",
+          "paragraphs": [
+            "Stel dat u een brow kit verkoopt. Een nuttige eerste ronde test drie concepten, elk gericht op een andere reden om te kopen: een creator die een snelle ochtendroutine laat zien voor iemand met weinig tijd, een close-up demo voor iemand die potloden heeft geprobeerd en het opgaf, en een founder die het probleem uitlegt waarvoor ze het product bouwde om op te lossen. Hetzelfde product, drie verschillende kopers.",
+            "Dat is dicht bij hoe we Meta creative benaderen voor MADLUVV, een Amerikaans brow-merk: probleem-en-oplossing video gebouwd uit hooks in creator-stijl, close-up applicatieclips en korte productdemo's. Variaties komen later, zodra een concept ze heeft verdiend."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hoeveel budget heeft u nodig om Meta advertentiecreatives te testen?",
+      "definition": "Genoeg voor de ad set om ruwweg 50 optimalisatie-events in een week te bereiken, wat is wanneer Meta zegt dat ad sets meestal de leerfase verlaten. Vermenigvuldig uw doelkosten per resultaat met 50 om een wekelijks testbudget te krijgen.",
+      "paragraphs": [
+        "Meta's [documentatie over de leerfase](https://www.facebook.com/business/help/112167992830700) zegt dat ad sets learning verlaten zodra bezorging stabiel is, wat meestal gebeurt na ongeveer 50 resultaten in de week na de laatste significante bewerking. Het waarschuwt ook tegen hoge advertentievolumes en onrealistisch kleine budgetten, omdat het systeem minder leert over elke advertentie wanneer uitgaven dun worden gespreid.",
+        "Dat geeft u eenvoudige wiskunde. De onderstaande tabel is een illustratief voorbeeld, geen benchmark: vul uw eigen doelkosten per resultaat in.",
+        "Als de wiskunde zegt dat u $180 per dag nodig heeft en u heeft $50, heeft u drie eerlijke opties. Test minder concepten tegelijk. Optimaliseer voor een eerder event, zoals add to cart, dat u 50 keer per week kunt bereiken. Of accepteer dat de test richtinggevend is, en bevestig winnaars met aankoopdata over een langer venster."
+      ],
+      "table": {
+        "caption": "Illustratieve wekelijkse testbudgetten met de richtlijn van 50 resultaten per week (uw cijfers zullen verschillen)",
+        "headers": [
+          "Doelkosten per resultaat",
+          "50 resultaten per week",
+          "Ongeveer dagelijks budget",
+          "Wat het betekent"
+        ],
+        "rows": [
+          [
+            "$10 (bijv. add to cart)",
+            "$500",
+            "Ongeveer $71",
+            "Bereikbaar voor veel kleine winkels"
+          ],
+          [
+            "$25 (bijv. aankoop met lage prijs)",
+            "$1,250",
+            "Ongeveer $179",
+            "Test 3 concepten, geen 8"
+          ],
+          [
+            "$60 (bijv. aankoop met hogere prijs)",
+            "$3,000",
+            "Ongeveer $429",
+            "Optimaliseer eerder in de funnel of lees resultaten richtinggevend"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Een brief van één pagina voor elk concept",
+      "definition": "Een creative brief moet op één pagina passen en de hypothese vermelden voordat iemand filmt: voor wie de advertentie is, welke hook hen moet stoppen, welk bewijs de claim ondersteunt en wat de advertentie moet bevatten.",
+      "paragraphs": [
+        "Een brief is wat een testresultaat in een les verandert. Zonder brief vertelt een winnende advertentie u niets herbruikbaars, omdat niemand opschreef waarom deze verwacht werd te winnen.",
+        "Als u met externe creators werkt, dekt onze gids voor [UGC-advertenties voor Shopify-merken](/blog/ugc-ads-for-shopify-brands) de creatorversie van deze brief en de gebruiksrechten om over overeen te komen.",
+        "Houd de brief kort genoeg dat een creator, editor of freelancer alles leest. Deze velden werken voor studioshoots, UGC en statics alike:"
+      ],
+      "bullets": [
+        "Conceptnaam en code, zoals C07-founder-origin, zodat advertentienamen in Ads Manager terugkoppelen naar de brief.",
+        "Publiek en bewustzijnsfase: wie nog nooit van u heeft gehoord vs wie heeft bezocht en niet gekocht.",
+        "Hookhypothese: de eerste regel of het eerste frame, en waarom het deze persoon moet stoppen.",
+        "Kernbelofte: één voordeel, vermeld in de woorden van de klant.",
+        "Bewijs: demo, review, before-and-after (waar beleid dit toestaat), garantie, of cijfer dat u kunt onderbouwen.",
+        "Formaat en plaatsingen: 9:16 video voor Reels en Stories, 4:5 voor Feed, of een static.",
+        "Verplichtingen: juridische openbaarmakingen, claims die u niet kunt maken, merkelementen, aanbiedingsvoorwaarden.",
+        "Succesmetriek en kill-regel, geschreven vóór lancering."
+      ]
+    },
+    {
+      "heading": "De cijfers lezen: hook rate, hold rate, CTR en CPA",
+      "definition": "Hook rate is 3-seconden video plays gedeeld door impressies; hold rate is ThruPlays gedeeld door 3-seconden plays. Geen van beide is een officiële Meta-metriek, maar beide zijn gebouwd uit metrieken die Meta rapporteert.",
+      "paragraphs": [
+        "Meta's [pagina over videoadvertentiemetrieken](https://www.facebook.com/business/help/1792720544284355) definieert de inputs. Een 3-seconden video play telt plays van ten minste drie seconden. Een ThruPlay telt plays tot voltooiing of voor ten minste 15 seconden. U kunt beide toevoegen als aangepaste kolommen en de ratio's berekenen in een spreadsheet of als aangepaste metrieken.",
+        "Definities van hook- en hold rate variëren tussen teams, dus kies er één en gebruik deze overal. Vergelijk elke advertentie met de geschiedenis van uw eigen account, niet met een benchmark uit de niche van iemand anders. Meta publiceert geen doelhoek rate.",
+        "De waarde van deze ratio's is diagnose. Elk zwak cijfer wijst naar een andere bewerking.",
+        "Statics hebben geen hook rate, dus lees ze op click-through rate en kosten per resultaat, en behandel de afbeelding en de eerste regel tekst als de hook. Als een static concept wint, is het vaak de moeite waard om er een korte video van te maken, omdat de hoek al is bewezen."
+      ],
+      "table": {
+        "caption": "Welke metriek zwak is, wat het meestal betekent en de bewerking om te proberen",
+        "headers": [
+          "Zwak signaal",
+          "Waarschijnlijk probleem",
+          "Bewerking om te proberen in de volgende iteratie"
+        ],
+        "rows": [
+          [
+            "Lage hook rate",
+            "De eerste seconde stopt de scroll niet",
+            "Open op het resultaat of het probleem, zet een vette regel tekst op het eerste frame, knip logo-intro's weg"
+          ],
+          [
+            "Goede hook, lage hold rate",
+            "De belofte landt maar het lichaam betaalt deze niet uit",
+            "Breng bewijs eerder, knip dode lucht weg, verscherp tempo, voeg ondertiteling toe"
+          ],
+          [
+            "Goede hold, lage click-through rate",
+            "Mensen kijken maar zien geen reden om nu te handelen",
+            "Maak het aanbod expliciet, toon prijs of bundel, verscherp de call to action"
+          ],
+          [
+            "Goede click-through, hoge kosten per resultaat",
+            "De advertentie en de landingspagina vertellen verschillende verhalen",
+            "Stem de productpagina af op de belofte van de advertentie, controleer paginasnelheid en het aanbod"
+          ],
+          [
+            "Kosten per resultaat stijgen naarmate frequentie klimt",
+            "Het publiek heeft het te vaak gezien",
+            "Lanceer een nieuw concept in plaats van een nieuwe variatie"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Doden, behouden of itereren: eenvoudige beslissingsregels",
+      "paragraphs": [
+        "De belangrijkste beperking komt van Meta: zijn leerfasepagina adviseert tegen bewerken tijdens learning, omdat significante bewerkingen het resetten. Daarom gaan iteraties uit als nieuwe advertenties, niet als bewerkingen van lopende.",
+        "Schrijf de beslissingsregels vóór lancering, zodat een slechte dinsdag niet verandert in een paniekbewerking. Dit zijn de startregels die we gebruiken met kleine budgetten; pas de drempels aan uw marges aan:"
+      ],
+      "bullets": [
+        "Doden: na 7 dagen heeft de advertentie ongeveer twee keer uw doelkosten per resultaat uitgegeven zonder conversies, en zijn hook rate zit onder het gebruikelijke bereik van uw account.",
+        "Behouden: kosten per resultaat zijn op of onder doel op betekenisvol volume. Laat het met rust. Geen nieuwe kop, geen budgetsprongen, geen verwisselde thumbnail.",
+        "Itereren: één fase is duidelijk sterk (hook, hold of click-through) en een andere is duidelijk zwak. Brief een nieuwe advertentie die het sterke deel behoudt en het zwakke opnieuw bouwt.",
+        "Opnieuw testen: resultaten zijn dichtbij en volume is laag. Voer het opnieuw uit met een langer schema in plaats van een winnaar te kiezen door een munt op te gooien."
+      ]
+    },
+    {
+      "heading": "Hoe herkent u creative fatigue op Meta?",
+      "definition": "Creative fatigue is wanneer een publiek dezelfde creative te vaak heeft gezien en de kosten per resultaat stijgen. Meta markeert het in de Delivery-kolom voor in aanmerking komende ad sets.",
+      "paragraphs": [
+        "Meta's pagina over creative fatigue, gecontroleerd in september 2026, legt de labels uit. Een ad set toont Creative limited wanneer de kosten per resultaat hoger zijn dan uw eerdere advertenties maar minder dan twee keer zo hoog, en Creative fatigue wanneer het ten minste twee keer zo hoog is. De functie dekt alleen ad sets met één creative, en sommige advertentietypen, zoals Advantage+ catalogusadvertenties en dynamic creative, zijn uitgesloten.",
+        "Let voor ad sets met meerdere advertenties op drie regels samen: frequentie stijgt, click-through rate glijdt week over week, en kosten per resultaat klimmen. Eén daarvan alleen kan ruis zijn. Alle drie samen betekent meestal dat het concept een vervanging nodig heeft, geen aanpassing.",
+        "Meta's eigen suggesties omvatten een nieuwe advertentie maken die materieel verschilt, het publiek uitbreiden, of Advantage+ creative proberen, wat variaties genereert uit één afbeelding of video. Zijn opmerking dat het actief houden van de originele advertentie nog steeds resultaten kan maximaliseren, is het waard om te onthouden voordat u een vertragende winnaar pauzeert."
+      ]
+    },
+    {
+      "heading": "Een wekelijkse productiecadans die een klein team kan volhouden",
+      "paragraphs": [
+        "Testen werkt alleen als nieuwe creative blijft arriveren. Een cadans die u zes maanden kunt volhouden, verslaat een uitbarsting van twintig advertenties gevolgd door stilte.",
+        "Roteer formaten zodat het account altijd een mix heeft: een static, een video in UGC-stijl, een founder- of teamvideo en een productdemo. Verschillende formaten bereiken verschillende mensen, en een formaat dat in één maand moe wordt, werkt later vaak weer met een nieuwe hoek. Zie voor footage aan de winkelkant die u kunt hergebruiken onze [Shopify productvideogids](/blog/shopify-product-video-guide).",
+        "Hier is een illustratief wekelijks ritme voor een merk met één advertentieaccount en een slank team. Het veronderstelt dat één persoon de brief en de cijfers bezit, en een editor of studio de productie afhandelt:"
+      ],
+      "bullets": [
+        "Maandag: beoordeel de 7-daagse resultaten van vorige week, beslis doden, behouden of itereren, en schrijf briefs.",
+        "Dinsdag en woensdag: film of source footage, ontwerp statics, knip de eerste edits.",
+        "Donderdag: interne beoordeling tegen de brief en de verplichtingen, daarna definitieve exports in 9:16 en 4:5.",
+        "Vrijdag: lanceer één nieuw concept en twee of drie iteraties in de test ad set."
+      ],
+      "callout": {
+        "title": "Vanuit de studio",
+        "body": "Noem elk bestand en elke advertentie met dezelfde code: concept, hook, formaat en versie, zoals C07-H2-UGC-v3. Wanneer een klant vraagt waarom een advertentie won, kunnen we de brief, de ruwe footage en de editnotities binnen een minuut ophalen. Het stopt ook de meest voorkomende rapportagefout die we zien: twee verschillende advertenties met dezelfde naam in Ads Manager."
+      }
+    },
+    {
+      "heading": "Meta's creative testing tool vs A/B-tests vs testen binnen één ad set",
+      "paragraphs": [
+        "Meta geeft u meer dan één manier om te testen, en ze beantwoorden verschillende vragen. Meta's [best practices voor A/B-testen](https://www.facebook.com/business/help/290009911394576) raden een minimum van 7 dagen aan, staan een maximum van 30 toe en adviseren één variabele tegelijk te testen. Meta ontmoedigt ook informeel testen, zoals ad sets met de hand aan- en uitzetten.",
+        "De creative testing-functie die Jon Loomer in 2025 doorliep, zit ertussenin. U creëert twee tot vijf testadvertenties uit een bestaande advertentie, zet een deel van het budget opzij (Meta suggereert niet meer dan 20%), en Meta besteedt gelijkmatig over hen voor het testvenster, dat in zijn test standaard 7 dagen was. Het vereist de Highest Volume bid strategy, en resultaten verschijnen in de sectie Experiments."
+      ],
+      "table": {
+        "caption": "Welke Meta-testmethode past bij welke vraag (per september 2026)",
+        "headers": ["Methode", "Beste voor", "Afweging"],
+        "rows": [
+          [
+            "Creative testing-functie",
+            "2 tot 5 nieuwe concepten vergelijken met gelijke uitgaven",
+            "Test duplicaten, geen bestaande advertenties; vereist Highest Volume bidding"
+          ],
+          [
+            "A/B-test (Ads Manager of Experiments)",
+            "Schone vergelijkingen van één variabele met gesplitste publieken",
+            "Langzamer, en elke versie heeft op zichzelf genoeg budget nodig"
+          ],
+          [
+            "Meerdere advertenties in één ad set",
+            "Goedkoop, doorlopend testen waarbij Meta winnaars kiest",
+            "Uitgaven scheef vroeg, dus verliezers krijgen misschien nooit een eerlijke lezing"
+          ],
+          [
+            "Advantage+ creative",
+            "Meta variaties laten genereren van een bewezen asset",
+            "Vertelt u weinig over welk idee werkte; beperkt tot bepaalde doelen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Veelvoorkomende fouten die kleine testbudgetten verspillen",
+      "paragraphs": [
+        "De meeste verspilde testbudgetten die we beoordelen, komen uit een handvol gewoonten. Geen ervan heeft nieuwe tools nodig om te repareren:"
+      ],
+      "subsections": [
+        {
+          "heading": "Hulp krijgen bij productie",
+          "paragraphs": [
+            "Als u productie liever uitbesteedt en de testbeslissingen in-house houdt, werkt ons [team voor videobewerking en advertentiecreative](/services/video-editing-and-ads) volgens briefs zoals hierboven. Bureaus die meerdere advertentieaccounts draaien, kunnen lezen hoe we [white label creative voor bureaus](/blog/white-label-creative-for-agencies) afhandelen."
+          ]
+        }
+      ],
+      "bullets": [
+        "Knopkleuren en kopwisselingen van één woord testen voordat enig concept zichzelf heeft bewezen.",
+        "Een klein budget splitsen over veel ad sets. Meta merkt op dat het combineren van vergelijkbare ad sets ook combineert wat het systeem leert.",
+        "Na twee dagen een winnaar uitroepen. Meta zegt dat tests korter dan 7 dagen onbesliste resultaten kunnen produceren.",
+        "De winnende advertentie bewerken om er meer uit te persen. Significante bewerkingen kunnen deze terugsturen naar learning.",
+        "Videoadvertenties alleen beoordelen op kosten per klik, zonder te kijken waar kijkers afhaken.",
+        "Bijna identieke advertenties van verschillende creators draaien en het creative diversity noemen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Hoeveel budget heeft u nodig om Meta advertentiecreatives te testen?",
+      "a": "Streef naar genoeg uitgaven om ongeveer 50 optimalisatie-events per week te bereiken in de test ad set, omdat Meta zegt dat ad sets learning meestal verlaten na ongeveer 50 resultaten in een week. Vermenigvuldig uw doelkosten per resultaat met 50. Als dat buiten bereik is, test dan minder concepten, optimaliseer voor een eerder event zoals add to cart, of behandel resultaten als richtinggevend."
+    },
+    {
+      "q": "Hoeveel creatives moeten in één ad set?",
+      "a": "Meta publiceert geen vast aantal, maar zijn richtlijnen voor de leerfase waarschuwen dat hoge advertentievolumes betekenen dat het systeem minder leert over elke advertentie. Zijn creative testing-functie staat twee tot vijf testadvertenties toe. Met een klein budget is drie tot vijf echt verschillende concepten per ad set een verstandig plafond, met nieuwe iteraties die elke week verliezers vervangen."
+    },
+    {
+      "q": "Hoe lang moet een creative test op Meta draaien?",
+      "a": "Ten minste zeven dagen. Meta's best practices voor A/B-testen noemen zeven dagen het minimum voor betrouwbare resultaten en begrenzen tests op 30 dagen. Als uw klanten meestal langer dan een week nodig hebben om te kopen, voer de test dan langer uit zodat typische conversies tijd hebben om te gebeuren. Vermijd het beoordelen of bewerken van advertenties in de eerste paar dagen."
+    },
+    {
+      "q": "Wat is een goede hook rate voor Meta videoadvertenties?",
+      "a": "Er is geen officiële benchmark, omdat hook rate geen Meta-metriek is. De meeste teams berekenen het als 3-seconden video plays gedeeld door impressies. De nuttige vergelijking is tegen uw eigen account: noteer het typische bereik van uw laatste 20 of zo videoadvertenties, en behandel nieuwe advertenties die ver onder dat bereik zitten als hookproblemen om in de eerste seconde te repareren."
+    },
+    {
+      "q": "Wat moet een brief voor advertentiecreative bevatten?",
+      "a": "Een brief van één pagina moet een conceptnaam en code, het publiek en hun bewustzijnsfase, de hookhypothese, de kernbelofte, het bewijs, formaat en plaatsingen, verplichtingen zoals openbaarmakingen en verboden claims, en de metriek en kill-regel die u zult gebruiken om het te beoordelen, bevatten. De hypothese eerst schrijven maakt elk resultaat een herbruikbare les."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Meta Engineering: Meta Andromeda, the ads retrieval engine (Dec 2024)",
+      "href": "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"
+    },
+    {
+      "label": "Meta Business Help Center: About the learning phase",
+      "href": "https://www.facebook.com/business/help/112167992830700"
+    },
+    {
+      "label": "Meta Business Help Center: Best practices for A/B testing",
+      "href": "https://www.facebook.com/business/help/290009911394576"
+    },
+    {
+      "label": "Meta Business Help Center: Creative fatigue recommendations in Ads Manager",
+      "href": "https://www.facebook.com/business/help/1346816142327858"
+    },
+    {
+      "label": "Meta Business Help Center: About video ad metrics",
+      "href": "https://www.facebook.com/business/help/1792720544284355"
+    },
+    {
+      "label": "Jon Loomer: Meta's creative testing tool, setup and results",
+      "href": "https://www.jonloomer.com/meta-creative-testing/"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "UGC-advertenties voor Shopify-merken",
+      "to": "/blog/ugc-ads-for-shopify-brands"
+    },
+    {
+      "label": "Advertentiecreative voor beautymerken",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    {
+      "label": "Shopify productvideogids",
+      "to": "/blog/shopify-product-video-guide"
+    },
+    {
+      "label": "White label creative voor bureaus",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Videobewerking en advertenties",
+      "to": "/services/video-editing-and-ads"
+    }
+  ],
+  "cta": {
+    "title": "Wilt u een tweede paar ogen op uw advertentietests?",
+    "body": "Stuur ons uw Meta-resultaten van de afgelopen maand en een paar van uw advertenties. Wij vertellen u welke concepten iteraties verdienen, welke u moet snijden en wat u daarna moet briefen, en we kunnen de volgende batch produceren als u de hulp wilt."
+  },
+  "kind": "article",
+  "path": "/blog/meta-ads-creative-testing-small-budget",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,258 @@
+{
+  "cta": {
+    "body": "すでに確認した内容とともに、フロー名をお送りください。指標、本人確認、フィルター、送信の順に追跡し、どの層が失敗しているか、そしてどう修正するかを正確にお伝えします。",
+    "title": "このチェックリストの後もKlaviyoフローが沈黙していますか？"
+  },
+  "description": "Klaviyoフローはライブなのに何も送信されませんか？トラッキング、識別されたプロフィール、フローフィルター、Smart Sending、同意、Shopifyメールの競合を順に確認しましょう。",
+  "faqs": [
+    {
+      "a": "順番に4つを確認しましょう。フローのメッセージはDraftやManualではなくLiveですか？Started Checkout指標は最近のイベントを記録していますか？プロフィールはスキップされていますか、その理由はSkippedタブで何ですか？そして「Placed Order zero times」のようなフィルターは、全期間ではなく「since starting this flow」に設定されていますか？Shopify独自のカゴ落ちチェックアウトメールもオフにしましょう。",
+      "q": "なぜ私のKlaviyoカゴ落ちフローは送信されないのですか？"
+    },
+    {
+      "a": "Shopifyでは、Viewed Productは現在のテーマでKlaviyoアプリ埋め込みがオンになっていること、そしてKlaviyoのShopify統合でViewed Product設定がチェックされていることに依存します。新しいテーマでは、再び有効化するまで埋め込みがオフになります。Klaviyoは識別されたブラウザのみを追跡し、Cookieの同意を与えていないEU、EEA、UK、Switzerlandの訪問者は追跡しない場合があります。",
+      "q": "なぜKlaviyoでViewed Productが追跡されないのですか？"
+    },
+    {
+      "a": "いいえ。Klaviyoは、識別したブラウザのオンサイト活動のみを追跡し、プロフィールがフローに入るにはメールアドレスまたは電話番号が必要です。訪問者は、Klaviyoフォームを送信する、KlaviyoのメールやSMSからクリックする、またはログイン顧客向けのカスタムトラッキングを通じて識別可能になります。登録フォームを増やすことが、ブラウズやカートフローの対象者を増やす方法です。",
+      "q": "Klaviyoフローは匿名の訪問者に対してトリガーできますか？"
+    },
+    {
+      "a": "はい、Klaviyoがカート回復を担当している場合です。Klaviyoは、顧客が重複を受け取らないよう、プラットフォームのカゴ落ちメッセージをオフにすることを推奨しています。Shopifyでは、その自動化はApps > Messaging > Automationsの下に「Abandoned checkout emails by Shopify」としてあります。両方を実行すると顧客が混乱し、どのメッセージが売上を回復したか分かりにくくなります。",
+      "q": "Klaviyoを使うとき、Shopifyのカゴ落ちチェックアウトメールをオフにすべきですか？"
+    },
+    {
+      "a": "製品が持続する期間に合わせましょう。Klaviyoの補充ガイドでは、30日分の供給に対して25日頃に送る例を示し、その後、2回のリマインダーと、予想される購入サイクルが過ぎた後の1回のフォローアップを提案しています。自身の再注文データがある場合はそれを使い、フローに入ってからすでに再購入した顧客は除外しましょう。",
+      "q": "補充メールはいつ送るべきですか？"
+    }
+  ],
+  "heading": "KlaviyoフローがShopifyでトリガーされませんか？修正チェックリスト",
+  "internalLinks": [
+    {
+      "label": "Additional Scriptsの後のShopifyトラッキングを修正する",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "残ったShopifyアプリコードを削除する",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    { "label": "ヘッドレスShopifyコマースガイド", "to": "/blog/headless-shopify-commerce-guide" },
+    {
+      "label": "よくあるShopifyの問題と修正方法",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    { "label": "ソーシャルメディアとメールサービス", "to": "/services/social-media-and-email" }
+  ],
+  "intro": "Klaviyoフローはライブなのに何も送信されませんか？トラッキング、識別されたプロフィール、フローフィルター、Smart Sending、同意、Shopifyメールの競合を順に確認しましょう。",
+  "keyTakeaways": [
+    "フローではなく、トリガー指標から始めましょう。KlaviyoがViewed Product、Added to Cart、Started Checkoutを記録していなければ、それらに基づくフローは発火できません。",
+    "Klaviyoは識別されたブラウザの閲覧のみを追跡し、メールまたは電話番号を持つプロフィールのみがフローに入れるため、匿名の訪問者はブラウズやカートフローに決して到達しません。",
+    "Shopifyでは、オンサイトトラッキングはKlaviyoアプリ埋め込みと「Track behavioral events」設定に依存します。新しいテーマをインストールすると、再び有効化するまで埋め込みがオフになります。",
+    "フィルターが次の容疑者です。ANDとORのロジック、「Placed Order zero times since starting this flow」、再入場制限、Smart Sending、同意はすべて、人々を静かにスキップできます。Skippedタブが理由を教えてくれます。",
+    "フローは、フローがライブになった後に記録されたイベントに対してのみトリガーされ、Klaviyoに6時間以上遅れて到着したイベントは、指標トリガーフローをトリガーしません。"
+  ],
+  "keywords": [
+    "klaviyo flow not triggering",
+    "klaviyo abandoned cart not sending",
+    "klaviyo browse abandonment not working",
+    "klaviyo viewed product not tracking shopify",
+    "klaviyo started checkout not triggering",
+    "klaviyo welcome flow not sending",
+    "klaviyo shopify integration troubleshooting"
+  ],
+  "kind": "article",
+  "nav": "KlaviyoフローがShopifyでトリガーされませんか？修正チェックリスト",
+  "path": "/blog/klaviyo-flows-not-triggering-shopify",
+  "sections": [
+    {
+      "definition": "「トリガーされない」Klaviyoフローのほとんどは問題ありません。トリガーイベントがKlaviyoに到達しなかったか、Klaviyoが識別できないプロフィールに対して到着したかのどちらかです。フローのメッセージがLiveであることを確認し、その後トリガー指標を開いて、実際の識別されたプロフィールに対して最近のイベントが到着していることを確認しましょう。",
+      "heading": "なぜ私のKlaviyoフローはトリガーされないのですか？指標から始めましょう",
+      "paragraphs": [
+        "まず、ステータスです。Klaviyoの[指標トリガーフローのトラブルシューティングガイド](https://help.klaviyo.com/hc/en-us/articles/12278373016603)は3つの状態を説明しています。Liveメッセージは自動的に送信され、Manualメッセージはプロフィールをキューに入れますが送信はあなたが送るまで待ち、Draftメッセージは送信もキューも行いません。Liveトリガーを持ちながらDraftメールを持つフローは、アクティブに見えて何もしません。",
+        "次に、アラートを探しましょう。Klaviyoは、テンプレートが選択されていないメッセージなど、問題のあるフローの横に赤または黄色の警告アイコンを表示します。",
+        "その後、トリガーを開きましょう。フロービルダーでトリガーをクリックし、指標名をクリックし、その最近の活動を見ます。指標に最近のイベントがなければ、問題はトラッキングであり、フローを編集しても役に立ちません。イベントがあるのにフローが空なら、問題はタイミング、本人確認、フィルターです。",
+        "2つのタイミングルールが人々を引っかけます。フローは遡及的にトリガーされないため、フローがライブになる前に記録されたイベントは入りません。そしてKlaviyoによれば、イベントのタイムスタンプとKlaviyoがそれを記録する時間の間に6時間以上の遅延がある場合、そのイベントは指標トリガーフローをトリガーしません。"
+      ],
+      "table": {
+        "caption": "症状を可能性の高い原因に当てはめましょう",
+        "headers": ["症状", "可能性の高い原因", "確認する場所"],
+        "rows": [
+          [
+            "トリガー指標に最近のイベントが表示されない",
+            "オンサイトトラッキングがオフか壊れている",
+            "Klaviyo Integrations > Shopify、およびテーマ内のアプリ埋め込み"
+          ],
+          [
+            "指標にイベントはあるが誰もフローに入らない",
+            "トリガーフィルター、フローがライブになる前のイベント、または遅れたイベント",
+            "トリガー設定とフローのライブ開始日"
+          ],
+          [
+            "プロフィールは入るがメッセージが送信されない",
+            "メッセージがDraftまたはManual、またはプロフィールがスキップされた",
+            "メッセージのステータスとSkippedタブ"
+          ],
+          [
+            "一部のプロフィールはメールを受け取り、他は受け取らない",
+            "フローフィルター、再入場制限、Smart Sending、同意",
+            "フローフィルターとスキップ理由"
+          ],
+          [
+            "顧客が2通のカゴ落ちメールを受け取る",
+            "Shopify独自のカゴ落ちチェックアウトメールがまだオン",
+            "Shopify管理画面：Apps > Messaging > Automations"
+          ],
+          [
+            "リデザイン後にトラッキングが止まった",
+            "Klaviyoアプリ埋め込みが有効化されていない新しいテーマ",
+            "テーマエディター > App embeds"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Shopifyでは、Klaviyoのオンサイトトラッキングはテーマ内のKlaviyoアプリ埋め込みと、KlaviyoのShopify統合の「Track behavioral events」設定から来ます。どちらかがオフなら、Viewed ProductとAdded to Cartイベントは到着しなくなります。",
+      "heading": "トラッキング：Klaviyoアプリ埋め込みと行動イベント",
+      "paragraphs": [
+        "2026年9月時点のKlaviyoのセットアップ手順：KlaviyoでIntegrationsに移動し、Shopifyを選択し、Onsite trackingセクションで「Track behavioral events」をチェックします。その後Klaviyoは、アプリ埋め込みをオンにするよう促します。ShopifyのテーマエディターでApp embedsを開き、Klaviyoをオンにして保存します。Klaviyoに戻り、更新して緑の成功バナーを探しましょう。",
+        "Klaviyoのヘルプセンターによれば、Shopify向けAdded to Cartは「Track behavioral events」がチェックされているときにShopifyサーバーピクセルを通じて有効化され、Viewed Productトラッキングはアプリ埋め込みが有効化され、Viewed Product設定がチェックされるとオンになります。",
+        "これが壊れる最も一般的な方法はテーマの変更です。Klaviyoによれば、ストアに真新しいテーマを追加した場合は、そのテーマでアプリ埋め込みを再び有効化する必要があります。先月ライブになったリデザインは、先月静かになったブラウズ放棄フローの最有力候補です。",
+        "同意がもう1つの原因です。Klaviyoは、Shopifyの顧客プライバシー設定によっては、同意を与えていないEU、EEA、UK、Switzerlandの訪問者のオンサイトイベントを追跡しない場合があると述べています。フローが米国の買い物客には機能するのにヨーロッパの買い物客には機能しないなら、フローの前にCookieバナーを確認しましょう。",
+        "テーマに古いインストールから手作業で貼り付けたKlaviyoコードも含まれている場合は、アプリ埋め込みと比較し、複製テーマで古いコピーを削除しましょう。当社の[残ったShopifyアプリコードの削除](/blog/remove-leftover-shopify-app-code)ガイドが、安全に行う方法を説明しています。"
+      ]
+    },
+    {
+      "definition": "Klaviyoは「既知の」ブラウザの閲覧のみを追跡します。Klaviyoフォーム、KlaviyoメールやSMSからのクリック、またはログイン顧客向けのカスタムトラッキングを通じて識別されたブラウザです。メールを決して共有しない初回訪問者は、何製品見ても、ブラウズやカートフローからは見えません。",
+      "heading": "本人確認：なぜ匿名の訪問者はフローに入れないのか",
+      "paragraphs": [
+        "Klaviyoのオンサイトトラッキングドキュメントはこれを明示しています。トラッキングは、それらのアクションのいずれかを通じて識別された、またはCookieが設定されたブラウザを対象とします。そのトラブルシューティングガイドは、プロフィールがフローに入るにはメールアドレスまたは電話番号で識別されなければならないと付け加えています。",
+        "そのため、ブラウズ放棄フローはトラフィックの一部にしか到達せず、それは設計どおりに機能しています。その一部は、より多くの訪問者がフォームから登録したり、メールからクリックしたりするにつれて成長します。",
+        "Started Checkoutが異なるのは、チェックアウトが連絡先を収集するためです。Klaviyoによれば、このイベントは、顧客が連絡先情報を入力して配送ステップに進んだとき、または統合によってはページを再読み込みしたときにトリガーされ、プロフィールを作成するには連絡先情報が必要です。チェックアウトを開き、メールを入力する前に離れた買い物客は、それをトリガーしません。",
+        "デバイスも重要です。電話で識別された買い物客は、ノートパソコンでも識別されるまでは匿名であるため、2つ目のデバイスでの閲覧はプロフィールに表示されません。Klaviyoはまた、メールが転送され、他の誰かがそれをクリックすると、そのデバイスが元の受信者のプロフィールにリンクされることにも警告しています。"
+      ]
+    },
+    {
+      "bullets": [
+        "すべてのフィルターを文として声に出して読み、意図どおりのことを言っているか確認しましょう。",
+        "除外の間にはANDを使いましょう。いずれか1つの条件で資格を得る場合にのみORを使います。",
+        "カートやブラウズフローでの購入除外には「since starting this flow」を使いましょう。",
+        "再入場ウィンドウを、人々が戻ってくる頻度の予想と照らして確認しましょう。",
+        "このフローに合わない、別のフローからコピーされたフィルターを探しましょう。",
+        "トリガーフィルターは別に確認しましょう。それはプロフィールではなくイベントに適用されます。"
+      ],
+      "definition": "トリガーフィルターは、どのイベントがフローを開始するかを決めます。フローフィルターは、どのプロフィールが継続を許可されるかを決めます。人々を除外するフィルターにはANDコネクタが必要であり、フローフィルターはすべてのメッセージの前に再びチェックされます。",
+      "heading": "トリガーフィルター、フローフィルター、ANDロジック",
+      "paragraphs": [
+        "Klaviyoのトラブルシューティングガイドは、人々を除外する場合、例えば「doesn't contain」を使う場合、ANDコネクタが必要だと述べています。ORは1つの条件が真であればよいだけだからです。誤ってORで結合されたフィルターグループは、全員を通してしまうか、他の条件と組み合わさって全員をブロックする可能性があります。",
+        "標準的なカゴ落ちフィルターは「Placed Order zero times since starting this flow」です。Klaviyoは各メールの前にプロフィールフィルターをチェックするため、メール1とメール2の間に購入した人は脱落します。これを「Placed Order zero times over all time」のようなフィルターと比較しましょう。これはすべての過去の顧客をフローから除外してしまいます。それはフィルタービルダーでの簡単なミスであり、フローが予想よりもはるかに少ない人々に到達するよくある理由です。",
+        "再入場制限も同じように機能します。「Has not been in this flow in the last 30 days」のようなフィルターは合理的ですが、先週カートを放棄した買い物客は今週フローを受け取らないことも意味します。それはフィルターが仕事をしているのであり、バグではありません。"
+      ]
+    },
+    {
+      "definition": "プロフィールがフローに入るのにメールが出ない場合は、メッセージのRecipient activityとSkippedタブを開きましょう。Klaviyoは、Smart Sendingからフィルター失敗、抑制されたアドレスまで、スキップされたすべてのプロフィールに理由をリストします。",
+      "heading": "Smart Sending、クワイエットアワー、同意",
+      "paragraphs": [
+        "Smart Sendingは、設定された期間内に誰かが受け取るメッセージの数を制限します。2026年9月時点で、Klaviyoのデフォルトウィンドウはメールで16時間、SMSで24時間です。多くの事前に構築されたフローのフローメッセージで有効化されており、マーケティングメッセージにのみ適用されます。Klaviyoによれば、トランザクションメッセージは決してスキップされません。今朝キャンペーンを受け取った買い物客は、午後のカゴ落ちメールがスキップされるかもしれません。",
+        "Klaviyoがリストする他のスキップ理由には、Fails Flow Filters、Fails Additional Filters、Missing Email、Person Suppressed（登録解除またはハードバウンス）、そしてSMSについてはMissing SMS Consentが含まれます。SMSステップはクワイエットアワーの設定で保持されることもあるため、「決して送信されなかった」テキストは単に朝を待っているだけかもしれません。",
+        "抑制されたプロフィールがスキップされるのは、システムがあなたを守っていることです。カゴ落ちやブラウズメールはマーケティングメッセージであり、FTCの[CAN-SPAMガイダンス](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)によれば、商用メールは受信者にオプトアウト方法を伝え、10営業日以内にオプトアウトを尊重しなければなりません。FTCは、法律に違反するメール1通ごとに最大$53,088の罰則をリストしています（2026年9月時点）。"
+      ]
+    },
+    {
+      "callout": {
+        "body": "すべてのフロー修正について、私たちは短いテストログを保持します。使用したプラスアドレス、サイトでの各アクションの時刻、プロフィールのアクティビティフィードに何が現れたか、フローの受信者アクティビティが何と言ったか。テストが失敗したとき、ログはどの層が壊れたか（トラッキング、本人確認、フィルター、送信のいずれか）を示すため、フロー全体を再構築する代わりにその層を修正します。",
+        "title": "スタジオから"
+      },
+      "heading": "Shopifyの競合：ネイティブのカゴ落ちチェックアウトメールと他のアプリ",
+      "paragraphs": [
+        "Shopifyは独自のカゴ落ちチェックアウトメールを送信できます。Shopifyのヘルプセンターによれば、チェックアウトは、顧客がメールを提供した後10分以上未完了のままであるときに放棄されたとみなされ、自動メールはApps > Messaging > Automationsの「Abandoned checkout emails by Shopify」で管理されます。",
+        "Klaviyoのカゴ落ちガイドは、顧客がKlaviyoからのメッセージのみを受け取るよう、eコマースプラットフォームが送信するカゴ落ちメッセージをオフにすることを推奨しています。両方が実行されると、顧客は同じカートに対して2回のリマインダーを受け取り、どのメッセージが実際に売上を回復したか分かりにくくなります。",
+        "他の送信者も確認しましょう。試してアンインストールしなかった古いメールやSMSアプリ、そして独自の購入後メールを送信するレビューやロイヤルティアプリです。メッセージタイプごとに1人のオーナーが、顧客体験とレポートの両方をきれいに保ちます。"
+      ]
+    },
+    {
+      "bullets": [
+        "新しいプライベートウィンドウを開きましょう。",
+        "?utm_email=your+testN@yourdomain.com を付けてホームページを読み込みましょう。",
+        "製品を見て、カートに追加し、同じアドレスでチェックアウトを開始しましょう。",
+        "Klaviyoでアドレスを検索し、プロフィールのアクティビティフィードで各イベントを確認しましょう。",
+        "フローの受信者アクティビティを開き、プロフィールがスキップではなくスケジュールされていることを確認しましょう。",
+        "テストログに各ステップの時刻を書きましょう。"
+      ],
+      "heading": "推測せずにテストする：Cookieベースのテスト",
+      "paragraphs": [
+        "Shopifyトラッキングに対するKlaviyo独自のテストは、URLパラメータを使ってブラウザを識別します。ホームページURLの末尾に ?utm_email= の後にテストアドレスを追加し、ページを再読み込みし、製品ページを訪れ、その後Klaviyoでそのメールを検索し、Active on SiteとViewed Productが現れるか確認しましょう。Added to Cartについては、在庫のある製品をカートに追加し、同じプロフィールでイベントを探します。",
+        "各実行には新しいプライベートウィンドウと新しいプラスアドレス（例えば yourname+cart3@yourdomain.com）を使い、古いCookieや以前のテストで結果が濁らないようにしましょう。自身のフィルターもテストプロフィールに適用されることを覚えておきましょう。「re-entry in the last 30 days」フィルターは、同じアドレスでの2回目のテストをブロックします。",
+        "イベントが到着したら、プロフィールを追ってフローに入りましょう。フローの受信者アクティビティは、プロフィールがスケジュールされているか、時間遅延を待っているか、スキップされたかとその理由を示します。メッセージの表示がおかしい場合は、フローエディターでそれを開き、Preview & testをクリックし、最近のイベントとプロフィールを選びましょう。実際のイベントデータでメールを見ることで、顧客が見る前に壊れた製品ブロックやパーソナライゼーションを捕捉できます。"
+      ]
+    },
+    {
+      "heading": "フローごとのノート",
+      "paragraphs": [
+        "一般的なShopifyフローにはそれぞれ独自の弱点があります。まずどこを見るべきかは次のとおりです。"
+      ],
+      "subsections": [
+        {
+          "heading": "ウェルカムフロー",
+          "paragraphs": [
+            "ウェルカムフローは通常、誰かがリストに参加したときにトリガーされるため、まず登録フォームが、フローがトリガーされるのと同じリストに人々を追加していることを確認しましょう。フォームとフローは、リデザインや新しいポップアップの後に離れてしまうことがあります。リストがダブルオプトインを使う場合、Klaviyoは人々が確認した後にのみ追加するため、確認メールを無視した人はリストに参加せず、フローにも決して入りません。"
+          ]
+        },
+        {
+          "heading": "カゴ落ち：Started CheckoutとAdded to Cartの比較",
+          "paragraphs": [
+            "Klaviyoのデフォルトのカゴ落ちフローはStarted Checkoutでトリガーされ、チェックアウトからの買い物客の連絡先が必要です。KlaviyoはShopify向けにAdded to Cartフローも提供しており、アイテムを追加したがチェックアウトを開始しなかった人々に到達します。これにはアプリ埋め込みと「Track behavioral events」が必要です。Started Checkoutフローが健全だが小さい場合、Added to Cartバージョンがしばしば欠けている対象者です。両方に「Placed Order zero times since starting this flow」フィルターを保持しましょう。"
+          ]
+        },
+        {
+          "heading": "ブラウズ放棄",
+          "paragraphs": [
+            "ブラウズ放棄はViewed Productでトリガーされるため、完全にオンサイトトラッキングと識別されたブラウザに依存します。Klaviyoのセットアップガイドは、「Placed Order zero times since starting this flow」と「Started Checkout zero times since starting this flow」のフィルターを推奨しており、カートフローと競合しないようにしています。"
+          ]
+        },
+        {
+          "heading": "購入後と補充",
+          "paragraphs": [
+            "これらはPlaced Orderでトリガーされ、オンサイトトラッキングではなくShopify統合から来ます。それらが止まったら、まずPlaced Order指標を確認し、その後製品フィルターを確認しましょう。名前が変更された製品や新しいバリアントは、古いもののために書かれたフィルターの外に落ちる可能性があります。Klaviyoの補充ガイドは、最初のリマインダーを製品の使用サイクルに合わせることを提案しています。例えば、30日分の供給に対して25日です。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "より深い問題の場合：ヘッドレスストアフロントとチェックアウトの変更",
+      "paragraphs": [
+        "KlaviyoのShopifyオンサイトトラッキングはテーマアプリ埋め込みを通じて実行されます。ヘッドレスストアフロントはShopifyテーマを使わないため、埋め込みはそこで決して読み込まれず、トラッキングはストアフロント自身のコードに構築しなければなりません。移行を計画している場合は、その予算を確保しましょう。当社の[ヘッドレスShopifyガイド](/blog/headless-shopify-commerce-guide)が、他に何が変わるかを説明しています。",
+        "分析や広告プラットフォームでの注文トラッキングが、Shopifyの新しいThank youページとOrder statusページに関する2026年8月26日の期限前後で変わった場合、それはKlaviyoの統合とは別の問題です。当社の[Additional Scriptsの後のShopifyトラッキング修正](/blog/shopify-additional-scripts-removed-tracking-fix)ガイドがそれを説明しています。",
+        "セカンドオピニオンが欲しい場合は、Pixel2Techの[ソーシャルメディアとメールチーム](/services/social-media-and-email)が、この記事と同じ方法でKlaviyoフローを監査します。指標、本人確認、フィルター、送信、競合の順です。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/12278373016603",
+      "label": "Klaviyo Help Center: Troubleshooting a metric-triggered flow"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/4425956184731",
+      "label": "Klaviyo Help Center: How to enable onsite tracking for Shopify"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115005076767",
+      "label": "Klaviyo Help Center: Getting started with onsite tracking"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411",
+      "label": "Klaviyo Help Center: How to create an abandoned cart flow"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779311",
+      "label": "Klaviyo Help Center: Understanding Smart Sending"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts",
+      "label": "Shopify Help Center: Abandoned checkouts"
+    }
+  ],
+  "title": "KlaviyoフローがShopifyでトリガーされませんか？修正チェックリスト",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

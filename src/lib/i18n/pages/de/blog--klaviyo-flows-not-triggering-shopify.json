@@ -1,0 +1,264 @@
+{
+  "cta": {
+    "body": "Senden Sie uns den Flow-Namen und das, was Sie bereits geprüft haben. Wir verfolgen ihn durch Metrik, Identität, Filter und Versand und sagen Ihnen genau, welche Ebene versagt und wie Sie sie beheben.",
+    "title": "Klaviyo-Flow nach dieser Checkliste noch still?"
+  },
+  "description": "Klaviyo-Flow live, aber nichts sendet? Arbeiten Sie Tracking, identifizierte Profile, Flow-Filter, Smart Sending, Einwilligung und Shopify-E-Mail-Konflikte der Reihe nach durch.",
+  "faqs": [
+    {
+      "a": "Prüfen Sie vier Dinge der Reihe nach. Sind die Nachrichten des Flows Live statt Draft oder Manual? Zeichnet die Metrik Started Checkout aktuelle Ereignisse auf? Werden Profile übersprungen, und aus welchem Grund im Tab Skipped? Und sind Filter wie „Placed Order zero times“ auf „since starting this flow“ gesetzt statt auf alle Zeit? Schalten Sie außerdem Shopifys eigene E-Mails zu abgebrochenen Checkouts aus.",
+      "q": "Warum sendet mein Klaviyo-Flow für abgebrochene Warenkörbe nicht?"
+    },
+    {
+      "a": "Auf Shopify hängt Viewed Product davon ab, dass das Klaviyo App Embed in Ihrem aktuellen Theme eingeschaltet ist und die Einstellung Viewed Product in Klaviyos Shopify-Integration aktiviert ist. Ein neues Theme schaltet das Embed aus, bis Sie es erneut aktivieren. Klaviyo verfolgt außerdem nur identifizierte Browser und verfolgt Besucher in der EU, dem EWR, dem Vereinigten Königreich oder der Schweiz, die keine Cookie-Einwilligung gegeben haben, möglicherweise nicht.",
+      "q": "Warum wird Viewed Product in Klaviyo nicht verfolgt?"
+    },
+    {
+      "a": "Nein. Klaviyo verfolgt Onsite-Aktivität nur für Browser, die es identifiziert hat, und Profile brauchen eine E-Mail-Adresse oder Telefonnummer, um in einen Flow einzutreten. Besucher werden identifizierbar, indem sie ein Klaviyo-Formular absenden, von einer Klaviyo-E-Mail oder SMS durchklicken oder durch benutzerdefiniertes Tracking für eingeloggte Kunden. Ihre Anmeldeformulare zu vergrößern ist der Weg, wie Sie die Zielgruppen für Browse- und Cart-Flows vergrößern.",
+      "q": "Können Klaviyo-Flows für anonyme Besucher auslösen?"
+    },
+    {
+      "a": "Ja, wenn Klaviyo die Warenkorb-Wiederherstellung übernimmt. Klaviyo empfiehlt, die Nachrichten Ihrer Plattform zu abgebrochenen Warenkörben auszuschalten, damit Kunden keine Duplikate erhalten. In Shopify liegt die Automatisierung unter Apps > Messaging > Automations als „Abandoned checkout emails by Shopify“. Beide zu betreiben verwirrt Kunden und macht es schwer zu sagen, welche Nachricht den Verkauf zurückgewonnen hat.",
+      "q": "Sollte ich Shopifys E-Mails zu abgebrochenen Checkouts ausschalten, wenn ich Klaviyo nutze?"
+    },
+    {
+      "a": "Richten Sie sie danach, wie lange das Produkt hält. Klaviyos Leitfaden für Nachschub gibt das Beispiel, um Tag 25 bei einem 30-Tage-Vorrat zu senden, und schlägt dann zwei Erinnerungen und ein Nachfassen vor, nachdem der erwartete Kaufzyklus vergangen ist. Nutzen Sie Ihre eigenen Nachbestelldaten, wo Sie sie haben, und filtern Sie Kunden heraus, die seit dem Eintritt in den Flow bereits erneut gekauft haben.",
+      "q": "Wann sollte eine Nachschub-E-Mail gesendet werden?"
+    }
+  ],
+  "heading": "Klaviyo-Flow löst auf Shopify nicht aus? Eine Checkliste zur Behebung",
+  "internalLinks": [
+    {
+      "label": "Shopify-Tracking nach Additional Scripts beheben",
+      "to": "/blog/shopify-additional-scripts-removed-tracking-fix"
+    },
+    {
+      "label": "Übrig gebliebenen Shopify-App-Code entfernen",
+      "to": "/blog/remove-leftover-shopify-app-code"
+    },
+    {
+      "label": "Leitfaden für Headless Shopify Commerce",
+      "to": "/blog/headless-shopify-commerce-guide"
+    },
+    {
+      "label": "Häufige Shopify-Probleme und Behebungen",
+      "to": "/blog/shopify-issues-and-how-to-fix-them"
+    },
+    {
+      "label": "Dienstleistungen für Social Media & E-Mail",
+      "to": "/services/social-media-and-email"
+    }
+  ],
+  "intro": "Klaviyo-Flow live, aber nichts sendet? Arbeiten Sie Tracking, identifizierte Profile, Flow-Filter, Smart Sending, Einwilligung und Shopify-E-Mail-Konflikte der Reihe nach durch.",
+  "keyTakeaways": [
+    "Beginnen Sie mit der Auslösemetrik, nicht mit dem Flow. Wenn Klaviyo Viewed Product, Added to Cart oder Started Checkout nicht aufzeichnet, kann kein darauf aufgebauter Flow auslösen.",
+    "Klaviyo verfolgt das Browsen nur für identifizierte Browser, und nur Profile mit einer E-Mail oder Telefonnummer können in Flows eintreten, also erreichen anonyme Besucher nie Browse- oder Cart-Flows.",
+    "Auf Shopify hängt das Onsite-Tracking vom Klaviyo App Embed und der Einstellung „Track behavioral events“ ab. Die Installation eines neuen Themes schaltet das Embed aus, bis Sie es erneut aktivieren.",
+    "Filter sind der nächste Verdächtige: AND- vs. OR-Logik, „Placed Order zero times since starting this flow“, Wiedereintrittslimits, Smart Sending und Einwilligung können alle Menschen leise überspringen. Der Tab Skipped sagt Ihnen, warum.",
+    "Flows lösen nur für Ereignisse aus, die aufgezeichnet wurden, nachdem der Flow live ging, und ein Ereignis, das Klaviyo 6 oder mehr Stunden zu spät erreicht, löst keinen metrik-ausgelösten Flow aus."
+  ],
+  "keywords": [
+    "klaviyo flow not triggering",
+    "klaviyo abandoned cart not sending",
+    "klaviyo browse abandonment not working",
+    "klaviyo viewed product not tracking shopify",
+    "klaviyo started checkout not triggering",
+    "klaviyo welcome flow not sending",
+    "klaviyo shopify integration troubleshooting"
+  ],
+  "kind": "article",
+  "nav": "Klaviyo-Flow löst auf Shopify nicht aus? Eine Checkliste zur Behebung",
+  "path": "/blog/klaviyo-flows-not-triggering-shopify",
+  "sections": [
+    {
+      "definition": "Die meisten Klaviyo-Flows, die „nicht auslösen“, sind in Ordnung. Entweder erreichte das Auslöseereignis Klaviyo nie, oder es traf für ein Profil ein, das Klaviyo nicht identifizieren konnte. Prüfen Sie, dass die Nachrichten des Flows Live sind, dann öffnen Sie die Auslösemetrik und bestätigen Sie, dass aktuelle Ereignisse für echte, identifizierte Profile eintreffen.",
+      "heading": "Warum löst mein Klaviyo-Flow nicht aus? Beginnen Sie mit der Metrik",
+      "paragraphs": [
+        "Zuerst der Status. Klaviyos [metric-triggered flow troubleshooting guide](https://help.klaviyo.com/hc/en-us/articles/12278373016603) erklärt die drei Zustände: Live-Nachrichten senden automatisch, Manual-Nachrichten stellen Profile in die Warteschlange, warten aber darauf, dass Sie senden, und Draft-Nachrichten senden weder noch stellen sie in die Warteschlange. Ein Flow mit einem Live-Auslöser, aber Draft-E-Mails, sieht aktiv aus und tut nichts.",
+        "Suchen Sie als Nächstes nach Warnungen. Klaviyo zeigt rote oder gelbe Warnsymbole neben Flows mit Problemen, etwa einer Nachricht ohne ausgewählte Vorlage.",
+        "Öffnen Sie dann den Auslöser: Klicken Sie im Flow Builder auf den Auslöser, klicken Sie auf den Metriknamen und schauen Sie auf seine aktuelle Aktivität. Wenn die Metrik keine aktuellen Ereignisse hat, ist das Problem das Tracking, und den Flow zu bearbeiten wird nicht helfen. Wenn sie Ereignisse hat, der Flow aber leer ist, ist das Problem Timing, Identität oder Filter.",
+        "Zwei Timing-Regeln erwischen Menschen unvorbereitet. Flows lösen nicht rückwirkend aus, also treten Ereignisse, die aufgezeichnet wurden, bevor der Flow live ging, nicht in ihn ein. Und laut Klaviyo löst ein Ereignis keinen metrik-ausgelösten Flow aus, wenn es eine Verzögerung von 6 Stunden oder mehr zwischen dem Zeitstempel eines Ereignisses und dem Zeitpunkt gibt, zu dem Klaviyo es aufzeichnet."
+      ],
+      "table": {
+        "caption": "Ordnen Sie das Symptom der wahrscheinlichen Ursache zu",
+        "headers": ["Symptom", "Wahrscheinliche Ursache", "Wo zu prüfen"],
+        "rows": [
+          [
+            "Auslösemetrik zeigt keine aktuellen Ereignisse",
+            "Onsite-Tracking ist aus oder defekt",
+            "Klaviyo Integrations > Shopify und das App Embed in Ihrem Theme"
+          ],
+          [
+            "Metrik hat Ereignisse, aber niemand tritt in den Flow ein",
+            "Auslösefilter, Ereignisse von vor dem Livegehen des Flows oder verspätete Ereignisse",
+            "Auslöseeinstellungen und das Live-Datum des Flows"
+          ],
+          [
+            "Profile treten ein, aber Nachrichten senden nicht",
+            "Nachrichten in Draft oder Manual oder übersprungene Profile",
+            "Nachrichtenstatus und der Tab Skipped"
+          ],
+          [
+            "Manche Profile erhalten E-Mails, andere nicht",
+            "Flow-Filter, Wiedereintrittslimits, Smart Sending oder Einwilligung",
+            "Flow-Filter und Überspringgründe"
+          ],
+          [
+            "Kunden erhalten zwei E-Mails zu abgebrochenen Warenkörben",
+            "Shopifys eigene E-Mails zu abgebrochenen Checkouts sind noch an",
+            "Shopify Admin: Apps > Messaging > Automations"
+          ],
+          [
+            "Tracking stoppte nach einem Redesign",
+            "Neues Theme ohne aktiviertes Klaviyo App Embed",
+            "Theme Editor > App embeds"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Auf Shopify kommt Klaviyos Onsite-Tracking vom Klaviyo App Embed in Ihrem Theme plus der Einstellung „Track behavioral events“ in Klaviyos Shopify-Integration. Wenn eines von beiden aus ist, hören Viewed Product- und Added to Cart-Ereignisse auf einzutreffen.",
+      "heading": "Tracking: das Klaviyo App Embed und Verhaltensereignisse",
+      "paragraphs": [
+        "Klaviyos Einrichtungsschritte, Stand September 2026: Gehen Sie in Klaviyo zu Integrations, wählen Sie Shopify und aktivieren Sie im Abschnitt Onsite tracking „Track behavioral events“. Klaviyo fordert Sie dann auf, das App Embed einzuschalten. Öffnen Sie in Shopifys Theme Editor die App embeds, schalten Sie Klaviyo ein und speichern Sie. Aktualisieren Sie zurück in Klaviyo und suchen Sie nach dem grünen Erfolgsbanner.",
+        "Klaviyos Hilfezentrum sagt, Added to Cart für Shopify wird über ein Shopify Server Pixel aktiviert, wenn „Track behavioral events“ aktiviert ist, und dass das Viewed Product-Tracking eingeschaltet wird, sobald das App Embed aktiviert ist und die Einstellung Viewed Product aktiviert ist.",
+        "Die häufigste Art, wie dies kaputtgeht, ist ein Theme-Wechsel. Laut Klaviyo müssen Sie das App Embed erneut aktivieren, wenn Sie ein brandneues Theme zu Ihrem Shop hinzugefügt haben. Ein Redesign, das letzten Monat live ging, ist ein Hauptverdächtiger für einen Browse-Abbandonment-Flow, der letzten Monat still wurde.",
+        "Einwilligung ist die andere Ursache. Klaviyo merkt an, dass es je nach Ihren Shopify-Einstellungen zum Kundendatenschutz Onsite-Ereignisse für Besucher in der EU, dem EWR, dem Vereinigten Königreich und der Schweiz möglicherweise nicht verfolgt, sofern sie keine Einwilligung gegeben haben. Wenn Ihre Flows für US-Käufer funktionieren, aber nicht für europäische, prüfen Sie das Cookie-Banner vor dem Flow.",
+        "Wenn Ihr Theme auch handeingefügten Klaviyo-Code aus einer älteren Installation enthält, vergleichen Sie ihn mit dem App Embed und entfernen Sie die alte Kopie auf einem duplizierten Theme. Unser Leitfaden zum [removing leftover Shopify app code](/blog/remove-leftover-shopify-app-code) führt sicher dadurch."
+      ]
+    },
+    {
+      "definition": "Klaviyo verfolgt das Browsen nur für „bekannte“ Browser: solche, die über ein Klaviyo-Formular, einen Klick aus einer Klaviyo-E-Mail oder SMS oder benutzerdefiniertes Tracking für eingeloggte Kunden identifiziert wurden. Ein Erstbesucher, der nie eine E-Mail teilt, ist für Browse- und Cart-Flows unsichtbar, egal wie viele Produkte er ansieht.",
+      "heading": "Identität: Warum anonyme Besucher nicht in Flows eintreten können",
+      "paragraphs": [
+        "Klaviyos Dokumentation zum Onsite-Tracking buchstabiert dies aus: Das Tracking deckt Browser ab, die durch eine dieser Aktionen identifiziert oder mit einem Cookie versehen wurden. Sein Leitfaden zur Fehlerbehebung fügt hinzu, dass Profile mit einer E-Mail-Adresse oder Telefonnummer identifiziert sein müssen, um in Flows einzutreten.",
+        "Deshalb erreicht ein Browse-Abbandonment-Flow nur einen Ausschnitt Ihres Traffics, und deshalb funktioniert das wie vorgesehen. Der Ausschnitt wächst, wenn mehr Besucher sich über Formulare anmelden oder von Ihren E-Mails durchklicken.",
+        "Started Checkout ist anders, weil der Checkout Kontaktdaten sammelt. Klaviyo sagt, das Ereignis löst aus, sobald der Kunde seine Kontaktinformationen ausgefüllt hat und zum Versandschritt weitergegangen ist oder die Seite neu geladen hat, je nach Integration, und dass Kontaktinformationen erforderlich sind, um ein Profil zu erstellen. Ein Käufer, der den Checkout öffnet und geht, bevor er eine E-Mail eingibt, löst ihn nicht aus.",
+        "Geräte zählen auch. Ein Käufer, der auf seinem Telefon identifiziert ist, ist auf seinem Laptop anonym, bis er dort ebenfalls identifiziert ist, also erscheint das Browsen auf dem zweiten Gerät nicht auf seinem Profil. Klaviyo warnt außerdem, dass, wenn eine E-Mail weitergeleitet wird und jemand anderes sie anklickt, dieses Gerät mit dem Profil des ursprünglichen Empfängers verknüpft wird."
+      ]
+    },
+    {
+      "bullets": [
+        "Lesen Sie jeden Filter laut als Satz vor und prüfen Sie, dass er sagt, was Sie meinen.",
+        "Nutzen Sie AND zwischen Ausschlüssen; nutzen Sie OR nur, wenn eine beliebige Bedingung qualifizieren sollte.",
+        "Nutzen Sie „since starting this flow“ für Kaufausschlüsse in Cart- und Browse-Flows.",
+        "Prüfen Sie Wiedereintrittsfenster dagegen, wie oft Sie erwarten, dass Menschen zurückkommen.",
+        "Suchen Sie nach Filtern, die aus einem anderen Flow kopiert wurden und nicht zu diesem passen.",
+        "Prüfen Sie Auslösefilter getrennt; sie gelten für das Ereignis, nicht für das Profil."
+      ],
+      "definition": "Auslösefilter entscheiden, welche Ereignisse den Flow starten; Flow-Filter entscheiden, welche Profile fortfahren dürfen. Filter, die Menschen ausschließen, brauchen AND-Verbinder, und Flow-Filter werden vor jeder Nachricht erneut geprüft.",
+      "heading": "Auslösefilter, Flow-Filter und AND-Logik",
+      "paragraphs": [
+        "Klaviyos Leitfaden zur Fehlerbehebung merkt an, dass Sie AND-Verbinder wollen, wenn Sie Menschen ausschließen, zum Beispiel mit „doesn't contain“, weil OR nur erfordert, dass eine Bedingung wahr ist. Eine Filtergruppe, die irrtümlich mit OR verbunden ist, kann alle durchlassen oder, kombiniert mit anderen Bedingungen, alle blockieren.",
+        "Der Standardfilter für abgebrochene Warenkörbe ist „Placed Order zero times since starting this flow“. Klaviyo prüft Profilfilter vor jeder E-Mail, also fällt jemand, der zwischen E-Mail eins und E-Mail zwei kauft, heraus. Vergleichen Sie das mit einem Filter wie „Placed Order zero times over all time“, der jeden früheren Kunden aus dem Flow ausschließen würde. Das ist ein leichter Ausrutscher im Filter Builder und ein häufiger Grund, warum ein Flow weit weniger Menschen erreicht als erwartet.",
+        "Wiedereintrittslimits funktionieren auf dieselbe Weise. Ein Filter wie „Has not been in this flow in the last 30 days“ ist sinnvoll, aber er bedeutet auch, dass der Käufer, der letzte Woche einen Warenkorb abgebrochen hat, den Flow diese Woche nicht erhält. Das ist der Filter, der seine Aufgabe tut, kein Fehler."
+      ]
+    },
+    {
+      "definition": "Wenn Profile in einen Flow eintreten, aber E-Mails nicht hinausgehen, öffnen Sie die Recipient activity der Nachricht und den Tab Skipped. Klaviyo listet einen Grund für jedes übersprungene Profil, von Smart Sending über fehlgeschlagene Filter bis zu unterdrückten Adressen.",
+      "heading": "Smart Sending, Ruhezeiten und Einwilligung",
+      "paragraphs": [
+        "Smart Sending begrenzt, wie viele Nachrichten jemand in einem festgelegten Zeitraum erhält. Stand September 2026 ist Klaviyos Standardfenster 16 Stunden für E-Mail und 24 Stunden für SMS. Es ist bei Flow-Nachrichten in vielen vorgefertigten Flows aktiviert und gilt nur für Marketingnachrichten; Klaviyo sagt, transaktionale Nachrichten werden nie übersprungen. Wenn ein Käufer heute Morgen eine Kampagne erhielt, kann die E-Mail zum abgebrochenen Warenkorb heute Nachmittag übersprungen werden.",
+        "Andere Überspringgründe, die Klaviyo listet, umfassen Fails Flow Filters, Fails Additional Filters, Missing Email, Person Suppressed (abgemeldet oder Hard Bounce) und, für SMS, Missing SMS Consent. SMS-Schritte können auch durch Einstellungen zu Ruhezeiten zurückgehalten werden, also wartet eine SMS, die „nie gesendet“ wurde, vielleicht einfach auf den Morgen.",
+        "Dass unterdrückte Profile übersprungen werden, ist das System, das Sie schützt. E-Mails zu abgebrochenen Warenkörben und Browse-E-Mails sind Marketingnachrichten, und nach der [CAN-SPAM guidance](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) der FTC muss kommerzielle E-Mail Empfängern sagen, wie sie sich abmelden können, und Abmeldungen innerhalb von 10 Arbeitstagen honorieren. Die FTC listet Strafen von bis zu $53,088 für jede E-Mail, die gegen das Gesetz verstößt (Stand September 2026)."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Für jede Flow-Behebung führen wir ein kurzes Testprotokoll: die verwendete Plus-Adresse, die Zeit jeder Aktion auf der Website, was auf dem Aktivitäts-Feed des Profils erschien und was die Recipient activity des Flows sagte. Wenn ein Test scheitert, zeigt das Protokoll, welche Ebene kaputtging, ob Tracking, Identität, Filter oder Versand, also beheben wir diese Ebene, statt den ganzen Flow neu zu bauen.",
+        "title": "Aus dem Studio"
+      },
+      "heading": "Shopify-Konflikte: native E-Mails zu abgebrochenen Checkouts und andere Apps",
+      "paragraphs": [
+        "Shopify kann seine eigenen E-Mails zu abgebrochenen Checkouts senden. Laut Shopifys Hilfezentrum zählt ein Checkout als abgebrochen, wenn er mehr als zehn Minuten unvollständig bleibt, nachdem der Kunde seine E-Mail angegeben hat, und die automatischen E-Mails werden in Apps > Messaging > Automations unter „Abandoned checkout emails by Shopify“ verwaltet.",
+        "Klaviyos Leitfaden zu abgebrochenen Warenkörben empfiehlt, alle Nachrichten zu abgebrochenen Warenkörben auszuschalten, die von Ihrer E-Commerce-Plattform gesendet werden, damit Kunden nur Nachrichten von Klaviyo erhalten. Wenn beide laufen, erhalten Kunden zwei Erinnerungen für denselben Warenkorb, und es wird schwer zu sagen, welche Nachricht den Verkauf tatsächlich zurückgewonnen hat.",
+        "Prüfen Sie auch andere Absender: ältere E-Mail- oder SMS-Apps, die Sie ausprobiert und nie deinstalliert haben, und Bewertungs- oder Treue-Apps, die ihre eigenen E-Mails nach dem Kauf senden. Ein Verantwortlicher pro Nachrichtentyp hält sowohl das Kundenerlebnis als auch Ihre Berichterstattung sauber."
+      ]
+    },
+    {
+      "bullets": [
+        "Öffnen Sie ein neues privates Fenster.",
+        "Laden Sie die Startseite mit ?utm_email=your+testN@yourdomain.com.",
+        "Sehen Sie sich ein Produkt an, fügen Sie es zum Warenkorb hinzu und starten Sie den Checkout mit derselben Adresse.",
+        "Suchen Sie die Adresse in Klaviyo und prüfen Sie jedes Ereignis auf dem Aktivitäts-Feed des Profils.",
+        "Öffnen Sie die Recipient activity des Flows und bestätigen Sie, dass das Profil geplant ist, nicht übersprungen.",
+        "Schreiben Sie die Zeit jedes Schritts in Ihr Testprotokoll."
+      ],
+      "heading": "Testen ohne Raten: Cookie-basierte Tests",
+      "paragraphs": [
+        "Klaviyos eigener Test für das Shopify-Tracking nutzt einen URL-Parameter, um Ihren Browser zu identifizieren. Fügen Sie ?utm_email= gefolgt von einer Testadresse ans Ende Ihrer Startseiten-URL hinzu, laden Sie die Seite neu, besuchen Sie eine Produktseite, dann suchen Sie nach dieser E-Mail in Klaviyo und prüfen Sie, dass Active on Site und Viewed Product erscheinen. Fügen Sie für Added to Cart ein vorrätiges Produkt zum Warenkorb hinzu und suchen Sie nach dem Ereignis auf demselben Profil.",
+        "Nutzen Sie für jeden Durchlauf ein frisches privates Fenster und eine neue Plus-Adresse (zum Beispiel yourname+cart3@yourdomain.com), damit ein altes Cookie oder ein früherer Test das Ergebnis nicht trübt. Denken Sie daran, dass Ihre eigenen Filter auch für Testprofile gelten: Ein Filter „re-entry in the last 30 days“ wird Ihren zweiten Test mit derselben Adresse blockieren.",
+        "Sobald Ereignisse eintreffen, folgen Sie dem Profil in den Flow. Die Recipient activity des Flows zeigt, ob das Profil geplant ist, auf eine Zeitverzögerung wartet oder übersprungen wurde und warum. Wenn eine Nachricht seltsam gerendert wird, öffnen Sie sie im Flow Editor, klicken Sie auf Preview & test und wählen Sie ein aktuelles Ereignis und Profil. Die E-Mail mit echten Ereignisdaten zu sehen fängt defekte Produktblöcke und Personalisierung ab, bevor Kunden sie sehen."
+      ]
+    },
+    {
+      "heading": "Hinweise Flow für Flow",
+      "paragraphs": [
+        "Jeder gängige Shopify-Flow hat seine eigene Schwachstelle. Hier schauen Sie zuerst."
+      ],
+      "subsections": [
+        {
+          "heading": "Willkommens-Flow",
+          "paragraphs": [
+            "Willkommens-Flows werden meist ausgelöst, wenn jemand einer Liste beitritt, also bestätigen Sie zuerst, dass Ihr Anmeldeformular Menschen zu derselben Liste hinzufügt, durch die der Flow ausgelöst wird. Formulare und Flows können nach einem Redesign oder einem neuen Popup auseinanderdriften. Wenn die Liste Double Opt-in nutzt, fügt Klaviyo Menschen erst hinzu, sobald sie bestätigen, also tritt jemand, der die Bestätigungs-E-Mail ignoriert, nie der Liste bei und nie in den Flow ein."
+          ]
+        },
+        {
+          "heading": "Abgebrochener Warenkorb: Started Checkout vs. Added to Cart",
+          "paragraphs": [
+            "Klaviyos Standard-Flow für abgebrochene Warenkörbe wird durch Started Checkout ausgelöst, der die Kontaktdaten des Käufers aus dem Checkout braucht. Klaviyo bietet außerdem einen Added to Cart-Flow für Shopify an, der Menschen erreicht, die Artikel hinzugefügt, aber nie den Checkout gestartet haben; er braucht das App Embed und „Track behavioral events“. Wenn Ihr Started Checkout-Flow gesund, aber klein ist, ist die Added to Cart-Version oft die fehlende Zielgruppe. Behalten Sie den Filter „Placed Order zero times since starting this flow“ auf beiden."
+          ]
+        },
+        {
+          "heading": "Browse-Abbruch",
+          "paragraphs": [
+            "Browse-Abbruch wird durch Viewed Product ausgelöst, also hängt er vollständig vom Onsite-Tracking und von identifizierten Browsern ab. Klaviyos Einrichtungsleitfaden empfiehlt Filter für „Placed Order zero times since starting this flow“ und „Started Checkout zero times since starting this flow“, damit er nicht mit Ihrem Cart-Flow konkurriert."
+          ]
+        },
+        {
+          "heading": "Nach dem Kauf und Nachschub",
+          "paragraphs": [
+            "Diese werden durch Placed Order ausgelöst, der aus der Shopify-Integration kommt statt aus dem Onsite-Tracking. Wenn sie stoppen, prüfen Sie zuerst die Metrik Placed Order, dann alle Produktfilter: Ein umbenanntes Produkt oder eine neue Variante kann außerhalb eines Filters fallen, der für das alte geschrieben wurde. Klaviyos Leitfaden für Nachschub schlägt vor, die erste Erinnerung auf den Nutzungszyklus des Produkts abzustimmen, zum Beispiel 25 Tage für einen 30-Tage-Vorrat."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wenn es tiefer geht: Headless Storefronts und Checkout-Änderungen",
+      "paragraphs": [
+        "Klaviyos Shopify Onsite-Tracking läuft über das Theme App Embed. Eine Headless Storefront nutzt kein Shopify-Theme, also lädt das Embed dort nie, und das Tracking muss in den eigenen Code der Storefront gebaut werden. Wenn Sie einen Umzug planen, budgetieren Sie dafür; unser [headless Shopify guide](/blog/headless-shopify-commerce-guide) deckt ab, was sich sonst noch ändert.",
+        "Wenn sich das Bestell-Tracking in Ihrer Analytik oder Ihren Werbeplattformen um Shopifys Frist vom 26. August 2026 für die neuen Thank you- und Order status-Seiten geändert hat, ist das ein separates Problem von Klaviyos Integration. Unser Leitfaden zum [fixing Shopify tracking after Additional Scripts](/blog/shopify-additional-scripts-removed-tracking-fix) deckt es ab.",
+        "Wenn Sie ein zweites Paar Augen möchten, prüft das [social media and email team](/services/social-media-and-email) bei Pixel2Tech Klaviyo-Flows auf dieselbe Weise wie dieser Artikel: Metrik, Identität, Filter, Versand, Konflikte, in dieser Reihenfolge."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/12278373016603",
+      "label": "Klaviyo Help Center: Troubleshooting a metric-triggered flow"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/4425956184731",
+      "label": "Klaviyo Help Center: How to enable onsite tracking for Shopify"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115005076767",
+      "label": "Klaviyo Help Center: Getting started with onsite tracking"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779411",
+      "label": "Klaviyo Help Center: How to create an abandoned cart flow"
+    },
+    {
+      "href": "https://help.klaviyo.com/hc/en-us/articles/115002779311",
+      "label": "Klaviyo Help Center: Understanding Smart Sending"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/orders/abandoned-checkouts",
+      "label": "Shopify Help Center: Abandoned checkouts"
+    }
+  ],
+  "title": "Klaviyo-Flow löst auf Shopify nicht aus? Eine Checkliste zur Behebung",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

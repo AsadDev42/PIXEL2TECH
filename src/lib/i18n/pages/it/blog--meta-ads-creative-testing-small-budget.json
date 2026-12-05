@@ -1,0 +1,317 @@
+{
+  "cta": {
+    "body": "Inviaci i risultati Meta dell'ultimo mese e alcuni dei tuoi annunci. Ti diremo quali concept meritano iterazioni, quali tagliare e cosa definire nel brief successivo, e possiamo produrre il prossimo lotto se vuoi l'aiuto.",
+    "title": "Vuoi un secondo paio di occhi sui tuoi test pubblicitari?"
+  },
+  "description": "Un sistema snello di test creativi Meta per piccoli budget: concept vs variazioni, hook e hold rate, letture a 7 giorni e quando eliminare, mantenere o iterare un annuncio.",
+  "faqs": [
+    {
+      "a": "Punta a una spesa sufficiente per raggiungere circa 50 eventi di ottimizzazione a settimana nel set di annunci di test, perché Meta dice che i set di annunci di solito escono dall'apprendimento dopo circa 50 risultati in una settimana. Moltiplica il tuo costo target per risultato per 50. Se è fuori portata, testa meno concept, ottimizza per un evento precedente come l'aggiunta al carrello, o tratta i risultati come direzionali.",
+      "q": "Quanto budget serve per testare le creatività pubblicitarie Meta?"
+    },
+    {
+      "a": "Meta non pubblica un numero fisso, ma la sua guida alla fase di apprendimento avverte che alti volumi di annunci significano che il sistema impara meno su ogni annuncio. La sua funzione di test creativo consente da due a cinque annunci di test. Con un piccolo budget, da tre a cinque concept genuinamente diversi per set di annunci è un tetto sensato, con nuove iterazioni che sostituiscono i perdenti ogni settimana.",
+      "q": "Quante creatività dovrebbero andare in un set di annunci?"
+    },
+    {
+      "a": "Almeno sette giorni. Le best practice di Meta per i test A/B definiscono sette giorni il minimo per risultati affidabili e limitano i test a 30 giorni. Se i tuoi clienti di solito impiegano più di una settimana per comprare, esegui il test più a lungo in modo che le conversioni tipiche abbiano tempo di avvenire. Evita di giudicare o modificare annunci nei primi giorni.",
+      "q": "Quanto dovrebbe durare un test creativo su Meta?"
+    },
+    {
+      "a": "Non c'è un benchmark ufficiale, perché l'hook rate non è una metrica Meta. La maggior parte dei team lo calcola come riproduzioni video di 3 secondi divise per le impressioni. Il confronto utile è con il tuo account: annota l'intervallo tipico dei tuoi ultimi 20 circa annunci video, e tratta i nuovi annunci ben sotto quell'intervallo come problemi di hook da correggere nel primo secondo.",
+      "q": "Qual è un buon hook rate per gli annunci video Meta?"
+    },
+    {
+      "a": "Un brief di una pagina dovrebbe includere un nome e un codice del concept, il pubblico e la sua fase di consapevolezza, l'ipotesi del hook, la promessa centrale, la prova, formato e collocamenti, elementi obbligatori come divulgazioni e affermazioni vietate, e la metrica e la regola di eliminazione che userai per giudicarlo. Scrivere prima l'ipotesi rende ogni risultato una lezione riutilizzabile.",
+      "q": "Cosa dovrebbe includere un brief per creatività pubblicitarie?"
+    }
+  ],
+  "heading": "Test creativi Meta Ads con un piccolo budget dopo Andromeda",
+  "internalLinks": [
+    { "label": "Annunci UGC per marchi Shopify", "to": "/blog/ugc-ads-for-shopify-brands" },
+    {
+      "label": "Creatività pubblicitarie per marchi beauty",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    { "label": "Guida ai video di prodotto Shopify", "to": "/blog/shopify-product-video-guide" },
+    {
+      "label": "Creatività white label per agenzie",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    { "label": "Montaggio video e annunci", "to": "/services/video-editing-and-ads" }
+  ],
+  "intro": "Un sistema snello di test creativi Meta per piccoli budget: concept vs variazioni, hook e hold rate, letture a 7 giorni e quando eliminare, mantenere o iterare un annuncio.",
+  "keyTakeaways": [
+    "Con un piccolo budget, testa alcuni concept genuinamente diversi in una volta, non decine di piccole variazioni. Il sistema di recupero di Meta sceglie da un enorme pool di annunci, e i quasi duplicati gli danno poco tra cui scegliere.",
+    "Leggi i test su almeno 7 giorni di dati. La guida di Meta ai test A/B definisce 7 giorni il minimo per risultati affidabili, e i set di annunci di solito escono dalla fase di apprendimento dopo circa 50 risultati in una settimana.",
+    "Usa hook rate (riproduzioni di 3 secondi divise per le impressioni) e hold rate (ThruPlays divise per le riproduzioni di 3 secondi) per scoprire quale parte di un video sta fallendo, poi correggi quella parte in un nuovo annuncio.",
+    "Elimina gli annunci che spendono senza convertire, mantieni intatti i vincitori e itera quando una fase è forte e un'altra è debole. Modificare un annuncio live può resettare l'apprendimento.",
+    "Una cadenza sostenibile per un piccolo team è un nuovo concept e due o tre iterazioni a settimana, ruotati tra statici, video in stile UGC, video del fondatore e demo di prodotto."
+  ],
+  "keywords": [
+    "meta ads creative testing small budget",
+    "facebook ad creative testing framework",
+    "meta andromeda creative diversity",
+    "hook rate vs hold rate",
+    "how many creatives per ad set meta",
+    "meta ads creative brief",
+    "meta ads creative fatigue"
+  ],
+  "kind": "article",
+  "nav": "Test creativi Meta Ads con un piccolo budget dopo Andromeda",
+  "path": "/blog/meta-ads-creative-testing-small-budget",
+  "sections": [
+    {
+      "definition": "Testa da tre a cinque concept genuinamente diversi in un set di annunci, dai a ogni test almeno sette giorni e giudicali sul costo per risultato più due diagnostiche video: hook rate e hold rate. Mantieni intatti i vincitori, taglia gli annunci che spendono senza convertire e trasforma i vincitori parziali in nuove iterazioni invece di modificarli.",
+      "heading": "Come dovresti testare le creatività Meta Ads con un piccolo budget?",
+      "paragraphs": [
+        "I test con piccoli budget falliscono per un motivo prevedibile: il denaro viene diviso tra troppi annunci, e nessuno di essi raccoglie abbastanza risultati da significare qualcosa. La soluzione è meno annunci, più diversi, letti su un'intera settimana.",
+        "L'erogazione degli annunci di Meta è cambiata in un modo che supporta questo. Nel dicembre 2024, il team di ingegneria di Meta ha descritto [Andromeda](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/), il sistema di recupero che restringe decine di milioni di annunci candidati a poche migliaia pertinenti prima della classifica. Meta ha riportato un miglioramento del recall del 6% e un miglioramento della qualità degli annunci dell'8% su segmenti selezionati.",
+        "La lettura pratica per gli inserzionisti: il sistema è costruito per abbinare annunci diversi a persone diverse. Dieci versioni della stessa idea con un nuovo titolo gli danno ben poco tra cui scegliere. Tre concept che parlano a acquirenti, problemi o momenti diversi gli danno opzioni reali."
+      ]
+    },
+    {
+      "bullets": [
+        "Concept: un nuovo angolo o formato. Esempio: una fondatrice che spiega perché ha costruito il prodotto vs un cliente che lo apre vs una demo fianco a fianco contro il vecchio modo.",
+        "Variazione: lo stesso concept con un elemento scambiato, come una diversa prima riga, miniatura o invito all'azione. Utile una volta che un concept si è dimostrato, per lo più sprecata prima.",
+        "Iterazione: un nuovo annuncio che mantiene ciò che ha funzionato e ricostruisce ciò che non ha funzionato. Se un video aggancia le persone ma le perde al secondo otto, l'iterazione mantiene il hook e rimonta il corpo."
+      ],
+      "definition": "Un concept è un'idea distinta (angolo, pubblico, formato); una variazione cambia un elemento di superficie di un concept; un'iterazione è un nuovo annuncio costruito per correggere la fase debole di un concept che ha funzionato in parte.",
+      "heading": "Concept vs variazione vs iterazione: qual è la differenza?",
+      "paragraphs": [
+        "I team litigano sui risultati dei test perché non hanno mai concordato cosa stavano testando. Questi tre termini mantengono brief, montaggio e report sulla stessa pagina.",
+        "La guida di Meta stessa indica la stessa direzione. Quando un annuncio si affatica, la sua [pagina di assistenza sulla fatica creativa](https://www.facebook.com/business/help/1346816142327858) raccomanda una nuova immagine o un nuovo video materialmente diverso dall'originale. Jon Loomer, scrivendo sulla [funzione di test creativo di Meta](https://www.jonloomer.com/meta-creative-testing/), fa la stessa osservazione: differenze sottili di testo o creatività tendono a produrre risultati che non puoi separare dalla casualità."
+      ],
+      "subsections": [
+        {
+          "heading": "Come può apparire un primo round di concept",
+          "paragraphs": [
+            "Diciamo che vendi un kit per sopracciglia. Un primo round utile testa tre concept, ciascuno mirato a un diverso motivo per comprare: un creator che mostra una rapida routine mattutina per qualcuno a corto di tempo, una demo in primo piano per qualcuno che ha provato le matite e ha rinunciato, e una fondatrice che spiega il problema che ha costruito il prodotto per risolvere. Stesso prodotto, tre acquirenti diversi.",
+            "È vicino a come approcciamo la creatività Meta per MADLUVV, un marchio USA di sopracciglia: video problema-e-soluzione costruiti da hook in stile creator, clip di applicazione in primo piano e brevi demo di prodotto. Le variazioni arrivano dopo, una volta che un concept se le è guadagnate."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Abbastanza perché il set di annunci raggiunga circa 50 eventi di ottimizzazione in una settimana, che è quando Meta dice che i set di annunci di solito escono dalla fase di apprendimento. Moltiplica il tuo costo target per risultato per 50 per ottenere un budget di test settimanale.",
+      "heading": "Quanto budget serve per testare le creatività Meta Ads?",
+      "paragraphs": [
+        "La [documentazione sulla fase di apprendimento](https://www.facebook.com/business/help/112167992830700) di Meta dice che i set di annunci escono dall'apprendimento una volta che l'erogazione è stabile, cosa che di solito avviene dopo circa 50 risultati nella settimana successiva all'ultima modifica significativa. Avverte anche contro alti volumi di annunci e budget irrealisticamente piccoli, perché il sistema impara meno su ogni annuncio quando la spesa è distribuita sottilmente.",
+        "Questo ti dà una matematica semplice. La tabella qui sotto è un esempio illustrativo, non un benchmark: inserisci il tuo costo target per risultato.",
+        "Se la matematica dice che ti servono $180 al giorno e ne hai $50, hai tre opzioni oneste. Testa meno concept alla volta. Ottimizza per un evento precedente, come l'aggiunta al carrello, che puoi raggiungere 50 volte a settimana. O accetta che il test è direzionale, e conferma i vincitori con dati di acquisto su una finestra più lunga."
+      ],
+      "table": {
+        "caption": "Budget di test settimanali illustrativi usando la linea guida dei 50 risultati a settimana (i tuoi numeri differiranno)",
+        "headers": [
+          "Costo target per risultato",
+          "50 risultati a settimana",
+          "Budget giornaliero appross.",
+          "Cosa significa"
+        ],
+        "rows": [
+          [
+            "$10 (es. aggiunta al carrello)",
+            "$500",
+            "Circa $71",
+            "Raggiungibile per molti piccoli negozi"
+          ],
+          ["$25 (es. acquisto a basso prezzo)", "$1,250", "Circa $179", "Testa 3 concept, non 8"],
+          [
+            "$60 (es. acquisto a prezzo più alto)",
+            "$3,000",
+            "Circa $429",
+            "Ottimizza prima nel funnel o leggi i risultati in modo direzionale"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Nome e codice del concept, come C07-founder-origin, in modo che i nomi degli annunci in Ads Manager rimandino al brief.",
+        "Pubblico e fase di consapevolezza: chi non ha mai sentito parlare di te vs chi ha visitato e non ha comprato.",
+        "Ipotesi del hook: la prima riga o il primo fotogramma, e perché dovrebbe fermare questa persona.",
+        "Promessa centrale: un beneficio, dichiarato con le parole del cliente.",
+        "Prova: demo, recensione, prima-e-dopo (dove la norma lo consente), garanzia o numero che puoi sostenere.",
+        "Formato e collocamenti: video 9:16 per Reels e Stories, 4:5 per Feed, o uno statico.",
+        "Elementi obbligatori: divulgazioni legali, affermazioni che non puoi fare, elementi di marca, termini dell'offerta.",
+        "Metrica di successo e regola di eliminazione, scritte prima del lancio."
+      ],
+      "definition": "Un brief creativo dovrebbe stare in una pagina e dichiarare l'ipotesi prima che chiunque filmi: a chi è rivolto l'annuncio, quale hook dovrebbe fermarli, quale prova sostiene l'affermazione e cosa l'annuncio deve includere.",
+      "heading": "Un brief di una pagina per ogni concept",
+      "paragraphs": [
+        "Un brief è ciò che trasforma un risultato di test in una lezione. Senza di esso, un annuncio vincente non ti dice nulla di riutilizzabile, perché nessuno ha scritto perché ci si aspettava che vincesse.",
+        "Se lavori con creator esterni, la nostra guida agli [annunci UGC per marchi Shopify](/blog/ugc-ads-for-shopify-brands) copre la versione creator di questo brief e i diritti di utilizzo da concordare.",
+        "Mantieni il brief abbastanza breve che un creator, montatore o freelance lo legga tutto. Questi campi funzionano allo stesso modo per riprese in studio, UGC e statici:"
+      ]
+    },
+    {
+      "definition": "L'hook rate è le riproduzioni video di 3 secondi divise per le impressioni; l'hold rate è i ThruPlays divisi per le riproduzioni di 3 secondi. Nessuno dei due è una metrica ufficiale Meta, ma entrambi sono costruiti da metriche che Meta riporta.",
+      "heading": "Leggere i numeri: hook rate, hold rate, CTR e CPA",
+      "paragraphs": [
+        "La [pagina sulle metriche degli annunci video](https://www.facebook.com/business/help/1792720544284355) di Meta definisce gli input. Una riproduzione video di 3 secondi conta le riproduzioni di almeno tre secondi. Un ThruPlay conta le riproduzioni fino al completamento o per almeno 15 secondi. Puoi aggiungere entrambi come colonne personalizzate e calcolare i rapporti in un foglio di calcolo o come metriche personalizzate.",
+        "Le definizioni di hook e hold rate variano tra i team, quindi scegline una e usala ovunque. Confronta ogni annuncio con la storia del tuo account, non con un benchmark della nicchia di qualcun altro. Meta non pubblica un hook rate target.",
+        "Il valore di questi rapporti è la diagnosi. Ogni numero debole indica una modifica diversa.",
+        "Gli statici non hanno un hook rate, quindi leggili su tasso di clic e costo per risultato, e tratta l'immagine e la prima riga di testo come il hook. Se un concept statico vince, spesso vale la pena trasformarlo in un breve video, perché l'angolo è già stato dimostrato."
+      ],
+      "table": {
+        "caption": "Quale metrica è debole, cosa significa di solito e la modifica da provare",
+        "headers": [
+          "Segnale debole",
+          "Problema probabile",
+          "Modifica da provare nella prossima iterazione"
+        ],
+        "rows": [
+          [
+            "Hook rate basso",
+            "Il primo secondo non ferma lo scroll",
+            "Apri sul risultato o sul problema, metti una riga di testo in grassetto sul primo fotogramma, taglia le intro con logo"
+          ],
+          [
+            "Buon hook, hold rate basso",
+            "La promessa arriva ma il corpo non la mantiene",
+            "Sposta la prova prima, taglia i tempi morti, stringi il ritmo, aggiungi sottotitoli"
+          ],
+          [
+            "Buon hold, tasso di clic basso",
+            "Le persone guardano ma non vedono un motivo per agire ora",
+            "Rendi esplicita l'offerta, mostra prezzo o pacchetto, affina l'invito all'azione"
+          ],
+          [
+            "Buon tasso di clic, costo per risultato alto",
+            "L'annuncio e la pagina di destinazione raccontano storie diverse",
+            "Abbina la pagina di prodotto alla promessa dell'annuncio, controlla velocità della pagina e offerta"
+          ],
+          [
+            "Costo per risultato in aumento mentre la frequenza sale",
+            "Il pubblico lo ha visto troppo spesso",
+            "Lancia un nuovo concept piuttosto che un'altra variazione"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Eliminare: dopo 7 giorni, l'annuncio ha speso circa il doppio del tuo costo target per risultato senza conversioni, e il suo hook rate si trova sotto l'intervallo abituale del tuo account.",
+        "Mantenere: il costo per risultato è pari o sotto il target su un volume significativo. Lascialo stare. Nessun nuovo titolo, nessun salto di budget, nessuna miniatura scambiata.",
+        "Iterare: una fase è chiaramente forte (hook, hold o tasso di clic) e un'altra è chiaramente debole. Definisci nel brief un nuovo annuncio che mantiene la parte forte e ricostruisce quella debole.",
+        "Ritestare: i risultati sono vicini e il volume è basso. Eseguilo di nuovo con una pianificazione più lunga invece di scegliere un vincitore a testa o croce."
+      ],
+      "heading": "Eliminare, mantenere o iterare: semplici regole decisionali",
+      "paragraphs": [
+        "Il vincolo chiave viene da Meta: la sua pagina sulla fase di apprendimento sconsiglia di modificare durante l'apprendimento, perché le modifiche significative lo resettano. Ecco perché le iterazioni escono come nuovi annunci, non come modifiche a quelli in esecuzione.",
+        "Scrivi le regole decisionali prima del lancio, in modo che un brutto martedì non si trasformi in una modifica da panico. Queste sono le regole iniziali che usiamo con piccoli budget; regola le soglie in base ai tuoi margini:"
+      ]
+    },
+    {
+      "definition": "La fatica creativa è quando un pubblico ha visto la stessa creatività troppo spesso e il costo per risultato sale. Meta la segnala nella colonna Delivery per i set di annunci idonei.",
+      "heading": "Come individui la fatica creativa su Meta?",
+      "paragraphs": [
+        "La pagina di Meta sulla fatica creativa, controllata a settembre 2026, spiega le etichette. Un set di annunci mostra Creative limited quando il costo per risultato è più alto dei tuoi annunci passati ma meno del doppio, e Creative fatigue quando è almeno il doppio. La funzione copre solo set di annunci con una singola creatività, e alcuni tipi di annunci, come gli annunci catalogo Advantage+ e la creatività dinamica, sono esclusi.",
+        "Per i set di annunci con più annunci, osserva insieme tre righe: frequenza in aumento, tasso di clic in calo settimana dopo settimana e costo per risultato in salita. Una di queste da sola può essere rumore. Tutte e tre insieme di solito significano che il concept ha bisogno di una sostituzione, non di un ritocco.",
+        "I suggerimenti di Meta stessa includono creare un nuovo annuncio materialmente diverso, espandere il pubblico o provare Advantage+ creative, che genera variazioni da una singola immagine o video. La sua nota che mantenere attivo l'annuncio originale può comunque massimizzare i risultati vale la pena ricordarla prima di mettere in pausa un vincitore in rallentamento."
+      ]
+    },
+    {
+      "bullets": [
+        "Lunedì: rivedi i risultati a 7 giorni della settimana scorsa, decidi eliminare, mantenere o iterare, e scrivi i brief.",
+        "Martedì e mercoledì: gira o reperisci filmati, progetta statici, taglia i primi montaggi.",
+        "Giovedì: revisione interna rispetto al brief e agli elementi obbligatori, poi esportazioni finali in 9:16 e 4:5.",
+        "Venerdì: lancia un nuovo concept e due o tre iterazioni nel set di annunci di test."
+      ],
+      "callout": {
+        "body": "Nomina ogni file e annuncio con lo stesso codice: concept, hook, formato e versione, come C07-H2-UGC-v3. Quando un cliente chiede perché un annuncio ha vinto, possiamo estrarre brief, filmati grezzi e note di montaggio in un minuto. Ferma anche l'errore di reportistica più comune che vediamo: due annunci diversi con lo stesso nome in Ads Manager.",
+        "title": "Dallo studio"
+      },
+      "heading": "Una cadenza di produzione settimanale che un piccolo team può sostenere",
+      "paragraphs": [
+        "I test funzionano solo se continua ad arrivare nuova creatività. Una cadenza che puoi mantenere per sei mesi batte un'esplosione di venti annunci seguita dal silenzio.",
+        "Ruota i formati in modo che l'account abbia sempre un mix: uno statico, un video in stile UGC, un video del fondatore o del team e una demo di prodotto. Formati diversi raggiungono persone diverse, e un formato che si stanca in un mese spesso funziona di nuovo in seguito con un nuovo angolo. Per filmati lato negozio che puoi riutilizzare, vedi la nostra [guida ai video di prodotto Shopify](/blog/shopify-product-video-guide).",
+        "Ecco un ritmo settimanale illustrativo per un marchio con un account pubblicitario e un team snello. Presuppone che una persona sia responsabile del brief e dei numeri, e che un montatore o uno studio gestisca la produzione:"
+      ]
+    },
+    {
+      "heading": "Lo strumento di test creativo di Meta vs test A/B vs test dentro un set di annunci",
+      "paragraphs": [
+        "Meta ti dà più di un modo per testare, e rispondono a domande diverse. Le [best practice per i test A/B](https://www.facebook.com/business/help/290009911394576) di Meta raccomandano un minimo di 7 giorni, consentono un massimo di 30 e consigliano di testare una variabile alla volta. Meta scoraggia anche i test informali, come accendere e spegnere i set di annunci a mano.",
+        "La funzione di test creativo che Jon Loomer ha illustrato nel 2025 si trova nel mezzo. Crei da due a cinque annunci di test da un annuncio esistente, metti da parte parte del budget (Meta suggerisce non più del 20%), e Meta spende in modo uniforme tra essi per la finestra di test, che nel suo test era predefinita a 7 giorni. Richiede la strategia di offerta Highest Volume, e i risultati appaiono nella sezione Experiments."
+      ],
+      "table": {
+        "caption": "Quale metodo di test Meta si adatta a quale domanda (a settembre 2026)",
+        "headers": ["Metodo", "Ideale per", "Compromesso"],
+        "rows": [
+          [
+            "Funzione di test creativo",
+            "Confrontare da 2 a 5 nuovi concept con spesa uniforme",
+            "Testa duplicati, non annunci esistenti; richiede l'offerta Highest Volume"
+          ],
+          [
+            "Test A/B (Ads Manager o Experiments)",
+            "Confronti puliti di una variabile con pubblici divisi",
+            "Più lento, e ogni versione ha bisogno di abbastanza budget da sola"
+          ],
+          [
+            "Diversi annunci in un set di annunci",
+            "Test economici e continui in cui Meta sceglie i vincitori",
+            "La spesa si concentra presto, quindi i perdenti potrebbero non ricevere mai una lettura equa"
+          ],
+          [
+            "Advantage+ creative",
+            "Lasciare che Meta generi variazioni di un asset dimostrato",
+            "Ti dice poco su quale idea ha funzionato; limitato a certi obiettivi"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Testare colori dei pulsanti e scambi di titoli di una parola prima che qualsiasi concept si sia dimostrato.",
+        "Dividere un piccolo budget tra molti set di annunci. Meta nota che combinare set di annunci simili combina anche ciò che il sistema impara.",
+        "Dichiarare un vincitore dopo due giorni. Meta dice che test più brevi di 7 giorni possono produrre risultati inconcludenti.",
+        "Modificare l'annuncio vincente per spremerne di più. Modifiche significative possono rimandarlo in apprendimento.",
+        "Giudicare gli annunci video solo sul costo per clic, senza guardare dove gli spettatori abbandonano.",
+        "Eseguire annunci quasi identici da creator diversi e chiamarla diversità creativa."
+      ],
+      "heading": "Errori comuni che sprecano piccoli budget di test",
+      "paragraphs": [
+        "La maggior parte dei budget di test sprecati che rivediamo proviene da una manciata di abitudini. Nessuna di esse ha bisogno di nuovi strumenti per essere corretta:"
+      ],
+      "subsections": [
+        {
+          "heading": "Ricevere aiuto con la produzione",
+          "paragraphs": [
+            "Se preferisci delegare la produzione e mantenere in casa le decisioni sui test, il nostro [team di montaggio video e creatività pubblicitarie](/services/video-editing-and-ads) lavora su brief come quello sopra. Le agenzie che gestiscono diversi account pubblicitari possono leggere come gestiamo la [creatività white label per agenzie](/blog/white-label-creative-for-agencies)."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/",
+      "label": "Meta Engineering: Meta Andromeda, the ads retrieval engine (Dec 2024)"
+    },
+    {
+      "href": "https://www.facebook.com/business/help/112167992830700",
+      "label": "Meta Business Help Center: About the learning phase"
+    },
+    {
+      "href": "https://www.facebook.com/business/help/290009911394576",
+      "label": "Meta Business Help Center: Best practices for A/B testing"
+    },
+    {
+      "href": "https://www.facebook.com/business/help/1346816142327858",
+      "label": "Meta Business Help Center: Creative fatigue recommendations in Ads Manager"
+    },
+    {
+      "href": "https://www.facebook.com/business/help/1792720544284355",
+      "label": "Meta Business Help Center: About video ad metrics"
+    },
+    {
+      "href": "https://www.jonloomer.com/meta-creative-testing/",
+      "label": "Jon Loomer: Meta's creative testing tool, setup and results"
+    }
+  ],
+  "title": "Test creativi Meta Ads con un piccolo budget dopo Andromeda",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
