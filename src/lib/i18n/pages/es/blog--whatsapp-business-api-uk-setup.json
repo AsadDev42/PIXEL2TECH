@@ -1,0 +1,238 @@
+{
+  "nav": "Lista de comprobación de la API de WhatsApp Business en Reino Unido: configuración, consentimiento y precios",
+  "title": "API de WhatsApp Business en Reino Unido: configuración, consentimiento y precios",
+  "description": "Usa esta lista de comprobación de la API de WhatsApp Business en Reino Unido para ver quién la necesita, cómo obtener acceso, las reglas de número y nombre, el consentimiento según el RGPD británico y PECR, y cómo funcionan los precios.",
+  "keyTakeaways": [
+    "Quédate con la app gratuita de WhatsApp Business mientras una o dos personas responden desde un teléfono, y pasa a la API cuando necesites varios agentes, mensajes automatizados o una conexión con un CRM.",
+    "Llegas a la API a través de un portafolio empresarial de Meta y una cuenta de WhatsApp Business, y luego la conectas a la Cloud API de Meta tú mismo o a través de un socio de Meta.",
+    "Usa un número propiedad de la empresa que pueda recibir un código por SMS o llamada de voz, y elige un nombre visible que coincida con el nombre comercial de tu sitio web.",
+    "Según el RGPD británico y PECR, recoge un opt-in claro de WhatsApp, guarda un registro de él y firma un acuerdo de tratamiento de datos con cualquier proveedor que gestione tus mensajes.",
+    "Meta cobra por mensaje entregado según la categoría y el código de país del destinatario, y sus tarifas cambian, así que consulta la página oficial de precios de Meta antes de presupuestar."
+  ],
+  "sections": [
+    {
+      "heading": "Quién en Reino Unido necesita la API y quién puede quedarse con la app gratuita",
+      "paragraphs": [
+        "La mayoría de las empresas británicas empiezan con la app gratuita de WhatsApp Business en un teléfono. Funciona bien mientras el propietario o un miembro del equipo responde a cada chat. La API de WhatsApp Business es la versión para software. Tu CRM, tu helpdesk, tu tienda en línea o la bandeja compartida de un proveedor envía y recibe los mensajes, así que varias personas y flujos automatizados pueden trabajar con un solo número. Esta lista de comprobación de la API de WhatsApp Business en Reino Unido cubre quién la necesita, cómo obtener acceso, las reglas de número y nombre, las reglas de consentimiento que se aplican en Reino Unido y cómo funcionan las categorías de precios de Meta.",
+        "La app basta cuando el volumen de mensajes es bajo, las respuestas vienen de una o dos personas y nada tiene que ocurrir automáticamente. La API tiene sentido cuando cualquiera de estas cosas se vuelve cierta:"
+      ],
+      "bullets": [
+        "Varios empleados necesitan responder al mismo número sin pasarse un teléfono.",
+        "Quieres que las confirmaciones de pedido, los recordatorios de reserva o las actualizaciones de entrega salgan cuando ocurre algo en tu tienda o sistema de reservas.",
+        "Quieres que tu CRM registre cada conversación en la ficha del cliente.",
+        "Quieres que un chatbot responda a preguntas repetidas y pase la conversación a una persona.",
+        "Tu equipo pierde consultas porque los mensajes llegan a demasiados sitios a la vez."
+      ]
+    },
+    {
+      "heading": "Qué es la API de WhatsApp Business, y qué no es",
+      "definition": "La API de WhatsApp Business es la WhatsApp Business Platform de Meta, que permite al software enviar y recibir mensajes de WhatsApp para una empresa a través de un número de teléfono registrado y un nombre visible aprobado.",
+      "paragraphs": [
+        "No hay ninguna app de API que descargar. Usas la plataforma a través de otra cosa. Puede ser la Cloud API de Meta, que un desarrollador conecta a tus sistemas, o un socio de Meta que vende una bandeja de entrada y herramientas de campaña sobre ella. Meta llama a estos socios Business Solution Providers o Solution Partners.",
+        "La plataforma tiene reglas que la app gratuita no tiene. Los mensajes que inicia tu empresa deben usar plantillas que Meta revisa y aprueba. Meta solo permite respuestas de formato libre dentro de una ventana de atención al cliente, que se abre cuando un cliente te escribe. La página de precios de Meta describe esta ventana como de 24 horas, y cada mensaje nuevo del cliente la reinicia. Planifica tus mensajes en torno a esa regla antes de que nadie escriba una plantilla."
+      ]
+    },
+    {
+      "heading": "Configuración de la API de WhatsApp Business en Reino Unido, paso a paso",
+      "paragraphs": [
+        "La ruta es la misma para una empresa británica que para cualquier otra. Lo que cambia es la documentación que usas para probar quién eres y las reglas de consentimiento que sigues. Trabaja estos pasos en orden:"
+      ],
+      "bullets": [
+        "Crea un portafolio empresarial de Meta, antes llamado Business Manager, propiedad de un email de empresa, con al menos dos administradores.",
+        "Introduce tu nombre legal de empresa exactamente como aparece en tus registros oficiales. Para una sociedad limitada, suele ser el nombre de tu registro en Companies House.",
+        "Inicia la verificación de empresa con documentos que muestren el nombre legal y tu dirección o número de teléfono. Consulta la lista actual de documentos aceptados de Meta antes de subirlos.",
+        "Asegúrate de que tu sitio web muestra el mismo nombre de empresa, dirección y número de teléfono, además de un aviso de privacidad que mencione la mensajería por WhatsApp.",
+        "Crea una cuenta de WhatsApp Business dentro del portafolio, a través de las herramientas de desarrollador de Meta o del flujo de registro de tu socio elegido.",
+        "Registra el número de teléfono y el nombre visible, y establece el PIN de verificación en dos pasos que Meta pide en el registro.",
+        "Añade un método de pago en WhatsApp Manager, y luego envía tus primeras plantillas de mensajes a revisión.",
+        "Conecta webhooks a tu CRM, tienda o helpdesk para que los mensajes entrantes y los estados de entrega lleguen a tus sistemas, y prueba cada flujo antes del lanzamiento."
+      ],
+      "subsections": [
+        {
+          "heading": "Ir directo a la Cloud API de Meta",
+          "paragraphs": [
+            "Meta aloja la Cloud API, así que no ejecutas ningún servidor de WhatsApp. Aun así necesitas un desarrollador, porque la Cloud API no tiene bandeja de entrada. Alguien tiene que crear o conectar el software que recibe los mensajes, los guarda y envía las respuestas. Esta ruta encaja con una empresa con un trabajo claro, como las actualizaciones de pedidos de la tienda, y alguien que pueda hacerse cargo de los tokens de acceso, las plantillas y las correcciones."
+          ]
+        },
+        {
+          "heading": "Ir a través de un socio de Meta",
+          "paragraphs": [
+            "Un socio configura la cuenta contigo y da a tu equipo una bandeja compartida, herramientas de plantillas, creadores de chatbots e integraciones listas. Es la ruta más rápida para un equipo sin desarrolladores. Antes de firmar, pregunta si la cuenta de WhatsApp Business quedará bajo tu portafolio empresarial o el suyo, si trasladan los cargos de Meta al coste, si sus presupuestos incluyen IVA y si puedes exportar contactos, registros de opt-in e historial si te vas."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Reglas del número de teléfono y el nombre visible",
+      "paragraphs": [
+        "La documentación de Meta sobre números de teléfono establece lo que un número necesita antes de poder registrarlo. Lee la versión actual antes de elegir, porque Meta la actualiza. En el momento de escribir esto, dice:"
+      ],
+      "bullets": [
+        "La empresa debe ser propietaria del número, y este necesita un código de país y un código de área. Los códigos cortos no son compatibles.",
+        "El número debe poder recibir un código de verificación por SMS o llamada de voz. Las líneas fijas son compatibles, con la llamada de voz como método estándar.",
+        "Un número que ya está en uso con la app de WhatsApp no puede registrarse hasta que se elimine de la app. Un socio de Meta puede trasladar un número de la app mediante coexistencia.",
+        "Debes establecer un PIN de verificación en dos pasos al registrar el número, y necesitas ese PIN después para cambiarlo o eliminar el número.",
+        "Los portafolios empresariales nuevos pueden registrar dos números de teléfono de empresa. Meta eleva ese límite a 20 cuando la empresa está verificada o alcanza un límite de mensajería superior."
+      ],
+      "subsections": [
+        {
+          "heading": "Elegir un nombre visible que Meta apruebe",
+          "paragraphs": [
+            "Debes dar un nombre visible al registrar el número, y aparece en tu perfil de WhatsApp. Meta lo revisa según sus directrices de nombres visibles, que están en el Centro de ayuda para empresas de Meta. La elección más segura es el nombre comercial que los clientes ya ven en tu sitio web, tus facturas y tu señalización, escrito de la misma forma.",
+            "La documentación de Meta sobre nombres visibles dice que puedes cambiar el nombre hasta 10 veces en un periodo de 30 días. Después de que Meta apruebe un nombre nuevo, tienes 14 días para volver a registrar el número, o el nombre vuelve a revisión. Elige con cuidado la primera vez, y acuerda el nombre internamente antes de que nadie empiece el registro."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Conceptos básicos de opt-in y RGPD británico para mensajes de WhatsApp",
+      "paragraphs": [
+        "Dos conjuntos de reglas se aplican a una empresa británica en WhatsApp. El primero es la propia Política de mensajería empresarial de WhatsApp. Dice que solo puedes contactar a personas que te han dado su número y han aceptado recibir tus mensajes en WhatsApp, y que debes respetar las solicitudes de baja. También hace a la empresa responsable de cumplir la ley local.",
+        "El segundo es la ley británica. El RGPD británico cubre cómo recoges, guardas y usas el número de teléfono y los mensajes. PECR cubre el marketing electrónico. La guía de la ICO sobre marketing por correo electrónico define el correo electrónico de forma lo bastante amplia como para incluir los mensajes directos, y exige un consentimiento específico para el marketing a menos que se aplique el soft opt-in. El soft opt-in cubre a clientes existentes, para productos similares, cuando tuvieron una oportunidad clara de excluirse en el momento en que recogiste sus datos y en cada mensaje desde entonces. La ICO ha dicho que esta guía está en revisión tras la Data (Use and Access) Act 2025, así que consulta la versión actual antes de una campaña.",
+        "Esto es información general, no asesoramiento legal. En la práctica, la mayoría de las empresas británicas pueden cubrir lo básico con una lista corta:"
+      ],
+      "bullets": [
+        "Pide el opt-in de WhatsApp con una casilla sin marcar o un botón claro que nombre WhatsApp y el tipo de mensajes, separado de tus términos.",
+        "Guarda el registro del opt-in con el número, la fecha, la hora, la fuente y el texto exacto que vio el cliente.",
+        "Mantén el consentimiento de marketing separado de los mensajes de servicio, para que un cliente pueda detener las ofertas y seguir recibiendo actualizaciones de pedidos.",
+        "Actualiza tu aviso de privacidad para mencionar WhatsApp, quién procesa los mensajes y cuánto tiempo los conservas.",
+        "Firma un acuerdo de tratamiento de datos con cualquier proveedor que gestione mensajes para ti, como exige el RGPD británico para los encargados.",
+        "Pregunta dónde guarda tu proveedor los datos de las conversaciones, y cómo cubre las transferencias fuera de Reino Unido.",
+        "Nombra tu empresa en cada mensaje de marketing y ofrece una forma sencilla de darse de baja, y luego respétala en cada sistema que envíe mensajes."
+      ]
+    },
+    {
+      "heading": "Cómo funcionan las categorías de precios de WhatsApp de Meta",
+      "definition": "Meta cobra por la WhatsApp Business Platform por mensaje entregado. La tarifa depende de la categoría del mensaje y del mercado, que Meta define como el código de país del número de WhatsApp del destinatario.",
+      "paragraphs": [
+        "La página de precios de Meta nombra cinco categorías de mensajes. Marketing, utilidad y autenticación son categorías de plantilla. Servicio cubre las respuestas de formato libre que envías dentro de una ventana abierta de atención al cliente. Meta Business Agent es la categoría para mensajes gestionados por el agente de IA de Meta, que Meta factura de forma distinta. Meta no cobra por los mensajes que los clientes te envían.",
+        "El mercado importa más de lo que muchas empresas británicas esperan. Que tu empresa esté en Reino Unido no fija la tarifa. La fija el número del destinatario. Meta cobra un mensaje a un número +44 a la tarifa británica, y cobra el mismo mensaje a un cliente con un número irlandés o alemán a la tarifa de ese mercado. Si vendes en el extranjero, mira de dónde vienen los números de tus clientes antes de estimar los costes.",
+        "La página de Meta también explica cuándo los mensajes son gratuitos. Cuando un cliente te escribe desde un anuncio de Click to WhatsApp y respondes dentro de la ventana de atención al cliente, Meta abre una ventana de punto de entrada gratuito. Cada número de teléfono de empresa recibe una asignación mensual de mensajes de servicio gratuitos. Meta cambió estas reglas el 1 de octubre de 2026, cuando reanudó el cobro por los mensajes de servicio y por las plantillas de utilidad enviadas dentro de una ventana abierta de atención al cliente. Ese cambio es una buena razón para tratar cualquier guía de costes, incluida esta, como un punto de partida y leer la página de Meta por ti mismo."
+      ],
+      "table": {
+        "caption": "Las categorías de mensajes de WhatsApp de Meta, tal como se nombran en la página de precios de Meta en noviembre de 2026",
+        "headers": ["Categoría", "Tipo", "Uso típico"],
+        "rows": [
+          ["Marketing", "Plantilla", "Ofertas, lanzamientos de productos y boletines"],
+          [
+            "Utilidad",
+            "Plantilla",
+            "Confirmaciones de pedidos, actualizaciones de entrega y recordatorios de reserva"
+          ],
+          [
+            "Autenticación",
+            "Plantilla",
+            "Códigos de un solo uso para inicios de sesión y comprobaciones de cuenta"
+          ],
+          [
+            "Servicio",
+            "Sin plantilla",
+            "Respuestas de formato libre dentro de la ventana de atención al cliente"
+          ],
+          [
+            "Meta Business Agent",
+            "Sin plantilla",
+            "Conversaciones gestionadas por el agente de IA de Meta"
+          ]
+        ]
+      },
+      "callout": {
+        "title": "Dónde consultar los precios actuales",
+        "body": "No publicamos precios por mensaje en esta guía, porque Meta cambia sus tarifas y las cifras quedan desactualizadas. Meta publica las tarifas actuales, por mercado y moneda, en su página oficial de precios en developers.facebook.com. Consúltala antes de fijar un presupuesto, y consúltala de nuevo antes de cada campaña nueva."
+      }
+    },
+    {
+      "heading": "Planifica tus primeras plantillas y costes antes del lanzamiento",
+      "paragraphs": [
+        "Escribe un mapa de mensajes de una página antes de enviar nada a Meta. Enumera cada mensaje que enviará la empresa, qué lo activa, su categoría, el consentimiento en el que se apoya y quién responde a las respuestas. Mantén cada plantilla en un solo trabajo. Una plantilla que mezcla una actualización de pedido con un código de descuento se lee como marketing, y deberías esperar que Meta la categorice así.",
+        "Luego estima el volumen. Cuenta cuántas actualizaciones de pedidos, recordatorios y mensajes de campaña esperas cada mes, divididos por los países de los que vienen los números de tus clientes. Multiplica por las tarifas actuales de Meta para cada categoría y mercado, y luego añade la tarifa de plataforma de tu proveedor y el IVA. Revisa la estimación después del primer mes frente a los datos de facturación de Meta, porque las tasas reales de respuesta rara vez coinciden con una previsión.",
+        "Si WhatsApp recibirá consultas desde tu sitio web o tus anuncios, decide quién responde y con qué rapidez. Un mensaje de WhatsApp perdido frustra a un cliente tanto como una llamada perdida. Nuestra guía para [automatizar el seguimiento de leads](/blog/automate-lead-follow-up) cubre las reglas de enrutamiento, y nuestra guía de [soporte por chat con IA](/blog/ai-chat-support-automate-vs-keep-human) te ayuda a decidir qué preguntas debería responder un bot. Para un recorrido más profundo por la Cloud API, los contratos con socios y la coexistencia, lee nuestra [guía de configuración de la API de WhatsApp Business para empresas de Reino Unido, UE y EE. UU.](/blog/whatsapp-business-api-setup-guide).",
+        "El [equipo de automatización y CRM](/services/automation-and-crm) de Pixel2Tech configura WhatsApp para clientes en Reino Unido, EE. UU. y Europa y lo conecta a Shopify, CRM y helpdesks. Si quieres un chatbot en el número, nuestro [equipo de soluciones de IA](/services/ai-solutions) puede crear el traspaso a tu personal. Para hablar de tu configuración, [contáctanos](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuánto tarda la configuración de la API de WhatsApp Business en Reino Unido?",
+      "a": "Los pasos técnicos son cortos una vez que tus documentos y tu número están listos. Las partes lentas son la verificación de empresa de Meta y la revisión de plantillas, que siguen el calendario de Meta, no el tuyo. Empieza la verificación primero, aunque el lanzamiento sea dentro de semanas. Prepara el sitio web, el aviso de privacidad y el texto del opt-in mientras esperas, para que nada más retrase la fecha de lanzamiento."
+    },
+    {
+      "q": "¿Puedo usar mi número móvil o fijo británico actual?",
+      "a": "Normalmente, sí. La documentación de Meta incluye las líneas fijas como un tipo de número compatible, con la verificación por llamada de voz como método estándar. Un número ya activo en la app de WhatsApp debe eliminarse de la app antes de registrarlo, a menos que un socio de Meta lo traslade mediante coexistencia. Mantén el número como propiedad de la empresa, no de un miembro del personal."
+    },
+    {
+      "q": "¿Necesito consentimiento para enviar mensajes de WhatsApp a clientes británicos?",
+      "a": "Para marketing, sí en la mayoría de los casos. La propia política de WhatsApp exige un opt-in antes de iniciar una conversación, y PECR cubre el marketing electrónico en Reino Unido. El soft opt-in de la ICO puede cubrir a clientes existentes que compraron algo similar y pudieron excluirse. Las actualizaciones de pedidos también necesitan una base legal según el RGPD británico. Busca asesoramiento legal para tu situación."
+    },
+    {
+      "q": "¿Es gratuita la API de WhatsApp Business para las empresas británicas?",
+      "a": "El acceso a la Cloud API de Meta no tiene tarifa de configuración, pero enviar mensajes cuesta dinero. Meta cobra por mensaje entregado, según la categoría del mensaje y el código de país del destinatario. Algunos mensajes son gratuitos en situaciones concretas, que Meta enumera en su página de precios. Los proveedores añaden sus propias tarifas de plataforma encima, así que pide ambas cifras por separado."
+    },
+    {
+      "q": "¿Debería una empresa británica ir directa a Meta o usar un proveedor?",
+      "a": "Ve directo a la Cloud API si tienes un desarrollador y un trabajo claro, como las actualizaciones de pedidos de tu tienda. Usa un socio de Meta si tu equipo necesita una bandeja compartida, herramientas de chatbot e integraciones listas sin crearlas. En cualquier caso, mantén la cuenta de WhatsApp Business bajo tu propio portafolio empresarial de Meta, para poder cambiar de proveedor después."
+    }
+  ],
+  "cta": {
+    "title": "Configura bien la API de WhatsApp Business para tus clientes británicos",
+    "body": "Dinos qué mensajes quieres enviar, quién responde a ellos y qué sistemas guardan los datos de tus clientes. El equipo de automatización y CRM de Pixel2Tech te ayudará a elegir entre la Cloud API y un proveedor, a redactar el texto del opt-in y el mapa de mensajes, y a conectar WhatsApp a tu tienda, CRM o helpdesk."
+  },
+  "kind": "article",
+  "path": "/blog/whatsapp-business-api-uk-setup",
+  "heading": "Lista de comprobación de la API de WhatsApp Business en Reino Unido: configuración, consentimiento y precios",
+  "intro": "Usa esta lista de comprobación de la API de WhatsApp Business en Reino Unido para ver quién la necesita, cómo obtener acceso, las reglas de número y nombre, el consentimiento según el RGPD británico y PECR, y cómo funcionan los precios.",
+  "keywords": [
+    "whatsapp business api uk",
+    "whatsapp business api uk gdpr",
+    "whatsapp api for uk businesses",
+    "whatsapp business platform uk",
+    "whatsapp opt in pecr",
+    "whatsapp business api pricing categories"
+  ],
+  "internalLinks": [
+    {
+      "label": "Servicios de automatización y CRM",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "Soluciones de IA",
+      "to": "/services/ai-solutions"
+    },
+    {
+      "label": "Guía de configuración de la API de WhatsApp Business: una guía para empresas de Reino Unido, UE y EE. UU.",
+      "to": "/blog/whatsapp-business-api-setup-guide"
+    },
+    {
+      "label": "Cómo automatizar el seguimiento y el enrutamiento de leads para pequeñas empresas",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Soporte por chat con IA que realmente ayuda: qué automatizar y qué mantener humano",
+      "to": "/blog/ai-chat-support-automate-vs-keep-human"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Precios en la WhatsApp Business Platform (Meta for Developers)",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "label": "Números de teléfono empresariales de WhatsApp (Meta for Developers)",
+      "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/phone-numbers"
+    },
+    {
+      "label": "Nombres visibles de WhatsApp (Meta for Developers)",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/display-names"
+    },
+    {
+      "label": "Política de mensajería empresarial de WhatsApp",
+      "href": "https://whatsappbusiness.com/policy/"
+    },
+    {
+      "label": "Marketing por correo electrónico según PECR (ICO)",
+      "href": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/"
+    }
+  ],
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

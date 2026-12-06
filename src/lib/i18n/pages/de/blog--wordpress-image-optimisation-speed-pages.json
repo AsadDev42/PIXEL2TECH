@@ -1,0 +1,95 @@
+{
+  "cta": {
+    "body": "Große Bilder sind der häufigste Grund, warum sich eine WordPress-Seite langsam anfühlt, und die Lösung ist eine kurze Routine statt eines Neuaufbaus. Skalieren Sie vor dem Hochladen, wählen Sie das richtige Format, komprimieren und prüfen Sie, und wiederholen Sie das dann auf jeder Seite. Wenn Sie möchten, dass Pixel2Tech Ihre WordPress-Website prüft und eine ordentliche Bildroutine einführt, kann unser WordPress- und Shopify-Team helfen, beginnend mit den Seiten, die Ihre Kunden am häufigsten besuchen.",
+    "title": "Lassen Sie Pixel2Tech Ihre WordPress-Website prüfen und eine ordentliche Bildroutine einführen"
+  },
+  "description": "Große Bilder verlangsamen WordPress-Seiten mehr als alles andere. Folgen Sie dieser praktischen Routine zur Bildoptimierung, um jede Seite zu beschleunigen, ohne Qualität zu verlieren.",
+  "faqs": [
+    {
+      "a": "Es hängt davon ab, wie groß die Bilder zu Beginn waren. Seiten mit mehreren überdimensionierten Fotos verbessern sich in der Regel am meisten, weil Bilder oft den größten Teil der Seite ausmachen. Der ehrliche Weg, es zu wissen, ist, die Seite vorher und nachher mit demselben Geschwindigkeitstool und derselben Verbindung zu testen und die Ergebnisse zu vergleichen.",
+      "q": "Wie stark kann Bildoptimierung eine WordPress-Seite beschleunigen?"
+    },
+    {
+      "a": "Nicht, wenn Sie vernünftige Einstellungen verwenden und das Ergebnis prüfen. Komprimierung auf mittlerer Qualitätsstufe ist für die meisten Fotografien auf dem Bildschirm unsichtbar. Probleme treten auf, wenn die Qualität zu niedrig eingestellt wird, weshalb die Routine eine visuelle Prüfung einschließt, bevor etwas online geht.",
+      "q": "Werden Bilder durch Komprimierung schlechter aussehen?"
+    },
+    {
+      "a": "WebP ist eine gute Wahl für Fotografien und die meisten allgemeinen Bilder, weil es ähnliche Qualität bei kleinerer Größe bietet. Behalten Sie PNG oder SVG für Logos und Grafiken, die scharfe Kanten oder Transparenz brauchen. Wenn Ihre Website ältere Browser bedient, stellen Sie sicher, dass ein Ersatzformat vorhanden ist, bevor Sie alles konvertieren.",
+      "q": "Sollte ich alle meine Bilder in WebP konvertieren?"
+    },
+    {
+      "a": "Ein Plugin hilft, besonders beim Komprimieren von Bildern, die bereits in der Bibliothek sind, und beim automatischen Erzeugen kleinerer Versionen. Aber ein Plugin kann ein überdimensioniertes Original nicht allein korrigieren. Das Skalieren vor dem Hochladen und die Wahl des richtigen Formats bleiben wichtig, mit oder ohne Plugin.",
+      "q": "Brauche ich ein Plugin zur Bildoptimierung?"
+    }
+  ],
+  "heading": "WordPress-Bildoptimierung: eine praktische Routine, die jede Seite beschleunigt",
+  "internalLinks": [
+    {
+      "label": "Wie Sie eine langsame WordPress-Website beschleunigen",
+      "to": "/blog/speed-up-slow-wordpress-site-checklist"
+    },
+    {
+      "label": "WordPress-Wartung: die monatlichen Aufgaben, die verhindern, dass kleine Probleme zu Ausfallzeiten werden",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "Große Bilder verlangsamen WordPress-Seiten mehr als alles andere. Folgen Sie dieser praktischen Routine zur Bildoptimierung, um jede Seite zu beschleunigen, ohne Qualität zu verlieren.",
+  "keyTakeaways": [
+    "Finden Sie zuerst die schwersten Bilder, weil eine kleine Zahl von Dateien meist den größten Teil der Verlangsamung verursacht.",
+    "Skalieren Sie jedes Bild vor dem Hochladen auf die Größe, in der es tatsächlich angezeigt wird.",
+    "Verwenden Sie JPEG für Fotografien, PNG nur dort, wo Sie Transparenz brauchen, und ein modernes Format wie WebP, wo Ihre Website es unterstützt.",
+    "Komprimieren Sie jedes Bild und prüfen Sie das Ergebnis mit eigenen Augen, bevor es online geht.",
+    "Machen Sie Bildoptimierung zu einem Teil des Veröffentlichens, damit sich die Mediathek nie wieder mit überdimensionierten Dateien füllt."
+  ],
+  "keywords": [
+    "wordpress image optimisation",
+    "speed up wordpress site",
+    "compress wordpress images",
+    "webp images wordpress",
+    "wordpress page speed"
+  ],
+  "kind": "article",
+  "nav": "WordPress-Bildoptimierung: eine praktische Routine, die jede Seite beschleunigt",
+  "path": "/blog/wordpress-image-optimisation-speed-pages",
+  "sections": [
+    {
+      "heading": "Beginnen Sie mit den Bildern, die am meisten kosten",
+      "paragraphs": [
+        "Die meisten langsamen WordPress-Seiten haben dieselbe Ursache, und es ist nicht das Theme oder das Hosting. Es sind die Bilder. Ein einziges Foto, das direkt von einer Kamera oder einem Telefon hochgeladen wird, kann mehrere Megabyte groß sein, und eine Seite mit fünf davon verlangt jedem Besucher, weit mehr herunterzuladen, als die Seite braucht. Die Lösung ist keine einmalige Aufräumaktion. Es ist eine kurze Routine, die Sie jedes Mal ausführen, wenn ein Bild auf die Website kommt, damit jede neue Seite schnell startet und schnell bleibt.",
+        "Finden Sie vor jeder Änderung heraus, welche Bilder den Schaden anrichten. Öffnen Sie die Mediathek und sortieren Sie nach Dateigröße, oder führen Sie einen Geschwindigkeitstest auf Ihren langsamsten Seiten aus und sehen Sie sich die Liste der gemeldeten Ressourcen an. Sie werden meist dasselbe Muster finden: Eine Handvoll großer Fotos auf der Startseite, einer Dienstleistungsseite oder einem Blogbeitrag macht den größten Teil des Gewichts aus. Das sind die Bilder, die zuerst korrigiert werden sollten, weil sie die größte Verbesserung für die geringste Arbeit bringen.",
+        "Prüfen Sie auch die Abmessungen, nicht nur die Dateigröße. Ein Foto, das mit 800 Pixeln Breite angezeigt wird, aber mit 4000 Pixeln Breite gespeichert ist, trägt fünfmal so viele Details, die niemand je sehen wird. Notieren Sie die Seiten, auf denen diese Bilder erscheinen, und arbeiten Sie sie in der Reihenfolge des Traffics ab. Die Startseite und die Seiten, die Anfragen bringen, kommen zuerst. Ältere Blogbeiträge können folgen, sobald die wichtigen Seiten korrigiert sind. Für einen breiteren Blick darauf, was eine WordPress-Website verlangsamt, lesen Sie [How to Speed Up a Slow WordPress Site](/blog/speed-up-slow-wordpress-site-checklist)."
+      ]
+    },
+    {
+      "heading": "Skalieren Sie vor dem Hochladen, nicht danach",
+      "paragraphs": [
+        "Der wirksamste Schritt der ganzen Routine geschieht, bevor WordPress überhaupt beteiligt ist. Skalieren Sie jedes Bild auf die Breite, in der es tatsächlich angezeigt wird. Ein bildschirmbreites Hero-Bild in einem Desktop-Layout muss selten breiter als 1920 Pixel sein. Ein Bild in einer Inhaltsspalte ist meist mit 800 bis 1200 Pixeln gut bedient. Ein kleines Vorschaubild braucht nur wenige hundert Pixel. Wenn Sie zuerst skalieren, entfernen Sie den größten Teil des Gewichts in einem Schritt, und alles danach wird einfacher.",
+        "Verwenden Sie dafür einen einfachen Bildeditor, auch einen kostenlosen, und bewahren Sie die Originaldatei an einem sicheren Ort auf, falls Sie später eine größere Version brauchen. Geben Sie der skalierten Datei einen klaren Namen, der beschreibt, was sie zeigt, mit Wörtern, die durch Bindestriche getrennt sind, weil das auch Suchmaschinen hilft, das Bild zu verstehen. Laden Sie nur die skalierte Version hoch. WordPress erstellt eigene kleinere Kopien für verschiedene Zwecke, aber es kann ein überdimensioniertes Original nicht rückgängig machen, sodass das Original, das Sie hochladen, die Obergrenze für alles andere setzt."
+      ]
+    },
+    {
+      "heading": "Wählen Sie das richtige Format für jedes Bild",
+      "paragraphs": [
+        "Nicht jedes Bild braucht dasselbe Format, und eine gute Wahl spart Gewicht ohne sichtbaren Verlust. Fotografien mit ihren weichen Tönen und vielen Farben gehören in JPEG oder WebP. Eine als PNG gespeicherte Fotografie ist oft um ein Vielfaches größer ohne sichtbaren Nutzen. Logos, Icons und Grafiken mit scharfen Kanten oder Text sind besser als PNG oder SVG aufgehoben, wo klare Linien mehr zählen als die Dateigröße. Screenshots funktionieren meist gut als JPEG oder WebP, es sei denn, sie enthalten kleinen Text, der perfekt scharf bleiben muss.",
+        "WebP lohnt sich dort, wo Ihre Website und die Browser Ihrer Zielgruppe es unterstützen, weil es ähnliche Qualität wie JPEG bei kleinerer Dateigröße bietet. Viele Optimierungs-Plugins können WebP-Versionen Ihrer Bilder erzeugen und automatisch ausliefern, mit dem Originalformat als Ersatz für ältere Browser. Wenn Sie unsicher sind, ob Ihr Setup es unterstützt, testen Sie zuerst eine Seite und prüfen Sie sie in ein paar Browsern, bevor Sie die ganze Bibliothek konvertieren."
+      ]
+    },
+    {
+      "heading": "Komprimieren Sie jedes Bild und prüfen Sie dann das Ergebnis",
+      "paragraphs": [
+        "Skalieren und Formatwahl entfernen den größten Teil des Gewichts, und Komprimierung entfernt den Rest. Komprimierung reduziert die Dateigröße, indem sie Details verwirft, die das Auge kaum bemerkt, und für die Webnutzung lohnt sich der Kompromiss fast immer. Führen Sie jedes Bild vor der Veröffentlichung durch ein Komprimierungstool oder -Plugin und verwenden Sie eine vernünftige Qualitätseinstellung statt des Maximums. Für die meisten Fotografien sieht eine Qualitätsstufe in der Mitte des Bereichs auf dem Bildschirm identisch zum Original aus und reduziert dabei die Dateigröße stark.",
+        "Prüfen Sie das Ergebnis immer selbst, bevor Sie veröffentlichen. Öffnen Sie das komprimierte Bild in voller Größe auf einem normalen Bildschirm und sehen Sie sich die Bereiche an, die zuerst leiden: Gesichter, Text, Farbverläufe und feine Details. Wenn Sie Streifen, blockige Flecken oder unscharfe Kanten sehen, erhöhen Sie die Qualität leicht und versuchen Sie es erneut. Diese Prüfung dauert Sekunden und ist der Schritt, der Komprimierung sicher hält. Eine Routine, die niemand prüft, wird irgendwann ein beschädigtes Bild veröffentlichen, und eine Routine, die geprüft wird, bleibt vertrauenswürdig. Verbinden Sie das mit einer regelmäßigen Wartungsgewohnheit, wie in [WordPress Maintenance: The Monthly Tasks That Stop Small Problems Becoming Downtime](/blog/wordpress-monthly-maintenance-tasks) beschrieben."
+      ]
+    },
+    {
+      "heading": "Machen Sie die Routine zu einem Teil des Veröffentlichens, nicht zu einer einmaligen Rettung",
+      "paragraphs": [
+        "Der Grund, warum Bildoptimierung in den meisten Unternehmen scheitert, ist, dass sie als Projekt behandelt wird, nicht als Gewohnheit. Jemand verbringt einen Tag damit, die Bibliothek zu korrigieren, dann gehen die nächsten zehn Uploads in voller Größe ein und die Website wird wieder langsamer. Die Lösung ist, die Routine in die Veröffentlichungs-Checkliste selbst aufzunehmen, neben das Schreiben des Titels und das Prüfen der Links. Wer ein Bild hochlädt, folgt jedes Mal denselben drei Schritten: skalieren, Format wählen, komprimieren und prüfen. Kein Bild geht ohne sie online.",
+        "Weisen Sie die Routine einer Person zu, nicht einer vagen Absicht. Wenn mehrere Personen auf Ihrer Website veröffentlichen, schreiben Sie die Schritte in einem kurzen Dokument auf und bewahren Sie es dort auf, wo sie veröffentlichen. Überprüfen Sie die Mediathek einmal im Monat und suchen Sie nach allem Überdimensionierten, das durchgerutscht ist, korrigieren Sie es dann und fragen Sie, warum es durchgerutscht ist. Eine Routine, die aufgeschrieben ist, monatlich geprüft wird und einen Verantwortlichen hat, ist eine Routine, die Bestand hat, und eine Website, die schnell bleibt, ist eine Website, die ihre Besucher behält."
+      ]
+    }
+  ],
+  "title": "WordPress-Bildoptimierung: Jede Seite beschleunigen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

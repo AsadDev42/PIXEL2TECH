@@ -1,0 +1,283 @@
+{
+  "title": "Mise à jour de sécurité WordPress 7.1.2 : ce que les propriétaires doivent faire maintenant",
+  "nav": "Correctif de sécurité WordPress 7.1.2 : ce que les propriétaires d'entreprise doivent faire maintenant",
+  "heading": "Correctif de sécurité WordPress 7.1.2 : ce que les propriétaires d'entreprise doivent faire maintenant",
+  "description": "WordPress 7.1.2 corrige CVE-2026-87902, une faille du cœur attaquée quelques heures après sa sortie. Vérifiez votre version, mettez à jour en toute sécurité et repérez les signes de compromis.",
+  "intro": "WordPress 7.1.2 corrige CVE-2026-87902, une faille du cœur attaquée quelques heures après sa sortie. Vérifiez votre version, mettez à jour en toute sécurité et repérez les signes de compromis.",
+  "keywords": [
+    "wordpress 7.1.2 security update",
+    "cve-2026-87902",
+    "wordpress vulnerability september 2026",
+    "how to check wordpress version",
+    "signs wordpress site hacked",
+    "wordpress maintenance plan small business",
+    "wordpress auto updates security release"
+  ],
+  "keyTakeaways": [
+    "WordPress 7.1.2, publié le 22 septembre 2026, corrige CVE-2026-87902 : une faille non authentifiée notée 9.2 sous CVSS 4.0 qui permet à un attaquant de faire inclure par WordPress un fichier PHP provenant d'ailleurs sur le serveur, ce qui peut conduire à l'exécution de code à distance.",
+    "Toutes les versions de 4.7.0 à 7.1.1 sont affectées. Des versions corrigées existent aussi pour les branches plus anciennes (7.0.6, 6.9.9, 6.8.10 et ainsi de suite jusqu'à 4.7.37), donc vous n'avez pas besoin d'une mise à niveau majeure pour obtenir le correctif.",
+    "Patchstack a enregistré la première tentative d'exploitation à 11:49 UTC le jour de la sortie, et la CISA a ajouté le CVE à son catalogue des vulnérabilités exploitées connues le 25 septembre 2026.",
+    "Vérifiez trois choses aujourd'hui : votre version de WordPress, si les mises à jour automatiques en arrière-plan fonctionnent, et si vous avez encore vous-même les connexions admin et hébergement.",
+    "Corriger ferme le trou mais ne supprime rien de planté avant le correctif. Recherchez des utilisateurs admin inconnus, des fichiers PHP inconnus, des redirections étranges et des pages de spam dans Google."
+  ],
+  "sections": [
+    {
+      "heading": "Qu'a corrigé la mise à jour de sécurité WordPress 7.1.2 ?",
+      "definition": "WordPress 7.1.2 est une version de sécurité publiée le 22 septembre 2026. Elle corrige CVE-2026-87902, une faille critique notée 9.2 sous CVSS 4.0 qui permet à un attaquant non authentifié de faire inclure par WordPress un fichier PHP provenant d'ailleurs sur le serveur, ce qui peut conduire à l'exécution de code à distance. Toutes les versions de 4.7.0 à 7.1.1 sont affectées.",
+      "paragraphs": [
+        "L'[article de sortie de WordPress.org](https://wordpress.org/news/2026/09/wordpress-7-1-2-release/) décrit le bug en termes simples : la résolution des modèles de page pouvait être dirigée vers un fichier PHP local lisible en dehors des dossiers du thème actif. Il remercie le chercheur Robert Ressl pour la divulgation responsable et dit de mettre à jour immédiatement.",
+        "L'[analyse technique](https://patchstack.com/articles/wordpress-7-1-2-security-release-unauthenticated-lfi-to-rce/) de Patchstack explique pourquoi c'est grave. La faille se trouve dans `get_page_template()`, et une valeur de la requête du visiteur était utilisée pour construire des noms de fichiers de modèle sans passer par le propre contrôle de traversée de WordPress. Aucune connexion, aucun compte et aucun clic de votre équipe n'est nécessaire.",
+        "C'est la partie que les propriétaires devraient entendre. Ce n'est pas un plugin que vous avez oublié de supprimer. C'est le cœur de WordPress, et l'attaquant n'a pas besoin d'un mot de passe."
+      ]
+    },
+    {
+      "heading": "Quels sites WordPress sont exposés à CVE-2026-87902 ?",
+      "definition": "Tout site exécutant WordPress 4.7.0 à 7.1.1 possède le code vulnérable. Qu'un attaquant puisse aller jusqu'à exécuter du code dépend du thème et du serveur.",
+      "paragraphs": [
+        "Patchstack le formule comme une inclusion de fichier toujours, une exécution de code quand l'hôte s'aligne. Les conditions qu'il énumère sont un thème actif avec un dossier de premier niveau dont le nom commence par `page-`, un fichier PHP lisible tel que `pearcmd.php` de PEAR quelque part sur le serveur, et le réglage PHP `register_argc_argv` activé, qui selon lui est le réglage par défaut dans les images Docker PHP officielles et sur les serveurs cPanel exécutant PHP en dessous de 8.5. [SecurityWeek](https://www.securityweek.com/critical-wordpress-vulnerability-exploited-immediately-after-disclosure/) nomme Twenty Twelve, Twenty Fourteen, Neve, Hestia et Sydney parmi les thèmes affectés.",
+        "N'essayez pas de raisonner pour éviter la mise à jour avec cette liste. Vous ne pouvez probablement pas voir les réglages PHP de votre serveur, et le correctif ne coûte rien. La chronologie ne laissait pas non plus de place à l'attente :"
+      ],
+      "bullets": [
+        "22 septembre 2026 : WordPress 7.1.2 sort. The Hacker News rapporte que Patchstack a enregistré la première tentative d'exploitation à 11:49 UTC le même jour.",
+        "24 septembre 2026 : Help Net Security met à jour son article avec la note de Patchstack selon laquelle les attaquants utilisaient `pearcmd.php` pour écrire des fichiers PHP sur le disque, que des outils publics de scan circulaient et que le trafic d'attaque représentait plus de dix fois le volume de la première soirée.",
+        "25 septembre 2026 : la CISA ajoute CVE-2026-87902, répertoriée comme une vulnérabilité d'inclusion de fichier à distance du cœur WordPress, à son catalogue des vulnérabilités exploitées connues. Les agences civiles fédérales avaient jusqu'au 28 septembre pour la corriger."
+      ],
+      "table": {
+        "caption": "Versions WordPress corrigées par branche",
+        "headers": ["Si votre site exécute", "Mettez à jour au moins vers", "Notes"],
+        "rows": [
+          ["7.1.0 ou 7.1.1", "7.1.2", "La version actuelle"],
+          ["7.0.x", "7.0.6", "Correctif rétroporté"],
+          ["6.9.x", "6.9.9", "Correctif rétroporté"],
+          ["6.8.x", "6.8.10", "Correctif rétroporté"],
+          [
+            "Toute branche plus ancienne jusqu'à 4.7",
+            "La dernière version de cette branche",
+            "Les correctifs descendent jusqu'à 4.7.37 ; WordPress les qualifie de courtoisie et ne prend en charge que la version la plus récente"
+          ],
+          [
+            "Plus ancien que 4.7.0",
+            "Non affecté par ce CVE",
+            "Exécuter un logiciel vieux de plusieurs années est sa propre urgence"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La vérification du propriétaire en 15 minutes",
+      "definition": "Vous n'avez pas besoin d'un développeur pour savoir si vous êtes corrigé. Vous avez besoin d'une connexion admin, de cinq minutes dans le tableau de bord et d'une réponse claire sur qui contrôle votre hébergement.",
+      "paragraphs": [
+        "Si votre site a été construit il y a des années par quelqu'un qui est parti depuis, vous ne connaissez peut-être aucune de ces réponses par cœur. Travaillez-les dans l'ordre ; chacune prend quelques minutes."
+      ],
+      "table": {
+        "caption": "Auto-vérification du propriétaire pour WordPress 7.1.2",
+        "headers": ["Vérification", "Où regarder", "Bonne réponse", "Signal d'alarme"],
+        "rows": [
+          [
+            "Version",
+            "Tableau de bord > Mises à jour, ou Outils > Santé du site > Infos > WordPress",
+            "7.1.2, ou la version corrigée pour votre branche",
+            "7.1.1 ou inférieur dans une branche qui a un correctif, ou vous ne pouvez pas vous connecter pour vérifier"
+          ],
+          [
+            "Mises à jour automatiques",
+            "Tableau de bord > Mises à jour (la ligne décrivant comment le site est maintenu à jour), et l'onglet statut de Santé du site",
+            "Les versions de sécurité et de maintenance s'installent automatiquement, sans avertissement de Santé du site sur les mises à jour en arrière-plan",
+            "Mises à jour automatiques désactivées, ou un avertissement de Santé du site que personne n'a lu"
+          ],
+          [
+            "Accès admin",
+            "Utilisateurs > Tous les utilisateurs, filtrés par Administrateur",
+            "Vous avez votre propre compte admin et vous reconnaissez chaque autre admin",
+            "Vous vous connectez avec un compte partagé, ou vous voyez des noms que vous ne connaissez pas"
+          ],
+          [
+            "Accès à l'hébergement",
+            "Le panneau de contrôle de votre hébergeur",
+            "Le compte est au nom de votre entreprise et vous pouvez vous connecter",
+            "L'hébergement est facturé à un ancien développeur ou une agence et vous n'avez jamais vu la connexion"
+          ],
+          [
+            "Sauvegardes",
+            "L'écran de sauvegarde de votre hôte ou votre plugin de sauvegarde",
+            "Une sauvegarde récente stockée ailleurs que sur le serveur web",
+            "Personne ne peut vous dire quand la dernière sauvegarde a été exécutée"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Si vous ne pouvez pas du tout vous connecter",
+          "paragraphs": [
+            "C'est la vraie découverte, et elle est plus grande que ce correctif. Notre [liste de contrôle de propriété de site web](/blog/website-ownership-checklist) explique comment reprendre le contrôle de votre domaine, hébergement et code avant d'en avoir besoin dans l'urgence."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Comment mettre à jour WordPress en toute sécurité ?",
+      "definition": "Faites une sauvegarde, appliquez la version de sécurité pour votre branche, puis testez les pages qui apportent des affaires. Pour une version de correctif comme celle-ci, cela prend généralement quelques minutes.",
+      "paragraphs": [
+        "Une version ponctuelle comme 7.1.2 est petite par conception, et WordPress a publié des versions corrigées pour chaque branche jusqu'à 4.7, donc un ancien site peut recevoir le correctif sans sauter vers une nouvelle version majeure. Cela réduit beaucoup le risque de casse. Cela ne le supprime pas sur un site fortement personnalisé."
+      ],
+      "bullets": [
+        "Sauvegardez d'abord les fichiers et la base de données, et téléchargez une copie ou confirmez qu'elle est stockée hors du serveur.",
+        "Sur un site vitrine simple, mettez à jour depuis Tableau de bord > Mises à jour. L'article de WordPress lui-même dit que les sites qui prennent en charge les mises à jour automatiques en arrière-plan commenceront le processus eux-mêmes.",
+        "Sur un site fortement personnalisé, ou un site où quelqu'un a édité directement les fichiers du cœur WordPress, appliquez d'abord la mise à jour sur une copie de staging. De nombreux hôtes offrent un staging en un clic.",
+        "Après la mise à jour, testez le formulaire de contact, le flux de réservation, le clic pour appeler, le paiement si vous en avez un, et les pages vers lesquelles vos annonces pointent.",
+        "Si un plugin ou un thème casse, ne revenez pas à WordPress 7.1.1. Désactivez le plugin qui a cassé, ou passez temporairement à un thème par défaut, et corrigez le plugin. Revenir à la version vulnérable est la seule option qui est hors de question."
+      ]
+    },
+    {
+      "heading": "Mis à jour mais déjà piraté : signes que vous avez été touché avant de corriger",
+      "definition": "Une mise à jour ferme la porte. Elle ne supprime rien de ce qu'un attaquant a laissé à l'intérieur pendant que la porte était ouverte.",
+      "paragraphs": [
+        "Les attaques ont commencé le jour de la sortie, donc un site qui a mis à jour le 23 septembre ou plus tard a eu une fenêtre. The Hacker News a rapporté des noms de fichiers vus dans ces attaques, notamment `wp-pear-rce-flag.php`, `poc87902.php`, et des fichiers commençant par `luci_` ou `zeta_` suivis de caractères aléatoires, écrits dans `/tmp/` et `/var/tmp/`. Votre développeur ou hôte peut les rechercher. Vous pouvez vérifier le reste :"
+      ],
+      "bullets": [
+        "Des comptes administrateur que vous ne reconnaissez pas, ou des comptes familiers dont l'adresse e-mail a changé.",
+        "Des fichiers PHP dans `wp-content/uploads`, qui devrait normalement contenir des images et des documents.",
+        "Des fichiers récemment modifiés dans les dossiers du thème ou des plugins que personne de votre côté n'a touchés.",
+        "Des visiteurs, surtout sur téléphone ou arrivant de Google, redirigés vers d'autres sites.",
+        "Des pages que vous n'avez pas écrites apparaissant dans une recherche Google `site:votredomaine.com`, souvent du spam pharmaceutique, de casino ou de produits contrefaits dans d'autres langues.",
+        "Un avertissement dans le rapport Problèmes de sécurité de Google Search Console, ou un e-mail de votre hôte concernant un malware ou un courrier sortant inhabituel."
+      ],
+      "subsections": [
+        {
+          "heading": "Si vous trouvez l'un de ces éléments",
+          "paragraphs": [
+            "Ne vous contentez pas de supprimer le fichier repéré et de passer à autre chose. Changez tous les mots de passe admin, hébergement, base de données et FTP, faites chercher par quelqu'un les autres fichiers qui accompagnent habituellement le premier, et restaurez à partir d'une sauvegarde prise avant le 22 septembre si les dégâts sont étendus. Vérifiez ensuite Search Console jusqu'à ce que les pages de spam disparaissent."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Après le correctif : quel durcissement aide vraiment ?",
+      "definition": "Le durcissement n'arrêtera pas la prochaine vulnérabilité du cœur, mais il limite ce qu'un attaquant peut faire et combien de temps un compromis passe inaperçu.",
+      "paragraphs": [
+        "Le propre [guide de durcissement](https://developer.wordpress.org/advanced-administration/security/hardening/) de WordPress fait un point qui convient bien cette semaine : une fois qu'une vulnérabilité est corrigée, les informations nécessaires pour l'exploiter sont presque certainement publiques. C'est exactement ce qui s'est passé ici. Les bases qui comptent le plus pour un site de petite entreprise :"
+      ],
+      "bullets": [
+        "Comptes au moindre privilège : un administrateur par personne réelle, des éditeurs pour les personnes qui ne font que publier, et aucune connexion partagée.",
+        "Désactivez l'éditeur de fichiers du tableau de bord en ajoutant `define( 'DISALLOW_FILE_EDIT', true );` à `wp-config.php`. Le guide note que cela arrête les modifications de code via le tableau de bord mais n'arrêtera pas les téléversements de fichiers.",
+        "Un pare-feu d'application web, soit chez votre hôte, via un CDN, soit auprès d'un fournisseur de sécurité. Patchstack dit que ses clients étaient couverts par une règle d'atténuation pour ce CVE.",
+        "Des sauvegardes externes et datées que vous avez restaurées au moins une fois, pour savoir qu'elles fonctionnent.",
+        "Laissez les mises à jour de sécurité automatiques activées. La plupart des sites de petites entreprises sont bien plus en sécurité corrigés automatiquement qu'en attendant qu'un humain le remarque."
+      ],
+      "callout": {
+        "title": "Depuis le studio",
+        "body": "Quand une version de sécurité du cœur arrive, nous ne commençons pas par le bouton de mise à jour. Nous commençons par une sauvegarde dont nous avons confirmé le téléchargement, puis une liste de chaque utilisateur admin et un scan rapide des fichiers récemment modifiés, et seulement ensuite nous mettons à jour. L'ordre compte : si le site a déjà été touché, vous voulez que les preuves soient capturées avant que la mise à jour et le nettoyage ne changent les horodatages. Ensuite, nous testons les formulaires de prospects en soumettant une vraie demande, car un site corrigé mais qui n'envoie silencieusement pas de prospects est son propre type de panne."
+      }
+    },
+    {
+      "heading": "Votre plan de maintenance existe-t-il vraiment ?",
+      "definition": "Un plan de maintenance n'est réel que si quelqu'un peut vous dire, avec des dates, quand votre site a été mis à jour, sauvegardé et vérifié pour la dernière fois.",
+      "paragraphs": [
+        "Beaucoup d'entreprises paient des frais mensuels à un développeur ou un hôte et supposent que cela couvre ceci. Cette semaine est un bon test. Envoyez ces questions et voyez à quelle vitesse, et avec quelle précision, elles reviennent :"
+      ],
+      "bullets": [
+        "Sur quelle version de WordPress le site est-il en ce moment, et quand 7.1.2 ou le correctif de branche a-t-il été appliqué ?",
+        "Les mises à jour de sécurité automatiques sont-elles activées ? Sinon, pourquoi pas, et qui les applique ?",
+        "Quand a eu lieu la dernière sauvegarde, où est-elle stockée, et quand quelqu'un a-t-il testé une restauration pour la dernière fois ?",
+        "Avez-vous vérifié les signes de compromis après ce CVE, ou seulement appliqué la mise à jour ?",
+        "Qui a un accès admin et hébergement aujourd'hui, et pouvez-vous m'envoyer une liste ?",
+        "Si le site était piraté demain, qu'est-ce que notre plan inclut et qu'est-ce qui coûte en plus ?"
+      ],
+      "subsections": [
+        {
+          "heading": "Comment lire les réponses",
+          "paragraphs": [
+            "Un bon fournisseur répond avec des dates et des numéros de version. Une réponse vague, une promesse de vérifier, ou le silence vous dit que le plan existe sur une facture et nulle part ailleurs. C'est utile à savoir maintenant plutôt qu'après qu'un client vous dit que votre site redirige vers un casino. Si vous êtes curieux de savoir combien de trafic automatisé sonde des sites comme le vôtre, notre article sur [les bots plus nombreux que les humains en ligne](/blog/bots-outnumber-humans-online-2026-website-security) couvre le tableau plus large."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quand devriez-vous demander de l'aide ?",
+      "paragraphs": [
+        "Demandez de l'aide le jour même si vous ne pouvez pas vous connecter, si votre version est encore en dessous du correctif, ou si vous avez trouvé un signe de compromis. C'est un travail d'urgence : mettre à jour, nettoyer, changer les identifiants et confirmer que Google ne signale pas le site.",
+        "Obtenez un vrai plan d'entretien si la mise à jour s'est bien passée mais que personne n'a pu répondre aux questions de maintenance ci-dessus. Des mises à jour mensuelles, des sauvegardes testées et quelqu'un qui vérifie le site après chaque version de sécurité coûtent moins cher qu'un nettoyage.",
+        "Envisagez une reconstruction si le site utilise un thème abandonné, dépend de plugins qui ne reçoivent plus de mises à jour, ou a été construit par quelqu'un que vous ne pouvez plus joindre. Notre comparaison de [WordPress, Webflow et Squarespace](/blog/wordpress-vs-webflow-vs-squarespace-service-business) peut vous aider à décider de rester sur WordPress ou de passer à une plateforme qui gère les mises à jour pour vous.",
+        "L'[équipe WordPress et Shopify](/services/wordpress-and-shopify) de Pixel2Tech s'occupe des trois : mises à jour d'urgence et vérifications de malware, maintenance continue, et migrations depuis des constructions que plus personne ne surveille."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qu'est-ce que CVE-2026-87902 ?",
+      "a": "C'est une vulnérabilité critique du cœur WordPress, notée 9.2 sous CVSS 4.0, dans la fonction de modèle de page get_page_template(). Un attaquant non authentifié peut faire inclure par WordPress un fichier PHP lisible en dehors des dossiers du thème, ce qui peut conduire à l'exécution de code à distance lorsque certaines conditions de thème et de serveur sont remplies. WordPress 7.1.2 l'a corrigée le 22 septembre 2026."
+    },
+    {
+      "q": "Quelles versions de WordPress sont affectées ?",
+      "a": "Toutes les versions de 4.7.0 à 7.1.1. WordPress a publié 7.1.2 plus des versions corrigées pour les branches plus anciennes, notamment 7.0.6, 6.9.9 et 6.8.10, jusqu'à 4.7.37. Si vous êtes sur une branche plus ancienne, mettez à jour vers la dernière version de cette branche ou, mieux, vers 7.1.2."
+    },
+    {
+      "q": "Mon site s'est-il mis à jour automatiquement vers WordPress 7.1.2 ?",
+      "a": "Il aurait dû le faire si les mises à jour automatiques en arrière-plan fonctionnent, puisque WordPress pousse les versions de sécurité de cette façon. Vérifiez Tableau de bord > Mises à jour ou Outils > Santé du site > Infos pour confirmer la version. Certains hôtes et développeurs désactivent les mises à jour automatiques, donc ne supposez pas que cela s'est produit."
+    },
+    {
+      "q": "Mon site est-il en sécurité une fois que j'ai mis à jour ?",
+      "a": "Il est en sécurité contre de nouvelles tentatives contre cette faille, mais pas nécessairement propre. Les tentatives d'exploitation ont commencé le 22 septembre, le jour de la sortie, donc vérifiez les utilisateurs admin inconnus, les fichiers PHP inconnus, les redirections et les pages de spam dans Google, et faites examiner par un professionnel si quelque chose semble anormal."
+    },
+    {
+      "q": "La mise à jour de WordPress peut-elle casser mon site ?",
+      "a": "Une version ponctuelle de sécurité le fait rarement, mais les sites fortement personnalisés ou les plugins obsolètes peuvent entrer en conflit. Sauvegardez d'abord, utilisez une copie de staging si le site est complexe, et si quelque chose casse, corrigez ou désactivez le plugin ou le thème plutôt que de revenir à la version vulnérable."
+    }
+  ],
+  "sources": [
+    {
+      "label": "WordPress.org : Version de sécurité WordPress 7.1.2 (22 septembre 2026)",
+      "href": "https://wordpress.org/news/2026/09/wordpress-7-1-2-release/"
+    },
+    {
+      "label": "Help Net Security : CVE-2026-87902 et la version de sécurité WordPress 7.1.2",
+      "href": "https://www.helpnetsecurity.com/2026/09/23/cve-2026-87902-wordpress-7-1-2-security-release/"
+    },
+    {
+      "label": "Patchstack : Version de sécurité WordPress 7.1.2, LFI non authentifié vers RCE",
+      "href": "https://patchstack.com/articles/wordpress-7-1-2-security-release-unauthenticated-lfi-to-rce/"
+    },
+    {
+      "label": "The Hacker News : Les attaquants exploitent WordPress CVE-2026-87902 quelques heures après la divulgation",
+      "href": "https://thehackernews.com/2026/09/attackers-exploit-wordpress-cve-2026.html"
+    },
+    {
+      "label": "CISA : La CISA ajoute une vulnérabilité exploitée connue au catalogue (25 septembre 2026)",
+      "href": "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+      "label": "Ressources pour développeurs WordPress : Durcir WordPress",
+      "href": "https://developer.wordpress.org/advanced-administration/security/hardening/"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Services de développement web",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Services WordPress et Shopify",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Liste de contrôle de propriété de site web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Les bots plus nombreux que les humains en ligne : ce que cela signifie pour la sécurité des sites web",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "WordPress vs Webflow vs Squarespace pour les entreprises de services",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    }
+  ],
+  "cta": {
+    "title": "Pas sûr que votre site ait reçu le correctif WordPress 7.1.2 ?",
+    "body": "Envoyez-nous votre URL. Pixel2Tech confirmera votre version de WordPress, appliquera le correctif pour votre branche, vérifiera les fichiers et comptes que cette attaque laisse derrière elle, et vous dira clairement si votre configuration de maintenance actuelle fait son travail."
+  },
+  "kind": "article",
+  "path": "/blog/wordpress-7-1-2-security-update",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

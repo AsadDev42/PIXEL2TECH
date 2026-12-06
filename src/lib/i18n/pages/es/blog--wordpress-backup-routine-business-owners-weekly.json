@@ -1,0 +1,100 @@
+{
+  "cta": {
+    "body": "Una rutina semanal de copias de seguridad es una de las formas de seguro más baratas que puede tener un propietario de negocio. Lleva minutos ejecutarla, cuesta poco y convierte un desastre en una breve interrupción. Configúrala esta semana, prueba una restauración y escribe la rutina. Si quieres ayuda para configurar copias de seguridad, seguridad y actualizaciones seguras para tu sitio de WordPress, Pixel2Tech crea y mantiene sitios web de WordPress para empresas de servicios, con rutinas que mantienen tu sitio seguro sin añadir trabajo a tu semana.",
+    "title": "Configura copias de seguridad, seguridad y actualizaciones seguras"
+  },
+  "description": "Una rutina semanal de copias de seguridad de WordPress lleva minutos y ahorra semanas de trabajo. Esto es lo que debes guardar, dónde conservarlo y cómo comprobar que funciona.",
+  "faqs": [
+    {
+      "a": "Cada semana es lo adecuado para la mayoría de los sitios web de negocios que cambian unas pocas veces al mes. Si tu sitio cambia a diario, con nuevas entradas, pedidos o reservas, haz la copia a diario. Haz siempre una copia extra antes de cualquier actualización, nuevo plugin o cambio de diseño, sea cual sea tu programación habitual. La frecuencia adecuada es la que limita cuánto trabajo puedes permitirte perder.",
+      "q": "¿Con qué frecuencia debo hacer una copia de seguridad de mi sitio de WordPress?"
+    },
+    {
+      "a": "Un punto de restauración del alojamiento es una instantánea que guarda tu proveedor, y puede ser útil, pero no la controlas y puede remontarse solo a poco tiempo atrás. Tu propia copia es una copia que controlas, guardada por separado, con una programación que tú eliges. Conserva ambas si puedes, pero nunca dependas solo del proveedor, porque sus instantáneas pueden perderse, ser limitadas o no estar disponibles cuando más las necesitas.",
+      "q": "¿Cuál es la diferencia entre una copia de seguridad y un punto de restauración de mi alojamiento?"
+    },
+    {
+      "a": "Muchos proveedores ofrecen copias, y algunos las incluyen en el plan, pero un plugin dedicado te da más control sobre qué se guarda, con qué frecuencia y dónde se almacena. La mejor configuración para la mayoría de los propietarios es ambas: la copia del proveedor como red de seguridad y una copia de plugin guardada en tu propia cuenta en la nube. Comprueba qué incluye realmente tu alojamiento antes de asumir que estás cubierto.",
+      "q": "¿Necesito un plugin de copias, o puede encargarse mi alojamiento?"
+    },
+    {
+      "a": "La única forma de saberlo es probar una restauración en una copia de prueba (staging) de tu sitio y comprobar que las páginas, las imágenes y los formularios funcionan. Comprueba también que el archivo de copia existe cada semana, que su fecha es reciente y que su tamaño se acerca al tamaño de tu sitio. Si la copia es mucho más pequeña que el sitio, o si falta, algo va mal y hay que corregirlo antes de necesitarla.",
+      "q": "¿Cómo sé si mi copia realmente funciona?"
+    }
+  ],
+  "heading": "Una rutina de copias de seguridad de WordPress que todo propietario de negocio debería ejecutar cada semana",
+  "internalLinks": [
+    {
+      "label": "Conceptos básicos de seguridad de WordPress para propietarios de negocios",
+      "to": "/blog/wordpress-security-basics-business-owners"
+    },
+    {
+      "label": "Actualizaciones de plugins de WordPress sin romper tu sitio",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    }
+  ],
+  "intro": "Una rutina semanal de copias de seguridad de WordPress lleva minutos y ahorra semanas de trabajo. Esto es lo que debes guardar, dónde conservarlo y cómo comprobar que funciona.",
+  "keyTakeaways": [
+    "Haz una copia de seguridad tanto de tus archivos como de tu base de datos, porque un sitio web necesita ambos para volver a la vida.",
+    "Guarda al menos una copia fuera de tu servidor web, por ejemplo en un almacenamiento en la nube o en una unidad separada.",
+    "Ejecuta la copia de seguridad cada semana, y siempre antes de actualizaciones, cambios de diseño o nuevos plugins.",
+    "Prueba una restauración al menos una vez, para saber que la copia funciona antes de necesitarla.",
+    "Escribe la rutina y asigna a una persona responsable de ella, para que se cumpla incluso en semanas con mucho trabajo."
+  ],
+  "keywords": [
+    "WordPress backup routine weekly",
+    "how to back up WordPress site",
+    "WordPress backup plugin business owners",
+    "test WordPress restore staging",
+    "Pixel2Tech WordPress maintenance"
+  ],
+  "kind": "article",
+  "nav": "Una rutina de copias de seguridad de WordPress que todo propietario de negocio debería ejecutar cada semana",
+  "path": "/blog/wordpress-backup-routine-business-owners-weekly",
+  "sections": [
+    {
+      "heading": "Qué debe incluir una copia de seguridad de WordPress",
+      "paragraphs": [
+        "Una rutina semanal de copias de seguridad de WordPress lleva minutos y ahorra semanas de trabajo cuando algo sale mal. Una actualización fallida, un plugin pirateado o un simple error pueden dejar un sitio web fuera de línea en segundos, y sin una copia reciente la recuperación se convierte en una reconstrucción. Esta guía muestra qué guardar, dónde conservarlo y cómo comprobar que tu copia realmente funciona, para que un mal día nunca se convierta en un sitio web perdido.",
+        "Una copia de seguridad completa de WordPress tiene dos partes: los archivos y la base de datos. Los archivos incluyen tus temas, tus plugins, tus subidas y los archivos principales de WordPress. La base de datos guarda tus entradas, tus páginas, tus comentarios, tus ajustes y tus cuentas de usuario. Sin los archivos, tu sitio no tiene diseño ni medios. Sin la base de datos, no tiene contenido. Ambos son necesarios, y una copia que solo guarda uno de ellos no es una copia real.",
+        "La mayoría de los plugins de copias de seguridad guardan ambas partes juntas, que es el enfoque más sencillo para un propietario de negocio. Revisa los ajustes del plugin para confirmar que ambas están incluidas y que la copia cubre la carpeta de subidas donde viven tus imágenes. Algunas configuraciones excluyen carpetas grandes por defecto, lo que puede dejar tus medios atrás. Una comprobación rápida del tamaño de la copia frente al tamaño de tu sitio suele revelar un problema: si la copia es mucho más pequeña que el sitio, falta algo.",
+        "Anota qué contiene tu copia y dónde vive. Si alguna vez necesitas entregar la recuperación a un desarrollador, esa nota ahorra tiempo y evita conjeturas. Debe indicar el plugin utilizado, la programación, la ubicación de almacenamiento y los datos de acceso de la cuenta de almacenamiento, guardados de forma segura. Una copia que no puedes encontrar o no puedes abrir no es mejor que no tener ninguna copia."
+      ]
+    },
+    {
+      "heading": "Dónde guardar tus copias de seguridad",
+      "paragraphs": [
+        "Nunca guardes tu única copia en el mismo servidor que tu sitio web. Si el servidor falla, es pirateado o es suspendido, la copia cae con el sitio. La regla es sencilla: guarda al menos una copia en otro lugar. El almacenamiento en la nube es una buena opción para la mayoría de las pequeñas empresas, porque es automático, conserva copias anteriores y está separado de tu cuenta de alojamiento.",
+        "Una configuración habitual es guardar las copias recientes en la nube y una copia ocasional en una unidad separada o en otra cuenta en la nube. Por ejemplo, una empresa podría guardar las últimas cuatro copias semanales en la nube y descargar una copia mensual en una unidad externa guardada en la oficina. Esto te da varias oportunidades de recuperación, incluso si una copia está dañada o desactualizada. Mantén manejable el número de copias. De cuatro a ocho copias recientes suele ser suficiente, y las copias más antiguas pueden eliminarse según una programación.",
+        "Comprueba quién puede acceder a las copias. La cuenta de almacenamiento debe estar protegida con una contraseña segura y autenticación de dos factores, y solo deben tener acceso las personas que lo necesitan. Una copia contiene una copia completa de tu sitio web, incluidos los datos de clientes, así que trátala con el mismo cuidado que el sitio en vivo. Para saber más sobre cómo mantener seguro el propio sitio, lee [WordPress Security Basics for Business Owners](/blog/wordpress-security-basics-business-owners)."
+      ]
+    },
+    {
+      "heading": "Ejecútala cada semana, y siempre antes de un cambio",
+      "paragraphs": [
+        "Una programación semanal funciona para la mayoría de los sitios web de negocios. Es lo bastante frecuente como para no perder nunca más de una semana de trabajo, y lo bastante ligera como para no convertirse en una carga. Elige un momento tranquilo, como el lunes a primera hora o el domingo por la noche, y configura la copia para que se ejecute automáticamente. Una programación automática es mejor que una manual, porque se cumple incluso en semanas con mucho trabajo.",
+        "Ejecuta siempre una copia extra antes de hacer un cambio. Antes de actualizar WordPress, un tema o un plugin, antes de añadir un nuevo plugin y antes de editar el diseño o el contenido en bloque, haz primero una copia nueva. Si el cambio rompe algo, puedes restaurar en minutos en lugar de pasar horas deshaciéndolo. Este hábito es la parte más valiosa de la rutina, y solo cuesta unos minutos cada vez.",
+        "Asegúrate de que la copia realmente se ejecutó. Una programación automática que falla en silencio es un problema frecuente, y los propietarios suelen descubrirlo solo cuando necesitan la copia. Comprueba una vez a la semana que existe un nuevo archivo de copia, que su fecha es reciente y que su tamaño parece normal. Muchos plugins envían un correo cuando una copia se completa o falla, así que asegúrate de que esos correos llegan a alguien que los lee. Para una forma segura de gestionar las propias actualizaciones, lee [WordPress Plugin Updates Without Breaking Your Site](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Prueba una restauración antes de necesitarla",
+      "paragraphs": [
+        "Una copia que nunca has probado es una esperanza, no un plan. Probar una restauración suena técnico, pero es sencillo con la mayoría de los plugins de copias. El método habitual es restaurar la copia en una copia de prueba (staging) del sitio, una versión privada de prueba que los visitantes no pueden ver, y comprobar que las páginas, las imágenes y los formularios funcionan. Tu proveedor de alojamiento o tu desarrollador puede configurar el staging si aún no lo tienes.",
+        "Haz la prueba al menos una vez, poco después de configurar la rutina, y de nuevo tras cualquier cambio importante en el sitio. Durante la prueba, revisa la página de inicio, algunas páginas clave, el formulario de contacto y las imágenes. Si falta algo, averigua por qué antes de necesitar la copia de verdad. Las causas habituales son una carpeta excluida, una copia que se detuvo a mitad o una cuenta de almacenamiento que se quedó sin espacio. Cada una es fácil de corregir una vez que la conoces.",
+        "Guarda un breve registro de la prueba: la fecha, qué se restauró y si funcionó. Ese registro es útil si alguna vez necesitas demostrar que la rutina funciona, y te recuerda cuándo toca la siguiente prueba. Una prueba cada pocos meses es suficiente para la mayoría de los sitios, además de una prueba nueva tras cualquier cambio en el plugin de copias o en la configuración de almacenamiento."
+      ]
+    },
+    {
+      "heading": "Escribe la rutina y asigna un responsable",
+      "paragraphs": [
+        "Una rutina que vive solo en la cabeza de una persona se detendrá cuando esa persona esté ocupada, de vacaciones o deje la empresa. Escríbela en un documento breve: qué se respalda, con qué frecuencia, dónde viven las copias, cómo comprobar que una copia se ejecutó y cómo restaurarla. Guarda el documento donde tu equipo pueda encontrarlo, y guarda los datos de acceso en un gestor de contraseñas seguro, no en el propio documento.",
+        "Asigna a una persona como responsable de la rutina. Esa persona comprueba cada semana que la copia se ejecutó, hace seguimiento si falló y ejecuta la prueba de restauración cuando toca. El responsable no necesita ser técnico. Necesita saber qué comprobar y a quién llamar si algo va mal. Para una pequeña empresa, el responsable puedes ser tú, un miembro del equipo o tu desarrollador web con un plan de mantenimiento. Lo que importa es que alguien concreto sea responsable.",
+        "Revisa la rutina dos veces al año. Comprueba que el almacenamiento aún tiene espacio, que el plugin sigue teniendo soporte, que la programación sigue ajustándose a la frecuencia con la que cambia el sitio y que el responsable sigue teniendo acceso. Un sitio que se actualiza a diario puede necesitar una copia diaria en lugar de semanal, mientras que un sitio que rara vez cambia puede estar bien con una semanal. Deja que el ritmo de cambio decida el ritmo de las copias, y ajusta la rutina cuando cambie el negocio."
+      ]
+    }
+  ],
+  "title": "Una rutina semanal de copias de seguridad de WordPress para propietarios de negocios",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,124 @@
+{
+  "cta": {
+    "body": "Pixel2Tech si occupa di siti WordPress e Shopify per aziende di servizi e negozi online, inclusi aggiornamenti, backup, controlli di sicurezza e correzioni continue. Se il tuo sito non ha avuto un adeguato controllo di manutenzione da un po', una routine mensile è il punto più semplice da cui iniziare.",
+    "title": "Lascia che Pixel2Tech si occupi del tuo sito WordPress"
+  },
+  "description": "Una pratica routine mensile di manutenzione WordPress per imprenditori: aggiornamenti, backup, controlli di sicurezza, controlli di velocità e controlli dei contenuti che prevengono i tempi di inattività.",
+  "faqs": [
+    {
+      "a": "Una semplice routine mensile di manutenzione WordPress copre sette passi: confermare un backup recente e testato; aggiornare core, tema e plugin, poi testare pagine e moduli chiave; rimuovere plugin, temi e account utente inutilizzati; rivedere i rapporti di sicurezza e l'attività di accesso; controllare velocità e visualizzazione mobile; correggere link interrotti e contenuti obsoleti; e scrivere una breve nota in un registro di manutenzione.",
+      "q": "Quali attività di manutenzione WordPress dovrebbero essere svolte ogni mese?"
+    },
+    {
+      "a": "Fai prima il backup, poi aggiorna il core di WordPress, poi il tema, poi i plugin, un gruppo alla volta. Aggiornare tutto in una volta rende difficile capire quale modifica ha causato un problema. In seguito, controlla la home page, una pagina di servizio, la pagina dei contatti e qualsiasi passo di pagamento o prenotazione, e invia una richiesta di prova tramite il tuo modulo.",
+      "q": "In che ordine dovrebbero essere fatti gli aggiornamenti di WordPress?"
+    },
+    {
+      "a": "Controlla che esista un backup recente e che includa sia i file sia il database. Se i backup sono automatici, leggi i rapporti, perché un lavoro di backup fallito che nessuno legge equivale a nessun backup. Ogni tanto, prova il processo di ripristino su una copia di staging invece che sul sito attivo.",
+      "q": "Come faccio a sapere se i miei backup WordPress funzionano davvero?"
+    },
+    {
+      "a": "Sì. Plugin e temi inutilizzati non sono innocui: hanno ancora bisogno di aggiornamenti e aggiungono ancora rischio, anche quando inattivi. Se un plugin non viene usato da mesi, eliminalo invece di lasciarlo installato. La stessa revisione mensile è un buon momento per rimuovere gli account utente delle persone che non lavorano più con te.",
+      "q": "Devo eliminare plugin e temi WordPress inattivi?"
+    },
+    {
+      "a": "Un registro di manutenzione WordPress di una pagina registra la data, cosa è stato aggiornato, cosa è stato testato e qualsiasi cosa necessiti di attenzione il mese successivo. Se un problema compare in seguito, il registro mostra cosa è cambiato e quando. Se qualcun altro rileva il sito, gli mostra la routine. Abbinalo a un giorno fisso ogni mese per i controlli.",
+      "q": "Perché tenere un registro di manutenzione WordPress?"
+    }
+  ],
+  "heading": "Manutenzione WordPress: le attività mensili che impediscono ai piccoli problemi di diventare tempi di inattività",
+  "internalLinks": [
+    {
+      "label": "WordPress contro Webflow contro Squarespace per un sito di un'azienda di servizi",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Correzione di sicurezza WordPress 7.1.2: cosa devono fare ora gli imprenditori",
+      "to": "/blog/wordpress-7-1-2-security-update"
+    }
+  ],
+  "intro": "Una pratica routine mensile di manutenzione WordPress per imprenditori: aggiornamenti, backup, controlli di sicurezza, controlli di velocità e controlli dei contenuti che prevengono i tempi di inattività.",
+  "keyTakeaways": [
+    "Un sito web silenzioso può nascondere piccoli problemi finché il sito non va giù o una richiesta non arriva mai.",
+    "Prova i backup, inclusi file e database, prima di aggiornare qualsiasi cosa.",
+    "Aggiorna in ordine: backup, core, tema, poi plugin, e prova pagine e moduli chiave in seguito.",
+    "Rivedi utenti, rapporti di sicurezza e attività di accesso, e rimuovi account, plugin e temi inutilizzati.",
+    "Controlla velocità e visualizzazione mobile, e correggi link interrotti e contenuti obsoleti.",
+    "Tieni un registro mensile di una pagina, con un giorno fisso ogni mese per la routine."
+  ],
+  "keywords": [
+    "WordPress maintenance",
+    "WordPress backups",
+    "WordPress updates",
+    "WordPress security",
+    "website speed",
+    "monthly maintenance"
+  ],
+  "kind": "article",
+  "nav": "Manutenzione WordPress: le attività mensili che impediscono ai piccoli problemi di diventare tempi di inattività",
+  "path": "/blog/wordpress-monthly-maintenance-tasks",
+  "sections": [
+    {
+      "heading": "Perché un sito web silenzioso ha ancora bisogno di attenzione",
+      "paragraphs": [
+        "Un sito WordPress può sembrare a posto mentre piccoli problemi si accumulano sotto. Un plugin resta indietro con gli aggiornamenti. Un backup smette di funzionare. Un account utente inutilizzato resta attivo. Un modulo smette di inviare messaggi. Niente di tutto ciò si vede sulla home page, fino al giorno in cui il sito va giù o una richiesta non arriva mai.",
+        "La manutenzione mensile non riguarda la ricostruzione costante. È una routine breve e regolare che individua i piccoli problemi mentre sono ancora facili da correggere."
+      ]
+    },
+    {
+      "heading": "Inizia con un backup che hai davvero testato",
+      "paragraphs": [
+        "I backup contano solo se puoi ripristinare da essi. Prima di aggiornare qualsiasi cosa, controlla che esista un backup recente e che includa sia i file sia il database. Ogni tanto, prova il processo di ripristino su una copia di staging, non sul sito attivo.",
+        "Se il tuo backup è automatico, controlla i rapporti. Automatico non significa funzionante. Un lavoro di backup fallito che nessuno legge equivale a nessun backup."
+      ]
+    },
+    {
+      "heading": "Aggiorna nell'ordine giusto e controlla dopo",
+      "paragraphs": [
+        "Un ordine di aggiornamento sensato è: backup per primo, poi il core di WordPress, poi il tema, poi i plugin, un gruppo alla volta. Aggiornare tutto in una volta rende difficile sapere quale modifica ha causato un problema.",
+        "Dopo gli aggiornamenti, controlla le pagine che contano di più: la home page, una pagina di servizio, la pagina dei contatti e il passo di pagamento o prenotazione se ne hai uno. Invia una richiesta di prova tramite il tuo modulo. Molti proprietari scoprono moduli rotti mesi dopo la rottura, perché nessuno li ha testati.",
+        "Rimuovi plugin e temi che non usi più. Il codice inutilizzato non è innocuo. Ha ancora bisogno di aggiornamenti e aggiunge ancora rischio. Se un plugin non viene usato da mesi, eliminalo invece di lasciarlo installato e inattivo."
+      ]
+    },
+    {
+      "heading": "Rivedi utenti, commenti e basi di sicurezza",
+      "paragraphs": [
+        "Una volta al mese, rivedi chi può accedere al tuo sito. Rimuovi gli account delle persone che non lavorano più con te e controlla che gli amministratori siano solo le persone che hanno davvero bisogno di quel livello di accesso. Password forti e uniche e autenticazione a due fattori per gli account amministratore sono passi di base che prevengono le intrusioni più comuni.",
+        "Controlla commenti spam e registrazioni utente indesiderate. Un aumento improvviso di uno dei due può essere un primo segnale che un modulo o un'impostazione ha bisogno di attenzione. Conferma anche che il tuo plugin o servizio di sicurezza sia attivo e stia riportando, invece di presumere che stia funzionando."
+      ]
+    },
+    {
+      "heading": "Controlla velocità e visualizzazione mobile, non solo desktop",
+      "paragraphs": [
+        "I problemi di velocità e layout spesso compaiono gradualmente, man mano che vengono aggiunti nuovi plugin e immagini. Una volta al mese, apri le tue pagine principali su un telefono, non solo su un computer desktop. Controlla che i pulsanti siano facili da toccare, il testo sia leggibile senza zoom e le immagini si carichino in un ordine sensato.",
+        "Guarda anche le tue immagini più grandi. Una singola immagine non compressa caricata da un membro del team può rallentare un'intera pagina. Ridimensionare e comprimere le immagini prima del caricamento è una piccola abitudine che mantiene il sito veloce nel tempo."
+      ]
+    },
+    {
+      "heading": "Mantieni contenuti e link aggiornati",
+      "paragraphs": [
+        "Link interrotti e informazioni obsolete danneggiano silenziosamente la fiducia. Controlla che i tuoi dati di contatto, orari di apertura, descrizioni dei servizi e note sui prezzi corrispondano ancora alla realtà. Aggiorna le pagine del team quando le persone entrano o escono, e rimuovi le offerte stagionali terminate.",
+        "Un rapido controllo dei link una volta al mese basta per la maggior parte dei siti piccoli. Correggi prima i link interni interrotti, poiché sono pagine che controlli tu. Poi controlla i link esterni importanti, come strumenti di prenotazione e profili social."
+      ]
+    },
+    {
+      "heading": "Scrivi cosa hai fatto",
+      "paragraphs": [
+        "Un registro di manutenzione di una pagina fa risparmiare tempo e discussioni. Annota la data, cosa è stato aggiornato, cosa è stato testato e qualsiasi cosa necessiti di attenzione il mese successivo. Se un problema compare in seguito, il registro mostra cosa è cambiato e quando. Se qualcun altro rileva il sito, il registro gli mostra la routine.",
+        "Una semplice lista di controllo mensile potrebbe essere così:",
+        "1. Confermare un backup recente e testato",
+        "2. Aggiornare core, tema e plugin, poi testare pagine e moduli chiave",
+        "3. Rimuovere plugin, temi e account utente inutilizzati",
+        "4. Rivedere i rapporti di sicurezza e l'attività di accesso",
+        "5. Controllare velocità e visualizzazione mobile sulle pagine principali",
+        "6. Correggere link interrotti e contenuti obsoleti",
+        "7. Scrivere una breve nota nel registro di manutenzione",
+        "Fissa un giorno ogni mese per questa routine. Le aziende che subiscono tempi di inattività sono raramente quelle con i siti peggiori. Sono quelle senza alcuna routine.",
+        "Pixel2Tech si occupa di siti WordPress e Shopify per aziende di servizi e negozi online, inclusi aggiornamenti, backup, controlli di sicurezza e correzioni continue. Se il tuo sito non ha avuto un adeguato controllo di manutenzione da un po', una routine mensile è il punto più semplice da cui iniziare."
+      ]
+    }
+  ],
+  "title": "Attività mensili di manutenzione WordPress che prevengono i tempi di inattività",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

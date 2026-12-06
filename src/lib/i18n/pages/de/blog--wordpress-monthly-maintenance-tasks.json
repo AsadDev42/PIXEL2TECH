@@ -1,0 +1,124 @@
+{
+  "cta": {
+    "body": "Pixel2Tech betreut WordPress- und Shopify-Websites für Dienstleistungsunternehmen und Online-Shops, einschließlich Updates, Backups, Sicherheitsprüfungen und laufender Korrekturen. Wenn Ihre Website seit einiger Zeit keine ordentliche Wartungsprüfung hatte, ist eine monatliche Routine der einfachste Einstieg.",
+    "title": "Lassen Sie Pixel2Tech Ihre WordPress-Website betreuen"
+  },
+  "description": "Eine praktische monatliche WordPress-Wartungsroutine für Geschäftsinhaber: Updates, Backups, Sicherheitsprüfungen, Geschwindigkeitsprüfungen und Inhaltsprüfungen, die Ausfallzeiten verhindern.",
+  "faqs": [
+    {
+      "a": "Eine einfache monatliche WordPress-Wartungsroutine umfasst sieben Schritte: ein aktuelles, getestetes Backup bestätigen; Core, Theme und Plugins aktualisieren und danach wichtige Seiten und Formulare testen; ungenutzte Plugins, Themes und Benutzerkonten entfernen; Sicherheitsberichte und Anmeldeaktivitäten überprüfen; Geschwindigkeit und mobile Darstellung prüfen; defekte Links und veraltete Inhalte korrigieren; und eine kurze Notiz in ein Wartungsprotokoll schreiben.",
+      "q": "Welche WordPress-Wartungsaufgaben sollten jeden Monat erledigt werden?"
+    },
+    {
+      "a": "Erstellen Sie zuerst ein Backup, aktualisieren Sie dann den WordPress-Core, dann das Theme, dann die Plugins, eine Gruppe nach der anderen. Alles auf einmal zu aktualisieren macht es schwer zu erkennen, welche Änderung ein Problem verursacht hat. Prüfen Sie danach die Startseite, eine Dienstleistungsseite, die Kontaktseite und jeden Checkout- oder Buchungsschritt und senden Sie eine Testanfrage über Ihr eigenes Formular.",
+      "q": "In welcher Reihenfolge sollten WordPress-Updates durchgeführt werden?"
+    },
+    {
+      "a": "Prüfen Sie, ob ein aktuelles Backup existiert und ob es sowohl die Dateien als auch die Datenbank enthält. Wenn Backups automatisch laufen, lesen Sie die Berichte, denn ein fehlgeschlagener Backup-Job, den niemand liest, ist dasselbe wie gar kein Backup. Testen Sie von Zeit zu Zeit den Wiederherstellungsprozess auf einer Staging-Kopie statt auf der Live-Website.",
+      "q": "Woher weiß ich, ob meine WordPress-Backups wirklich funktionieren?"
+    },
+    {
+      "a": "Ja. Ungenutzte Plugins und Themes sind nicht harmlos: Sie brauchen weiterhin Updates und stellen weiterhin ein Risiko dar, selbst wenn sie inaktiv sind. Wenn ein Plugin seit Monaten nicht genutzt wurde, löschen Sie es, statt es installiert zu lassen. Dieselbe monatliche Überprüfung ist ein guter Zeitpunkt, um Benutzerkonten von Personen zu entfernen, die nicht mehr mit Ihnen arbeiten.",
+      "q": "Sollte ich inaktive WordPress-Plugins und -Themes löschen?"
+    },
+    {
+      "a": "Ein einseitiges WordPress-Wartungsprotokoll hält das Datum fest, was aktualisiert wurde, was getestet wurde und was nächsten Monat Aufmerksamkeit braucht. Wenn später ein Problem auftritt, zeigt das Protokoll, was sich wann geändert hat. Wenn jemand anderes die Website übernimmt, zeigt es ihm die Routine. Verbinden Sie es mit einem festen Tag jeden Monat für die Prüfungen.",
+      "q": "Warum ein WordPress-Wartungsprotokoll führen?"
+    }
+  ],
+  "heading": "WordPress-Wartung: Die monatlichen Aufgaben, die verhindern, dass kleine Probleme zu Ausfallzeiten werden",
+  "internalLinks": [
+    {
+      "label": "WordPress vs. Webflow vs. Squarespace für eine Dienstleistungs-Website",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "WordPress 7.1.2 Sicherheitsfix: Was Geschäftsinhaber jetzt tun müssen",
+      "to": "/blog/wordpress-7-1-2-security-update"
+    }
+  ],
+  "intro": "Eine praktische monatliche WordPress-Wartungsroutine für Geschäftsinhaber: Updates, Backups, Sicherheitsprüfungen, Geschwindigkeitsprüfungen und Inhaltsprüfungen, die Ausfallzeiten verhindern.",
+  "keyTakeaways": [
+    "Eine ruhige Website kann kleine Probleme verbergen, bis die Website ausfällt oder eine Anfrage nie ankommt.",
+    "Testen Sie Backups, einschließlich Dateien und Datenbank, bevor Sie etwas aktualisieren.",
+    "Aktualisieren Sie in der Reihenfolge: Backup, Core, Theme, dann Plugins, und testen Sie danach wichtige Seiten und Formulare.",
+    "Überprüfen Sie Benutzer, Sicherheitsberichte und Anmeldeaktivitäten und entfernen Sie ungenutzte Konten, Plugins und Themes.",
+    "Prüfen Sie Geschwindigkeit und mobile Darstellung und korrigieren Sie defekte Links und veraltete Inhalte.",
+    "Führen Sie ein einseitiges monatliches Protokoll, mit einem festen Tag jeden Monat für die Routine."
+  ],
+  "keywords": [
+    "WordPress maintenance",
+    "WordPress backups",
+    "WordPress updates",
+    "WordPress security",
+    "website speed",
+    "monthly maintenance"
+  ],
+  "kind": "article",
+  "nav": "WordPress-Wartung: Die monatlichen Aufgaben, die verhindern, dass kleine Probleme zu Ausfallzeiten werden",
+  "path": "/blog/wordpress-monthly-maintenance-tasks",
+  "sections": [
+    {
+      "heading": "Warum eine ruhige Website trotzdem Aufmerksamkeit braucht",
+      "paragraphs": [
+        "Eine WordPress-Website kann gut aussehen, während sich darunter kleine Probleme aufbauen. Ein Plugin hinkt bei Updates hinterher. Ein Backup hört auf zu laufen. Ein ungenutztes Benutzerkonto bleibt aktiv. Ein Formular hört auf, Nachrichten zu senden. Nichts davon zeigt sich auf der Startseite, bis zu dem Tag, an dem die Website ausfällt oder eine Anfrage nie ankommt.",
+        "Bei monatlicher Wartung geht es nicht um ständiges Neuerstellen. Es ist eine kurze, regelmäßige Routine, die kleine Probleme erkennt, solange sie noch leicht zu beheben sind."
+      ]
+    },
+    {
+      "heading": "Beginnen Sie mit einem Backup, das Sie wirklich getestet haben",
+      "paragraphs": [
+        "Backups zählen nur, wenn Sie daraus wiederherstellen können. Bevor Sie etwas aktualisieren, prüfen Sie, ob ein aktuelles Backup existiert und ob es sowohl die Dateien als auch die Datenbank enthält. Testen Sie von Zeit zu Zeit den Wiederherstellungsprozess auf einer Staging-Kopie, nicht auf der Live-Website.",
+        "Wenn Ihr Backup automatisch ist, prüfen Sie die Berichte. Automatisch bedeutet nicht, dass es funktioniert. Ein fehlgeschlagener Backup-Job, den niemand liest, ist dasselbe wie gar kein Backup."
+      ]
+    },
+    {
+      "heading": "Aktualisieren Sie in der richtigen Reihenfolge und prüfen Sie danach",
+      "paragraphs": [
+        "Eine sinnvolle Update-Reihenfolge ist: zuerst Backup, dann WordPress-Core, dann das Theme, dann Plugins, eine Gruppe nach der anderen. Alles auf einmal zu aktualisieren macht es schwer zu wissen, welche Änderung ein Problem verursacht hat.",
+        "Prüfen Sie nach den Updates die Seiten, die am wichtigsten sind: die Startseite, eine Dienstleistungsseite, die Kontaktseite und den Checkout- oder Buchungsschritt, falls Sie einen haben. Senden Sie eine Testanfrage über Ihr eigenes Formular. Viele Website-Betreiber entdecken defekte Formulare Monate nach dem Defekt, weil niemand sie getestet hat.",
+        "Entfernen Sie Plugins und Themes, die Sie nicht mehr verwenden. Ungenutzter Code ist nicht harmlos. Er braucht weiterhin Updates und stellt weiterhin ein Risiko dar. Wenn ein Plugin seit Monaten nicht genutzt wurde, löschen Sie es, statt es installiert und inaktiv zu lassen."
+      ]
+    },
+    {
+      "heading": "Überprüfen Sie Benutzer, Kommentare und Sicherheitsgrundlagen",
+      "paragraphs": [
+        "Überprüfen Sie einmal im Monat, wer sich auf Ihrer Website anmelden kann. Entfernen Sie Konten von Personen, die nicht mehr mit Ihnen arbeiten, und prüfen Sie, ob Administratoren nur die Personen sind, die diese Zugriffsebene wirklich brauchen. Starke, einzigartige Passwörter und Zwei-Faktor-Authentifizierung für Admin-Konten sind grundlegende Schritte, die die häufigsten Einbrüche verhindern.",
+        "Prüfen Sie auf Spam-Kommentare und unerwünschte Benutzerregistrierungen. Ein plötzlicher Anstieg bei einem von beiden kann ein frühes Zeichen dafür sein, dass ein Formular oder eine Einstellung Aufmerksamkeit braucht. Bestätigen Sie auch, dass Ihr Sicherheits-Plugin oder -Dienst aktiv ist und berichtet, statt anzunehmen, dass es läuft."
+      ]
+    },
+    {
+      "heading": "Prüfen Sie Geschwindigkeit und mobile Darstellung, nicht nur Desktop",
+      "paragraphs": [
+        "Geschwindigkeits- und Layoutprobleme treten oft schrittweise auf, wenn neue Plugins und Bilder hinzugefügt werden. Öffnen Sie einmal im Monat Ihre Hauptseiten auf einem Telefon, nicht nur auf einem Desktop-Computer. Prüfen Sie, ob Schaltflächen leicht zu tippen sind, Text ohne Zoomen lesbar ist und Bilder in einer sinnvollen Reihenfolge laden.",
+        "Sehen Sie sich auch Ihre größten Bilder an. Ein einziges unkomprimiertes Bild, das von einem Teammitglied hochgeladen wurde, kann eine ganze Seite verlangsamen. Das Skalieren und Komprimieren von Bildern vor dem Hochladen ist eine kleine Gewohnheit, die die Website im Laufe der Zeit schnell hält."
+      ]
+    },
+    {
+      "heading": "Halten Sie Inhalte und Links aktuell",
+      "paragraphs": [
+        "Defekte Links und veraltete Informationen schaden dem Vertrauen leise. Prüfen Sie, ob Ihre Kontaktdaten, Öffnungszeiten, Dienstleistungsbeschreibungen und Preisangaben noch der Realität entsprechen. Aktualisieren Sie Teamseiten, wenn Personen hinzukommen oder gehen, und entfernen Sie saisonale Angebote, die beendet sind.",
+        "Eine schnelle Linkprüfung einmal im Monat reicht für die meisten kleinen Websites aus. Korrigieren Sie zuerst defekte interne Links, da das Seiten sind, die Sie kontrollieren. Prüfen Sie dann wichtige externe Links, wie Buchungstools und Social-Media-Profile."
+      ]
+    },
+    {
+      "heading": "Schreiben Sie auf, was Sie getan haben",
+      "paragraphs": [
+        "Ein einseitiges Wartungsprotokoll spart Zeit und Diskussionen. Notieren Sie das Datum, was aktualisiert wurde, was getestet wurde und was nächsten Monat Aufmerksamkeit braucht. Wenn später ein Problem auftritt, zeigt das Protokoll, was sich wann geändert hat. Wenn jemand anderes die Website übernimmt, zeigt das Protokoll ihm die Routine.",
+        "Eine einfache monatliche Checkliste könnte so aussehen:",
+        "1. Ein aktuelles, getestetes Backup bestätigen",
+        "2. Core, Theme und Plugins aktualisieren, dann wichtige Seiten und Formulare testen",
+        "3. Ungenutzte Plugins, Themes und Benutzerkonten entfernen",
+        "4. Sicherheitsberichte und Anmeldeaktivitäten überprüfen",
+        "5. Geschwindigkeit und mobile Darstellung auf Hauptseiten prüfen",
+        "6. Defekte Links und veraltete Inhalte korrigieren",
+        "7. Eine kurze Notiz ins Wartungsprotokoll schreiben",
+        "Legen Sie einen festen Tag jeden Monat für diese Routine fest. Die Unternehmen, die Ausfallzeiten erleiden, sind selten die mit den schlechtesten Websites. Es sind die ohne jede Routine.",
+        "Pixel2Tech betreut WordPress- und Shopify-Websites für Dienstleistungsunternehmen und Online-Shops, einschließlich Updates, Backups, Sicherheitsprüfungen und laufender Korrekturen. Wenn Ihre Website seit einiger Zeit keine ordentliche Wartungsprüfung hatte, ist eine monatliche Routine der einfachste Einstieg."
+      ]
+    }
+  ],
+  "title": "Monatliche WordPress-Wartungsaufgaben, die Ausfallzeiten verhindern",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

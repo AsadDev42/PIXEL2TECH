@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Les mises à jour de plugins ne sont pas une tâche à expédier. C'est une habitude courte et régulière qui garde un site WordPress sûr et fonctionnel. Pixel2Tech entretient des sites WordPress et Shopify avec des routines de mise à jour planifiées, des sauvegardes et des contrôles, pour que les mises à jour protègent l'entreprise au lieu de l'interrompre. Si les mises à jour vous semblent risquées sur votre site, commencez par la routine de sauvegarde et de lots ci-dessus, et tenez le journal.",
+    "title": "Gardez les mises à jour sûres, semaine après semaine"
+  },
+  "description": "Les mises à jour de plugins WordPress gardent votre site sûr, mais une mise à jour précipitée peut le casser. Une routine hebdomadaire sûre avec sauvegarde, contrôle en staging et plan de retour en arrière.",
+  "faqs": [
+    {
+      "a": "Vérifiez chaque semaine pour la plupart des sites de petites entreprises. Les mises à jour de sécurité ne doivent pas attendre une tournée mensuelle, mais les mises à jour de routine sont plus sûres dans une session hebdomadaire planifiée que dans un clic précipité et improvisé.",
+      "q": "À quelle fréquence les plugins WordPress doivent-ils être mis à jour ?"
+    },
+    {
+      "a": "Non, pas sur un site en ligne. Mettez à jour par petits lots et vérifiez après chaque lot, pour qu'un problème puisse être attribué à quelques plugins plutôt qu'à vingt.",
+      "q": "Dois-je cliquer sur tout mettre à jour ?"
+    },
+    {
+      "a": "Gardez votre calme, restaurez la sauvegarde prise avant ce lot et notez quel lot a causé le problème. Ensuite, examinez ce plugin seul, ou demandez de l'aide, avant de le remettre à jour sur le site en ligne.",
+      "q": "Que dois-je faire si une mise à jour casse le site ?"
+    },
+    {
+      "a": "Un site de test (staging) est l'endroit le plus sûr pour tester les mises à jour majeures, mais même sans lui, une sauvegarde fraîche, de petits lots et un moment calme pour mettre à jour réduisent beaucoup le risque.",
+      "q": "Ai-je besoin d'un site de test (staging) ?"
+    },
+    {
+      "a": "Vérifiez les actions que font les clients, pas seulement si la page d'accueil se charge. Envoyez le formulaire de contact, recherchez un terme réel, vérifiez le menu, les boutons et les formulaires sur un téléphone et, pour une boutique, ajoutez un produit au panier et confirmez que les options de paiement apparaissent au paiement. Vérifiez aussi la vitesse et l'apparence sur une ou deux pages clés, car une mise à jour peut changer le style ou masquer une section.",
+      "q": "Que dois-je vérifier après les mises à jour de plugins WordPress ?"
+    }
+  ],
+  "heading": "Mises à jour de plugins WordPress sans casser votre site : une routine hebdomadaire sûre",
+  "internalLinks": [
+    {
+      "label": "Maintenance WordPress : les tâches mensuelles qui empêchent les petits problèmes de devenir des pannes",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    },
+    {
+      "label": "Questions sur le paiement Shopify que les clients posent avant d'acheter (et où y répondre)",
+      "to": "/blog/shopify-checkout-questions-before-buy"
+    }
+  ],
+  "intro": "Les mises à jour de plugins WordPress gardent votre site sûr, mais une mise à jour précipitée peut le casser. Une routine hebdomadaire sûre avec sauvegarde, contrôle en staging et plan de retour en arrière.",
+  "keyTakeaways": [
+    "Ne mettez jamais à jour des plugins sur un site en ligne sans une sauvegarde fraîche que vous pouvez restaurer.",
+    "Mettez à jour par petits lots et vérifiez le site après chaque lot, pour qu'un problème soit facile à retracer.",
+    "Lisez les notes de mise à jour pour les changements majeurs et retenez les mises à jour qui changent le fonctionnement d'un plugin.",
+    "Testez les formulaires, le paiement, la recherche et les pages mobiles après chaque tournée de mises à jour.",
+    "Tenez un journal simple des mises à jour, pour que la prochaine personne sache ce qui a changé et quand."
+  ],
+  "keywords": [
+    "WordPress plugin updates",
+    "WordPress maintenance",
+    "safe update routine",
+    "WordPress security",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Mises à jour de plugins WordPress sans casser votre site : une routine hebdomadaire sûre",
+  "path": "/blog/wordpress-plugin-updates-safe-routine",
+  "sections": [
+    {
+      "heading": "Commencez par une sauvegarde que vous avez vraiment testée",
+      "paragraphs": [
+        "Les mises à jour de plugins WordPress sont faciles à ignorer et faciles à précipiter, et les deux habitudes causent des problèmes. Ignorez-les et votre site accumule des problèmes de sécurité connus. Précipitez-les, en cliquant sur tout mettre à jour sur un site en ligne un matin chargé, et un seul plugin incompatible peut casser un formulaire, un paiement ou une page entière. Une courte routine hebdomadaire élimine la majeure partie de ce risque. Elle prend moins de temps que de réparer un site cassé et garde l'équilibre entre sécurité, vitesse et stabilité.",
+        "Une sauvegarde que vous n'avez jamais restaurée est un espoir, pas un filet de sécurité. Avant toute tournée de mises à jour, faites une sauvegarde complète qui inclut les fichiers et la base de données, et stockez-la dans un endroit séparé du site lui-même. Si votre hébergement ou votre outil de sauvegarde offre une restauration en un clic, confirmez que l'option de restauration est disponible et que vous savez où elle se trouve. Cette étape prend quelques minutes, et c'est l'étape qui transforme une mauvaise mise à jour d'une crise en un court retard.",
+        "Notez aussi l'état actuel du site avant de changer quoi que ce soit. Ouvrez la page d'accueil, une page de service, le formulaire de contact et, pour une boutique, un test de paiement, et confirmez qu'ils fonctionnent. Une note rapide, comme formulaires fonctionnels à 10 h 00, vous donne une comparaison claire après les mises à jour."
+      ]
+    },
+    {
+      "heading": "Mettez à jour par petits lots, pas tout à la fois",
+      "paragraphs": [
+        "Mettre à jour vingt plugins à la fois rend la recherche de panne presque impossible. Si quelque chose casse, vous ne saurez pas quelle mise à jour l'a causé. Mettez à jour par petits lots à la place, par exemple trois à cinq plugins à la fois, en commençant par les moins critiques. Après chaque lot, rechargez les pages clés et testez les actions principales : un envoi de formulaire, une recherche, un menu sur un téléphone et une étape de paiement si vous vendez en ligne.",
+        "Si un lot cause un problème, vous n'avez qu'à vérifier ces quelques plugins. Annulez ce lot, restaurez si nécessaire et examinez ce plugin, plutôt que de défaire toute une matinée de mises à jour. Les quelques minutes supplémentaires de vérification font économiser des heures de suppositions."
+      ]
+    },
+    {
+      "heading": "Lisez les notes, surtout pour les mises à jour majeures",
+      "paragraphs": [
+        "Toutes les mises à jour ne sont pas identiques. Une petite mise à jour de sécurité ou de correction de bogue est généralement sûre à appliquer rapidement. Une mise à jour de version majeure, où le premier chiffre change, peut changer des réglages, supprimer des fonctions ou exiger une version plus récente de WordPress ou PHP. Lisez les notes de mise à jour pour les mises à jour majeures avant de les appliquer, et vérifiez si l'auteur du plugin indique des changements incompatibles ou des étapes requises.",
+        "Si une mise à jour majeure change une fonction dont dépend votre site, retenez-la jusqu'à ce que vous ayez le temps de la tester correctement, idéalement sur une copie de test (staging) du site. Une copie de test est une copie privée où vous pouvez casser des choses en sécurité. Si vous n'avez pas de staging, mettez au moins à jour à un moment calme, avec une sauvegarde fraîche prête, et évitez de mettre à jour juste avant une campagne, une vente ou une période chargée."
+      ]
+    },
+    {
+      "heading": "Vérifiez ce que les clients utilisent vraiment, après chaque tournée",
+      "paragraphs": [
+        "Après les mises à jour, ne vérifiez pas seulement que la page d'accueil se charge. Vérifiez les actions que font les clients. Envoyez le formulaire de contact et confirmez que le message de confirmation apparaît. Recherchez sur le site un terme réel qu'un client utiliserait. Ouvrez le site sur un téléphone et vérifiez le menu, les boutons et les formulaires. Pour une boutique, ajoutez un produit au panier, atteignez la page de paiement et confirmez que les options de paiement apparaissent comme prévu.",
+        "Vérifiez aussi la vitesse et l'apparence sur une ou deux pages clés. Une mise à jour de plugin peut changer le style, ralentir une page ou masquer une section qui était visible. Repérer ces changements dans la même session, pendant que le journal des mises à jour est frais, les rend beaucoup plus faciles à corriger que de les découvrir des jours plus tard par une plainte de client."
+      ]
+    },
+    {
+      "heading": "Tenez un journal simple et supprimez ce que vous n'utilisez plus",
+      "paragraphs": [
+        "Un journal d'une ligne par tournée de mises à jour suffit : la date, les plugins mis à jour et tout problème trouvé et comment il a été corrigé. Partagez ce journal avec toute autre personne qui gère le site, pour que la prochaine mise à jour ne répète pas la même erreur. Avec le temps, le journal montre aussi quels plugins se mettent à jour sans problème et lesquels causent des problèmes répétés, ce qui est utile pour décider de garder, remplacer ou supprimer un plugin.",
+        "Pendant que vous êtes dans la routine, cherchez les plugins que vous n'utilisez plus. Les plugins inutilisés doivent être désactivés et supprimés, pas laissés installés et périmés, car ils ajoutent toujours un risque. Un ensemble plus petit de plugins bien entretenus est plus facile à mettre à jour, plus facile à sécuriser et plus facile à dépanner qu'une longue liste d'outils à moitié oubliés."
+      ]
+    }
+  ],
+  "title": "Mises à jour de plugins WordPress : une routine hebdomadaire sûre",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

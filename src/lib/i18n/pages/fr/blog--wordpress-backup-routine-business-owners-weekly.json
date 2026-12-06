@@ -1,0 +1,100 @@
+{
+  "cta": {
+    "body": "Une routine de sauvegarde hebdomadaire est l'une des formes d'assurance les moins chères qu'un chef d'entreprise puisse avoir. Elle prend quelques minutes, coûte peu et transforme un désastre en une courte interruption. Mettez-la en place cette semaine, testez une restauration et écrivez la routine. Si vous souhaitez de l'aide pour configurer les sauvegardes, la sécurité et des mises à jour sûres pour votre site WordPress, Pixel2Tech crée et entretient des sites WordPress pour les entreprises de services, avec des routines qui protègent votre site sans ajouter de travail à votre semaine.",
+    "title": "Configurez les sauvegardes, la sécurité et des mises à jour sûres"
+  },
+  "description": "Une routine de sauvegarde WordPress hebdomadaire prend quelques minutes et évite des semaines de travail. Voici quoi enregistrer, où le conserver et comment tester que cela fonctionne.",
+  "faqs": [
+    {
+      "a": "Une fois par semaine convient à la plupart des sites d'entreprise qui changent quelques fois par mois. Si votre site change chaque jour, avec de nouveaux articles, commandes ou réservations, sauvegardez chaque jour. Faites toujours une sauvegarde supplémentaire avant toute mise à jour, tout nouveau plugin ou tout changement de design, quel que soit votre calendrier habituel. La bonne fréquence est celle qui limite le travail que vous pouvez vous permettre de perdre.",
+      "q": "À quelle fréquence dois-je sauvegarder mon site WordPress ?"
+    },
+    {
+      "a": "Un point de restauration de l'hébergeur est un instantané conservé par votre hébergeur, qui peut être utile, mais vous ne le contrôlez pas et il ne remonte peut-être qu'à peu de temps. Votre propre sauvegarde est une copie que vous contrôlez, stockée séparément, avec un calendrier que vous choisissez. Conservez les deux si vous le pouvez, mais ne comptez jamais uniquement sur l'hébergeur, car ses instantanés peuvent être perdus, limités ou indisponibles au moment où vous en avez le plus besoin.",
+      "q": "Quelle est la différence entre une sauvegarde et un point de restauration de mon hébergeur ?"
+    },
+    {
+      "a": "De nombreux hébergeurs proposent des sauvegardes, et certains les incluent dans l'offre, mais un plugin de sauvegarde dédié vous donne plus de contrôle sur ce qui est enregistré, la fréquence et le lieu de stockage. La meilleure configuration pour la plupart des propriétaires est les deux : la sauvegarde de l'hébergeur comme filet de sécurité, et une sauvegarde par plugin stockée dans votre propre compte cloud. Vérifiez ce que votre hébergement inclut réellement avant de supposer que vous êtes couvert.",
+      "q": "Ai-je besoin d'un plugin de sauvegarde, ou mon hébergeur peut-il s'en charger ?"
+    },
+    {
+      "a": "La seule façon de le savoir est de tester une restauration sur une copie de test (staging) de votre site et de vérifier que les pages, les images et les formulaires fonctionnent. Vérifiez aussi chaque semaine que le fichier de sauvegarde existe, que sa date est récente et que sa taille est proche de celle de votre site. Si la sauvegarde est beaucoup plus petite que le site, ou si elle est absente, quelque chose ne va pas et doit être corrigé avant que vous en ayez besoin.",
+      "q": "Comment savoir si ma sauvegarde fonctionne vraiment ?"
+    }
+  ],
+  "heading": "Une routine de sauvegarde WordPress que tout chef d'entreprise devrait exécuter chaque semaine",
+  "internalLinks": [
+    {
+      "label": "Bases de la sécurité WordPress pour les chefs d'entreprise",
+      "to": "/blog/wordpress-security-basics-business-owners"
+    },
+    {
+      "label": "Mises à jour de plugins WordPress sans casser votre site",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    }
+  ],
+  "intro": "Une routine de sauvegarde WordPress hebdomadaire prend quelques minutes et évite des semaines de travail. Voici quoi enregistrer, où le conserver et comment tester que cela fonctionne.",
+  "keyTakeaways": [
+    "Sauvegardez à la fois vos fichiers et votre base de données, car un site web a besoin des deux pour revenir à la vie.",
+    "Conservez au moins une copie loin de votre serveur web, par exemple dans un stockage cloud ou sur un disque séparé.",
+    "Exécutez la sauvegarde chaque semaine, et toujours avant les mises à jour, les changements de design ou les nouveaux plugins.",
+    "Testez une restauration au moins une fois, pour savoir que la sauvegarde fonctionne avant d'en avoir besoin.",
+    "Écrivez la routine et désignez une personne responsable, pour qu'elle ait lieu même pendant les semaines chargées."
+  ],
+  "keywords": [
+    "WordPress backup routine weekly",
+    "how to back up WordPress site",
+    "WordPress backup plugin business owners",
+    "test WordPress restore staging",
+    "Pixel2Tech WordPress maintenance"
+  ],
+  "kind": "article",
+  "nav": "Une routine de sauvegarde WordPress que tout chef d'entreprise devrait exécuter chaque semaine",
+  "path": "/blog/wordpress-backup-routine-business-owners-weekly",
+  "sections": [
+    {
+      "heading": "Ce qu'une sauvegarde WordPress doit inclure",
+      "paragraphs": [
+        "Une routine de sauvegarde WordPress hebdomadaire prend quelques minutes et évite des semaines de travail quand quelque chose tourne mal. Une mise à jour ratée, un plugin piraté ou une simple erreur peut mettre un site hors ligne en quelques secondes, et sans sauvegarde récente, la récupération devient une reconstruction. Ce guide montre quoi enregistrer, où le conserver et comment tester que votre sauvegarde fonctionne vraiment, pour qu'un mauvais jour ne devienne jamais un site perdu.",
+        "Une sauvegarde WordPress complète comporte deux parties : les fichiers et la base de données. Les fichiers incluent vos thèmes, vos plugins, vos téléversements et les fichiers du cœur de WordPress. La base de données contient vos articles, vos pages, vos commentaires, vos réglages et vos comptes utilisateurs. Sans les fichiers, votre site n'a ni design ni médias. Sans la base de données, il n'a pas de contenu. Les deux sont nécessaires, et une sauvegarde qui n'en enregistre qu'un n'est pas une vraie sauvegarde.",
+        "La plupart des plugins de sauvegarde enregistrent les deux parties ensemble, ce qui est l'approche la plus simple pour un chef d'entreprise. Vérifiez les réglages du plugin pour confirmer que les deux sont inclus, et que la sauvegarde couvre le dossier des téléversements où vivent vos images. Certaines configurations excluent par défaut les gros dossiers, ce qui peut laisser vos médias derrière. Une vérification rapide de la taille de la sauvegarde par rapport à celle de votre site révèle généralement un problème : si la sauvegarde est bien plus petite que le site, il manque quelque chose.",
+        "Notez ce que contient votre sauvegarde et où elle se trouve. Si vous devez un jour confier la récupération à un développeur, cette note fait gagner du temps et évite les suppositions. Elle doit indiquer le plugin utilisé, le calendrier, l'emplacement de stockage et les identifiants du compte de stockage, conservés en sécurité. Une sauvegarde que vous ne pouvez ni trouver ni ouvrir ne vaut pas mieux qu'aucune sauvegarde."
+      ]
+    },
+    {
+      "heading": "Où conserver vos sauvegardes",
+      "paragraphs": [
+        "Ne conservez jamais votre seule sauvegarde sur le même serveur que votre site web. Si le serveur tombe en panne, est piraté ou est suspendu, la sauvegarde tombe avec le site. La règle est simple : conservez au moins une copie ailleurs. Le stockage cloud est une bonne option pour la plupart des petites entreprises, car il est automatique, conserve les copies plus anciennes et est séparé de votre compte d'hébergement.",
+        "Une configuration courante consiste à conserver les sauvegardes récentes dans le cloud et une copie occasionnelle sur un disque séparé ou un autre compte cloud. Par exemple, une entreprise peut garder les quatre dernières sauvegardes hebdomadaires dans le cloud et télécharger une copie mensuelle sur un disque externe conservé au bureau. Cela vous donne plusieurs chances de récupération, même si une copie est endommagée ou périmée. Gardez le nombre de copies gérable. Quatre à huit sauvegardes récentes suffisent généralement, et les copies plus anciennes peuvent être supprimées selon un calendrier.",
+        "Vérifiez qui peut accéder aux sauvegardes. Le compte de stockage doit être protégé par un mot de passe fort et l'authentification à deux facteurs, et seules les personnes qui en ont besoin devraient y avoir accès. Une sauvegarde contient une copie complète de votre site, y compris les données clients, traitez-la donc avec le même soin que le site en ligne. Pour en savoir plus sur la sécurité du site lui-même, lisez [WordPress Security Basics for Business Owners](/blog/wordpress-security-basics-business-owners)."
+      ]
+    },
+    {
+      "heading": "Exécutez-la chaque semaine, et toujours avant un changement",
+      "paragraphs": [
+        "Un calendrier hebdomadaire convient à la plupart des sites d'entreprise. Il est assez fréquent pour ne jamais perdre plus d'une semaine de travail, et assez léger pour ne pas devenir un fardeau. Choisissez un moment calme, comme le lundi tôt le matin ou le dimanche soir, et réglez la sauvegarde pour qu'elle s'exécute automatiquement. Un calendrier automatique vaut mieux qu'un calendrier manuel, car il a lieu même pendant les semaines chargées.",
+        "Exécutez toujours une sauvegarde supplémentaire avant de faire un changement. Avant de mettre à jour WordPress, un thème ou un plugin, avant d'ajouter un nouveau plugin et avant de modifier le design ou le contenu en masse, faites d'abord une sauvegarde fraîche. Si le changement casse quelque chose, vous pouvez restaurer en quelques minutes au lieu de passer des heures à le défaire. Cette habitude est la partie la plus précieuse de la routine, et elle ne coûte que quelques minutes à chaque fois.",
+        "Assurez-vous que la sauvegarde a vraiment eu lieu. Un calendrier automatique qui échoue en silence est un problème courant, et les propriétaires ne le découvrent souvent que lorsqu'ils ont besoin de la sauvegarde. Vérifiez une fois par semaine qu'un nouveau fichier de sauvegarde existe, que sa date est récente et que sa taille semble normale. De nombreux plugins envoient un e-mail quand une sauvegarde se termine ou échoue, assurez-vous donc que ces e-mails arrivent à quelqu'un qui les lit. Pour une façon sûre de gérer les mises à jour elles-mêmes, lisez [WordPress Plugin Updates Without Breaking Your Site](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Testez une restauration avant d'en avoir besoin",
+      "paragraphs": [
+        "Une sauvegarde que vous n'avez jamais testée est un espoir, pas un plan. Tester une restauration semble technique, mais c'est simple avec la plupart des plugins de sauvegarde. La méthode habituelle consiste à restaurer la sauvegarde sur une copie de test (staging) du site, une version de test privée que les visiteurs ne peuvent pas voir, et à vérifier que les pages, les images et les formulaires fonctionnent. Votre hébergeur ou votre développeur peut configurer le staging si vous ne l'avez pas encore.",
+        "Testez au moins une fois, peu après avoir mis en place la routine, et à nouveau après tout changement majeur du site. Pendant le test, vérifiez la page d'accueil, quelques pages clés, le formulaire de contact et les images. Si quelque chose manque, trouvez pourquoi avant d'avoir vraiment besoin de la sauvegarde. Les causes courantes sont un dossier exclu, une sauvegarde arrêtée à mi-chemin ou un compte de stockage à court d'espace. Chacune est facile à corriger une fois que vous la connaissez.",
+        "Conservez un bref compte rendu du test : la date, ce qui a été restauré et si cela a fonctionné. Ce compte rendu est utile si vous devez un jour prouver que la routine fonctionne, et il vous rappelle quand le prochain test est dû. Un test tous les quelques mois suffit pour la plupart des sites, plus un nouveau test après tout changement du plugin de sauvegarde ou de la configuration de stockage."
+      ]
+    },
+    {
+      "heading": "Écrivez la routine et désignez un responsable",
+      "paragraphs": [
+        "Une routine qui ne vit que dans la tête d'une personne s'arrêtera quand cette personne sera occupée, en vacances ou quittera l'entreprise. Écrivez-la dans un court document : ce qui est sauvegardé, à quelle fréquence, où vivent les copies, comment vérifier qu'une sauvegarde a eu lieu et comment la restaurer. Conservez le document là où votre équipe peut le trouver, et conservez les identifiants dans un gestionnaire de mots de passe sécurisé, pas dans le document lui-même.",
+        "Désignez une personne responsable de la routine. Cette personne vérifie chaque semaine que la sauvegarde a eu lieu, relance si elle a échoué et exécute le test de restauration quand il est dû. Le responsable n'a pas besoin d'être technique. Il doit savoir quoi vérifier et qui appeler si quelque chose ne va pas. Pour une petite entreprise, le responsable peut être vous, un membre de l'équipe ou votre développeur web dans le cadre d'un plan de maintenance. Ce qui compte, c'est qu'une personne précise soit responsable.",
+        "Revoyez la routine deux fois par an. Vérifiez que le stockage a encore de la place, que le plugin est toujours pris en charge, que le calendrier correspond toujours à la fréquence de changement du site et que le responsable a toujours accès. Un site mis à jour chaque jour peut avoir besoin d'une sauvegarde quotidienne plutôt qu'hebdomadaire, tandis qu'un site qui change rarement peut se contenter d'une sauvegarde hebdomadaire. Laissez le rythme des changements décider du rythme des sauvegardes, et ajustez la routine quand l'entreprise change."
+      ]
+    }
+  ],
+  "title": "Une routine hebdomadaire de sauvegarde WordPress pour les chefs d'entreprise",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

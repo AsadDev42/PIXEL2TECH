@@ -1,0 +1,229 @@
+{
+  "nav": "Design web en marque blanche pour revendeurs : comment fonctionne le partenariat",
+  "title": "Guide du revendeur de design web en marque blanche : comment ça marche",
+  "description": "Découvrez comment fonctionne un partenariat de revente de design web en marque blanche, avec transfert de périmètre, image de marque, contact client, révisions, propriété, modèles de prix et vérifications.",
+  "keyTakeaways": [
+    "Un revendeur de design web en marque blanche vend des sites web sous sa propre marque et paie un partenaire pour les concevoir et les créer, tout en gardant la relation client et la facturation.",
+    "La plupart des problèmes commencent au transfert, alors envoyez un brief écrit avec la liste des pages, les fonctionnalités, l'état du contenu, le processus de validation et la date de lancement avant de demander un devis.",
+    "Convenez de qui parle au client, du nombre de tours de révision inclus dans le prix et de la façon dont le partenaire chiffre les changements hors périmètre, avant le début du projet.",
+    "Mettez la propriété par écrit, pour que le domaine, l'hébergement, l'accès admin, les fichiers de design et le code du client finissent là où votre contrat client le prévoit.",
+    "Testez un partenaire avec un petit projet payé, et jugez-le sur le travail réel, la définition du périmètre, la confidentialité et la communication, pas sur un appel commercial."
+  ],
+  "sections": [
+    {
+      "heading": "Ce que vend réellement un revendeur de design web en marque blanche",
+      "definition": "Le design web en marque blanche est un travail de conception et de création de sites web réalisé par une équipe externe et livré par une agence à ses propres clients sous le nom de l'agence.",
+      "paragraphs": [
+        "Un revendeur de design web en marque blanche est une agence, un consultant ou une entreprise de marketing qui vend des sites web sans tous les créer en interne. Le revendeur gagne le client, rédige le brief, gère les validations et envoie la facture. Un partenaire réalise une partie ou la totalité de la conception et de la création en coulisses et rend le travail pour que le revendeur le présente comme le sien.",
+        "Ce que le revendeur vend, c'est le résultat et la relation. Le client achète un site web à une agence en laquelle il a confiance, avec un seul point de contact et une seule facture. Le partenaire apporte à l'agence une capacité qu'elle n'a pas à recruter, ou des compétences qu'elle n'a pas en interne, comme une plateforme sur laquelle elle crée rarement.",
+        "Ce modèle convient aux agences qui vendent des sites web à côté d'autres travaux, comme le SEO, la publicité payante ou le branding, et aux agences dont la charge de travail web monte et descend d'un mois à l'autre. Il convient moins lorsque chaque projet exige que la même petite équipe participe à des ateliers clients, ou lorsque l'agence ne peut pas encore expliquer par écrit ce qu'elle vend. Le reste de ce guide couvre le fonctionnement du partenariat en pratique, et les services de design web en marque blanche qu'un partenaire devrait prendre en charge."
+      ]
+    },
+    {
+      "heading": "Le transfert de périmètre décide de la majeure partie du résultat",
+      "paragraphs": [
+        "La plupart des projets en marque blanche qui tournent mal le font au transfert. L'agence connaît bien le client, mais le partenaire ne connaît que ce qui figure dans le brief. Tout ce qui reste dans la tête de quelqu'un devient une question au milieu de la création, ou une reprise après que le client a vu la première version. Envoyez un brief écrit avant de demander un devis, et incluez :"
+      ],
+      "bullets": [
+        "La plateforme, comme WordPress, Shopify ou une création sur mesure, et tout thème ou plugin que le client utilise déjà.",
+        "Les designs, s'ils existent, sous forme de fichiers Figma ou similaires, ou une note claire indiquant que le partenaire conçoit en plus de créer.",
+        "La liste des pages, avec les modèles dont chaque page a besoin et toute page différente des autres.",
+        "Les fonctionnalités, comme les formulaires, la réservation, la recherche, les filtres, les intégrations ou un espace membres, avec la destination de chaque donnée.",
+        "L'état du contenu, pour que le partenaire sache si les textes et les images sont finaux, en brouillon ou encore à rédiger.",
+        "Le fonctionnement des validations de votre côté, y compris qui valide et le délai habituel de réponse du client.",
+        "La date de lancement, et si elle est fixée par un événement ou simplement un objectif."
+      ],
+      "subsections": [
+        {
+          "heading": "Demandez le périmètre en retour par écrit",
+          "paragraphs": [
+            "Un bon partenaire lit le brief et renvoie un périmètre. Il liste les livrables, les dépendances, les points de revue et un devis écrit, et signale tout ce qui manque dans le brief. Lisez-le aussi attentivement qu'un contrat fournisseur, car c'est le document auquel vous vous référerez lorsque le client demandera quelque chose en plus. Si le périmètre ne correspond pas à ce que vous avez vendu, corrigez-le maintenant, avant le début de la création."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Image de marque et communication client",
+      "paragraphs": [
+        "La marque blanche ne fonctionne que si le client n'a jamais à se demander qui a créé le site. Convenez de ce que cela signifie en pratique avant le début du projet. Les liens de staging devraient se trouver sur un domaine neutre ou sur le domaine de votre agence. Les notes de livraison, les documents de formation et les e-mails de support devraient porter le nom de votre agence, pas celui du partenaire. Le nom du partenaire ne devrait apparaître ni dans le thème, ni dans les commentaires du code, ni dans l'espace d'administration, ni dans le pied de page du site.",
+        "Décidez qui parle au client. Dans la plupart des configurations en marque blanche, l'agence gère tous les appels et validations du client, et le partenaire travaille via une seule personne de l'agence, généralement le chef de projet. Certaines agences font participer le développeur principal du partenaire à un appel technique sous le nom de l'agence. Les deux approches fonctionnent si tout le monde connaît la règle avant le début du projet, pour que personne ne soit surpris.",
+        "Mettez en place un rythme de mises à jour. Une courte mise à jour écrite à jours fixes indique ce qui a été fait, ce qui suit et ce que le partenaire attend. Cela donne à votre chef de projet quelque chose à transmettre au client sans avoir à courir après. Si vous travaillez sur plusieurs fuseaux horaires, convenez des heures où les deux équipes sont en ligne, et planifiez les validations pour qu'elles arrivent avant le début de la journée de travail du partenaire."
+      ]
+    },
+    {
+      "heading": "Révisions et demandes de changement",
+      "paragraphs": [
+        "Les tours de révision sont l'endroit où les marges de la marque blanche disparaissent. Votre contrat avec le client et votre accord avec le partenaire doivent correspondre, sinon vous promettrez au client plus de tours que le partenaire n'en a chiffrés. Convenez de trois choses par écrit :"
+      ],
+      "bullets": [
+        "Le nombre de tours de revue inclus dans le devis à chaque étape, comme la conception, la création et les vérifications finales.",
+        "Ce qui compte comme révision, c'est-à-dire un changement sur un travail dans le périmètre convenu, et ce qui compte comme demande de changement pour un nouveau travail.",
+        "La façon dont le partenaire chiffre les demandes de changement, et la promesse qu'il envoie le devis avant de commencer le travail."
+      ],
+      "subsections": [
+        {
+          "heading": "Recueillez les retours en un seul endroit",
+          "paragraphs": [
+            "Demandez au client une liste consolidée de retours par tour, d'une seule personne, plutôt qu'un flux d'e-mails de plusieurs personnes. Vérifiez la liste avant de la transmettre, supprimez tout ce qui contredit le périmètre approuvé et transformez les notes vagues en instructions précises. Une note disant « rendez la page d'accueil plus premium » est difficile à exécuter. Une note disant « utilisez la grande photo principale, plus d'espace blanc entre les sections et la couleur de marque plus foncée sur les boutons » peut être créée et vérifiée."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Propriété, accès et livraison",
+      "paragraphs": [
+        "La propriété provoque les disputes les plus dures dans le travail en marque blanche, généralement longtemps après le lancement. Mettez-la par écrit dès le début et faites correspondre l'accord partenaire au contrat client. Couvrez chacun de ces points :"
+      ],
+      "bullets": [
+        "Le nom de domaine, qui devrait être enregistré au nom du client ou de la personne désignée par votre contrat client.",
+        "L'hébergement, qui devrait se trouver sur un compte contrôlé par le client ou votre agence, le partenaire n'y ayant accès que pour la création.",
+        "L'accès admin au CMS ou à la boutique, avec les comptes du partenaire supprimés ou réduits après la livraison.",
+        "Les thèmes, plugins, applications et polices payants, avec un registre indiquant quel compte détient chaque licence et quand elle se renouvelle.",
+        "Les fichiers de design et le code source, le partenaire cédant les droits à votre agence au paiement, pour que votre agence puisse les transmettre au client.",
+        "La confidentialité, la non-sollicitation et le traitement des données, couverts par un NDA ou un accord de partenariat signé avant de partager les fichiers du client."
+      ],
+      "callout": {
+        "title": "Planifiez la sortie avant de commencer",
+        "body": "Demandez au partenaire ce que vous recevriez si le partenariat prenait fin demain. Vous devriez obtenir les fichiers, l'accès et la documentation de chaque site en ligne, sous une forme que votre agence ou une autre équipe peut reprendre. Si la réponse n'est pas claire, réglez-le avant le premier projet."
+      }
+    },
+    {
+      "heading": "Types de modèles de prix pour les services de design web en marque blanche",
+      "paragraphs": [
+        "Les partenaires fixent les prix des services de design web en marque blanche de quelques façons courantes. Chacune convient à un type d'agence différent. Demandez quels modèles un partenaire propose et choisissez celui qui correspond à votre façon de vendre aux clients."
+      ],
+      "table": {
+        "caption": "Modèles de prix courants en marque blanche",
+        "headers": ["Modèle", "Fonctionnement", "Convient à"],
+        "rows": [
+          [
+            "Devis fixe par projet",
+            "Le partenaire chiffre un prix fixe pour un périmètre convenu, et chiffre les changements séparément",
+            "Agences qui vendent des projets web définis"
+          ],
+          [
+            "Retainer mensuel",
+            "L'agence paie une capacité fixe chaque mois et l'utilise sur plusieurs projets",
+            "Agences avec un travail web régulier chaque mois"
+          ],
+          [
+            "Tarif horaire ou journalier",
+            "Le partenaire facture le temps passé, généralement par rapport à une estimation",
+            "Travail ouvert comme les corrections, les mises à jour et le support"
+          ],
+          [
+            "Par page ou par modèle",
+            "Le partenaire fixe le prix de chaque type de page ou modèle, plus toute fonctionnalité",
+            "Sites simples avec de nombreuses pages similaires"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Fixer votre propre prix client",
+          "paragraphs": [
+            "En tant que revendeur, vous fixez le prix que paie le client. Ce prix doit couvrir le devis du partenaire, votre gestion de projet, vos appels clients, votre part des révisions et le risque qu'un projet dure plus longtemps. Intégrez une marge pour les demandes de changement dans la proposition client, ou indiquez clairement au client que vous chiffrez les changements hors périmètre séparément. Notre guide pour [comparer les devis de développement web](/blog/compare-website-development-quotes) montre ce qu'un devis complet devrait inclure."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ce qu'il faut vérifier chez un partenaire de design web en marque blanche",
+      "paragraphs": [
+        "Jugez un partenaire sur des preuves plutôt que sur un appel commercial. Ces vérifications prennent quelques heures et évitent des mois de problèmes :"
+      ],
+      "bullets": [
+        "Des projets réels sur la plateforme que vous vendez, avec des liens actifs que vous pouvez tester sur mobile et sur ordinateur.",
+        "La façon dont ils gardent le travail client confidentiel, y compris s'ils montrent le travail de partenaires dans leur portfolio et comment ils l'étiquettent.",
+        "La façon dont ils définissent le périmètre d'un travail, avec un devis écrit, des livrables nommés et des tours de revue convenus.",
+        "S'ils peuvent travailler à partir de vos designs, concevoir à partir d'un brief, ou les deux.",
+        "La façon dont ils vérifient une création avant que vous la voyiez, y compris les mises en page mobiles, les formulaires, la vitesse et les bases de l'accessibilité.",
+        "La façon dont ils gèrent l'accès, les mots de passe et les données client pendant la création et après la livraison.",
+        "Leurs heures de travail, la façon dont ils envoient les mises à jour et qui sera votre contact quotidien.",
+        "Ce qui se passe après le lancement, y compris les corrections de bugs, le support et les changements continus."
+      ],
+      "subsections": [
+        {
+          "heading": "Commencez par un petit projet payé",
+          "paragraphs": [
+            "Envoyez d'abord un petit projet réel, comme une page d'atterrissage ou un changement de modèle sur un site existant. Observez comment le partenaire lit le brief, pose des questions, envoie des mises à jour et traite vos retours. Un petit projet vous en apprend plus sur un partenaire que n'importe quel appel commercial, et il coûte bien moins cher d'apprendre que le partenariat ne convient pas sur une page d'atterrissage que sur la création complète d'un site."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Où Pixel2Tech s'inscrit",
+      "paragraphs": [
+        "Pixel2Tech est un studio créatif et web basé à Lahore, au Pakistan, qui travaille avec des clients dans le monde entier, notamment aux États-Unis, au Royaume-Uni, au Canada et dans l'UE. Grâce à notre [service de développement web en marque blanche](/white-label-web-development), nous créons des boutiques Shopify, des sites WordPress et WooCommerce, et des créations sur mesure et Next.js pour les agences, et la plupart des projets d'agence partent d'un design approuvé, comme des fichiers Figma. Chaque projet reçoit un devis fixe écrit après examen du brief, des designs et des fonctionnalités, et les changements hors du périmètre convenu sont chiffrés avant que nous les commencions.",
+        "Par défaut, votre équipe gère les appels et validations du client, et nous travaillons via votre chef de projet selon le calendrier de mises à jour que vous fixez. Si vous avez besoin d'un NDA avant de partager des fichiers, envoyez-le avec le brief. Notre portfolio étiquette les projets de partenaires d'agence comme travail de partenaire d'agence, de sorte qu'il ne suggère jamais que la marque nous a engagés directement.",
+        "Pour en savoir plus sur notre façon de travailler avec les équipes d'agence, consultez [tout ce que nous faisons pour les agences](/for-agencies). Si vous revendez des créations Shopify, lisez [Développement Shopify en marque blanche : un guide pour les agences](/blog/white-label-shopify-development-for-agencies), et pour la capacité design, social et vidéo, lisez [Création publicitaire en marque blanche pour les agences : comment externaliser en toute sécurité](/blog/white-label-creative-for-agencies). Lorsque vous avez un projet prêt, [envoyez-nous le brief](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Que fait un revendeur de design web en marque blanche ?",
+      "a": "Un revendeur vend des projets web à ses propres clients sous sa propre marque, puis paie un partenaire pour réaliser une partie ou la totalité de la conception et de la création. Le revendeur garde la relation client, le brief, les validations et la facture. Le partenaire travaille en coulisses et livre un travail fini que le revendeur présente au client comme le sien."
+    },
+    {
+      "q": "Dois-je dire aux clients que j'utilise un partenaire en marque blanche ?",
+      "a": "Cela dépend de votre contrat avec le client et de la loi du lieu où vous exercez, alors vérifiez les deux. Certains clients demandent directement qui travaillera sur leur projet ou où vont leurs données, et vous devriez répondre honnêtement. De nombreuses agences décrivent le partenaire comme faisant partie de leur équipe de production. Votre contrat client devrait de toute façon vous permettre d'utiliser des sous-traitants."
+    },
+    {
+      "q": "Comment les services de design web en marque blanche facturent-ils habituellement ?",
+      "a": "Les modèles courants sont un devis fixe par projet, un retainer mensuel pour une capacité fixe, et une facturation horaire pour un travail ouvert. Les devis fixes conviennent aux créations au périmètre clair. Les retainers conviennent aux agences à volume régulier. Quel que soit le modèle choisi, demandez comment le partenaire fixe le prix des changements hors du périmètre convenu, car c'est là que les coûts augmentent."
+    },
+    {
+      "q": "À qui appartient le site web lorsqu'un partenaire en marque blanche le crée ?",
+      "a": "À qui les contrats le disent. La configuration la plus sûre est que le client possède le domaine et les comptes d'hébergement, que votre agence détienne l'accès admin convenu, et que le partenaire cède le design et le code à votre agence au paiement. Votre agence transfère ensuite la propriété au client selon votre propre contrat. Écrivez-le avant le début du travail, pas après le lancement."
+    },
+    {
+      "q": "Comment choisir un partenaire revendeur de design web en marque blanche ?",
+      "a": "Regardez des projets réels sur la plateforme que vous vendez, demandez comment ils gardent le travail client confidentiel et lisez comment ils définissent le périmètre d'un travail. Un bon partenaire envoie un devis écrit avec des livrables nommés et des tours de revue. Commencez par un petit projet payé et observez comment ils communiquent, traitent les retours et respectent les dates qu'ils vous ont données."
+    }
+  ],
+  "cta": {
+    "title": "Besoin d'un partenaire de design et de développement web que vos clients ne voient jamais ?",
+    "body": "Envoyez les designs ou le brief, la plateforme et la date de lancement. Pixel2Tech examinera les exigences, signalera tout ce qui manque et reviendra avec un devis fixe écrit autour duquel votre agence peut planifier, puis travaillera via votre chef de projet selon le calendrier que vous fixez."
+  },
+  "kind": "article",
+  "path": "/blog/white-label-web-design-reseller",
+  "heading": "Design web en marque blanche pour revendeurs : comment fonctionne le partenariat",
+  "intro": "Découvrez comment fonctionne un partenariat de revente de design web en marque blanche, avec transfert de périmètre, image de marque, contact client, révisions, propriété, modèles de prix et vérifications.",
+  "keywords": [
+    "white label web design reseller",
+    "white label web design services",
+    "resell web design services",
+    "white label website design for agencies",
+    "web design reseller program",
+    "white label web design partner"
+  ],
+  "internalLinks": [
+    {
+      "label": "Développement web en marque blanche pour les agences",
+      "to": "/white-label-web-development"
+    },
+    {
+      "label": "Tout ce que nous faisons pour les agences",
+      "to": "/for-agencies"
+    },
+    {
+      "label": "Services de développement web",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Développement Shopify en marque blanche : un guide pour les agences",
+      "to": "/blog/white-label-shopify-development-for-agencies"
+    },
+    {
+      "label": "Création publicitaire en marque blanche pour les agences : comment externaliser en toute sécurité",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Possédez-vous votre site web ? Checklist domaine, hébergement et code",
+      "to": "/blog/website-ownership-checklist"
+    }
+  ],
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

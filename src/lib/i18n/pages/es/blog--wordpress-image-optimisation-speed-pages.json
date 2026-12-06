@@ -1,0 +1,95 @@
+{
+  "cta": {
+    "body": "Las imágenes grandes son la razón más común por la que una página de WordPress se siente lenta, y la solución es una rutina corta en lugar de una reconstrucción. Redimensiona antes de subir, elige el formato correcto, comprime y comprueba, y luego repítelo en cada página. Si quieres que Pixel2Tech audite tu sitio de WordPress y ponga en marcha una rutina de imágenes adecuada, nuestro equipo de WordPress y Shopify puede ayudarte, empezando por las páginas que más visitan tus clientes.",
+    "title": "Deja que Pixel2Tech audite tu sitio de WordPress y ponga en marcha una rutina de imágenes adecuada"
+  },
+  "description": "Las imágenes grandes ralentizan las páginas de WordPress más que cualquier otra cosa. Sigue esta práctica rutina de optimización de imágenes para acelerar cada página sin perder calidad.",
+  "faqs": [
+    {
+      "a": "Depende de lo grandes que fueran las imágenes al principio. Las páginas con varias fotos sobredimensionadas suelen mejorar más, porque las imágenes suelen ser la parte más grande de la página. La forma honesta de saberlo es probar la página antes y después con la misma herramienta de velocidad, en la misma conexión, y comparar los resultados.",
+      "q": "¿Cuánto puede acelerar la optimización de imágenes una página de WordPress?"
+    },
+    {
+      "a": "No si usas ajustes sensatos y compruebas el resultado. La compresión con un nivel de calidad moderado es invisible en pantalla para la mayoría de las fotografías. Los problemas aparecen cuando la calidad se baja demasiado, por eso la rutina incluye una comprobación visual antes de que algo se publique.",
+      "q": "¿Comprimir imágenes hará que se vean peor?"
+    },
+    {
+      "a": "WebP es una buena opción para fotografías y la mayoría de las imágenes generales, porque ofrece una calidad similar con un tamaño menor. Conserva PNG o SVG para logotipos y gráficos que necesitan bordes nítidos o transparencia. Si tu sitio sirve a navegadores antiguos, asegúrate de que exista un formato alternativo antes de convertirlo todo.",
+      "q": "¿Debo convertir todas mis imágenes a WebP?"
+    },
+    {
+      "a": "Un plugin ayuda, especialmente para comprimir imágenes que ya están en la biblioteca y para generar versiones más pequeñas automáticamente. Pero un plugin no puede corregir por sí solo un original sobredimensionado. Redimensionar antes de subir y elegir el formato correcto siguen importando, con o sin plugin.",
+      "q": "¿Necesito un plugin para la optimización de imágenes?"
+    }
+  ],
+  "heading": "Optimización de imágenes en WordPress: una rutina práctica que acelera cada página",
+  "internalLinks": [
+    {
+      "label": "Cómo acelerar un sitio de WordPress lento",
+      "to": "/blog/speed-up-slow-wordpress-site-checklist"
+    },
+    {
+      "label": "Mantenimiento de WordPress: las tareas mensuales que evitan que los pequeños problemas se conviertan en caídas",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "Las imágenes grandes ralentizan las páginas de WordPress más que cualquier otra cosa. Sigue esta práctica rutina de optimización de imágenes para acelerar cada página sin perder calidad.",
+  "keyTakeaways": [
+    "Encuentra primero las imágenes más pesadas, porque un pequeño número de archivos suele causar la mayor parte de la lentitud.",
+    "Redimensiona cada imagen al tamaño en el que realmente se mostrará, antes de subirla.",
+    "Usa JPEG para fotografías, PNG solo donde necesites transparencia, y un formato moderno como WebP donde tu sitio lo admita.",
+    "Comprime cada imagen y comprueba el resultado con tus propios ojos antes de que se publique.",
+    "Haz que la optimización de imágenes forme parte de la publicación, para que la biblioteca de medios nunca vuelva a llenarse de archivos sobredimensionados."
+  ],
+  "keywords": [
+    "wordpress image optimisation",
+    "speed up wordpress site",
+    "compress wordpress images",
+    "webp images wordpress",
+    "wordpress page speed"
+  ],
+  "kind": "article",
+  "nav": "Optimización de imágenes en WordPress: una rutina práctica que acelera cada página",
+  "path": "/blog/wordpress-image-optimisation-speed-pages",
+  "sections": [
+    {
+      "heading": "Empieza por las imágenes que más cuestan",
+      "paragraphs": [
+        "La mayoría de las páginas lentas de WordPress tienen la misma causa, y no es el tema ni el alojamiento. Son las imágenes. Una sola foto subida directamente desde una cámara o un teléfono puede pesar varios megabytes, y una página con cinco de ellas pide a cada visitante que descargue mucho más de lo que la página necesita. La solución no es una limpieza puntual. Es una rutina corta que ejecutas cada vez que una imagen entra en el sitio, para que cada página nueva empiece rápida y se mantenga rápida.",
+        "Antes de cambiar nada, averigua qué imágenes están haciendo el daño. Abre la biblioteca de medios y ordena por tamaño de archivo, o ejecuta una prueba de velocidad en tus páginas más lentas y mira la lista de recursos que informa. Normalmente encontrarás el mismo patrón: un puñado de fotos grandes en la página de inicio, una página de servicio o un artículo del blog representa la mayor parte del peso. Esas son las imágenes que hay que corregir primero, porque ofrecen la mayor mejora con el menor trabajo.",
+        "Comprueba también las dimensiones, además del tamaño del archivo. Una foto que se muestra a 800 píxeles de ancho pero está guardada a 4000 píxeles de ancho lleva cinco veces el detalle que nadie verá nunca. Anota las páginas donde aparecen estas imágenes y trabájalas en orden de tráfico. La página de inicio y las páginas que generan consultas van primero. Los artículos antiguos del blog pueden seguir una vez corregidas las páginas importantes. Para una visión más amplia de qué ralentiza un sitio de WordPress, lee [How to Speed Up a Slow WordPress Site](/blog/speed-up-slow-wordpress-site-checklist)."
+      ]
+    },
+    {
+      "heading": "Redimensiona antes de subir, no después",
+      "paragraphs": [
+        "El paso más eficaz de toda la rutina ocurre antes de que WordPress intervenga. Redimensiona cada imagen al ancho en el que realmente se mostrará. Una imagen principal a todo ancho en un diseño de escritorio rara vez necesita ser más ancha de 1920 píxeles. Una imagen dentro de una columna de contenido suele estar bien entre 800 y 1200 píxeles. Una miniatura pequeña necesita solo unos cientos de píxeles. Cuando redimensionas primero, eliminas la mayor parte del peso en un solo paso, y todo lo demás se vuelve más fácil.",
+        "Usa un editor de imágenes sencillo para esto, incluso uno gratuito, y guarda el archivo original en un lugar seguro por si necesitas una versión más grande más tarde. Da al archivo redimensionado un nombre claro que describa lo que muestra, usando palabras separadas por guiones, porque eso también ayuda a los motores de búsqueda a entender la imagen. Sube solo la versión redimensionada. WordPress crea sus propias copias más pequeñas para distintos usos, pero no puede deshacer un original sobredimensionado, así que el original que subes marca el techo para todo lo demás."
+      ]
+    },
+    {
+      "heading": "Elige el formato correcto para cada imagen",
+      "paragraphs": [
+        "No todas las imágenes necesitan el mismo formato, y elegir bien ahorra peso sin ninguna pérdida visible. Las fotografías, con sus tonos suaves y muchos colores, pertenecen a JPEG o WebP. Una fotografía guardada como PNG suele ser varias veces más grande sin ningún beneficio visible. Los logotipos, iconos y gráficos con bordes nítidos o texto están mejor como PNG o SVG, donde las líneas nítidas importan más que el tamaño del archivo. Las capturas de pantalla suelen funcionar bien como JPEG o WebP, a menos que contengan texto pequeño que deba permanecer perfectamente nítido.",
+        "Vale la pena usar WebP donde tu sitio y los navegadores de tu audiencia lo admitan, porque ofrece una calidad similar a JPEG con un tamaño de archivo menor. Muchos plugins de optimización pueden generar versiones WebP de tus imágenes y servirlas automáticamente, con el formato original como alternativa para navegadores antiguos. Si no estás seguro de si tu configuración lo admite, prueba primero una página y compruébala en un par de navegadores antes de convertir toda la biblioteca."
+      ]
+    },
+    {
+      "heading": "Comprime cada imagen y luego comprueba el resultado",
+      "paragraphs": [
+        "Redimensionar y elegir el formato eliminan la mayor parte del peso, y la compresión elimina el resto. La compresión reduce el tamaño del archivo descartando detalles que el ojo apenas nota, y para uso web el compromiso casi siempre vale la pena. Pasa cada imagen por una herramienta o plugin de compresión antes de que se publique, y usa un ajuste de calidad sensato en lugar del máximo. Para la mayoría de las fotografías, un nivel de calidad en la mitad del rango se ve idéntico en pantalla al original, mientras reduce mucho el tamaño del archivo.",
+        "Comprueba siempre el resultado tú mismo antes de publicar. Abre la imagen comprimida a tamaño completo en una pantalla normal y mira las zonas que sufren primero: caras, texto, degradados y detalles finos. Si ves bandas, parches con bloques o bordes borrosos, sube un poco la calidad e inténtalo de nuevo. Esta comprobación lleva segundos y es el paso que mantiene segura la compresión. Una rutina que nadie comprueba acabará publicando una imagen dañada, y una rutina que se comprueba sigue siendo fiable. Combínalo con un hábito de mantenimiento regular, como se describe en [WordPress Maintenance: The Monthly Tasks That Stop Small Problems Becoming Downtime](/blog/wordpress-monthly-maintenance-tasks)."
+      ]
+    },
+    {
+      "heading": "Haz que la rutina forme parte de la publicación, no de un rescate puntual",
+      "paragraphs": [
+        "La razón por la que la optimización de imágenes fracasa en la mayoría de las empresas es que se trata como un proyecto, no como un hábito. Alguien pasa un día corrigiendo la biblioteca, luego las siguientes diez subidas entran a tamaño completo y el sitio se ralentiza de nuevo. La solución es poner la rutina en la propia lista de comprobación de publicación, junto a escribir el título y revisar los enlaces. Quien suba una imagen sigue los mismos tres pasos cada vez: redimensionar, elegir el formato, comprimir y comprobar. Ninguna imagen se publica sin ellos.",
+        "Asigna la rutina a una persona, no a una vaga intención. Si varias personas publican en tu sitio, escribe los pasos en un documento corto y guárdalo donde publican. Revisa la biblioteca de medios una vez al mes y busca cualquier cosa sobredimensionada que se haya colado, luego corrígela y pregunta por qué se coló. Una rutina escrita, revisada mensualmente y con un responsable es una rutina que dura, y un sitio que se mantiene rápido es un sitio que conserva a sus visitantes."
+      ]
+    }
+  ],
+  "title": "Optimización de imágenes en WordPress: acelera cada página",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

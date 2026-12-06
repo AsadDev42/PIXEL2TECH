@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Las actualizaciones de plugins no son una tarea para hacer con prisas. Son un hábito corto y regular que mantiene un sitio de WordPress seguro y funcionando. Pixel2Tech mantiene sitios de WordPress y Shopify con rutinas de actualización planificadas, copias de seguridad y comprobaciones, para que las actualizaciones protejan el negocio en lugar de interrumpirlo. Si las actualizaciones te parecen arriesgadas en tu sitio, empieza con la rutina de copia y lotes anterior, y lleva el registro.",
+    "title": "Mantén las actualizaciones seguras, semana tras semana"
+  },
+  "description": "Las actualizaciones de plugins de WordPress mantienen tu sitio seguro, pero una actualización apresurada puede romperlo. Una rutina semanal segura con copia de seguridad, comprobación en staging y plan de reversión.",
+  "faqs": [
+    {
+      "a": "Comprueba cada semana en la mayoría de los sitios de pequeñas empresas. Las actualizaciones de seguridad no deben esperar a una ronda mensual, pero las actualizaciones rutinarias son más seguras en una sesión semanal planificada que en un clic apresurado y puntual.",
+      "q": "¿Con qué frecuencia deben actualizarse los plugins de WordPress?"
+    },
+    {
+      "a": "No, no en un sitio en vivo. Actualiza en lotes pequeños y comprueba después de cada lote, para que un problema pueda rastrearse a unos pocos plugins en lugar de a veinte.",
+      "q": "¿Debo pulsar actualizar todo?"
+    },
+    {
+      "a": "Mantén la calma, restaura la copia de seguridad tomada antes de ese lote y anota qué lote causó el problema. Luego investiga ese plugin por su cuenta, o busca ayuda, antes de volver a actualizarlo en el sitio en vivo.",
+      "q": "¿Qué debo hacer si una actualización rompe el sitio?"
+    },
+    {
+      "a": "Un sitio de prueba (staging) es el lugar más seguro para probar actualizaciones importantes, pero incluso sin uno, una copia de seguridad reciente, lotes pequeños y un momento tranquilo de actualización reducen mucho el riesgo.",
+      "q": "¿Necesito un sitio de prueba (staging)?"
+    },
+    {
+      "a": "Comprueba las acciones que realizan los clientes, no solo si la página de inicio se carga. Envía el formulario de contacto, busca un término real, comprueba el menú, los botones y los formularios en un teléfono y, para una tienda, añade un producto al carrito y confirma que las opciones de pago aparecen en el pago. Comprueba también la velocidad y la apariencia en una o dos páginas clave, porque una actualización puede cambiar el estilo u ocultar una sección.",
+      "q": "¿Qué debo comprobar después de las actualizaciones de plugins de WordPress?"
+    }
+  ],
+  "heading": "Actualizaciones de plugins de WordPress sin romper tu sitio: una rutina semanal segura",
+  "internalLinks": [
+    {
+      "label": "Mantenimiento de WordPress: las tareas mensuales que evitan que los pequeños problemas se conviertan en caídas",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    },
+    {
+      "label": "Preguntas del pago de Shopify que los clientes hacen antes de comprar (y dónde responderlas)",
+      "to": "/blog/shopify-checkout-questions-before-buy"
+    }
+  ],
+  "intro": "Las actualizaciones de plugins de WordPress mantienen tu sitio seguro, pero una actualización apresurada puede romperlo. Una rutina semanal segura con copia de seguridad, comprobación en staging y plan de reversión.",
+  "keyTakeaways": [
+    "Nunca actualices plugins en un sitio en vivo sin una copia de seguridad reciente que puedas restaurar.",
+    "Actualiza en lotes pequeños y comprueba el sitio después de cada lote, para que un problema sea fácil de rastrear.",
+    "Lee las notas de actualización para cambios importantes y retén las actualizaciones que cambian cómo funciona un plugin.",
+    "Prueba formularios, pago, búsqueda y páginas móviles después de cada ronda de actualizaciones.",
+    "Lleva un registro sencillo de actualizaciones, para que la siguiente persona sepa qué cambió y cuándo."
+  ],
+  "keywords": [
+    "WordPress plugin updates",
+    "WordPress maintenance",
+    "safe update routine",
+    "WordPress security",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Actualizaciones de plugins de WordPress sin romper tu sitio: una rutina semanal segura",
+  "path": "/blog/wordpress-plugin-updates-safe-routine",
+  "sections": [
+    {
+      "heading": "Empieza con una copia de seguridad que realmente hayas probado",
+      "paragraphs": [
+        "Las actualizaciones de plugins de WordPress son fáciles de ignorar y fáciles de apresurar, y ambos hábitos causan problemas. Ignóralas y tu sitio acumula problemas de seguridad conocidos. Aprésuralas, pulsando actualizar todo en un sitio en vivo en una mañana ocupada, y un solo plugin incompatible puede romper un formulario, un pago o toda una página. Una rutina semanal corta elimina la mayor parte de ese riesgo. Lleva menos tiempo que corregir un sitio roto y mantiene en equilibrio seguridad, velocidad y estabilidad.",
+        "Una copia de seguridad que nunca has restaurado es una esperanza, no una red de seguridad. Antes de cualquier ronda de actualizaciones, haz una copia completa que incluya archivos y base de datos, y guárdala en un lugar separado del propio sitio. Si tu alojamiento o herramienta de copia ofrece una restauración con un clic, confirma que la opción de restauración está disponible y que sabes dónde está. Este paso lleva minutos, y es el paso que convierte una mala actualización de una crisis en un breve retraso.",
+        "Anota también el estado actual del sitio antes de cambiar nada. Abre la página de inicio, una página de servicio, el formulario de contacto y, para una tienda, una prueba de pago, y confirma que funcionan. Una nota rápida, como formularios funcionando a las 10:00 am, te da una comparación clara después de las actualizaciones."
+      ]
+    },
+    {
+      "heading": "Actualiza en lotes pequeños, no todo a la vez",
+      "paragraphs": [
+        "Actualizar veinte plugins a la vez hace casi imposible encontrar el fallo. Si algo se rompe, no sabrás qué actualización lo causó. Actualiza en lotes pequeños en su lugar, por ejemplo de tres a cinco plugins cada vez, empezando por los menos críticos. Después de cada lote, recarga las páginas clave y prueba las acciones principales: un envío de formulario, una búsqueda, un menú en un teléfono y un paso de pago si vendes en línea.",
+        "Si un lote causa un problema, solo necesitas comprobar esos pocos plugins. Revierte ese lote, restaura si es necesario e investiga ese plugin, en lugar de deshacer toda una mañana de actualizaciones. Los pocos minutos extra de comprobación ahorran horas de conjeturas."
+      ]
+    },
+    {
+      "heading": "Lee las notas, especialmente para actualizaciones importantes",
+      "paragraphs": [
+        "No todas las actualizaciones son iguales. Una pequeña actualización de seguridad o corrección de errores suele ser segura de aplicar con prontitud. Una actualización de versión principal, donde cambia el primer número, puede cambiar ajustes, eliminar funciones o requerir una versión más nueva de WordPress o PHP. Lee las notas de actualización para actualizaciones importantes antes de aplicarlas y comprueba si el autor del plugin indica cambios incompatibles o pasos necesarios.",
+        "Si una actualización importante cambia una función de la que depende tu sitio, retenla hasta que tengas tiempo de probarla adecuadamente, idealmente en una copia de prueba (staging) del sitio. Una copia de prueba es una copia privada donde puedes romper cosas con seguridad. Si no tienes staging, al menos actualiza en un momento tranquilo, con una copia reciente lista, y evita actualizar justo antes de una campaña, una venta o un periodo ocupado."
+      ]
+    },
+    {
+      "heading": "Comprueba lo que los clientes realmente usan, después de cada ronda",
+      "paragraphs": [
+        "Después de las actualizaciones, no compruebes solo que la página de inicio se carga. Comprueba las acciones que realizan los clientes. Envía el formulario de contacto y confirma que aparece el mensaje de confirmación. Busca en el sitio un término real que usaría un cliente. Abre el sitio en un teléfono y comprueba el menú, los botones y los formularios. Para una tienda, añade un producto al carrito, llega a la página de pago y confirma que las opciones de pago aparecen como se espera.",
+        "Comprueba también la velocidad y la apariencia en una o dos páginas clave. Una actualización de plugin puede cambiar el estilo, ralentizar una página u ocultar una sección que antes era visible. Detectar estos cambios en la misma sesión, mientras el registro de actualizaciones está fresco, los hace mucho más fáciles de corregir que descubrirlos días después por una queja de un cliente."
+      ]
+    },
+    {
+      "heading": "Lleva un registro sencillo y elimina lo que ya no usas",
+      "paragraphs": [
+        "Un registro de una línea por ronda de actualizaciones es suficiente: la fecha, los plugins actualizados y cualquier problema encontrado y cómo se corrigió. Comparte ese registro con cualquier otra persona que gestione el sitio, para que la siguiente actualización no repita el mismo error. Con el tiempo, el registro también muestra qué plugins se actualizan sin problemas y cuáles causan problemas repetidos, lo que es útil al decidir si mantener, sustituir o eliminar un plugin.",
+        "Mientras estás en la rutina, busca plugins que ya no usas. Los plugins no utilizados deben desactivarse y eliminarse, no dejarse instalados y desactualizados, porque siguen añadiendo riesgo. Un conjunto más pequeño de plugins bien mantenidos es más fácil de actualizar, más fácil de proteger y más fácil de solucionar que una larga lista de herramientas medio olvidadas."
+      ]
+    }
+  ],
+  "title": "Actualizaciones de plugins de WordPress: una rutina semanal segura",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

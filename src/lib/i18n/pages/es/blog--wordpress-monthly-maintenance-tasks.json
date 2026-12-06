@@ -1,0 +1,124 @@
+{
+  "cta": {
+    "body": "Pixel2Tech se encarga de sitios web de WordPress y Shopify para empresas de servicios y tiendas en línea, incluidas actualizaciones, copias de seguridad, comprobaciones de seguridad y correcciones continuas. Si tu sitio no ha tenido una revisión de mantenimiento adecuada en un tiempo, una rutina mensual es el lugar más sencillo para empezar.",
+    "title": "Deja que Pixel2Tech se encargue de tu sitio de WordPress"
+  },
+  "description": "Una práctica rutina mensual de mantenimiento de WordPress para propietarios de negocios: actualizaciones, copias de seguridad, comprobaciones de seguridad, comprobaciones de velocidad y comprobaciones de contenido que evitan caídas.",
+  "faqs": [
+    {
+      "a": "Una sencilla rutina mensual de mantenimiento de WordPress cubre siete pasos: confirmar una copia de seguridad reciente y probada; actualizar el núcleo, el tema y los plugins, y luego probar las páginas y formularios clave; eliminar plugins, temas y cuentas de usuario no utilizados; revisar informes de seguridad y actividad de inicio de sesión; comprobar la velocidad y la visualización móvil; corregir enlaces rotos y contenido desactualizado; y escribir una nota breve en un registro de mantenimiento.",
+      "q": "¿Qué tareas de mantenimiento de WordPress deben hacerse cada mes?"
+    },
+    {
+      "a": "Haz primero la copia de seguridad, luego actualiza el núcleo de WordPress, después el tema y después los plugins, un grupo cada vez. Actualizar todo a la vez hace difícil saber qué cambio causó un problema. Después, comprueba la página de inicio, una página de servicio, la página de contacto y cualquier paso de pago o reserva, y envía una consulta de prueba a través de tu propio formulario.",
+      "q": "¿En qué orden deben hacerse las actualizaciones de WordPress?"
+    },
+    {
+      "a": "Comprueba que existe una copia de seguridad reciente y que incluye tanto los archivos como la base de datos. Si las copias se ejecutan automáticamente, lee los informes, porque un trabajo de copia fallido que nadie lee es lo mismo que no tener copia. De vez en cuando, prueba el proceso de restauración en una copia de prueba (staging) en lugar de en el sitio en vivo.",
+      "q": "¿Cómo sé si mis copias de seguridad de WordPress realmente funcionan?"
+    },
+    {
+      "a": "Sí. Los plugins y temas no utilizados no son inofensivos: siguen necesitando actualizaciones y siguen añadiendo riesgo, incluso cuando están inactivos. Si un plugin no se ha usado en meses, elimínalo en lugar de dejarlo instalado. La misma revisión mensual es un buen momento para eliminar las cuentas de usuario de personas que ya no trabajan contigo.",
+      "q": "¿Debo eliminar los plugins y temas de WordPress inactivos?"
+    },
+    {
+      "a": "Un registro de mantenimiento de WordPress de una página anota la fecha, qué se actualizó, qué se probó y cualquier cosa que necesite atención el mes siguiente. Si aparece un problema más tarde, el registro muestra qué cambió y cuándo. Si otra persona se hace cargo del sitio, le muestra la rutina. Combínalo con un día fijo cada mes para las comprobaciones.",
+      "q": "¿Por qué llevar un registro de mantenimiento de WordPress?"
+    }
+  ],
+  "heading": "Mantenimiento de WordPress: las tareas mensuales que evitan que los pequeños problemas se conviertan en caídas",
+  "internalLinks": [
+    {
+      "label": "WordPress frente a Webflow frente a Squarespace para un sitio de empresa de servicios",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Corrección de seguridad de WordPress 7.1.2: lo que los propietarios de negocios deben hacer ahora",
+      "to": "/blog/wordpress-7-1-2-security-update"
+    }
+  ],
+  "intro": "Una práctica rutina mensual de mantenimiento de WordPress para propietarios de negocios: actualizaciones, copias de seguridad, comprobaciones de seguridad, comprobaciones de velocidad y comprobaciones de contenido que evitan caídas.",
+  "keyTakeaways": [
+    "Un sitio web silencioso puede esconder pequeños problemas hasta que el sitio se cae o una consulta nunca llega.",
+    "Prueba las copias de seguridad, incluidos archivos y base de datos, antes de actualizar nada.",
+    "Actualiza en orden: copia de seguridad, núcleo, tema y luego plugins, y prueba las páginas y formularios clave después.",
+    "Revisa usuarios, informes de seguridad y actividad de inicio de sesión, y elimina cuentas, plugins y temas no utilizados.",
+    "Comprueba la velocidad y la visualización móvil, y corrige enlaces rotos y contenido desactualizado.",
+    "Lleva un registro mensual de una página, con un día fijo cada mes para la rutina."
+  ],
+  "keywords": [
+    "WordPress maintenance",
+    "WordPress backups",
+    "WordPress updates",
+    "WordPress security",
+    "website speed",
+    "monthly maintenance"
+  ],
+  "kind": "article",
+  "nav": "Mantenimiento de WordPress: las tareas mensuales que evitan que los pequeños problemas se conviertan en caídas",
+  "path": "/blog/wordpress-monthly-maintenance-tasks",
+  "sections": [
+    {
+      "heading": "Por qué un sitio web silencioso sigue necesitando atención",
+      "paragraphs": [
+        "Un sitio web de WordPress puede parecer bien mientras pequeños problemas se acumulan debajo. Un plugin se retrasa en las actualizaciones. Una copia de seguridad deja de ejecutarse. Una cuenta de usuario no utilizada sigue activa. Un formulario deja de enviar mensajes. Nada de esto se ve en la página de inicio, hasta el día en que el sitio se cae o una consulta nunca llega.",
+        "El mantenimiento mensual no trata de reconstruir constantemente. Es una rutina corta y regular que detecta pequeños problemas mientras aún son fáciles de corregir."
+      ]
+    },
+    {
+      "heading": "Empieza con una copia de seguridad que realmente hayas probado",
+      "paragraphs": [
+        "Las copias de seguridad solo cuentan si puedes restaurar desde ellas. Antes de actualizar nada, comprueba que existe una copia reciente y que incluye tanto los archivos como la base de datos. De vez en cuando, prueba el proceso de restauración en una copia de prueba (staging), no en el sitio en vivo.",
+        "Si tu copia es automática, comprueba los informes. Automático no significa que funciona. Un trabajo de copia fallido que nadie lee es lo mismo que no tener copia."
+      ]
+    },
+    {
+      "heading": "Actualiza en el orden correcto y comprueba después",
+      "paragraphs": [
+        "Un orden de actualización sensato es: primero la copia de seguridad, luego el núcleo de WordPress, luego el tema y luego los plugins, un grupo cada vez. Actualizar todo a la vez hace difícil saber qué cambio causó un problema.",
+        "Después de las actualizaciones, comprueba las páginas que más importan: la página de inicio, una página de servicio, la página de contacto y el paso de pago o reserva si tienes uno. Envía una consulta de prueba a través de tu propio formulario. Muchos propietarios descubren formularios rotos meses después de la rotura, porque nadie los probó.",
+        "Elimina los plugins y temas que ya no usas. El código no utilizado no es inofensivo. Sigue necesitando actualizaciones y sigue añadiendo riesgo. Si un plugin no se ha usado en meses, elimínalo en lugar de dejarlo instalado e inactivo."
+      ]
+    },
+    {
+      "heading": "Revisa usuarios, comentarios y conceptos básicos de seguridad",
+      "paragraphs": [
+        "Una vez al mes, revisa quién puede iniciar sesión en tu sitio. Elimina las cuentas de personas que ya no trabajan contigo y comprueba que los administradores sean solo las personas que realmente necesitan ese nivel de acceso. Contraseñas fuertes y únicas y autenticación de dos factores para las cuentas de administrador son pasos básicos que evitan las intrusiones más comunes.",
+        "Comprueba si hay comentarios spam y registros de usuario no deseados. Un aumento repentino de cualquiera de ellos puede ser una señal temprana de que un formulario o un ajuste necesita atención. Confirma también que tu plugin o servicio de seguridad está activo e informando, en lugar de asumir que está funcionando."
+      ]
+    },
+    {
+      "heading": "Comprueba la velocidad y la visualización móvil, no solo el escritorio",
+      "paragraphs": [
+        "Los problemas de velocidad y diseño suelen aparecer gradualmente, a medida que se añaden nuevos plugins e imágenes. Una vez al mes, abre tus páginas principales en un teléfono, no solo en un ordenador de escritorio. Comprueba que los botones son fáciles de tocar, el texto es legible sin zoom y las imágenes se cargan en un orden sensato.",
+        "Mira también tus imágenes más grandes. Una sola imagen sin comprimir subida por un miembro del equipo puede ralentizar toda una página. Redimensionar y comprimir imágenes antes de subirlas es un pequeño hábito que mantiene el sitio rápido con el tiempo."
+      ]
+    },
+    {
+      "heading": "Mantén el contenido y los enlaces actualizados",
+      "paragraphs": [
+        "Los enlaces rotos y la información desactualizada dañan la confianza en silencio. Comprueba que tus datos de contacto, horarios, descripciones de servicios y notas de precios siguen coincidiendo con la realidad. Actualiza las páginas del equipo cuando las personas se incorporan o se van, y elimina las ofertas de temporada que han terminado.",
+        "Una comprobación rápida de enlaces una vez al mes es suficiente para la mayoría de los sitios pequeños. Corrige primero los enlaces internos rotos, ya que son páginas que controlas. Luego comprueba los enlaces externos importantes, como herramientas de reserva y perfiles sociales."
+      ]
+    },
+    {
+      "heading": "Escribe lo que hiciste",
+      "paragraphs": [
+        "Un registro de mantenimiento de una página ahorra tiempo y discusiones. Anota la fecha, qué se actualizó, qué se probó y cualquier cosa que necesite atención el mes siguiente. Si aparece un problema más tarde, el registro muestra qué cambió y cuándo. Si otra persona se hace cargo del sitio, el registro le muestra la rutina.",
+        "Una sencilla lista de comprobación mensual podría ser así:",
+        "1. Confirmar una copia de seguridad reciente y probada",
+        "2. Actualizar el núcleo, el tema y los plugins, y luego probar las páginas y formularios clave",
+        "3. Eliminar plugins, temas y cuentas de usuario no utilizados",
+        "4. Revisar informes de seguridad y actividad de inicio de sesión",
+        "5. Comprobar la velocidad y la visualización móvil en las páginas principales",
+        "6. Corregir enlaces rotos y contenido desactualizado",
+        "7. Escribir una nota breve en el registro de mantenimiento",
+        "Fija un día cada mes para esta rutina. Las empresas que sufren caídas rara vez son las que tienen los peores sitios web. Son las que no tienen ninguna rutina.",
+        "Pixel2Tech se encarga de sitios web de WordPress y Shopify para empresas de servicios y tiendas en línea, incluidas actualizaciones, copias de seguridad, comprobaciones de seguridad y correcciones continuas. Si tu sitio no ha tenido una revisión de mantenimiento adecuada en un tiempo, una rutina mensual es el lugar más sencillo para empezar."
+      ]
+    }
+  ],
+  "title": "Tareas mensuales de mantenimiento de WordPress que evitan caídas",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

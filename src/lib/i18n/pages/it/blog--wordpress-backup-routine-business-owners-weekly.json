@@ -1,0 +1,100 @@
+{
+  "cta": {
+    "body": "Una routine di backup settimanale è una delle forme di assicurazione più economiche che un imprenditore possa avere. Richiede pochi minuti, costa poco e trasforma un disastro in una breve interruzione. Configurala questa settimana, prova un ripristino e metti la routine per iscritto. Se vuoi aiuto per configurare backup, sicurezza e aggiornamenti sicuri per il tuo sito WordPress, Pixel2Tech crea e mantiene siti WordPress per aziende di servizi, con routine che mantengono il tuo sito sicuro senza aggiungere lavoro alla tua settimana.",
+    "title": "Configura backup, sicurezza e aggiornamenti sicuri"
+  },
+  "description": "Una routine di backup WordPress settimanale richiede pochi minuti e fa risparmiare settimane di lavoro. Ecco cosa salvare, dove conservarlo e come verificare che funzioni.",
+  "faqs": [
+    {
+      "a": "Ogni settimana è giusto per la maggior parte dei siti aziendali che cambiano poche volte al mese. Se il tuo sito cambia ogni giorno, con nuovi articoli, ordini o prenotazioni, fai invece il backup ogni giorno. Fai sempre un backup extra prima di qualsiasi aggiornamento, nuovo plugin o modifica del design, qualunque sia la tua pianificazione abituale. La frequenza giusta è quella che limita quanto lavoro puoi permetterti di perdere.",
+      "q": "Con quale frequenza devo fare il backup del mio sito WordPress?"
+    },
+    {
+      "a": "Un punto di ripristino dell'hosting è un'istantanea che conserva il tuo host, e può essere utile, ma non la controlli e potrebbe risalire solo a poco tempo fa. Il tuo backup è una copia che controlli tu, conservata separatamente, con una pianificazione a tua scelta. Tieni entrambi se puoi, ma non affidarti mai solo all'host, perché le sue istantanee possono andare perse, essere limitate o non disponibili quando ne hai più bisogno.",
+      "q": "Qual è la differenza tra un backup e un punto di ripristino del mio hosting?"
+    },
+    {
+      "a": "Molti host offrono backup, e alcuni li includono nel piano, ma un plugin di backup dedicato ti dà più controllo su cosa viene salvato, con quale frequenza e dove viene conservato. La configurazione migliore per la maggior parte dei proprietari è entrambe: il backup dell'host come rete di sicurezza e un backup tramite plugin conservato nel tuo account cloud. Controlla cosa include davvero il tuo hosting prima di presumere di essere coperto.",
+      "q": "Mi serve un plugin di backup, o può pensarci il mio hosting?"
+    },
+    {
+      "a": "L'unico modo per saperlo è provare un ripristino su una copia di staging del tuo sito e verificare che pagine, immagini e moduli funzionino tutti. Controlla anche ogni settimana che il file di backup esista, che la sua data sia recente e che la sua dimensione sia vicina a quella del tuo sito. Se il backup è molto più piccolo del sito, o se manca, qualcosa non va e va corretto prima che tu ne abbia bisogno.",
+      "q": "Come faccio a sapere se il mio backup funziona davvero?"
+    }
+  ],
+  "heading": "Una routine di backup WordPress che ogni imprenditore dovrebbe eseguire ogni settimana",
+  "internalLinks": [
+    {
+      "label": "Nozioni di base sulla sicurezza WordPress per imprenditori",
+      "to": "/blog/wordpress-security-basics-business-owners"
+    },
+    {
+      "label": "Aggiornamenti dei plugin WordPress senza rompere il tuo sito",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    }
+  ],
+  "intro": "Una routine di backup WordPress settimanale richiede pochi minuti e fa risparmiare settimane di lavoro. Ecco cosa salvare, dove conservarlo e come verificare che funzioni.",
+  "keyTakeaways": [
+    "Fai il backup sia dei file sia del database, perché un sito web ha bisogno di entrambi per tornare in vita.",
+    "Conserva almeno una copia lontano dal tuo server web, ad esempio in un archivio cloud o su un'unità separata.",
+    "Esegui il backup ogni settimana, e sempre prima di aggiornamenti, modifiche del design o nuovi plugin.",
+    "Prova un ripristino almeno una volta, così saprai che il backup funziona prima di averne bisogno.",
+    "Metti la routine per iscritto e assegna una persona responsabile, così avverrà anche nelle settimane più impegnative."
+  ],
+  "keywords": [
+    "WordPress backup routine weekly",
+    "how to back up WordPress site",
+    "WordPress backup plugin business owners",
+    "test WordPress restore staging",
+    "Pixel2Tech WordPress maintenance"
+  ],
+  "kind": "article",
+  "nav": "Una routine di backup WordPress che ogni imprenditore dovrebbe eseguire ogni settimana",
+  "path": "/blog/wordpress-backup-routine-business-owners-weekly",
+  "sections": [
+    {
+      "heading": "Cosa deve includere un backup WordPress",
+      "paragraphs": [
+        "Una routine di backup WordPress settimanale richiede pochi minuti e fa risparmiare settimane di lavoro quando qualcosa va storto. Un aggiornamento fallito, un plugin violato o un semplice errore possono mettere offline un sito in pochi secondi, e senza un backup recente il recupero diventa una ricostruzione. Questa guida mostra cosa salvare, dove conservarlo e come verificare che il tuo backup funzioni davvero, così una brutta giornata non diventerà mai un sito perso.",
+        "Un backup WordPress completo ha due parti: i file e il database. I file includono i temi, i plugin, i caricamenti e i file principali di WordPress. Il database contiene articoli, pagine, commenti, impostazioni e account utente. Senza i file, il tuo sito non ha design né media. Senza il database, non ha contenuti. Servono entrambi, e un backup che ne salva solo uno non è un vero backup.",
+        "La maggior parte dei plugin di backup salva entrambe le parti insieme, che è l'approccio più semplice per un imprenditore. Controlla le impostazioni del plugin per confermare che entrambe siano incluse e che il backup copra la cartella dei caricamenti dove si trovano le tue immagini. Alcune configurazioni escludono per impostazione predefinita le cartelle grandi, il che può lasciare indietro i tuoi media. Un rapido controllo della dimensione del backup rispetto a quella del sito di solito rivela un problema: se il backup è molto più piccolo del sito, manca qualcosa.",
+        "Prendi nota di cosa contiene il tuo backup e dove si trova. Se mai dovrai affidare il recupero a uno sviluppatore, quella nota fa risparmiare tempo ed evita supposizioni. Dovrebbe elencare il plugin usato, la pianificazione, la posizione di archiviazione e i dati di accesso dell'account di archiviazione, conservati in modo sicuro. Un backup che non riesci a trovare o ad aprire non è meglio di nessun backup."
+      ]
+    },
+    {
+      "heading": "Dove conservare i tuoi backup",
+      "paragraphs": [
+        "Non conservare mai il tuo unico backup sullo stesso server del tuo sito web. Se il server si guasta, viene violato o sospeso, il backup cade con il sito. La regola è semplice: conserva almeno una copia altrove. L'archiviazione cloud è una buona opzione per la maggior parte delle piccole imprese, perché è automatica, conserva le copie più vecchie ed è separata dal tuo account di hosting.",
+        "Una configurazione comune è conservare i backup recenti nel cloud e una copia occasionale su un'unità separata o in un altro account cloud. Ad esempio, un'azienda potrebbe tenere gli ultimi quattro backup settimanali nel cloud e scaricare una copia mensile su un'unità esterna conservata in ufficio. Questo ti dà diverse possibilità di recupero, anche se una copia è danneggiata o scaduta. Mantieni gestibile il numero di copie. Da quattro a otto backup recenti di solito bastano, e le copie più vecchie possono essere eliminate secondo una pianificazione.",
+        "Controlla chi può accedere ai backup. L'account di archiviazione dovrebbe essere protetto con una password forte e l'autenticazione a due fattori, e solo le persone che ne hanno bisogno dovrebbero avervi accesso. Un backup contiene una copia completa del tuo sito, inclusi i dati dei clienti, quindi trattalo con la stessa cura del sito attivo. Per saperne di più su come mantenere sicuro il sito stesso, leggi [WordPress Security Basics for Business Owners](/blog/wordpress-security-basics-business-owners)."
+      ]
+    },
+    {
+      "heading": "Eseguilo ogni settimana, e sempre prima di una modifica",
+      "paragraphs": [
+        "Una pianificazione settimanale funziona per la maggior parte dei siti aziendali. È abbastanza frequente da non perdere mai più di una settimana di lavoro, e abbastanza leggera da non diventare un peso. Scegli un momento tranquillo, come il lunedì mattina presto o la domenica sera, e imposta il backup in modo che parta automaticamente. Una pianificazione automatica è meglio di una manuale, perché avviene anche nelle settimane più impegnative.",
+        "Esegui sempre un backup extra prima di apportare una modifica. Prima di aggiornare WordPress, un tema o un plugin, prima di aggiungere un nuovo plugin e prima di modificare in blocco il design o i contenuti, fai prima un backup fresco. Se la modifica rompe qualcosa, puoi ripristinare in pochi minuti invece di passare ore a disfarla. Questa abitudine è la parte più preziosa della routine e costa solo pochi minuti ogni volta.",
+        "Assicurati che il backup sia davvero partito. Una pianificazione automatica che fallisce in silenzio è un problema comune, e i proprietari spesso lo scoprono solo quando hanno bisogno del backup. Controlla una volta a settimana che esista un nuovo file di backup, che la sua data sia recente e che la sua dimensione sembri normale. Molti plugin inviano un'e-mail quando un backup si completa o fallisce, quindi assicurati che quelle e-mail arrivino a qualcuno che le legge. Per un modo sicuro di gestire gli aggiornamenti stessi, leggi [WordPress Plugin Updates Without Breaking Your Site](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Prova un ripristino prima di averne bisogno",
+      "paragraphs": [
+        "Un backup che non hai mai provato è una speranza, non un piano. Provare un ripristino sembra tecnico, ma è semplice con la maggior parte dei plugin di backup. Il metodo abituale è ripristinare il backup su una copia di staging del sito, una versione di prova privata che i visitatori non possono vedere, e verificare che pagine, immagini e moduli funzionino tutti. Il tuo provider di hosting o il tuo sviluppatore può configurare lo staging se non lo hai già.",
+        "Prova almeno una volta, poco dopo aver configurato la routine, e di nuovo dopo qualsiasi modifica importante al sito. Durante la prova, controlla la home page, alcune pagine chiave, il modulo di contatto e le immagini. Se manca qualcosa, scopri perché prima di aver bisogno del backup per davvero. Le cause comuni sono una cartella esclusa, un backup fermato a metà o un account di archiviazione senza spazio. Ognuna è facile da correggere una volta che la conosci.",
+        "Conserva una breve registrazione della prova: la data, cosa è stato ripristinato e se ha funzionato. Quella registrazione è utile se mai dovrai dimostrare che la routine funziona, e ti ricorda quando è dovuta la prossima prova. Una prova ogni pochi mesi basta per la maggior parte dei siti, più una prova fresca dopo qualsiasi modifica al plugin di backup o alla configurazione di archiviazione."
+      ]
+    },
+    {
+      "heading": "Metti la routine per iscritto e assegna un responsabile",
+      "paragraphs": [
+        "Una routine che vive solo nella testa di una persona si fermerà quando quella persona sarà impegnata, in vacanza o lascerà l'azienda. Mettila per iscritto in un breve documento: cosa viene salvato, con quale frequenza, dove vivono le copie, come verificare che un backup sia partito e come ripristinarlo. Conserva il documento dove il tuo team può trovarlo, e conserva i dati di accesso in un gestore di password sicuro, non nel documento stesso.",
+        "Assegna una persona responsabile della routine. Quella persona controlla ogni settimana che il backup sia partito, interviene se è fallito ed esegue la prova di ripristino quando è dovuta. Il responsabile non deve essere tecnico. Deve sapere cosa controllare e chi chiamare se qualcosa non va. Per una piccola impresa, il responsabile potresti essere tu, un membro del team o il tuo sviluppatore web con un piano di assistenza. Ciò che conta è che qualcuno di specifico sia responsabile.",
+        "Rivedi la routine due volte l'anno. Controlla che l'archiviazione abbia ancora spazio, che il plugin sia ancora supportato, che la pianificazione si adatti ancora alla frequenza con cui il sito cambia e che il responsabile abbia ancora accesso. Un sito aggiornato ogni giorno potrebbe aver bisogno di un backup giornaliero invece che settimanale, mentre un sito che cambia raramente può andare bene con uno settimanale. Lascia che il ritmo del cambiamento decida il ritmo dei backup, e regola la routine quando l'azienda cambia."
+      ]
+    }
+  ],
+  "title": "Una routine settimanale di backup WordPress per imprenditori",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

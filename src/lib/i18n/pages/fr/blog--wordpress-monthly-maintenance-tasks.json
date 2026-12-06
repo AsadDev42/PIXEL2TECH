@@ -1,0 +1,124 @@
+{
+  "cta": {
+    "body": "Pixel2Tech s'occupe des sites WordPress et Shopify pour les entreprises de services et les boutiques en ligne, y compris les mises à jour, les sauvegardes, les contrôles de sécurité et les corrections continues. Si votre site n'a pas eu de vrai contrôle de maintenance depuis un moment, une routine mensuelle est l'endroit le plus simple pour commencer.",
+    "title": "Laissez Pixel2Tech s'occuper de votre site WordPress"
+  },
+  "description": "Une routine pratique de maintenance mensuelle WordPress pour les chefs d'entreprise : mises à jour, sauvegardes, contrôles de sécurité, contrôles de vitesse et contrôles de contenu qui évitent les pannes.",
+  "faqs": [
+    {
+      "a": "Une simple routine mensuelle de maintenance WordPress couvre sept étapes : confirmer une sauvegarde récente et testée ; mettre à jour le cœur, le thème et les plugins, puis tester les pages et formulaires clés ; supprimer les plugins, thèmes et comptes utilisateurs inutilisés ; examiner les rapports de sécurité et l'activité de connexion ; vérifier la vitesse et l'affichage mobile ; corriger les liens brisés et le contenu périmé ; et écrire une courte note dans un journal de maintenance.",
+      "q": "Quelles tâches de maintenance WordPress doivent être faites chaque mois ?"
+    },
+    {
+      "a": "Sauvegardez d'abord, puis mettez à jour le cœur de WordPress, puis le thème, puis les plugins, un groupe à la fois. Tout mettre à jour en même temps rend difficile de savoir quel changement a causé un problème. Ensuite, vérifiez la page d'accueil, une page de service, la page de contact et toute étape de paiement ou de réservation, et envoyez une demande de test via votre propre formulaire.",
+      "q": "Dans quel ordre les mises à jour WordPress doivent-elles être faites ?"
+    },
+    {
+      "a": "Vérifiez qu'une sauvegarde récente existe et qu'elle inclut à la fois les fichiers et la base de données. Si les sauvegardes sont automatiques, lisez les rapports, car un travail de sauvegarde échoué que personne ne lit équivaut à aucune sauvegarde. De temps en temps, testez le processus de restauration sur une copie de test (staging) plutôt que sur le site en ligne.",
+      "q": "Comment savoir si mes sauvegardes WordPress fonctionnent vraiment ?"
+    },
+    {
+      "a": "Oui. Les plugins et thèmes inutilisés ne sont pas inoffensifs : ils ont toujours besoin de mises à jour et ajoutent toujours un risque, même inactifs. Si un plugin n'a pas été utilisé depuis des mois, supprimez-le plutôt que de le laisser installé. Le même examen mensuel est un bon moment pour supprimer les comptes des personnes qui ne travaillent plus avec vous.",
+      "q": "Dois-je supprimer les plugins et thèmes WordPress inactifs ?"
+    },
+    {
+      "a": "Un journal de maintenance WordPress d'une page note la date, ce qui a été mis à jour, ce qui a été testé et ce qui nécessite une attention le mois suivant. Si un problème apparaît plus tard, le journal montre ce qui a changé et quand. Si quelqu'un d'autre reprend le site, il lui montre la routine. Associez-le à un jour fixe chaque mois pour les contrôles.",
+      "q": "Pourquoi tenir un journal de maintenance WordPress ?"
+    }
+  ],
+  "heading": "Maintenance WordPress : les tâches mensuelles qui empêchent les petits problèmes de devenir des pannes",
+  "internalLinks": [
+    {
+      "label": "WordPress contre Webflow contre Squarespace pour un site d'entreprise de services",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Correctif de sécurité WordPress 7.1.2 : ce que les chefs d'entreprise doivent faire maintenant",
+      "to": "/blog/wordpress-7-1-2-security-update"
+    }
+  ],
+  "intro": "Une routine pratique de maintenance mensuelle WordPress pour les chefs d'entreprise : mises à jour, sauvegardes, contrôles de sécurité, contrôles de vitesse et contrôles de contenu qui évitent les pannes.",
+  "keyTakeaways": [
+    "Un site web silencieux peut cacher de petits problèmes jusqu'à ce que le site tombe ou qu'une demande n'arrive jamais.",
+    "Testez les sauvegardes, y compris les fichiers et la base de données, avant de mettre quoi que ce soit à jour.",
+    "Mettez à jour dans l'ordre : sauvegarde, cœur, thème, puis plugins, et testez les pages et formulaires clés ensuite.",
+    "Examinez les utilisateurs, les rapports de sécurité et l'activité de connexion, et supprimez les comptes, plugins et thèmes inutilisés.",
+    "Vérifiez la vitesse et l'affichage mobile, et corrigez les liens brisés et le contenu périmé.",
+    "Tenez un journal mensuel d'une page, avec un jour fixe chaque mois pour la routine."
+  ],
+  "keywords": [
+    "WordPress maintenance",
+    "WordPress backups",
+    "WordPress updates",
+    "WordPress security",
+    "website speed",
+    "monthly maintenance"
+  ],
+  "kind": "article",
+  "nav": "Maintenance WordPress : les tâches mensuelles qui empêchent les petits problèmes de devenir des pannes",
+  "path": "/blog/wordpress-monthly-maintenance-tasks",
+  "sections": [
+    {
+      "heading": "Pourquoi un site web silencieux a quand même besoin d'attention",
+      "paragraphs": [
+        "Un site WordPress peut sembler aller bien pendant que de petits problèmes s'accumulent en dessous. Un plugin prend du retard dans ses mises à jour. Une sauvegarde cesse de s'exécuter. Un compte utilisateur inutilisé reste actif. Un formulaire cesse d'envoyer des messages. Rien de tout cela ne se voit sur la page d'accueil, jusqu'au jour où le site tombe ou une demande n'arrive jamais.",
+        "La maintenance mensuelle ne consiste pas à reconstruire constamment. C'est une routine courte et régulière qui repère les petits problèmes pendant qu'ils sont encore faciles à corriger."
+      ]
+    },
+    {
+      "heading": "Commencez par une sauvegarde que vous avez vraiment testée",
+      "paragraphs": [
+        "Les sauvegardes ne comptent que si vous pouvez restaurer à partir d'elles. Avant de mettre quoi que ce soit à jour, vérifiez qu'une sauvegarde récente existe et qu'elle inclut à la fois les fichiers et la base de données. De temps en temps, testez le processus de restauration sur une copie de test (staging), pas sur le site en ligne.",
+        "Si votre sauvegarde est automatique, vérifiez les rapports. Automatique ne veut pas dire qu'elle fonctionne. Un travail de sauvegarde échoué que personne ne lit équivaut à aucune sauvegarde."
+      ]
+    },
+    {
+      "heading": "Mettez à jour dans le bon ordre, et vérifiez ensuite",
+      "paragraphs": [
+        "Un ordre de mise à jour raisonnable est : sauvegarde d'abord, puis le cœur de WordPress, puis le thème, puis les plugins, un groupe à la fois. Tout mettre à jour en même temps rend difficile de savoir quel changement a causé un problème.",
+        "Après les mises à jour, vérifiez les pages qui comptent le plus : la page d'accueil, une page de service, la page de contact, et l'étape de paiement ou de réservation si vous en avez une. Envoyez une demande de test via votre propre formulaire. De nombreux propriétaires découvrent des formulaires cassés des mois après la casse, parce que personne ne les a testés.",
+        "Supprimez les plugins et thèmes que vous n'utilisez plus. Le code inutilisé n'est pas inoffensif. Il a toujours besoin de mises à jour et ajoute toujours un risque. Si un plugin n'a pas été utilisé depuis des mois, supprimez-le plutôt que de le laisser installé et inactif."
+      ]
+    },
+    {
+      "heading": "Examinez les utilisateurs, les commentaires et les bases de la sécurité",
+      "paragraphs": [
+        "Une fois par mois, examinez qui peut se connecter à votre site. Supprimez les comptes des personnes qui ne travaillent plus avec vous, et vérifiez que les administrateurs ne sont que les personnes qui ont vraiment besoin de ce niveau d'accès. Des mots de passe forts et uniques et l'authentification à deux facteurs pour les comptes administrateurs sont des étapes de base qui empêchent les intrusions les plus courantes.",
+        "Vérifiez les commentaires indésirables et les inscriptions d'utilisateurs non souhaitées. Une hausse soudaine de l'un ou l'autre peut être un signe précoce qu'un formulaire ou un réglage a besoin d'attention. Confirmez aussi que votre plugin ou service de sécurité est actif et produit des rapports, plutôt que de supposer qu'il fonctionne."
+      ]
+    },
+    {
+      "heading": "Vérifiez la vitesse et l'affichage mobile, pas seulement le bureau",
+      "paragraphs": [
+        "Les problèmes de vitesse et de mise en page apparaissent souvent progressivement, à mesure que de nouveaux plugins et images sont ajoutés. Une fois par mois, ouvrez vos pages principales sur un téléphone, pas seulement sur un ordinateur de bureau. Vérifiez que les boutons sont faciles à toucher, que le texte est lisible sans zoomer et que les images se chargent dans un ordre raisonnable.",
+        "Regardez aussi vos plus grandes images. Une seule image non compressée téléversée par un membre de l'équipe peut ralentir toute une page. Redimensionner et compresser les images avant le téléversement est une petite habitude qui garde le site rapide au fil du temps."
+      ]
+    },
+    {
+      "heading": "Gardez le contenu et les liens à jour",
+      "paragraphs": [
+        "Les liens brisés et les informations périmées nuisent à la confiance en silence. Vérifiez que vos coordonnées, horaires, descriptions de services et notes de prix correspondent toujours à la réalité. Mettez à jour les pages d'équipe quand des personnes arrivent ou partent, et supprimez les offres saisonnières terminées.",
+        "Une vérification rapide des liens une fois par mois suffit pour la plupart des petits sites. Corrigez d'abord les liens internes brisés, car ce sont des pages que vous contrôlez. Vérifiez ensuite les liens externes importants, comme les outils de réservation et les profils sociaux."
+      ]
+    },
+    {
+      "heading": "Écrivez ce que vous avez fait",
+      "paragraphs": [
+        "Un journal de maintenance d'une page fait gagner du temps et évite les discussions. Notez la date, ce qui a été mis à jour, ce qui a été testé et ce qui nécessite une attention le mois suivant. Si un problème apparaît plus tard, le journal montre ce qui a changé et quand. Si quelqu'un d'autre reprend le site, le journal lui montre la routine.",
+        "Une simple liste de contrôle mensuelle pourrait ressembler à ceci :",
+        "1. Confirmer une sauvegarde récente et testée",
+        "2. Mettre à jour le cœur, le thème et les plugins, puis tester les pages et formulaires clés",
+        "3. Supprimer les plugins, thèmes et comptes utilisateurs inutilisés",
+        "4. Examiner les rapports de sécurité et l'activité de connexion",
+        "5. Vérifier la vitesse et l'affichage mobile sur les pages principales",
+        "6. Corriger les liens brisés et le contenu périmé",
+        "7. Écrire une courte note dans le journal de maintenance",
+        "Fixez un jour chaque mois pour cette routine. Les entreprises qui subissent des pannes sont rarement celles qui ont les pires sites web. Ce sont celles qui n'ont aucune routine.",
+        "Pixel2Tech s'occupe des sites WordPress et Shopify pour les entreprises de services et les boutiques en ligne, y compris les mises à jour, les sauvegardes, les contrôles de sécurité et les corrections continues. Si votre site n'a pas eu de vrai contrôle de maintenance depuis un moment, une routine mensuelle est l'endroit le plus simple pour commencer."
+      ]
+    }
+  ],
+  "title": "Tâches mensuelles de maintenance WordPress qui évitent les pannes",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
