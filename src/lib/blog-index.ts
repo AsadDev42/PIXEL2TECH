@@ -30,6 +30,26 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "video-editing-cost",
+    title:
+      "How Much Does Video Editing Cost in 2027? Per-Video, Per-Minute & Monthly Market Prices",
+    excerpt:
+      "Published video editing prices for 2027: $81–$327 per long-form video, $31–$94 a short, monthly plans from $495, and one worked month priced five ways.",
+    tag: "Video Editing",
+    date: "December 6, 2026",
+    time: "11:20 am",
+    author: "Asad Farooq",
+    img: "/blog/covers/video-editing-cost.svg",
+    imgAlt:
+      "Editorial cover with three price cards: per video $81-$327, per minute $20.81 median, per month $495 plus",
+    related: [
+      "how-to-outsource-video-editing",
+      "video-editing-agency-vs-freelancer",
+      "video-editing-retainer-for-coaches",
+      "law-firm-explainer-video-cost",
+    ],
+  },
+  {
     slug: "website-maintenance-cost",
     title: "Website Maintenance Cost: What to Budget and What Care Plans Cover (2026)",
     excerpt:
