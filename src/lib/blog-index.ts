@@ -30,6 +30,99 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "website-design-cost-dubai",
+    title: "Website Design Cost in Dubai: 2026 Prices in AED by Site Type",
+    excerpt:
+      "A typical Dubai business site costs AED 8,000–25,000 in 2026, within a full published market of AED 3,500–275,000+. Prices by site type, route and language.",
+    tag: "Web Development",
+    date: "December 7, 2026",
+    time: "10:20 am",
+    author: "Asad Farooq",
+    img: stock("1512453979798-5ea266f8880c"),
+    imgAlt:
+      "Dubai skyline at sunset with the Burj Khalifa and a highway interchange in the foreground",
+    related: [
+      "website-development-cost",
+      "selling-dubai-qatar-website-gulf-buyers",
+      "local-seo-service-businesses-dubai-qatar",
+      "ecommerce-website-cost",
+    ],
+  },
+  {
+    slug: "podcast-editing-cost",
+    title: "Podcast Editing Cost: Per-Episode Rates for Audio & Video Podcasts (2026)",
+    excerpt:
+      "Podcast editing costs $89–$165 per hour-long audio episode and $135–$550 for video: per-episode, hourly and monthly rates from published vendor prices.",
+    tag: "Video Editing",
+    date: "December 7, 2026",
+    time: "10:00 am",
+    author: "Asad Farooq",
+    img: stock("1478737270239-2f02b77fc618"),
+    imgAlt: "Professional studio condenser microphone with a pop filter in a dark recording studio",
+    related: [
+      "podcast-to-short-form-video-workflow",
+      "video-editing-cost",
+      "explainer-video-cost",
+      "how-to-brief-a-video-editor-first-cut",
+    ],
+  },
+  {
+    slug: "ui-ux-design-cost",
+    title: "UI/UX Design Cost: Rates, Project Prices & What Drives the Quote (2026)",
+    excerpt:
+      "UI/UX design costs $5,000–$150,000 per project in 2026, at a blended rate of about $85 an hour. Project prices, hourly rates and quote checks explained.",
+    tag: "Design",
+    date: "December 7, 2026",
+    time: "9:40 am",
+    author: "Asad Farooq",
+    img: stock("1586717791821-3f44a563fa4c"),
+    imgAlt:
+      "Designer sketching website wireframes with a stylus on a tablet, next to a keyboard and mouse",
+    related: [
+      "design-systems-for-small-teams",
+      "homepage-above-the-fold-service-website",
+      "website-redesign-cost-small-business",
+      "mobile-app-design-process",
+    ],
+  },
+  {
+    slug: "mobile-app-development-cost",
+    title: "Mobile App Development Cost: What an App Costs by Type, Team & Region (2026)",
+    excerpt:
+      "Most app projects cost $10,000–$49,999 on Clutch. This guide prices apps by complexity, team and region with the hours × rate formula behind every quote.",
+    tag: "Custom Platforms",
+    date: "December 7, 2026",
+    time: "9:20 am",
+    author: "Asad Farooq",
+    img: stock("1512941937669-90a1b58e7e9c"),
+    imgAlt: "Smartphone lying on a desk showing a home screen full of mobile app icons",
+    related: [
+      "mobile-app-design-process",
+      "how-to-scope-custom-web-app-first-version",
+      "custom-web-app-development-cost",
+      "customer-portal-customers-actually-use",
+    ],
+  },
+  {
+    slug: "social-media-management-cost",
+    title: "Social Media Management Cost: Packages, Retainers & What Each Tier Buys (2026)",
+    excerpt:
+      "Most clients pay $1,000–$2,499 a month for social media management in 2026. Packages, tiers, freelancer and in-house costs, explained.",
+    tag: "Social Media",
+    date: "December 7, 2026",
+    time: "9:00 am",
+    author: "Asad Farooq",
+    img: stock("1611926653458-09294b3142bf"),
+    imgAlt:
+      "Close-up of a smartphone home screen showing a Social Media folder with Instagram, Pinterest, YouTube, Twitter and Facebook app icons",
+    related: [
+      "weekly-social-media-routine-service-businesses",
+      "one-question-week-social-content",
+      "short-form-video-ads-best-practices",
+      "meta-ads-creative-testing-small-budget",
+    ],
+  },
+  {
     slug: "seo-cost",
     title: "How Much Does SEO Cost? Monthly Retainers, Hourly Rates & Project Prices (2026)",
     excerpt:
