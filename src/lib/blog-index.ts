@@ -30,6 +30,97 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "seo-cost",
+    title: "How Much Does SEO Cost? Monthly Retainers, Hourly Rates & Project Prices (2026)",
+    excerpt:
+      "SEO costs $500–$5,000 a month for most businesses in 2026, with an average retainer of $2,917. Here's what retainers, hourly rates and project fees buy — and why the guides disagree.",
+    tag: "SEO",
+    date: "December 6, 2026",
+    time: "5:20 pm",
+    author: "Asad Farooq",
+    img: stock("1543286386-713bdd548da4"),
+    imgAlt:
+      "Hand-drawn line chart rising over time on a notepad, with a metal ruler and two pens on a wooden desk",
+    related: [
+      "how-to-choose-an-seo-agency",
+      "seo-services-small-business-monthly-package",
+      "local-seo-for-small-business",
+      "internal-linking-service-websites",
+    ],
+  },
+  {
+    slug: "explainer-video-cost",
+    title: "Explainer Video Cost: What a 60-Second Video Costs by Style and Route (2026)",
+    excerpt:
+      "A 60-second explainer video typically costs $2,500–$15,000: $500–$5,000 with a freelancer and $5,000–$15,000 at a studio, with a $9,680 median across 61 published studio quotes.",
+    tag: "Video Editing",
+    date: "December 6, 2026",
+    time: "5:00 pm",
+    author: "Asad Farooq",
+    img: stock("1485846234645-a62644f84728"),
+    imgAlt: "A film clapperboard held up on a desert film set, with a digital timecode display",
+    related: [
+      "animated-explainer-video-production-process",
+      "law-firm-explainer-video-cost",
+      "video-editing-cost",
+      "how-to-brief-a-video-editor-first-cut",
+    ],
+  },
+  {
+    slug: "landing-page-design-cost",
+    title: "Landing Page Design Cost: What a Page Costs in 2026, From DIY to Agency",
+    excerpt:
+      "Landing page prices in 2026: $0–$500 DIY, $500–$3,000 freelancer, $1,500–$10,000 agency, plus copy, builder subscriptions and one paid-traffic page priced three ways.",
+    tag: "Web Development",
+    date: "December 6, 2026",
+    time: "4:40 pm",
+    author: "Asad Farooq",
+    img: stock("1460925895917-afdab827c52f"),
+    imgAlt: "Laptop on a desk showing website traffic and conversion charts on its screen",
+    related: [
+      "homepage-above-the-fold-service-website",
+      "google-ads-landing-page-service-business",
+      "website-development-cost",
+      "contact-pages-that-convert",
+    ],
+  },
+  {
+    slug: "woocommerce-development-cost",
+    title: "WooCommerce Development Cost: What Agencies, Freelancers & Developers Charge (2026)",
+    excerpt:
+      "A WooCommerce store costs $500–$250,000+ to build depending on scope: a basic store $500–$8,000, custom $5,000–$25,000, enterprise and headless $60,000–$250,000+, plus $1,800–$5,000 a year to run.",
+    tag: "WooCommerce",
+    date: "December 6, 2026",
+    time: "4:20 pm",
+    author: "Asad Farooq",
+    img: stock("1498050108023-c5249f4df085"),
+    imgAlt: "Laptop showing code on its screen on a white desk, with a second monitor behind it",
+    related: [
+      "woocommerce-vs-shopify-service-businesses",
+      "shopify-development-cost",
+      "website-development-cost",
+      "wordpress-monthly-maintenance-tasks",
+    ],
+  },
+  {
+    slug: "ecommerce-website-cost",
+    title: "Ecommerce Website Cost: What an Online Store Costs to Build and Run (2026)",
+    excerpt:
+      "Published ecommerce website costs for 2026: DIY from $300 a year, freelancer builds $500–$5,000, agencies $5,000–$50,000+, and a small store's first year priced two ways.",
+    tag: "Ecommerce",
+    date: "December 6, 2026",
+    time: "4:00 pm",
+    author: "Asad Farooq",
+    img: stock("1483985988355-763728e1935b"),
+    imgAlt: "A shopper carrying paper shopping bags",
+    related: [
+      "shopify-store-cost",
+      "shopify-development-cost",
+      "website-development-cost",
+      "website-maintenance-cost",
+    ],
+  },
+  {
     slug: "video-editing-cost",
     title:
       "How Much Does Video Editing Cost in 2027? Per-Video, Per-Minute & Monthly Market Prices",

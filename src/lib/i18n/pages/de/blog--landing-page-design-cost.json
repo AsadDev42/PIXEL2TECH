@@ -1,0 +1,425 @@
+{
+  "cta": {
+    "body": "Senden Sie uns das Angebot und die Seite, die es abdeckt. Wir sagen Ihnen, wie es sich mit den veröffentlichten Marktspannen in diesem Leitfaden vergleicht und was dieselbe Seite kosten sollte, ob Sie mit uns bauen oder nicht. Für eine neue Kampagne gibt unser Web-Team nach einem kurzen Scoping-Gespräch ein Festpreis-Angebot.",
+    "title": "Wollen Sie eine zweite Meinung zu einem Landingpage-Angebot?"
+  },
+  "description": "Landingpage erstellen Kosten 2026 aus veröffentlichten Anbieterlisten: 0–500 $ DIY, 500–3.000 $ Freelancer, 1.500–10.000 $ Agentur. Veröffentlichte Preise, ein durchgerechnetes Beispiel und wie man ein Angebot liest.",
+  "disclosure": "Pixel2Tech ist ein Studio für Design und Entwicklung in Lahore, Pakistan. Wir verkaufen Website-Entwicklung und Landingpages für bezahlte Anzeigen, Lead-Generierung und Produktlaunches, also gehören wir zu den Anbietern, die ein Leser vergleichen könnte. Wir veröffentlichen keine eigenen Landingpage-Preise, deshalb ist jede Zahl in diesem Leitfaden eine Marktzahl, gelesen auf der veröffentlichten Seite eines anderen Anbieters, mit Quelle und Lesedatum.",
+  "faqs": [
+    {
+      "a": "Laut veröffentlichten Preisleitfäden, geprüft im Dezember 2026, kostet eine Landingpage 0 bis 500 $ als DIY, 500 bis 3.000 $ bei einem Freelancer und 1.500 bis 10.000 $ bei einer Agentur. Eine professionelle Agenturseite liegt üblicherweise bei 1.500 bis 6.000 $, und Enterprise- oder Conversion-Rate-Optimierungs-Arbeit liegt bei 10.000 bis 25.000 $ und mehr. Texten (500 bis 3.000 $ pro Seite) und das Builder-Abo (20 bis 30 $ pro Monat) kommen zu diesen Spannen hinzu.",
+      "q": "Was kostet eine Landingpage?"
+    },
+    {
+      "a": "Veröffentlichte Leitfäden beziffern einen Freelancer mit 150 bis 2.100 $ pro Projekt (Landingi), 500 bis 3.000 $ (Sorvel) und 500 bis 2.000 $ (Wavespace). Auf Fiverr oder Upwork kostet eine einzelne Seite 100 bis 800 $. Stündlich verlangen Junior-Designer 20 bis 50 $, Seniors 50 bis 120 $ und Studios 90 bis 200 $. Texte sind üblicherweise extra, mit 500 bis 3.000 $ pro Seite.",
+      "q": "Was kostet eine Landingpage bei einem Freelancer?"
+    },
+    {
+      "a": "Agenturen verlangen 1.100 bis 3.000 $ oder mehr pro Seite (Landingi), 1.500 bis 6.000 $ für eine professionelle Seite (Sorvel) und 2.000 bis 10.000 $ (Wavespace). Ein Senior-Studio startet ab 2.400 $, mit zusätzlichen Seiten ab 600 $. Agenturpreise umfassen üblicherweise Design, Umsetzung, Texte und Launch-Unterstützung, weshalb sie höher liegen als das Design-und-Umsetzung-Angebot eines Freelancers.",
+      "q": "Was verlangt eine Agentur für eine Landingpage?"
+    },
+    {
+      "a": "Landingi beziffert Texten mit 500 bis 3.000 $ pro Seite. Es ist die größte einzelne versteckte Kostenposition bei Landingpage-Preisen und die Zeile, die in einem günstigen Angebot am häufigsten fehlt. Eine Seite mit schwachem Text konvertiert schlecht, egal wie gut sie aussieht, also behandeln Sie Texte als Teil des Seitenpreises, nicht als optionales Extra.",
+      "q": "Was kostet das Texten einer Landingpage?"
+    },
+    {
+      "a": "Landingi beziffert Landingpage-Plattformen mit 20 bis 30 $ pro Monat, und Design Shifu listet Unbounce mit 29 bis 249 $ pro Monat. Bei 29 $ pro Monat kostet ein Jahr Hosting einer Seite 348 $, mehr als die meisten Templates. Einstiegspläne begrenzen üblicherweise Seiten, Besucher und A/B-Tests, also ist der Plan, der zu Ihrer Kampagne passt, der echte Preis, nicht der günstigste Plan auf der Preisseite.",
+      "q": "Was kostet ein Landingpage-Builder pro Monat?"
+    },
+    {
+      "a": "Ja, fast immer. Eine einzelne Landingpage kostet 0 bis 500 $ als DIY oder 1.500 bis 6.000 $ bei einer Agentur, während eine komplette Business-Website weit mehr kostet, weil sie viele Seiten, Navigation, Inhalte und Integrationen hat. Eine Landingpage ist eine Seite mit einem Job: Traffic aus einer Kampagne in Leads oder Verkäufe verwandeln. Unser Leitfaden zu Website-Entwicklungskosten bepreist die komplette Website auf dieselbe Weise.",
+      "q": "Ist eine Landingpage günstiger als eine Website?"
+    },
+    {
+      "a": "Weil Anbieter unterschiedliche Jobs unter demselben Etikett bepreisen. Ein Angebot ist nur Design und Umsetzung, ein anderes umfasst Texte, Analytics und Launch-Unterstützung, und ein drittes ist ein laufendes Testprogramm für 5.000 $ oder mehr pro Monat. Auch der Zweck der Seite zählt: Eine Webinar-Anmeldeseite und eine conversion-getestete Google-Ads-Seite sind unterschiedliche Jobs. Bitten Sie um das Angebot, aufgeteilt in Design, Texte, Umsetzung und Tests, und vergleichen Sie dann Summen für dieselbe Seite.",
+      "q": "Warum variieren Landingpage-Angebote so stark?"
+    }
+  ],
+  "heading": "Landingpage erstellen Kosten: Was eine Landingpage 2026 kostet, von DIY bis Agentur",
+  "internalLinks": [
+    {
+      "label": "Website-Entwicklungsdienste",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Google-Ads-Landingpage für Dienstleistungsunternehmen",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "Wie viel kostet eine Website 2026?",
+      "to": "/blog/website-development-cost"
+    },
+    {
+      "label": "Kontaktseiten, die konvertieren",
+      "to": "/blog/contact-pages-that-convert"
+    },
+    {
+      "label": "Homepage Above the Fold für Dienstleistungs-Websites",
+      "to": "/blog/homepage-above-the-fold-service-website"
+    }
+  ],
+  "intro": "Landingpage erstellen Kosten 2026 aus veröffentlichten Anbieterlisten: 0–500 $ DIY, 500–3.000 $ Freelancer, 1.500–10.000 $ Agentur. Veröffentlichte Preise, ein durchgerechnetes Beispiel und wie man ein Angebot liest.",
+  "keyTakeaways": [
+    "Eine einzelne Landingpage kostet 0 bis 500 $, wenn Sie sie selbst erstellen, 500 bis 3.000 $ bei einem Freelancer und 1.500 bis 10.000 $ bei einer Agentur, laut veröffentlichten Preisleitfäden, erneut gelesen im Dezember 2026. Enterprise- und Conversion-Rate-Optimierungs-Arbeit liegt bei 10.000 bis 25.000 $ und mehr.",
+    "Der Weg zählt mehr als die Schlagzeile. Ein 79-$-Template plus ein Builder für 29 $ pro Monat ist ein anderer Kauf als eine 2.000-$-Agenturseite, noch bevor Texte, Bilder, Integrationen und Tests gezählt werden.",
+    "Allein das Texten kostet laut veröffentlichten Leitfäden 500 bis 3.000 $ pro Seite und ist die Zeile, die in einem günstigen Angebot am häufigsten fehlt. Eine Seite mit schwachem Text konvertiert schlecht, egal wie gut sie aussieht.",
+    "Builder-Abos kosten 20 bis 30 $ pro Monat bei Basisplänen und 29 bis 249 $ pro Monat bei Unbounce. Ein einmal gekauftes Template, etwa ein Webflow-Template zum Median von 79 $, ist ein separater einmaliger Kostenposten.",
+    "Eine Landingpage für bezahlten Traffic für ein Dienstleistungsunternehmen kostet im ersten Monat etwa 20 bis 330 $ als DIY, 1.000 bis 2.500 $ über einen Freelancer und 2.000 bis 6.000 $ über eine Agentur, vor laufenden Tests und Optimierung."
+  ],
+  "keywords": [
+    "Landingpage erstellen Kosten",
+    "Landingpage Kosten",
+    "Was kostet eine Landingpage",
+    "Landingpage Design Kosten",
+    "Landingpage Preis",
+    "Landingpage erstellen lassen Kosten"
+  ],
+  "kind": "article",
+  "nav": "Was kostet eine Landingpage 2026? Preise von DIY bis Agentur",
+  "path": "/blog/landing-page-design-cost",
+  "sections": [
+    {
+      "definition": "Eine Landingpage kostet 0 bis 500 $, wenn Sie sie selbst erstellen, 500 bis 3.000 $ bei einem Freelancer und 1.500 bis 10.000 $ bei einer Agentur, laut veröffentlichten Preisleitfäden, geprüft im Dezember 2026. Texten, Builder-Abos und Tests kommen zu diesen Spannen hinzu.",
+      "heading": "Was kostet eine Landingpage 2026?",
+      "paragraphs": [
+        "Jede Zahl in diesem Leitfaden wurde auf der veröffentlichten Seite eines Anbieters gelesen. Die fünf Quellen sind [Landingi](https://landingi.com/landing-page/cost/), [Sorvel](https://sorvel.agency/blog/landing-page-cost), [Design Shifu](https://www.designshifu.com/blog/landing-page-design-services), [OctoAgency](https://www.octoagency.io/blog/landing-page-cost/) und [Wavespace](https://www.wavespace.agency/blog/landing-page-design-cost), alle erneut gelesen am 6. Dezember 2026. Wo ein Preis unsere Rechnung auf einer veröffentlichten Zahl ist, sagen wir das dazu.",
+        "Verstehen Sie die Spannen als Plausibilitätsprüfung für jedes Angebot, nicht als Preisliste für eine konkrete Seite. Eine Landingpage ist nicht ein Produkt: Eine einfache Seite für eine Webinar-Anmeldung und eine conversion-getestete Seite für eine Google-Ads-Kampagne sind unterschiedliche Jobs mit unterschiedlichen Kosten. Die Tabelle unten gibt die Schlagzeilen-Spanne für jeden Weg an; der Rest des Leitfadens zerlegt, was jede Spanne tatsächlich kauft."
+      ],
+      "table": {
+        "caption": "Landingpage Kosten nach Weg (veröffentlichte Marktspannen, erneut gelesen Dezember 2026)",
+        "headers": [
+          "Weg",
+          "Veröffentlichte Spanne",
+          "Was sie üblicherweise umfasst",
+          "Am besten, wenn"
+        ],
+        "rows": [
+          [
+            "DIY mit Builder oder Template",
+            "0–500 $",
+            "Template, Builder-Abo, eigene Texte und Bilder",
+            "Das Budget ist knapp und der Traffic gering"
+          ],
+          [
+            "Freelancer (Fiverr, Upwork, unabhängig)",
+            "100–3.000 $",
+            "Design und Umsetzung; Texte oft extra",
+            "Eine Seite, eine Kampagne, ein festes Briefing"
+          ],
+          [
+            "Design-Wettbewerb",
+            "349–1.399 $",
+            "Mehrere Designkonzepte, ein Gewinner",
+            "Sie wollen Designoptionen vor einer Entscheidung"
+          ],
+          [
+            "Agentur oder Studio",
+            "1.500–10.000 $",
+            "Design, Umsetzung, Texte und Launch-Unterstützung",
+            "Die Seite trägt bezahlten Traffic oder Umsatz"
+          ],
+          [
+            "Enterprise- oder CRO-Programm",
+            "10.000–25.000 $+",
+            "Recherche, Design, Umsetzung und laufende Tests",
+            "Die Conversion-Rate ist die Geschäftsmetrik"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Die fünf Wege zu einer Landingpage",
+      "paragraphs": [
+        "Fast jeder veröffentlichte Landingpage-Preis fällt in einen von fünf Wegen. Bevor Sie Zahlen vergleichen, klären Sie, welchen Weg jedes Angebot nutzt, denn eine 500-$-Freelancer-Seite und eine 500-$-Agenturzeile kaufen sehr unterschiedliche Dinge. Der Freelancer-Preis ist üblicherweise nur Design und Umsetzung. Der Agenturpreis bündelt üblicherweise Strategie, Texte und Launch-Unterstützung und manchmal die erste Testrunde.",
+        "Die Wege unterscheiden sich auch darin, wer das Risiko trägt. DIY legt das Risiko auf Ihre Zeit: Die Seite ist günstig, aber eine schwache Seite vergeudet das Werbebudget, das Traffic zu ihr führt. Ein Freelancer legt das Risiko auf das Briefing: Ein klares Briefing ergibt eine gute Seite, ein vages ergibt Revisionen. Eine Agentur legt das Risiko auf den Preis: Sie zahlen mehr, aber die Agentur verantwortet das Ergebnis und die Revisionen.",
+        "Es gibt auch einen neueren Weg, den die Leitfäden erwähnen: Abo-Designdienste, von Design Shifu mit 699 bis 4.500 $ pro Monat gelistet. Sie zahlen eine monatliche Pauschale und senden Anfragen eine nach der anderen, was zu einem Team passt, das jede Woche eine neue Seite für verschiedene Kampagnen braucht. Für eine Seite ist es nicht günstiger als ein Freelancer, aber bei fünf oder sechs Seiten pro Monat ändert sich die Rechnung, weil die Kosten pro Seite mit jeder Seite fallen, die Sie liefern."
+      ],
+      "subsections": [
+        {
+          "heading": "Warum der Weg wichtiger ist als der Preis",
+          "paragraphs": [
+            "Zwei Angebote zum selben Preis können trotzdem unterschiedliche Käufe sein. Ein Freelancer, der 2.000 $ für Design und Umsetzung verlangt, und eine Agentur, die 2.000 $ für eine Seite verlangt, die Texte, Analytics-Einrichtung und zwei Wochen Fixes umfasst, sind nicht dasselbe Angebot, und das günstiger aussehende ist nicht immer das günstigere. Vergleichen Sie Angebote immer Zeile für Zeile: Design, Texte, Umsetzung, Integrationen, Revisionen und Tests, jeweils separat bepreist."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Die fünf Wege zu einer Landingpage, mit veröffentlichten Beispielen (geprüft Dezember 2026)",
+        "headers": ["Weg", "Veröffentlichter Preis", "Typische Bearbeitungszeit", "Worauf achten"],
+        "rows": [
+          [
+            "DIY-Builder oder Template",
+            "0–500 $ (Wavespace); Templates 0–300 $ (Sorvel)",
+            "Ein Tag bis ein Wochenende",
+            "Texte, Bilder und Tests liegen alle bei Ihnen"
+          ],
+          [
+            "Design-Wettbewerb (99designs)",
+            "349–1.399 $ (Design Shifu)",
+            "Etwa eine Woche",
+            "Sie erhalten Designs, keine gebaute Seite und keine Texte"
+          ],
+          [
+            "Freelancer",
+            "150–2.100 $ pro Projekt (Landingi); 500–3.000 $ (Sorvel)",
+            "Ein bis zwei Wochen",
+            "Texte, Revisionen und Übergabe variieren stark"
+          ],
+          [
+            "Agentur oder Studio",
+            "1.100–3.000 $+ pro Seite (Landingi); 1.500–6.000 $ (Sorvel)",
+            "Zwei bis vier Wochen",
+            "Die günstigsten Agenturangebote schließen Texte oft aus"
+          ],
+          [
+            "CRO-Agentur oder Enterprise",
+            "5.000 $+ pro Monat (Sorvel); 10.000–25.000 $+ pro Programm (Wavespace)",
+            "Laufend",
+            "Das ist ein Testprogramm, keine einzelne Seite"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Ein kostenloser Builder-Plan zeigt üblicherweise das Branding des Builders und begrenzt Besucher oder Seiten, also prüfen Sie die Grenzen, bevor Sie bezahlten Traffic dorthin senden.",
+        "Ein Template braucht trotzdem Ihre Texte, Ihre Bilder und Ihr Formular, das mit Ihrem E-Mail-Tool oder CRM verbunden ist. Nichts davon ist im Template-Preis enthalten.",
+        "DIY ergibt Sinn für einen Test: eine Seite, ein Angebot, ein kleines Werbebudget. Wenn der Test funktioniert, zahlt sich ein professioneller Neubau üblicherweise in der Conversion-Rate zurück."
+      ],
+      "heading": "DIY Landingpage Kosten: Builder und Templates",
+      "paragraphs": [
+        "DIY ist der günstigste Weg, und die veröffentlichten Spannen sind sich darin einig. Wavespace beziffert DIY mit 0 bis 500 $, Sorvel einen Template-Bau mit 0 bis 300 $, und Landingi merkt an, dass ein kostenloses DIY-Tool bei 0 $ beginnt. Das Geld geht an zwei Dinge: ein einmal gekauftes Template und ein monatlich bezahltes Builder-Abo.",
+        "Templates sind günstig. OctoAgency zählte Webflow-Templates zu einem Median von 79 $, die meisten bepreist zwischen 29 und 129 $, in einer Zählung vom 25. Oktober 2026. WebFX listet einen Template-Bau mit 1.125 $ in Design Shifus Vergleich, was zeigt, was ein Template kostet, sobald es jemand anderes für Sie installiert und anpasst. Das Template selbst ist selten der teure Teil; Ihre Zeit und die Texte sind es.",
+        "Builder-Abos sind die laufenden Kosten. Landingi beziffert Plattformen mit 20 bis 30 $ pro Monat, und Design Shifu listet Unbounce mit 29 bis 249 $ pro Monat, mit Preisen geprüft am 30. November 2026. Ein Plan für 29 $ pro Monat kostet 348 $ pro Jahr, was mehr ist, als die meisten Templates kosten, also rechnen Sie das Abo über ein volles Jahr, bevor Sie DIY kostenlos nennen."
+      ]
+    },
+    {
+      "heading": "Freelancer Landingpage Kosten",
+      "paragraphs": [
+        "Freelancer sind der mittlere Weg, und die veröffentlichte Spanne ist breit, weil die Anbieter so unterschiedlich sind. Landingi beziffert einen Freelancer mit 150 bis 2.100 $ pro Projekt, Sorvel mit 500 bis 3.000 $ und Wavespace mit 500 bis 2.000 $. Auf Marktplätzen liegt die Untergrenze niedriger: Wavespace listet eine einzelne Seite auf Fiverr oder Upwork mit 100 bis 800 $.",
+        "Stundensätze erklären einen Teil der Streuung. Sorvel listet Junior-Designer mit 20 bis 50 $ pro Stunde, Senior-Designer mit 50 bis 120 $ und Studios mit 90 bis 200 $. Design Shifu listet Upwork-Designer mit 15 bis 30 $ pro Stunde, und OctoAgency zitiert Clutch-Daten, die Webdesign mit 100 bis 149 $ pro Stunde beziffern. Eine 100-$-Seite von einem 15-$-pro-Stunde-Designer und eine 2.000-$-Seite von einem 120-$-pro-Stunde-Senior sind unterschiedliche Produkte, und der Stundensatz sagt Ihnen, welches Sie kaufen."
+      ],
+      "subsections": [
+        {
+          "heading": "Was ein Freelancer-Angebot üblicherweise auslässt",
+          "paragraphs": [
+            "Texte sind die häufigste Ausnahme. Landingi beziffert Texten mit 500 bis 3.000 $ pro Seite, also ist ein 500-$-Designangebot plus 500 $ Texte in Wirklichkeit eine 1.000-$-Seite. Bilder sind als Nächstes dran: Stockfotos sind günstig, eigene Fotografie und Illustration sind es nicht. Stellen Sie jedem Freelancer dieselben vier Fragen, bevor Sie Preise vergleichen: Sind Texte enthalten, wie viele Revisionsrunden sind enthalten, wer richtet Analytics und das Formular ein, und was passiert, wenn die Seite nach dem Launch eine Korrektur braucht."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Veröffentlichte Freelancer- und Marktplatz-Preise für Landingpages (geprüft Dezember 2026)",
+        "headers": ["Anbieter", "Veröffentlichte Gebühr", "Einheit"],
+        "rows": [
+          ["Fiverr / Upwork, einzelne Seite", "100–800 $", "Pro Seite (Wavespace)"],
+          ["Freelancer, pro Projekt", "150–2.100 $", "Pro Projekt (Landingi)"],
+          ["Freelancer, pro Projekt", "500–3.000 $", "Pro Projekt (Sorvel)"],
+          ["Freelancer, pro Projekt", "500–2.000 $", "Pro Projekt (Wavespace)"],
+          ["Upwork-Designer", "15–30 $", "Pro Stunde (Design Shifu)"],
+          ["Junior-Designer", "20–50 $", "Pro Stunde (Sorvel)"],
+          ["Senior-Designer", "50–120 $", "Pro Stunde (Sorvel)"],
+          ["Designstudio", "90–200 $", "Pro Stunde (Sorvel)"],
+          ["Webdesign, Clutch-Daten", "100–149 $", "Pro Stunde (OctoAgency)"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Fragen Sie, ob Texte enthalten sind: Bei Agenturangeboten sind sie es oft, aber die günstigsten Agenturangebote schließen sie manchmal aus, was 500 bis 3.000 $ hinzufügen kann.",
+        "Fragen Sie, wie viele Seiten der Preis abdeckt. Eine Kampagne mit drei Anzeigengruppen braucht üblicherweise drei Seiten, und die zweite und dritte Seite sollten weniger kosten als die erste.",
+        "Fragen Sie, was nach dem Launch passiert. Eine Seite ohne Analytics, Formulartests und ein Korrekturfenster ist eine Designdatei, keine Landingpage."
+      ],
+      "heading": "Agentur Landingpage Kosten",
+      "paragraphs": [
+        "Agenturen verlangen pro Seite am meisten, und die veröffentlichten Leitfäden sind sich über die Bandbreite einig. Landingi beziffert eine Agentur mit 1.100 bis 3.000 $ oder mehr pro Seite, Sorvel eine professionelle Seite mit 1.500 bis 6.000 $ und Wavespace eine Agenturseite mit 2.000 bis 10.000 $. OctoAgency zitiert einen zweiten Leitfaden mit 5.000 bis 25.000 $ und mehr für Agenturarbeit, das ist das obere Ende, wo Recherche und Tests gebündelt sind.",
+        "Senior-Studios bepreisen noch höher, aber sie bepreisen anders. Sorvel listet ein Senior-Studio ab 2.400 $, mit jeder weiteren Seite ab 600 $, was nützlich ist, wenn Sie eine Reihe von Seiten für eine Kampagne brauchen statt einer einzelnen Seite. Design Shifu listet eine individuelle WebFX-Seite mit 3.000 $, gegenüber seinem 1.125-$-Template-Bau, was den Aufpreis zeigt, den ein individuelles Design gegenüber einem Template trägt, selbst innerhalb eines Anbieters.",
+        "Was der Agenturpreis kauft, ist der Teil, über den die Leitfäden am wenigsten streiten: eine Seite, die von einem Team gebaut wird, mit einem Designer, einem Entwickler und üblicherweise einem Texter, plus Projektmanagement und einer Launch-Checkliste. Für eine Seite, die bezahlten Traffic trägt, ist dieses Team das Produkt. Eine 2.000-$-Agenturseite, die mit 12 Prozent konvertiert, ist günstiger als eine 500-$-Freelancer-Seite, die mit 3 Prozent konvertiert, weil das Werbebudget hinter beiden dasselbe ist.",
+        "Ein Agenturengagement folgt auch einem langsameren Rhythmus, und das ist Teil des Preises. Rechnen Sie mit einem Discovery-Gespräch, einem Wireframe oder Mockup zur Freigabe, einer Umsetzung, einer Review-Runde und einer Launch-Checkliste, die das Formular, die Danke-Seite, Analytics und Seitengeschwindigkeit abdeckt. Dieser Prozess dauert laut den veröffentlichten Leitfäden zwei bis vier Wochen, gegenüber ein bis zwei Wochen für einen Freelancer und einem Wochenende für DIY. Wenn Ihre Kampagne nächste Woche startet, ist der Agenturweg die falsche Wahl, egal wie gut er ist."
+      ]
+    },
+    {
+      "heading": "Design, Texte, Umsetzung und Tests: Was jeder Teil kostet",
+      "paragraphs": [
+        "Eine Landingpage besteht aus vier Jobs, und jeder hat seinen eigenen Preis. Design ist das Aussehen: Layout, Typografie, Bilder und die visuelle Hierarchie, die das Auge zum Formular führt. Texte sind die Worte: Headline, Vorteile, Beweise und der Call-to-Action. Umsetzung ist die funktionierende Seite: responsives Layout, Formular, Analytics und Geschwindigkeit. Tests sind das, was nach dem Launch passiert: A/B-Tests, Heatmaps und Korrekturen.",
+        "Die meisten Angebote verstecken diese Aufteilung, weshalb zwei Angebote mit derselben Summe so unterschiedlich sein können. Ein 3.000-$-Angebot, das überwiegend Design ist, und ein 3.000-$-Angebot, das überwiegend Tests ist, sind unterschiedliche Käufe für unterschiedliche Probleme. Die Tabelle unten teilt die veröffentlichten Zahlen in die vier Jobs auf, damit Sie sehen, welcher Teil eines Angebots teuer ist und welcher Teil fehlt.",
+        "Tests verdienen eine eigene Anmerkung, weil sie der Job sind, den Käufer zuerst überspringen und am meisten bereuen. Eine Seite, die nie getestet wird, ist eine Vermutung: Sie werden nicht wissen, ob die Headline, die Formularlänge oder das Angebot Conversions zurückhält. Selbst ein A/B-Test der Headline, zwei Wochen lang auf echtem Traffic, sagt Ihnen mehr über die Seite als eine zweite Designrevision. Wenn ein Angebot gar keine Testzeile hat, fragen Sie, was im ersten Monat nach dem Launch passiert und wer die Zahlen beobachtet."
+      ],
+      "table": {
+        "caption": "Landingpage Kosten nach Job (veröffentlichte Zahlen, geprüft Dezember 2026)",
+        "headers": ["Job", "Veröffentlichte Spanne", "Quelle", "Anmerkungen"],
+        "rows": [
+          [
+            "Nur Design",
+            "349–1.399 $",
+            "99designs-Wettbewerb (Design Shifu)",
+            "Nur Designkonzepte; Umsetzung und Texte extra"
+          ],
+          [
+            "Texten",
+            "500–3.000 $",
+            "Pro Seite (Landingi)",
+            "Die am häufigsten ausgelassene Zeile in günstigen Angeboten"
+          ],
+          [
+            "Design und Umsetzung (Freelancer)",
+            "500–3.000 $",
+            "Pro Projekt (Sorvel)",
+            "Texte üblicherweise extra; Revisionen variieren"
+          ],
+          [
+            "Design und Umsetzung (Agentur)",
+            "1.500–6.000 $",
+            "Pro professioneller Seite (Sorvel)",
+            "Umfasst üblicherweise Texte und Launch-Unterstützung"
+          ],
+          [
+            "Zusätzliche Seite in einem Set",
+            "Ab 600 $",
+            "Senior-Studio (Sorvel)",
+            "Spätere Seiten nutzen das Designsystem wieder"
+          ],
+          [
+            "CRO und Tests",
+            "5.000 $+",
+            "Pro Monat (Sorvel)",
+            "Laufendes Programm, keine einmalige Seite"
+          ],
+          [
+            "Abo-Designdienst",
+            "699–4.500 $",
+            "Pro Monat (Design Shifu)",
+            "Unbegrenzte Anfragen, eine nach der anderen bearbeitet"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Landingpage Builder Abos",
+      "paragraphs": [
+        "Das Builder-Abo ist der Kostenpunkt, den Käufer vergessen, weil er monatlich und klein ist. Landingi beziffert Plattformen mit 20 bis 30 $ pro Monat, und Design Shifu listet Unbounce mit 29 bis 249 $ pro Monat. Bei 29 $ pro Monat kostet ein Jahr Hosting einer einzelnen Seite 348 $, was mehr ist als ein 79-$-Webflow-Template und mehr als viele Marktplatzseiten.",
+        "Abos entscheiden auch, was Sie testen können. Einstiegspläne begrenzen üblicherweise die Zahl der veröffentlichten Seiten, monatlichen Besucher und A/B-Tests, während höhere Pläne die Tests und Integrationen hinzufügen, die eine Seite für bezahlten Traffic braucht. Wenn Ihre Kampagne drei Seiten und einen A/B-Test braucht, ist der Plan, der das erlaubt, der echte Preis, nicht der Einstiegsplan auf der Preisseite. Design Shifu listet Abo-Designdienste separat mit 699 bis 4.500 $ pro Monat: Das sind Designarbeit auf Abruf, keine Builder, und sie passen zu Teams, die jede Woche neue Seiten brauchen."
+      ],
+      "table": {
+        "caption": "Veröffentlichte Landingpage-Builder- und Abo-Preise (geprüft Dezember 2026)",
+        "headers": ["Produkt", "Veröffentlichter Preis", "Einheit"],
+        "rows": [
+          ["Landingpage-Plattformen", "20–30 $", "Pro Monat (Landingi)"],
+          ["Unbounce", "29–249 $", "Pro Monat (Design Shifu, 30. Nov. 2026)"],
+          ["Webflow-Template (Median)", "79 $", "Einmalig (OctoAgency, gezählt 25. Okt. 2026)"],
+          ["Webflow-Template (Spanne)", "29–129 $", "Einmalig (OctoAgency)"],
+          ["Template-Bau (WebFX)", "1.125 $", "Einmalig (Design Shifu)"],
+          ["Abo-Designdienst", "699–4.500 $", "Pro Monat (Design Shifu)"]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Bepreisen Sie die Seite gegen das Werbebudget dahinter. Eine Seite, die 5.000 $ pro Monat Google-Ads-Traffic trägt, verdient einen 2.000-$-Bau mit einem einzigen zusätzlichen Punkt Conversion-Rate zurück; eine Seite ohne Traffic dahinter braucht überhaupt keinen 2.000-$-Bau.",
+        "title": "Das Fazit"
+      },
+      "heading": "Ein durchgerechnetes Beispiel: eine Landingpage für bezahlten Traffic, drei Wege bepreist",
+      "paragraphs": [
+        "Spannen werden erst nützlich, wenn sie gegen einen echten Job gerechnet werden. Nehmen Sie ein übliches Briefing für ein Dienstleistungsunternehmen in den USA, Europa oder am Golf: eine Landingpage für eine Google-Ads-Kampagne, mit einem Lead-Formular, einer Headline und Vorteilen, Vertrauenssignalen und einer Danke-Seite. Die Tabelle bepreist diese Seite auf drei Wegen, mit den veröffentlichten Zahlen oben. Jede Zeile ist unsere Rechnung auf den veröffentlichten Preisen eines Anbieters, mit der Annahme dazu.",
+        "Die Spanne ist die Lektion. Dieselbe Seite kostet im ersten Monat etwa 20 bis 330 $ als DIY, 1.000 bis 2.500 $ über einen Freelancer und 2.000 bis 6.000 $ über eine Agentur. Die DIY-Seite ist nur dann am günstigsten, wenn Ihre Zeit kostenlos ist und die Seite konvertiert; die Agenturseite ist nur dann am teuersten, wenn Sie die Conversion-Rate und das Werbebudget dahinter ignorieren. Unser [Leitfaden zu Google-Ads-Landingpages für Dienstleistungsunternehmen](/blog/google-ads-landing-page-service-business) behandelt die Struktur, die die Seite zum Konvertieren bringt, welchen Weg Sie auch wählen."
+      ],
+      "table": {
+        "caption": "Eine Landingpage für bezahlten Traffic (Lead-Formular, Danke-Seite), drei Wege bepreist, Dezember 2026",
+        "headers": ["Weg", "So haben wir gerechnet", "Kosten im ersten Monat"],
+        "rows": [
+          [
+            "DIY",
+            "Template 0–300 $ (Sorvel) + Builder 20–30 $ pro Monat (Landingi); Texte von Ihnen geschrieben",
+            "20–330 $"
+          ],
+          [
+            "DIY mit gekauftem Template",
+            "Webflow-Template zum Median von 79 $ (OctoAgency) + Unbounce für 29 $ pro Monat (Design Shifu)",
+            "108 $"
+          ],
+          [
+            "Freelancer",
+            "Design und Umsetzung 500–2.000 $ (Wavespace) + Texte für 500 $, das untere Ende von Landingis 500–3.000 $",
+            "1.000–2.500 $"
+          ],
+          [
+            "Freelancer, Marktplatz",
+            "Einzelne Seite 100–800 $ (Wavespace) + Texte für 500 $",
+            "600–1.300 $"
+          ],
+          [
+            "Agentur",
+            "Professionelle Seite 1.500–6.000 $ (Sorvel), Texte und Launch-Unterstützung enthalten",
+            "1.500–6.000 $"
+          ],
+          [
+            "Agentur, Full-Service-Bandbreite",
+            "Agenturseite 2.000–10.000 $ (Wavespace); typische Seite für bezahlten Traffic liegt in der unteren Hälfte",
+            "2.000–6.000 $"
+          ],
+          [
+            "CRO-Programm",
+            "Agentur 5.000 $+ pro Monat (Sorvel) für laufende Tests nach dem Launch der Seite",
+            "5.000 $+ pro Monat"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Texten: 500 bis 3.000 $ pro Seite (Landingi) — die größte einzelne versteckte Kostenposition und die, die in einem günstigen Angebot am ehesten fehlt.",
+        "Bilder und Video: Stockfotos sind günstig, aber eigene Fotografie, Produktaufnahmen und ein kurzes Video sind auf den meisten Angeboten separate Zeilen.",
+        "Integrationen: das Formular mit Ihrem CRM, E-Mail-Tool oder Buchungssystem verbinden. Eine einfache E-Mail-Benachrichtigung ist kostenlos; eine CRM-Integration mit Lead-Routing ist abrechenbare Arbeit.",
+        "A/B-Tests: Das Tool ist oft in einem höheren Builder-Plan enthalten (29 bis 249 $ pro Monat bei Unbounce), aber das Einrichten und Auswerten der Tests ist Arbeit, und CRO-Agenturen verlangen 5.000 $ oder mehr pro Monat dafür.",
+        "Zusätzliche Seiten: Ein Senior-Studio verlangt ab 600 $ pro zusätzlicher Seite (Sorvel), also kostet eine Drei-Seiten-Kampagne nur dann mehr als das Dreifache eines Einzelangebots, wenn der Anbieter den vollen Preis pro Seite verlangt.",
+        "Geschwindigkeit und Analytics: Page-Speed-Korrekturen, Analytics-Einrichtung und Conversion-Tracking sind für sich kleine Jobs, aber eine Seite, die ohne sie live geht, kann nicht gemessen oder verbessert werden.",
+        "Laufendes Abo: Der Builder-Plan läuft nach dem Launch weiter mit 20 bis 30 $ pro Monat oder mehr, und eine Kündigung nimmt die Seite üblicherweise mit runter."
+      ],
+      "heading": "Versteckte Kosten, die die Summe verändern",
+      "paragraphs": [
+        "Die Basisgebühr ist selten die Endgebühr. Dies sind die Zusatzleistungen, die in veröffentlichten Preislisten und Agenturangeboten am häufigsten vorkommen. Wenn Sie zwei Angebote vergleichen, prüfen Sie beide gegen diese Liste, bevor Sie die Summen vergleichen.",
+        "Die teuerste versteckte Kostenposition steht nicht in der Liste oben: Es ist das Werbebudget, das an einer Seite vergeudet wird, die nicht konvertiert. Eine 500-$-Seite hinter 2.000 $ pro Monat Google-Ads-Traffic, die mit 2 Prozent konvertiert, kostet weit mehr als eine 2.000-$-Seite, die mit 8 Prozent konvertiert, weil die günstige Seite dasselbe Werbebudget für ein Viertel der Leads verbrennt. Bepreisen Sie die Seite und den Traffic zusammen, sonst bedeutet der Vergleich nichts."
+      ],
+      "subsections": [
+        {
+          "heading": "Wie man ein Landingpage-Angebot liest",
+          "paragraphs": [
+            "Bitten Sie um das Angebot, aufgeteilt in vier Zeilen: Design, Texte, Umsetzung und Tests. Fragen Sie dann, was fehlt: Revisionen, Bilder, Integrationen, Analytics und den ersten Monat Korrekturen. Ein Angebot, das alle vier Jobs auflistet und seine Ausnahmen nennt, ist ehrlich, selbst wenn es teuer ist; ein Angebot, das eine Zahl und keine Aufschlüsselung gibt, ist eine Vermutung, und der echte Preis erscheint üblicherweise später als Extras.",
+            "Senden Sie jedem Anbieter dasselbe Briefing: das Angebot, die Zielgruppe, die Traffic-Quelle, die Formularfelder und drei Seiten, die Ihnen gefallen. Vergleichen Sie dann die Summen für dieselbe Seite, nicht den Schlagzeilen-Preis pro Seite. Unser [Leitfaden zum Vergleichen von Website-Entwicklungsangeboten](/blog/website-development-cost) erklärt dieselbe Disziplin für komplette Websites, und unsere [Kontaktseiten, die konvertieren](/blog/contact-pages-that-convert) zeigen, was eine Formularseite braucht, um Besucher in Anfragen zu verwandeln."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wie Sie den richtigen Weg wählen",
+      "paragraphs": [
+        "Passen Sie den Weg an den Traffic hinter der Seite an, nicht nur an Ihr Budget. Eine Seite ohne bezahlten Traffic dahinter ist ein Test, und DIY oder ein Marktplatz-Freelancer ist die ehrliche Wahl: Geben Sie 20 bis 330 $ aus, lernen Sie, worauf das Publikum reagiert, und bauen Sie später neu. Eine Seite, die 1.000 $ oder mehr pro Monat an Werbebudget trägt, ist ein Umsatz-Asset, und eine Freelancer- oder Agenturseite für 1.000 bis 6.000 $ ist die ehrliche Wahl, weil die Conversion-Rate mehr zählt als die Baukosten.",
+        "Das Volumen verändert die Antwort ebenfalls. Eine Seite pro Quartal ist ein Freelancer- oder Agenturjob; eine Seite pro Woche ist ein Abo oder ein interner Prozess, weil ein neues Freelancer-Briefing jede Woche mehr Zeit kostet als das Design selbst. Und wenn Sie bereits eine Website haben, die funktioniert, ist eine Landingpage eine Ergänzung, kein Ersatz: Sie sollte Ihre Marke, Ihre Texte und Ihr Analytics-Setup wiederverwenden, weshalb die zweite und dritte Seite einer Kampagne immer weniger kosten sollten als die erste.",
+        "Wenn Sie Anzeigen in den USA, Europa oder am Golf schalten, fügen Sie einen weiteren Filter hinzu: Die Seite muss schnell laden, sich in der Sprache Ihres Marktes klar lesen und zum Versprechen der Anzeige passen, die den Besucher dorthin geschickt hat. Eine Seite, die nicht passt, vergeudet Werbebudget schneller, als Baukosten es sparen. Für eine komplette Website hinter der Kampagne decken unsere [Website-Entwicklungsdienste](/services/website-development) Design, Umsetzung und Conversion-Arbeit als eine Dienstleistung ab, und unser [Leitfaden, was eine Website kostet](/blog/website-development-cost) bepreist den größeren Job auf dieselbe Weise, wie dieser Leitfaden die einzelne Seite bepreist."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://landingi.com/landing-page/cost/",
+      "label": "Landingi: Wie viel kostet eine Landingpage? (gelesen 6. Dezember 2026)"
+    },
+    {
+      "href": "https://sorvel.agency/blog/landing-page-cost",
+      "label": "Sorvel: Wie viel kostet eine Landingpage? (gelesen 6. Dezember 2026)"
+    },
+    {
+      "href": "https://www.designshifu.com/blog/landing-page-design-services",
+      "label": "Design Shifu: Kosten für Landingpage-Designdienste (Preise geprüft 10. November 2026; gelesen 6. Dezember 2026)"
+    },
+    {
+      "href": "https://www.octoagency.io/blog/landing-page-cost/",
+      "label": "OctoAgency: Landingpage-Kosten (Webflow-Template-Zählung 25. Oktober 2026; gelesen 6. Dezember 2026)"
+    },
+    {
+      "href": "https://www.wavespace.agency/blog/landing-page-design-cost",
+      "label": "Wavespace: Landingpage-Designkosten (gelesen 6. Dezember 2026)"
+    }
+  ],
+  "title": "Landingpage erstellen Kosten 2026: Preise von DIY bis Agentur",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
