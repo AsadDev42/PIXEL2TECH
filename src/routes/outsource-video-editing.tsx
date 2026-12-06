@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BusinessLanding } from "@/components/business-landing";
+import { ComparisonTable } from "@/components/comparison-table";
 import { ContentGrid, ProjectNextStep } from "@/components/content-blocks";
 import { faqJsonLd, type FaqItem } from "@/components/faq";
 import { LandingFaq, LandingLinks } from "@/components/landing-extras";
@@ -43,6 +44,14 @@ const FAQS: FaqItem[] = [
     q: "Is outsourcing video editing better than hiring an editor?",
     a: "It depends on your volume. A full-time editor makes sense when there is enough work every week to keep one person busy. Outsourcing suits teams whose volume goes up and down, or who need several formats, such as long-form, short clips and ads, without hiring for each skill.",
   },
+  {
+    q: "How long does it take to get an edited video back?",
+    a: "It depends on the length of the video, how many there are and how complex the edit is. We agree the turnaround and the deadline in the written quote, in your time zone, before editing starts. Footage sent at the end of a US workday can come back as a cut before your team logs on, because we work several hours ahead.",
+  },
+  {
+    q: "Who owns the footage and the finished edits?",
+    a: "You do. Your footage stays yours, and the finished edits are delivered for you to publish or hand to your client. Ownership, revision rounds and music licensing are agreed in writing in the quote, before editing starts, so there is no dispute at handover.",
+  },
 ];
 
 export const Route = createFileRoute("/outsource-video-editing")({
@@ -62,7 +71,7 @@ function OutsourceVideoEditing() {
     <BusinessLanding
       eyebrow="Outsource video editing"
       title="Outsource video editing for your agency, channel or studio"
-      intro={`Pixel2Tech is a video editing studio in Lahore, Pakistan that businesses worldwide, including the US, UK, Canada and the EU, outsource editing to. Send your footage and get finished edits back: reels, YouTube videos, podcasts, wedding films and ad creative, cut for the platform each one runs on. Our portfolio has ${videoCount} edited videos across ${VIDEO_COLLECTIONS.length} collections, and we also edit white label for agencies.`}
+      intro={`Quick answer: Outsourcing video editing typically costs $31–$327 per finished video on productised services, or $500–$1,500 per YouTube video from a freelancer — and $1,500–$10,000 a month on retainer. Pixel2Tech quotes every project at a fixed price in writing after a free scoping call, so you know the full cost before editing starts. Pixel2Tech is a video editing studio in Lahore, Pakistan that businesses worldwide, including the US, UK, Canada and the EU, outsource editing to. Send your footage and get finished edits back: reels, YouTube videos, podcasts, wedding films and ad creative, cut for the platform each one runs on. Our portfolio has ${videoCount} edited videos across ${VIDEO_COLLECTIONS.length} collections, and we also edit white label for agencies.`}
       capabilities={[
         {
           title: "Short-form and social",
@@ -91,6 +100,35 @@ function OutsourceVideoEditing() {
       ]}
     >
       <div className="mx-auto max-w-7xl px-5 md:px-10">
+        <ComparisonTable
+          heading="What does outsourced video editing cost?"
+          intro="Market ranges from published 2026 fee guides — what other editors charge, not our price list. Pixel2Tech quotes every project at a fixed price in writing."
+          columns={["Typical market range", "What drives it"]}
+          rows={[
+            {
+              label: "Short-form video (Reels, Shorts, TikTok)",
+              values: [
+                "$31–$94 per finished video on productised services; $25–$175 from a freelancer",
+                "Length, captions, hooks and how many versions you need",
+              ],
+            },
+            {
+              label: "Long-form video (YouTube, podcast)",
+              values: [
+                "$81–$327 per video on productised services; $500–$1,500 from a freelancer",
+                "Running time, effects, chapters and revision rounds",
+              ],
+            },
+            {
+              label: "Monthly retainer (regular volume)",
+              values: [
+                "$1,500–$10,000 a month for 4–20 videos",
+                "Volume, formats, turnaround and how many editors are on the account",
+              ],
+            },
+          ]}
+          footnote="Ranges from Increditors' published 2026 fee guides; fees read 24 October 2026. Pixel2Tech publishes no price list — every project gets a fixed written quote after a free scoping call."
+        />
         <ContentGrid
           heading="What should an outsourced video editing brief include?"
           intro="A useful handover defines the edit before production starts. Send these details with your footage so we can quote the work and check what is missing."
