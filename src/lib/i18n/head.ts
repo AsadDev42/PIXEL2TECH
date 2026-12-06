@@ -39,6 +39,15 @@ export async function localizeHead(head: unknown, ctx: unknown): Promise<unknown
     return `${tr(core) ?? core}${match?.[2] ?? ""}`;
   };
   const url = `${SITE.url}${localizedPath(locale, path)}`;
+  // A state-dependent canonical (e.g. blog archive page 2) carries the query
+  // string the route head itself chose. Keep it, so the localized canonical
+  // names the same state as the English one instead of collapsing to page 1.
+  const sourceCanonical = result.links?.find((link) => link.rel === "canonical")?.href;
+  const query =
+    sourceCanonical && sourceCanonical.includes("?")
+      ? sourceCanonical.slice(sourceCanonical.indexOf("?"))
+      : "";
+  const stateUrl = `${url}${query}`;
 
   return {
     ...result,
@@ -49,10 +58,12 @@ export async function localizeHead(head: unknown, ctx: unknown): Promise<unknown
         return { ...tag, content: doc?.description ?? tr(tag.content) };
       if (key === "og:title" || key === "twitter:title")
         return { ...tag, content: doc?.title ?? tr(tag.content) };
-      if (key === "og:url") return { ...tag, content: url };
+      if (key === "og:url") return { ...tag, content: stateUrl };
       if (key === "og:locale") return { ...tag, content: OG_LOCALES[code] };
       return tag;
     }),
-    links: result.links?.map((link) => (link.rel === "canonical" ? { ...link, href: url } : link)),
+    links: result.links?.map((link) =>
+      link.rel === "canonical" ? { ...link, href: stateUrl } : link,
+    ),
   };
 }

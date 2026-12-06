@@ -215,3 +215,41 @@ test("new archive translations retain complete article structure and link destin
     );
   }
 });
+
+test("localized route heads keep the route's own canonical state", async () => {
+  const head = await server.ssrLoadModule("/src/lib/i18n/head.ts");
+  // The blog archive's page-2 canonical carries ?page=2; the German version
+  // must name the same state, not collapse to the page-1 URL.
+  const paged = await head.localizeHead(
+    {
+      meta: [
+        { title: "Blog | Pixel2Tech" },
+        { property: "og:url", content: "https://pixel2tech.com/blog?page=2" },
+      ],
+      links: [{ rel: "canonical", href: "https://pixel2tech.com/blog?page=2" }],
+    },
+    { match: { pathname: "/blog/", context: { locale: "de" } } },
+  );
+  const canonical = paged.links.filter((link) => link.rel === "canonical");
+  assert.equal(canonical.length, 1);
+  assert.equal(canonical[0].href, "https://pixel2tech.com/de/blog?page=2");
+  assert.equal(
+    paged.meta.find((tag) => tag.property === "og:url").content,
+    "https://pixel2tech.com/de/blog?page=2",
+  );
+  // A stateless route head keeps the plain localized canonical.
+  const plain = await head.localizeHead(
+    { meta: [], links: [{ rel: "canonical", href: "https://pixel2tech.com/about" }] },
+    { match: { pathname: "/about", context: { locale: "fr" } } },
+  );
+  assert.equal(plain.links[0].href, "https://pixel2tech.com/fr/about");
+  // English heads pass through untouched.
+  const english = {
+    meta: [],
+    links: [{ rel: "canonical", href: "https://pixel2tech.com/blog?page=2" }],
+  };
+  assert.equal(
+    await head.localizeHead(english, { match: { pathname: "/blog/", context: { locale: "en" } } }),
+    english,
+  );
+});
