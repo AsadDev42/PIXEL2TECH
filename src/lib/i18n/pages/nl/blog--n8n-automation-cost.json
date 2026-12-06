@@ -1,0 +1,336 @@
+{
+  "cta": {
+    "body": "Stuur ons de workflows die je in gedachten hebt en de betrokken apps. Wij schatten de bouwuren, de juiste hostingoptie en het maandelijkse onderhoud, zodat je n8n, Zapier en Make kunt vergelijken op totale kosten.",
+    "title": "Wil je een echt getal voor je n8n-project?"
+  },
+  "description": "Wat n8n kost: Cloud-abonnementen versus zelf hosten, server en onderhoud, inspanning voor de bouw, en wanneer het Zapier of Make verslaat op prijs. Prijzen per september 2026.",
+  "disclosure": "Pixel2Tech is een ontwerp- en ontwikkelstudio in Lahore, Pakistan, en biedt de diensten voor het bouwen en onderhouden van automatiseringen die hier worden besproken.",
+  "faqs": [
+    {
+      "a": "De zelf gehoste Community-editie is gratis te gebruiken onder de Sustainable Use License van n8n, die intern zakelijk gebruik dekt en het bouwen van automatiseringen voor klanten op je eigen instantie. Je betaalt nog steeds voor de server, back-ups en de tijd om het te onderhouden. n8n Cloud is een betaald abonnement met een gratis proefperiode, beginnend bij €20 per maand bij jaarlijkse facturering per september 2026.",
+      "q": "Is n8n echt gratis?"
+    },
+    {
+      "a": "De server kan bescheiden zijn. Per september 2026 vermeldt DigitalOcean basic droplets voor $6 tot $24 per maand, met wekelijkse back-ups voor 20% van de dropletprijs. Voeg een domein toe, SSL via een reverse proxy, monitoring en, het belangrijkst, tijd voor maandelijkse updates, hersteltests en het herstellen van storingen. Voor veel kleine bedrijven kost die tijd meer dan de server.",
+      "q": "Hoeveel kost het om n8n zelf te hosten?"
+    },
+    {
+      "a": "Er is geen betrouwbare openbare tarievenlijst; freelancers factureren meestal per uur of per workflow, en bureaus offreren vaste projecten plus optionele retainers. De prijs hangt af van het aantal apps, authenticatie, dataopschoning, foutafhandeling en documentatie. Ter illustratie: een workflow van 12 uur kost $600 tegen $50 per uur. Vraag elke bieder om geschatte uren zodat je inspanning kunt vergelijken.",
+      "q": "Hoeveel rekenen n8n-ontwikkelaars?"
+    },
+    {
+      "a": "Vaak wel, voor drukke workflows met meerdere stappen, omdat n8n per workflow-uitvoering rekent terwijl Zapier een taak telt voor elke voltooide actie. Een workflow van zes stappen die 1.000 keer per maand draait, gebruikt ongeveer 6.000 Zapier-taken maar slechts 1.000 n8n-uitvoeringen. Voor een paar eenvoudige workflows met laag volume is het verschil klein, en kan de gehoste eenvoud van Zapier meer waard zijn.",
+      "q": "Is n8n goedkoper dan Zapier?"
+    },
+    {
+      "a": "Spreek dit af vóór de bouw. Opties zijn de oorspronkelijke bouwer op een retainer, een interne persoon die bij de overdracht wordt getraind, of de leverancier als je n8n Cloud gebruikt, die hosting en updates dekt maar niet je workflows. Wie het ook is, heeft foutmeldingen nodig, een runbook voor elke workflow en beheerders toegang tot elke gekoppelde app.",
+      "q": "Wie onderhoudt een n8n-workflow nadat die is gebouwd?"
+    }
+  ],
+  "heading": "Kosten van n8n-automatisering: hosting, bouw en onderhoud uitgelegd",
+  "internalLinks": [
+    { "label": "Hoe je leadopvolging automatiseert", "to": "/blog/automate-lead-follow-up" },
+    {
+      "label": "Offline conversietracking voor dienstverlenende bedrijven",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Kosten van een AI-chatbot voor kleine bedrijven",
+      "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "AI-automatisering voor bedrijfsprocessen",
+      "to": "/blog/ai-automation-business-operations"
+    },
+    { "label": "Automatisering en CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "n8n Cloud versus zelf hosten, server- en onderhoudskosten, inspanning voor de bouw en wanneer n8n Zapier of Make verslaat op prijs, met actuele cijfers per september 2026.",
+  "keyTakeaways": [
+    "n8n heeft drie kostenlagen: het platform (een Cloud-abonnement of je eigen server), de bouw en het onderhoud. Voor de meeste kleine teams is de tijd van mensen de grootste post.",
+    "Per september 2026 begint n8n Cloud bij €20 per maand bij jaarlijkse facturering voor 2.500 workflow-uitvoeringen. De zelf gehoste Community-editie is gratis te gebruiken onder de Sustainable Use License van n8n.",
+    "Zelf hosten vervangt een abonnement door serverkosten (de basic droplets van DigitalOcean staan vermeld voor $6 tot $24 per maand) plus back-ups, SSL, maandelijkse updates en monitoring.",
+    "n8n rekent per workflow-uitvoering, ongeacht hoeveel stappen er draaien, terwijl Zapier taken per actie telt en Make credits per moduleactie telt. Hoe langer en drukker de workflow, hoe meer dat verschil ertoe doet.",
+    "Begroot onderhoud vanaf dag één. API's veranderen, inloggegevens verlopen, en n8n raadt aan om zelf gehoste instanties minstens één keer per maand te updaten."
+  ],
+  "keywords": [
+    "n8n cost",
+    "n8n pricing",
+    "n8n self hosted vs cloud",
+    "hire n8n expert cost",
+    "n8n vs zapier cost",
+    "n8n vps hosting",
+    "n8n cloud plans"
+  ],
+  "kind": "article",
+  "nav": "Kosten van n8n-automatisering",
+  "path": "/blog/n8n-automation-cost",
+  "sections": [
+    {
+      "definition": "n8n kost drie dingen: het platform, de bouw en het onderhoud. Per september 2026 begint n8n Cloud bij €20 per maand bij jaarlijkse facturering voor 2.500 workflow-uitvoeringen, is de zelf gehoste Community-editie gratis te gebruiken, en staat een kleine server vermeld voor $6 tot $24 per maand. Voor de meeste kleine bedrijven kost de tijd voor bouw en onderhoud meer.",
+      "heading": "Hoeveel kost n8n?",
+      "paragraphs": [
+        "De software is slechts een deel van wat je betaalt. Zie een n8n-automatisering als drie lagen, en verwacht dat het abonnement of de server daarvan de kleinste is.",
+        "Het platform is een n8n Cloud-abonnement of een server die je zelf draait. De bouw is de uren om workflows te ontwerpen, te koppelen, te testen en te documenteren. Onderhoud is het herstellen van storingen, het updaten van n8n, het vernieuwen van inloggegevens en het aanpassen van workflows naarmate het bedrijf verandert.",
+        "Deze gids prijst elke laag met actuele cijfers waar die bestaan, en met illustratieve schattingen, duidelijk gelabeld, waar die niet bestaan. Hij is geschreven voor oprichters en operationeel managers die n8n vergelijken met Zapier of Make, of die beslissen of ze zelf gaan hosten of een bouwer inhuren.",
+        "De tabel hieronder zet de drie lagen naast elkaar voor een eenvoudig geval. De aannames: drie eenvoudige workflows, 30 uur bouw op Cloud of 35 wanneer de bouwer ook een server inricht, een hypothetisch tarief van $50 per uur, en onderhoud van twee uur per maand op Cloud of vier wanneer je ook de server onderhoudt. Vervang elk getal door je eigen getal.",
+        "In dit voorbeeld is het platform de kleinste post, en kost zelf hosten in totaal meer vanwege het extra onderhoud. Zelf hosten bespaart geld wanneer dat onderhoud voor jou goedkoop is, bijvoorbeeld omdat iemand in het team al servers draait, of wanneer je volume je anders naar een groter Cloud-abonnement zou duwen."
+      ],
+      "table": {
+        "caption": "Illustratieve kosten voor het eerste jaar voor drie eenvoudige workflows (aannames in de tekst)",
+        "headers": ["Kostenlaag", "n8n Cloud Starter", "Zelf gehoste Community-editie"],
+        "rows": [
+          [
+            "Platform",
+            "€240 (€20 per maand, jaarlijks gefactureerd)",
+            "Ongeveer $173 ($12 droplet plus $2,40 back-ups, voor 12 maanden)"
+          ],
+          ["Bouw", "$1.500 (30 uur)", "$1.750 (35 uur, inclusief serverinrichting)"],
+          [
+            "Onderhoud",
+            "$1.200 (2 uur per maand)",
+            "$2.400 (4 uur per maand, inclusief serverupdates)"
+          ],
+          ["Totaal eerste jaar", "€240 plus $2.700", "Ongeveer $4.323"]
+        ]
+      }
+    },
+    {
+      "definition": "n8n Cloud wordt door n8n gehost en onderhouden en geprijsd op basis van maandelijkse workflow-uitvoeringen. Zelf gehoste n8n draait op je eigen server. De Community-editie is gratis, en betaalde Business- en Enterprise-licenties voegen functies voor teams, beveiliging en governance toe.",
+      "heading": "n8n-prijzen: officiële Cloud-abonnementen versus zelf hosten",
+      "paragraphs": [
+        "Twee definities van de [prijspagina van n8n](https://n8n.io/pricing/) zijn belangrijk. Een uitvoering is één run van een volledige workflow, ongeacht hoeveel stappen die heeft of hoeveel data die verwerkt. En elk abonnement omvat onbeperkt gebruikers, onbeperkt workflows en elke integratie. Jaarlijkse facturering bespaart 17% vergeleken met maandelijks betalen, en bedrijven met minder dan 20 medewerkers komen mogelijk in aanmerking voor een start-upabonnement met 50% korting op Business.",
+        "De licentie is belangrijk als je een bureau of een softwarebedrijf bent. De [licentie-FAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq) van n8n zegt dat je met de gratis Community-licentie n8n mag gebruiken om je eigen bedrijf te runnen, automatiseringen voor klanten mag bouwen op je instantie zolang zij die niet kunnen maken of bewerken, en klanten kosten mag rekenen voor inrichting en onderhoud. Je mag er n8n niet mee hosten als een dienst waarbij klanten hun eigen workflows bouwen, eindgebruikers geen workflows laten configureren via je product, of n8n white-labelen. Voor die toepassingen is een commerciële overeenkomst nodig."
+      ],
+      "table": {
+        "caption": "n8n-abonnementen zoals vermeld op n8n.io (per september 2026, jaarlijkse facturering)",
+        "headers": [
+          "Abonnement",
+          "Hosting",
+          "Prijs",
+          "Uitvoeringen per maand",
+          "Opvallende functies"
+        ],
+        "rows": [
+          [
+            "Starter",
+            "n8n Cloud",
+            "€20/maand",
+            "2.500",
+            "5 gelijktijdige uitvoeringen, 1 gedeeld project, onbeperkt gebruikers"
+          ],
+          [
+            "Pro",
+            "n8n Cloud",
+            "€50/maand",
+            "10.000",
+            "20 gelijktijdige uitvoeringen, 3 gedeelde projecten, workflowgeschiedenis, beheerdersrollen"
+          ],
+          [
+            "Business",
+            "Zelf gehost",
+            "€667/maand",
+            "40.000",
+            "SSO, SAML en LDAP, aparte omgevingen, versiebeheer via Git, schaalopties"
+          ],
+          [
+            "Enterprise",
+            "Cloud of zelf gehost",
+            "Neem contact op met sales",
+            "Op maat",
+            "200+ gelijktijdige uitvoeringen, logstreaming, externe secret stores, SLA-ondersteuning"
+          ],
+          [
+            "Community-editie",
+            "Zelf gehost",
+            "Gratis",
+            "Niet gemeten door n8n; beperkt door je server",
+            "Kernproduct; functies die een licentiesleutel nodig hebben blijven vergrendeld"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Een Docker- of Docker Compose-opzet die je opnieuw kunt opbouwen vanuit een bestand",
+        "PostgreSQL zodra het volume groeit, met eigen back-ups",
+        "Back-ups van de map .n8n, inclusief de versleutelingssleutel",
+        "HTTPS via een reverse proxy, en geen toegang tot de editor zonder authenticatie",
+        "Een maandelijks updatevenster, eerst getest op een tweede instantie",
+        "Uptime- en foutmeldingen die een met naam genoemde persoon bereiken"
+      ],
+      "heading": "Wat zelf hosten echt inhoudt",
+      "paragraphs": [
+        "Zelf hosten verwijdert het abonnement, niet de kosten. De eigen [gids van n8n om te kiezen tussen Cloud of zelf hosten](https://docs.n8n.io/choose-how-to-use-n8n) noemt installatie, infrastructuur en onderhoud als jouw verantwoordelijkheid wanneer je zelf host, en raadt Cloud aan voor teams zonder technische expertise.",
+        "Een typische kleine opzet is één virtuele server die n8n draait in Docker, een database, een reverse proxy die SSL afhandelt, en geautomatiseerde back-ups. Standaard slaat n8n workflows, inloggegevens en uitvoeringsdata op in SQLite. PostgreSQL wordt ook ondersteund, en is de verstandige keuze zodra het volume groeit of je de database apart wilt back-uppen.",
+        "Back-ups vereisen zorg. De [back-upgids](https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/backup-and-restore) van n8n legt uit dat inloggegevens versleuteld worden opgeslagen, en dat zonder de versleutelingssleutel in de map .n8n, of een eigen sleutel die je instelt, de inloggegevens van een herstelde database niet kunnen worden ontsleuteld. Maak een back-up van die map samen met de database, en test een herstel voordat je er een nodig hebt.",
+        "Updates stoppen nooit. n8n [raadt aan om](https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n) zelf gehoste instanties minstens één keer per maand te updaten, de release notes te controleren op breaking changes en eerst te testen op een aparte instantie.",
+        "Zwaardere workloads gebruiken de queue mode, waarin een hoofdinstantie triggers en webhooks ontvangt en uitvoeringen via Redis doorgeeft aan aparte worker-instanties. Dat betekent meer servers en een extra dienst om te monitoren. De meeste kleine bedrijven kunnen zonder beginnen en het toevoegen wanneer het volume dat vraagt."
+      ],
+      "table": {
+        "caption": "Illustratieve maandelijkse kosten van een kleine zelf gehoste n8n-opzet (per september 2026)",
+        "headers": ["Post", "Voorbeeld", "Maandelijkse kosten"],
+        "rows": [
+          ["Server", "DigitalOcean Basic droplet, 2 GB RAM en 1 vCPU", "$12,00"],
+          [
+            "Serverback-ups",
+            "Wekelijkse back-ups van DigitalOcean, 20% van de dropletprijs",
+            "$2,40"
+          ],
+          [
+            "Domein en SSL",
+            "Een bestaand domein en een gratis certificaat via de reverse proxy",
+            "$0 extra"
+          ],
+          ["Monitoring", "Uptimecontroles en foutmeldingen", "Gratis tiers bestaan; varieert"],
+          [
+            "Onderhoudstijd",
+            "Updates, logcontroles en hersteltests, aangenomen op 2 uur per maand",
+            "2 uur tegen jouw kosten per uur"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Wij prijzen onderhoud voordat we de bouw prijzen. Voor elke workflow zetten we de externe systemen op een rij waarmee die in aanraking komt en wat er moet gebeuren wanneer elk daarvan faalt. Die lijst wordt tegelijk de specificatie voor foutafhandeling en de onderhoudsschatting, zodat de lopende kosten op tafel liggen voordat iemand zich aan de bouw verbindt.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "De bouwkosten zijn uren vermenigvuldigd met het tarief, en de uren hangen minder af van n8n dan van hoeveel systemen je koppelt, hoe rommelig de data is en hoe zorgvuldig storingen worden afgehandeld.",
+      "heading": "Bouwkosten: freelancer, bureau of in-house",
+      "paragraphs": [
+        "De serverprijzen in de tabel hierboven komen van [de dropletprijzen van DigitalOcean](https://www.digitalocean.com/pricing/droplets), die basic droplets vermelden voor $6, $12, $18 en $24 per maand voor 1 GB tot 4 GB RAM. Bouwkosten hebben geen vergelijkbare openbare prijslijst, omdat ze afhangen van de scope.",
+        "Een workflow voor leadcaptatie die een formulierinzending aanneemt, een CRM-record aanmaakt en een teammelding stuurt, is een kleine klus. Een workflow die bestellingen synchroniseert tussen Shopify, een boekhoudsysteem en een magazijn, gedeeltelijke storingen opnieuw probeert en elke nacht afstemt, is een project. Beide verschijnen op een offerte als 'een n8n-workflow'.",
+        "De inspanningsfactoren zijn bij alle bouwers hetzelfde: hoeveel apps erbij betrokken zijn en of n8n er native nodes voor heeft of aangepaste HTTP-verzoeken nodig heeft; het type authenticatie, aangezien API-sleutels eenvoudiger zijn dan OAuth-apps die goedkeuring nodig hebben; datamapping en opschoning; foutafhandeling en herpogingen; volume en rate limits; en documentatie en overdracht.",
+        "Voor een illustratieve schatting: als een workflow voor leadroutering 12 uur kost om te scopen, te bouwen, te testen en te documenteren, kost die $600 tegen een hypothetische $50 per uur of $1.200 tegen $100 per uur. Vraag elke bieder om uren naast een prijs, zodat je inspanning vergelijkt, niet alleen totalen."
+      ],
+      "table": {
+        "caption": "Wie bouwt het: de afwegingen",
+        "headers": ["Optie", "Hoe het meestal wordt geprijsd", "Sterke punten", "Risico's"],
+        "rows": [
+          [
+            "Freelancer",
+            "Per uur, of vast per workflow",
+            "Lagere kosten voor kleine, goed gedefinieerde workflows",
+            "Single point of failure; onderhoud is mogelijk niet inbegrepen"
+          ],
+          [
+            "Bureau of studio",
+            "Vaste projectprijs plus een optionele retainer",
+            "Scoping, QA, documentatie en continuïteit",
+            "Hogere prijs voor heel kleine klussen"
+          ],
+          [
+            "In-house",
+            "Salaris en tijd",
+            "Kent het bedrijf en kan dingen snel veranderen",
+            "Moeilijk te rechtvaardigen voor een paar workflows; kennis vertrekt met de persoon"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Onderhoud: de kosten die niemand in offertes zet",
+      "paragraphs": [
+        "Automatiseringen gaan kapot om redenen buiten jouw controle. Een app verandert zijn API of trekt een endpoint in, een OAuth-token verloopt, een teamgenoot hernoemt een CRM-veld, een formulier krijgt een nieuwe vraag, of het volume piekt voorbij een rate limit. Niets daarvan verschijnt in een bouwofferte.",
+        "Een recent voorbeeld: Google verplaatste uploads van offline conversies in juni 2026 naar zijn Data Manager API, waardoor workflows die op het oude endpoint waren gebouwd moesten worden herwerkt. We leggen die verandering uit in onze gids over [offline conversietracking](/blog/offline-conversion-tracking-service-business).",
+        "Bouw het vangnet samen met de workflow, niet na de eerste storing. n8n ondersteunt error-workflows die draaien wanneer een andere workflow faalt; gebruik er een om een persoon te waarschuwen met de workflow-naam, de falende stap en de invoer. Bewaar inloggegevens in de credential store van n8n in plaats van ze in nodes te plakken, en schrijf voor elke workflow een runbook van één pagina over wat die doet, waarmee die in aanraking komt en hoe je die pauzeert.",
+        "Begroot onderhoud als een maandelijks blok uren of een retainer. Een eenvoudige manier om het in te schatten: zet je workflows op een rij, beoordeel elk als laag, gemiddeld of hoog risico op basis van hoeveel externe API's ervan afhangen, en reserveer tijd voor elk. Een of twee eenvoudige workflows hebben heel weinig nodig. Elke nieuwe integratie telt op bij het totaal."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Reactietijden voor kapotte workflows, naar ernst",
+            "Maandelijkse n8n-updates op zelf gehoste instanties, en wie ze test",
+            "Vernieuwingen van inloggegevens en wijzigingen in app-machtigingen",
+            "Een vast aantal wijzigingsuren per maand, en het tarief daarboven",
+            "Een kort maandelijks rapport: mislukte uitvoeringen, uitgevoerde fixes, aankomende API-wijzigingen",
+            "Offboarding: geëxporteerde workflows, overgedragen inloggegevens en actuele runbooks"
+          ],
+          "heading": "Wat een onderhoudsovereenkomst moet dekken",
+          "paragraphs": [
+            "Of onderhoud nu van een freelancer, een bureau of een collega komt, leg vast wat is inbegrepen. Vaag 'support' is hoe een kapotte workflow een week blijft liggen terwijl iedereen aanneemt dat iemand anders ermee bezig is."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "n8n wint meestal op platformkosten wanneer workflows veel stappen hebben of vaak draaien, omdat het per uitvoering rekent in plaats van per stap. Zapier of Make kan in totaal minder kosten wanneer de volumes laag zijn en niemand in het team iets wil onderhouden.",
+      "heading": "Wanneer is n8n goedkoper dan Zapier of Make?",
+      "paragraphs": [
+        "De drie tools meten verschillend. n8n telt één uitvoering per workflow-run. [Zapier](https://zapier.com/pricing) telt een taak telkens wanneer een Zap een actie succesvol voltooit, en triggers tellen niet mee. [Make](https://www.make.com/en/pricing) telt een credit voor elke moduleactie, zoals het toevoegen van een spreadsheetrij of het ophalen van een e-mail.",
+        "Per september 2026 begint het Professional-abonnement van Zapier bij $19,99 per maand bij jaarlijkse facturering voor 750 taken, en Team begint bij $69 per maand. Het Core-abonnement van Make staat vermeld vanaf $9 per maand voor 10.000 credits, waarbij jaarlijkse facturering 15% of meer bespaart. n8n Cloud Starter is €20 per maand bij jaarlijkse facturering voor 2.500 uitvoeringen.",
+        "In het voorbeeld hieronder dekt de instaptier van Make het volume, dekt de Starter van n8n het met ruimte over, en heeft Zapier een hogere taak-tier nodig dan zijn instapniveau. Verander de invoer en het antwoord verandert. Bij 100 runs per maand zijn alle drie goedkoop, en is de beslissende factor wie de workflow bouwt en onderhoudt.",
+        "Zelf hosten verandert de rekensom opnieuw. De platformpost daalt naar serverkosten, maar het onderhoud verschuift van de leverancier naar jou. n8n komt meestal als beste uit de bus op totale kosten wanneer je meerdere drukke workflows hebt, iemand technisch die ze beheert, of data die je liever op je eigen server houdt. Het verliest meestal wanneer je een handvol eenvoudige workflows hebt en niemand die naar een server wil omkijken."
+      ],
+      "table": {
+        "caption": "Illustratief maandelijks gebruik voor één leadworkflow met 6 actiestappen, 1.000 keer per maand gedraaid",
+        "headers": [
+          "Platform",
+          "Hoe gebruik wordt geteld",
+          "Maandelijks gebruik",
+          "Past het in de instaptier?"
+        ],
+        "rows": [
+          ["n8n Cloud", "1 uitvoering per run", "1.000 uitvoeringen", "Ja; Starter omvat 2.500"],
+          [
+            "Zapier",
+            "1 taak per succesvolle actiestap",
+            "Ongeveer 6.000 taken",
+            "Nee; de instaptier van Professional is 750 taken"
+          ],
+          [
+            "Make",
+            "1 credit per moduleactie",
+            "Ongeveer 6.000 tot 7.000 credits, afhankelijk van de trigger",
+            "Ja; de instaptier van Core is 10.000 credits"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Wat elke workflow triggert, en hoe vaak die per dag of maand draait",
+        "Elke betrokken app, met je abonnementsniveau en of je beheerders- en API-toegang hebt",
+        "Voorbeelddata, inclusief rommelige echte voorbeelden",
+        "Wat er moet gebeuren wanneer een stap faalt, en wie dat te horen krijgt",
+        "Waar het draait: n8n Cloud, jouw server of die van de bouwer, en wie eigenaar is van het account",
+        "Wie het na de lancering onderhoudt, hoe wijzigingen worden aangevraagd en hoe snel ze worden afgehandeld",
+        "Documentatie en overdracht: een runbook, geëxporteerde workflows en een lijst met inloggegevens",
+        "Welke persoonsgegevens erdoorheen stromen, en waar die data wordt opgeslagen"
+      ],
+      "heading": "Checklist voor scoping voordat je offertes vraagt",
+      "paragraphs": [
+        "Offertes zijn alleen vergelijkbaar als elke bieder dezelfde vragen beantwoordt. Stuur deze lijst mee met je aanvraag, en vraag elke bouwer om zijn aannames te vermelden waar je nog geen antwoord kunt geven."
+      ],
+      "subsections": [
+        {
+          "heading": "Wees eigenaar van de accounts, wie er ook bouwt",
+          "paragraphs": [
+            "De n8n-instantie of Cloud-workspace en elke app-inloggegeven moeten van jouw bedrijf zijn, met de bouwer toegevoegd als gebruiker. Als de relatie eindigt, behoud je werkende automatiseringen in plaats van opnieuw te beginnen.",
+            "Voor een typische eerste workflow, zie [hoe je leadopvolging automatiseert](/blog/automate-lead-follow-up). Als je AI-stappen toevoegt, behandelt onze gids over [kosten van AI-chatbots](/blog/ai-chatbot-cost-small-business) de kosten voor modelgebruik, en kijkt ons stuk over AI-automatisering voor bedrijfsprocessen naar bredere toepassingen. Pixel2Tech scoped, bouwt en onderhoudt automatiseringen via onze [dienst voor automatisering en CRM](/services/automation-and-crm)."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://n8n.io/pricing/", "label": "n8n: Abonnementen en prijzen" },
+    {
+      "href": "https://docs.n8n.io/n8n-community-license/community-license/license-faq",
+      "label": "n8n Docs: FAQ over de Community-licentie"
+    },
+    {
+      "href": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n",
+      "label": "n8n Docs: Zelf gehoste n8n updaten"
+    },
+    { "href": "https://zapier.com/pricing", "label": "Zapier: Abonnementen en prijzen" },
+    { "href": "https://www.make.com/en/pricing", "label": "Make: Prijzen" },
+    {
+      "href": "https://www.digitalocean.com/pricing/droplets",
+      "label": "DigitalOcean: Dropletprijzen"
+    }
+  ],
+  "title": "n8n-prijzen 2026: Cloud-abonnementen, zelf hosten en onderhoud",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

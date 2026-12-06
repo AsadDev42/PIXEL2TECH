@@ -1,0 +1,267 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-hong-kong-payments-shipping",
+  "nav": "Shopify Hongkong Leitfaden: Zahlungen, Versand und Verkauf ins Ausland",
+  "title": "Shopify Hongkong: Zahlungen, Versand und Verkauf ins Ausland",
+  "description": "Ein Shopify-Hongkong-Leitfaden für Marken. Richten Sie Shopify Payments mit einem HKD-Konto ein, wählen Sie Zahlungsmethoden, versenden Sie mit lokalen Spediteuren und verkaufen Sie an Käufer im Ausland.",
+  "heading": "Shopify Hongkong Leitfaden: Zahlungen, Versand und Verkauf ins Ausland",
+  "intro": "Wie Marken aus Hongkong Shopify Payments einrichten, Alipay und WeChat Pay akzeptieren, mit lokalen Spediteuren versenden und Zölle beim Verkauf ins Ausland handhaben.",
+  "keywords": [
+    "shopify hong kong",
+    "shopify payments hong kong",
+    "shopify store hong kong",
+    "hong kong ecommerce shipping",
+    "alipay wechat pay shopify",
+    "sell abroad from hong kong"
+  ],
+  "disclosure": "Pixel2Tech ist ein Studio in Lahore, Pakistan, das mit Kunden weltweit arbeitet, darunter in den USA, Großbritannien, Kanada und der EU. Wir bauen und betreiben Shopify-Shops, sind also keine neutrale Partei. Die unten aufgeführten Shopify-Funktionen wurden im November 2026 auf Shopifys eigenen Hilfeseiten geprüft.",
+  "keyTakeaways": [
+    "Shopify Payments ist für Unternehmen in der Sonderverwaltungsregion Hongkong für Online-Verkäufe verfügbar, mit Auszahlungen in HKD auf ein Bankkonto in Hongkong.",
+    "Hongkonger Shops mit Shopify Payments können Visa, Mastercard, American Express, UnionPay, Apple Pay, Google Pay, Shop Pay, Alipay und WeChat Pay akzeptieren.",
+    "Shopify Payments funktioniert in Hongkong nicht für persönliche Verkäufe, daher benötigt Shopify POS ein externes Kartenterminal mit einem anderen Zahlungsabwickler.",
+    "Shopifys App Store listet Versand-Apps für Hongkong, die SF Express, Schließfächer, Abholstationen und Lieferung auf Abruf verbinden.",
+    "Um Zölle an der Kasse für Käufer im Ausland zu berechnen, benötigt jedes Produkt einen HS-Code und ein Ursprungsland, und Managed Markets wird Unternehmen mit Sitz in Hongkong nicht angeboten."
+  ],
+  "sections": [
+    {
+      "heading": "Wie funktioniert die Einrichtung von Shopify Hongkong für eine lokale Marke?",
+      "definition": "Shopify Payments ist Shopifys eigener Zahlungsabwickler. Ein Unternehmen in Hongkong kann damit an der Kasse Karten-, Wallet- und einige lokale Zahlungen annehmen und in HKD bezahlt werden.",
+      "paragraphs": [
+        "Für einen Shopify-Shop in Hongkong ist die übliche Einrichtung Shopify Payments für die Kasse, ein HKD-Bankkonto für Auszahlungen und eine Versand-App für lokale Spediteure. Shopify Payments in Hongkong akzeptiert die wichtigsten Kartenmarken einschließlich UnionPay sowie Apple Pay, Google Pay, Shop Pay, Alipay und WeChat Pay. Der Verkauf ins Ausland hängt dann von Markets, Währungen und der Handhabung der Zölle für jedes Land ab.",
+        "Dieser Leitfaden führt jeden Teil in der Reihenfolge durch, in der Sie ihn einrichten. Er behandelt, was Shopify heute für Hongkong dokumentiert, und weist auf die Stellen hin, an denen Sie eine App oder einen externen Anbieter benötigen."
+      ]
+    },
+    {
+      "heading": "Kann Ihr Unternehmen Shopify Payments in Hongkong nutzen?",
+      "paragraphs": [
+        "Shopify führt die Sonderverwaltungsregion Hongkong unter den unterstützten Ländern für Shopify Payments. Sie wählen bei der Einrichtung einen Unternehmenstyp, und diese Wahl entscheidet, welche Angaben Shopify abfragt.",
+        "Wenn Sie keine Gewerberegisternummer (Business Registration Number) haben, melden Sie sich als Einzelperson an, und Shopify sagt, dass Einzelpersonen in Hongkong leben müssen. Bei einem Einzelunternehmen, einer Personengesellschaft, einer Kapitalgesellschaft oder einer gemeinnützigen Organisation muss der Inhaber nicht in Hongkong leben, aber das Unternehmen muss dort registriert sein und eine Geschäftsadresse in Hongkong haben. Shopify prüft Ihre Angaben gegen das Unternehmensregister von Hongkong, geben Sie Ihren registrierten Namen daher genau so ein, wie er erscheint, einschließlich Groß- und Kleinschreibung und Zeichensetzung."
+      ],
+      "bullets": [
+        "Ein Girokonto bei einer Bank in Hongkong, in HKD, auf denselben Namen wie das Unternehmen oder die Einzelperson.",
+        "Keine Sparkonten, Mehrwährungskonten oder Geldtransferdienste, die Shopify für Auszahlungen nicht unterstützt.",
+        "Bankcode, Filialcode und Kontonummer als getrennte Felder eingegeben, nicht als eine kombinierte Zeichenfolge.",
+        "Eine persönliche Ausweisnummer für den Kontobeauftragten, z. B. eine HKID, auch wenn Sie sich mit einer BRN anmelden.",
+        "Ihr Unternehmensname auf Englisch oder Chinesisch, so eingegeben, wie er in Ihren Unterlagen erscheint."
+      ],
+      "callout": {
+        "title": "Nur online",
+        "body": "Shopify sagt, dass Shopify Payments in Hongkong nur für den Online-Verkauf bestimmt ist. Wenn Sie auch in einem Pop-up oder einem Geschäft mit Shopify POS verkaufen, planen Sie ein externes Kartenterminal und einen Drittanbieter-Zahlungsabwickler für diese persönlichen Verkäufe ein."
+      }
+    },
+    {
+      "heading": "Welche Zahlungsmethoden können Käufer in Hongkong und im Ausland nutzen?",
+      "paragraphs": [
+        "Kartenzahlungen werden aktiviert, wenn Sie Shopify Payments aktivieren. Lokale Zahlungsmethoden müssen im Bereich Zahlungen Ihrer Verwaltung aktiviert werden, und Shopify zeigt sie danach an, wo sich der Kunde befindet, nicht danach, wo sich Ihr Shop befindet.",
+        "Diese letzte Regel ist für eine Marke wichtig, die ins Ausland verkauft. Alipay und WeChat Pay sind für Kunden in jedem Land aufgeführt, sodass ein Käufer außerhalb Hongkongs sie trotzdem sehen kann."
+      ],
+      "table": {
+        "caption": "Zahlungsmethoden mit Shopify Payments in der Sonderverwaltungsregion Hongkong, wie von Shopify im November 2026 aufgeführt",
+        "headers": ["Methode", "Wer sie nutzen kann", "Hinweise"],
+        "rows": [
+          [
+            "Visa, Mastercard, American Express, UnionPay",
+            "Alle Kunden",
+            "Aktiviert, wenn Shopify Payments aktiv ist"
+          ],
+          [
+            "Apple Pay, Google Pay, Shop Pay",
+            "Alle Kunden",
+            "Schaltflächen für beschleunigte Kasse"
+          ],
+          ["Alipay", "Kunden in jedem Land", "In Einstellungen, dann Zahlungen aktivieren"],
+          ["WeChat Pay", "Kunden in jedem Land", "In Einstellungen, dann Zahlungen aktivieren"],
+          [
+            "iDEAL | Wero",
+            "Kunden in den Niederlanden",
+            "Erfordert zuerst mindestens 100 mit Shopify Payments verarbeitete Bestellungen"
+          ],
+          ["USD Coin (USDC)", "Kunden, die mit Krypto zahlen", "Wird als separate Option angeboten"]
+        ]
+      },
+      "bullets": [
+        "FPS, PayMe und Octopus stehen nicht auf Shopifys Liste der Shopify-Payments-Methoden für Hongkong. Wenn Ihre Käufer danach fragen, prüfen Sie die in Ihrer Verwaltung angezeigten Drittanbieter.",
+        "Shopify filtert Drittanbieter nach der Shop-Adresse in Einstellungen, dann Allgemein, legen Sie Ihre Adresse daher fest, bevor Sie nach einem Anbieter suchen.",
+        "Zeigen Sie nur die Zahlungslogos für Methoden, die Sie aktiviert haben. Unser Leitfaden zu [Shopify-Zahlungsgateways](/blog/shopify-payment-gateways-us-uk-eu) erklärt, wie Gateways und Gebühren zusammenpassen."
+      ]
+    },
+    {
+      "heading": "Wie funktionieren Auszahlungen für einen Shop in Hongkong?",
+      "paragraphs": [
+        "Shopify zahlt Hongkonger Shops in jedem Tarif in HKD aus, und HKD-Auszahlungen tragen keine Gebühr für Auszahlungen in mehreren Währungen. Shops im Advanced-Tarif oder mit Shopify Plus können auch Auszahlungskonten in anderen Währungen hinzufügen, darunter USD, EUR, GBP, JPY, AUD, CAD, NZD und SGD, die bei einer Bank in Hongkong geführt werden.",
+        "Für diese zusätzlichen Währungen fällt eine Gebühr für Auszahlungen in mehreren Währungen an. Wenn Ihre Kosten in HKD anfallen, ist HKD als Standard-Auszahlungswährung die einfachste Wahl. Wenn Sie Lieferanten in USD bezahlen, vergleichen Sie die Auszahlungsgebühr mit dem, was Ihre Bank für die Umrechnung verlangt."
+      ]
+    },
+    {
+      "heading": "Sollten Sie Shopify Payments oder einen Drittanbieter nutzen?",
+      "paragraphs": [
+        "Für die meisten Hongkonger Shops ist Shopify Payments die einfachere Wahl. Bestellungen, Auszahlungen, Rückerstattungen und Rückbuchungen befinden sich in einer Verwaltung, und Wallets wie Alipay und WeChat Pay werden auf demselben Bildschirm aktiviert.",
+        "Ein Drittanbieter ist sinnvoll, wenn Ihre Käufer eine Methode erwarten, die Shopify Payments nicht aufführt, oder wenn Ihr Unternehmen nicht berechtigt ist. Shopify verweist Händler in Hongkong auf eine Liste verbotener Unternehmenstypen in seinen Shopify Payments-Nutzungsbedingungen, prüfen Sie Ihre Kategorie daher, bevor Sie die Kasse darauf aufbauen.",
+        "Manche Anbieter werden überhaupt nicht über die Anbieterauswahl eingerichtet. Shopify sagt, dass einige Anbieter, darunter regionale Zahlungsmethoden, stattdessen im Bereich Zusätzliche Zahlungsmethoden hinzugefügt werden. Bevor Sie Kartenzahlungen zu einem anderen Anbieter verlagern, fragen Sie Shopify und den Anbieter nach dem vollständigen Gebührenbild, denn der Tarif des Anbieters ist nur ein Teil der Kosten."
+      ]
+    },
+    {
+      "heading": "Wie versenden Sie Bestellungen aus Hongkong?",
+      "paragraphs": [
+        "Shopify führt in seinem App Store eine Sammlung von Apps für die Sonderverwaltungsregion Hongkong, und mehrere davon übernehmen die Lieferung. Sie legen Ihre Versandzonen und -tarife in der Verwaltung fest und nutzen dann eine App, um Etiketten zu erstellen, Abholstationen anzubieten und Sendungsverfolgung an Kunden zu senden."
+      ],
+      "bullets": [
+        "ShipAny führt SF Express, JDL, Yamato, KEX, J&T, DHL und FedEx unter seinen Spediteuren, mit Etiketten, Sendungsverfolgung und Abholung.",
+        "HK Pickup fügt an der Kasse SF-Express-Abholstationen, EF-Schließfächer und Abholung im Geschäft hinzu.",
+        "Lalamove bietet lokale Lieferung auf Abruf, was sich für Bestellungen am selben Tag innerhalb Hongkongs eignet.",
+        "Shopifys eigene Einstellungen für lokale Abholung und lokale Lieferung funktionieren für Bestellungen, die Sie selbst übergeben."
+      ],
+      "subsections": [
+        {
+          "heading": "Seien Sie an der Kasse ehrlich zur Lieferung",
+          "paragraphs": [
+            "Nennen Sie den Spediteur und die Lieferoption an der Kasse und halten Sie Ihre Versandrichtlinie im Einklang mit dem, was die App tatsächlich anbietet. Wenn Sie ins Ausland versenden, sagen Sie, wer Einfuhrzölle zahlt, bevor der Kunde zahlt, nicht erst, nachdem das Paket beim Zoll feststeckt."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was ändert sich, wenn Sie an Käufer im Ausland verkaufen?",
+      "paragraphs": [
+        "Die meisten Hongkonger Marken verkaufen auch an Käufer außerhalb Hongkongs. Mit Shopify Markets können Sie Länder gruppieren, Preise und Währungen für jede Gruppe festlegen und entscheiden, wie Zölle gehandhabt werden.",
+        "Wenn Sie Zölle und Einfuhrsteuern an der Kasse anzeigen möchten, sagt Shopify, dass jede internationale Bestellung Codes des Harmonisierten Systems (HS) benötigt und jedes Produkt ein Ursprungsland oder eine Ursprungsregion braucht. Wenn Sie Versandetiketten drucken, muss Ihr Spediteur auch Etiketten für geliefert verzollt (DDP) unterstützen, und der Shop darf das Shopify Fulfillment Network nicht nutzen. Shopify berechnet eine zusätzliche Transaktionsgebühr für Bestellungen, bei denen es Zölle berechnet, prüfen Sie daher den aktuellen Tarif in Ihrer Verwaltung.",
+        "Shopifys Dienst Managed Markets steht nur Unternehmen mit Sitz in den Vereinigten Staaten, Kanada und dem Vereinigten Königreich offen. Ein Unternehmen in Hongkong richtet Zölle selbst ein oder nutzt eine App.",
+        "Jedes Ziel hat seine eigenen Einfuhrregeln. Zu EU-Mehrwertsteuer, britischen Einfuhrregeln und Änderungen beim US-De-minimis lesen Sie unseren Leitfaden zum [internationalen Verkaufen auf Shopify](/blog/sell-internationally-on-shopify)."
+      ],
+      "subsections": [
+        {
+          "heading": "Planen Sie Rücksendungen von Käufern im Ausland",
+          "paragraphs": [
+            "Entscheiden Sie vor dem Start, ob Käufer im Ausland Artikel zurücksenden können, wer das Rückporto zahlt und ob Sie von ihnen gezahlte Zölle erstatten. Schreiben Sie die Regel in Ihre Rückerstattungsrichtlinie und verlinken Sie sie von Produktseiten und der Kasse. Ein Käufer in London oder Tokio weiß dann, was ihn erwartet, bevor er aus Hongkong bestellt, und Sie haben eine klare Antwort, falls ein Streit beginnt."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Benötigen Ihre Produkte in Hongkong besondere Sorgfalt?",
+      "paragraphs": [
+        "Das Zoll- und Verbrauchsteueramt von Hongkong erhebt Zoll auf vier Arten von zollpflichtigen Waren. Dies sind Alkohol, Tabak, bestimmte Kohlenwasserstofföle und Methylalkohol. Wenn Ihr Katalog eines davon enthält, lesen Sie die Regeln des Amtes, bevor Sie sie listen, denn sie tragen Zölle und Regeln, die gewöhnliche Produkte nicht haben.",
+        "Grenzüberschreitende Verkäufe erhöhen auch das Streitrisiko. Unser Leitfaden zum [Reduzieren von Shopify-Rückbuchungen und Betrug](/blog/reduce-shopify-chargebacks-and-fraud) behandelt Bestellprüfungen, die helfen, wenn Sie weit von zu Hause versenden."
+      ]
+    },
+    {
+      "heading": "Eine Start-Checkliste für einen Shopify-Shop in Hongkong",
+      "paragraphs": [
+        "Arbeiten Sie diese Liste durch, bevor Sie das Passwort von Ihrem Shop entfernen. Jeder Punkt stammt aus den obigen Schritten."
+      ],
+      "bullets": [
+        "Wählen Sie den richtigen Unternehmenstyp und prüfen Sie, ob Ihre Angaben mit dem Unternehmensregister übereinstimmen.",
+        "Verbinden Sie ein HKD-Girokonto bei einer Bank in Hongkong, mit Bank-, Filial- und Kontonummern in getrennten Feldern.",
+        "Aktivieren Sie Shopify Payments und schalten Sie dann Alipay und WeChat Pay ein, wenn Ihre Käufer sie nutzen.",
+        "Planen Sie ein separates Kartenterminal und einen separaten Abwickler, wenn Sie persönlich mit Shopify POS verkaufen.",
+        "Installieren Sie eine Versand-App, legen Sie Tarife für jede Zone fest und testen Sie ein Etikett mit Ihrem Spediteur.",
+        "Fügen Sie jedem Produkt HS-Codes und Ursprungsland hinzu, bevor Sie ins Ausland verkaufen.",
+        "Richten Sie Markets für jede Ländergruppe ein und entscheiden Sie, wer Zölle zahlt.",
+        "Geben Sie für jede aktivierte Zahlungsmethode eine Testbestellung und dann eine Rückerstattung auf.",
+        "Veröffentlichen Sie Ihre Rückerstattungs-, Versand- und Datenschutzrichtlinien und verlinken Sie sie in der Fußzeile des Shops.",
+        "Schreiben Sie die Rücksenderegel für Käufer im Ausland, einschließlich wer Rückporto und Zölle zahlt.",
+        "Prüfen Sie Ihre Produkte vor dem Listen gegen die vier Arten zollpflichtiger Waren."
+      ],
+      "subsections": [
+        {
+          "heading": "Wo Pixel2Tech passt",
+          "paragraphs": [
+            "Wir richten Shopify-Shops für Marken ein und bauen sie, die grenzüberschreitend verkaufen, einschließlich Zahlungen, Versand-Apps und Markets. Sehen Sie sich unsere Seite [Shopify-Entwicklungsagentur](/shopify-development-agency), unseren [WordPress- und Shopify-Service](/services/wordpress-and-shopify) an oder [kontaktieren Sie uns](/contact) mit Ihrer Shop-URL."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Ist Shopify Payments für einen Shopify-Shop in Hongkong verfügbar?",
+      "a": "Ja. Shopify führt die Sonderverwaltungsregion Hongkong als unterstütztes Land für Shopify Payments. Sie benötigen ein HKD-Girokonto bei einer Bank in Hongkong und müssen Ihre Unternehmensangaben so eingeben, wie sie im Unternehmensregister erscheinen. Wenn Sie sich als Einzelperson ohne Gewerberegisternummer anmelden, verlangt Shopify, dass Sie in Hongkong leben."
+    },
+    {
+      "q": "Kann ein Shopify-Shop in Hongkong Alipay und WeChat Pay akzeptieren?",
+      "a": "Ja, über Shopify Payments. Beide sind als lokale Zahlungsmethoden für Hongkonger Shops aufgeführt, und Shopify zeigt sie Kunden in jedem Land. Sie schalten sie im Bereich Zahlungen Ihrer Verwaltung ein. Testen Sie jede vor dem Start mit einer echten Bestellung und einer Rückerstattung, damit Sie wissen, wie Zahlung und Rückerstattung für den Kunden aussehen."
+    },
+    {
+      "q": "Kann ich Shopify Payments für persönliche Verkäufe in Hongkong nutzen?",
+      "a": "Nein. Shopify sagt, dass Shopify Payments in Hongkong nur für den Online-Verkauf verfügbar ist. Wenn Sie persönlich mit Shopify POS verkaufen, benötigen Sie ein externes Kartenterminal mit einem Drittanbieter-Zahlungsabwickler. Planen Sie dies vor einem Pop-up oder einer Geschäftseröffnung, denn Terminal und Abwickler benötigen ihre eigene Einrichtungs- und Testzeit."
+    },
+    {
+      "q": "Unterstützt Shopify SF Express für Hongkonger Shops?",
+      "a": "Über Apps. Shopifys App-Store-Sammlung für Hongkong enthält Apps wie ShipAny, das SF Express unter seinen Spediteuren aufführt, und HK Pickup, das an der Kasse SF-Express-Abholstationen und EF-Schließfächer hinzufügt. Prüfen Sie die Auflistung jeder App auf aktuelle Funktionen und Preise und testen Sie ein Etikett mit einer echten Bestellung, bevor Sie starten."
+    },
+    {
+      "q": "Können Hongkonger Marken Shopify Managed Markets nutzen?",
+      "a": "Im Moment nicht. Shopifys Anforderungsseite sagt, dass ein Unternehmen in den Vereinigten Staaten, Kanada oder dem Vereinigten Königreich ansässig sein muss, um Managed Markets zu nutzen. Eine Hongkonger Marke kann mit Markets weiterhin ins Ausland verkaufen und Zölle an der Kasse erheben, muss aber HS-Codes, Ursprungsland und einen DDP-fähigen Spediteur selbst einrichten."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Shopify-Entwicklungsagentur",
+      "to": "/shopify-development-agency"
+    },
+    {
+      "label": "WordPress- und Shopify-Service",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Wie man international auf Shopify verkauft",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    {
+      "label": "Shopify-Zahlungsgateways",
+      "to": "/blog/shopify-payment-gateways-us-uk-eu"
+    },
+    {
+      "label": "Shopify-Rückbuchungen und Betrug reduzieren",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    {
+      "label": "Kontakt",
+      "to": "/contact"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Shopify Hilfe-Center: Unterstützte Länder für Shopify Payments",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries"
+    },
+    {
+      "label": "Shopify Hilfe-Center: Kundenzahlungsmethoden mit Shopify Payments in der Sonderverwaltungsregion Hongkong",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payment-methods"
+    },
+    {
+      "label": "Shopify Hilfe-Center: Anforderungen für Shopify Payments in der Sonderverwaltungsregion Hongkong",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/requirements"
+    },
+    {
+      "label": "Shopify Hilfe-Center: Auszahlungen mit Shopify Payments in der Sonderverwaltungsregion Hongkong",
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payouts"
+    },
+    {
+      "label": "Shopify Hilfe-Center: Drittanbieter-Zahlungsanbieter konfigurieren",
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers"
+    },
+    {
+      "label": "Shopify App Store: Nützliche Apps für die Sonderverwaltungsregion Hongkong",
+      "href": "https://apps.shopify.com/collections/apps-for-hong-kong"
+    },
+    {
+      "label": "Shopify Hilfe-Center: Zölle und Einfuhrsteuern berechnen",
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties"
+    },
+    {
+      "label": "Shopify Hilfe-Center: Anforderungen für Managed Markets",
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/requirements-and-considerations"
+    },
+    {
+      "label": "Zoll- und Verbrauchsteueramt von Hongkong: Zollpflichtige Waren",
+      "href": "https://www.customs.gov.hk/en/service-enforcement-information/trade-facilitation/dutiable-commodities/index.html"
+    }
+  ],
+  "cta": {
+    "title": "Machen Sie Ihren Hongkonger Shop bereit für den Verkauf ins Ausland",
+    "body": "Senden Sie uns Ihre Shop-URL und die Länder, in die Sie verkaufen möchten. Wir prüfen Ihre Zahlungsmethoden, Ihre Versandeinrichtung und Ihre Markets-Einstellungen und sagen Ihnen, was vor dem Start zu korrigieren ist."
+  },
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

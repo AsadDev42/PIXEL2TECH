@@ -1,0 +1,341 @@
+{
+  "cta": {
+    "body": "Envíanos los flujos de trabajo que tienes en mente y las aplicaciones implicadas. Estimaremos las horas de construcción, la opción de alojamiento adecuada y el mantenimiento mensual, para que puedas comparar n8n, Zapier y Make en costo total.",
+    "title": "¿Quieres una cifra real para tu proyecto de n8n?"
+  },
+  "description": "Cuánto cuesta n8n: planes en la nube frente al autoalojamiento, servidor y mantenimiento, esfuerzo de construcción y cuándo supera a Zapier o Make en precio. Precios a septiembre de 2026.",
+  "disclosure": "Pixel2Tech es un estudio de diseño y desarrollo en Lahore, Pakistán, y ofrece los servicios de construcción y mantenimiento de automatizaciones que se tratan aquí.",
+  "faqs": [
+    {
+      "a": "La edición Community autoalojada es gratuita bajo la Sustainable Use License de n8n, que cubre el uso interno de la empresa y la creación de automatizaciones para clientes en tu propia instancia. Aun así pagas el servidor, las copias de seguridad y el tiempo de mantenerlo. n8n Cloud es una suscripción de pago con una prueba gratuita, que comienza en €20 al mes con facturación anual a septiembre de 2026.",
+      "q": "¿Es n8n realmente gratuito?"
+    },
+    {
+      "a": "El servidor puede ser modesto. A septiembre de 2026, DigitalOcean enumera los droplets básicos de $6 a $24 al mes, con copias de seguridad semanales al 20 % del precio del droplet. Añade un dominio, SSL a través de un proxy inverso, monitoreo y, lo más importante, tiempo para actualizaciones mensuales, pruebas de restauración y reparación de fallos. Para muchas pequeñas empresas, ese tiempo cuesta más que el servidor.",
+      "q": "¿Cuánto cuesta autoalojar n8n?"
+    },
+    {
+      "a": "No existe una lista de tarifas pública fiable; los freelance suelen facturar por horas o por flujo de trabajo, y las agencias presupuestan proyectos fijos más anticipos mensuales opcionales. El precio depende del número de aplicaciones, la autenticación, la limpieza de datos, la gestión de errores y la documentación. Como ilustración, un flujo de trabajo de 12 horas cuesta $600 a $50 por hora. Pide a cada licitador las horas estimadas para poder comparar el esfuerzo.",
+      "q": "¿Cuánto cobran los desarrolladores de n8n?"
+    },
+    {
+      "a": "A menudo, en flujos de trabajo con varios pasos y mucho uso, porque n8n cobra por ejecución de flujo de trabajo mientras que Zapier cuenta una tarea por cada acción completada. Un flujo de trabajo de seis pasos que se ejecuta 1.000 veces al mes usa unas 6.000 tareas de Zapier pero solo 1.000 ejecuciones de n8n. En unos pocos flujos de trabajo sencillos y de bajo volumen la diferencia es pequeña, y la sencillez alojada de Zapier puede valer más.",
+      "q": "¿Es n8n más barato que Zapier?"
+    },
+    {
+      "a": "Acordadlo antes de la construcción. Las opciones son el constructor original con un anticipo mensual, una persona interna formada en la entrega, o el proveedor si usas n8n Cloud, que cubre el alojamiento y las actualizaciones pero no tus flujos de trabajo. Quien sea necesita alertas de errores, un manual de operaciones para cada flujo de trabajo y acceso de administrador a cada aplicación conectada.",
+      "q": "¿Quién mantiene un flujo de trabajo de n8n después de construirlo?"
+    }
+  ],
+  "heading": "Costo de la automatización con n8n: alojamiento, construcción y mantenimiento explicados",
+  "internalLinks": [
+    {
+      "label": "Cómo automatizar el seguimiento de clientes potenciales",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Seguimiento de conversiones offline para empresas de servicios",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Costo de un chatbot de IA para pequeñas empresas",
+      "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "Automatización con IA para operaciones empresariales",
+      "to": "/blog/ai-automation-business-operations"
+    },
+    { "label": "Automatización y CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "n8n Cloud frente al autoalojamiento, costos de servidor y mantenimiento, esfuerzo de construcción y cuándo n8n supera a Zapier o Make en precio, con cifras actualizadas a septiembre de 2026.",
+  "keyTakeaways": [
+    "n8n tiene tres capas de costo: la plataforma (un plan en la nube o tu propio servidor), la construcción y el mantenimiento. Para la mayoría de los equipos pequeños, el tiempo de las personas es la partida más grande.",
+    "A septiembre de 2026, n8n Cloud comienza en €20 al mes con facturación anual por 2.500 ejecuciones de flujos de trabajo. La edición Community autoalojada es gratuita bajo la Sustainable Use License de n8n.",
+    "El autoalojamiento cambia una suscripción por costos de servidor (los droplets básicos de DigitalOcean cuestan de $6 a $24 al mes) más copias de seguridad, SSL, actualizaciones mensuales y monitoreo.",
+    "n8n cobra por ejecución de flujo de trabajo sin importar cuántos pasos se ejecuten, mientras que Zapier cuenta tareas por acción y Make cuenta créditos por acción de módulo. Cuanto más largo y activo sea el flujo de trabajo, más importa esa diferencia.",
+    "Presupuesta el mantenimiento desde el primer día. Las API cambian, las credenciales caducan y n8n recomienda actualizar las instancias autoalojadas al menos una vez al mes."
+  ],
+  "keywords": [
+    "n8n cost",
+    "n8n pricing",
+    "n8n self hosted vs cloud",
+    "hire n8n expert cost",
+    "n8n vs zapier cost",
+    "n8n vps hosting",
+    "n8n cloud plans"
+  ],
+  "kind": "article",
+  "nav": "Costo de n8n para automatización",
+  "path": "/blog/n8n-automation-cost",
+  "sections": [
+    {
+      "definition": "n8n cuesta tres cosas: la plataforma, la construcción y el mantenimiento. A septiembre de 2026, n8n Cloud comienza en €20 al mes con facturación anual por 2.500 ejecuciones de flujos de trabajo, la edición Community autoalojada es gratuita y un servidor pequeño cuesta de $6 a $24 al mes. Para la mayoría de las pequeñas empresas, el tiempo de construcción y mantenimiento cuesta más.",
+      "heading": "¿Cuánto cuesta n8n?",
+      "paragraphs": [
+        "El software es solo una parte de lo que pagarás. Piensa en una automatización con n8n como tres capas, y espera que el plan o el servidor sea la más pequeña de ellas.",
+        "La plataforma es una suscripción a n8n Cloud o un servidor que administras tú mismo. La construcción son las horas para diseñar, conectar, probar y documentar los flujos de trabajo. El mantenimiento es reparar averías, actualizar n8n, renovar credenciales y cambiar los flujos de trabajo a medida que cambia el negocio.",
+        "Esta guía valora cada capa con cifras actualizadas donde existen, y con estimaciones ilustrativas, claramente señaladas, donde no existen. Está escrita para fundadores y gerentes de operaciones que comparan n8n con Zapier o Make, o que deciden si autoalojar o contratar a un constructor.",
+        "La tabla siguiente pone las tres capas una junto a la otra para un caso sencillo. Los supuestos: tres flujos de trabajo simples, 30 horas de construcción en la nube o 35 cuando el constructor también configura un servidor, una tarifa hipotética de $50 por hora y un mantenimiento de dos horas al mes en la nube o cuatro cuando también mantienes el servidor. Sustituye cada número por los tuyos.",
+        "En este ejemplo, la plataforma es la partida más pequeña, y el autoalojamiento cuesta más en total por el mantenimiento adicional. El autoalojamiento ahorra dinero cuando ese mantenimiento te resulta barato, por ejemplo porque alguien del equipo ya administra servidores, o cuando tu volumen te obligaría a pasar a un plan en la nube más grande."
+      ],
+      "table": {
+        "caption": "Costo ilustrativo del primer año para tres flujos de trabajo simples (supuestos en el texto)",
+        "headers": ["Capa de costo", "n8n Cloud Starter", "Edición Community autoalojada"],
+        "rows": [
+          [
+            "Plataforma",
+            "€240 (€20 al mes, con facturación anual)",
+            "Unos $173 (droplet de $12 más $2.40 de copias de seguridad, durante 12 meses)"
+          ],
+          [
+            "Construcción",
+            "$1,500 (30 horas)",
+            "$1,750 (35 horas, incluida la configuración del servidor)"
+          ],
+          [
+            "Mantenimiento",
+            "$1,200 (2 horas al mes)",
+            "$2,400 (4 horas al mes, incluidas las actualizaciones del servidor)"
+          ],
+          ["Total del primer año", "€240 más $2,700", "Unos $4,323"]
+        ]
+      }
+    },
+    {
+      "definition": "n8n Cloud está alojado y mantenido por n8n y se valora según las ejecuciones mensuales de flujos de trabajo. El n8n autoalojado se ejecuta en tu propio servidor. La edición Community es gratuita, y las licencias de pago Business y Enterprise añaden funciones de equipo, seguridad y gobernanza.",
+      "heading": "Precios de n8n: planes oficiales en la nube frente al autoalojamiento",
+      "paragraphs": [
+        "Importan dos definiciones de la [página de precios de n8n](https://n8n.io/pricing/). Una ejecución es una pasada completa de un flujo de trabajo entero, sin importar cuántos pasos tenga ni cuántos datos procese. Y cada plan incluye usuarios ilimitados, flujos de trabajo ilimitados y todas las integraciones. La facturación anual ahorra un 17 % frente al pago mensual, y las empresas con menos de 20 empleados pueden optar a un plan para startups con un 50 % de descuento en Business.",
+        "La licencia importa si eres una agencia o una empresa de software. Las [preguntas frecuentes sobre la licencia](https://docs.n8n.io/n8n-community-license/community-license/license-faq) de n8n dicen que la licencia Community gratuita te permite usar n8n para gestionar tu propio negocio, crear automatizaciones para clientes en tu instancia siempre que ellos no puedan crearlas ni editarlas, y cobrar a los clientes por la configuración y el mantenimiento. No te permite alojar n8n como un servicio donde los clientes crean sus propios flujos de trabajo, permitir que los usuarios finales configuren flujos de trabajo a través de tu producto, ni poner tu propia marca a n8n (white-label). Esos usos necesitan un acuerdo comercial."
+      ],
+      "table": {
+        "caption": "Planes de n8n tal como aparecen en n8n.io (a septiembre de 2026, facturación anual)",
+        "headers": ["Plan", "Alojamiento", "Precio", "Ejecuciones al mes", "Funciones destacadas"],
+        "rows": [
+          [
+            "Starter",
+            "n8n Cloud",
+            "€20/mes",
+            "2,500",
+            "5 ejecuciones simultáneas, 1 proyecto compartido, usuarios ilimitados"
+          ],
+          [
+            "Pro",
+            "n8n Cloud",
+            "€50/mes",
+            "10,000",
+            "20 ejecuciones simultáneas, 3 proyectos compartidos, historial de flujos de trabajo, roles de administrador"
+          ],
+          [
+            "Business",
+            "Autoalojado",
+            "€667/mes",
+            "40,000",
+            "SSO, SAML y LDAP, entornos separados, control de versiones con Git, opciones de escalado"
+          ],
+          [
+            "Enterprise",
+            "Nube o autoalojado",
+            "Contactar con ventas",
+            "Personalizado",
+            "Más de 200 ejecuciones simultáneas, transmisión de registros, almacenes de secretos externos, soporte con SLA"
+          ],
+          [
+            "Edición Community",
+            "Autoalojado",
+            "Gratis",
+            "n8n no lo mide; lo limita tu servidor",
+            "Producto principal; las funciones que necesitan una clave de licencia permanecen bloqueadas"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Una configuración con Docker o Docker Compose que puedas reconstruir desde un archivo",
+        "PostgreSQL cuando el volumen crezca, con sus propias copias de seguridad",
+        "Copias de seguridad de la carpeta .n8n, incluida la clave de cifrado",
+        "HTTPS a través de un proxy inverso, y sin acceso sin autenticación al editor",
+        "Una ventana de actualización mensual, probada primero en una segunda instancia",
+        "Alertas de disponibilidad y errores que lleguen a una persona con nombre"
+      ],
+      "heading": "Qué implica realmente el autoalojamiento",
+      "paragraphs": [
+        "El autoalojamiento elimina la suscripción, no el costo. La propia [guía de n8n para elegir entre la nube y el autoalojamiento](https://docs.n8n.io/choose-how-to-use-n8n) indica que la instalación, la infraestructura y el mantenimiento son tu responsabilidad cuando te autoalojas, y recomienda la nube para equipos sin conocimientos técnicos.",
+        "Una configuración pequeña típica es un servidor virtual que ejecuta n8n en Docker, una base de datos, un proxy inverso que gestiona SSL y copias de seguridad automatizadas. Por defecto, n8n almacena los flujos de trabajo, las credenciales y los datos de ejecución en SQLite. También admite PostgreSQL, que es la opción sensata cuando el volumen crece o quieres que la base de datos tenga copias de seguridad por separado.",
+        "Las copias de seguridad necesitan cuidado. La [guía de copias de seguridad](https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/backup-and-restore) de n8n explica que las credenciales se almacenan cifradas y que, sin la clave de cifrado guardada en la carpeta .n8n, o una clave personalizada que tú definas, las credenciales de una base de datos restaurada no pueden descifrarse. Haz copia de seguridad de esa carpeta junto con la base de datos y prueba una restauración antes de necesitarla.",
+        "Las actualizaciones nunca se detienen. n8n [recomienda actualizar](https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n) las instancias autoalojadas al menos una vez al mes, revisando las notas de la versión en busca de cambios incompatibles y probando primero en una instancia separada.",
+        "Las cargas de trabajo más pesadas usan el modo de cola, en el que una instancia principal recibe los activadores y webhooks y pasa las ejecuciones a través de Redis a instancias de trabajo separadas. Eso significa más servidores y otro servicio que monitorear. La mayoría de las pequeñas empresas puede empezar sin él y añadirlo cuando el volumen lo exija."
+      ],
+      "table": {
+        "caption": "Costo mensual ilustrativo de una configuración pequeña de n8n autoalojado (a septiembre de 2026)",
+        "headers": ["Elemento", "Ejemplo", "Costo mensual"],
+        "rows": [
+          ["Servidor", "Droplet Basic de DigitalOcean, 2 GB de RAM y 1 vCPU", "$12.00"],
+          [
+            "Copias de seguridad del servidor",
+            "Copias de seguridad semanales de DigitalOcean, el 20 % del precio del droplet",
+            "$2.40"
+          ],
+          [
+            "Dominio y SSL",
+            "Un dominio existente y un certificado gratuito a través del proxy inverso",
+            "$0 adicionales"
+          ],
+          [
+            "Monitoreo",
+            "Comprobaciones de disponibilidad y alertas de errores",
+            "Existen niveles gratuitos; varía"
+          ],
+          [
+            "Tiempo de mantenimiento",
+            "Actualizaciones, revisión de registros y pruebas de restauración, estimadas en 2 horas al mes",
+            "2 horas a tu costo por hora"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Valoramos el mantenimiento antes de valorar la construcción. Para cada flujo de trabajo enumeramos los sistemas externos que toca y qué debe ocurrir cuando cada uno falla. Esa lista se convierte al mismo tiempo en la especificación de gestión de errores y en la estimación de mantenimiento, de modo que el costo de funcionamiento está sobre la mesa antes de que nadie se comprometa con la construcción.",
+        "title": "Desde el estudio"
+      },
+      "definition": "El costo de construcción es horas multiplicadas por tarifa, y las horas dependen menos de n8n que de cuántos sistemas conectes, qué tan desordenados sean los datos y con qué cuidado se gestionen los fallos.",
+      "heading": "Costos de construcción: freelance, agencia o equipo interno",
+      "paragraphs": [
+        "Los precios de servidor de la tabla anterior proceden de los [precios de droplets de DigitalOcean](https://www.digitalocean.com/pricing/droplets), que enumeran los droplets básicos a $6, $12, $18 y $24 al mes para 1 GB a 4 GB de RAM. Los costos de construcción no tienen una lista pública equivalente, porque dependen del alcance.",
+        "Un flujo de trabajo de captación de clientes potenciales que recibe el envío de un formulario, crea un registro en el CRM y envía una alerta al equipo es un trabajo pequeño. Un flujo de trabajo que sincroniza pedidos entre Shopify, un sistema de contabilidad y un almacén, reintenta los fallos parciales y concilia cada noche es un proyecto. Ambos aparecen en un presupuesto como «un flujo de trabajo de n8n».",
+        "Los factores de esfuerzo son los mismos en todos los constructores: cuántas aplicaciones intervienen y si n8n tiene nodos nativos para ellas o necesita solicitudes HTTP personalizadas; el tipo de autenticación, ya que las claves API son más sencillas que las aplicaciones OAuth que necesitan aprobación; la asignación y limpieza de datos; la gestión de errores y los reintentos; el volumen y los límites de velocidad; y la documentación y la entrega.",
+        "Como estimación ilustrativa: si un flujo de trabajo de enrutamiento de clientes potenciales tarda 12 horas en definirse, construirse, probarse y documentarse, cuesta $600 a una tarifa hipotética de $50 por hora o $1,200 a $100 por hora. Pide a cada licitador las horas además del precio, para comparar el esfuerzo y no solo los totales."
+      ],
+      "table": {
+        "caption": "Quién lo construye: las ventajas y desventajas",
+        "headers": ["Opción", "Cómo se valora habitualmente", "Puntos fuertes", "Riesgos"],
+        "rows": [
+          [
+            "Freelance",
+            "Por horas, o precio fijo por flujo de trabajo",
+            "Menor costo para flujos de trabajo pequeños y bien definidos",
+            "Un único punto de fallo; el mantenimiento puede no estar incluido"
+          ],
+          [
+            "Agencia o estudio",
+            "Precio fijo de proyecto más un anticipo mensual opcional",
+            "Definición del alcance, control de calidad, documentación y continuidad",
+            "Precio más alto para trabajos muy pequeños"
+          ],
+          [
+            "Equipo interno",
+            "Salario y tiempo",
+            "Conoce el negocio y puede cambiar las cosas rápidamente",
+            "Difícil de justificar para unos pocos flujos de trabajo; el conocimiento se va con la persona"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Mantenimiento: el costo que nadie incluye en el presupuesto",
+      "paragraphs": [
+        "Las automatizaciones se rompen por motivos fuera de tu control. Una aplicación cambia su API o retira un endpoint, un token de OAuth caduca, un compañero cambia el nombre de un campo del CRM, un formulario gana una pregunta nueva o el volumen supera un límite de velocidad. Nada de eso aparece en un presupuesto de construcción.",
+        "Un ejemplo reciente: Google trasladó las subidas de conversiones offline a su Data Manager API en junio de 2026, así que los flujos de trabajo construidos sobre el endpoint antiguo necesitaron rehacerse. Explicamos ese cambio en nuestra guía sobre [seguimiento de conversiones offline](/blog/offline-conversion-tracking-service-business).",
+        "Construye la red de seguridad junto con el flujo de trabajo, no después de la primera caída. n8n admite flujos de trabajo de error que se ejecutan cuando otro flujo de trabajo falla; usa uno para avisar a una persona con el nombre del flujo de trabajo, el paso que falla y los datos de entrada. Guarda las credenciales en el almacén de credenciales de n8n en lugar de pegarlas en los nodos, y escribe un manual de operaciones de una página para cada flujo de trabajo que cubra qué hace, qué toca y cómo pausarlo.",
+        "Presupuesta el mantenimiento como un bloque mensual de horas o un anticipo mensual. Una forma sencilla de dimensionarlo: enumera tus flujos de trabajo, clasifica cada uno como de riesgo bajo, medio o alto según cuántas API externas dependa, y reserva tiempo para cada uno. Uno o dos flujos de trabajo sencillos necesitan muy poco. Cada integración nueva suma al total."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Tiempos de respuesta para flujos de trabajo rotos, según la gravedad",
+            "Actualizaciones mensuales de n8n en instancias autoalojadas, y quién las prueba",
+            "Renovaciones de credenciales y cambios en los permisos de las aplicaciones",
+            "Un número definido de horas de cambios al mes, y la tarifa a partir de ahí",
+            "Un informe mensual breve: ejecuciones fallidas, correcciones realizadas, próximos cambios de API",
+            "Salida: flujos de trabajo exportados, credenciales transferidas y manuales de operaciones actualizados"
+          ],
+          "heading": "Qué debe cubrir un acuerdo de mantenimiento",
+          "paragraphs": [
+            "Venga el mantenimiento de un freelance, una agencia o un compañero, escribe qué está incluido. Un «soporte» vago es la razón por la que un flujo de trabajo roto se queda una semana parado mientras todos suponen que otro se encarga de él."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "n8n suele ganar en costo de plataforma cuando los flujos de trabajo tienen muchos pasos o se ejecutan a menudo, porque cobra por ejecución en lugar de por paso. Zapier o Make pueden costar menos en total cuando los volúmenes son bajos y nadie del equipo quiere mantener nada.",
+      "heading": "¿Cuándo es n8n más barato que Zapier o Make?",
+      "paragraphs": [
+        "Las tres herramientas miden de forma distinta. n8n cuenta una ejecución por pasada de flujo de trabajo. [Zapier](https://zapier.com/pricing) cuenta una tarea cada vez que un Zap completa una acción con éxito, y los activadores no cuentan. [Make](https://www.make.com/en/pricing) cuenta un crédito por cada acción de módulo, como añadir una fila a una hoja de cálculo o recuperar un correo electrónico.",
+        "A septiembre de 2026, el plan Professional de Zapier comienza en $19.99 al mes con facturación anual por 750 tareas, y Team comienza en $69 al mes. El plan Core de Make aparece desde $9 al mes por 10.000 créditos, con la facturación anual ahorrando un 15 % o más. n8n Cloud Starter cuesta €20 al mes con facturación anual por 2.500 ejecuciones.",
+        "En el ejemplo siguiente, el nivel inicial de Make cubre el volumen, el Starter de n8n lo cubre con margen de sobra y Zapier necesita un nivel de tareas superior a su nivel inicial. Cambia los datos y la respuesta cambia. Con 100 pasadas al mes, las tres son baratas, y el factor decisivo es quién construye y mantiene el flujo de trabajo.",
+        "El autoalojamiento vuelve a cambiar los cálculos. La partida de la plataforma baja a los costos del servidor, pero el mantenimiento pasa del proveedor a ti. n8n tiende a salir ganando en costo total cuando tienes varios flujos de trabajo muy activos, alguien técnico que se encargue de ellos o datos que prefieres mantener en tu propio servidor. Tiende a perder cuando tienes unos pocos flujos de trabajo sencillos y nadie que quiera ocuparse de un servidor."
+      ],
+      "table": {
+        "caption": "Uso mensual ilustrativo de un flujo de trabajo de clientes potenciales con 6 pasos de acción, ejecutado 1.000 veces al mes",
+        "headers": [
+          "Plataforma",
+          "Cómo se cuenta el uso",
+          "Uso mensual",
+          "¿Cabe en el nivel inicial?"
+        ],
+        "rows": [
+          ["n8n Cloud", "1 ejecución por pasada", "1.000 ejecuciones", "Sí; Starter incluye 2.500"],
+          [
+            "Zapier",
+            "1 tarea por paso de acción completado",
+            "Unas 6.000 tareas",
+            "No; el nivel inicial de Professional es de 750 tareas"
+          ],
+          [
+            "Make",
+            "1 crédito por acción de módulo",
+            "Entre 6.000 y 7.000 créditos, según el activador",
+            "Sí; el nivel inicial de Core es de 10.000 créditos"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Qué activa cada flujo de trabajo y con qué frecuencia se ejecuta al día o al mes",
+        "Cada aplicación implicada, con tu nivel de plan y si tienes acceso de administrador y a la API",
+        "Datos de ejemplo, incluidos ejemplos reales desordenados",
+        "Qué debe ocurrir cuando un paso falla y a quién se avisa",
+        "Dónde se ejecuta: n8n Cloud, tu servidor o el del constructor, y quién es el propietario de la cuenta",
+        "Quién lo mantiene después del lanzamiento, cómo se solicitan los cambios y con qué rapidez se gestionan",
+        "Documentación y entrega: un manual de operaciones, flujos de trabajo exportados y una lista de credenciales",
+        "Qué datos personales fluyen a través de él y dónde se almacenan esos datos"
+      ],
+      "heading": "Lista de verificación del alcance antes de pedir presupuestos",
+      "paragraphs": [
+        "Los presupuestos solo son comparables si cada licitador responde a las mismas preguntas. Envía esta lista con tu solicitud y pide a cada constructor que indique sus supuestos donde aún no puedas responder."
+      ],
+      "subsections": [
+        {
+          "heading": "Sé el propietario de las cuentas, construya quien construya",
+          "paragraphs": [
+            "La instancia de n8n o el espacio de trabajo en la nube y cada credencial de aplicación deben pertenecer a tu empresa, con el constructor añadido como usuario. Si la relación termina, conservas automatizaciones que funcionan en lugar de empezar de cero.",
+            "Para un primer flujo de trabajo típico, consulta [cómo automatizar el seguimiento de clientes potenciales](/blog/automate-lead-follow-up). Si vas a añadir pasos de IA, nuestra guía sobre los [costos de los chatbots de IA](/blog/ai-chatbot-cost-small-business) cubre las tarifas de uso de los modelos, y nuestro artículo sobre automatización con IA para operaciones empresariales analiza casos de uso más amplios. Pixel2Tech define el alcance, construye y mantiene automatizaciones a través de nuestro [servicio de automatización y CRM](/services/automation-and-crm)."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://n8n.io/pricing/", "label": "n8n: planes y precios" },
+    {
+      "href": "https://docs.n8n.io/n8n-community-license/community-license/license-faq",
+      "label": "n8n Docs: preguntas frecuentes sobre la licencia Community"
+    },
+    {
+      "href": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n",
+      "label": "n8n Docs: actualizar n8n autoalojado"
+    },
+    { "href": "https://zapier.com/pricing", "label": "Zapier: planes y precios" },
+    { "href": "https://www.make.com/en/pricing", "label": "Make: precios" },
+    {
+      "href": "https://www.digitalocean.com/pricing/droplets",
+      "label": "DigitalOcean: precios de Droplet"
+    }
+  ],
+  "title": "Precios de n8n 2026: planes en la nube, autoalojamiento y mantenimiento",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,346 @@
+{
+  "cta": {
+    "body": "Envoyez-nous les workflows que vous avez en tête et les applications concernées. Nous estimerons les heures de construction, la bonne option d'hébergement et la maintenance mensuelle, afin que vous puissiez comparer n8n, Zapier et Make sur le coût total.",
+    "title": "Vous voulez un chiffre réel pour votre projet n8n ?"
+  },
+  "description": "Ce que coûte n8n : les forfaits Cloud face à l'auto-hébergement, le serveur et la maintenance, l'effort de construction et quand il bat Zapier ou Make sur le prix. Prix à septembre 2026.",
+  "disclosure": "Pixel2Tech est un studio de design et de développement à Lahore, au Pakistan, et propose les services de construction et de maintenance d'automatisations dont il est question ici.",
+  "faqs": [
+    {
+      "a": "L'édition Community auto-hébergée est gratuite au titre de la Sustainable Use License de n8n, qui couvre l'usage interne de l'entreprise et la création d'automatisations pour des clients sur votre propre instance. Vous payez tout de même le serveur, les sauvegardes et le temps de maintenance. n8n Cloud est un abonnement payant avec un essai gratuit, à partir de €20 par mois en facturation annuelle à septembre 2026.",
+      "q": "n8n est-il vraiment gratuit ?"
+    },
+    {
+      "a": "Le serveur peut être modeste. À septembre 2026, DigitalOcean affiche les droplets de base de $6 à $24 par mois, avec des sauvegardes hebdomadaires à 20 % du prix du droplet. Ajoutez un domaine, le SSL via un proxy inverse, la supervision et, surtout, du temps pour les mises à jour mensuelles, les tests de restauration et la réparation des pannes. Pour beaucoup de petites entreprises, ce temps coûte plus cher que le serveur.",
+      "q": "Combien coûte l'auto-hébergement de n8n ?"
+    },
+    {
+      "a": "Il n'existe pas de grille tarifaire publique fiable ; les freelances facturent en général à l'heure ou par workflow, et les agences proposent des projets à prix fixe plus des forfaits mensuels facultatifs. Le prix dépend du nombre d'applications, de l'authentification, du nettoyage des données, de la gestion des erreurs et de la documentation. À titre d'illustration, un workflow de 12 heures coûte $600 à $50 de l'heure. Demandez à chaque soumissionnaire les heures estimées afin de comparer l'effort.",
+      "q": "Combien facturent les développeurs n8n ?"
+    },
+    {
+      "a": "Souvent, pour les workflows très utilisés à plusieurs étapes, car n8n facture par exécution de workflow tandis que Zapier compte une tâche pour chaque action terminée. Un workflow en six étapes exécuté 1 000 fois par mois consomme environ 6 000 tâches Zapier mais seulement 1 000 exécutions n8n. Pour quelques workflows simples à faible volume, la différence est faible, et la simplicité hébergée de Zapier peut valoir davantage.",
+      "q": "n8n est-il moins cher que Zapier ?"
+    },
+    {
+      "a": "Convenez-en avant la construction. Les options sont le constructeur d'origine avec un forfait mensuel, une personne en interne formée lors de la passation, ou le fournisseur si vous utilisez n8n Cloud, qui couvre l'hébergement et les mises à jour mais pas vos workflows. Qui que ce soit, il lui faut des alertes d'erreur, un manuel d'exploitation pour chaque workflow et un accès administrateur à chaque application connectée.",
+      "q": "Qui maintient un workflow n8n après sa construction ?"
+    }
+  ],
+  "heading": "Coût de l'automatisation avec n8n : hébergement, construction et maintenance expliqués",
+  "internalLinks": [
+    {
+      "label": "Comment automatiser le suivi des prospects",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Suivi des conversions hors ligne pour les entreprises de services",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Coût d'un chatbot IA pour les petites entreprises",
+      "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "Automatisation par IA pour les opérations d'entreprise",
+      "to": "/blog/ai-automation-business-operations"
+    },
+    { "label": "Automatisation et CRM", "to": "/services/automation-and-crm" }
+  ],
+  "intro": "n8n Cloud face à l'auto-hébergement, coûts de serveur et de maintenance, effort de construction et quand n8n bat Zapier ou Make sur le prix, avec des chiffres à jour à septembre 2026.",
+  "keyTakeaways": [
+    "n8n comporte trois couches de coût : la plateforme (un forfait Cloud ou votre propre serveur), la construction et la maintenance. Pour la plupart des petites équipes, le temps des personnes est le poste le plus important.",
+    "À septembre 2026, n8n Cloud commence à €20 par mois en facturation annuelle pour 2 500 exécutions de workflows. L'édition Community auto-hébergée est gratuite au titre de la Sustainable Use License de n8n.",
+    "L'auto-hébergement remplace un abonnement par des coûts de serveur (les droplets de base de DigitalOcean coûtent de $6 à $24 par mois) plus les sauvegardes, le SSL, les mises à jour mensuelles et la supervision.",
+    "n8n facture par exécution de workflow, quel que soit le nombre d'étapes exécutées, tandis que Zapier compte les tâches par action et Make compte les crédits par action de module. Plus le workflow est long et actif, plus cette différence compte.",
+    "Prévoyez un budget de maintenance dès le premier jour. Les API changent, les identifiants expirent et n8n recommande de mettre à jour les instances auto-hébergées au moins une fois par mois."
+  ],
+  "keywords": [
+    "n8n cost",
+    "n8n pricing",
+    "n8n self hosted vs cloud",
+    "hire n8n expert cost",
+    "n8n vs zapier cost",
+    "n8n vps hosting",
+    "n8n cloud plans"
+  ],
+  "kind": "article",
+  "nav": "Coût de n8n pour l'automatisation",
+  "path": "/blog/n8n-automation-cost",
+  "sections": [
+    {
+      "definition": "n8n coûte trois choses : la plateforme, la construction et la maintenance. À septembre 2026, n8n Cloud commence à €20 par mois en facturation annuelle pour 2 500 exécutions de workflows, l'édition Community auto-hébergée est gratuite et un petit serveur coûte de $6 à $24 par mois. Pour la plupart des petites entreprises, le temps de construction et de maintenance coûte davantage.",
+      "heading": "Combien coûte n8n ?",
+      "paragraphs": [
+        "Le logiciel n'est qu'une partie de ce que vous paierez. Considérez une automatisation n8n comme trois couches, et attendez-vous à ce que le forfait ou le serveur en soit la plus petite.",
+        "La plateforme est un abonnement n8n Cloud ou un serveur que vous exploitez vous-même. La construction, ce sont les heures pour concevoir, connecter, tester et documenter les workflows. La maintenance, c'est réparer les pannes, mettre à jour n8n, renouveler les identifiants et modifier les workflows à mesure que l'entreprise évolue.",
+        "Ce guide chiffre chaque couche avec des chiffres à jour lorsqu'ils existent, et avec des estimations illustratives, clairement indiquées, lorsqu'ils n'existent pas. Il s'adresse aux fondateurs et aux responsables des opérations qui comparent n8n à Zapier ou Make, ou qui décident d'auto-héberger ou de faire appel à un constructeur.",
+        "Le tableau ci-dessous place les trois couches côte à côte pour un cas simple. Les hypothèses : trois workflows simples, 30 heures de construction sur Cloud ou 35 lorsque le constructeur configure aussi un serveur, un taux hypothétique de $50 de l'heure et une maintenance de deux heures par mois sur Cloud ou quatre lorsque vous entretenez aussi le serveur. Remplacez chaque chiffre par les vôtres.",
+        "Dans cet exemple, la plateforme est le poste le plus petit, et l'auto-hébergement coûte plus cher au total en raison de la maintenance supplémentaire. L'auto-hébergement fait économiser de l'argent lorsque cette maintenance est peu coûteuse pour vous, par exemple parce qu'un membre de l'équipe exploite déjà des serveurs, ou lorsque votre volume vous pousserait sinon vers un forfait Cloud plus important."
+      ],
+      "table": {
+        "caption": "Coût illustratif de la première année pour trois workflows simples (hypothèses dans le texte)",
+        "headers": ["Couche de coût", "n8n Cloud Starter", "Édition Community auto-hébergée"],
+        "rows": [
+          [
+            "Plateforme",
+            "€240 (€20 par mois, en facturation annuelle)",
+            "Environ $173 (droplet à $12 plus $2.40 de sauvegardes, pendant 12 mois)"
+          ],
+          [
+            "Construction",
+            "$1,500 (30 heures)",
+            "$1,750 (35 heures, configuration du serveur incluse)"
+          ],
+          [
+            "Maintenance",
+            "$1,200 (2 heures par mois)",
+            "$2,400 (4 heures par mois, mises à jour du serveur incluses)"
+          ],
+          ["Total de la première année", "€240 plus $2,700", "Environ $4,323"]
+        ]
+      }
+    },
+    {
+      "definition": "n8n Cloud est hébergé et maintenu par n8n et tarifé selon les exécutions mensuelles de workflows. n8n auto-hébergé fonctionne sur votre propre serveur. L'édition Community est gratuite, et les licences payantes Business et Enterprise ajoutent des fonctions d'équipe, de sécurité et de gouvernance.",
+      "heading": "Tarifs n8n : forfaits Cloud officiels face à l'auto-hébergement",
+      "paragraphs": [
+        "Deux définitions de la [page des tarifs n8n](https://n8n.io/pricing/) comptent. Une exécution est un passage complet d'un workflow entier, quel que soit le nombre d'étapes qu'il comporte ou la quantité de données qu'il traite. Et chaque forfait comprend des utilisateurs illimités, des workflows illimités et toutes les intégrations. La facturation annuelle permet d'économiser 17 % par rapport au paiement mensuel, et les entreprises de moins de 20 employés peuvent prétendre à un forfait start-up avec 50 % de réduction sur Business.",
+        "La licence compte si vous êtes une agence ou une entreprise de logiciels. La [FAQ sur la licence](https://docs.n8n.io/n8n-community-license/community-license/license-faq) de n8n indique que la licence Community gratuite vous permet d'utiliser n8n pour gérer votre propre entreprise, de créer des automatisations pour des clients sur votre instance tant qu'ils ne peuvent pas les créer ni les modifier, et de facturer aux clients la configuration et la maintenance. Elle ne vous permet pas d'héberger n8n comme un service où les clients créent leurs propres workflows, de permettre aux utilisateurs finaux de configurer des workflows via votre produit, ni de mettre n8n sous votre propre marque (white-label). Ces usages nécessitent un accord commercial."
+      ],
+      "table": {
+        "caption": "Forfaits n8n tels qu'affichés sur n8n.io (à septembre 2026, facturation annuelle)",
+        "headers": ["Forfait", "Hébergement", "Prix", "Exécutions par mois", "Fonctions notables"],
+        "rows": [
+          [
+            "Starter",
+            "n8n Cloud",
+            "€20/mois",
+            "2 500",
+            "5 exécutions simultanées, 1 projet partagé, utilisateurs illimités"
+          ],
+          [
+            "Pro",
+            "n8n Cloud",
+            "€50/mois",
+            "10 000",
+            "20 exécutions simultanées, 3 projets partagés, historique des workflows, rôles d'administrateur"
+          ],
+          [
+            "Business",
+            "Auto-hébergé",
+            "€667/mois",
+            "40 000",
+            "SSO, SAML et LDAP, environnements séparés, contrôle de version Git, options de montée en charge"
+          ],
+          [
+            "Enterprise",
+            "Cloud ou auto-hébergé",
+            "Contacter les ventes",
+            "Sur mesure",
+            "Plus de 200 exécutions simultanées, diffusion des journaux, coffres de secrets externes, support avec SLA"
+          ],
+          [
+            "Édition Community",
+            "Auto-hébergé",
+            "Gratuit",
+            "Non mesuré par n8n ; limité par votre serveur",
+            "Produit de base ; les fonctions nécessitant une clé de licence restent verrouillées"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Une configuration Docker ou Docker Compose que vous pouvez reconstruire à partir d'un fichier",
+        "PostgreSQL lorsque le volume augmente, avec ses propres sauvegardes",
+        "Des sauvegardes du dossier .n8n, y compris la clé de chiffrement",
+        "HTTPS via un proxy inverse, et aucun accès non authentifié à l'éditeur",
+        "Une fenêtre de mise à jour mensuelle, testée d'abord sur une seconde instance",
+        "Des alertes de disponibilité et d'erreur qui parviennent à une personne nommée"
+      ],
+      "heading": "Ce que l'auto-hébergement implique vraiment",
+      "paragraphs": [
+        "L'auto-hébergement supprime l'abonnement, pas le coût. Le [guide de n8n pour choisir entre Cloud et auto-hébergement](https://docs.n8n.io/choose-how-to-use-n8n) indique que l'installation, l'infrastructure et la maintenance relèvent de votre responsabilité lorsque vous vous auto-hébergez, et recommande le Cloud aux équipes sans expertise technique.",
+        "Une configuration petite typique est un serveur virtuel exécutant n8n dans Docker, une base de données, un proxy inverse qui gère le SSL et des sauvegardes automatisées. Par défaut, n8n stocke les workflows, les identifiants et les données d'exécution dans SQLite. PostgreSQL est également pris en charge, et c'est le choix judicieux lorsque le volume augmente ou lorsque vous voulez que la base de données soit sauvegardée séparément.",
+        "Les sauvegardes demandent du soin. Le [guide de sauvegarde](https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/backup-and-restore) de n8n explique que les identifiants sont stockés chiffrés et que, sans la clé de chiffrement conservée dans le dossier .n8n, ou une clé personnalisée que vous définissez, les identifiants d'une base de données restaurée ne peuvent pas être déchiffrés. Sauvegardez ce dossier avec la base de données et testez une restauration avant d'en avoir besoin.",
+        "Les mises à jour ne s'arrêtent jamais. n8n [recommande de mettre à jour](https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n) les instances auto-hébergées au moins une fois par mois, en vérifiant les notes de version pour les changements incompatibles et en testant d'abord sur une instance séparée.",
+        "Les charges de travail plus lourdes utilisent le mode file d'attente (queue mode), dans lequel une instance principale reçoit les déclencheurs et les webhooks et transmet les exécutions via Redis à des instances de travail séparées. Cela signifie davantage de serveurs et un service de plus à surveiller. La plupart des petites entreprises peuvent commencer sans et l'ajouter lorsque le volume l'exige."
+      ],
+      "table": {
+        "caption": "Coût mensuel illustratif d'une petite configuration n8n auto-hébergée (à septembre 2026)",
+        "headers": ["Élément", "Exemple", "Coût mensuel"],
+        "rows": [
+          ["Serveur", "Droplet Basic de DigitalOcean, 2 Go de RAM et 1 vCPU", "$12.00"],
+          [
+            "Sauvegardes du serveur",
+            "Sauvegardes hebdomadaires de DigitalOcean, 20 % du prix du droplet",
+            "$2.40"
+          ],
+          [
+            "Domaine et SSL",
+            "Un domaine existant et un certificat gratuit via le proxy inverse",
+            "$0 de plus"
+          ],
+          [
+            "Supervision",
+            "Contrôles de disponibilité et alertes d'erreur",
+            "Des niveaux gratuits existent ; variable"
+          ],
+          [
+            "Temps de maintenance",
+            "Mises à jour, vérification des journaux et tests de restauration, estimés à 2 heures par mois",
+            "2 heures à votre coût horaire"
+          ]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Nous tarifons la maintenance avant de tarifer la construction. Pour chaque workflow, nous énumérons les systèmes externes qu'il touche et ce qui doit se produire lorsque chacun d'eux tombe en panne. Cette liste devient à la fois la spécification de gestion des erreurs et l'estimation de maintenance, de sorte que le coût de fonctionnement est sur la table avant que quiconque s'engage dans la construction.",
+        "title": "Du côté du studio"
+      },
+      "definition": "Le coût de construction, ce sont les heures multipliées par le taux, et les heures dépendent moins de n8n que du nombre de systèmes que vous connectez, du désordre des données et du soin apporté à la gestion des échecs.",
+      "heading": "Coûts de construction : freelance, agence ou équipe interne",
+      "paragraphs": [
+        "Les prix de serveur du tableau ci-dessus proviennent des [tarifs des droplets de DigitalOcean](https://www.digitalocean.com/pricing/droplets), qui affichent les droplets de base à $6, $12, $18 et $24 par mois pour 1 Go à 4 Go de RAM. Les coûts de construction n'ont pas de liste de prix publique équivalente, car ils dépendent du périmètre.",
+        "Un workflow de capture de prospects qui prend une soumission de formulaire, crée un enregistrement CRM et envoie une alerte à l'équipe est une petite tâche. Un workflow qui synchronise les commandes entre Shopify, un système de comptabilité et un entrepôt, réessaie les échecs partiels et réconcilie chaque nuit est un projet. Les deux apparaissent dans un devis comme « un workflow n8n ».",
+        "Les facteurs d'effort sont les mêmes chez tous les constructeurs : le nombre d'applications concernées et si n8n dispose de nœuds natifs pour elles ou a besoin de requêtes HTTP personnalisées ; le type d'authentification, les clés API étant plus simples que les applications OAuth qui nécessitent une approbation ; la correspondance et le nettoyage des données ; la gestion des erreurs et les réessais ; le volume et les limites de débit ; et la documentation et la passation.",
+        "À titre d'estimation illustrative : si un workflow d'acheminement de prospects prend 12 heures pour être cadré, construit, testé et documenté, il coûte $600 à un taux hypothétique de $50 de l'heure ou $1,200 à $100 de l'heure. Demandez à chaque soumissionnaire les heures en plus du prix, afin de comparer l'effort et pas seulement les totaux."
+      ],
+      "table": {
+        "caption": "Qui le construit : les compromis",
+        "headers": ["Option", "Comment elle est habituellement tarifée", "Points forts", "Risques"],
+        "rows": [
+          [
+            "Freelance",
+            "À l'heure, ou prix fixe par workflow",
+            "Coût inférieur pour les workflows petits et bien définis",
+            "Point de défaillance unique ; la maintenance peut ne pas être incluse"
+          ],
+          [
+            "Agence ou studio",
+            "Prix de projet fixe plus forfait mensuel facultatif",
+            "Cadrage, assurance qualité, documentation et continuité",
+            "Prix plus élevé pour les très petites tâches"
+          ],
+          [
+            "Équipe interne",
+            "Salaire et temps",
+            "Connaît l'entreprise et peut modifier les choses rapidement",
+            "Difficile à justifier pour quelques workflows ; les connaissances partent avec la personne"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Maintenance : le coût que personne ne met dans les devis",
+      "paragraphs": [
+        "Les automatisations tombent en panne pour des raisons hors de votre contrôle. Une application modifie son API ou retire un point de terminaison, un jeton OAuth expire, un collègue renomme un champ CRM, un formulaire gagne une nouvelle question ou le volume dépasse une limite de débit. Rien de tout cela n'apparaît dans un devis de construction.",
+        "Un exemple récent : Google a transféré les envois de conversions hors ligne vers son API Data Manager en juin 2026, de sorte que les workflows construits sur l'ancien point de terminaison ont dû être retravaillés. Nous expliquons ce changement dans notre guide sur le [suivi des conversions hors ligne](/blog/offline-conversion-tracking-service-business).",
+        "Construisez le filet de sécurité avec le workflow, pas après la première panne. n8n prend en charge des workflows d'erreur qui s'exécutent lorsqu'un autre workflow échoue ; utilisez-en un pour alerter une personne avec le nom du workflow, l'étape en échec et les données d'entrée. Conservez les identifiants dans le coffre d'identifiants de n8n plutôt que de les coller dans les nœuds, et rédigez un manuel d'exploitation d'une page pour chaque workflow couvrant ce qu'il fait, ce qu'il touche et comment le mettre en pause.",
+        "Prévoyez la maintenance comme un bloc d'heures mensuel ou un forfait mensuel. Une façon simple de la dimensionner : énumérez vos workflows, classez chacun en risque faible, moyen ou élevé selon le nombre d'API externes dont il dépend, et réservez du temps pour chacun. Un ou deux workflows simples demandent très peu. Chaque nouvelle intégration s'ajoute au total."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Des temps de réponse pour les workflows en panne, selon la gravité",
+            "Les mises à jour mensuelles de n8n sur les instances auto-hébergées, et qui les teste",
+            "Les renouvellements d'identifiants et les modifications des autorisations des applications",
+            "Un nombre défini d'heures de modification chaque mois, et le taux au-delà",
+            "Un court rapport mensuel : exécutions échouées, corrections apportées, changements d'API à venir",
+            "Sortie : workflows exportés, identifiants transférés et manuels d'exploitation à jour"
+          ],
+          "heading": "Ce qu'un accord de maintenance doit couvrir",
+          "paragraphs": [
+            "Que la maintenance vienne d'un freelance, d'une agence ou d'un collègue, écrivez ce qui est inclus. Un « support » vague est la raison pour laquelle un workflow en panne reste une semaine en l'état pendant que tout le monde suppose que quelqu'un d'autre s'en occupe."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "n8n l'emporte en général sur le coût de la plateforme lorsque les workflows comportent de nombreuses étapes ou s'exécutent souvent, car il facture par exécution plutôt que par étape. Zapier ou Make peuvent coûter moins cher au total lorsque les volumes sont faibles et que personne dans l'équipe ne veut rien maintenir.",
+      "heading": "Quand n8n est-il moins cher que Zapier ou Make ?",
+      "paragraphs": [
+        "Les trois outils mesurent différemment. n8n compte une exécution par passage de workflow. [Zapier](https://zapier.com/pricing) compte une tâche chaque fois qu'un Zap termine une action avec succès, et les déclencheurs ne comptent pas. [Make](https://www.make.com/en/pricing) compte un crédit pour chaque action de module, comme l'ajout d'une ligne de feuille de calcul ou la récupération d'un e-mail.",
+        "À septembre 2026, le forfait Professional de Zapier commence à $19.99 par mois en facturation annuelle pour 750 tâches, et Team commence à $69 par mois. Le forfait Core de Make est affiché à partir de $9 par mois pour 10 000 crédits, la facturation annuelle permettant d'économiser 15 % ou plus. n8n Cloud Starter coûte €20 par mois en facturation annuelle pour 2 500 exécutions.",
+        "Dans l'exemple ci-dessous, le niveau d'entrée de Make couvre le volume, le Starter de n8n le couvre largement, et Zapier a besoin d'un niveau de tâches supérieur à son niveau d'entrée. Modifiez les données et la réponse change. À 100 passages par mois, les trois sont bon marché, et le facteur décisif est qui construit et maintient le workflow.",
+        "L'auto-hébergement change à nouveau les calculs. Le poste plateforme tombe aux coûts de serveur, mais la maintenance passe du fournisseur à vous. n8n tend à sortir gagnant sur le coût total lorsque vous avez plusieurs workflows très actifs, quelqu'un de technique pour s'en occuper, ou des données que vous préférez conserver sur votre propre serveur. Il tend à perdre lorsque vous avez une poignée de workflows simples et personne qui veuille s'occuper d'un serveur."
+      ],
+      "table": {
+        "caption": "Utilisation mensuelle illustrative pour un workflow de prospects avec 6 étapes d'action, exécuté 1 000 fois par mois",
+        "headers": [
+          "Plateforme",
+          "Comment l'utilisation est comptée",
+          "Utilisation mensuelle",
+          "Convient-il au niveau d'entrée ?"
+        ],
+        "rows": [
+          [
+            "n8n Cloud",
+            "1 exécution par passage",
+            "1 000 exécutions",
+            "Oui ; Starter comprend 2 500"
+          ],
+          [
+            "Zapier",
+            "1 tâche par étape d'action réussie",
+            "Environ 6 000 tâches",
+            "Non ; le niveau d'entrée de Professional est de 750 tâches"
+          ],
+          [
+            "Make",
+            "1 crédit par action de module",
+            "Environ 6 000 à 7 000 crédits, selon le déclencheur",
+            "Oui ; le niveau d'entrée de Core est de 10 000 crédits"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Ce qui déclenche chaque workflow, et à quelle fréquence il s'exécute par jour ou par mois",
+        "Chaque application concernée, avec votre niveau de forfait et si vous disposez d'un accès administrateur et API",
+        "Des données d'exemple, y compris de vrais exemples désordonnés",
+        "Ce qui doit se produire lorsqu'une étape échoue, et qui est informé",
+        "Où il s'exécute : n8n Cloud, votre serveur ou celui du constructeur, et à qui appartient le compte",
+        "Qui le maintient après le lancement, comment les modifications sont demandées et à quelle vitesse elles sont traitées",
+        "Documentation et passation : un manuel d'exploitation, des workflows exportés et une liste d'identifiants",
+        "Quelles données personnelles y circulent, et où ces données sont stockées"
+      ],
+      "heading": "Liste de cadrage avant de demander des devis",
+      "paragraphs": [
+        "Les devis ne sont comparables que si chaque soumissionnaire répond aux mêmes questions. Envoyez cette liste avec votre demande et demandez à chaque constructeur d'indiquer ses hypothèses là où vous ne pouvez pas encore répondre."
+      ],
+      "subsections": [
+        {
+          "heading": "Gardez la propriété des comptes, quel que soit le constructeur",
+          "paragraphs": [
+            "L'instance n8n ou l'espace de travail Cloud et chaque identifiant d'application doivent appartenir à votre entreprise, le constructeur étant ajouté comme utilisateur. Si la relation prend fin, vous conservez des automatisations qui fonctionnent au lieu de repartir de zéro.",
+            "Pour un premier workflow typique, voyez [comment automatiser le suivi des prospects](/blog/automate-lead-follow-up). Si vous ajoutez des étapes d'IA, notre guide sur les [coûts des chatbots IA](/blog/ai-chatbot-cost-small-business) couvre les frais d'utilisation des modèles, et notre article sur l'automatisation par IA pour les opérations d'entreprise examine des cas d'usage plus larges. Pixel2Tech cadre, construit et maintient les automatisations via notre [service d'automatisation et de CRM](/services/automation-and-crm)."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://n8n.io/pricing/", "label": "n8n : forfaits et tarifs" },
+    {
+      "href": "https://docs.n8n.io/n8n-community-license/community-license/license-faq",
+      "label": "n8n Docs : FAQ sur la licence Community"
+    },
+    {
+      "href": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n",
+      "label": "n8n Docs : mettre à jour n8n auto-hébergé"
+    },
+    { "href": "https://zapier.com/pricing", "label": "Zapier : forfaits et tarifs" },
+    { "href": "https://www.make.com/en/pricing", "label": "Make : tarifs" },
+    {
+      "href": "https://www.digitalocean.com/pricing/droplets",
+      "label": "DigitalOcean : tarifs des Droplet"
+    }
+  ],
+  "title": "Tarifs n8n 2026 : forfaits Cloud, auto-hébergement et maintenance",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

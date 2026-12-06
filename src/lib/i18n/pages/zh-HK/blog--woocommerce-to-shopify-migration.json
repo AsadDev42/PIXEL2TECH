@@ -1,0 +1,299 @@
+{
+  "cta": {
+    "body": "將你的商店網址和插件清單傳送給我們。我們會梳理哪些可以順利遷移、哪些需要變通方案，以及有多少個網址需要重新導向，讓你在落實之前先做好預算。",
+    "title": "正計劃離開 WooCommerce？"
+  },
+  "description": "正從 WooCommerce 遷移到 Shopify？了解哪些可以順利遷移、哪些不行（密碼、訂閱、評價、自訂欄位），以及一份 SEO 的 301 計劃。",
+  "faqs": [
+    {
+      "a": "不可以。Shopify 表示，由於密碼在 Shopify 以外加密，因此無法以 CSV 從另一間商店遷移密碼。隨著 Shopify 現時客戶帳戶的推出，這一點已不那麼重要，因為客戶使用電郵和一次性 6 位數驗證碼登入，而非密碼。請在上線前以電郵通知客戶，以免新的登入方式令他們措手不及。",
+      "q": "我可以將客戶密碼從 WooCommerce 遷移到 Shopify 嗎？"
+    },
+    {
+      "a": "Google 表示，在任何涉及網址變更的網站遷移期間，應預期排名會暫時波動。當重新導向缺失、指向不相關的頁面，或內容同時大幅變更時，損失便會變得持久。將每個已索引的網址以 301 映射到最接近的 Shopify 頁面，保留重新導向至少一年，並將流量與上線前的基準作比較。",
+      "q": "從 WooCommerce 遷移到 Shopify 會否令我失去 SEO 排名？"
+    },
+    {
+      "a": "使用支援遷移的 Shopify 訂閱應用程式。它會重新建立訂閱合約，並將已儲存的付款方式連結到你匯入的客戶。Shopify 的開發者指南涵蓋 Stripe、Braintree、PayPal Express 和 Authorize.net，每個均以次要閘道方式連接。透過其他閘道收費的訂閱通常需要客戶重新輸入付款資料，因此請預先規劃相關溝通。",
+      "q": "如何將 WooCommerce 訂閱遷移到 Shopify？"
+    },
+    {
+      "a": "可以，但通常必須將其移至子網域，例如 blog.example.com，因為 Shopify 會處理你主網域上的路徑。這仍然屬於網址變更，因此舊文章網址需要重新導向。將文章移入 Shopify 的網誌可將一切保留在同一個網域和同一套分析設定中，儘管 WordPress 編輯可能會懷念他們曾依賴的插件。",
+      "q": "將商店遷移到 Shopify 後，我可以將網誌保留在 WordPress 嗎？"
+    },
+    {
+      "a": "這更多取決於資料的複雜程度，而非目錄規模：自訂欄位、訂閱、訂單記錄和重新設計都會增加時間。請規劃審核、至少兩次測試匯入、主題工作、測試和切換。SEO 部分在上線後仍會繼續，因為 Google 指出，中型網站可能需要數週或更長時間，新的網址才會在結果中取代舊的網址。",
+      "q": "WooCommerce 到 Shopify 的遷移需要多長時間？"
+    }
+  ],
+  "heading": "WooCommerce 遷移到 Shopify：哪些會出問題及如何保住 SEO",
+  "internalLinks": [
+    { "label": "Shopify 開發者收費", "to": "/blog/shopify-developer-rates" },
+    { "label": "重新設計後網站流量下跌", "to": "/blog/website-traffic-drop-after-redesign" },
+    {
+      "label": "來自集合網址的 Shopify 重複內容",
+      "to": "/blog/shopify-duplicate-content-collection-urls"
+    },
+    { "label": "Headless Shopify 指南", "to": "/blog/headless-shopify-commerce-guide" },
+    { "label": "WordPress 和 Shopify 服務", "to": "/services/wordpress-and-shopify" }
+  ],
+  "intro": "哪些會從 WooCommerce 遷移到 Shopify、哪些會出問題（密碼、訂閱、評價、插件資料），以及一份保護搜尋流量的重新導向計劃。",
+  "keyTakeaways": [
+    "產品、客戶、歷史訂單和網誌內容可以透過 CSV 檔案、Shopify 的 Store Migration 應用程式或第三方遷移應用程式移至 Shopify。評價、密碼、訂閱和插件資料需要各自的計劃。",
+    "客戶密碼無法遷移，因為它們在 Shopify 以外加密。隨著 Shopify 現時的客戶帳戶，購物者使用一次性電郵驗證碼登入，因此無需密碼。",
+    "有效的訂閱需要透過訂閱應用程式遷移已儲存的付款方式。Shopify 的遷移指南涵蓋 Stripe、Braintree、PayPal Express 和 Authorize.net。",
+    "WooCommerce 的網址如 /product/ 和 /product-category/ 在 Shopify 會變成 /products/ 和 /collections/，因此請以 301 將每個舊網址映射到最接近的新頁面，並按照 Google 的建議保留重新導向至少一年。",
+    "預期上線後排名會暫時變動。Google 表示，中型網站可能需要數週或更長時間才會顯示新網址，因此請在第 30、60 和 90 天進行監察。"
+  ],
+  "keywords": [
+    "woocommerce to shopify migration",
+    "migrate woocommerce to shopify",
+    "woocommerce to shopify seo redirects",
+    "woocommerce to shopify customer passwords",
+    "woocommerce subscriptions to shopify",
+    "woocommerce to shopify migration cost",
+    "woocommerce vs shopify for growing store"
+  ],
+  "kind": "article",
+  "nav": "WooCommerce 遷移到 Shopify：哪些會出問題及如何保住 SEO",
+  "path": "/blog/woocommerce-to-shopify-migration",
+  "sections": [
+    {
+      "definition": "WooCommerce 到 Shopify 的遷移會將你的產品、客戶、訂單和內容移入 Shopify，重建付款、稅項和運送，並將每個舊的 WooCommerce 網址重新導向到其新的 Shopify 地址。某些資料，包括客戶密碼、評價、有效訂閱和插件表格，無法直接轉移，需要有計劃的變通方案。",
+      "heading": "WooCommerce 到 Shopify 的遷移涉及甚麼？",
+      "paragraphs": [
+        "資料搬遷是供應商談論得最多的部分，而遷移出錯的地方很少在這裡。問題通常出現在邊緣位置：一批無人規劃的訂閱用戶、不符合 Shopify 模型的產品選項，或在匆忙重新導向下失去排名的 WooCommerce 網址結構。",
+        "Shopify 自家的 [WooCommerce 遷移指南](https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce) 列出了各條路線：其 Store Migration 應用程式（截至 2026 年 9 月為搶先體驗版）、產品和客戶的 CSV 匯入、來自 Shopify App Store 的第三方應用程式（用於歷史訂單等資料），以及聘請 Shopify Partner。大多數商店會混合使用，因為沒有單一工具能處理所有資料類型。",
+        "有一個結構性限制要在其他一切之前檢查：同一指南指出，Shopify 允許 3 個產品選項，擁有超過 3 個選項的產品將不會匯入其選項。如果你的 WooCommerce 目錄在一個產品上使用四個或更多屬性，請在第一次測試匯入之前決定如何重組它。"
+      ]
+    },
+    {
+      "bullets": [
+        "應遷移，如果：插件衝突或更新每季令商店出問題超過一次。",
+        "應遷移，如果：託管、快取和安全由一位不堪重負的人負責。",
+        "應遷移，如果：你想使用 Shopify 的結帳、市場或 B2B 功能，而非將插件拼湊起來。",
+        "應等候，如果：你的收入依賴尚未有人記錄的自訂插件邏輯。",
+        "應等候，如果：你在一部 Shopify 遷移工具不支援的付款閘道上擁有一批有效訂閱用戶。",
+        "應等候，如果：你的自然流量主要來自網誌內容，而你沒有重新導向的預算。"
+      ],
+      "heading": "你到底應否遷移？",
+      "paragraphs": [
+        "遷移需要花費時間、金錢和一些短期的搜尋可見度。值得問一問，你想解決的問題是否真的是平台本身。",
+        "當你的商店主要是一個附有商店的內容網站、當你的業務依賴重建成本高昂的自訂插件，或當你希望完全掌控託管和資料時，WooCommerce 仍然是一個合理的選擇。當插件更新、託管和安全修補佔用了團隊的時間，或當你希望在不運行伺服器的情況下擁有託管結帳和更大的應用程式生態系統時，Shopify 往往更為適合。"
+      ]
+    },
+    {
+      "definition": "產品、客戶、訂單和內容可使用合適的工具轉移；密碼、評價、訂閱和插件專屬資料則需要變通方案。",
+      "heading": "哪些可以順利轉移，哪些不行",
+      "paragraphs": [
+        "在索取報價之前，使用這個對照表來界定項目範圍。每一行「需要變通方案」都是一個獨立項目，忽略這些行的報價並非更便宜，只是並不完整。"
+      ],
+      "table": {
+        "caption": "WooCommerce 到 Shopify：哪些會遷移，哪些會出問題（截至 2026 年 9 月）",
+        "headers": ["資料", "可否直接遷移？", "變通方案"],
+        "rows": [
+          ["產品和款式", "可以，透過 CSV 或遷移應用程式", "在匯入前重組擁有超過 3 個選項的產品"],
+          [
+            "客戶",
+            "可以，透過 CSV",
+            "重新格式化為 Shopify 的範本；檔案必須為 15 MB 或更小，因此請將大型清單拆分"
+          ],
+          [
+            "客戶密碼",
+            "不可以",
+            "客戶在現時客戶帳戶上使用一次性電郵驗證碼登入，或你邀請他們設定密碼"
+          ],
+          [
+            "歷史訂單",
+            "透過第三方應用程式",
+            "決定你需要多少年的記錄；匯入它們以作客戶記錄和報告之用"
+          ],
+          ["產品評價", "沒有原生匯出或遷移", "從 Shopify App Store 匯入評價應用程式"],
+          ["有效訂閱", "不可以，不能透過 CSV", "透過訂閱應用程式遷移合約和已儲存的付款方式"],
+          [
+            "自訂欄位和插件表格",
+            "沒有標準路徑",
+            "將每個欄位映射到 Shopify 的中繼欄位（metafields）或中繼物件（metaobjects）；需要開發人員時間"
+          ],
+          ["網誌文章和頁面", "可以，透過應用程式或手動", "匯入後檢查圖片、內部連結和作者資料"],
+          ["優惠券和折扣碼", "視乎應用程式而定", "在 Shopify 重新建立有效代碼，並在結帳時測試"]
+        ]
+      }
+    },
+    {
+      "heading": "客戶密碼和訂閱會怎樣？",
+      "paragraphs": [
+        "先談密碼。[Shopify 幫助中心](https://help.shopify.com/en/manual/customers/import-export-customers) 對此直言不諱：由於密碼在 Shopify 以外加密，你無法以 CSV 從另一間網上商店遷移密碼。舊的做法是邀請每位匯入的客戶設定新密碼。隨着 Shopify 現時的[客戶帳戶](https://help.shopify.com/en/manual/customers/customer-accounts)，購物者輸入電郵並收到一個一次性 6 位數驗證碼，因此根本無需密碼。無論如何，請在上線前通知客戶，以免這項變更看起來像是安全問題。",
+        "訂閱需要更多關注，因為 WooCommerce Subscriptions 會透過向你閘道儲存的付款方式收費來續訂訂單。這些已儲存的卡必須連結到新的 Shopify 客戶記錄，否則續訂便會停止。",
+        "Shopify 的[開發者訂閱遷移指南](https://shopify.dev/docs/apps/build/purchase-options/subscriptions/migrate-to-subscriptions-api/migrate-customer-information) 列出了四個受支援的閘道：Stripe、Braintree、PayPal Express 和 Authorize.net。每個都必須以次要閘道方式連接，PayPal 需要就參考交易取得批准，而 Braintree 的遷移僅涵蓋信用卡和 Apple Pay。客戶記錄需要電郵地址、名字和姓氏。如果你的訂閱透過其他閘道收費，請規劃讓訂閱者重新輸入付款資料，並與你的訂閱應用程式供應商確認他們可以匯入甚麼。"
+      ]
+    },
+    {
+      "bullets": [
+        "從你的 XML 網站地圖、分析工具的登陸頁面、Search Console 和反向連結報告中提取舊網址。",
+        "將每個網址映射到最相關的新頁面，而非主頁。",
+        "在 Shopify 的網址重新導向畫面中以 CSV 匯入重新導向。",
+        "緊記 Shopify 只會從回傳 404 的網址重新導向，因此舊路徑上的有效頁面會阻擋重新導向。",
+        "標準計劃允許最多 100,000 個重新導向；Plus 允許最多 20,000,000 個。",
+        "上線後爬取舊網址清單，並修復任何無法在一次跳轉內落到 200 頁面的網址。"
+      ],
+      "definition": "建立一個一對一的映射，將每個已索引的 WooCommerce 網址對應到最接近的 Shopify 網址，將其以 301 重新導向方式匯入，並保留這些重新導向至少一年。",
+      "heading": "如何將 WooCommerce 網址映射到 Shopify",
+      "paragraphs": [
+        "Shopify 的網址結構是固定的，因此大多數 WooCommerce 網址都會改變。根據 [WooCommerce 的永久連結文件](https://woocommerce.com/document/permalinks/)，產品預設為 /product/product-name，分類為 /product-category/name，標籤為 /product-tag/name。在 Shopify 上，產品位於 /products/ 之下，集合位於 /collections/ 之下，頁面位於 /pages/ 之下，文章位於 /blogs/ 之下並接著網誌代稱。Shopify 的預設網誌名為 News，因此文章通常會落在 /blogs/news/post-name。",
+        "[Google 的網站遷移指引](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) 建議使用 301 或 308 等永久重新導向，盡可能長時間保留，一般至少一年。它亦警告不要將許多舊網址發送到一個不相關的頁面，例如主頁，這可能會被視為軟 404（soft 404）。如果你擔心 Shopify 會為一個產品建立多個網址，請在建立映射之前閱讀我們關於[來自集合網址的 Shopify 重複內容](/blog/shopify-duplicate-content-collection-urls) 的說明。"
+      ],
+      "table": {
+        "caption": "預設的 WooCommerce 網址及其通常的 Shopify 對應網址",
+        "headers": ["WooCommerce 網址", "Shopify 網址", "備註"],
+        "rows": [
+          [
+            "/product/hoodie-with-logo/",
+            "/products/hoodie-with-logo",
+            "盡量保留與 Shopify 代稱相同的網址後綴（slug）"
+          ],
+          [
+            "/product-category/accessories/",
+            "/collections/accessories",
+            "將分類層級重新建立為集合和選單"
+          ],
+          [
+            "/product-tag/casual/",
+            "一個相符的集合，或最接近的分類",
+            "不要將每個標籤頁面都發送到主頁"
+          ],
+          [
+            "網誌文章（視乎你的 WordPress 永久連結設定）",
+            "/blogs/news/post-slug",
+            "如果你的永久連結使用日期形式，請檢查舊的日期型網址"
+          ],
+          ["/about/ 及其他頁面", "/pages/about", "直接的一對一映射"],
+          [
+            "/shop/ 及其下的網址",
+            "在上線前測試",
+            "Shopify 的重新導向工具不會接受以 /shop 開頭的舊網址"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "列出每個插件、其功能，以及團隊中誰依賴它。",
+        "標記儲存自身資料的插件，例如評價、心願清單或忠誠積分，因為這些資料需要獨立匯出。",
+        "檢查每個候選應用程式的評價、定價，以及它是否透過主題應用程式擴充功能加入區塊。",
+        "為任何涉及結帳、定價或訂單履行的項目預留開發人員時間。"
+      ],
+      "heading": "以應用程式或自訂程式碼取代插件",
+      "paragraphs": [
+        "匯出你現時啟用的 WordPress 插件清單，並將每個插件放入四個類別之一：Shopify 原生功能、Shopify 應用程式、自訂程式碼，或不再需要。最後一個類別通常比人們預期的大，而你跳過的每個應用程式，都意味著產品頁面上少了一個指令碼。",
+        "有兩類插件值得特別留意。SEO 插件會將你的自訂頁面標題和中繼說明儲存在自己的欄位中，因此請確認你的遷移工具會將它們映射到 Shopify 的 SEO 標題和說明欄位；否則，搜尋摘要在上線當日便會回復到預設值。評價插件保存了多年的客戶內容，而 Shopify 的指南表示，WooCommerce 的評價無法直接匯出或遷移，只能透過第三方應用程式匯入。請連同 SKU 或產品網址後綴一併匯出，讓應用程式能將每個評價配對到正確的產品。",
+        "對自訂程式碼要嚴格。商店專屬的邏輯，例如定價規則或 ERP 同步，可能值得開發一個小型自訂應用程式。外觀功能則很少如此，而一個團隊可以編輯的主題區段通常是更好的答案。"
+      ]
+    },
+    {
+      "heading": "需要重建的付款、稅項和運送",
+      "paragraphs": [
+        "設定不會遷移。Shopify 的[遷移檢查清單](https://help.shopify.com/en/manual/intro-to-shopify/initial-setup/new-to-shopify-checklists/migrating-to-shopify-checklist) 會以獨立的設定步驟逐一說明付款供應商、運送、稅項和商店政策，其後是測試訂單。它亦提醒商戶，稅務合規是他們自己的責任：Shopify 會計算稅項，但除非你使用 Shopify Tax 的自動申報，否則不會代為申報或繳納。",
+        "請根據你的 WooCommerce 設定（而非憑記憶）重建運送區域和費率，並比較幾張真實的過往訂單，以確保新費率相符。稅項方面亦然：取幾張來自不同州份的近期訂單，檢查 Shopify 是否計算出相同的總額。"
+      ]
+    },
+    {
+      "bullets": [
+        "宣佈自最終匯入起凍結 WooCommerce 的產品和內容編輯。",
+        "對上次完整同步後建立的訂單和客戶進行增量匯入。",
+        "匯入重新導向 CSV，並按流量抽查你的前 50 個網址。",
+        "將網域連接到 Shopify，並確認主網域和 SSL。",
+        "安裝分析工具、廣告像素和同意工具，然後確認測試購買時事件有被觸發。",
+        "以每種付款方式、一個折扣碼和每個運送區域進行測試訂單。",
+        "在 Google Search Console 提交新的網站地圖。",
+        "如果你保留舊的 WooCommerce 網站作參考，請將其置於密碼之後，以免被索引。"
+      ],
+      "callout": {
+        "body": "在切換之前，我們會在開發商店進行至少兩次完整的測試匯入。第一次總會發現一些問題：一個無法映射的屬性、描述中破壞版面的 HTML，或仍從舊 WordPress 媒體庫載入的圖片。我們亦會保留一份試算表，列出按流量計算的前 200 個網址及其目標 Shopify 網址，並在上線當日逐一手動檢查，因為重新導向 CSV 會無聲無息地失敗。",
+        "title": "來自工作室"
+      },
+      "heading": "切換日：訂單凍結、DNS 和測試",
+      "paragraphs": [
+        "大部分遷移工作在上線日之前透過測試匯入完成。切換的重點在於搬移最後的變更，並以盡量少的重疊切換流量。"
+      ]
+    },
+    {
+      "heading": "上線後第 30、60 和 90 天的 SEO 監察",
+      "paragraphs": [
+        "Google 的網站遷移文件表示，在遷移期間應預期排名會暫時波動，而對於中型網站，Google 可能需要數週或更長時間才會開始顯示新網址。第二週的下跌並非定論。但到了第 60 天仍在擴大的下跌便是。",
+        "如果流量跌幅超出預期，請按次序排查原因：重新導向、索引，然後是已變更的內容。我們關於[重新設計後網站流量下跌](/blog/website-traffic-drop-after-redesign) 的指南會逐步說明診斷過程。"
+      ],
+      "table": {
+        "caption": "遷移後的 SEO 檢查",
+        "headers": ["時間", "要檢查甚麼", "如有問題應怎樣做"],
+        "rows": [
+          [
+            "上線週",
+            "熱門網址的重新導向、網站地圖已提交、robots 規則、分析工具和像素有否觸發",
+            "在同一天修復失效的重新導向；它們令流量損失最大"
+          ],
+          [
+            "第 30 天",
+            "Search Console 覆蓋範圍、404 報告、舊網址清單的爬取、熱門登陸頁面",
+            "加入缺失的重新導向；檢查在沒有標準網址（canonical）的情況下被索引的頁面"
+          ],
+          [
+            "第 60 天",
+            "與上線前基準相比，前 50 個查詢的點擊和排名",
+            "將下跌頁面的內容和標題與舊版本作比較"
+          ],
+          [
+            "第 90 天",
+            "按範本劃分的自然收入、轉換率和 Core Web Vitals",
+            "為失去流量或速度的範本規劃修復方案"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "產品數量，以及有多少使用超過 3 個選項。",
+        "自訂欄位、插件資料，以及儲存在 WooCommerce 標準表格以外的任何內容。",
+        "有效訂閱及負責收費的閘道。",
+        "你在 Shopify 需要的訂單記錄年數。",
+        "已索引網址的數量，包括網誌文章和標籤頁面。",
+        "設計是重建，還是移至現有的 Shopify 主題。",
+        "與 ERP、倉庫、會計或電郵工具的整合。"
+      ],
+      "heading": "甚麼決定遷移預算和時間表",
+      "paragraphs": [
+        "目錄規模的重要性比人們想像的要低。更大的因素是資料的複雜程度、訂閱，以及商店同時重新設計的程度。請將下面的清單視為在任何人給你報價之前需要回答的範圍問題，並查看我們對 [Shopify 開發者收費](/blog/shopify-developer-rates) 的分析，了解不同供應商如何為工作定價。",
+        "在 Pixel2Tech，我們將 WooCommerce 到 Shopify 的遷移作為我們 [WordPress 和 Shopify 工作](/services/wordpress-and-shopify) 的一部分處理，從資料映射和重新導向到主題設定。下面的檢查清單與我們在報價前會傳送給你的是同一份。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce",
+      "label": "Shopify 幫助中心 — 從 WooCommerce 遷移"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect",
+      "label": "Shopify 幫助中心 — 建立和管理網址重新導向"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/customers/import-export-customers",
+      "label": "Shopify 幫助中心 — 匯入和匯出客戶清單"
+    },
+    {
+      "href": "https://shopify.dev/docs/apps/build/purchase-options/subscriptions/migrate-to-subscriptions-api/migrate-customer-information",
+      "label": "Shopify.dev — 遷移訂閱的客戶資料"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central — 涉及網址變更的網站遷移"
+    },
+    {
+      "href": "https://woocommerce.com/document/permalinks/",
+      "label": "WooCommerce — 永久連結文件"
+    }
+  ],
+  "title": "WooCommerce 遷移到 Shopify：資料、重新導向、SEO",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,251 @@
+{
+  "cta": {
+    "body": "Stuur ons je winkel-URL en de landen waarin je wilt verkopen. We controleren je betaalmethoden, verzendinstellingen en Markets-instellingen en vertellen je wat je vóór de lancering moet herstellen.",
+    "title": "Maak je winkel in Hongkong klaar om in het buitenland te verkopen"
+  },
+  "description": "Een Shopify Hongkong-gids voor merken. Stel Shopify Payments in met een HKD-rekening, kies betaalmethoden, verzend met lokale vervoerders en verkoop aan kopers in het buitenland.",
+  "disclosure": "Pixel2Tech is een studio in Lahore, Pakistan die werkt met klanten wereldwijd, waaronder de VS, het VK, Canada en de EU. We bouwen en beheren Shopify-winkels, dus we zijn geen neutrale partij. De onderstaande Shopify-functies zijn in november 2026 gecontroleerd op Shopify's eigen helppagina's.",
+  "faqs": [
+    {
+      "a": "Ja. Shopify vermeldt Hongkong SAR als ondersteund land voor Shopify Payments. Je hebt een HKD-betaalrekening bij een bank in Hongkong nodig en je moet je bedrijfsgegevens invoeren zoals ze in het handelsregister staan. Als je je zonder bedrijfsregistratienummer als individu inschrijft, vereist Shopify dat je in Hongkong woont.",
+      "q": "Is Shopify Payments beschikbaar voor een Shopify-winkel in Hongkong?"
+    },
+    {
+      "a": "Ja, via Shopify Payments. Beide staan vermeld als lokale betaalmethoden voor winkels in Hongkong, en Shopify toont ze aan klanten in elk land. Je schakelt ze in in het gedeelte Betalingen van je beheer. Test elk vóór de lancering met een echte bestelling en een terugbetaling, zodat je weet hoe de betaling en de terugbetaling er voor de klant uitzien.",
+      "q": "Kan een Shopify-winkel in Hongkong Alipay en WeChat Pay accepteren?"
+    },
+    {
+      "a": "Nee. Shopify zegt dat Shopify Payments in Hongkong alleen beschikbaar is voor online verkoop. Als je persoonlijk verkoopt met Shopify POS, heb je een externe kaartterminal met een externe betalingsverwerker nodig. Plan dit vóór een pop-up of een winkelopening, omdat de terminal en de verwerker hun eigen instel- en testtijd nodig hebben.",
+      "q": "Kan ik Shopify Payments gebruiken voor persoonlijke verkoop in Hongkong?"
+    },
+    {
+      "a": "Via apps. De collectie van Shopify's App Store voor Hongkong bevat apps zoals ShipAny, die SF Express onder haar vervoerders vermeldt, en HK Pickup, die SF Express-afhaalpunten en EF-kluizen toevoegt bij het afrekenen. Controleer de vermelding van elke app voor actuele functies en prijzen, en test een label met een echte bestelling vóór je lanceert.",
+      "q": "Ondersteunt Shopify SF Express voor winkels in Hongkong?"
+    },
+    {
+      "a": "Op dit moment niet. Op de vereistenpagina van Shopify staat dat een bedrijf gevestigd moet zijn in de Verenigde Staten, Canada of het Verenigd Koninkrijk om Managed Markets te gebruiken. Een merk uit Hongkong kan nog steeds met Markets in het buitenland verkopen en invoerrechten innen bij het afrekenen, maar moet HS-codes, land van oorsprong en een DDP-geschikte vervoerder zelf instellen.",
+      "q": "Kunnen merken uit Hongkong Shopify Managed Markets gebruiken?"
+    }
+  ],
+  "heading": "Shopify Hongkong-gids: betalingen, verzending en verkopen in het buitenland",
+  "internalLinks": [
+    { "label": "Shopify-ontwikkelingsbureau", "to": "/shopify-development-agency" },
+    { "label": "WordPress- en Shopify-dienst", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Internationaal verkopen op Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    { "label": "Shopify-betaalgateways", "to": "/blog/shopify-payment-gateways-us-uk-eu" },
+    {
+      "label": "Shopify-chargebacks en fraude verminderen",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    { "label": "Contact", "to": "/contact" }
+  ],
+  "intro": "Hoe merken uit Hongkong Shopify Payments instellen, Alipay en WeChat Pay accepteren, verzenden met lokale vervoerders en invoerrechten afhandelen bij verkoop in het buitenland.",
+  "keyTakeaways": [
+    "Shopify Payments is beschikbaar voor bedrijven in Hongkong SAR voor online verkoop, met uitbetalingen in HKD naar een bankrekening in Hongkong.",
+    "Winkels in Hongkong met Shopify Payments kunnen Visa, Mastercard, American Express, UnionPay, Apple Pay, Google Pay, Shop Pay, Alipay en WeChat Pay accepteren.",
+    "Shopify Payments in Hongkong werkt niet voor persoonlijke verkoop, dus Shopify POS heeft een externe kaartterminal met een andere verwerker nodig.",
+    "Shopify's App Store vermeldt verzendapps voor Hongkong die verbinding maken met SF Express, kluizen, afhaalpunten en bezorging op aanvraag.",
+    "Om invoerrechten bij het afrekenen in rekening te brengen aan kopers in het buitenland, heeft elk product een HS-code en een land van oorsprong nodig, en Managed Markets wordt niet aangeboden aan bedrijven die in Hongkong gevestigd zijn."
+  ],
+  "keywords": [
+    "shopify hong kong",
+    "shopify payments hong kong",
+    "shopify store hong kong",
+    "hong kong ecommerce shipping",
+    "alipay wechat pay shopify",
+    "sell abroad from hong kong"
+  ],
+  "kind": "article",
+  "nav": "Shopify Hongkong-betalingen en verzending",
+  "path": "/blog/shopify-hong-kong-payments-shipping",
+  "sections": [
+    {
+      "definition": "Shopify Payments is Shopify's eigen betalingsverwerker. Een bedrijf in Hongkong kan het gebruiken om kaart-, portemonnee- en sommige lokale betalingen bij het afrekenen aan te nemen en betaald te krijgen in HKD.",
+      "heading": "Hoe werkt het instellen van Shopify Hongkong voor een lokaal merk?",
+      "paragraphs": [
+        "Voor een Shopify-winkel in Hongkong is de gebruikelijke opzet Shopify Payments voor het afrekenen, een HKD-bankrekening voor uitbetalingen en een verzendapp voor lokale vervoerders. Shopify Payments in Hongkong accepteert de belangrijkste kaartmerken, waaronder UnionPay, plus Apple Pay, Google Pay, Shop Pay, Alipay en WeChat Pay. Verkopen in het buitenland komt daarna neer op Markets, valuta's en hoe je invoerrechten voor elk land afhandelt.",
+        "Deze gids behandelt elk onderdeel in de volgorde waarin je het instelt. Ze behandelt wat Shopify vandaag voor Hongkong documenteert en wijst op de plaatsen waar je een app of een externe aanbieder nodig hebt."
+      ]
+    },
+    {
+      "bullets": [
+        "Een betaalrekening bij een bank in Hongkong, in HKD, op dezelfde naam als het bedrijf of de persoon.",
+        "Geen spaarrekeningen, rekeningen in meerdere valuta's of geldovermakingsdiensten, die Shopify niet ondersteunt voor uitbetalingen.",
+        "Bankcode, filiaalcode en rekeningnummer ingevoerd als aparte velden, niet als één gecombineerde reeks.",
+        "Een persoonlijk ID-nummer voor de rekeningvertegenwoordiger, zoals een HKID, zelfs als je je inschrijft met een BRN.",
+        "Je bedrijfsnaam in het Engels of Chinees, ingevoerd zoals die op je documenten staat."
+      ],
+      "callout": {
+        "body": "Shopify zegt dat Shopify Payments in Hongkong alleen voor online verkoop is. Als je ook verkoopt in een pop-up of een winkel met Shopify POS, plan dan een externe kaartterminal en een externe verwerker voor die persoonlijke verkopen.",
+        "title": "Alleen online"
+      },
+      "heading": "Kan je bedrijf Shopify Payments gebruiken in Hongkong?",
+      "paragraphs": [
+        "Shopify vermeldt Hongkong SAR onder de ondersteunde landen voor Shopify Payments. Je kiest tijdens het instellen een bedrijfstype, en die keuze bepaalt welke gegevens Shopify vraagt.",
+        "Als je geen bedrijfsregistratienummer (Business Registration Number) hebt, schrijf je je in als individu, en Shopify zegt dat individuen in Hongkong moeten wonen. Bij een eenmanszaak, vennootschap, rechtspersoon of non-profitorganisatie hoeft de eigenaar niet in Hongkong te wonen, maar het bedrijf moet daar geregistreerd zijn en een zakelijk adres in Hongkong hebben. Shopify controleert je gegevens aan de hand van het handelsregister van Hongkong, dus voer je geregistreerde naam precies in zoals die voorkomt, inclusief hoofdlettergebruik en leestekens."
+      ]
+    },
+    {
+      "bullets": [
+        "FPS, PayMe en Octopus staan niet op Shopify's lijst van Shopify Payments-methoden voor Hongkong. Als je kopers erom vragen, controleer dan de externe aanbieders die in je beheer worden getoond.",
+        "Shopify filtert externe aanbieders op het winkeladres in Instellingen, daarna Algemeen, dus stel je adres in voordat je naar een aanbieder zoekt.",
+        "Toon alleen de betaallogo's voor methoden die je hebt ingeschakeld. Onze gids over [Shopify-betaalgateways](/blog/shopify-payment-gateways-us-uk-eu) legt uit hoe gateways en kosten samengaan."
+      ],
+      "heading": "Welke betaalmethoden kunnen kopers uit Hongkong en het buitenland gebruiken?",
+      "paragraphs": [
+        "Kaartbetalingen worden ingeschakeld wanneer je Shopify Payments activeert. Lokale betaalmethoden moeten worden ingeschakeld in het gedeelte Betalingen van je beheer, en Shopify toont ze op basis van waar de klant zich bevindt, niet waar je winkel zich bevindt.",
+        "Die laatste regel is belangrijk voor een merk dat in het buitenland verkoopt. Alipay en WeChat Pay staan vermeld voor klanten in elk land, dus een koper buiten Hongkong kan ze nog steeds zien."
+      ],
+      "table": {
+        "caption": "Betaalmethoden met Shopify Payments in Hongkong SAR, zoals vermeld door Shopify in november 2026",
+        "headers": ["Methode", "Wie kan het gebruiken", "Opmerkingen"],
+        "rows": [
+          [
+            "Visa, Mastercard, American Express, UnionPay",
+            "Alle klanten",
+            "Ingeschakeld wanneer Shopify Payments actief is"
+          ],
+          ["Apple Pay, Google Pay, Shop Pay", "Alle klanten", "Knoppen voor versneld afrekenen"],
+          ["Alipay", "Klanten in elk land", "Activeer het in Instellingen, daarna Betalingen"],
+          ["WeChat Pay", "Klanten in elk land", "Activeer het in Instellingen, daarna Betalingen"],
+          [
+            "iDEAL | Wero",
+            "Klanten in Nederland",
+            "Vereist eerst ten minste 100 bestellingen verwerkt met Shopify Payments"
+          ],
+          ["USD Coin (USDC)", "Klanten die in crypto betalen", "Aangeboden als aparte optie"]
+        ]
+      }
+    },
+    {
+      "heading": "Hoe werken uitbetalingen voor een winkel in Hongkong?",
+      "paragraphs": [
+        "Shopify betaalt winkels in Hongkong in HKD op elk abonnement, en HKD-uitbetalingen hebben geen kosten voor uitbetalingen in meerdere valuta's. Winkels met het Advanced-abonnement of Shopify Plus kunnen ook uitbetalingsrekeningen in andere valuta's toevoegen, waaronder USD, EUR, GBP, JPY, AUD, CAD, NZD en SGD, aangehouden bij een bank in Hongkong.",
+        "Die extra valuta's hebben wel kosten voor uitbetalingen in meerdere valuta's. Als je kosten in HKD zijn, is HKD als standaard uitbetalingsvaluta behouden de eenvoudigste keuze. Als je leveranciers in USD betaalt, vergelijk dan de uitbetalingskosten met wat je bank rekent om te wisselen."
+      ]
+    },
+    {
+      "heading": "Moet je Shopify Payments of een externe aanbieder gebruiken?",
+      "paragraphs": [
+        "Voor de meeste winkels in Hongkong is Shopify Payments de eenvoudigere keuze. Bestellingen, uitbetalingen, terugbetalingen en chargebacks zitten in één beheer, en portemonnees zoals Alipay en WeChat Pay worden vanaf hetzelfde scherm ingeschakeld.",
+        "Een externe aanbieder is zinvol wanneer je kopers een methode verwachten die Shopify Payments niet vermeldt, of wanneer je bedrijf niet in aanmerking komt. Shopify verwijst handelaren in Hongkong naar een lijst met verboden bedrijfstypen in de Servicevoorwaarden van Shopify Payments, dus controleer je categorie voordat je het afrekenproces eromheen bouwt.",
+        "Sommige aanbieders worden helemaal niet via de aanbiederskiezer ingesteld. Shopify zegt dat sommige aanbieders, waaronder regionale betaalmethoden, in plaats daarvan worden toegevoegd in het gedeelte Aanvullende betaalmethoden. Voordat je kaartbetalingen naar een andere aanbieder verplaatst, vraag Shopify en de aanbieder naar het volledige kostenplaatje, omdat het tarief van de aanbieder slechts een deel van de kosten is."
+      ]
+    },
+    {
+      "bullets": [
+        "ShipAny vermeldt SF Express, JDL, Yamato, KEX, J&T, DHL en FedEx onder haar vervoerders, met labels, tracking en afhaling.",
+        "HK Pickup voegt SF Express-afhaalpunten, EF-kluizen en winkelafhaling toe bij het afrekenen.",
+        "Lalamove biedt lokale bezorging op aanvraag, wat past bij bestellingen op dezelfde dag binnen Hongkong.",
+        "Shopify's eigen instellingen voor lokaal afhalen en lokale bezorging werken voor bestellingen die je zelf overhandigt."
+      ],
+      "heading": "Hoe verzend je bestellingen vanuit Hongkong?",
+      "paragraphs": [
+        "Shopify heeft een collectie apps voor Hongkong SAR in haar App Store, en verschillende daarvan regelen de bezorging. Je stelt je verzendzones en -tarieven in het beheer in en gebruikt daarna een app om labels te maken, afhaalpunten aan te bieden en tracking naar klanten te sturen."
+      ],
+      "subsections": [
+        {
+          "heading": "Wees bij het afrekenen eerlijk over bezorging",
+          "paragraphs": [
+            "Vermeld de vervoerder en de bezorgoptie bij het afrekenen en houd je verzendbeleid in lijn met wat de app daadwerkelijk aanbiedt. Als je naar het buitenland verzendt, zeg dan wie de invoerrechten betaalt voordat de klant betaalt, niet nadat het pakket vastzit bij de douane."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wat verandert er wanneer je aan kopers in het buitenland verkoopt?",
+      "paragraphs": [
+        "De meeste merken uit Hongkong verkopen ook aan kopers buiten Hongkong. Met Shopify Markets kun je landen groeperen, voor elk land prijzen en valuta's instellen en beslissen hoe invoerrechten worden afgehandeld.",
+        "Als je invoerrechten en invoerbelastingen bij het afrekenen wilt tonen, zegt Shopify dat elke internationale bestelling codes van het Geharmoniseerd Systeem (HS) nodig heeft, en dat elk product een land of regio van oorsprong nodig heeft. Als je verzendlabels afdrukt, moet je vervoerder ook labels met geleverd rechten betaald (DDP) ondersteunen, en mag de winkel geen gebruik maken van Shopify Fulfillment Network. Shopify rekent extra transactiekosten voor bestellingen waarbij het invoerrechten berekent, dus controleer het actuele tarief in je beheer.",
+        "Shopify's Managed Markets-dienst is alleen open voor bedrijven die gevestigd zijn in de Verenigde Staten, Canada en het Verenigd Koninkrijk. Een bedrijf in Hongkong stelt invoerrechten zelf in of gebruikt een app.",
+        "Elke bestemming heeft zijn eigen invoerregels. Lees voor EU-btw, de invoerregels van het VK en wijzigingen in de Amerikaanse de minimis onze gids over [internationaal verkopen op Shopify](/blog/sell-internationally-on-shopify)."
+      ],
+      "subsections": [
+        {
+          "heading": "Plan retouren van kopers in het buitenland",
+          "paragraphs": [
+            "Beslis vóór de lancering of kopers in het buitenland artikelen kunnen retourneren, wie de retourporto betaalt en of je eventuele door hen betaalde invoerrechten terugbetaalt. Schrijf de regel in je terugbetalingsbeleid en link ernaar vanaf productpagina's en het afrekenen. Een koper in Londen of Tokio weet dan wat hij kan verwachten voordat hij uit Hongkong bestelt, en jij hebt een duidelijk antwoord als er een geschil ontstaat."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hebben sommige van je producten extra zorg nodig in Hongkong?",
+      "paragraphs": [
+        "De Douane- en Accijnzendienst van Hongkong heft rechten op vier soorten accijnsgoederen. Dit zijn sterke drank, tabak, bepaalde koolwaterstofolie en methylalcohol. Als je catalogus een van deze bevat, lees dan de regels van de dienst voordat je ze vermeldt, omdat ze rechten en regels met zich meebrengen die gewone producten niet hebben.",
+        "Grensoverschrijdende verkoop verhoogt ook het risico op geschillen. Onze gids over [Shopify-chargebacks en fraude verminderen](/blog/reduce-shopify-chargebacks-and-fraud) behandelt bestelcontroles die helpen wanneer je ver van huis verzendt."
+      ]
+    },
+    {
+      "bullets": [
+        "Kies het juiste bedrijfstype en controleer of je gegevens overeenkomen met het handelsregister.",
+        "Koppel een HKD-betaalrekening bij een bank in Hongkong, met bank-, filiaal- en rekeningnummers in aparte velden.",
+        "Activeer Shopify Payments en schakel daarna Alipay en WeChat Pay in als je kopers ze gebruiken.",
+        "Plan een aparte kaartterminal en verwerker als je persoonlijk verkoopt met Shopify POS.",
+        "Installeer een verzendapp, stel tarieven in voor elke zone en test een label met je vervoerder.",
+        "Voeg HS-codes en land van oorsprong toe aan elk product voordat je in het buitenland verkoopt.",
+        "Stel Markets in voor elke landengroep en beslis wie de invoerrechten betaalt.",
+        "Plaats een testbestelling en daarna een terugbetaling voor elke betaalmethode die je hebt ingeschakeld.",
+        "Publiceer je terugbetalings-, verzend- en privacybeleid en link ernaar in de voettekst van de winkel.",
+        "Schrijf de retourregel voor kopers in het buitenland, inclusief wie retourporto en invoerrechten betaalt.",
+        "Controleer je producten aan de hand van de vier soorten accijnsgoederen voordat je ze vermeldt."
+      ],
+      "heading": "Een lanceringschecklist voor een Shopify-winkel in Hongkong",
+      "paragraphs": [
+        "Werk deze lijst door voordat je het wachtwoord van je winkel verwijdert. Elk item komt uit de bovenstaande stappen."
+      ],
+      "subsections": [
+        {
+          "heading": "Waar Pixel2Tech past",
+          "paragraphs": [
+            "We stellen Shopify-winkels in en bouwen ze voor merken die over grenzen heen verkopen, inclusief betalingen, verzendapps en Markets. Bekijk onze pagina [Shopify-ontwikkelingsbureau](/shopify-development-agency), onze [WordPress- en Shopify-dienst](/services/wordpress-and-shopify), of [neem contact met ons op](/contact) met je winkel-URL."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries",
+      "label": "Shopify Helpcentrum: Ondersteunde landen voor Shopify Payments"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payment-methods",
+      "label": "Shopify Helpcentrum: Betaalmethoden voor klanten met Shopify Payments in Hongkong SAR"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/requirements",
+      "label": "Shopify Helpcentrum: Vereisten voor Shopify Payments in Hongkong SAR"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payouts",
+      "label": "Shopify Helpcentrum: Uitbetalingen met Shopify Payments in Hongkong SAR"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers",
+      "label": "Shopify Helpcentrum: Externe betalingsaanbieders configureren"
+    },
+    {
+      "href": "https://apps.shopify.com/collections/apps-for-hong-kong",
+      "label": "Shopify App Store: Nuttige apps voor Hongkong SAR"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties",
+      "label": "Shopify Helpcentrum: Invoerrechten en invoerbelastingen in rekening brengen"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/requirements-and-considerations",
+      "label": "Shopify Helpcentrum: Vereisten voor Managed Markets"
+    },
+    {
+      "href": "https://www.customs.gov.hk/en/service-enforcement-information/trade-facilitation/dutiable-commodities/index.html",
+      "label": "Douane- en Accijnzendienst van Hongkong: Accijnsgoederen"
+    }
+  ],
+  "title": "Shopify Hongkong: betalingen, verzending en verkopen in het buitenland",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

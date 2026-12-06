@@ -1,0 +1,251 @@
+{
+  "cta": {
+    "body": "Inviaci l'URL del tuo negozio e i paesi in cui vuoi vendere. Controlleremo i tuoi metodi di pagamento, la configurazione delle spedizioni e le impostazioni di Markets, e ti diremo cosa correggere prima del lancio.",
+    "title": "Prepara il tuo negozio di Hong Kong a vendere all'estero"
+  },
+  "description": "Una guida Shopify Hong Kong per i brand. Configura Shopify Payments con un conto in HKD, scegli i metodi di pagamento, spedisci con corrieri locali e vendi ad acquirenti all'estero.",
+  "disclosure": "Pixel2Tech è uno studio di Lahore, in Pakistan, che lavora con clienti in tutto il mondo, inclusi Stati Uniti, Regno Unito, Canada e UE. Realizziamo e gestiamo negozi Shopify, quindi non siamo una parte neutrale. Le funzionalità Shopify riportate di seguito sono state verificate sulle pagine di assistenza ufficiali di Shopify a novembre 2026.",
+  "faqs": [
+    {
+      "a": "Sì. Shopify elenca la RAS di Hong Kong come paese supportato per Shopify Payments. Hai bisogno di un conto corrente in HKD presso una banca di Hong Kong e devi inserire i dati della tua azienda come appaiono nel registro delle imprese. Se ti registri come persona fisica senza un numero di registrazione aziendale, Shopify richiede che tu viva a Hong Kong.",
+      "q": "Shopify Payments è disponibile per un negozio Shopify a Hong Kong?"
+    },
+    {
+      "a": "Sì, tramite Shopify Payments. Entrambi sono elencati come metodi di pagamento locali per i negozi di Hong Kong, e Shopify li mostra ai clienti di qualsiasi paese. Li attivi nella sezione Pagamenti del tuo pannello di controllo. Prova ciascuno con un ordine reale e un rimborso prima del lancio, così sai come il pagamento e il rimborso appaiono al cliente.",
+      "q": "Un negozio Shopify a Hong Kong può accettare Alipay e WeChat Pay?"
+    },
+    {
+      "a": "No. Shopify afferma che Shopify Payments a Hong Kong è disponibile solo per le vendite online. Se vendi di persona con Shopify POS, hai bisogno di un terminale per carte esterno con un elaboratore di pagamenti di terze parti. Pianificalo prima di un pop-up o dell'apertura di un negozio, perché il terminale e l'elaboratore richiedono tempi propri di configurazione e test.",
+      "q": "Posso usare Shopify Payments per le vendite di persona a Hong Kong?"
+    },
+    {
+      "a": "Tramite app. La raccolta dell'App Store di Shopify per Hong Kong include app come ShipAny, che elenca SF Express tra i suoi corrieri, e HK Pickup, che aggiunge punti di ritiro SF Express e armadietti EF al checkout. Controlla la scheda di ogni app per funzionalità e prezzi attuali, e prova un'etichetta con un ordine reale prima del lancio.",
+      "q": "Shopify supporta SF Express per i negozi di Hong Kong?"
+    },
+    {
+      "a": "Al momento no. La pagina dei requisiti di Shopify afferma che un'azienda deve avere sede negli Stati Uniti, in Canada o nel Regno Unito per usare Managed Markets. Un brand di Hong Kong può comunque vendere all'estero con Markets e riscuotere i dazi al checkout, ma deve configurare da solo codici HS, paese di origine e un corriere in grado di gestire il DDP.",
+      "q": "I brand di Hong Kong possono usare Shopify Managed Markets?"
+    }
+  ],
+  "heading": "Guida a Shopify Hong Kong: pagamenti, spedizioni e vendite all'estero",
+  "internalLinks": [
+    { "label": "Agenzia di sviluppo Shopify", "to": "/shopify-development-agency" },
+    { "label": "Servizio WordPress e Shopify", "to": "/services/wordpress-and-shopify" },
+    {
+      "label": "Come vendere a livello internazionale su Shopify",
+      "to": "/blog/sell-internationally-on-shopify"
+    },
+    { "label": "Gateway di pagamento Shopify", "to": "/blog/shopify-payment-gateways-us-uk-eu" },
+    {
+      "label": "Ridurre chargeback e frodi su Shopify",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    { "label": "Contatti", "to": "/contact" }
+  ],
+  "intro": "Come i brand di Hong Kong configurano Shopify Payments, accettano Alipay e WeChat Pay, spediscono con corrieri locali e gestiscono i dazi quando vendono all'estero.",
+  "keyTakeaways": [
+    "Shopify Payments è disponibile per le aziende nella RAS di Hong Kong per le vendite online, con accrediti in HKD su un conto bancario di Hong Kong.",
+    "I negozi di Hong Kong con Shopify Payments possono accettare Visa, Mastercard, American Express, UnionPay, Apple Pay, Google Pay, Shop Pay, Alipay e WeChat Pay.",
+    "Shopify Payments a Hong Kong non funziona per le vendite di persona, quindi Shopify POS richiede un terminale per carte esterno con un altro elaboratore.",
+    "L'App Store di Shopify elenca app di spedizione per Hong Kong che si collegano a SF Express, armadietti, punti di ritiro e consegna su richiesta.",
+    "Per addebitare i dazi al checkout agli acquirenti esteri, ogni prodotto necessita di un codice HS e di un paese di origine, e Managed Markets non è offerto alle aziende con sede a Hong Kong."
+  ],
+  "keywords": [
+    "shopify hong kong",
+    "shopify payments hong kong",
+    "shopify store hong kong",
+    "hong kong ecommerce shipping",
+    "alipay wechat pay shopify",
+    "sell abroad from hong kong"
+  ],
+  "kind": "article",
+  "nav": "Shopify Hong Kong: pagamenti e spedizioni",
+  "path": "/blog/shopify-hong-kong-payments-shipping",
+  "sections": [
+    {
+      "definition": "Shopify Payments è l'elaboratore di pagamenti di Shopify. Un'azienda di Hong Kong può usarlo per accettare pagamenti con carta, portafogli digitali e alcuni metodi locali al checkout e ricevere pagamenti in HKD.",
+      "heading": "Come funziona la configurazione di Shopify Hong Kong per un brand locale?",
+      "paragraphs": [
+        "Per un negozio Shopify a Hong Kong, la configurazione abituale prevede Shopify Payments per il checkout, un conto bancario in HKD per gli accrediti e un'app di spedizione per i corrieri locali. Shopify Payments a Hong Kong accetta i principali circuiti di carte, incluso UnionPay, oltre a Apple Pay, Google Pay, Shop Pay, Alipay e WeChat Pay. La vendita all'estero dipende poi da Markets, dalle valute e da come gestisci i dazi per ciascun paese.",
+        "Questa guida illustra ogni parte nell'ordine in cui la configuri. Copre ciò che Shopify documenta oggi per Hong Kong e indica i punti in cui avrai bisogno di un'app o di un fornitore esterno."
+      ]
+    },
+    {
+      "bullets": [
+        "Un conto corrente presso una banca di Hong Kong, in HKD, intestato alla stessa persona fisica o giuridica dell'azienda.",
+        "Niente conti di risparmio, conti multivaluta o servizi di trasferimento di denaro, che Shopify non supporta per gli accrediti.",
+        "Codice banca, codice filiale e numero di conto inseriti in campi separati, non come un'unica stringa combinata.",
+        "Un numero di documento d'identità personale per il rappresentante del conto, ad esempio un HKID, anche quando ti registri con un BRN.",
+        "Il nome della tua azienda in inglese o in cinese, inserito come appare sui tuoi documenti."
+      ],
+      "callout": {
+        "body": "Shopify afferma che Shopify Payments a Hong Kong è solo per le vendite online. Se vendi anche in un pop-up o in un negozio con Shopify POS, prevedi un terminale per carte esterno e un elaboratore di terze parti per quelle vendite di persona.",
+        "title": "Solo online"
+      },
+      "heading": "La tua azienda può usare Shopify Payments a Hong Kong?",
+      "paragraphs": [
+        "Shopify elenca la RAS di Hong Kong tra i paesi supportati per Shopify Payments. Durante la configurazione scegli un tipo di azienda, e questa scelta determina quali dati Shopify ti chiede.",
+        "Se non hai un numero di registrazione aziendale (Business Registration Number), ti registri come persona fisica, e Shopify afferma che le persone fisiche devono vivere a Hong Kong. Per una ditta individuale, una società di persone, una società di capitali o un'organizzazione senza scopo di lucro non è necessario che il titolare viva a Hong Kong, ma l'azienda deve essere registrata lì e avere un indirizzo commerciale a Hong Kong. Shopify verifica i tuoi dati nel registro delle imprese di Hong Kong, quindi inserisci il nome registrato esattamente come appare, incluse maiuscole, minuscole e punteggiatura."
+      ]
+    },
+    {
+      "bullets": [
+        "FPS, PayMe e Octopus non sono nell'elenco Shopify dei metodi Shopify Payments per Hong Kong. Se i tuoi acquirenti li richiedono, controlla i fornitori di terze parti mostrati nel tuo pannello di controllo.",
+        "Shopify filtra i fornitori di terze parti in base all'indirizzo del negozio in Impostazioni, poi Generali, quindi imposta il tuo indirizzo prima di cercare un fornitore.",
+        "Mostra solo i loghi dei metodi di pagamento che hai attivato. La nostra guida ai [gateway di pagamento Shopify](/blog/shopify-payment-gateways-us-uk-eu) spiega come gateway e commissioni si combinano tra loro."
+      ],
+      "heading": "Quali metodi di pagamento possono usare gli acquirenti di Hong Kong e dell'estero?",
+      "paragraphs": [
+        "I pagamenti con carta si attivano quando attivi Shopify Payments. I metodi di pagamento locali devono essere attivati nella sezione Pagamenti del pannello di controllo, e Shopify li mostra in base al paese del cliente, non a quello del tuo negozio.",
+        "Quest'ultima regola è importante per un brand che vende all'estero. Alipay e WeChat Pay sono elencati per i clienti di qualsiasi paese, quindi un acquirente fuori da Hong Kong può comunque vederli."
+      ],
+      "table": {
+        "caption": "Metodi di pagamento con Shopify Payments nella RAS di Hong Kong, come elencati da Shopify a novembre 2026",
+        "headers": ["Metodo", "Chi può usarlo", "Note"],
+        "rows": [
+          [
+            "Visa, Mastercard, American Express, UnionPay",
+            "Tutti i clienti",
+            "Attivati quando Shopify Payments è attivo"
+          ],
+          ["Apple Pay, Google Pay, Shop Pay", "Tutti i clienti", "Pulsanti di checkout accelerato"],
+          ["Alipay", "Clienti di qualsiasi paese", "Attivalo in Impostazioni, poi Pagamenti"],
+          ["WeChat Pay", "Clienti di qualsiasi paese", "Attivalo in Impostazioni, poi Pagamenti"],
+          [
+            "iDEAL | Wero",
+            "Clienti nei Paesi Bassi",
+            "Richiede prima almeno 100 ordini elaborati con Shopify Payments"
+          ],
+          ["USD Coin (USDC)", "Clienti che pagano in criptovaluta", "Offerto come opzione separata"]
+        ]
+      }
+    },
+    {
+      "heading": "Come funzionano gli accrediti per un negozio di Hong Kong?",
+      "paragraphs": [
+        "Shopify paga i negozi di Hong Kong in HKD con ogni piano, e gli accrediti in HKD non comportano alcuna commissione per accrediti multivaluta. I negozi con piano Advanced o Shopify Plus possono anche aggiungere conti di accredito in altre valute, inclusi USD, EUR, GBP, JPY, AUD, CAD, NZD e SGD, detenuti presso una banca di Hong Kong.",
+        "Quelle valute aggiuntive comportano una commissione per accrediti multivaluta. Se i tuoi costi sono in HKD, mantenere HKD come valuta di accredito predefinita è la scelta più semplice. Se paghi i fornitori in USD, confronta la commissione di accredito con quanto la tua banca addebita per la conversione."
+      ]
+    },
+    {
+      "heading": "Conviene usare Shopify Payments o un fornitore di terze parti?",
+      "paragraphs": [
+        "Per la maggior parte dei negozi di Hong Kong, Shopify Payments è la scelta più semplice. Ordini, accrediti, rimborsi e chargeback sono in un unico pannello di controllo, e portafogli come Alipay e WeChat Pay si attivano dalla stessa schermata.",
+        "Un fornitore di terze parti ha senso quando i tuoi acquirenti si aspettano un metodo che Shopify Payments non elenca, o quando la tua azienda non è idonea. Shopify rimanda i commercianti di Hong Kong a un elenco di tipi di attività vietati nei suoi Termini di servizio di Shopify Payments, quindi controlla la tua categoria prima di costruire il checkout intorno a esso.",
+        "Alcuni fornitori non si configurano affatto tramite il selettore dei fornitori. Shopify afferma che alcuni fornitori, inclusi i metodi di pagamento regionali, si aggiungono invece nella sezione Metodi di pagamento aggiuntivi. Prima di spostare i pagamenti con carta a un altro fornitore, chiedi a Shopify e al fornitore il quadro completo delle commissioni, perché la tariffa del fornitore è solo una parte del costo."
+      ]
+    },
+    {
+      "bullets": [
+        "ShipAny elenca SF Express, JDL, Yamato, KEX, J&T, DHL e FedEx tra i suoi corrieri, con etichette, tracciamento e ritiro.",
+        "HK Pickup aggiunge punti di ritiro SF Express, armadietti EF e ritiro in negozio al checkout.",
+        "Lalamove offre consegna locale su richiesta, adatta agli ordini in giornata all'interno di Hong Kong.",
+        "Le impostazioni di ritiro locale e consegna locale di Shopify funzionano per gli ordini che consegni personalmente."
+      ],
+      "heading": "Come spedisci gli ordini da Hong Kong?",
+      "paragraphs": [
+        "Shopify mantiene una raccolta di app per la RAS di Hong Kong nel suo App Store, e diverse di esse gestiscono la consegna. Imposti le zone e le tariffe di spedizione nel pannello di controllo, poi usi un'app per creare etichette, offrire punti di ritiro e inviare il tracciamento ai clienti."
+      ],
+      "subsections": [
+        {
+          "heading": "Sii trasparente al checkout sulla consegna",
+          "paragraphs": [
+            "Indica il corriere e l'opzione di consegna al checkout, e mantieni la tua politica di spedizione in linea con ciò che l'app offre effettivamente. Se spedisci all'estero, indica chi paga i dazi di importazione prima che il cliente paghi, non dopo che il pacco è bloccato in dogana."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cosa cambia quando vendi ad acquirenti all'estero?",
+      "paragraphs": [
+        "La maggior parte dei brand di Hong Kong vende anche ad acquirenti fuori da Hong Kong. Shopify Markets ti permette di raggruppare i paesi, impostare prezzi e valute per ciascuno e decidere come vengono gestiti i dazi.",
+        "Se vuoi mostrare dazi e imposte di importazione al checkout, Shopify afferma che ogni ordine internazionale necessita dei codici del Sistema Armonizzato (HS), e ogni prodotto necessita di un paese o regione di origine. Se stampi le etichette di spedizione, il tuo corriere deve anche supportare le etichette delivered duty paid (DDP), e il negozio non può usare Shopify Fulfillment Network. Shopify addebita una commissione di transazione aggiuntiva sugli ordini per i quali calcola i dazi, quindi controlla la tariffa attuale nel tuo pannello di controllo.",
+        "Il servizio Managed Markets di Shopify è aperto solo alle aziende con sede negli Stati Uniti, in Canada e nel Regno Unito. Un'azienda di Hong Kong configura i dazi da sola o usa un'app.",
+        "Ogni destinazione ha le proprie regole di importazione. Per l'IVA UE, le regole di importazione del Regno Unito e le modifiche al de minimis negli Stati Uniti, leggi la nostra guida su [come vendere a livello internazionale su Shopify](/blog/sell-internationally-on-shopify)."
+      ],
+      "subsections": [
+        {
+          "heading": "Pianifica i resi dagli acquirenti esteri",
+          "paragraphs": [
+            "Decidi prima del lancio se gli acquirenti esteri possono restituire gli articoli, chi paga le spese di spedizione del reso e se rimborsi eventuali dazi pagati. Scrivi la regola nella tua politica di rimborso e collegala dalle pagine prodotto e dal checkout. Un acquirente a Londra o a Tokyo saprà così cosa aspettarsi prima di ordinare da Hong Kong, e tu avrai una risposta chiara se nasce una controversia."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Alcuni tuoi prodotti richiedono attenzioni particolari a Hong Kong?",
+      "paragraphs": [
+        "Il Dipartimento delle Dogane e delle Accise di Hong Kong riscuote dazi su quattro tipi di merci soggette a dazio. Si tratta di liquori, tabacco, alcuni oli di idrocarburi e alcol metilico. Se il tuo catalogo include uno di questi, leggi le regole del dipartimento prima di metterli in vendita, perché comportano dazi e regole che i prodotti ordinari non hanno.",
+        "Le vendite transfrontaliere aumentano anche il rischio di controversie. La nostra guida su [ridurre chargeback e frodi su Shopify](/blog/reduce-shopify-chargebacks-and-fraud) copre i controlli sugli ordini che aiutano quando spedisci lontano da casa."
+      ]
+    },
+    {
+      "bullets": [
+        "Scegli il tipo di azienda corretto e verifica che i tuoi dati corrispondano al registro delle imprese.",
+        "Collega un conto corrente in HKD presso una banca di Hong Kong, con numeri di banca, filiale e conto in campi separati.",
+        "Attiva Shopify Payments, poi attiva Alipay e WeChat Pay se i tuoi acquirenti li usano.",
+        "Prevedi un terminale per carte e un elaboratore separati se vendi di persona con Shopify POS.",
+        "Installa un'app di spedizione, imposta le tariffe per ogni zona e prova un'etichetta con il tuo corriere.",
+        "Aggiungi codici HS e paese di origine a ogni prodotto prima di vendere all'estero.",
+        "Configura Markets per ogni gruppo di paesi e decidi chi paga i dazi.",
+        "Effettua un ordine di prova, poi un rimborso, per ogni metodo di pagamento attivato.",
+        "Pubblica le tue politiche di rimborso, spedizione e privacy, e collegale nel footer del negozio.",
+        "Scrivi la regola sui resi per gli acquirenti esteri, incluso chi paga le spese di spedizione del reso e i dazi.",
+        "Verifica i tuoi prodotti rispetto ai quattro tipi di merci soggette a dazio prima di metterli in vendita."
+      ],
+      "heading": "Una checklist di lancio per un negozio Shopify a Hong Kong",
+      "paragraphs": [
+        "Completa questo elenco prima di rimuovere la password dal tuo negozio. Ogni voce proviene dai passaggi precedenti."
+      ],
+      "subsections": [
+        {
+          "heading": "Dove si inserisce Pixel2Tech",
+          "paragraphs": [
+            "Configuriamo e realizziamo negozi Shopify per brand che vendono oltre confine, inclusi pagamenti, app di spedizione e Markets. Vedi la nostra pagina [agenzia di sviluppo Shopify](/shopify-development-agency), il nostro [servizio WordPress e Shopify](/services/wordpress-and-shopify), o [contattaci](/contact) con l'URL del tuo negozio."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries",
+      "label": "Centro assistenza Shopify: Paesi supportati per Shopify Payments"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payment-methods",
+      "label": "Centro assistenza Shopify: Metodi di pagamento dei clienti con Shopify Payments nella RAS di Hong Kong"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/requirements",
+      "label": "Centro assistenza Shopify: Requisiti per Shopify Payments nella RAS di Hong Kong"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payouts",
+      "label": "Centro assistenza Shopify: Accrediti con Shopify Payments nella RAS di Hong Kong"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers",
+      "label": "Centro assistenza Shopify: Configurazione dei fornitori di pagamento di terze parti"
+    },
+    {
+      "href": "https://apps.shopify.com/collections/apps-for-hong-kong",
+      "label": "Shopify App Store: App utili per la RAS di Hong Kong"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties",
+      "label": "Centro assistenza Shopify: Addebito di dazi e imposte di importazione"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/requirements-and-considerations",
+      "label": "Centro assistenza Shopify: Requisiti di Managed Markets"
+    },
+    {
+      "href": "https://www.customs.gov.hk/en/service-enforcement-information/trade-facilitation/dutiable-commodities/index.html",
+      "label": "Dipartimento delle Dogane e delle Accise di Hong Kong: Merci soggette a dazio"
+    }
+  ],
+  "title": "Shopify Hong Kong: pagamenti, spedizioni e vendite all'estero",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

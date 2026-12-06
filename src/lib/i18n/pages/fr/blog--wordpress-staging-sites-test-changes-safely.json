@@ -1,0 +1,100 @@
+{
+  "cta": {
+    "body": "Pixel2Tech crée et maintient des sites WordPress avec préproduction, sauvegardes et tests soigneux, pour que les modifications améliorent le site au lieu de le casser. Si les mises à jour vous semblent risquées sur votre site, une routine de préproduction est le premier système à mettre en place.",
+    "title": "Testez les modifications en toute sécurité avant leur mise en ligne"
+  },
+  "description": "Un site de préproduction WordPress est une copie privée où vous testez les modifications en toute sécurité. Découvrez comment fonctionne la préproduction, quoi tester et comment mettre les modifications en ligne.",
+  "faqs": [
+    {
+      "a": "Un site de préproduction est une copie privée de votre site WordPress en ligne, avec le même thème, les mêmes extensions, pages et contenus, stockée là où seule votre équipe peut l'ouvrir. Les modifications y sont testées d'abord, pour que les problèmes soient trouvés en privé plutôt que devant les clients.",
+      "q": "Qu'est-ce qu'un site de préproduction WordPress ?"
+    },
+    {
+      "a": "La plupart des bons hébergeurs WordPress proposent un bouton de préproduction dans leur tableau de bord. Si le vôtre ne le fait pas, une extension de préproduction peut créer une copie, ou un développeur peut en configurer un sur un sous-domaine privé. Demandez à votre hébergeur quelles options de préproduction votre offre inclut.",
+      "q": "Mon hébergeur WordPress inclut-il la préproduction ?"
+    },
+    {
+      "a": "Non. Les petites corrections de texte et les mises à jour simples de contenu peuvent être faites en ligne en toute sécurité. Les changements de thème, les mises à jour majeures d'extensions, les nouvelles fonctionnalités et les refontes doivent toujours passer d'abord par la préproduction, car ce sont les modifications les plus susceptibles de casser une page, un formulaire ou une vente.",
+      "q": "Chaque modification doit-elle passer par la préproduction ?"
+    },
+    {
+      "a": "Testez les actions que les clients effectuent, pas seulement si la page d'accueil se charge. Soumettez les formulaires, cherchez sur le site, vérifiez les menus et les boutons sur un téléphone et, pour une boutique, testez le panier et le paiement. Comparez la préproduction et le site en ligne, côte à côte, et vérifiez la vitesse et l'apparence sur les pages clés.",
+      "q": "Que dois-je tester sur un site de préproduction ?"
+    }
+  ],
+  "heading": "Sites de préproduction WordPress : testez les modifications en toute sécurité avant leur mise en ligne",
+  "internalLinks": [
+    {
+      "label": "Mises à jour d'extensions WordPress sans casser votre site : une routine hebdomadaire sûre",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "Bases de la sécurité WordPress pour les chefs d'entreprise : une liste de contrôle qui prend une heure",
+      "to": "/blog/wordpress-security-basics-business-owners"
+    }
+  ],
+  "intro": "Un site de préproduction WordPress est une copie privée où vous testez les modifications en toute sécurité. Découvrez comment fonctionne la préproduction, quoi tester et comment mettre les modifications en ligne.",
+  "keyTakeaways": [
+    "Un site de préproduction est une copie privée de votre site en ligne, séparée du site web public, où les modifications peuvent être testées sans risque.",
+    "Testez toujours les changements de thème, les mises à jour majeures d'extensions et les nouvelles fonctionnalités d'abord en préproduction, car ce sont les modifications les plus susceptibles de casser une page.",
+    "Gardez la préproduction et le site en ligne synchronisés, pour qu'un test en préproduction signifie la même chose sur le site en ligne.",
+    "Testez les actions que les clients effectuent, comme les formulaires, le paiement et la recherche, pas seulement si la page d'accueil se charge.",
+    "Mettez les modifications en ligne uniquement après une vérification finale, et gardez une sauvegarde récente prête au cas où une modification en ligne devrait encore être annulée rapidement."
+  ],
+  "keywords": [
+    "wordpress staging site",
+    "test wordpress changes safely",
+    "wordpress staging explained",
+    "staging site before going live",
+    "Pixel2Tech wordpress shopify"
+  ],
+  "kind": "article",
+  "nav": "Sites de préproduction WordPress : testez les modifications en toute sécurité avant leur mise en ligne",
+  "path": "/blog/wordpress-staging-sites-test-changes-safely",
+  "sections": [
+    {
+      "heading": "Ce qu'est un site de préproduction, en termes simples",
+      "paragraphs": [
+        "Un site de préproduction WordPress est une copie privée de votre site web où vous pouvez tester les modifications en toute sécurité avant leur mise en ligne. Les changements de thème, les mises à jour d'extensions, les nouvelles pages et les refontes peuvent tous casser un site en ligne, et un site de préproduction vous permet de trouver ces problèmes en privé, là où les clients ne les voient jamais. Si vous modifiez votre site web sans préproduction, chaque test se fait devant vos clients. Un site de préproduction transforme ce risque en routine : copier, tester, corriger, puis publier.",
+        "Un site de préproduction est une copie exacte de votre site WordPress en ligne, stockée dans un endroit privé que seule votre équipe peut ouvrir. Il a le même thème, les mêmes extensions, les mêmes pages et le même contenu que le site en ligne, mais il n'est pas visible pour les clients ni pour les moteurs de recherche. Quand vous modifiez quelque chose en préproduction, le site en ligne reste exactement tel qu'il est.",
+        "La plupart des bons hébergeurs WordPress proposent un bouton de préproduction dans leur tableau de bord. Un clic crée la copie, et un clic renvoie les modifications approuvées vers le site en ligne. Si votre hébergeur ne propose pas la préproduction, une extension peut créer une copie de préproduction à la place, ou votre développeur peut en configurer une sur un sous-domaine privé. La méthode compte moins que l'habitude : aucune modification risquée ne va directement sur le site en ligne.",
+        "La préproduction n'est pas une sauvegarde, et une sauvegarde n'est pas la préproduction. Une sauvegarde est une copie enregistrée que vous restaurez après qu'un problème survient. La préproduction est un endroit où vous empêchez les problèmes de survenir dès le départ. Utilisez les deux, car ils résolvent des problèmes différents. Pour une routine de mise à jour sûre qui se marie bien avec la préproduction, lisez [Mises à jour d'extensions WordPress : une routine hebdomadaire sûre](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Quelles modifications appartiennent d'abord à la préproduction",
+      "paragraphs": [
+        "Toutes les modifications n'ont pas besoin de préproduction. Corriger une faute de frappe ou changer un numéro de téléphone peut se faire en ligne en toute sécurité. Tout ce qui est plus important appartient d'abord à la préproduction. La règle la plus claire est celle-ci : si la modification pourrait casser une page, un formulaire ou une vente, testez-la en préproduction.",
+        "Les changements de thème appartiennent toujours à la préproduction, car un thème touche chaque page du site. Un nouveau thème, une mise à jour de thème ou un changement des réglages du thème peut déplacer les mises en page, masquer des sections ou casser les menus à des endroits inattendus. Les mises à jour majeures d'extensions y appartiennent aussi, surtout pour les extensions qui gèrent les formulaires, le paiement, les réservations ou les adhésions. Les nouvelles fonctionnalités, comme un nouveau formulaire de réservation ou une page de service repensée, doivent être créées et testées en préproduction avant que les clients ne les découvrent.",
+        "Une refonte est le plus gros travail de préproduction de tous. Créez le nouveau design en préproduction, testez-le entièrement, et seulement ensuite mettez-le en ligne. Une entreprise dans le New Jersey ou à Singapore ne devrait jamais découvrir que son nouveau site web est cassé par la plainte d'un client. La préproduction vous donne le temps de repérer les problèmes vous-même."
+      ]
+    },
+    {
+      "heading": "Gardez la préproduction et le site en ligne synchronisés",
+      "paragraphs": [
+        "Un site de préproduction n'est utile que s'il correspond au site en ligne. Si la préproduction date de plusieurs mois, un test là-bas prouve peu de chose, car le site en ligne a changé depuis la copie. Actualisez régulièrement la copie de préproduction, surtout avant un test important. La plupart des hébergeurs vous permettent d'actualiser la préproduction depuis le site en ligne en un clic, ce qui écrase l'ancienne copie par une nouvelle.",
+        "Soyez prudent aussi dans l'autre sens. Les modifications faites en préproduction n'atteignent le site en ligne que lorsque vous les publiez. Si quelqu'un modifie une page sur le site en ligne pendant que vous testez en préproduction, cette modification en ligne peut être perdue quand vous publierez. Convenez d'une règle simple avec votre équipe : pendant que le travail en préproduction est en cours, personne ne modifie le site en ligne sans prévenir la personne qui fait le travail de préproduction.",
+        "Gardez aussi les deux sites clairement étiquetés. Un site de préproduction doit afficher une bannière claire ou une couleur d'administration différente, pour que personne ne le confonde avec le site en ligne. Modifier le mauvais site est une erreur courante, et une étiquette claire l'empêche."
+      ]
+    },
+    {
+      "heading": "Testez ce que les clients font réellement",
+      "paragraphs": [
+        "Un test de préproduction qui ne vérifie que la page d'accueil n'est pas un vrai test. Testez les actions que vos clients effectuent. Soumettez le formulaire de contact et confirmez que le message de confirmation apparaît. Cherchez sur le site un terme qu'un vrai client utiliserait. Ouvrez le site sur un téléphone et vérifiez le menu, les boutons et les formulaires. Pour une boutique, ajoutez un produit au panier, atteignez la page de paiement et confirmez que les options de paiement apparaissent comme prévu.",
+        "Vérifiez aussi la vitesse et l'apparence sur une ou deux pages clés. Une modification peut ralentir une page, déplacer une mise en page ou masquer une section qui était visible auparavant. Comparez la préproduction et le site en ligne, côte à côte, sur un téléphone et sur un ordinateur. Si quelque chose semble différent, trouvez pourquoi avant de publier.",
+        "Testez avec le même contenu que les clients verront. Un formulaire qui fonctionne avec un court message de test peut échouer avec un long message réel. Une page qui semble bien avec deux lignes de texte peut casser avec un paragraphe complet. Utilisez des exemples réels chaque fois que possible, et demandez à une autre personne de l'équipe de tester aussi, car des yeux frais repèrent les problèmes que le créateur a cessé de voir."
+      ]
+    },
+    {
+      "heading": "Mettez en ligne avec soin, avec une sauvegarde prête",
+      "paragraphs": [
+        "Publier de la préproduction vers le site en ligne est la dernière étape, et elle mérite le même soin que le test. Choisissez un moment calme, comme tôt le matin, plutôt que le milieu d'une journée chargée ou juste avant une campagne. Faites une sauvegarde récente du site en ligne avant de publier, pour qu'une restauration rapide soit possible si quelque chose tourne mal.",
+        "Après la publication, testez à nouveau le site en ligne, avec les mêmes vérifications que vous avez faites en préproduction. Confirmez que la page d'accueil, les pages modifiées, les formulaires et le paiement fonctionnent tous. Gardez la copie de préproduction quelques jours après la publication, pour pouvoir la comparer au site en ligne si un problème apparaît plus tard. Si quelque chose tourne mal, restez calme, restaurez la sauvegarde et résolvez le problème en préproduction avant de réessayer.",
+        "Écrivez une courte note après chaque publication : ce qui a changé, quand cela a été mis en ligne et qui l'a publié. Cette note prend une minute et fait gagner des heures plus tard, quand quelqu'un demande quand une page a changé ou pourquoi une fonctionnalité est apparue. Au fil du temps, les notes deviennent un historique simple du site, et un registre utile quand un problème doit être retracé."
+      ]
+    }
+  ],
+  "title": "Sites de préproduction WordPress : testez les modifications en toute sécurité",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
