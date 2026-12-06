@@ -1,0 +1,260 @@
+{
+  "cta": {
+    "body": "Possiamo occuparci noi degli aggiornamenti, dei backup, del monitoraggio e delle piccole correzioni, con un piano di assistenza scritto e un report mensile.",
+    "title": "Mantieni il tuo sito aggiornato, con backup e sicuro"
+  },
+  "description": "La manutenzione di un sito web costa tra 50 e 800 $ al mese per la maggior parte dei siti delle piccole imprese. Scopri cosa coprono i piani di assistenza, cosa determina il prezzo e come scegliere.",
+  "disclosure": "Pixel2Tech è uno studio a Lahore, in Pakistan, che lavora con clienti negli Stati Uniti, nel Regno Unito, in Canada e nell'UE, e offre i servizi di manutenzione e assistenza per siti web di cui si parla qui.",
+  "faqs": [
+    {
+      "a": "Per la maggior parte dei siti delle piccole imprese, un piano di assistenza costa tra 50 e 200 $ al mese, secondo la guida 2026 di WP Mantis. I negozi online e i siti con abbonamento costano diverse centinaia di dollari al mese, perché pagamenti e account richiedono un'attenzione maggiore. Hosting, domini e licenze premium di solito si fatturano separatamente, quindi il costo totale di gestione è superiore alla sola quota del piano.",
+      "q": "Quanto costa la manutenzione di un sito web al mese?"
+    },
+    {
+      "a": "Un piano di assistenza tipico copre gli aggiornamenti di core, tema e plugin con test, backup automatici esterni, monitoraggio dell'uptime, scansioni di sicurezza, piccole modifiche ai contenuti e un report mensile. Hosting, rinnovo del dominio e licenze dei plugin premium sono spesso separati. Chiedi sempre l'elenco dei servizi inclusi per iscritto, perché la parola manutenzione significa cose diverse per fornitori diversi.",
+      "q": "Cosa include un piano di assistenza per siti web?"
+    },
+    {
+      "a": "La manutenzione di WordPress si colloca negli stessi intervalli degli altri siti delle piccole imprese: tra 50 e 200 $ al mese per un piano di assistenza, secondo la guida 2026 di WP Mantis. WordPress richiede più lavoro pratico rispetto a un costruttore ospitato, perché core, tema e plugin si aggiornano separatamente e possono entrare in conflitto. Prevedi separatamente l'hosting WordPress gestito (da 30 a oltre 300 $ al mese) e i plugin premium come Elementor Pro (59–399 $ all'anno).",
+      "q": "Quanto costa la manutenzione di WordPress?"
+    },
+    {
+      "a": "Sì, ma di solito basta un piano base. Un sito che non cambia mai ha comunque bisogno di aggiornamenti, backup e monitoraggio, perché il software invecchia e compaiono vulnerabilità, che tu modifichi i contenuti o no. I piani pubblicati più economici — per esempio GoWP tra 39 e 99 $ per sito al mese (we.inc, settembre 2026) — coprono esattamente questa base: aggiornamenti, backup e sicurezza, senza ore di modifica che non useresti.",
+      "q": "Ho bisogno di un piano di manutenzione se il mio sito cambia raramente?"
+    },
+    {
+      "a": "All'inizio nulla di visibile, ed è proprio questo il problema. Gli aggiornamenti si accumulano, i backup restano non testati, e una vulnerabilità di un plugin o un modulo rotto possono passare inosservati per settimane. Quando qualcosa si rompe — un attacco hacker, un aggiornamento fallito, un pagamento che smette di funzionare — la riparazione è urgente, viene fatturata a ore a 100–300 $ (DEV.to, sondaggi 2026), e arriva con il tempo di inattività e le richieste perse che un piano avrebbe evitato.",
+      "q": "Cosa succede se salto la manutenzione del sito web?"
+    },
+    {
+      "a": "Di solito no. La maggior parte dei piani di assistenza copre il lavoro — aggiornamenti, backup, monitoraggio e correzioni — mentre hosting, nome di dominio e certificati SSL vengono fatturati separatamente dall'host o dal registrar. Alcuni fornitori includono l'hosting nel piano, quindi controlla il preventivo: l'hosting condiviso costa da 3 a 15 $ al mese, l'hosting VPS o cloud da 20 a 100 $ al mese, e l'hosting WordPress gestito da 30 a oltre 300 $ al mese (DEV.to, sondaggi 2026).",
+      "q": "L'hosting è incluso in un piano di assistenza per siti web?"
+    }
+  ],
+  "heading": "Costo di manutenzione di un sito web: cosa preventivare e cosa coprono i piani di assistenza (2026)",
+  "internalLinks": [
+    { "label": "Servizi di sviluppo web", "to": "/services/website-development" },
+    {
+      "label": "Costo di sviluppo web — il prezzo di costruzione",
+      "to": "/blog/website-development-cost"
+    },
+    {
+      "label": "Attività mensili di manutenzione WordPress",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "La manutenzione di un sito web costa tra 50 e 800 $ al mese per la maggior parte dei siti delle piccole imprese. Scopri cosa coprono i piani di assistenza, cosa determina il prezzo e come scegliere.",
+  "keyTakeaways": [
+    "La maggior parte dei siti delle piccole imprese costa tra 50 e 200 $ al mese per un piano di assistenza, secondo la guida 2026 di WP Mantis; negozi e siti con abbonamento costano diverse centinaia di dollari al mese.",
+    "Un piano di assistenza copre aggiornamenti, backup esterni, monitoraggio di uptime e sicurezza, piccole correzioni e un report mensile; hosting, domini e licenze premium di solito si fatturano separatamente.",
+    "I piani di assistenza pubblicati a settembre 2026 andavano da 39 a 599 $ al mese (GoWP, WP Buffs e FatLab, via we.inc): confronta ciò che è realmente incluso, non solo il prezzo.",
+    "Questa guida copre solo i costi ricorrenti; il prezzo unico di costruzione è una questione separata, trattata nella nostra guida al costo di sviluppo web.",
+    "Scegli un piano con ambito scritto, aggiornamenti testati, backup esterni e report mensile, e mantieni la proprietà del tuo dominio, del tuo hosting e dei tuoi account."
+  ],
+  "keywords": [
+    "quanto costa mantenere un sito web",
+    "manutenzione sito web costo",
+    "costo manutenzione sito web al mese",
+    "quanto costa la manutenzione di un sito WordPress",
+    "piano di manutenzione sito web prezzi",
+    "manutenzione sito web piccole imprese"
+  ],
+  "kind": "article",
+  "nav": "Costo di manutenzione del sito",
+  "path": "/blog/website-maintenance-cost",
+  "sections": [
+    {
+      "definition": "La manutenzione di un sito web è il lavoro ricorrente che mantiene un sito pubblicato aggiornato, con backup, sicuro e funzionante dopo il lancio: è un costo ricorrente, non parte del prezzo unico di costruzione.",
+      "heading": "Cosa significa davvero la manutenzione di un sito web",
+      "paragraphs": [
+        "Un sito web non è mai davvero finito. Il giorno del lancio è l'inizio dei costi ricorrenti, non la loro fine. Il software deve essere aggiornato, i backup devono essere fatti, i moduli e le pagine di pagamento devono essere controllati, e le piccole cose si rompono in silenzio in background. La manutenzione è il lavoro regolare che individua questi problemi quando sono ancora piccoli: applicare gli aggiornamenti, verificare che nulla si sia rotto, conservare una copia del sito in un luogo sicuro, monitorare uptime e problemi di sicurezza, e correggere i piccoli difetti che compaiono mese dopo mese.",
+        "Prima di parlare di soldi, aiuta tracciare una linea chiara. Il prezzo per costruire un sito web si paga una volta, quando il sito viene progettato e sviluppato. Il prezzo per farlo funzionare si paga ogni mese o ogni anno, finché il sito esiste. La nostra guida su [quanto costa costruire un sito web](/blog/website-development-cost) copre la prima domanda; questa guida copre la seconda. Le due vengono spesso confuse nei preventivi, quindi quando un prezzo sembra sorprendentemente basso, verifica se è il prezzo di costruzione, il costo mensile di gestione, o entrambi insieme.",
+        "Questa guida è scritta per i titolari di piccole imprese con un sito vetrina, un sito WordPress o un piccolo negozio online, negli Stati Uniti, nel Regno Unito, in Canada, nell'UE e nel Golfo. Ogni cifra è un intervallo di mercato pubblicato in una guida o in un sondaggio del 2026, con la fonte indicata e consultato a dicembre 2026. Pixel2Tech non pubblica alcun listino prezzi, quindi nulla di quanto scritto qui è un prezzo di Pixel2Tech: gli intervalli mostrano ciò che chiede il mercato, così puoi giudicare qualsiasi preventivo confrontandolo con essi."
+      ]
+    },
+    {
+      "heading": "Quanto costa la manutenzione di un sito web nel 2026?",
+      "paragraphs": [
+        "Per la maggior parte dei siti delle piccole imprese, un piano di assistenza costa tra 50 e 200 $ al mese, secondo la guida 2026 di WP Mantis sul costo di manutenzione dei siti web. È l'intervallo abituale per un sito vetrina seguito da un freelance o da una piccola agenzia. I negozi online e i siti con abbonamento costano di più: WP Mantis li colloca a diverse centinaia di dollari al mese, perché pagamenti, account e magazzino richiedono una vigilanza più attenta e correzioni più rapide quando qualcosa si guasta.",
+        "La quota mensile del piano è solo una parte del totale. Un sito paga anche l'hosting, il nome di dominio, un certificato SSL e gli eventuali plugin o temi premium che usa, e queste fatture arrivano separatamente, a meno che un piano non le includa espressamente. Per questo due preventivi per lo stesso sito possono sembrare molto diversi: uno può includere hosting e licenze, l'altro no. Chiedi sempre cosa è compreso nella cifra mensile prima di confrontare due prezzi.",
+        "All'estremità superiore del mercato, le cifre crescono rapidamente. La rassegna 2026 di DEV.to sulle indagini dei prezzi delle agenzie riporta abbonamenti mensili a tariffa fissa da 199 a 3.000 $ al mese, abbonamenti basati sul valore o con SLA da 5.000 a oltre 50.000 $ al mese, e tariffe orarie da 100 a 300 $. Queste cifre appartengono a siti più grandi, applicazioni web e aziende che necessitano tempi di risposta garantiti, non a un tipico sito aziendale di cinque pagine. La domanda utile non è quanto costa il piano più economico o il più caro, ma in quale fascia si colloca davvero il tuo sito."
+      ]
+    },
+    {
+      "bullets": [
+        "Aggiornamenti di core, tema e plugin, verificati dopo l'applicazione",
+        "Backup automatici archiviati fuori sede, con ripristini testati",
+        "Monitoraggio dell'uptime e intervento quando il sito va giù",
+        "Scansioni di sicurezza, controlli anti-malware e pulizia dei file compromessi",
+        "Piccole modifiche ai contenuti, come testi, foto e orari di apertura",
+        "Controlli delle prestazioni: velocità, link rotti e pagine di errore",
+        "Un report mensile che mostra cosa è stato fatto e cosa è stato trovato",
+        "Un referente nominato e un tempo di risposta scritto per i problemi"
+      ],
+      "heading": "Cosa copre di solito un piano di assistenza",
+      "paragraphs": [
+        "I piani di assistenza differiscono nei dettagli, ma quelli seri coprono le stesse attività fondamentali. L'elenco esatto deve essere scritto nel contratto, non promesso a voce, perché la parola manutenzione significa cose diverse per fornitori diversi. Un piano che esegue solo aggiornamenti automatici non è la stessa cosa di un piano che testa gli aggiornamenti, controlla il sito dopo e ripara ciò che si rompe.",
+        "Gli aggiornamenti sono il cuore del lavoro. Su un sito WordPress significa il software principale, il tema e ogni plugin, applicati secondo un calendario e verificati dopo, idealmente prima su una copia di staging, così che un aggiornamento difettoso rompa il sito di test invece del sito live. Gli aggiornamenti contano perché il software obsoleto è il modo in cui viene hackerata la maggior parte dei piccoli siti: una vulnerabilità nota in un plugin non aggiornato è una porta aperta, e la soluzione è di solito un aggiornamento di dieci minuti che nessuno ha fatto.",
+        "Backup e monitoraggio sono la rete di sicurezza. Un buon piano fa i backup automaticamente, li archivia lontano dall'account di hosting così che un problema del server non possa distruggere insieme il sito e la sua copia, e verifica che il backup possa davvero essere ripristinato. Il monitoraggio dell'uptime osserva il sito 24 ore su 24 e lancia l'allarme quando va giù, così che un problema venga trovato in pochi minuti invece di essere scoperto da un cliente che telefona giorni dopo."
+      ]
+    },
+    {
+      "heading": "Il costo totale di gestione, voce per voce",
+      "paragraphs": [
+        "La tabella seguente raccoglie l'intero costo di gestione in un unico posto. Le cifre sono intervalli di mercato pubblicati nella guida 2026 di WP Mantis e nelle indagini sui prezzi delle agenzie di DEV.to del 2026, consultati a dicembre 2026. Considerali come fasce per il budget, non come preventivi: piattaforma, dimensioni e traffico del tuo sito decidono dove cadi dentro ogni fascia, e i prezzi cambiano spesso, quindi confermali prima di firmare qualsiasi cosa.",
+        "Due voci meritano un'attenzione maggiore. L'hosting è la variabile più grande dopo il piano di assistenza stesso: l'hosting condiviso costa da 3 a 15 $ al mese ed è adatto a un piccolo sito vetrina, mentre l'hosting WordPress gestito costa da 30 a oltre 300 $ al mese e si fa carico degli aggiornamenti del core e di parte del lavoro di sicurezza; il sondaggio 2026 di DEV.to indica Kinsta a partire da 35 $ al mese e WP Engine intorno a 25–30 $ al mese. La seconda sono le licenze: un page builder premium come Elementor Pro costa da 59 a 399 $ all'anno, e un certificato SSL costa da 20 a 250 $ all'anno per la validazione dell'organizzazione (OV) o da 75 a oltre 500 $ all'anno per la validazione estesa (EV), secondo gli stessi sondaggi del 2026. Molti host oggi includono un certificato SSL di base senza costi aggiuntivi, quindi verifica prima di pagarne uno separatamente.",
+        "Per trasformare la tabella in un budget annuale, moltiplica le voci mensili per dodici e somma le voci annuali. Un sito di piccola impresa con un piano di assistenza da 50 a 200 $ al mese, hosting condiviso e un plugin premium si colloca in genere tra circa 700 e 3.000 $ all'anno di costi di gestione, prima di modifiche più grandi o lavori di restyling — che sono costi di progetto, non di manutenzione, e sono trattati nell'ultima sezione."
+      ],
+      "table": {
+        "caption": "Costi tipici di gestione di un sito web. Fonti: WP Mantis, Website Maintenance Cost (guida 2026), e indagini sui prezzi delle agenzie di DEV.to (2026); cifre consultate a dicembre 2026.",
+        "headers": ["Voce di costo", "Intervallo tipico", "Note"],
+        "rows": [
+          [
+            "Piano di assistenza, sito di piccola impresa",
+            "50–200 $ / mese",
+            "Guida WP Mantis 2026; aggiornamenti, backup, monitoraggio"
+          ],
+          [
+            "Piano di assistenza, negozio o sito con abbonamento",
+            "Diverse centinaia / mese",
+            "Guida WP Mantis 2026; pagamenti e account richiedono più attenzione"
+          ],
+          [
+            "Hosting condiviso",
+            "3–15 $ / mese",
+            "Sondaggi DEV.to 2026; adatto a un piccolo sito vetrina"
+          ],
+          [
+            "Hosting VPS o cloud",
+            "20–100 $ / mese",
+            "Sondaggi DEV.to 2026; più controllo e risorse"
+          ],
+          [
+            "Hosting WordPress gestito",
+            "30–300+ $ / mese",
+            "Kinsta da 35 $/mese; WP Engine intorno a 25–30 $/mese (DEV.to, 2026)"
+          ],
+          [
+            "Plugin premium, p. es. Elementor Pro",
+            "59–399 $ / anno",
+            "Sondaggi DEV.to 2026; livelli di licenza per sito"
+          ],
+          [
+            "Certificato SSL (OV)",
+            "20–250 $ / anno",
+            "Sondaggi DEV.to 2026; l'SSL di base è spesso incluso dall'host"
+          ],
+          [
+            "Certificato SSL (EV)",
+            "75–500+ $ / anno",
+            "Sondaggi DEV.to 2026; validazione estesa per siti più grandi"
+          ],
+          [
+            "Lavoro ad hoc a ore",
+            "100–300 $ / ora",
+            "Indagini sui prezzi delle agenzie di DEV.to 2026"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cosa fa salire o scendere il prezzo",
+      "paragraphs": [
+        "Quattro fattori decidono dove si colloca il tuo sito dentro gli intervalli sopra. Conoscerli aiuta a leggere un preventivo: se un prezzo sembra alto, di solito uno di questi è la ragione, e se sembra sospettosamente basso, di solito uno di questi manca."
+      ],
+      "subsections": [
+        {
+          "heading": "Tipo e dimensioni del sito",
+          "paragraphs": [
+            "Un sito vetrina di cinque pagine ha poco da mantenere: una manciata di plugin, un modulo di contatto, nessun pagamento. Un negozio aggiunge un checkout, un gateway di pagamento, il magazzino, gli account dei clienti e le email degli ordini, e ognuno di questi elementi deve essere testato dopo ogni aggiornamento. Un sito con abbonamento o un'applicazione web aggiunge account utente, login e integrazioni. Più pagine, più plugin e più parti in movimento significano più superficie di aggiornamento, più cose da testare e più cose che possono rompersi: per questo WP Mantis valuta negozi e siti con abbonamento a diverse centinaia di dollari al mese invece che nella fascia da 50–200 $ per le piccole imprese."
+          ]
+        },
+        {
+          "heading": "Piattaforma",
+          "paragraphs": [
+            "I siti WordPress richiedono la manutenzione più pratica, perché core, tema e plugin si aggiornano separatamente e possono entrare in conflitto. I costruttori ospitati come Wix o Squarespace raggruppano aggiornamenti, sicurezza e hosting nell'abbonamento alla piattaforma, quindi c'è meno da curare, ma anche meno che si può cambiare. Un sito con codice personalizzato sta nel mezzo: meno aggiornamenti da applicare, ma le correzioni richiedono uno sviluppatore che conosca il codice. La piattaforma non cambia solo il prezzo; cambia chi fa il lavoro."
+          ]
+        },
+        {
+          "heading": "Tempo di risposta e garanzie",
+          "paragraphs": [
+            "Un piano che promette una risposta entro un giorno lavorativo costa meno di un piano che promette una correzione entro quattro ore, di giorno o di notte. I tempi di risposta garantiti — accordi sul livello di servizio, o SLA — sono prezzati in base al personale che richiedono, e le indagini sui prezzi delle agenzie di DEV.to del 2026 collocano gli abbonamenti basati sul valore e con SLA tra 5.000 e oltre 50.000 $ al mese per le aziende che ne hanno bisogno. La maggior parte delle piccole imprese non ha bisogno di quel livello di garanzia, ma se il tuo sito riceve ordini 24 ore su 24, una risposta lenta è di per sé un costo, e vale la pena pagare per un tempo di risposta scritto invece che per una vaga promessa."
+          ]
+        },
+        {
+          "heading": "Ore di modifica incluse",
+          "paragraphs": [
+            "Alcuni piani includono una o due ore di piccole modifiche al mese; altri non ne includono nessuna, e ogni modifica viene fatturata a ore a 100–300 $ (DEV.to, sondaggi 2026). Questa differenza può raddoppiare il costo reale di un piano economico se chiedi modifiche regolari. Prima di firmare, chiedi quante ore di modifica sono incluse, cosa conta come piccola modifica e cosa succede alle ore non utilizzate: se si accumulano, scadono o non sono mai esistite davvero."
+          ]
+        }
+      ]
+    },
+    {
+      "callout": {
+        "body": "WP Buffs (89–359 $/mese), GoWP (39–99 $/sito/mese) e FatLab (99–599 $/mese) vendono tutti assistenza web, ma con ambiti molto diversi (we.inc, settembre 2026). Chiedi l'elenco dei servizi inclusi per iscritto — aggiornamenti, backup, monitoraggio, ore di modifica, tempo di risposta — e confronta quell'elenco tra fornitori prima di confrontare i prezzi.",
+        "title": "Leggi l'elenco dei servizi inclusi, non il prezzo in evidenza"
+      },
+      "heading": "Piani di assistenza a confronto: prezzi pubblicati",
+      "paragraphs": [
+        "I prezzi pubblicati dei piani rendono più facile giudicare il mercato, perché mostrano ciò che fornitori reali chiedono per un elenco definito di servizi. La rassegna dei piani di assistenza di we.inc di settembre 2026 elenca WP Buffs tra 89 e 359 $ al mese, GoWP tra 39 e 99 $ per sito al mese, e FatLab tra 99 e 599 $ al mese. La differenza è ampia perché l'ambito è ampio: il livello più economico di un fornitore può coprire solo aggiornamenti e backup, mentre il livello superiore di un altro include ore di modifica, supporto prioritario e report. Confronta l'elenco dei servizi riga per riga; la cifra mensile da sola non dice quasi nulla.",
+        "Gli abbonamenti sono l'altro modello comune. Invece di un livello fisso di piano di assistenza, il fornitore addebita un abbonamento mensile fisso per una quantità definita di lavoro: le indagini sui prezzi delle agenzie di DEV.to del 2026 riportano abbonamenti a tariffa fissa da 199 a 3.000 $ al mese. Gli abbonamenti si adattano ai siti che necessitano di piccoli lavori di sviluppo regolari oltre alla manutenzione, perché la stessa quota mensile copre entrambe le cose. Il rischio è pagare per ore che non usi, quindi un abbonamento dovrebbe essere accompagnato da un report mensile che mostra a cosa sono servite davvero le ore.",
+        "C'è anche una ragione commerciale per cui i fornitori vendono piani, e vale la pena capirla come acquirente. Il sondaggio State of the WordPress Agency 2026 di The Admin Bar, che copre 622 titolari di agenzie, ha rilevato che le agenzie senza entrate ricorrenti erano raramente o mai redditizie nel 58,3% dei casi (riportato da we.inc, settembre 2026). I piani ricorrenti mantengono stabili le agenzie — il che è positivo per te, perché un fornitore stabile sarà ancora lì tra un anno — ma significa anche che un fornitore ha un motivo per venderti un piano, che tu abbia bisogno del livello superiore o no. Giudica il piano dal suo elenco di servizi inclusi, non dall'entusiasmo del fornitore."
+      ]
+    },
+    {
+      "bullets": [
+        "Fai da te: il costo in denaro più basso, ma aggiornamenti e backup dipendono dalla tua disciplina",
+        "Freelance: servizio personale e prezzo più basso, ma nessuna copertura quando una sola persona è assente",
+        "Agenzia: un team, processi scritti e un report mensile, a un prezzo mensile più alto",
+        "In ogni caso, mantieni dominio, hosting e account di amministrazione a tuo nome"
+      ],
+      "heading": "Fai da te, assumere un freelance o assumere un'agenzia?",
+      "paragraphs": [
+        "Ci sono tre modi per coprire la manutenzione, e quello giusto dipende da quanto vale il tuo tempo per il sito. Fare da sé costa meno in denaro: solo hosting, dominio e licenze, più il tuo tempo. Per un sito semplice che cambia raramente, può essere la scelta giusta, ma gli aggiornamenti devono comunque essere fatti secondo un calendario, i backup devono comunque essere testati, e un aggiornamento rotto ha comunque bisogno di qualcuno che possa ripararlo. Il costo nascosto del fai da te non è il denaro risparmiato; è il mese in cui l'aggiornamento è stato saltato perché nessuno era responsabile del lavoro.",
+        "Un freelance è l'opzione intermedia: più economico di un'agenzia, con una persona nominata che conosce il tuo sito. Il compromesso è la copertura: una sola persona prende le ferie, si ammala e può essere irraggiungibile quando il sito va giù un venerdì sera. Un'agenzia costa di più, ma porta un team, processi documentati e un report mensile, e il lavoro continua quando una persona è assente. Per un sito che riceve richieste o ordini ogni giorno, quella continuità spesso vale la differenza.",
+        "Qualunque strada tu scelga, mantieni la proprietà dell'essenziale a tuo nome: la registrazione del dominio, l'account di hosting e gli account di amministrazione del sito. Un fornitore dovrebbe lavorare dentro i tuoi account, non trattenerli per te. Se una relazione finisce, dovresti poter consegnare il sito a qualcun altro lo stesso giorno, con backup, accessi e documentazione nelle tue mani."
+      ]
+    },
+    {
+      "bullets": [
+        "Ambito scritto: esattamente quali attività sono incluse e quali no",
+        "Aggiornamenti testati, idealmente prima su una copia di staging prima del sito live",
+        "Backup fuori sede, con ripristini testati, non solo programmati",
+        "Un tempo di risposta scritto e un referente nominato",
+        "Un report mensile che puoi leggere prima di firmare",
+        "Condizioni mensili rinnovabili, e i tuoi account a tuo nome"
+      ],
+      "heading": "Come scegliere un piano di assistenza",
+      "paragraphs": [
+        "Parti dal sito, non dal listino prezzi. Elenca ciò che il tuo sito contiene davvero — piattaforma, plugin, moduli, pagamenti, integrazioni — e ciò che farebbe male se si rompesse: ordini persi, richieste perse, un modulo di contatto che si guasta in silenzio per una settimana. Quell'elenco è la tua specifica. Qualsiasi fornitore che valga la pena assumere dovrebbe chiederlo prima di preventivare, e qualsiasi preventivo che arrivi senza domande al riguardo è un'ipotesi.",
+        "Poi confronta i piani con la stessa lista di controllo. Chiedi un esempio di report mensile prima di firmare: un fornitore che non può mostrartene uno probabilmente non ne produce. Chiedi come vengono testati gli aggiornamenti, dove vivono i backup, quanto velocemente risponde qualcuno e cosa succede fuori dal piano — la tariffa oraria, e se il lavoro di emergenza viene addebitato diversamente. Chiedi per iscritto la durata del contratto e le condizioni di uscita; un contratto mensile rinnovabile è l'impostazione predefinita onesta, e un vincolo lungo dovrebbe avere una ragione chiara.",
+        "Infine, cerca i segnali di allarme. Un piano senza ambito scritto, senza report e senza referente nominato è un abbonamento, non un servizio. Un prezzo molto al di sotto degli intervalli pubblicati sopra di solito significa che gli aggiornamenti sono automatici e non testati, che i backup sono archiviati sullo stesso server del sito, o che le ore di modifica non esistono. E un fornitore che non può spiegare cosa è escluso — restyling, nuove funzionalità, scrittura di contenuti — finirà per addebitartelo come una sorpresa."
+      ]
+    },
+    {
+      "heading": "Cosa non copre la manutenzione",
+      "paragraphs": [
+        "La manutenzione mantiene funzionante il sito che hai; non costruisce il sito che vuoi dopo. Restyling, nuove pagine e funzionalità, integrazioni, strategia dei contenuti e campagne SEO sono lavoro di progetto, con prezzo separato, e un piano di assistenza che li assorbe in silenzio sarà molto costoso o molto scarno. Quando un fornitore dice che qualcosa non è coperto, non è un fallimento del piano; è il piano che funziona come scritto. Il fallimento è un piano che non lo dice mai.",
+        "C'è anche un punto in cui la manutenzione smette di essere la risposta giusta. Se la piattaforma non è più supportata, il tema non può essere aggiornato in sicurezza, o ogni piccola modifica rompe qualcos'altro, il consiglio onesto è una ricostruzione invece di un altro anno di rattoppi. È una decisione di costruzione, e appartiene al budget di costruzione — vedi la nostra guida su [quanto costa costruire un sito web](/blog/website-development-cost) — non al budget di manutenzione. Un fornitore che continua a rattoppare un sito che dovrebbe essere ricostruito ti sta vendendo comodità, non cura.",
+        "Il modo più semplice per pensarci: la costruzione è un investimento unico, e la manutenzione è il costo ricorrente che lo protegge. Preventiva entrambi, tienili separati nella tua testa e nei tuoi preventivi, e rivedi il piano una volta all'anno confrontandolo con ciò di cui il sito ha avuto davvero bisogno. Se il report mostra poco lavoro oltre aggiornamenti e backup, un livello più economico può bastare. Se mostra correzioni e modifiche regolari, il piano sta guadagnando la sua quota, e il sito è probabilmente più attivo di quanto pensi. Per le attività mensili in sé, la nostra lista delle [attività mensili di manutenzione WordPress](/blog/wordpress-monthly-maintenance-tasks) mostra come appare una buona routine, e la nostra pagina dei [servizi di sviluppo web](/services/website-development) spiega come Pixel2Tech si prende cura dei siti in modo continuativo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://wpmantis.com/website-maintenance-cost/",
+      "label": "WP Mantis: Costo di manutenzione di un sito web (Guida 2026)"
+    },
+    {
+      "href": "https://we.inc/blog/website-care-plans-recurring-revenue",
+      "label": "we.inc: Piani di assistenza web"
+    },
+    {
+      "href": "https://webcarestudios.com/services/website-maintenance-services",
+      "label": "WebCare Studios: Servizi di manutenzione web 2026"
+    }
+  ],
+  "title": "Costo manutenzione sito web 2026: cosa coprono i piani",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

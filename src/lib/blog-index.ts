@@ -30,6 +30,96 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "website-maintenance-cost",
+    title: "Website Maintenance Cost: What to Budget and What Care Plans Cover (2026)",
+    excerpt:
+      "Website maintenance costs $50–$800 a month for most small-business sites. Here's what care plans actually cover, what pushes the price up, and how to pick the right level.",
+    tag: "Web Development",
+    date: "December 6, 2026",
+    time: "3:00 pm",
+    author: "Asad Farooq",
+    img: stock("1558494949-ef010cbdcc31"),
+    imgAlt: "Server racks with network cables and indicator lights in a data centre",
+    related: [
+      "website-development-cost",
+      "wordpress-monthly-maintenance-tasks",
+      "website-redesign-cost-small-business",
+      "wordpress-security-basics-business-owners",
+    ],
+  },
+  {
+    slug: "shopify-development-cost",
+    title: "Shopify Development Cost: What Agencies, Freelancers & Partners Charge (2026)",
+    excerpt:
+      "A Shopify build costs $500–$50,000+ depending on who builds it and how custom it is. Here's what agencies, freelancers and DIY routes charge — and how to read a quote.",
+    tag: "Shopify",
+    date: "December 6, 2026",
+    time: "2:30 pm",
+    author: "Asad Farooq",
+    img: stock("1441986300917-64674bd600d8"),
+    imgAlt: "Clothing and accessories on display inside a retail store",
+    related: [
+      "shopify-store-cost",
+      "shopify-developer-rates",
+      "woocommerce-vs-shopify-service-businesses",
+      "shopify-theme-customization-vs-custom-theme",
+    ],
+  },
+  {
+    slug: "branding-cost",
+    title: "How Much Does Branding Cost? Logo, Identity & Full Rebrand Prices (2026)",
+    excerpt:
+      "A starter brand identity costs $500–$5,000; a full system $5,000–$25,000; strategy-led work $25,000+. Here's what each tier buys and where the money goes.",
+    tag: "Branding",
+    date: "December 6, 2026",
+    time: "2:00 pm",
+    author: "Asad Farooq",
+    img: stock("1561070791-2526d30994b5"),
+    imgAlt: "Brand identity mockup showing logo variations, colour swatches and stationery",
+    related: [
+      "logo-design-cost",
+      "brand-identity-process-for-startups",
+      "branding-agency-vs-freelancer",
+      "brand-guidelines-for-small-business",
+    ],
+  },
+  {
+    slug: "white-label-web-development-cost",
+    title: "White-Label Web Development Cost: Pricing Models & Market Rates for Agencies (2026)",
+    excerpt:
+      "White-label web builds cost from $750 per project or $729–$9,999 a month on retainer. Here's what partners publish, what quotes leave out, and how to price the markup.",
+    tag: "Outsourcing",
+    date: "December 6, 2026",
+    time: "1:30 pm",
+    author: "Asad Farooq",
+    img: stock("1522542550221-31fd19575a2d"),
+    imgAlt: "Hand-drawn website wireframe sketches on paper",
+    related: [
+      "white-label-web-design-reseller",
+      "white-label-shopify-development-for-agencies",
+      "white-label-creative-for-agencies",
+      "how-to-outsource-web-development",
+    ],
+  },
+  {
+    slug: "crm-setup-cost-small-business",
+    title: "CRM Setup Cost for Small Businesses: HubSpot, Zoho & Pipedrive Priced (2026)",
+    excerpt:
+      "A small business pays $0–$5,000 to set up a CRM and $15–$100 per user a month to run it. Here's the first-year maths for HubSpot, Zoho and Pipedrive — and the fees nobody quotes.",
+    tag: "Automation",
+    date: "December 6, 2026",
+    time: "1:00 pm",
+    author: "Asad Farooq",
+    img: stock("1600880292203-757bb62b4baf"),
+    imgAlt: "Two colleagues high-fiving over a closed deal at a desk with a laptop",
+    related: [
+      "n8n-automation-cost",
+      "ai-chatbot-cost-small-business",
+      "lead-scoring-without-big-crm",
+      "automate-lead-follow-up",
+    ],
+  },
+  {
     slug: "best-video-editing-companies-europe",
     title: "Video Editing Companies for European Brands: 8 Options Compared (2026)",
     excerpt:
