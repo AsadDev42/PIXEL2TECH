@@ -1,0 +1,136 @@
+{
+  "cta": {
+    "body": "Condividi le tue riprese, i canali di pubblicazione e i piani di montaggio futuri. Possiamo concordare il montaggio, le versioni di esportazione e la consegna prima che inizi la produzione.",
+    "title": "Concludi con file che il tuo team può usare."
+  },
+  "description": "Pianifica una consegna del montaggio video chiara: master approvati, sottotitoli, progetti sorgente, media collegati, licenze musicali e un archivio organizzato per gli aggiornamenti futuri.",
+  "faqs": [
+    {
+      "a": "No. I progetti modificabili, le riprese grezze e i media collegati dovrebbero essere nominati nell'ambito concordato. Conferma le dipendenze software, i diritti di terze parti e chi manterrà l'archivio.",
+      "q": "I file di progetto sono sempre inclusi nel montaggio video?"
+    },
+    {
+      "a": "Dipende dai canali di pubblicazione e dal pubblico. Un'esportazione per i social può usare sottotitoli incorporati, mentre un player web compatibile può usare un file di sottotitoli temporizzati selezionabile. Specifica ciascuna versione richiesta.",
+      "q": "Ho bisogno sia di sottotitoli incorporati che separati?"
+    },
+    {
+      "a": "Apri le esportazioni approvate, confronta l'indice di consegna con i file e testa l'archivio modificabile sul sistema del team ricevente quando la consegna modificabile è inclusa.",
+      "q": "Come verifico che una consegna sia utilizzabile?"
+    },
+    {
+      "a": "Una consegna del montaggio video di solito inizia con i master finali approvati, le versioni per i canali e un indice di consegna che descrive lo scopo di ciascun file. Se la consegna modificabile è concordata, può includere anche un archivio di progetto organizzato con i media di riferimento, un readme che elenca l'applicazione di montaggio, la versione e le dipendenze, i file dei sottotitoli e le trascrizioni, e un registro delle risorse con loghi, materiale stock, musica e registrazioni vocali.",
+      "q": "Cosa dovrebbe essere incluso in una consegna del montaggio video?"
+    },
+    {
+      "a": "Usa uno schema di denominazione che includa il progetto, l'argomento, il formato, la lingua e la revisione, come product-introduction_16x9_en_approved-v03.mp4 invece di export3.mp4. Conserva i file approvati in una cartella separata di consegna finale e i file di revisione in bozza altrove, così nessuno pubblica una vecchia versione per errore. Un nome come final-new-revised può comunque essere il montaggio sbagliato senza un registro di chi lo ha approvato.",
+      "q": "Come dovrebbero essere nominati i file finali in una consegna del montaggio video?"
+    }
+  ],
+  "heading": "Checklist di consegna del montaggio video: i file di cui ha bisogno il tuo team",
+  "internalLinks": [
+    { "label": "Servizi di montaggio video", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "Lavoro long-form e podcast",
+      "to": "/portfolio/long-form-video-and-podcast-production"
+    }
+  ],
+  "intro": "Pianifica una consegna del montaggio video chiara: master approvati, sottotitoli, progetti sorgente, media collegati, licenze musicali e un archivio organizzato per gli aggiornamenti futuri.",
+  "keyTakeaways": [
+    "Concordate la consegna prima che inizi il montaggio, incluso se sono inclusi i file di progetto modificabili.",
+    "Mantieni le esportazioni pronte per la pubblicazione separate dalle riprese originali e dai file di lavoro.",
+    "Testa che un altro montatore possa capire l'archivio e individuare la versione approvata."
+  ],
+  "kind": "article",
+  "nav": "Checklist di consegna del montaggio video: i file di cui ha bisogno il tuo team",
+  "path": "/blog/video-editing-handover-checklist",
+  "sections": [
+    {
+      "heading": "Un video finito e un progetto modificabile sono deliverable diversi",
+      "paragraphs": [
+        "Un'esportazione pronta per la pubblicazione è il file che il tuo team marketing carica. Un progetto di montaggio contiene la sequenza e i riferimenti necessari per rivedere il lavoro. Può dipendere da riprese, audio, font, plugin e grafiche collegate conservate altrove. Ricevere solo un file di progetto non significa che un altro montatore possa aprirlo con successo. Concordate cosa include la consegna prima che il progetto raggiunga l'approvazione finale.",
+        "Questo conta quando un founder cambia una call to action, un podcast ha bisogno di una nuova introduzione o un video di prodotto deve sostituire una schermata non aggiornata. La consegna giusta dipende da chi manterrà il lavoro. Un cliente che ha bisogno solo di file di distribuzione approvati ha un'esigenza diversa da un montatore interno che prende in carico una serie ricorrente. Metti quella responsabilità nel brief invece di lasciarla alla conversazione sulla fattura finale."
+      ]
+    },
+    {
+      "heading": "Separa master finali, versioni per i canali ed esportazioni di revisione",
+      "paragraphs": [
+        "Crea una cartella di consegna finale evidente che contenga solo i file approvati. Distingui il master principale dagli adattamenti verticali, dalle versioni più brevi, dalle varianti linguistiche e dalle versioni con sottotitoli incorporati. Includi un indice di consegna che descriva l'uso previsto di ciascun file. Un file chiamato final-new-revised può comunque essere il montaggio sbagliato se non c'è un registro di chi lo ha approvato e dove appartiene.",
+        "Uno schema di denominazione utile include il progetto, l'argomento, il formato, la lingua e la revisione. Per esempio, product-introduction_16x9_en_approved-v03.mp4 è più informativo di export3.mp4. Conserva i file di revisione in bozza altrove, così un collega non può pubblicare una vecchia versione per errore. Registra se i file finali includono musica, narrazione, sottotitoli e qualsiasi scheda finale specifica del canale."
+      ],
+      "table": {
+        "caption": "Esempio di indice di consegna",
+        "headers": ["Gruppo di file", "Scopo", "Cosa registrare"],
+        "rows": [
+          [
+            "Master approvato",
+            "Pubblicazione principale",
+            "Rapporto d'aspetto, lingua e data di approvazione"
+          ],
+          [
+            "Varianti per i canali",
+            "Posizionamenti specifici",
+            "Ritaglio, durata e trattamento dei sottotitoli"
+          ],
+          [
+            "Sottotitoli e trascrizione",
+            "Pubblicazione accessibile",
+            "Lingua, tempistiche e revisione corrispondente"
+          ],
+          ["Archivio modificabile", "Modifiche future", "Versione software e dipendenze richieste"]
+        ]
+      }
+    },
+    {
+      "heading": "Raccogli i media a cui il progetto fa davvero riferimento",
+      "paragraphs": [
+        "Se la consegna modificabile è inclusa, chiedi un archivio organizzato con il materiale sorgente di cui la sequenza ha bisogno. Può includere riprese da camera, catture schermo, registrazioni vocali, musica, grafiche e file immagine. Decidi se l'archivio contiene tutto il materiale grezzo o solo i media usati nel montaggio. Quelle opzioni hanno implicazioni diverse per l'archiviazione e il montaggio futuro, quindi descrivi chiaramente la scelta.",
+        "Registra l'applicazione di montaggio e la versione, oltre a eventuali progetti di motion graphics collegati, font speciali o plugin richiesti. Dove pratico, concordate se le grafiche possono essere fornite come file renderizzati, così un futuro montatore non ha bisogno dello strumento originale. Un breve readme dovrebbe spiegare le posizioni delle cartelle e le dipendenze irrisolte. Testa la consegna dall'archivio consegnato invece di affidarti alla workstation del produttore, dove i file mancanti potrebbero esistere ancora localmente."
+      ]
+    },
+    {
+      "heading": "Tratta sottotitoli e trascrizioni come file separati da revisionare",
+      "paragraphs": [
+        "I sottotitoli incorporati diventano parte dell'immagine e non possono essere disattivati o corretti indipendentemente. Un file di sottotitoli temporizzati può essere caricato su un player compatibile e può supportare lingue selezionabili. Una trascrizione fornisce una versione testuale leggibile. Decidi quali forme servono al tuo pubblico e ai tuoi canali di pubblicazione, poi richiedi i file rilevanti come deliverable espliciti.",
+        "Controlla nomi, termini tecnici, tempistiche e informazioni sonore significative rispetto al montaggio approvato. La [guida media del W3C](https://www.w3.org/WAI/media/av/) spiega i diversi ruoli di sottotitoli, trascrizioni e descrizioni. Non descrivere un'esportazione come pienamente accessibile solo perché ha titoli animati. Mantieni la revisione della trascrizione e dei sottotitoli allineata al video, soprattutto quando una frase viene rimossa tardi nella revisione."
+      ]
+    },
+    {
+      "heading": "Documenta i permessi d'uso senza presumere la proprietà",
+      "paragraphs": [
+        "Includi un registro delle risorse che descriva loghi forniti, materiale stock, musica, registrazioni vocali ed eventuali template di terze parti. Chiedi quali diritti d'uso si applicano al lavoro consegnato e chi può ottenere le prove di licenza rilevanti. La disponibilità all'interno di uno strumento di montaggio non risponde automaticamente se una risorsa può essere riutilizzata in una campagna, un territorio o un progetto cliente diversi.",
+        "Concordate il trattamento di template modificabili, riprese grezze e font con licenza nell'ambito del progetto. Alcune dipendenze potrebbero dover essere acquisite dal team ricevente invece di essere copiate in un archivio. Questa è una questione pratica di consegna, non un sostituto dei termini di licenza effettivi. Pixel2Tech può discutere con te l'ambito di consegna richiesto prima della produzione, così i file e i permessi necessari per l'uso pianificato vengono identificati presto."
+      ]
+    },
+    {
+      "heading": "Testa la riproduzione nel luogo in cui il pubblico guarderà",
+      "paragraphs": [
+        "Apri i file finali, controlla il primo e l'ultimo fotogramma e scorri il montaggio. Ascolta narrazione mancante, silenzi inattesi e finali musicali bruschi. Controlla i sottotitoli su un telefono e ispeziona qualsiasi piccolo testo di interfaccia. Esamina anche la versione caricata sulla tua destinazione: l'elaborazione, il ritaglio e il comportamento del player possono differire da un file di revisione locale.",
+        "Per la pubblicazione su YouTube, confronta le specifiche di esportazione con la [guida alla codifica di YouTube](https://support.google.com/youtube/answer/1722171?hl=en), invece di trattare un preset di esportazione come adatto a ogni destinazione. Il brief dovrebbe nominare la destinazione e le versioni richieste. Se la tua campagna ha bisogno di output orizzontali, quadrati e verticali, usa un [elenco di consegna formato per formato](/blog/video-deliverables-aspect-ratio-brief) così il montatore può pianificare gli adattamenti."
+      ]
+    },
+    {
+      "heading": "Nomina un responsabile per l'archivio e le modifiche future",
+      "paragraphs": [
+        "Scegli una posizione di archiviazione condivisa che la tua attività controlla e documenta chi può accedervi. Conferma che il team ricevente possa scaricare la consegna e che l'accesso importante non dipenda dall'account personale di un collaboratore in uscita. Concordate gli accordi di conservazione con il team di produzione, ma non presumere che la tua agenzia conservi ogni file originale a tempo indeterminato. Mantieni l'archivio di cui hai bisogno per la tua continuità.",
+        "Conserva il brief approvato, il feedback finale e l'indice di consegna accanto alle risorse. Quando richiedi un aggiornamento, nomina l'esatta revisione sorgente e descrivi la modifica prevista. Per una serie podcast ricorrente, conserva anche l'introduzione attuale, i lower third, lo stile dei sottotitoli e le regole per le miniature. Il nostro [flusso di lavoro per il montaggio podcast](/blog/podcast-to-short-form-video-workflow) spiega come organizzare la fase di produzione prima che i file raggiungano questo archivio."
+      ]
+    },
+    {
+      "heading": "Invia questa richiesta di consegna con il tuo brief di montaggio",
+      "paragraphs": [
+        "Un esempio utile è: 'Il nostro montatore interno manterrà questa serie dopo il lancio. Includi per favore le esportazioni approvate orizzontali e verticali, i file dei sottotitoli corrispondenti, un archivio di progetto modificabile con i media concordati e un readme che copra le versioni delle applicazioni e le dipendenze. Identifica le risorse di terze parti e qualsiasi permesso di cui abbiamo bisogno separatamente. Esamineremo l'archivio e confermeremo la ricezione prima di chiudere il progetto.'",
+        "Se hai bisogno solo di video finiti, dillo invece ed elenca chiaramente i formati di pubblicazione. [Esplora il nostro portfolio video](/portfolio?category=video-editing), poi [inviaci le tue riprese e i requisiti di consegna](/contact). Possiamo discutere il montaggio, i sottotitoli e la consegna che il tuo team userà davvero. L'obiettivo è una consegna utilizzabile con responsabilità comprese, invece della cartella più grande possibile di file inspiegati."
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://www.w3.org/WAI/media/av/", "label": "W3C: audio e video accessibili" },
+    {
+      "href": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "label": "YouTube: impostazioni di codifica consigliate per il caricamento"
+    }
+  ],
+  "title": "Checklist di consegna del montaggio video: i file di cui ha bisogno il tuo team",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

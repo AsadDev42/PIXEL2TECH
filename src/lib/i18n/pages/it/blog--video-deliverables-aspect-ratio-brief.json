@@ -1,0 +1,146 @@
+{
+  "cta": {
+    "body": "Inviaci il tuo materiale e i tuoi canali di pubblicazione. Discuteremo la storia, il reinquadramento, il lavoro di motion e i deliverable di cui ogni posizionamento ha bisogno.",
+    "title": "Pianifica le versioni prima del montaggio."
+  },
+  "description": "Prepara correttamente le versioni video orizzontali, verticali e quadrate. Pianifica reinquadramento, sottotitoli, grafica, cartelli finali e controlli di consegna prima che inizi il montaggio.",
+  "faqs": [
+    {
+      "a": "Non con il solo ritaglio. L'inquadratura di origine, i dettagli dell'interfaccia, la grafica e la storia prevista determinano se una versione verticale necessita di un reinquadramento, di un nuovo layout o di materiale di origine aggiuntivo.",
+      "q": "Ogni video orizzontale può diventare un video verticale?"
+    },
+    {
+      "a": "Solo quando ciò serve al posizionamento e allo spettatore. Concorda la storia per ciascuna versione; un taglio social mirato può avere un'apertura e una chiusura diverse dal montaggio completo per il sito web.",
+      "q": "Ogni formato dovrebbe avere la stessa durata?"
+    },
+    {
+      "a": "Invia l'elenco delle destinazioni, il pubblico, l'azione successiva, il materiale esistente, i file del brand, i requisiti per i sottotitoli e le versioni che ti aspetti di ricevere. Chiedi un fotogramma di esempio in ciascun formato prima della produzione completa.",
+      "q": "Cosa dovrei inviare a un montatore prima di richiedere più dimensioni?"
+    },
+    {
+      "a": "Una matrice di consegna video elenca ciascuna versione richiesta e le decisioni ad essa collegate: rapporto d'aspetto, posizionamento previsto, ambito approssimativo della storia, lingua, trattamento dei sottotitoli e azione finale. Rivedere una proposta rispetto ad essa mostra se una richiesta di dimensioni extra nasconde lavoro aggiuntivo di composizione e montaggio. Collegala alla sceneggiatura e al materiale approvati e conferma chi approva ciascuna variante.",
+      "q": "Cos'è una matrice di consegna video?"
+    },
+    {
+      "a": "Separa l'approvazione della composizione dalla consegna tecnica. Prima conferma che ciascuna versione sia leggibile e comprensibile, poi verifica che il file venga riprodotto correttamente e rispetti le dimensioni, la codifica e le impostazioni audio della destinazione. Carica un test dove possibile e ispeziona il risultato elaborato, compresa l'immagine di apertura, la tempistica dei sottotitoli, il suono, il ritaglio e l'azione finale, perché un file locale corretto può comunque essere visualizzato in modo diverso.",
+      "q": "Come si controllano le esportazioni video in diversi rapporti d'aspetto prima della pubblicazione?"
+    }
+  ],
+  "heading": "Un video, più formati: un brief per i deliverable",
+  "internalLinks": [
+    {
+      "label": "Montaggio video e annunci",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Visualizza le collezioni video",
+      "to": "/portfolio?category=video-editing"
+    }
+  ],
+  "intro": "Prepara correttamente le versioni video orizzontali, verticali e quadrate. Pianifica reinquadramento, sottotitoli, grafica, cartelli finali e controlli di consegna prima che inizi il montaggio.",
+  "keyTakeaways": [
+    "Un rapporto d'aspetto diverso può richiedere una composizione diversa, piuttosto che un semplice ritaglio.",
+    "Specifica dove apparirà ciascuna versione e cosa dovrebbe fare lo spettatore dopo.",
+    "Approva un fotogramma di esempio in ogni formato prima di produrre l'intero insieme di esportazioni."
+  ],
+  "kind": "article",
+  "nav": "Un video, più formati: un brief per i deliverable",
+  "path": "/blog/video-deliverables-aspect-ratio-brief",
+  "sections": [
+    {
+      "heading": "Perché un file master unico non risponde a ogni posizionamento",
+      "paragraphs": [
+        "Un video può apparire su un sito web, in una presentazione di vendita, all'interno di un feed social verticale e come parte di una campagna pubblicitaria. Quei posizionamenti non condividono necessariamente la stessa inquadratura, durata o contesto di visione. Una panoramica ampia di un prodotto può contenere dettagli dell'interfaccia che diventano illeggibili quando vengono ritagliati. Un'intervista in verticale può lasciare spazio utile per i sottotitoli che un ritaglio quadrato rimuove.",
+        "Inizia elencando le destinazioni reali, invece di richiedere tutti i formati. Per ciascuna, spiega il pubblico, il contesto di visione e l'azione successiva. Questo dà al montatore un motivo per realizzare una versione specifica. Aiuta anche a distinguere un'esportazione tecnica da un montaggio separato che necessita di un'introduzione, un ordine della storia o una call to action diversi."
+      ]
+    },
+    {
+      "heading": "Costruisci una matrice di consegna prima che inizi il montaggio",
+      "paragraphs": [
+        "Una matrice di consegna nomina ciascuna versione richiesta e le decisioni ad essa collegate. Registra il rapporto d'aspetto, il posizionamento previsto, l'ambito approssimativo della storia, la lingua, il trattamento dei sottotitoli e l'azione finale. Usala per rivedere la proposta, in modo che una richiesta di dimensioni extra dall'aspetto ridotto non nasconda lavoro aggiuntivo di composizione e montaggio. I requisiti esatti della piattaforma dovrebbero essere verificati rispetto alla destinazione quando i file vengono preparati.",
+        "L'esempio qui sotto è una struttura di pianificazione, non un elenco universale di specifiche delle piattaforme. Una campagna potrebbe necessitare di meno versioni o di un insieme separato per pubblici diversi. Collega la matrice alla sceneggiatura e al materiale approvati, in modo che il team di produzione possa vedere quale materiale usa ciascuna versione. Conferma chi approva le varianti e come le modifiche al montaggio principale le influenzano."
+      ],
+      "table": {
+        "caption": "Esempio di matrice di consegna video",
+        "headers": ["Versione", "Contesto dello spettatore", "Adattamento da pianificare"],
+        "rows": [
+          [
+            "Introduzione orizzontale",
+            "Sito web o presentazione",
+            "Spazio per l'idea principale e l'elemento visivo di supporto"
+          ],
+          [
+            "Taglio verticale",
+            "Feed su telefono",
+            "Soggetti reinquadrati, sottotitoli leggibili e un'apertura mirata"
+          ],
+          [
+            "Variazione quadrata",
+            "Un posizionamento che richiede una composizione quadrata",
+            "Grafica riposizionata e confini del testo verificati"
+          ],
+          [
+            "Master senza sottotitoli",
+            "Localizzazione futura o posizionamenti selezionati",
+            "Immagine pulita più file di sottotitoli corrispondenti"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reinquadra l'idea, non solo il centro dell'immagine",
+      "paragraphs": [
+        "Per le interviste, identifica chi deve restare visibile, dove cade il suo sguardo e se un altro interlocutore entra nell'inquadratura. Un ritaglio centrale può rimuovere la persona che sta parlando o tagliare un gesto significativo. Quando una conversazione usa due interlocutori in un'inquadratura ampia, un montaggio verticale potrebbe necessitare di primi piani alternati o di un layout diviso progettato appositamente. Decidi il trattamento con materiale di esempio prima di montare l'intera conversazione.",
+        "Per le demo di prodotto, decidi quale azione dell'interfaccia conta in ciascuna inquadratura. Uno schermo ampio ridotto alla larghezza di un telefono potrebbe necessitare di un primo piano, di un richiamo di supporto o di una sequenza più breve. Mantieni l'azione accurata; nascondere un prerequisito può cambiare il significato della dimostrazione. Se le riprese non sono ancora iniziate, pianifica l'inquadratura di origine e le catture tenendo presenti gli output richiesti, invece di aspettarti che ogni ritaglio funzioni in seguito."
+      ]
+    },
+    {
+      "heading": "Adatta grafica, sottotitoli e animazione all'inquadratura",
+      "paragraphs": [
+        "Spostare la stessa casella di testo in un'inquadratura più piccola può cambiarne gli a capo, il tempo di lettura e il rapporto con il soggetto. Controlla nomi, terzi inferiori, diagrammi e cartelli finali singolarmente. Per l'animazione, i layout delle scene potrebbero dover essere ricostruiti in modo che un processo si legga ancora nell'ordine corretto. Approva un fotogramma di stile rappresentativo in ciascun formato richiesto prima che il team applichi quel trattamento all'intero video.",
+        "Pianifica i sottotitoli in base ai contenuti reali e ai controlli della destinazione. Tieni il testo essenziale lontano dalle aree che probabilmente saranno occupate dagli elementi dell'interfaccia e testa sul dispositivo previsto. Dove sono necessari sottotitoli selezionabili o trascrizioni, nominali separatamente nella matrice di consegna. La [guida ai media del W3C](https://www.w3.org/WAI/media/av/) spiega perché sottotitoli e alternative testuali servono a esigenze diverse del pubblico; nessuno dei due è un motivo per riempire ogni fotogramma con titoli duplicati."
+      ]
+    },
+    {
+      "heading": "Dai a ciascun taglio un'apertura e una chiusura complete",
+      "paragraphs": [
+        "Una variante breve dovrebbe introdurre un'idea completa. Tagliare un montaggio lungo in un momento arbitrario può rimuovere la premessa, lasciare un riferimento irrisolto o finire prima della risposta promessa. Rivedi la sezione selezionata come se lo spettatore non avesse mai guardato la versione principale. Chiediti cosa impara lo spettatore e se l'azione successiva segue naturalmente da quella storia particolare.",
+        "L'azione può anche cambiare in base al posizionamento. Un visitatore del sito web potrebbe già trovarsi accanto a un modulo di contatto, mentre uno spettatore social potrebbe aver bisogno di un chiaro invito a visitare la pagina pertinente. Mantieni aggiornati i dettagli della destinazione ed evita una call to action che l'esperienza circostante non può supportare. Se l'offerta, il pubblico o il messaggio principale cambia, descrivi la richiesta come una nuova variazione creativa piuttosto che solo come una diversa dimensione di esportazione."
+      ]
+    },
+    {
+      "heading": "Controlla le esportazioni tecniche rispetto alla destinazione reale",
+      "paragraphs": [
+        "Separa l'approvazione della composizione dalla consegna tecnica. La revisione della composizione chiede se il contenuto è leggibile e comprensibile. Il controllo di consegna chiede se il file viene riprodotto correttamente e rispetta le dimensioni, la codifica e le impostazioni audio richieste. Per una destinazione YouTube, usa le [raccomandazioni di codifica pubblicate da YouTube](https://support.google.com/youtube/answer/1722171?hl=en) come riferimento. Altri posizionamenti potrebbero avere i propri requisiti e comportamenti di elaborazione.",
+        "Carica un test dove possibile e ispeziona il risultato elaborato. Controlla l'immagine di apertura, la tempistica dei sottotitoli, il suono, il ritaglio e l'azione finale. Un file locale corretto può comunque essere visualizzato in modo diverso da un player di destinazione. Registra l'output approvato e il suo posizionamento previsto nell'indice di consegna. La nostra [checklist di consegna del montaggio video](/blog/video-editing-handover-checklist) copre i file e le note di supporto che aiutano un team a pubblicare la versione corretta."
+      ]
+    },
+    {
+      "heading": "Controlla le revisioni sull'intero insieme",
+      "paragraphs": [
+        "Blocca la storia principale prima di perfezionare ogni variazione, testando comunque per tempo la fattibilità del formato. Altrimenti una modifica tardiva al testo può richiedere sottotitoli sostitutivi, una nuova tempistica della narrazione e grafica aggiornata in più versioni. Mantieni un unico responsabile del feedback e fai riferimento alla versione esatta e al timecode. Una correzione nel nome di un prodotto dovrebbe essere tracciata in tutto l'elenco di consegna invece di essere corretta solo nel file che un revisore ha aperto per caso.",
+        "Usa una checklist con una riga per ciascun output finale e uno stato di approvazione visibile. Includi lingua, durata, rapporto d'aspetto e trattamento dei sottotitoli nel nome del file o nell'indice di consegna. Tieni le bozze lontane dalla cartella di pubblicazione. Questo è particolarmente utile per i contenuti ricorrenti, dove il cartello finale di una campagna precedente o un'introduzione più vecchia possono accidentalmente sopravvivere in un nuovo lotto."
+      ]
+    },
+    {
+      "heading": "Un brief multiformato per il tuo prossimo progetto",
+      "paragraphs": [
+        "Ecco un brief ipotetico: ‘Abbiamo bisogno di un'introduzione di prodotto orizzontale per il nostro sito web e di un taglio social verticale separato incentrato sullo stesso problema dell'acquirente. Proponi il reinquadramento e le modifiche grafiche, mostraci un fotogramma di esempio in entrambi i formati e includi file di sottotitoli corrispondenti. Entrambe le versioni dovrebbero portare alla stessa pagina di prodotto attuale. Forniremo registrazioni dello schermo approvate e un unico elenco consolidato di feedback.’",
+        "Allega i link di destinazione, il materiale di origine disponibile, gli asset del brand e un elenco delle versioni richieste. Se la storia è principalmente animata, leggi il nostro [flusso di produzione di video esplicativi animati](/blog/animated-explainer-video-production-process) prima di decidere quali scene necessitano di adattamento. Pixel2Tech può discutere il montaggio e il lavoro di motion intorno al tuo piano di pubblicazione. [Invia il tuo brief](/contact) e guarda il [portfolio video](/portfolio?category=video-editing) per esempi in diversi formati."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.w3.org/WAI/media/av/",
+      "label": "W3C: audio e video accessibili"
+    },
+    {
+      "href": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "label": "YouTube: impostazioni di codifica consigliate per il caricamento"
+    }
+  ],
+  "title": "Un video, più formati: un brief per i deliverable",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

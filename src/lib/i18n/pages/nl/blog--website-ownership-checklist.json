@@ -1,0 +1,305 @@
+{
+  "cta": {
+    "body": "Stuur ons je domein en een lijst van de inloggegevens die je hebt. We vertellen je welke accounts je bedrijf beheert, welke niet, en in welke volgorde je ze moet herstellen.",
+    "title": "Weet je niet zeker wie de sleutels tot je website heeft?"
+  },
+  "description": "Ontdek of je echt eigenaar bent van je website. Controleer het domein, de hosting, e-mail, platformaccounts, analytics en coderechten, en gebruik daarna onze overdrachtschecklist.",
+  "faqs": [
+    {
+      "a": "Dat hangt af van de accounts en het contract. Je bent eigenaar van het domein als het op naam van je bedrijf is geregistreerd, en van de hosting- en platformaccounts als ze op jouw naam staan. Het auteursrecht op maatwerkontwerp en code behoort doorgaans toe aan degene die het heeft gemaakt, tenzij het werk juridisch kwalificeert als werk in opdracht of het contract het aan jou overdraagt. Controleer zowel de accounts als het contract.",
+      "q": "Wie is eigenaar van mijn website als een ontwikkelaar hem heeft gebouwd?"
+    },
+    {
+      "a": "Vraag eerst de ontwerper om de registrantgegevens te wijzigen naar je bedrijf of het domein te verplaatsen naar een registraraccount dat je zelf bezit. Voor een verhuizing naar een nieuwe registrar laat je de overdrachtsblokkering verwijderen en vraag je de autorisatiecode aan; volgens de regels van ICANN moet de registrar die binnen vijf kalenderdagen aan de domeinhouder verstrekken. Let op blokkeringen van 60 dagen na registratie, overdrachten of wijzigingen van de registrant.",
+      "q": "Hoe draag ik mijn domein over van mijn webdesigner?"
+    },
+    {
+      "a": "Als zij de hosting, het domein of het platformaccount beheren, kunnen ze dat technisch gezien, en daarom moeten die accounts op jouw naam staan. Of ze dat mogen, hangt af van je contract en eventuele openstaande facturen. Als je je zorgen maakt, zet de accounts nu op naam van je bedrijf, bewaar je eigen back-up en overleg met een advocaat als er al een geschil loopt.",
+      "q": "Kan een ontwikkelaar mijn website offline halen?"
+    },
+    {
+      "a": "Altijd op naam van je bedrijf. De registrant is de juridische houder van het domein, en het registraraccount beheert verlengingen, DNS en overdrachten. Een bureau kan het domein beheren met gedelegeerde toegang of een aparte login zonder er eigenaar van te zijn. Als een registrar of bureau voor het gemak iets anders voorstelt, vraag dan om de regeling en de exitprocedure op schrift.",
+      "q": "Moet het domein op mijn naam staan of op naam van het bureau?"
+    },
+    {
+      "a": "Minimaal: het domein en de registrarlogin op jouw naam, het hosting- of platformaccount in eigendom van je bedrijf, beheerderstoegang tot het CMS, analytics, Search Console en Bedrijfsprofiel, alle licenties vermeld en overgedragen, ontwerpbestanden en code, een volledige back-up en een ondertekende overdracht van auteursrechten voor het maatwerk. Koppel de laatste betaling aan die lijst.",
+      "q": "Wat moet een websiteoverdracht omvatten?"
+    }
+  ],
+  "heading": "Ben jij eigenaar van je website? Checklist voor domein, hosting en code",
+  "internalLinks": [
+    {
+      "label": "WordPress vs Webflow vs Squarespace voor dienstverlenende bedrijven",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Kosten van een website-redesign voor kleine bedrijven",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Hoe je offertes voor websiteontwikkeling vergelijkt",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    {
+      "label": "Verkeer gedaald na een redesign?",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    { "label": "Diensten voor websiteontwikkeling", "to": "/services/website-development" }
+  ],
+  "intro": "Ontdek of je echt eigenaar bent van je website. Controleer het domein, de hosting, e-mail, platformaccounts, analytics en coderechten, en gebruik daarna onze overdrachtschecklist.",
+  "keyTakeaways": [
+    "Je bent alleen eigenaar van je website als je bedrijf de domeinregistratie, de hosting- en platformaccounts, het e-mailbeheer, de analytics- en advertentieaccounts en een schriftelijke overdracht van auteursrechten voor het maatwerkontwerp en de code bezit.",
+    "Controleer eerst het domein. De registrant moet je bedrijf zijn, de registrarlogin moet van jou zijn en automatische verlenging moet aanstaan. ICANN verplicht registrars om de domeinhouder de overdrachtscode binnen vijf kalenderdagen na een verzoek te geven.",
+    "Op Shopify moeten bureaus werken via collaboratoraccounts. Shopify staat niet toe dat het winkeleigendom wordt overgedragen aan een collaborator.",
+    "Maak je bedrijf een geverifieerde eigenaar in Search Console, een Beheerder in Google Analytics en de primaire eigenaar van je Google Bedrijfsprofiel.",
+    "Volgens de Amerikaanse auteursrechtregels telt werk in opdracht alleen als werk in opdracht in negen categorieën met een ondertekende overeenkomst. Vraag om een expliciete overdrachtsclausule en laat een advocaat die beoordelen."
+  ],
+  "keywords": [
+    "who owns my website after it is built",
+    "website ownership checklist",
+    "domain registered in developer's name",
+    "website handover checklist",
+    "transfer domain from web designer",
+    "website source code ownership"
+  ],
+  "kind": "article",
+  "nav": "Ben jij eigenaar van je website? Checklist voor domein, hosting en code",
+  "path": "/blog/website-ownership-checklist",
+  "sections": [
+    {
+      "definition": "Je bent alleen eigenaar van je website als je de onderdelen ervan beheert: de domeinregistratie op jouw naam, de hosting- en platformaccounts, de zakelijke e-mail, de analytics- en advertentieaccounts en een schriftelijk contract dat het auteursrecht op ontwerp en code aan jou overdraagt. Het betalen van de laatste factuur draagt dat alles niet vanzelf over.",
+      "heading": "Wie is eigenaar van je website nadat een ontwikkelaar hem heeft gebouwd?",
+      "paragraphs": [
+        "De meeste eigendomsproblemen blijven onzichtbaar totdat je iets nodig hebt. Je wilt van bureau wisselen, je freelancer reageert niet meer, je verkoopt het bedrijf, of een verlengingsmelding gaat naar de inbox van iemand anders en het domein verloopt.",
+        "Elk van die momenten is eenvoudig als de accounts al op jouw naam staan en moeilijk als dat niet zo is. Deze checklist doorloopt elke laag in de volgorde waarin je die moet controleren, en eindigt met een overdrachtslijst die je moet afronden voordat je de laatste betaling doet.",
+        "Eén opmerking voordat je begint: dit is praktisch advies, geen juridisch advies. Overleg voor contractformuleringen en geschillen met een advocaat in jouw rechtsgebied."
+      ]
+    },
+    {
+      "definition": "Het domein is het enige bezit dat je niet kunt vervangen, dus de registrant (de persoon of organisatie die als houder staat vermeld) moet je bedrijf zijn.",
+      "heading": "Stap 1: controleer het domein, DNS en SSL",
+      "paragraphs": [
+        "Log in bij de registrar waar het domein is geregistreerd, of vraag je ontwikkelaar welke registrar dat is. Openbare opzoektools tonen tegenwoordig vaak afgeschermde gegevens, dus het registraraccount is de betrouwbare plek om te controleren. Bevestig drie dingen: de naam of organisatie van de registrant is je bedrijf, het accounte-mailadres is er een dat je beheert, en automatische verlenging staat aan met een betaalmethode die van jou is.",
+        "Vanaf september 2026 zeggen de veelgestelde vragen voor registranten van ICANN dat je registrar je de autorisatiecode voor overdracht binnen vijf kalenderdagen na je verzoek moet geven. Een overdracht naar een andere registrar kan worden geweigerd binnen 60 dagen na de eerste registratie of een eerdere overdracht, en het wijzigen van de naam, organisatie of het e-mailadres van de registrant kan overdrachten ook 60 dagen blokkeren. Registrars gaan iets anders om met deze regels, dus lees de helppagina van je registrar voordat je begint.",
+        "Controleer daarna DNS. Als het domein verwijst naar een aparte DNS-provider, zoals een CDN of je host, moet dat account ook van jou zijn, want wie DNS beheert, bepaalt waar je website en e-mail naartoe gaan. SSL-certificaten worden meestal automatisch door de host uitgegeven, maar noteer wie de verlengingswaarschuwingen ontvangt."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Vraag schriftelijk om de registrantgegevens te wijzigen naar je bedrijf, of om het domein te verplaatsen naar een registraraccount dat je zelf aanmaakt.",
+            "Bied aan om eventuele verlengingskosten terug te betalen die zij namens jou hebben gedekt.",
+            "Wijzig geen contactgegevens en start geen registraroverdracht op dezelfde dag zonder de bovenstaande blokkeringsregels te controleren.",
+            "Als een registrar weigert de autorisatiecode aan de vermelde registrant te verstrekken, accepteert ICANN overdrachtsklachten."
+          ],
+          "heading": "Als het domein op naam van je ontwikkelaar is geregistreerd",
+          "paragraphs": [
+            "Dit komt vaak voor en is meestal niet kwaadwillig: het was sneller voor de ontwikkelaar om het domein op zijn eigen account te kopen. Los het rustig op:"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Hostingaccount: in eigendom en gefactureerd aan je bedrijf.",
+        "Toegang voor ontwikkelaar: een aparte gebruiker of collaboratorlogin, nooit je eigen wachtwoord.",
+        "Zakelijke e-mail, bijvoorbeeld Google Workspace of Microsoft 365: je bedrijf bezit het hoofdbeheeraccount.",
+        "Back-ups: je weet waar ze zijn, hoe vaak ze draaien, en je hebt minstens één keer een volledige kopie gedownload.",
+        "Stagingsites: je weet waar ze staan, en ze zijn geblokkeerd voor zoekmachines."
+      ],
+      "definition": "Hosting en e-mail moeten aan je bedrijf worden gefactureerd en in eigendom zijn van een beheerlogin die je beheert, met de ontwikkelaar toegevoegd als aparte gebruiker.",
+      "heading": "Stap 2: hosting, zakelijke e-mail en back-ups",
+      "paragraphs": [
+        "De factuurcontactpersoon is in de praktijk vaak de echte eigenaar. Als hosting wordt betaald met de kaart van je bureau als onderdeel van een bundel, beheer je het account niet, en kan het verlaten van het bureau betekenen dat je onder tijdsdruk elders opnieuw moet opbouwen."
+      ]
+    },
+    {
+      "definition": "Op gehoste platforms is eigendom een rol binnen het account, dus controleer wie de eigenaarsrol heeft in plaats van wie een login heeft.",
+      "heading": "Stap 3: platformaccounts en licenties",
+      "paragraphs": [
+        "Elk platform gaat hier anders mee om. Het principe is hetzelfde: het bedrijf bezit het account, en externe hulp krijgt eigen toegang die je kunt verwijderen."
+      ],
+      "subsections": [
+        {
+          "heading": "Shopify",
+          "paragraphs": [
+            "Shopify scheidt de winkeleigenaar van personeel en collaborators. [Collaboratoraccounts](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) zijn de manier waarop Shopify Partners, zoals bureaus en freelancers, toegang krijgen: je geeft ze een aanvraagcode, en je kunt op elk moment een nieuwe code genereren om oude ongeldig te maken. Collaborators tellen niet mee voor de gebruikerslimiet van je winkel, en de winkeleigenaar kan ze verwijderen.",
+            "Shopify stelt ook dat je het winkeleigendom niet kunt overdragen aan een collaborator. Als je ontwikkelaar de winkel onder zijn eigen login heeft aangemaakt en jij er als personeel in werkt, moet het eigendom correct aan jou worden overgedragen, niet alleen gedeeld."
+          ]
+        },
+        {
+          "heading": "WordPress",
+          "paragraphs": [
+            "Je moet een eigen Beheerderlogin hebben. Premium thema's en plugins zijn per account gelicentieerd, en als de licenties in het account van je ontwikkelaar staan, stoppen updates en ondersteuning wanneer die relatie eindigt. Vraag om licenties op naam van je bedrijf te kopen of eraan over te dragen, en houd een lijst bij van elke betaalde plugin met de verlengingsdatum."
+          ]
+        },
+        {
+          "heading": "Webflow en Squarespace",
+          "paragraphs": [
+            "De site moet staan in een workspace of account dat eigendom is van je bedrijf, met het bureau toegevoegd als gast of bijdrager. Een site later tussen accounts verplaatsen is meestal mogelijk, maar het is trager dan het vanaf dag één correct inrichten. Als je nog een platform kiest, behandelt onze [vergelijking van WordPress vs Webflow vs Squarespace](/blog/wordpress-vs-webflow-vs-squarespace-service-business) hoe moeilijk elk platform is om te verlaten."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Je analytics-, zoek- en advertentiegeschiedenis zijn bedrijfsgegevens. Als de accounts van je bureau zijn, verdwijnt de geschiedenis wanneer het bureau vertrekt.",
+      "heading": "Stap 4: data- en marketingaccounts",
+      "paragraphs": [
+        "Controleer elk account hieronder en noteer welke rol je bedrijf vandaag heeft. Alles anders dan de rol in de middelste kolom is een gat dat je moet dichten."
+      ],
+      "subsections": [
+        {
+          "heading": "Een Search Console-detail dat het weten waard is",
+          "paragraphs": [
+            "[Search Console](https://support.google.com/webmasters/answer/7687615) maakt onderscheid tussen geverifieerde eigenaren, die eigendom hebben bewezen met een token zoals een geüpload HTML-bestand, en gedelegeerde eigenaren, die door een geverifieerde eigenaar zijn toegevoegd. Beide hebben dezelfde rechten.",
+            "Wanneer je een voormalige eigenaar verwijdert, zegt Google dat je ook hun verificatietokens moet verwijderen, anders kunnen ze zich later opnieuw verifiëren. En als alle geverifieerde eigenaren worden verwijderd, verliezen de resterende gebruikers en gedelegeerde eigenaren na een respijtperiode hun toegang. Zorg ervoor dat minstens één geverifieerde eigenaar iemand binnen je bedrijf is."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Data- en marketingaccounts om te controleren",
+        "headers": ["Account", "Rol die je bedrijf nodig heeft", "Wat je moet controleren"],
+        "rows": [
+          [
+            "Google Search Console",
+            "Geverifieerde eigenaar",
+            "Wie er nog meer als eigenaar staat vermeld, en of de verificatietokens van voormalige eigenaren zijn verwijderd"
+          ],
+          [
+            "Google Analytics",
+            "Beheerder op het account",
+            "Alleen Beheerders kunnen gebruikers toevoegen en verwijderen en rollen toewijzen"
+          ],
+          [
+            "Google Bedrijfsprofiel",
+            "Primaire eigenaar",
+            "Een profiel heeft één primaire eigenaar; managers kunnen geen gebruikers toevoegen of verwijderen"
+          ],
+          [
+            "Google Ads en Meta-advertenties",
+            "Beheerder op een account of bedrijfsportfolio dat je bedrijf bezit",
+            "Het bureau moet een partner of gebruiker zijn, niet de eigenaar"
+          ],
+          [
+            "Tag Manager, oproepregistratie, CRM, e-mailmarketing",
+            "Beheerder of eigenaar",
+            "Facturering op jouw naam, met het bureau als gebruiker"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Overdracht van het auteursrecht op het maatwerkontwerp en de code aan je bedrijf bij de laatste betaling.",
+        "Een licentie op alle bestaande code, frameworks of tools die het bureau hergebruikt, zodat je de site kunt blijven draaien en wijzigen.",
+        "Een lijst van licenties van derden (thema's, plugins, lettertypen, stockfoto's) en op wiens naam elk staat.",
+        "Levering van bronbestanden: ontwerpbestanden, toegang tot de coderepository en geëxporteerde content.",
+        "Geen licentiesleutels, kill switches of hosting-lock-ins die de site laten stoppen met werken als je vertrekt."
+      ],
+      "definition": "Een kopie van de bestanden hebben is niet hetzelfde als de rechten erop bezitten; het contract bepaalt wie het auteursrecht heeft.",
+      "heading": "Stap 5: code, ontwerpbestanden en IP-clausules",
+      "paragraphs": [
+        "Circular 30 van het US Copyright Office [Circular 30](https://www.copyright.gov/circs/circ30.pdf) legt uit dat een werk in twee situaties als \"made for hire\" geldt: wanneer een werknemer het maakt als onderdeel van zijn reguliere taken, of wanneer een werk in opdracht in een van negen specifieke categorieën valt en beide partijen een schriftelijke overeenkomst ondertekenen waarin staat dat het een werk in opdracht is. Als een werk niet aan een van die vereisten voldoet, is het geen werk in opdracht.",
+        "Websites die door een extern bureau of freelancer zijn gebouwd, passen niet duidelijk in die negen categorieën, dus een zin over \"work for hire\" alleen doet mogelijk niet wat je verwacht. Vraag een advocaat om het contract te beoordelen, en let op deze clausules:"
+      ],
+      "subsections": [
+        {
+          "heading": "Voordat je het volgende contract tekent",
+          "paragraphs": [
+            "Als je nu een leverancier kiest, voeg deze clausules toe aan je brief en weeg ze mee bij het [vergelijken van offertes voor websiteontwikkeling](/blog/compare-website-development-quotes). Bureaus die vóór de start van het project aarzelen over eigendomsvoorwaarden, worden er na afloop zelden gemakkelijker over."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "PKNIC beheert het .pk-register, en haar site zegt dat de domeinnaamhouder verantwoordelijk is voor het actueel houden van de geregistreerde contactgegevens.",
+      "heading": ".pk-domeinen en PKNIC-accounts",
+      "paragraphs": [
+        "Veel bedrijven in Pakistan registreerden hun .pk- of .com.pk-domein via een reseller, of via de freelancer die de site bouwde. PKNIC merkt op dat haar aangestelde resellers en agenten onafhankelijke bedrijven zijn, dus het account dat je domein beheert, kan bij een derde partij staan in plaats van rechtstreeks bij PKNIC.",
+        "De site van PKNIC heeft aparte opties voor het wijzigen van de geregistreerde gegevens van een domein en voor het wijzigen van de registrar. Vraag degene die het domein registreerde om de houder- en contactgegevens bij te werken naar je bedrijf, en vraag de login voor het account dat het beheert. PKNIC stelt ook dat een domeinnaam na registratie niet kan worden gewijzigd, dus een nieuwe naam betekent een nieuwe registratie, geen bewerking."
+      ]
+    },
+    {
+      "bullets": [
+        "Maak een lijst van elk account uit deze checklist en markeer welke je niet kunt openen.",
+        "E-mail de ontwikkelaar met de lijst, wat je voor elk nodig hebt (eigenaarsrol, overdracht of login) en een redelijke deadline.",
+        "Bied aan om openstaande facturen of verlengingskosten te betalen; veel geschillen gaan over geld, niet over toegang.",
+        "Neem voor het domein contact op met het supportteam van de registrar en vraag welk bewijs van eigendom het accepteert.",
+        "Gebruik voor Google-accounts het eigen eigendoms- of toegangsaanvraagproces van elk product.",
+        "Als een registrar weigert de autorisatiecode aan de vermelde registrant vrij te geven, dien dan een overdrachtsklacht in bij ICANN.",
+        "Als de ontwikkelaar weigert en je gelooft dat het contract je eigendom geeft, overleg dan met een advocaat voordat je de site offline haalt of opnieuw opbouwt."
+      ],
+      "definition": "De meeste toegangsproblemen eindigen met een duidelijk schriftelijk verzoek en een aanbod om alles wat verschuldigd is te vereffenen. Escalatie is voor de gevallen waarin dat mislukt.",
+      "heading": "Hoe je toegang beleefd en juridisch terugkrijgt",
+      "paragraphs": ["Werk deze stappen in volgorde door:"],
+      "subsections": [
+        {
+          "heading": "Wat je niet moet doen",
+          "paragraphs": [
+            "Log niet in op accounts die op naam van iemand anders zijn geregistreerd met inloggegevens die je niet zijn gegeven, en wijzig hun wachtwoorden niet, zelfs niet als je nog een oude login hebt. Het kan juridische problemen veroorzaken en maakt een vriendelijke oplossing minder waarschijnlijk. Houd elk verzoek schriftelijk, zodat er een verslag is van wat je hebt gevraagd en wanneer."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Domein geregistreerd op naam van je bedrijf, registrarlogin op jouw naam, automatische verlenging aan.",
+        "DNS-provideraccount op jouw naam.",
+        "Hosting- of platformaccount in eigendom en gefactureerd aan je bedrijf.",
+        "Beheeraccount voor zakelijke e-mail in handen van je bedrijf.",
+        "CMS-beheerderlogin voor jou, met de ontwikkelaar op een apart account.",
+        "Shopify-winkel in eigendom van je bedrijf, met het bureau als collaborator.",
+        "Licenties voor thema, plugins, apps en lettertypen op jouw naam, met een schriftelijke lijst en verlengingsdata.",
+        "Search Console: je bedrijf is een geverifieerde eigenaar.",
+        "Google Analytics: je bedrijf heeft Beheerderstoegang.",
+        "Google Bedrijfsprofiel: je bedrijf is de primaire eigenaar.",
+        "Advertentieaccounts, pixels en tags in accounts die je bedrijf bezit.",
+        "Ontwerpbestanden en coderepository geleverd of gedeeld.",
+        "Een volledige siteback-up gedownload en door jou opgeslagen.",
+        "Ondertekende overdracht van auteursrechten voor het maatwerkontwerp en de code.",
+        "Een document van één pagina met elke dienst waarvan de site afhankelijk is en wie je voor elk moet contacteren."
+      ],
+      "callout": {
+        "body": "De netste overdrachten beginnen voordat er werk wordt gedaan. Laat de klant het domein, de hosting, het platform en de analyticsaccounts aanmaken en nodig daarna het bureau uit als gebruiker. Aan het einde van het project hoeft er niets te verhuizen; de toegang van het bureau wordt simpelweg verwijderd. Het kost een paar minuten bij de kickoff en voorkomt later een lang heen-en-weer.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Maak de laatste betaling afhankelijk van het compleet zijn van deze lijst.",
+      "heading": "Afdrukbare overdrachtschecklist vóór de laatste betaling",
+      "paragraphs": [
+        "Print hem, voeg hem toe aan het contract en vink elke regel af met je ontwikkelaar tijdens het overdrachtsgesprek:"
+      ]
+    },
+    {
+      "heading": "Maak eigendom vanaf dag één onderdeel van het project",
+      "paragraphs": [
+        "De goedkoopste tijd om eigendom te regelen is voordat het werk begint. Zet de checklist in je brief, maak de accounts zelf aan en voeg je bureau toe als gebruiker. Wanneer je later van bureau of platform wisselt, verhuis je een site die je al beheert.",
+        "Als je niet zeker weet wat je vandaag bezit, kan het [websiteontwikkelingsteam](/services/website-development) van Pixel2Tech deze controle uitvoeren op je huidige site en je vertellen welke accounts moeten verhuizen, en in welke volgorde."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en",
+      "label": "ICANN: Veelgestelde vragen voor registranten over het overdragen van je domeinnaam"
+    },
+    { "href": "https://www.pknic.net.pk/", "label": "PKNIC: .pk-register" },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "label": "Shopify Help Center: Collaboratoraccounts"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7687615",
+      "label": "Search Console Help: Eigenaren, gebruikers en rechten beheren"
+    },
+    {
+      "href": "https://support.google.com/business/answer/3403100",
+      "label": "Google Bedrijfsprofiel Help: Profieleigenaren en -managers"
+    },
+    {
+      "href": "https://www.copyright.gov/circs/circ30.pdf",
+      "label": "U.S. Copyright Office: Circular 30, Works Made for Hire"
+    }
+  ],
+  "title": "Ben jij eigenaar van je website? Checklist voor domein, hosting en code",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

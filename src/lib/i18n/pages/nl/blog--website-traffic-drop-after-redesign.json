@@ -1,0 +1,338 @@
+{
+  "cta": {
+    "body": "Deel uw lanceringsdatum en toegang tot Search Console. Wij voeren de bovenstaande triage uit en vertellen u welke herstellingen eerst het meeste verkeer moeten terugwinnen.",
+    "title": "Verkeer verloren na een herlancering en niet zeker waarom?"
+  },
+  "description": "Rankings of leads verloren na de lancering van een nieuwe site? Triageer de gebruikelijke oorzaken (ontbrekende redirects, noindex-tags, geschrapte content, trage pagina's) en win verkeer terug.",
+  "faqs": [
+    {
+      "a": "Zodra de oorzaken zijn hersteld, volgt herstel op Google's hercrawling. Google zegt dat een kleine tot middelgrote site enkele weken kan duren voordat de meeste pagina's naar nieuwe URL's verhuizen, en grotere sites duren langer. Het valideren van herstellingen in Search Console duurt doorgaans tot ongeveer twee weken, soms veel langer. Herstel dat daarna stagneert, betekent meestal dat een oorzaak nog steeds niet is hersteld.",
+      "q": "Hoe lang duurt het om SEO te herstellen na een website-redesign?"
+    },
+    {
+      "a": "Enige fluctuatie is normaal. Google merkt op dat sites rankingwijzigingen kunnen zien terwijl het hercrawlt en herindexeert na significante wijzigingen. Wat niet normaal is, is een daling geconcentreerd op specifieke pagina's, oude URL's die 404-fouten retourneren, of pagina's uitgesloten door noindex of robots.txt. Controleer het rapport Pagina-indexering en vergelijk klikken per pagina voordat u beslist dat het vanzelf zal settelen.",
+      "q": "Is het normaal dat verkeer daalt na het lanceren van een nieuwe website?"
+    },
+    {
+      "a": "Combineer meerdere bronnen: het Prestatierapport van Search Console voor pagina's die klikken verdienden, het rapport Pagina-indexering voor URL's die nu 404 retourneren, een opgeslagen XML-sitemap, de Wayback Machine van het Internet Archive, exports van backlinktools, uw analyticsrapport met landingspagina's en een back-up van de bestanden of database van de oude site. Voeg ze samen tot één lijst en verwijder duplicaten.",
+      "q": "Hoe vind ik oude URL's als de oude site weg is?"
+    },
+    {
+      "a": "Zelden. Terugdraaien heeft alleen zin als de oude site volledig intact is, u haar exacte URL's kunt herstellen en de nieuwe site problemen heeft die u niet snel kunt herstellen. Anders betekenen een terugdraaiing en een latere herlancering twee migraties en twee rondes hercrawling. Redirects, noindex-tags en ontbrekende content op de nieuwe site herstellen is meestal sneller.",
+      "q": "Moet ik terugdraaien naar de oude website?"
+    },
+    {
+      "a": "Google's richtlijnen voor siteverhuizingen zeggen redirects zo lang mogelijk te behouden, over het algemeen minstens één jaar, zodat het signalen kan overdragen naar de nieuwe URL's, inclusief hercrawling en het opnieuw toewijzen van links van andere sites. Er is zelden een reden om ze daarna te verwijderen, omdat andere sites en oude bladwijzers bezoekers lang na de verhuizing naar de oude URL's kunnen blijven sturen.",
+      "q": "Hoe lang moeten 301-redirects blijven staan?"
+    }
+  ],
+  "heading": "Verkeer gedaald na een redesign? Checklist voor SEO-herstel",
+  "internalLinks": [
+    {
+      "label": "Kosten van een website-redesign voor kleine bedrijven",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "WooCommerce naar Shopify-migratie",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Waarom uw website geen leads genereert",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "De grootste SEO-fouten die bedrijven maken",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "SEO- en zoekgroeidiensten",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "Rankings of leads verloren na de lancering van een nieuwe site? Triageer de gebruikelijke oorzaken (ontbrekende redirects, noindex-tags, geschrapte content, trage pagina's) en win verkeer terug.",
+  "keyTakeaways": [
+    "Enige rankingfluctuatie na een redesign is normaal terwijl Google hercrawlt. Verliezen geconcentreerd op specifieke pagina's, stijgende 404's of pagina's gemarkeerd als noindex zijn dat niet.",
+    "Controleer eerst robots.txt, noindex-tags, canonical-tags en wachtwoorden die zijn overgebleven van staging. Zij kosten minuten om te herstellen en kunnen een hele site verbergen.",
+    "Herbouw de redirectmap vanuit Search Console, oude sitemaps, de Wayback Machine, backlinkexports en back-ups. Gebruik permanente server-side redirects en behoud ze minstens een jaar, zoals Google aanbeveelt.",
+    "Herstel geschrapte content, interne links, titels en gestructureerde gegevens op de pagina's die verkeer verloren, en herstel trage templates aan de hand van Core Web Vitals-doelen.",
+    "Als het verkeer standhield maar leads daalden, test dan formulieren, telefoonlinks en conversietags voordat u SEO de schuld geeft."
+  ],
+  "keywords": [
+    "traffic dropped after website redesign",
+    "lost rankings after website redesign",
+    "website migration seo recovery",
+    "301 redirects after redesign",
+    "organic traffic drop new website",
+    "google search console after relaunch"
+  ],
+  "kind": "article",
+  "nav": "Verkeer gedaald na een redesign? Checklist voor SEO-herstel",
+  "path": "/blog/website-traffic-drop-after-redesign",
+  "sections": [
+    {
+      "definition": "Verkeer daalt meestal na een redesign omdat de nieuwe site iets veranderde waarop zoekmachines vertrouwden: oude URL's die nu 404's retourneren in plaats van te redirecten, een overgebleven noindex-tag of robots.txt-blokkade van staging, content die werd geschrapt, verloren interne links, geresette titels of tragere pagina's. De meeste hiervan kunnen in een middag in Search Console worden gediagnosticeerd.",
+      "heading": "Waarom daalt verkeer na een website-redesign?",
+      "paragraphs": [
+        "Begin met te beslissen of u überhaupt een probleem hebt. Google's [gids voor siteverhuizingen](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) zegt dat u bij elke significante wijziging aan een site rankingfluctuaties kunt zien terwijl Google haar hercrawlt en herindexeert, en dat een kleine tot middelgrote site enkele weken kan duren voordat de meeste pagina's naar nieuwe URL's verhuizen.",
+        "Een schommeling in de eerste weken is dus verwacht. Een daling die geconcentreerd is op bepaalde pagina's, of die samenvalt met fouten in Search Console, is dat niet. De onderstaande tabel helpt u de twee uit elkaar te houden."
+      ],
+      "table": {
+        "caption": "Normaal settelen versus tekenen van een echt probleem",
+        "headers": ["Normaal settelen", "Tekenen van een echt probleem"],
+        "rows": [
+          [
+            "Rankings bewegen enkele weken rond en stabiliseren daarna",
+            "Specifieke pagina's verliezen het grootste deel van hun klikken en komen niet terug"
+          ],
+          [
+            "Oude URL's worden geleidelijk vervangen door nieuwe in resultaten",
+            "Oude URL's verschijnen als Niet gevonden (404) in Search Console"
+          ],
+          [
+            "Aantal geïndexeerde pagina's dipt kort en herstelt daarna",
+            "Geïndexeerde pagina's dalen terwijl noindex- of robots.txt-uitsluitingen groeien"
+          ],
+          [
+            "Leads stijgen en dalen met het verkeer",
+            "Verkeer houdt stand, maar formulier- of bel-leads dalen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Open uwdomein.com/robots.txt en zoek naar \"Disallow: /\" of regels die belangrijke mappen blokkeren.",
+        "Bekijk de bron van een paar belangrijke pagina's en zoek naar \"noindex\" in de robots-metatag. Controleer ook de HTTP-responsheaders op een X-Robots-Tag.",
+        "Zorg er in WordPress voor dat de instelling die zoekmachines ontmoedigt de site te indexeren is uitgeschakeld.",
+        "Controleer canonical-tags: zij moeten wijzen naar het live domein, niet het staging-domein.",
+        "Zorg ervoor dat de live site niet achter een wachtwoord zit of crawlers een inlogpagina serveert."
+      ],
+      "definition": "Controleer eerst op onbedoelde blokkering. Eén noindex-tag of robots.txt-regel overgenomen van staging kan een hele site verbergen voor zoekopdrachten, en het kost minuten om te herstellen.",
+      "heading": "Eerste 30 minuten: robots.txt, noindex en staging-restanten",
+      "paragraphs": [
+        "Ontwikkelsites zijn meestal verborgen voor zoekmachines, en de instellingen die ze verbergen overleven soms de lancering. Controleer deze vóór al het andere:"
+      ],
+      "subsections": [
+        {
+          "heading": "Bevestig het in Search Console",
+          "paragraphs": [
+            "Open het [rapport Pagina-indexering](https://support.google.com/webmasters/answer/7440203) en kijk waarom pagina's niet worden geïndexeerd. \"URL gemarkeerd als 'noindex'\" en \"URL geblokkeerd door robots.txt\" zijn de eerste twee redenen om te controleren. Google's helppagina merkt ook op dat een daling in geïndexeerde pagina's zonder bijpassende stijging in fouten kan betekenen dat u bestaande pagina's blokkeert via robots.txt, noindex of een vereiste login.",
+            "Houd er rekening mee dat robots.txt en noindex verschillende taken doen. Google's [robots.txt-documentatie](https://developers.google.com/search/docs/crawling-indexing/robots/intro) zegt dat robots.txt geen mechanisme is om een pagina uit Google te houden, en dat een geblokkeerde URL toch in resultaten kan verschijnen zonder beschrijving. Voer nadat u een pagina hebt hersteld een live test uit in URL-inspectie om te bevestigen dat indexering is toegestaan, en vraag daarna indexering aan."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Een redirectmap vermeldt elke oude URL en de ene nieuwe URL die haar het best vervangt, geserveerd met een permanente server-side redirect.",
+      "heading": "Redirects: vind oude URL's die nu 404'en en herbouw de redirectmap",
+      "paragraphs": [
+        "Oude URL's die nu 404 retourneren zijn de meest voorkomende oorzaak van blijvende verliezen. Links van andere sites, bladwijzers en Google's index wijzen allemaal naar de oude adressen, en zonder redirects heeft de waarde die aan die pagina's verbonden is nergens om heen te gaan.",
+        "In het rapport Pagina-indexering vermeldt \"Niet gevonden (404)\" URL's die Google opvroeg en niet kon vinden, en \"Redirectfout\" markeert ketens die te lang zijn, lussen en gebroken redirectdoelen. Als de oude site weg is, herbouw dan de volledige lijst met oude URL's uit zoveel mogelijk van deze bronnen:"
+      ],
+      "subsections": [
+        {
+          "heading": "Hoe u de redirects schrijft",
+          "paragraphs": [
+            "Koppel elke oude URL aan haar dichtstbijzijnde equivalente pagina, niet aan de homepage. Google's [redirectdocumentatie](https://developers.google.com/search/docs/crawling-indexing/301-redirects) beveelt een permanente server-side redirect (een 301 of 308) aan telkens wanneer u de URL van een pagina wijzigt, en zegt JavaScript-redirects alleen te gebruiken als u geen server-side of meta-refresh redirects kunt gebruiken.",
+            "Vermijd ketens, waar een oude URL redirect naar een andere oude URL voordat hij de nieuwe pagina bereikt. Werk de oude redirects bij zodat elk rechtstreeks naar de uiteindelijke bestemming wijst. Google's gids voor siteverhuizingen zegt redirects zo lang mogelijk te behouden, over het algemeen minstens één jaar, zodat het signalen kan overdragen naar de nieuwe URL's."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Waar u oude URL's vindt wanneer de oude site weg is",
+        "headers": ["Bron", "Wat het u geeft", "Beperkingen"],
+        "rows": [
+          [
+            "Prestatierapport van Search Console",
+            "Pagina's die klikken en vertoningen verdienden vóór de lancering; vergelijk datumbereiken en exporteer per pagina",
+            "Alleen pagina's die verschenen in Google-resultaten"
+          ],
+          [
+            "Rapport Pagina-indexering",
+            "Oude URL's die Google nu ziet als 404's of redirectfouten",
+            "Alleen URL's die Google heeft geprobeerd te crawlen"
+          ],
+          [
+            "Oude XML-sitemap",
+            "De pagina's waarover de oude site zoekmachines vertelde",
+            "Alleen als iemand een kopie heeft bewaard"
+          ],
+          [
+            "Wayback Machine van het Internet Archive",
+            "Gearchiveerde kopieën van oude pagina's, hun URL's en hun content",
+            "Dekking van kleine sites is ongelijk"
+          ],
+          [
+            "Exports van backlinktools",
+            "Oude URL's waarnaar andere sites linken",
+            "Alleen zo compleet als de crawl van de tool"
+          ],
+          [
+            "Analyticsrapport met landingspagina's",
+            "Oude URL's die bezoeken ontvingen",
+            "Alleen voor de periode dat de oude tracking draaide"
+          ],
+          [
+            "Back-up of database van de oude site",
+            "Elke pagina- en bericht-URL",
+            "Heeft toegang tot de oude hosting of bestanden nodig"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Dienstenpagina's ingekort tot een kop en drie bullets.",
+        "Afzonderlijke dienstenpagina's samengevoegd tot één algemene \"Diensten\"-pagina.",
+        "FAQ-secties verwijderd, of verplaatst naar widgets die pas laden na een klik.",
+        "Locatie- of servicegebiedpagina's geschrapt.",
+        "Blogberichten achtergelaten in de migratie.",
+        "Casestudy's, bio's of bronpagina's verwijderd."
+      ],
+      "definition": "Redesigns schrappen vaak woorden om pagina's er schoner uit te laten zien, en de tekst die verdween was soms de tekst die rankte.",
+      "heading": "Content die verdween in het redesign",
+      "paragraphs": ["Zoek naar deze patronen op de pagina's die de meeste klikken verloren:"],
+      "subsections": [
+        {
+          "heading": "Vergelijk oud en nieuw, pagina per pagina",
+          "paragraphs": [
+            "Haal de oude versie van elke getroffen pagina op in de Wayback Machine of een opgeslagen crawl en zet haar naast de nieuwe. Als de oude pagina vragen beantwoordde die de nieuwe niet beantwoordt, herstel die content dan in een vorm die past bij het nieuwe ontwerp. Als twee diensten werden samengevoegd tot één pagina, overweeg ze dan opnieuw te splitsen zodat elk een pagina heeft die past bij waar mensen naar zoeken."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Interne links vertellen zoekmachines welke pagina's ertoe doen. Een eenvoudiger menu kan pagina's die vroeger één klik van de homepage verwijderd waren stilletjes degraderen.",
+      "heading": "Interne links, navigatie en verweesde pagina's",
+      "paragraphs": [
+        "Nieuwe ontwerpen trimmen navigatie vaak tot een paar items en laten footerlinks vallen. Pagina's die van elke pagina werden gelinkt, worden nu mogelijk van nergens gelinkt, wat ze moeilijker te ontdekken maakt en signaleert dat ze minder ertoe doen.",
+        "Crawl de nieuwe site met een sitecrawler en vermeld belangrijke pagina's met weinig of geen interne links. Voeg ze terug toe via navigatie, gerelateerde dienstenblokken, locatielijsten en in-tekst links van relevante pagina's. Controleer daarna dat de XML-sitemap elke pagina vermeldt die u geïndexeerd wilt hebben en geen die u niet wilt, en dien haar opnieuw in in Search Console."
+      ]
+    },
+    {
+      "bullets": [
+        "Titels vervangen door een patroon \"Paginanaam | Merk\" dat de dienst en de stad laat vallen.",
+        "Metabeschrijvingen leeg gelaten of gedupliceerd over pagina's.",
+        "Ontbrekende of dubbele H1-koppen uit de nieuwe templates.",
+        "Gestructureerde gegevens zoals LocalBusiness-, FAQ- of breadcrumb-markup niet overgedragen.",
+        "Alt-tekst van afbeeldingen verloren toen media opnieuw werd geüpload.",
+        "Open Graph-tags ontbreken, zodat gedeelde links geen afbeelding of de verkeerde titel tonen."
+      ],
+      "definition": "Templatestandaarden kunnen de paginaspecifieke titels, beschrijvingen, koppen en gestructureerde gegevens overschrijven die de oude site had opgebouwd.",
+      "heading": "Titels, meta, koppen en gestructureerde gegevens die werden gereset",
+      "paragraphs": ["Controleer de pagina's die verkeer verloren op deze resets:"],
+      "subsections": [
+        {
+          "heading": "Herstel wat werkte",
+          "paragraphs": [
+            "Haal de oude titels en beschrijvingen op uit de Wayback Machine of een crawl van vóór de lancering en herstel de titels die presteerden, aangepast aan de nieuwe paginacontent. Herschep gestructureerde gegevens op templateniveau, zodat elke pagina van een type ze automatisch krijgt."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Een zwaarder ontwerp kan pagina's genoeg vertragen om zowel rankings als conversies te schaden, vooral op mobiel.",
+      "heading": "Regressies in snelheid en Core Web Vitals",
+      "paragraphs": [
+        "Grote hero-video's, sliders, animatiebibliotheken, extra lettertypen en trackingscripts zijn de gebruikelijke boosdoeners. Google's [Core Web Vitals](https://web.dev/articles/vitals)-doelen zijn Largest Contentful Paint binnen 2.5 seconden, Interaction to Next Paint van 200 milliseconden of minder en Cumulative Layout Shift van 0.1 of minder, gemeten op het 75e percentiel van paginaladingen op mobiel en desktop.",
+        "Als de nieuwe templates die doelen missen, herstel dan de templates in plaats van afzonderlijke pagina's: verklein en comprimeer afbeeldingen, prioriteer de hoofdafbeelding, verwijder scripts die niemand gebruikt en reserveer ruimte voor elementen die laat laden zodat de lay-out niet springt."
+      ]
+    },
+    {
+      "bullets": [
+        "Dien elk formulier in en bevestig dat zowel de e-mailmelding als de CRM-invoer aankomt.",
+        "Controleer spamfilters en het meldingsadres, dat na de lancering soms nog steeds naar de inbox van een ontwikkelaar wijst.",
+        "Bevestig dat telefoonnummers, inclusief call-trackingnummers, correct en tikbaar zijn op mobiel.",
+        "Controleer dat de bedankpagina-URL's waarop uw conversietags vertrouwden nog steeds bestaan.",
+        "Verifieer dat Google Analytics-, Google Ads- en Meta-tags vuren op de nieuwe templates.",
+        "Controleer of een nieuwe toestemmingsbanner veranderde welke tags vuren, en of dat overeenkomt met wat u bedoelde.",
+        "Vergelijk conversiepercentages per pagina, niet alleen als een totaal voor de hele site."
+      ],
+      "definition": "Als sessies stabiel zijn maar oproepen en formulierleads daalden, zit het probleem meestal in het conversiepad of de tracking, niet in zoekopdrachten.",
+      "heading": "Wanneer verkeer prima is maar leads daalden",
+      "paragraphs": ["Werk deze lijst door voordat u iets SEO-gerelateerds aanraakt:"],
+      "subsections": [
+        {
+          "heading": "Ga dieper in op leadproblemen",
+          "paragraphs": [
+            "Als de tracking klopt en leads nog steeds dalen, kan het probleem de pagina's zelf zijn: zwakkere calls to action, langere formulieren of ontbrekende vertrouwenssignalen. Onze gids over een [website die geen leads genereert](/blog/website-not-generating-leads) dekt de gebruikelijke oorzaken."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Zodra de oorzaken zijn hersteld, gebeurt het meeste herstel terwijl Google de getroffen pagina's hercrawlt. Verwacht voor een kleine of middelgrote site weken in plaats van dagen.",
+      "heading": "Hoe lang duurt herstel, en wat moet u wekelijks monitoren?",
+      "paragraphs": [
+        "Google's gids voor siteverhuizingen zegt dat een kleine tot middelgrote site enkele weken kan duren voordat de meeste pagina's verhuizen, en grotere sites duren langer. Klik na het herstellen van problemen in het rapport Pagina-indexering op Herstelling valideren; Google's helppagina zegt dat validatie doorgaans tot ongeveer twee weken duurt, maar in sommige gevallen veel langer kan duren.",
+        "Moet u terugdraaien naar de oude site? Alleen als de oude site nog intact bestaat, de nieuwe fundamentele problemen heeft die u niet snel kunt herstellen en u de oude URL's exact kunt herstellen. Een terugdraaiing gevolgd door een tweede herlancering is twee migraties, dus in de meeste gevallen is vooruit herstellen sneller."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Klikken en vertoningen per pagina, vergeleken met dezelfde periode vóór de lancering.",
+            "Rapport Pagina-indexering: 404's, noindex, robots.txt-blokkades en redirectfouten.",
+            "Uw belangrijkste oude URL's: redirecten nog steeds in één sprong naar de juiste pagina.",
+            "Rankings voor uw belangrijkste dienst- en locatietermen.",
+            "Formulierinzendingen en oproepen, vergeleken met vóór de lancering.",
+            "Het Core Web Vitals-rapport voor de nieuwe templates."
+          ],
+          "heading": "Wekelijkse monitoringchecklist",
+          "paragraphs": ["Controleer deze elke week totdat de getallen settelen:"]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Crawl de oude site en bewaar de volledige URL-lijst met titels, metabeschrijvingen en gestructureerde gegevens.",
+        "Exporteer toppagina's uit Search Console en de URL's waarnaar andere sites linken.",
+        "Bouw de redirectmap en test haar op staging.",
+        "Verwijder staging-noindex-tags, robots.txt-blokkades en wachtwoorden bij de lancering en controleer een uur later opnieuw.",
+        "Vergelijk de content van belangrijke pagina's, oud tegen nieuw.",
+        "Test elk formulier, elke telefoonlink en elke conversietag.",
+        "Dien de nieuwe XML-sitemap in in Search Console.",
+        "Bewaar een volledige back-up van de oude site waar u haar kunt bereiken."
+      ],
+      "callout": {
+        "body": "Bewaar vóór een herlancering de volledige URL-lijst van de oude site en een kopie van haar XML-sitemap ergens buiten het oude hostingaccount, zoals een gedeelde schijf. Hosting wordt vaak de week na de lancering opgezegd, en die lijst is het ene ding dat u later niet perfect kunt herbouwen. Het kost minuten en verandert elk probleem na de lancering in een opzoeking in plaats van een onderzoek.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "De meeste verkeersverliezen bij redesigns zijn te voorkomen met een paar uur voorbereiding vóór de lanceringsdag.",
+      "heading": "Een checklist vóór de lancering zodat het de volgende keer niet gebeurt",
+      "paragraphs": ["Voer deze uit voordat een redesign of platformwissel live gaat:"],
+      "subsections": [
+        {
+          "heading": "Plan de volgende goed",
+          "paragraphs": [
+            "Als u een redesign plant, budgetteer deze stappen dan als hun eigen regel; onze gids over [kosten van een website-redesign](/blog/website-redesign-cost-small-business) laat zien waar zij passen. Als u al in herstel bent, kan het [SEO- en zoekgroei](/services/seo-and-search-growth)-team van Pixel2Tech deze triage op uw site uitvoeren en de redirectmap met u herbouwen."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central: siteverhuizingen met URL-wijzigingen"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "label": "Google Search Central: redirects en Google Search"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7440203",
+      "label": "Search Console Help: rapport Pagina-indexering"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      "label": "Google Search Central: inleiding tot robots.txt"
+    },
+    {
+      "href": "https://web.dev/articles/vitals",
+      "label": "web.dev: Web Vitals"
+    }
+  ],
+  "title": "Verkeer gedaald na een redesign? Checklist voor SEO-herstel",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

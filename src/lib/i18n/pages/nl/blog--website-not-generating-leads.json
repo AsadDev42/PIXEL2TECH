@@ -1,0 +1,281 @@
+{
+  "cta": {
+    "body": "Stuur ons uw site en vertel ons waar leads heen moeten gaan. Wij voeren de phone-first audit uit deze gids uit en vertellen u welk lek u eerst moet herstellen, voordat iemand over een redesign praat.",
+    "title": "Wilt u dat iemand uw leadflow test?"
+  },
+  "description": "Krijgt u bezoekers maar weinig aanvragen? Controleer tracking, formulierlevering, verkeersfit, aanbod, vertrouwen en responstijd met deze diagnose voor Amerikaanse dienstverlenende bedrijven.",
+  "faqs": [
+    {
+      "a": "Meestal om een van vijf redenen: leads worden niet geregistreerd, formulier-e-mails of oproepen gaan verloren, het verkeer is het verkeerde publiek, de pagina maakt de volgende stap niet duidelijk, of leads komen binnen en niemand reageert snel. Controleer eerst meting en levering, omdat een gebroken formulier of een niet-getrackt telefoonnummer een werkende site er dood kan laten uitzien. Vergelijk daarna resultaten per verkeersbron en landingspagina.",
+      "q": "Waarom krijgt mijn website verkeer maar geen leads?"
+    },
+    {
+      "a": "Er is geen betrouwbaar universeel getal. Gepubliceerde benchmarks mengen sectoren, verkeersbronnen en definities van een conversie, dus het cijfer van een ander bedrijf vertelt u weinig. Meet uw eigen baseline per dienstenpagina en per verkeersbron, tel oproepen net zo goed als formulieren en track gekwalificeerde leads in plaats van ruwe inzendingen. Verbetering ten opzichte van uw eigen baseline is het getal dat ertoe doet.",
+      "q": "Wat is een goed conversiepercentage voor een website van een dienstverlenend bedrijf?"
+    },
+    {
+      "a": "Zo weinig als u nodig hebt om goed te reageren. Voor de meeste dienstverlenende bedrijven betekent dat een naam, een telefoonnummer of e-mailadres en één of twee kwalificerende vragen zoals postcode of type dienst. Elk extra veld kost enkele voltooiingen, en elk veld dat u verwijdert geeft uw team minder context. Als uw team bij elk eerste gesprek dezelfde vraag stelt, hoort die op het formulier thuis.",
+      "q": "Hoeveel velden moet een contactformulier hebben?"
+    },
+    {
+      "a": "Dien het zelf in met een unieke testnaam vanaf zowel een telefoon als een desktop en bevestig daarna drie dingen: de melding bereikte de juiste inbox (controleer ook spam), de invoer verscheen in uw CRM of formulierlogboek en de gebeurtenis registreerde in Google Analytics. Herhaal dit na elke plugin-, thema- of hostingwijziging, en anders minstens maandelijks.",
+      "q": "Hoe weet ik of mijn contactformulier werkt?"
+    },
+    {
+      "a": "Publiceer waar u kunt een startprijs, een typische range of de factoren die de prijs bepalen. Het helpt bezoekers zichzelf te kwalificeren, zodat de aanvragen die u krijgt serieuzer zijn. Waar prijsstelling echt afhangt van een bezoek ter plaatse of een dossierbeoordeling, leg dan uit hoe het schattingsproces werkt en of het iets kost. Een kaal ‘neem contact met ons op voor prijzen’ geeft bezoekers niets om op af te gaan.",
+      "q": "Moet ik prijzen op de website van mijn dienstverlenende bedrijf zetten?"
+    }
+  ],
+  "heading": "Website genereert geen leads? Een diagnose voor dienstverlenende bedrijven",
+  "internalLinks": [
+    {
+      "label": "Google Ads-landingspagina's voor dienstverlenende bedrijven",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "Offline conversietracking voor dienstverlenende bedrijven",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Hoe u leadopvolging automatiseert",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Waarom verkeer daalt na een redesign",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Websiteontwikkeling",
+      "to": "/services/website-development"
+    }
+  ],
+  "intro": "Krijgt u bezoekers maar weinig aanvragen? Controleer tracking, formulierlevering, verkeersfit, aanbod, vertrouwen en responstijd met deze diagnose voor Amerikaanse dienstverlenende bedrijven.",
+  "keyTakeaways": [
+    "Sluit eerst ontbrekende gegevens uit. Dien elk formulier in, bel elk nummer en bevestig dat elke lead verschijnt in uw inbox, uw CRM en Google Analytics voordat u het ontwerp wijzigt.",
+    "Splits resultaten per verkeersbron en landingspagina. Het juiste publiek zonder aanvragen is een paginaprobleem. Het verkeerde publiek is een targetingprobleem, en een redesign herstelt dat niet.",
+    "Geef elke pagina één duidelijke volgende stap op mobiel: tik-om-te-bellen, een kort formulier of een boekingslink. Vraag alleen wat u nodig hebt om te reageren.",
+    "Testimonials moeten echt zijn. De Consumer Reviews and Testimonials Rule van de FTC, van kracht sinds 21 oktober 2024, dekt testimonials die een bedrijf publiceert op zijn eigen website.",
+    "Het lek zit vaak ná het formulier. In een HBR-audit van 2.241 Amerikaanse bedrijven reageerde 23% helemaal nooit op een weblead."
+  ],
+  "keywords": [
+    "website not generating leads",
+    "website traffic but no leads",
+    "why is my website not getting leads",
+    "service business website conversion rate",
+    "contact form not converting",
+    "improve website conversions small business"
+  ],
+  "kind": "article",
+  "nav": "Website genereert geen leads? Een diagnose voor dienstverlenende bedrijven",
+  "path": "/blog/website-not-generating-leads",
+  "sections": [
+    {
+      "definition": "Een dienstenwebsite die bezoeken krijgt maar weinig aanvragen heeft meestal een van vijf problemen: leads komen binnen maar worden niet geregistreerd, formulier-e-mails of oproepen gaan verloren, het verkeer is het verkeerde publiek, de pagina verbergt de volgende stap, of niemand reageert snel genoeg. Controleer ze in die volgorde, omdat elke herstelling afhangt van de vorige.",
+      "heading": "Waarom krijgt uw website verkeer maar geen leads?",
+      "paragraphs": [
+        "Het meeste advies over dit onderwerp springt meteen naar koppen, knoppen en kleuren. Die doen ertoe, maar zij komen op de vierde of vijfde plaats. Als uw contactformulier sinds een plugin-update stilletjes faalt, verandert een nieuwe hero-sectie niets.",
+        "Deze gids is voor eigenaren en marketingmanagers bij Amerikaanse dienstverlenende bedrijven, zoals advocatenpraktijken, thuisdiensten, klinieken en B2B-aanbieders, waar een lead een oproep, een formulier of een boeking is in plaats van een checkout. Werk hem van boven naar beneden door en schrijf bij elke stap op wat u vindt. De notities worden uw briefing, of u dingen nu zelf herstelt of ze aan iemand anders overhandigt."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Voordat wij een redesign offreren voor een leadgeneratiesite, voeren wij vanaf een telefoon een audit van één uur uit: dien elk formulier in met een unieke testnaam, tik op elk telefoonnummer en elke boekingslink en noteer wat aankomt, waar en hoe lang het duurt. Het kost niets en het vertelt u of u een website herstelt of loodgieterswerk herstelt.",
+        "title": "Vanuit de studio"
+      },
+      "definition": "Bevestig voordat u uw conversiepercentage beoordeelt dat elke aanvraag wordt geteld. Een gebroken formuliergebeurtenis, een niet-getrackt telefoonnummer of een CRM dat niet is gesynchroniseerd kan een werkende website er dood laten uitzien.",
+      "heading": "Eerste controle: verliest u leads, of verliest u de gegevens?",
+      "paragraphs": [
+        "Begin met een eenvoudige afstemming. Tel de aanvragen die uw team vorige maand echt afhandelde: e-mails, oproepen, geboekte afspraken. Vergelijk dat getal daarna met wat Google Analytics en uw CRM voor dezelfde periode registreerden. Als de getallen ver uit elkaar liggen, herstel dan de meting voordat u het ontwerp aanraakt.",
+        "In Google Analytics 4 telt een formulierinzending alleen als conversie als u haar verzamelt als gebeurtenis en haar markeert als een key event. Google's [documentatie over key events](https://support.google.com/analytics/answer/9267568) legt uit dat elke verzamelde gebeurtenis op deze manier kan worden gemarkeerd, en dat key events daarna verschijnen als een kolom in rapporten zoals Landingspagina's en Gebruikersacquisitie. U hebt die kolom nodig voor de volgende stap, dus stel haar nu in.",
+        "Telefonische leads zijn de gebruikelijke blinde vlek. Op een dienstensite tikken veel bezoekers op het nummer in plaats van een formulier in te vullen. Als u alleen formulieren telt, ziet een pagina die de hele dag oproepen produceert eruit als een mislukking. Track minstens tikken op telefoonlinks. Als telefoon uw hoofdkanaal is, gebruik dan call tracking. Wij dekken de bedrading in [offline conversietracking voor dienstverlenende bedrijven](/blog/offline-conversion-tracking-service-business)."
+      ],
+      "table": {
+        "caption": "Meetproblemen die eruitzien als een leadprobleem",
+        "headers": ["Symptoom", "Waarschijnlijke oorzaak", "Snelle test"],
+        "rows": [
+          [
+            "Uw team handelde aanvragen af, analytics toont er geen",
+            "Formuliergebeurtenis vuurt niet, of is niet gemarkeerd als key event",
+            "Dien het formulier in en kijk of de gebeurtenis verschijnt in GA4 Realtime"
+          ],
+          [
+            "Analytics toont inzendingen, de inbox is leeg",
+            "Meldings-e-mails gaan naar spam of naar een oud adres",
+            "Dien een test in met een unieke naam en doorzoek elke inbox en spammap"
+          ],
+          [
+            "Oproepen gebeuren maar er worden geen conversies geregistreerd",
+            "Telefoontikken of oproepen worden niet getrackt",
+            "Tik op het nummer op een telefoon en zoek naar de gebeurtenis"
+          ],
+          [
+            "Getallen daalden vlak na een site-update",
+            "Trackingtag of formulierplugin gebroken in de release",
+            "Vergelijk de week vóór en na de releasedatum"
+          ],
+          [
+            "Advertentieplatforms rapporteren conversies die uw CRM niet kan vinden",
+            "Dubbele of verkeerd vurende conversietags",
+            "Vergelijk conversietijdstempels met CRM-invoeren"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Dien elk formulier wekelijks in met een unieke testnaam en bevestig dat het landt in het CRM en de juiste inbox.",
+        "Verstuur formuliermeldingen vanaf een geauthenticeerd adres op uw domein, niet vanaf het e-mailadres van de bezoeker.",
+        "Bewaar een kopie van elke inzending buiten e-mail: CRM, formulierinvoeren of een spreadsheet.",
+        "Bel uw eigen nummer tijdens de lunch, na 17.00 uur en op een zaterdag. Noteer wat een beller hoort.",
+        "Controleer dat de voicemailbox ruimte heeft en de begroeting zegt wanneer u terugbelt.",
+        "Bevestig dat het telefoonnummer op de site overeenkomt met uw Google Bedrijfsprofiel en uw advertenties."
+      ],
+      "heading": "Formulierlevering, spamfilters en gemiste oproepen",
+      "paragraphs": [
+        "Een formulier dat een bedankbericht toont, heeft niet noodzakelijkerwijs iets geleverd. Veel websiteformulieren versturen meldings-e-mails rechtstreeks vanaf de webserver, soms met het adres van de bezoeker als afzender. E-mailproviders behandelen niet-geauthenticeerde e-mail met argwaan. Gmail's [richtlijnen voor e-mailafzenders](https://support.google.com/a/answer/81126) vereisen dat elke afzender SPF- of DKIM-authenticatie instelt voor zijn domein, en bulkverzenders hebben SPF, DKIM en DMARC nodig.",
+        "De praktische herstelling is formuliermeldingen te versturen via een geauthenticeerde e-maildienst op uw eigen domein, en elke inzending ergens anders dan een inbox op te slaan: uw CRM, het invoerlogboek van de formuliertool of een database. Dan kan een spamfilter een lead vertragen maar niet wissen.",
+        "Oproepen lekken op stillere manieren. Een nummer dat tijdens de lunch naar een lege receptie belt, een voicemailbox die vol is, of een begroeting buiten kantooruren die niet zegt wanneer iemand terugbelt, verliezen allemaal mensen die al hadden besloten te bellen. Niets hiervan verschijnt in analytics."
+      ]
+    },
+    {
+      "definition": "Als de juiste mensen bezoeken en niet aanvragen, hebt u een conversieprobleem. Als de verkeerde mensen bezoeken, hebt u een verkeersprobleem, en de pagina herontwerpen herstelt dat niet.",
+      "heading": "Is het een verkeersprobleem of een conversieprobleem?",
+      "paragraphs": [
+        "Open het rapport Landingspagina's in GA4 met de kolom key events zichtbaar en voeg daarna de verkeersbron toe als secundaire dimensie. U zoekt naar patronen per pagina en bron, niet naar één conversiepercentage voor de hele site.",
+        "Drie patronen zijn gebruikelijk. Blogberichten die ranken voor informatieve zoekopdrachten brengen lezers die een antwoord willen, geen aanbieder, dus een laag aanvraagpercentage daar is normaal. Betaalde campagnes met brede zoekwoorden kunnen mensen buiten uw servicegebied brengen, of mensen die op zoek zijn naar banen, doe-het-zelfhulp of gratis advies. En dienstenpagina's die de juiste bezoekers aantrekken maar toch niets produceren, zijn uw echte conversieprobleem.",
+        "Als betaalde zoekopdrachten het lek zijn, doet een [speciale Google Ads-landingspagina](/blog/google-ads-landing-page-service-business) er meestal meer toe dan homepageteksten. Als het verkeer vlak na een herlancering daalde, controleer dan rankings en redirects in Search Console voordat u iets anders wijzigt."
+      ],
+      "table": {
+        "caption": "Het landingspaginarapport lezen",
+        "headers": ["Wat u ziet", "Wat het meestal betekent", "Waar u het herstelt"],
+        "rows": [
+          [
+            "Hoog verkeer en weinig aanvragen op blogberichten uit informatieve zoekopdrachten",
+            "Lezers die onderzoeken, niet kopen",
+            "Voeg een relevante dienstenlink of aanbod toe, maar beoordeel het bericht niet als een verkooppagina"
+          ],
+          [
+            "Betaalde klikken met bijna geen aanvragen",
+            "Mismatch in zoekwoord, locatie of publiek",
+            "Rapport met zoektermen, negatieve zoekwoorden, locatie-instellingen, een speciale landingspagina"
+          ],
+          [
+            "Dienstenpagina met gekwalificeerde bezoekers en weinig aanvragen",
+            "Probleem met duidelijkheid, aanbod of frictie",
+            "De vijfsecondentest, de secties over aanbod en frictie, en vertrouwen hieronder"
+          ],
+          [
+            "Verkeer daalde scherp na een sitewijziging",
+            "Verloren rankings of gebroken redirects",
+            "Search Console en uw redirectmap"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "De vijfsecondentest: wat u doet, voor wie, en waar",
+      "paragraphs": [
+        "Laat uw belangrijkste dienstenpagina vijf seconden zien aan iemand die uw bedrijf niet kent en verberg haar daarna. Stel drie vragen: wat doet dit bedrijf, voor wie is het, en waar werkt het? Als zij niet alle drie kunnen beantwoorden, laat de pagina bezoekers te hard werken.",
+        "Dienstverlenende bedrijven falen vaak op de derde vraag. De kop van een loodgietersbedrijf zegt ‘Kwaliteitsservice waarop u kunt vertrouwen’ en noemt nooit een stad. Een advocatenkantoor vermeldt praktijkgebieden maar niet de staat waar zijn advocaten een licentie hebben. Een B2B-bedrijf beschrijft zijn ‘oplossingen’ zonder te zeggen wat het echt levert.",
+        "Herschrijf de bovenkant van de pagina zodat de kop de dienst en de plaats noemt, en de regel eronder de klant en het resultaat noemt. Voor een hypothetische loodgieter zou dat kunnen luiden: ‘Reparatie en vervanging van boilers in Mesa en Chandler. Schriftelijke offertes voordat er werk begint.’ Het is minder slim en veel nuttiger."
+      ]
+    },
+    {
+      "bullets": [
+        "Eén primaire call to action per pagina, herhaald na belangrijke secties",
+        "Het telefoonnummer als tik-om-te-bellen-link op mobiel, met overal hetzelfde nummer",
+        "Formulieren met alleen de velden die u nodig hebt om te antwoorden, plus één kwalificerende vraag",
+        "Een duidelijke belofte na inzending: wie zal reageren, hoe en tegen wanneer",
+        "Geen pop-up die de pagina op mobiel bedekt voordat iemand iets heeft gelezen",
+        "Boekingslinks die echte beschikbare tijden openen, geen generieke contactpagina"
+      ],
+      "definition": "Elke pagina moet één volgende stap duidelijk maken: bellen, een offerte aanvragen of een tijd boeken. Bied alleen een tweede optie aan wanneer zij een ander type bezoeker dient.",
+      "heading": "Aanbod en frictie: één volgende stap per pagina",
+      "paragraphs": [
+        "Een dienstenpagina met ‘Bel ons’, ‘Vraag een offerte aan’, ‘Boek een consult’, ‘Download onze gids’ en een nieuwsbriefbox vraagt de bezoeker te kiezen voordat hij heeft besloten u te vertrouwen. Kies de actie die past bij hoe uw klanten meestal kopen. Nooddiensten moeten leiden met tik-om-te-bellen. Doordachte aankopen zoals juridische zaken of verbouwingen passen bij een kort formulier of een boekingslink.",
+        "Formulierlengte is een afweging, geen regel. Elk veld dat u toevoegt kost enkele voltooiingen, en elk veld dat u verwijdert betekent dat uw team minder weet voordat het reageert. Vraag wat u nodig hebt om goed te reageren: een naam, een telefoonnummer of e-mailadres en één of twee kwalificerende vragen zoals postcode of type dienst. Al het andere kan wachten tot het eerste gesprek.",
+        "Op mobiel moet de volgende stap zichtbaar zijn zonder scrollen en bereikbaar blijven terwijl de bezoeker leest. Een slanke sticky belbalk doet dat goed, zolang hij geen content bedekt of rondspringt terwijl de pagina laadt."
+      ]
+    },
+    {
+      "heading": "Vertrouwenssignalen die werken, en FTC-regels voor testimonials",
+      "paragraphs": [
+        "Bezoekers zoeken naar bewijs dat u echt, lokaal en competent bent: benoemde personen, licenties en certificeringen, foto's van echt werk, reviews met details en een fysiek adres waar dat bestaat. Stockfoto's van lachende modellen doen het tegenovergestelde.",
+        "Op juridische en professionele sites kan een korte video waarin de beoefenaar uitlegt hoe een proces werkt vertrouwen opbouwen dat een alinea niet kan. Wij hebben juridische explainervideo's geproduceerd voor Affinity Law, en het principe dat wij op elk kantoor zouden toepassen is hetzelfde: leg het proces duidelijk uit en beloof geen resultaten.",
+        "Reviews en testimonials brengen ook juridisch risico met zich mee. De [Consumer Reviews and Testimonials Rule](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) van de FTC werd van kracht op 21 oktober 2024, en rechtbanken kunnen civiele boetes opleggen voor bewuste overtredingen. De richtlijnen van de FTC zeggen dat een bedrijf dat testimonials op zijn eigen website zet ze verspreidt, niet slechts host, dus een neppe of valse testimonial op uw site kan aansprakelijkheid creëren.",
+        "De regel dekt ook niet-bekendgemaakte reviews door insiders zoals werknemers en familieleden, prikkels die een positieve of negatieve review vereisen, het onderdrukken van reviews via bedreigingen of valse beschuldigingen, en het presenteren van een site die u beheert als een onafhankelijke reviewbron. Prikkels voor eerlijke reviews zijn toegestaan zolang zij geen bepaalde sentiment vereisen. De [aankondiging van de FTC van augustus 2024](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) noemt ook AI-gegenereerde nepreviews.",
+        "Beroepen voegen hun eigen grenzen toe. Advocatenreclame wordt bijvoorbeeld ook geregeld door regels van de staatsorde, dus testimonials en dossierresultaten op een site van een advocatenkantoor hebben de beoordeling van de verantwoordelijke advocaat nodig. Deze sectie is algemene informatie, geen juridisch advies."
+      ]
+    },
+    {
+      "definition": "Google's Core Web Vitals stellen drie doelen voor een goede ervaring: Largest Contentful Paint binnen 2.5 seconden, Interaction to Next Paint van 200 milliseconden of minder, en Cumulative Layout Shift van 0.1 of minder, gemeten op het 75e percentiel van paginaladingen.",
+      "heading": "Snelheids- en mobiele problemen die aanvragen stilletjes doden",
+      "paragraphs": [
+        "Dat zijn de drempels gepubliceerd op [web.dev](https://web.dev/articles/vitals), en elk daarvan correspondeert met een leadprobleem. Traag laden verliest ongeduldige mobiele bezoekers voordat zij uw nummer zien. Slechte responsiviteit betekent dat een tik op ‘Bellen’ of ‘Verzenden’ niets lijkt te doen, dus mensen tikken opnieuw of vertrekken. Lay-outverschuiving verplaatst de knop net wanneer iemand ernaar reikt.",
+        "Op dienstensites zijn de oorzaken meestal dezelfde handvol dingen: een automatisch afspelende hero-video, een slider met vijf afbeeldingen op volledige grootte, meerdere chat- en reviewwidgets die tegelijk laden, en trackingscripts die in de loop der jaren zijn toegevoegd en nooit verwijderd. Controleer veldgegevens in PageSpeed Insights of Search Console voor uw belangrijkste dienstenpagina's, niet alleen de homepage, en herstel de templates die die pagina's delen.",
+        "Test daarna het formulier zelf op een telefoon uit het middensegment. Datumkiezers die moeilijk te gebruiken zijn, velden die het verkeerde toetsenbord openen, validatiefouten die pas na verzenden verschijnen en CAPTCHA's die stilletjes falen kosten allemaal aanvragen zonder in een snelheidsscore te verschijnen."
+      ]
+    },
+    {
+      "heading": "Leadresponstijd: het lek ná het formulier",
+      "paragraphs": [
+        "Een website kan haar werk perfect doen en toch ‘geen leads genereren’ als niemand ze beantwoordt. Onderzoek gepubliceerd in Harvard Business Review vond dat dit gebruikelijk is. De auteurs [auditeerden 2.241 Amerikaanse bedrijven](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) door webleads in te dienen: 37% reageerde binnen een uur, 24% deed er meer dan 24 uur over en 23% reageerde nooit. Onder bedrijven die binnen 30 dagen antwoordden, was de gemiddelde responstijd 42 uur.",
+        "In een afzonderlijke analyse van 1.25 miljoen leads waren bedrijven die probeerden binnen een uur contact op te nemen met een lead bijna zeven keer zo waarschijnlijk om haar te kwalificeren als bedrijven die zelfs een uur langer wachtten, en meer dan 60 keer zo waarschijnlijk als bedrijven die 24 uur of meer wachtten. Het onderzoek dateert uit 2011, maar de oorzaken die de auteurs noemden, zoals leads één keer per dag uit het CRM halen, beschrijven nog steeds veel kleine bedrijven.",
+        "De herstellingen zijn operationeel: een onmiddellijke melding aan een benoemde persoon, een automatische bevestiging die zegt wanneer u zult reageren, round-robin toewijzing wanneer meerdere mensen leads afhandelen, en escalatie wanneer een lead onaangeroerd blijft liggen. Onze gids over [leadopvolging automatiseren](/blog/automate-lead-follow-up) doorloopt elke stap."
+      ]
+    },
+    {
+      "bullets": [
+        "Week 1, meting: stem de echte aanvragen van vorige maand af tegen GA4 en uw CRM, herstel formuliergebeurtenissen, track telefoontikken en markeer leadgebeurtenissen als key events.",
+        "Week 1, levering: authenticeer formulier-e-mail, sla inzendingen buiten de inbox op en test elk formulier en telefoonnummer.",
+        "Week 2, segmentatie: beoordeel landingspagina's per bron en pauzeer of verscherp daarna betaalde campagnes die het verkeerde publiek sturen.",
+        "Week 2, respons: stel meldingen, een automatische bevestiging en een responstijddoel in dat uw team echt kan halen.",
+        "Week 3, duidelijkheid en aanbod: herschrijf de bovenkant van uw drie dienstenpagina's met het meeste verkeer en reduceer elk tot één primaire actie.",
+        "Week 3, vertrouwen: vervang stockbeeldmateriaal, voeg licentie- en credentialdetails toe en audit testimonials aan de hand van de FTC-regel.",
+        "Week 4, snelheid en mobiel: herstel de gedeelde templates achter uw dienstenpagina's en test elk formulier opnieuw op een echte telefoon.",
+        "Einde van de maand: vergelijk aanvragen per dienstenpagina met uw baseline van week één, met dezelfde definities."
+      ],
+      "heading": "Een herstelplan van 30 dagen in prioriteitsvolgorde",
+      "paragraphs": [
+        "Werk in deze volgorde. De herstellingen van elke week maken de gegevens van de volgende week betrouwbaar, zodat u nooit een pagina beoordeelt op gebroken getallen."
+      ],
+      "subsections": [
+        {
+          "heading": "Wanneer een redesign het juiste antwoord is",
+          "paragraphs": [
+            "Soms wijst de diagnose wel op een herbouw: de templates zijn te traag om te herstellen, de site kan niet één pagina per dienst ondersteunen, of het contentmanagementsysteem vecht tegen elke wijziging. Pixel2Tech voert dezelfde reeks uit voordat het er een aanbeveelt. Als u een herbouw nodig hebt, dekt onze [websiteontwikkelingsdienst](/services/website-development) de paginastructuur, snelheid en tracking die hier worden beschreven. Vaak zijn een paar weken gerichte herstellingen de betere besteding."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+      "label": "FTC: Consumer Reviews and Testimonials Rule, vragen en antwoorden"
+    },
+    {
+      "href": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+      "label": "FTC: definitieve regel die nepreviews en testimonials verbiedt (augustus 2024)"
+    },
+    {
+      "href": "https://support.google.com/analytics/answer/9267568",
+      "label": "Google Analytics Help: over key events"
+    },
+    {
+      "href": "https://web.dev/articles/vitals",
+      "label": "web.dev: Web Vitals"
+    },
+    {
+      "href": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+      "label": "Harvard Business Review: The Short Life of Online Sales Leads (2011)"
+    },
+    {
+      "href": "https://support.google.com/a/answer/81126",
+      "label": "Gmail Help: richtlijnen voor e-mailafzenders"
+    }
+  ],
+  "title": "Website genereert geen leads? Een diagnose voor dienstverlenende bedrijven",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
