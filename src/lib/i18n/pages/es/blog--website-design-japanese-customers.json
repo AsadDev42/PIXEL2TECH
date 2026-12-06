@@ -1,0 +1,244 @@
+{
+  "cta": {
+    "body": "Envíanos tu sitio actual y el mercado japonés al que apuntas. Revisaremos plantillas, fuentes, formularios y páginas de divulgación, enumeraremos lo que debe cambiar para los clientes japoneses y cotizaremos el trabajo.",
+    "title": "Planifica tu sitio japonés como un proyecto de diseño"
+  },
+  "description": "Una guía de diseño web para Japón dirigida a marcas occidentales. Corrige la traducción, las fuentes, los saltos de línea, los formularios de nombre y dirección, las divulgaciones del vendedor y las pantallas de pedido para Japón.",
+  "disclosure": "Este artículo es una orientación general, no asesoramiento legal. Pixel2Tech es un estudio en Lahore, Pakistán, que trabaja con clientes de todo el mundo, incluidos EE. UU., Reino Unido, Canadá y la UE, y ofrece los servicios web mencionados aquí.",
+  "faqs": [
+    {
+      "a": "El texto japonés mezcla varios sistemas de escritura, se asienta en una cuadrícula cuadrada y sigue sus propias reglas de salto de línea, por lo que necesita fuentes japonesas y diseños probados con texto real. Los nombres ponen el apellido primero, las direcciones empiezan con el código postal y la prefectura, y los vendedores en línea deben mostrar detalles establecidos como el precio con envío, el momento del pago, el momento de la entrega y las condiciones de cancelación.",
+      "q": "¿Cómo acierto con el diseño web para Japón?"
+    },
+    {
+      "a": "No para las páginas que deciden una venta. La traducción automática mantiene el orden de las frases en inglés y a menudo elige el nivel de cortesía equivocado, algo que los lectores japoneses notan. Úsala como mucho para un borrador aproximado. Entrega a un redactor japonés un resumen del público y el propósito de cada página, y haz que un segundo hablante nativo revise títulos, botones, formularios y correos.",
+      "q": "¿Es suficiente la traducción automática para un sitio web japonés?"
+    },
+    {
+      "a": "El artículo 11 de la Ley de Transacciones Comerciales Específicas enumera el precio de venta y cualquier gasto de envío separado, el momento y el método de pago, el momento de la entrega, cualquier período de validez de la oferta y cómo desistir o cancelar, además de detalles establecidos por orden ministerial. El artículo 12-6 añade reglas para la pantalla final de pedido. Haz que un abogado japonés revise tus páginas antes del lanzamiento.",
+      "q": "¿Qué debe mostrar una tienda en línea a los clientes japoneses por ley?"
+    },
+    {
+      "a": "Usa una fuente diseñada para el japonés, como Noto Sans JP o una tipografía japonesa con licencia que se adapte a tu marca, junto a tu fuente latina. Configura el idioma de la página en japonés para que los navegadores apliquen las reglas correctas. Las fuentes japonesas son archivos grandes, así que cárgalas con subconjuntos (subsetting) o un servicio que envíe solo los caracteres que cada página necesita, y evita los estilos en cursiva.",
+      "q": "¿Qué fuentes debería usar un sitio web japonés?"
+    },
+    {
+      "a": "Pon el código postal primero, luego la prefectura, la ciudad, el número de manzana y el edificio con el número de habitación, lo que sigue el orden japonés. Permite que el código postal de siete dígitos acepte un guion y completa la dirección donde puedas. Acepta dígitos de ancho completo y conviértelos. Pide el apellido antes que el nombre, con un campo opcional para la lectura fonética.",
+      "q": "¿Cómo debería estructurarse un formulario de dirección japonés?"
+    }
+  ],
+  "heading": "Diseño web para clientes japoneses: lo que las marcas occidentales hacen mal",
+  "internalLinks": [
+    { "label": "Desarrollo de sitios web", "to": "/services/website-development" },
+    { "label": "Servicios de rediseño web", "to": "/website-redesign-services" },
+    { "label": "Agencia de desarrollo de Shopify", "to": "/shopify-development-agency" },
+    {
+      "label": "Resumen de proyecto de sitio web",
+      "to": "/blog/website-project-brief-for-service-business"
+    },
+    {
+      "label": "Página de inicio sobre el pliegue",
+      "to": "/blog/homepage-above-the-fold-service-website"
+    },
+    { "label": "Páginas de contacto que convierten", "to": "/blog/contact-pages-that-convert" },
+    { "label": "Contacto", "to": "/contact" }
+  ],
+  "intro": "Los errores de diseño que cometen las marcas occidentales en Japón, incluida la traducción literal, las fuentes solo latinas, los formularios occidentales y la falta de divulgaciones del vendedor.",
+  "keyTakeaways": [
+    "La mayoría de los problemas en los sitios japoneses de las marcas occidentales provienen de tratar Japón como un trabajo de traducción en lugar de un trabajo de diseño.",
+    "El texto japonés mezcla kanji, hiragana, katakana y letras latinas, se asienta en una cuadrícula cuadrada y sigue sus propias reglas de salto de línea, por lo que las fuentes y diseños solo latinos se rompen.",
+    "Los nombres japoneses ponen el apellido primero y a menudo vienen con una lectura fonética, y las direcciones japonesas van de la unidad mayor a la menor, por lo que los formularios occidentales necesitan una revisión.",
+    "La Ley de Transacciones Comerciales Específicas de Japón enumera la información que los vendedores en línea deben mostrar, incluido el precio con envío, el momento del pago, el momento de la entrega y las condiciones de cancelación.",
+    "Escribe en japonés a partir de un resumen en lugar de traducir palabra por palabra, y ofrece soporte en japonés durante el horario comercial japonés."
+  ],
+  "keywords": [
+    "website design japan",
+    "japanese website design",
+    "website localization japan",
+    "japanese typography web",
+    "specified commercial transactions act website",
+    "japanese web forms"
+  ],
+  "kind": "article",
+  "nav": "Diseño web para clientes japoneses",
+  "path": "/blog/website-design-japanese-customers",
+  "sections": [
+    {
+      "definition": "El diseño web para Japón significa adaptar el diseño, la tipografía, los formularios, el contenido y las divulgaciones legales a los hábitos de lectura y las reglas japonesas, en lugar de solo traducir un sitio en inglés.",
+      "heading": "¿Qué esperan los clientes japoneses de un sitio web?",
+      "paragraphs": [
+        "Los clientes japoneses esperan un sitio que se lea con naturalidad en japonés, use fuentes japonesas y saltos de línea adecuados, y dé respuestas completas sobre precio, entrega, pago y devoluciones antes de comprar. Los formularios deberían seguir el orden japonés de nombres y direcciones. Los vendedores en línea también deben mostrar ciertos detalles por ley.",
+        "Las marcas occidentales a menudo aciertan con la historia de la marca y fallan en lo básico. Esta guía de diseño web para Japón recorre los errores que vemos con más frecuencia en los sitios occidentales que entran en Japón, y qué hacer en su lugar. Se aplica por igual a sitios de servicios y tiendas en línea, en cualquier plataforma."
+      ]
+    },
+    {
+      "bullets": [
+        "Decide el nivel de cortesía para cada tipo de página, como páginas de producto, páginas de soporte y correos, y mantenlo coherente.",
+        "Sustituye eslóganes y juegos de palabras en lugar de traducirlos.",
+        "Mantén un glosario de términos de marca y producto, incluidos cuáles se quedan en inglés o en katakana.",
+        "Revisa títulos, botones y mensajes de error con el mismo cuidado que el texto principal."
+      ],
+      "heading": "Error 1. Traducir el sitio en inglés palabra por palabra",
+      "paragraphs": [
+        "Una traducción palabra por palabra mantiene el orden de las frases en inglés, los chistes en inglés y los hábitos de venta en inglés. Los lectores japoneses lo notan. El japonés también tiene diferentes niveles de cortesía integrados en su gramática, por lo que el mismo mensaje puede sonar cálido, rígido o grosero según las formas utilizadas. Una traducción literal rara vez elige el nivel correcto de forma coherente.",
+        "Entrega a un redactor japonés un resumen de la misma manera que lo harías con uno en inglés. Dale el público, el propósito de cada página, las afirmaciones que puedes respaldar y las palabras que debes conservar. Deja que escriba un texto en japonés que cumpla la misma función, y haz que un segundo hablante nativo lo revise.",
+        "Los nombres de productos y servicios necesitan el mismo cuidado. Decide si cada nombre se queda en letras latinas, pasa a katakana o recibe una descripción en japonés al lado, y usa esa elección en todas partes, incluidos anuncios, correos y embalajes."
+      ]
+    },
+    {
+      "bullets": [
+        "Establece lang=\"ja\" en las páginas japonesas, para que los navegadores elijan fuentes japonesas y reglas de salto de línea.",
+        "Nombra una fuente japonesa en tu pila de fuentes, como Noto Sans JP, o una tipografía japonesa con licencia que se adapte a tu marca.",
+        "Carga las fuentes japonesas con cuidado, ya que contienen miles de caracteres y son archivos grandes. Usa subconjuntos (subsetting) o un servicio de fuentes que cargue solo los caracteres que cada página necesita.",
+        "Evita la cursiva para el texto japonés. Las fuentes japonesas a menudo no tienen una cursiva verdadera, por lo que los navegadores inclinan los glifos artificialmente.",
+        "Prueba la altura de línea y el tamaño del texto en teléfonos, donde los kanji densos necesitan espacio para seguir siendo legibles.",
+        "Comprueba que el texto justificado y las columnas estrechas no dejen la puntuación varada al inicio de una línea."
+      ],
+      "heading": "Error 2. Fuentes y diseños creados solo para texto latino",
+      "paragraphs": [
+        "Los Requisitos de la W3C para el diseño de texto japonés explican que el japonés mezcla kanji, hiragana y katakana, a menudo con letras latinas y números. Los caracteres están diseñados en un marco cuadrado y se colocan sólidos, sin espacios entre ellos. El salto de línea sigue sus propias reglas sobre caracteres que no pueden iniciar ni terminar una línea, y pequeñas ayudas de lectura llamadas ruby pueden situarse sobre los kanji.",
+        "Un sitio occidental suele cargar una fuente web latina. Esa fuente no tiene caracteres japoneses, por lo que el navegador recurre a una fuente del sistema para el texto japonés, y los títulos, menús y botones terminan en tipos desparejados."
+      ]
+    },
+    {
+      "bullets": [
+        "El precio de venta, y los gastos de envío si no están incluidos en el precio.",
+        "Cuándo y cómo paga el cliente.",
+        "Cuándo se entregan los bienes o se presta el servicio.",
+        "Cualquier período durante el cual la oferta es válida.",
+        "Cómo puede un cliente desistir de un pedido o cancelar el contrato, incluidas las devoluciones.",
+        "Otros detalles establecidos por orden ministerial."
+      ],
+      "heading": "Error 3. Omitir los detalles que buscan los compradores",
+      "paragraphs": [
+        "Muchos sitios occidentales ocultan detalles tras clics para mantener las páginas limpias. Para un vendedor en línea en Japón, algunos de esos detalles son un requisito legal. El artículo 11 de la Ley de Transacciones Comerciales Específicas enumera lo que deben mostrar los anuncios de venta por correspondencia, y sus reglas de venta por correspondencia cubren los pedidos realizados en línea."
+      ],
+      "subsections": [
+        {
+          "heading": "Diseña también la pantalla final de pedido",
+          "paragraphs": [
+            "El artículo 12-6 añade reglas para las pantallas en las que un cliente realiza un pedido. Deben mostrar qué se vende y el precio, además de los detalles de pago, entrega y cancelación relacionados con el contrato. Planifica esto en el diseño del carrito y la página de confirmación, y no ocultes las condiciones en texto pequeño o tenue lejos del botón de pedido. Pide a un abogado japonés que revise las páginas finales antes del lanzamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Error 4. Formularios que presuponen nombre y apellido",
+      "paragraphs": [
+        "La guía de la W3C sobre nombres personales señala que los nombres japoneses ponen el apellido primero. También señala que los japoneses suelen proporcionar una versión fonética de su nombre en kana, porque el mismo kanji puede leerse de diferentes maneras. Un formulario etiquetado Nombre y Apellido en ese orden confunde a la gente y produce registros de clientes desordenados.",
+        "Las direcciones también siguen su propio patrón. La orientación de Japan Post para el correo internacional dice que una dirección escrita en inglés sigue el orden inverso al japonés. Escrita en japonés, una dirección empieza con el código postal y la unidad mayor, la prefectura, y termina con el edificio y la habitación."
+      ],
+      "table": {
+        "caption": "Valores predeterminados de los formularios occidentales y qué hacer para los clientes japoneses",
+        "headers": ["Campo", "Valor predeterminado occidental común", "Lo que funciona para Japón"],
+        "rows": [
+          [
+            "Nombre",
+            "Nombre, luego apellido",
+            "Apellido, luego nombre, con etiquetas japonesas claras"
+          ],
+          ["Lectura del nombre", "Sin campo", "Un campo opcional para la lectura fonética en kana"],
+          [
+            "Dirección",
+            "Calle primero, código postal al final",
+            "Código postal primero, luego prefectura, ciudad, manzana y edificio"
+          ],
+          [
+            "Código postal",
+            "Texto libre",
+            "Campo de siete dígitos que acepta un guion, idealmente que completa la dirección"
+          ],
+          [
+            "Números",
+            "Solo dígitos de medio ancho",
+            "Aceptar dígitos de ancho completo escritos en un teclado japonés y convertirlos"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Escribe las fechas en orden año, mes, día, como 2026年11月29日, en las páginas japonesas.",
+        "Muestra los precios en yenes como números enteros con el signo del yen o 円, y mantén el mismo formato en correos y facturas.",
+        "Da los horarios comerciales y las horas límite de entrega en hora estándar de Japón, que es UTC+9 todo el año.",
+        "Muestra las tallas en centímetros y los pesos en gramos o kilogramos, con conversiones solo donde ayuden."
+      ],
+      "heading": "Error 5. Fechas, precios y zonas horarias dejados en formato occidental",
+      "paragraphs": [
+        "Los pequeños detalles de formato le dicen a un visitante japonés si un sitio fue hecho para él. Una fecha escrita como 11/12 puede significar dos días diferentes para lectores diferentes, y un precio mostrado con un decimal se ve raro para el yen.",
+        "Japón también usa un calendario basado en eras en muchos documentos oficiales. La era actual, Reiwa, comenzó el 1 de mayo de 2019. La mayoría de los sitios de consumo no lo necesitan, pero si recopilas fechas de nacimiento para contratos o solicitudes, comprueba si los clientes esperan introducir un año de era, y conviértelo de forma fiable."
+      ]
+    },
+    {
+      "callout": {
+        "body": "En los lanzamientos japoneses construimos la página de soporte, los correos de pedido y la página de divulgación legal junto a la página de inicio, no al final. Esas páginas deciden si un comprador primerizo completa un pedido, y son las que más tardan en revisarse.",
+        "title": "Desde el estudio"
+      },
+      "heading": "Error 6. Ninguna forma de obtener ayuda en japonés",
+      "paragraphs": [
+        "Un sitio japonés que envía cada pregunta a un formulario de contacto en inglés o a un equipo de soporte que responde al día siguiente en inglés pierde confianza rápidamente. Planifica el soporte antes del lanzamiento, no después de la primera queja.",
+        "Decide qué canales puedes atender en japonés, como el correo, un formulario de contacto o el chat, y muéstralos con claridad con los tiempos de respuesta en hora estándar de Japón. Traduce las confirmaciones de pedido, los avisos de envío y los correos de contraseña. Si usas un socio externo para el soporte en japonés, dale el mismo glosario y las mismas políticas que usa tu sitio web."
+      ]
+    },
+    {
+      "bullets": [
+        "Usa texto en vivo sobre las imágenes siempre que el diseño lo permita, para que el texto pueda traducirse y ser leído por lectores de pantalla.",
+        "Escribe el texto alternativo en japonés en las páginas japonesas.",
+        "Sustituye las capturas de pantalla de tu producto o app por la interfaz japonesa donde exista.",
+        "Muestra reseñas y testimonios en japonés solo cuando los hayan escrito clientes japoneses reales, y etiqueta las reseñas traducidas como traducciones.",
+        "Comprueba los nombres de archivo y el texto de los enlaces de descargas, para que los visitantes sepan qué van a abrir antes de tocar."
+      ],
+      "heading": "Error 7. Inglés dejado dentro de imágenes, vídeos y documentos",
+      "paragraphs": [
+        "Las herramientas de traducción solo ven el texto en vivo. Los banners con palabras en inglés incrustadas en la imagen, las fotos de producto con etiquetas en inglés, los vídeos solo en inglés y los folletos en PDF se quedan todos en inglés en el sitio japonés. Los visitantes entonces alternan entre dos idiomas en la misma página.",
+        "Enumera cada imagen, vídeo y descarga en las páginas que estás localizando, y decide qué pasa con cada uno. Algunas imágenes pueden eliminar el texto y usar texto japonés en vivo encima. Otras necesitan una nueva versión en japonés. Los vídeos necesitan subtítulos en japonés como mínimo, y las tablas de tallas, manuales y listas de precios necesitan archivos en japonés."
+      ]
+    },
+    {
+      "bullets": [
+        "Escribe un resumen en japonés que cubra público, tono, nivel de cortesía y términos que deben conservarse.",
+        "Diseña las plantillas de inicio, producto o servicio, carrito y contacto con texto japonés real.",
+        "Configura la pila de fuentes japonesas, el atributo lang y las comprobaciones de salto de línea en el tema.",
+        "Reconstruye los formularios para el orden de nombres, lecturas fonéticas, direcciones con código postal primero y entrada de ancho completo.",
+        "Prepara las divulgaciones del vendedor y la pantalla final de pedido, y haz que un abogado japonés las revise.",
+        "Traduce correos y páginas de soporte, y acuerda los tiempos de respuesta en hora estándar de Japón.",
+        "Prueba en teléfonos con un revisor japonés antes del lanzamiento."
+      ],
+      "heading": "Cómo planificar tu proyecto de diseño web para Japón",
+      "paragraphs": [
+        "Trata el sitio japonés como un proyecto de diseño con su propio resumen. Empieza con las páginas que los clientes japoneses usarán para decidir, luego construye las plantillas y luego traduce el resto de cola larga."
+      ]
+    },
+    {
+      "heading": "Dónde encaja Pixel2Tech",
+      "paragraphs": [
+        "Diseñamos y construimos sitios web para marcas que entran en Japón, Europa y EE. UU. Nuestro servicio de [desarrollo de sitios web](/services/website-development) cubre nuevos sitios y plantillas japoneses, y nuestros [servicios de rediseño web](/website-redesign-services) cubren la adición de una versión japonesa a un sitio existente. Para tiendas en línea, nuestra [agencia de desarrollo de Shopify](/shopify-development-agency) se encarga de los temas japoneses y la configuración del pago. Antes de entregarnos un resumen, nuestras guías sobre [planificar un resumen de proyecto de sitio web](/blog/website-project-brief-for-service-business) y [diseño de página de inicio sobre el pliegue](/blog/homepage-above-the-fold-service-website) te ayudan a fijar prioridades. Para empezar, [contáctanos](/contact)."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.w3.org/TR/jlreq/",
+      "label": "W3C: Requisitos para el diseño de texto japonés"
+    },
+    {
+      "href": "https://www.w3.org/International/questions/qa-personal-names",
+      "label": "W3C Internationalization: Nombres personales en todo el mundo"
+    },
+    {
+      "href": "https://www.japaneselawtranslation.go.jp/en/laws/view/4646/en",
+      "label": "Japanese Law Translation: Ley de Transacciones Comerciales Específicas"
+    },
+    {
+      "href": "https://www.post.japanpost.jp/service/send/oversea/use/label/howto_en.html",
+      "label": "Japan Post: Cómo escribir la dirección y el nombre"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+      "label": "Google Search Central: Gestión de sitios multirregionales y multilingües"
+    }
+  ],
+  "title": "Diseño web para Japón: lo que las marcas occidentales hacen mal",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

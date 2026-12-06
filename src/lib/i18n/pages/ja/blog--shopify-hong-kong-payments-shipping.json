@@ -1,0 +1,248 @@
+{
+  "cta": {
+    "body": "ストアのURLと販売したい国をお送りください。お支払い方法、配送設定、Markets設定を確認し、公開前に修正すべき点をお伝えします。",
+    "title": "香港ストアを海外販売に対応させましょう"
+  },
+  "description": "ブランド向けのShopify香港ガイド。HKD口座でShopify Paymentsを設定し、支払い方法を選び、現地配送業者で発送し、海外の購入者に販売しましょう。",
+  "disclosure": "Pixel2Techはパキスタンのラホールにあるスタジオで、米国、英国、カナダ、EUを含む世界中のクライアントと仕事をしています。私たちはShopifyストアを構築・運営しているため、中立的な立場ではありません。以下のShopify機能は、2026年11月にShopify公式ヘルプページで確認したものです。",
+  "faqs": [
+    {
+      "a": "はい。Shopifyは香港特別行政区をShopify Paymentsの対応国として掲載しています。香港の銀行にあるHKDの当座預金口座が必要で、事業登録簿に記載されたとおりに事業情報を入力しなければなりません。事業登録番号なしで個人として登録する場合、Shopifyは香港に居住していることを求めます。",
+      "q": "Shopify香港ストアでShopify Paymentsは利用できますか？"
+    },
+    {
+      "a": "はい、Shopify Paymentsを通じて利用できます。どちらも香港ストアの現地支払い方法として掲載されており、Shopifyはどの国の顧客にも表示します。管理画面の「決済」セクションで有効化できます。公開前にそれぞれ実際の注文と返金でテストし、顧客から支払いと返金がどう見えるか確認してください。",
+      "q": "香港のShopifyストアでAlipayとWeChat Payを受け付けられますか？"
+    },
+    {
+      "a": "いいえ。Shopifyによると、香港のShopify Paymentsはオンライン販売でのみ利用できます。Shopify POSで対面販売を行う場合は、サードパーティの決済処理業者による外部カード端末が必要です。端末と処理業者には独自の設定とテスト時間が必要なため、ポップアップや店舗オープン前に計画してください。",
+      "q": "香港で対面販売にShopify Paymentsを使えますか？"
+    },
+    {
+      "a": "アプリを通じて対応します。Shopifyアプリストアの香港向けコレクションには、配送業者にSF Expressを掲載するShipAnyや、チェックアウトにSF Expressの受取拠点とEFロッカーを追加するHK Pickupなどのアプリが含まれます。各アプリの掲載ページで現在の機能と価格を確認し、公開前に実際の注文でラベルをテストしてください。",
+      "q": "Shopifyは香港ストア向けにSF Expressに対応していますか？"
+    },
+    {
+      "a": "現時点では利用できません。Shopifyの要件ページによると、Managed Marketsを利用するには、事業が米国、カナダ、または英国に拠点を置いている必要があります。香港のブランドでもMarketsを使って海外販売し、チェックアウトで関税を徴収できますが、HSコード、原産国、DDP対応の配送業者を自ら設定しなければなりません。",
+      "q": "香港のブランドはShopify Managed Marketsを利用できますか？"
+    }
+  ],
+  "heading": "Shopify香港ガイド：決済、配送、海外販売",
+  "internalLinks": [
+    { "label": "Shopify開発エージェンシー", "to": "/shopify-development-agency" },
+    { "label": "WordPressとShopifyのサービス", "to": "/services/wordpress-and-shopify" },
+    { "label": "Shopifyで国際販売する方法", "to": "/blog/sell-internationally-on-shopify" },
+    { "label": "Shopify決済ゲートウェイ", "to": "/blog/shopify-payment-gateways-us-uk-eu" },
+    {
+      "label": "Shopifyのチャージバックと不正を減らす",
+      "to": "/blog/reduce-shopify-chargebacks-and-fraud"
+    },
+    { "label": "お問い合わせ", "to": "/contact" }
+  ],
+  "intro": "香港のブランドがShopify Paymentsを設定し、AlipayとWeChat Payを受け付け、現地配送業者で発送し、海外販売時に関税を処理する方法。",
+  "keyTakeaways": [
+    "Shopify Paymentsは香港特別行政区の事業者がオンライン販売で利用でき、HKDで香港の銀行口座に支払われます。",
+    "Shopify Paymentsを利用する香港ストアは、Visa、Mastercard、American Express、UnionPay、Apple Pay、Google Pay、Shop Pay、Alipay、WeChat Payを受け付けられます。",
+    "香港のShopify Paymentsは対面販売では機能しないため、Shopify POSには別の処理業者による外部カード端末が必要です。",
+    "Shopifyのアプリストアには、SF Express、ロッカー、受取拠点、当日配送に対応する香港向け配送アプリが掲載されています。",
+    "海外の購入者にチェックアウトで関税を請求するには、すべての商品にHSコードと原産国が必要であり、Managed Marketsは香港に拠点を置く事業者には提供されていません。"
+  ],
+  "keywords": [
+    "shopify hong kong",
+    "shopify payments hong kong",
+    "shopify store hong kong",
+    "hong kong ecommerce shipping",
+    "alipay wechat pay shopify",
+    "sell abroad from hong kong"
+  ],
+  "kind": "article",
+  "nav": "Shopify香港の決済と配送",
+  "path": "/blog/shopify-hong-kong-payments-shipping",
+  "sections": [
+    {
+      "definition": "Shopify PaymentsはShopify独自の決済処理サービスです。香港の事業者は、チェックアウトでカード、ウォレット、一部の現地決済を受け付け、HKDで支払いを受けるために利用できます。",
+      "heading": "現地ブランド向けのShopify香港の設定はどのように行いますか？",
+      "paragraphs": [
+        "Shopify香港ストアの一般的な設定は、チェックアウトにShopify Payments、支払い用にHKDの銀行口座、現地配送業者向けに配送アプリを使うことです。香港のShopify Paymentsは、UnionPayを含む主要カードブランドに加え、Apple Pay、Google Pay、Shop Pay、Alipay、WeChat Payに対応しています。海外販売はその後、Markets、通貨、各国での関税の扱い方にかかってきます。",
+        "このガイドでは、設定する順序で各パートを順に説明します。Shopifyが現在香港向けに公開している内容をカバーし、アプリや外部プロバイダーが必要になる箇所を指摘します。"
+      ]
+    },
+    {
+      "bullets": [
+        "香港の銀行にあるHKDの当座預金口座で、事業者または個人と同一名義のもの。",
+        "普通預金口座、マルチカレンシー口座、送金サービスは使用できません。Shopifyはこれらへの支払いに対応していません。",
+        "銀行コード、支店コード、口座番号を1つの文字列にまとめず、別々のフィールドに入力すること。",
+        "BRNで登録する場合でも、HKIDなどの口座担当者の個人ID番号。",
+        "書類に記載されたとおりに入力した、英語または中国語の事業名。"
+      ],
+      "callout": {
+        "body": "Shopifyによると、香港のShopify Paymentsはオンライン販売専用です。ポップアップやShopify POSを使う店舗でも販売する場合は、対面販売用に外部カード端末とサードパーティの処理業者を用意してください。",
+        "title": "オンラインのみ"
+      },
+      "heading": "あなたの事業は香港でShopify Paymentsを利用できますか？",
+      "paragraphs": [
+        "Shopifyは香港特別行政区をShopify Paymentsの対応国の一つとして掲載しています。設定時に事業形態を選択し、その選択によってShopifyが求める情報が決まります。",
+        "事業登録番号（Business Registration Number）がない場合は個人として登録し、Shopifyによると個人は香港に居住していなければなりません。個人事業主、パートナーシップ、法人、非営利団体では所有者が香港に居住する必要はありませんが、事業は香港で登録され、香港の事業住所を持っていなければなりません。Shopifyは香港の事業登録簿とあなたの情報を照合するため、大文字・小文字や句読点を含め、登録名を正確に入力してください。"
+      ]
+    },
+    {
+      "bullets": [
+        "FPS、PayMe、Octopusは、Shopifyの香港向けShopify Payments方法のリストには含まれていません。購入者がそれらを求める場合は、管理画面に表示されるサードパーティプロバイダーを確認してください。",
+        "Shopifyは「設定」→「一般」のストア住所でサードパーティプロバイダーを絞り込むため、プロバイダーを探す前に住所を設定してください。",
+        "有効化した方法の決済ロゴのみを表示してください。[Shopify決済ゲートウェイ](/blog/shopify-payment-gateways-us-uk-eu)に関する当社のガイドでは、ゲートウェイと手数料の関係を説明しています。"
+      ],
+      "heading": "香港と海外の購入者はどの支払い方法を利用できますか？",
+      "paragraphs": [
+        "カード決済はShopify Paymentsを有効化するとオンになります。現地の支払い方法は管理画面の「決済」セクションで有効化する必要があり、Shopifyはストアの所在地ではなく、顧客の所在地に基づいて表示します。",
+        "この最後のルールは、海外販売を行うブランドにとって重要です。AlipayとWeChat Payはどの国の顧客向けにも掲載されているため、香港以外の購入者でも表示されます。"
+      ],
+      "table": {
+        "caption": "香港特別行政区におけるShopify Paymentsの支払い方法（2026年11月にShopifyが掲載したもの）",
+        "headers": ["方法", "利用できる人", "備考"],
+        "rows": [
+          [
+            "Visa、Mastercard、American Express、UnionPay",
+            "すべての顧客",
+            "Shopify Paymentsが有効なときにオンになります"
+          ],
+          ["Apple Pay、Google Pay、Shop Pay", "すべての顧客", "迅速チェックアウトボタン"],
+          ["Alipay", "どの国の顧客でも", "「設定」→「決済」で有効化"],
+          ["WeChat Pay", "どの国の顧客でも", "「設定」→「決済」で有効化"],
+          [
+            "iDEAL | Wero",
+            "オランダの顧客",
+            "まずShopify Paymentsで少なくとも100件の注文処理が必要です"
+          ],
+          ["USD Coin (USDC)", "暗号資産で支払う顧客", "別オプションとして提供"]
+        ]
+      }
+    },
+    {
+      "heading": "香港ストアへの支払いはどのように行われますか？",
+      "paragraphs": [
+        "Shopifyはすべてのプランで香港ストアにHKDで支払い、HKDの支払いにはマルチカレンシー支払い手数料はかかりません。AdvancedプランまたはShopify Plusのストアは、香港の銀行に保有するUSD、EUR、GBP、JPY、AUD、CAD、NZD、SGDを含む他通貨の支払い口座も追加できます。",
+        "それらの追加通貨にはマルチカレンシー支払い手数料がかかります。コストがHKDであれば、HKDをデフォルトの支払い通貨に保つのが最もシンプルな選択です。サプライヤーへの支払いがUSDであれば、支払い手数料と銀行の両替手数料を比較してください。"
+      ]
+    },
+    {
+      "heading": "Shopify Paymentsとサードパーティプロバイダーのどちらを使うべきですか？",
+      "paragraphs": [
+        "ほとんどの香港ストアにとって、Shopify Paymentsがよりシンプルな選択です。注文、支払い、返金、チャージバックが1つの管理画面にまとまり、AlipayやWeChat Payなどのウォレットも同じ画面から有効化できます。",
+        "サードパーティプロバイダーが適しているのは、購入者がShopify Paymentsに掲載されていない方法を期待する場合、または事業が対象外の場合です。Shopifyは香港の加盟店に対し、Shopify Payments利用規約にある禁止事業タイプのリストを案内しているため、その周りにチェックアウトを構築する前に自社のカテゴリーを確認してください。",
+        "一部のプロバイダーは、プロバイダー選択画面ではまったく設定されません。Shopifyによると、地域の支払い方法を含む一部のプロバイダーは、代わりに「追加の支払い方法」セクションで追加します。カード決済を別のプロバイダーに移す前に、Shopifyとプロバイダーに手数料の全体像を確認してください。プロバイダーの料率はコストの一部にすぎません。"
+      ]
+    },
+    {
+      "bullets": [
+        "ShipAnyは配送業者としてSF Express、JDL、Yamato、KEX、J&T、DHL、FedExを掲載し、ラベル、追跡、集荷を提供します。",
+        "HK PickupはチェックアウトにSF Expressの受取拠点、EFロッカー、店舗受取を追加します。",
+        "Lalamoveはオンデマンドの現地配送を提供し、香港内の当日注文に適しています。",
+        "Shopify独自の現地受取と現地配送の設定は、自分で手渡しする注文に機能します。"
+      ],
+      "heading": "香港から注文を発送するにはどうすればよいですか？",
+      "paragraphs": [
+        "Shopifyはアプリストアに香港特別行政区向けアプリのコレクションを保持しており、そのいくつかが配送を扱います。管理画面で配送ゾーンと料金を設定し、その後アプリを使ってラベルを作成し、受取拠点を提供し、顧客に追跡情報を送ります。"
+      ],
+      "subsections": [
+        {
+          "heading": "チェックアウトで配送について正直に伝えましょう",
+          "paragraphs": [
+            "チェックアウトで配送業者と配送オプションを明示し、配送ポリシーをアプリが実際に提供する内容と一致させてください。海外へ発送する場合は、荷物が税関で止まってからではなく、顧客が支払う前に関税を誰が支払うか伝えてください。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "海外の購入者に販売すると何が変わりますか？",
+      "paragraphs": [
+        "ほとんどの香港ブランドは、香港以外の購入者にも販売しています。Shopify Marketsでは、国をグループ化し、それぞれに価格と通貨を設定し、関税の扱い方を決めることができます。",
+        "チェックアウトで関税と輸入税を表示したい場合、Shopifyによると、すべての国際注文に統一システム（HS）コードが必要で、各商品に原産国または原産地域が必要です。配送ラベルを印刷する場合、配送業者は関税支払済み（DDP）ラベルにも対応しなければならず、ストアはShopify Fulfillment Networkを利用できません。Shopifyは関税を計算する注文に追加の取引手数料を請求するため、管理画面で現在の料率を確認してください。",
+        "ShopifyのManaged Marketsサービスは、米国、カナダ、英国に拠点を置く事業者のみに開放されています。香港の事業者は関税を自ら設定するか、アプリを使います。",
+        "各目的地には独自の輸入ルールがあります。EUのVAT、英国の輸入ルール、米国のデミニミス変更については、[Shopifyで国際販売する方法](/blog/sell-internationally-on-shopify)に関する当社のガイドをお読みください。"
+      ],
+      "subsections": [
+        {
+          "heading": "海外購入者からの返品を計画しましょう",
+          "paragraphs": [
+            "公開前に、海外購入者が返品できるかどうか、返品送料を誰が支払うか、支払った関税を返金するかどうかを決めてください。そのルールを返金ポリシーに記載し、商品ページとチェックアウトからリンクしてください。そうすれば、ロンドンや東京の購入者は香港から注文する前に何が起こるか分かり、紛争が発生した場合にも明確な答えが得られます。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "香港で特別な注意が必要な商品はありますか？",
+      "paragraphs": [
+        "香港の税関・消費税部門（Customs and Excise Department）は、4種類の課税対象品目に関税を課します。これらは酒類、タバコ、一部の炭化水素油、メチルアルコールです。カタログにこれらのいずれかが含まれる場合は、通常の商品にはない関税やルールが適用されるため、掲載前に部門のルールをお読みください。",
+        "国境を越えた販売は紛争のリスクも高めます。[Shopifyのチャージバックと不正を減らす](/blog/reduce-shopify-chargebacks-and-fraud)に関する当社のガイドでは、自宅から遠くへ発送する際に役立つ注文チェックを紹介しています。"
+      ]
+    },
+    {
+      "bullets": [
+        "適切な事業形態を選び、情報が事業登録簿と一致することを確認してください。",
+        "銀行、支店、口座番号を別々のフィールドに入力し、香港の銀行のHKD当座預金口座を接続してください。",
+        "Shopify Paymentsを有効化し、購入者が使う場合はAlipayとWeChat Payをオンにしてください。",
+        "Shopify POSで対面販売する場合は、別のカード端末と処理業者を計画してください。",
+        "配送アプリをインストールし、ゾーンごとに料金を設定し、配送業者でラベルをテストしてください。",
+        "海外販売前に、すべての商品にHSコードと原産国を追加してください。",
+        "国グループごとにMarketsを設定し、関税を誰が支払うか決めてください。",
+        "有効化した各支払い方法でテスト注文を行い、その後返金してください。",
+        "返金、配送、プライバシーのポリシーを公開し、ストアのフッターにリンクしてください。",
+        "返品送料と関税を誰が支払うかを含め、海外購入者向けの返品ルールを記載してください。",
+        "掲載前に、商品が4種類の課税対象品目に該当しないか確認してください。"
+      ],
+      "heading": "Shopify香港ストアの公開チェックリスト",
+      "paragraphs": [
+        "ストアのパスワードを解除する前に、このリストを順に確認してください。各項目は上記の手順に基づいています。"
+      ],
+      "subsections": [
+        {
+          "heading": "Pixel2Techの役割",
+          "paragraphs": [
+            "私たちは、国境を越えて販売するブランド向けに、決済、配送アプリ、Marketsを含むShopifyストアの設定と構築を行っています。[Shopify開発エージェンシー](/shopify-development-agency)のページ、[WordPressとShopifyのサービス](/services/wordpress-and-shopify)、またはストアのURLを添えて[お問い合わせ](/contact)ください。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries",
+      "label": "Shopifyヘルプセンター：Shopify Paymentsの対応国"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payment-methods",
+      "label": "Shopifyヘルプセンター：香港特別行政区におけるShopify Paymentsでの顧客の支払い方法"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/requirements",
+      "label": "Shopifyヘルプセンター：香港特別行政区におけるShopify Paymentsの要件"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/payouts",
+      "label": "Shopifyヘルプセンター：香港特別行政区におけるShopify Paymentsでの支払い"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/payments/third-party-providers/configuring-providers",
+      "label": "Shopifyヘルプセンター：サードパーティ決済プロバイダーの設定"
+    },
+    {
+      "href": "https://apps.shopify.com/collections/apps-for-hong-kong",
+      "label": "Shopifyアプリストア：香港特別行政区に役立つアプリ"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties",
+      "label": "Shopifyヘルプセンター：関税と輸入税の請求"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/international/managed-markets/requirements-and-considerations",
+      "label": "Shopifyヘルプセンター：Managed Marketsの要件"
+    },
+    {
+      "href": "https://www.customs.gov.hk/en/service-enforcement-information/trade-facilitation/dutiable-commodities/index.html",
+      "label": "香港税関・消費税部門：課税対象品目"
+    }
+  ],
+  "title": "Shopify香港：決済、配送、海外販売",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

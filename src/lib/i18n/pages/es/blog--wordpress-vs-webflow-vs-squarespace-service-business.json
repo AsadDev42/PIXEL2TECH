@@ -1,0 +1,358 @@
+{
+  "cta": {
+    "body": "Cuéntanos quién edita tu sitio, con qué herramientas tiene que conectarse y cuántas páginas piensas añadir. Te recomendaremos una plataforma y te explicaremos el coste a tres años.",
+    "title": "¿No sabes qué plataforma encaja con cómo trabaja tu equipo?"
+  },
+  "description": "¿Eliges una plataforma para el sitio de un bufete, una clínica o una empresa de reformas? Compara WordPress, Webflow y Squarespace en captación de clientes, edición, propiedad y coste a 3 años.",
+  "disclosure": "Pixel2Tech es un estudio de diseño y desarrollo en Lahore, Pakistán, y ofrece los servicios de WordPress y desarrollo web que se tratan aquí.",
+  "faqs": [
+    {
+      "a": "Ninguno tiene una ventaja de posicionamiento integrada. Ambos te permiten controlar títulos, descripciones meta, URL, redirecciones y datos estructurados. WordPress ofrece más control mediante plugins y acceso al servidor, mientras que Webflow produce un código limpio y gestiona el alojamiento por ti. El posicionamiento depende mucho más del contenido, la estructura del sitio, los enlaces internos y la velocidad de página que de cuál de los dos elijas.",
+      "q": "¿Es mejor WordPress o Webflow para el SEO?"
+    },
+    {
+      "a": "Para una consulta pequeña con unas pocas páginas de servicios y uno o dos editores, a menudo sí. Se vuelve limitante cuando necesitas muchas páginas de áreas de práctica o ubicaciones, enrutamiento de captación personalizado, integración profunda con un CRM o flujos de cumplimiento específicos. Si algún formulario va a recoger información sensible de clientes o pacientes, revísalo por separado con tus asesores legales y de seguridad antes de elegir una plataforma.",
+      "q": "¿Es Squarespace suficiente para un bufete o una consulta médica?"
+    },
+    {
+      "a": "Squarespace suele tener el coste de funcionamiento más bajo cuando el propietario hace las ediciones, porque el alojamiento, la seguridad y las actualizaciones están incluidos. WordPress puede costar menos o más según el alojamiento, las licencias y quién ejecute las actualizaciones. El coste de funcionamiento de Webflow es sobre todo el plan de sitio más el tiempo de diseño para los cambios que van más allá de editar contenido. Compara tres años de suscripción, licencias y cambios pagados en lugar del precio del plan del primer año.",
+      "q": "¿Qué plataforma es más barata de mantener a largo plazo?"
+    },
+    {
+      "a": "Sí, con límites. A fecha de septiembre de 2026, Webflow permite a los planes Workspace de pago exportar el código del sitio, pero el contenido del CMS se exporta colección por colección y los formularios dejan de funcionar. Squarespace exporta parte del contenido como un archivo XML en formato WordPress y deja fuera elementos como los bloques de producto, los bloques de vídeo, los ajustes de estilo y el CSS personalizado. Cuenta con reconstruir el diseño en cualquier caso.",
+      "q": "¿Puedo trasladar mi sitio desde Webflow o Squarespace más adelante?"
+    },
+    {
+      "a": "WordPress tiene la gama más amplia de plugins de CRM y permite código de integración personalizado. Webflow admite formularios de CRM incrustados y código personalizado. Squarespace puede incrustar formularios de CRM basados en scripts en los planes que permiten JavaScript, que a fecha de septiembre de 2026 son Core o Advanced. En cualquier plataforma, comprueba que cada envío de formulario llega al CRM con los campos correctos.",
+      "q": "¿Qué plataforma se integra mejor con un CRM como HubSpot?"
+    }
+  ],
+  "heading": "WordPress vs Webflow vs Squarespace para un sitio web de empresa de servicios",
+  "internalLinks": [
+    {
+      "label": "Checklist de propiedad de tu sitio web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Coste de rediseñar un sitio web para pequeñas empresas",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Por qué tu sitio web no genera clientes potenciales",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Cumplimiento de la ADA en sitios web para pequeñas empresas",
+      "to": "/blog/ada-website-compliance-small-business"
+    },
+    { "label": "Servicios de desarrollo web", "to": "/services/website-development" }
+  ],
+  "intro": "WordPress, Webflow y Squarespace comparados para bufetes, clínicas y contratistas: edición, captación de clientes, costes de salida y coste de suscripción a tres años.",
+  "keyTakeaways": [
+    "Squarespace encaja con sitios de servicios pequeños editados por su propietario; Webflow encaja con sitios centrados en el diseño editados por un equipo de marketing pequeño; WordPress encaja con empresas con muchas páginas de servicios o ubicaciones e integraciones complejas.",
+    "Decide según quién edita el sitio: la plataforma adecuada es la que tu editor habitual menos técnico puede usar sin llamar a un desarrollador.",
+    "A fecha de septiembre de 2026, los planes de Squarespace cuestan entre 12 y 25 $ al mes y los planes de sitio Basic y Premium de Webflow cuestan 15 y 25 $ al mes, con facturación anual. El software de WordPress es gratuito, pero el alojamiento, las licencias y el mantenimiento no lo son.",
+    "Los costes de salida difieren: un sitio de WordPress autohospedado se mueve entre alojamientos; la exportación de código de Webflow necesita un plan Workspace de pago y rompe los formularios; la exportación de Squarespace deja fuera los ajustes de estilo, el CSS personalizado y varios tipos de contenido.",
+    "Las tres pueden cumplir las WCAG 2.2 AA y posicionar bien. Los resultados dependen de la construcción y del contenido, no del logotipo de la plataforma."
+  ],
+  "keywords": [
+    "wordpress vs webflow vs squarespace",
+    "best website platform for service business",
+    "webflow vs wordpress for small business",
+    "squarespace vs wordpress seo",
+    "website platform for law firm",
+    "webflow vs wordpress 2026",
+    "webflow vs wordpress vs squarespace"
+  ],
+  "kind": "article",
+  "nav": "WordPress vs Webflow vs Squarespace para un sitio web de empresa de servicios",
+  "path": "/blog/wordpress-vs-webflow-vs-squarespace-service-business",
+  "sections": [
+    {
+      "definition": "Para la mayoría de las empresas de servicios, Squarespace encaja con un sitio pequeño que el propietario edita solo, Webflow encaja con un sitio de marketing centrado en el diseño gestionado por un equipo pequeño, y WordPress encaja con empresas que necesitan muchas páginas de áreas de práctica o ubicaciones, integraciones profundas con CRM y captación, o control total sobre el alojamiento y los datos. Empieza por quién editará el sitio.",
+      "heading": "¿Qué plataforma es mejor para una empresa de servicios?",
+      "paragraphs": [
+        "Las tres pueden producir un sitio rápido y accesible que posicione y genere clientes potenciales. Las diferencias aparecen en quién puede editarlo, cómo se conecta con el resto de tus herramientas, cuánto cuesta a lo largo de varios años y lo difícil que es abandonarlo.",
+        "Usa la tabla como punto de partida y después contrástala con las secciones siguientes. Un bufete que nunca publica en un blog y tiene un solo editor puede estar mejor en Squarespace que en WordPress; una pequeña consultora con un plan de contenidos ambicioso puede necesitar WordPress antes de lo que cree."
+      ],
+      "table": {
+        "caption": "La respuesta breve según el tipo de empresa (puntos de partida, no reglas)",
+        "headers": ["Empresa", "Suele encajar bien", "Por qué"],
+        "rows": [
+          [
+            "Consultor independiente, coach o terapeuta",
+            "Squarespace",
+            "Pocas páginas, edita el propietario, formularios sencillos y reservas incrustadas"
+          ],
+          [
+            "Agencia o consultora centrada en el diseño",
+            "Webflow",
+            "Control del diseño sin una pila de plugins; un equipo de marketing puede editar el contenido"
+          ],
+          [
+            "Bufete con muchas páginas de áreas de práctica",
+            "WordPress",
+            "Gran número de páginas, flujos editoriales, amplia variedad de herramientas de captación y CRM"
+          ],
+          [
+            "Clínica o grupo dental con varias ubicaciones",
+            "WordPress o Webflow",
+            "Páginas de ubicación creadas desde una plantilla CMS, con los datos de cada ubicación"
+          ],
+          [
+            "Contratista de servicios a domicilio con páginas de zona de servicio",
+            "WordPress o Webflow",
+            "Páginas de servicios y ciudades a escala, seguimiento de llamadas y enrutamiento de formularios"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "¿Quién actualiza el sitio cada mes y qué comodidad tiene con el software?",
+        "¿Cuántas personas necesitan acceso de edición y deberían algunas editar solo ciertas páginas?",
+        "¿Alguien añadirá nuevos tipos de página o solo rellenará los existentes?",
+        "¿Quién arregla las cosas cuando una edición rompe un diseño?"
+      ],
+      "definition": "Elige la plataforma que tu editor habitual menos técnico pueda usar sin llamar a un desarrollador.",
+      "heading": "¿Quién editará el sitio? El factor decisivo más pasado por alto",
+      "paragraphs": [
+        "El sitio de una empresa de servicios cambia constantemente: nuevos abogados o profesionales sanitarios, páginas de servicios actualizadas, horarios de oficina, entradas de blog, páginas de destino para campañas. Si cada cambio necesita un desarrollador, el sitio se queda obsoleto y las facturas se acumulan.",
+        "Squarespace es el más fácil para un propietario sin conocimientos técnicos. A fecha de septiembre de 2026, su plan Basic incluye 2 colaboradores, mientras que los planes Core y Advanced incluyen colaboradores ilimitados.",
+        "Webflow separa el diseño de la edición de contenido. Los diseñadores crean los diseños y componentes; los editores cambian el texto, las imágenes y los elementos del CMS dentro de esa estructura. Funciona bien cuando una persona es dueña del diseño y varias añaden contenido.",
+        "WordPress ofrece la gama más amplia de experiencias de edición, desde el editor de bloques hasta los constructores de páginas y los campos personalizados. Esa flexibilidad es también su punto débil: un sitio de WordPress mal construido puede ser más difícil de editar que cualquiera de las dos alternativas. Pide ver la pantalla de edición de una página real antes de aprobar una construcción."
+      ]
+    },
+    {
+      "definition": "Las tres plataformas pueden captar clientes potenciales. La diferencia está en la directitud con la que los datos del formulario llegan a tu CRM y a tu proceso de captación.",
+      "heading": "Captación de clientes e integraciones con CRM comparadas",
+      "paragraphs": [
+        "Para una empresa de servicios, el formulario es la página de producto. Así gestionan las tres las necesidades habituales, con los detalles de los planes a fecha de septiembre de 2026:"
+      ],
+      "subsections": [
+        {
+          "heading": "Prueba todo el recorrido, no el formulario",
+          "paragraphs": [
+            "Sea cual sea la plataforma que elijas, prueba el recorrido completo antes del lanzamiento: envía cada formulario, confirma que el cliente potencial llega al CRM con los campos correctos de origen y servicio, y comprueba que la notificación llega a alguien que responderá. Si ya se te están escapando clientes potenciales, nuestra guía sobre un [sitio web que no genera clientes potenciales](/blog/website-not-generating-leads) cubre las causas habituales."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Captación de clientes por plataforma",
+        "headers": ["Necesidad", "WordPress", "Webflow", "Squarespace"],
+        "rows": [
+          [
+            "Formularios nativos",
+            "Mediante un plugin de formularios",
+            "Integrados; los planes de sitio Basic y Premium indican envíos de formularios ilimitados",
+            "Bloques de formulario integrados"
+          ],
+          [
+            "Formularios de CRM incrustados (basados en scripts)",
+            "Plugin o código de incrustación",
+            "Incrustación de código personalizado",
+            "Necesita JavaScript, que la página de precios incluye en Core y Advanced, no en Basic"
+          ],
+          [
+            "Enrutar clientes por servicio o ubicación",
+            "Plugins o código personalizado",
+            "Herramientas de automatización o código personalizado",
+            "Normalmente mediante herramientas de automatización de terceros"
+          ],
+          [
+            "Subida de archivos en formularios",
+            "Depende del plugin",
+            "Incluido en el plan de sitio Premium",
+            "Consulta las características actuales del plan"
+          ],
+          [
+            "Reservas y captación",
+            "Muchos plugins de reservas",
+            "Herramientas de reserva incrustadas",
+            "Herramientas de programación incrustadas"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Los motores de búsqueda posicionan páginas, no plataformas. Cada plataforma fija un suelo técnico; tu contenido, tu estructura y tu velocidad deciden el resto.",
+      "heading": "SEO y rendimiento: qué controla cada plataforma y qué controlas tú",
+      "paragraphs": [
+        "Las tres te permiten editar los títulos de página, las descripciones meta y las URL y configurar redirecciones, aunque en WordPress gran parte de eso viene de un plugin de SEO. Donde difieren es en el control.",
+        "WordPress te da acceso a las plantillas, el alojamiento y el servidor, así que puedes arreglar casi cualquier cosa y también romper casi cualquier cosa. Webflow produce un código limpio y gestiona el alojamiento, pero trabajas dentro de los límites de su plan. Squarespace se encarga de lo máximo por ti y expone lo mínimo.",
+        "La velocidad depende más de la construcción que de la plataforma: tamaños de imagen, fuentes, scripts de terceros, sliders y vídeo de fondo. Escribe los objetivos de Core Web Vitals en tu encargo para que formen parte del alcance y no sean una ocurrencia tardía.",
+        "La escala importa cuando necesitas ayuda. Según [W3Techs](https://w3techs.com/technologies/overview/content_management), a finales de septiembre de 2026 WordPress funciona en el 40,2 % de todos los sitios web y tiene el 58,7 % del mercado entre los sitios con un sistema de gestión de contenidos conocido. Squarespace está en el 2,4 % y el 3,6 %, y Webflow en el 0,8 % y el 1,2 %. Más sitios significa más desarrolladores y plugins entre los que elegir, y también más variación en la calidad."
+      ],
+      "subsections": [
+        {
+          "heading": "Páginas de áreas de práctica y ubicaciones",
+          "paragraphs": [
+            "Las empresas de servicios a menudo ganan tráfico de búsqueda con muchas páginas parecidas: una por área de práctica, servicio, oficina o ciudad atendida. La pregunta sobre la plataforma es cómo se construyen esas páginas y cómo se mantienen coherentes.",
+            "WordPress lo gestiona con tipos de contenido y campos personalizados, de modo que una nueva página de ubicación es un formulario con la dirección, el horario, el personal y la lista de servicios, renderizado por una sola plantilla. Webflow hace lo mismo con colecciones CMS; a fecha de septiembre de 2026, su tabla de precios indica 20.000 elementos CMS y 40 colecciones en el plan de sitio Premium, y ningún CMS en Basic. En Squarespace, pide a tu diseñador que te muestre exactamente cómo se añadiría una nueva página de ubicación y cómo se mantendría sincronizada con las demás antes de comprometerte.",
+            "Uses la que uses, da a cada página algo específico: datos locales, personal, reseñas, preguntas frecuentes y detalles del servicio. Las copias pobres de la misma página con el nombre de la ciudad cambiado rara vez ayudan a nadie, incluidos los motores de búsqueda."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Cualquiera de las tres puede cumplir las WCAG 2.2 nivel AA, pero ninguna hace un sitio accesible por defecto. Las plantillas, el contenido y el código personalizado deciden el resultado.",
+      "heading": "Accesibilidad y flexibilidad de diseño",
+      "paragraphs": [
+        "Los problemas de accesibilidad en los sitios de empresas de servicios suelen venir de decisiones de diseño y de contenido, no de la plataforma: texto con poco contraste, imágenes sin texto alternativo, formularios sin etiquetas, menús que no funcionan con teclado y vídeos sin subtítulos. Las [WCAG 2.2](https://www.w3.org/TR/WCAG22/) fijan los criterios, como una relación de contraste de 4,5:1 para el texto normal en el nivel AA.",
+        "Las plantillas de Squarespace limitan hasta dónde puede desviarse un diseño, lo que ayuda y perjudica: hay menos formas de romper las cosas y menos opciones para corregir un problema a nivel de plantilla. Webflow y WordPress dan control total sobre el código, así que la accesibilidad depende del diseñador y el desarrollador que contrates. Para la parte legal, consulta nuestra guía sobre [cumplimiento de la ADA en sitios web para pequeñas empresas](/blog/ada-website-compliance-small-business)."
+      ]
+    },
+    {
+      "definition": "El coste de salida es el precio de reconstruir todo lo que no se viene contigo cuando te mudas. Es el más bajo en WordPress autohospedado y el más alto donde el diseño y el contenido están atados a la plataforma.",
+      "heading": "Propiedad, portabilidad y cuánto cuesta irse",
+      "paragraphs": [
+        "WordPress es software de código abierto con licencia GPL (GPLv2 o posterior), según [WordPress.org](https://wordpress.org/about/). Un sitio de WordPress autohospedado, con archivos y base de datos incluidos, puede mudarse a cualquier alojamiento que ejecute WordPress.",
+        "La página de precios de Webflow dice, a fecha de septiembre de 2026, que puedes exportar tu sitio y alojarlo donde quieras con cualquier plan Workspace de pago. Añade dos advertencias: el contenido dinámico del CMS tiene que exportarse colección por colección, y los formularios dejan de funcionar en el sitio exportado.",
+        "Squarespace exporta el contenido como un archivo XML compatible con WordPress. [Su centro de ayuda](https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site) enumera lo que no se exportará, incluidos los bloques de producto, los bloques de vídeo, los bloques de audio, los ajustes de estilo, el CSS personalizado y más de una página de blog. En la práctica, dejar Squarespace significa reconstruir el diseño y trasladar parte del contenido a mano.",
+        "Elijas lo que elijas, mantén el dominio, la cuenta de la plataforma y la analítica a nombre de tu empresa. Nuestra [checklist de propiedad de tu sitio web](/blog/website-ownership-checklist) enumera todas las cuentas que hay que revisar."
+      ]
+    },
+    {
+      "definition": "El coste a tres años es la suscripción a la plataforma más el alojamiento, las licencias, el mantenimiento y el tiempo de desarrollador que comprarás para los cambios.",
+      "heading": "¿Cuánto cuesta cada plataforma en tres años?",
+      "paragraphs": [
+        "Los precios de suscripción siguientes proceden de la página de precios de cada plataforma a fecha de septiembre de 2026, con facturación anual y antes de impuestos. Cambian a menudo, así que vuelve a comprobarlos antes de decidir."
+      ],
+      "subsections": [
+        {
+          "heading": "La suscripción es la cifra menor",
+          "paragraphs": [
+            "Añade el coste de construcción y después el coste anual de los cambios. En Squarespace es sobre todo tu propio tiempo. En Webflow es el tiempo de un diseñador para todo lo que vaya más allá de editar contenido. En WordPress es el alojamiento, las licencias de plugins y las actualizaciones periódicas, que alguien tiene que ejecutar cada mes.",
+            "Una forma práctica de comparar: estima cuántas páginas nuevas añadirás cada año y quién las construirá. En WordPress o Webflow con una colección CMS, una nueva página de ubicación o área de práctica es una entrada de formulario. En una plataforma o plantilla sin un tipo de página adecuado, cada una se convierte en una tarea de diseño. Multiplica esa diferencia por tres años de crecimiento."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Suscripción a la plataforma en tres años (a fecha de septiembre de 2026)",
+        "headers": [
+          "Plan",
+          "Precio con facturación anual",
+          "Suscripción a tres años",
+          "No incluido"
+        ],
+        "rows": [
+          [
+            "Squarespace Basic",
+            "12 $/mes (144 $/año)",
+            "432 $",
+            "Personalización con JavaScript; limitado a 2 colaboradores"
+          ],
+          ["Squarespace Core", "17 $/mes (204 $/año)", "612 $", "Tiempo de diseño y construcción"],
+          [
+            "Squarespace Advanced",
+            "25 $/mes (300 $/año)",
+            "900 $",
+            "Tiempo de diseño y construcción"
+          ],
+          [
+            "Plan de sitio Webflow Basic",
+            "15 $/mes, con facturación anual",
+            "540 $",
+            "El CMS de Webflow, que necesitan los blogs y las colecciones de ubicaciones"
+          ],
+          [
+            "Plan de sitio Webflow Premium",
+            "25 $/mes, con facturación anual",
+            "900 $ en el nivel base de ancho de banda",
+            "Ancho de banda extra; un plan Workspace de pago para exportar el código"
+          ],
+          [
+            "WordPress (autohospedado)",
+            "El software es gratuito",
+            "Depende del alojamiento",
+            "Alojamiento, temas y plugins premium, mantenimiento"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Ajusta la plataforma a tus hábitos de edición, al crecimiento de tus páginas y a tus necesidades de integración, en ese orden.",
+      "heading": "Cuándo elegir cada plataforma: escenarios de ejemplo",
+      "paragraphs": [
+        "Ejemplo: un bufete de tres abogados con unas pocas áreas de práctica y sin planes de publicar en un blog podría funcionar bien en Squarespace. Un bufete de lesiones personales que añade páginas de ciudades y recursos cada mes lo superará y estará mejor servido por WordPress o Webflow con un CMS."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Una o dos personas editan el sitio y ninguna es técnica.",
+            "Necesitas un sitio pequeño con diseños estándar.",
+            "La rapidez de lanzamiento importa más que el diseño personalizado.",
+            "Aceptas que irte más adelante significa una reconstrucción."
+          ],
+          "heading": "Elige Squarespace cuando",
+          "paragraphs": []
+        },
+        {
+          "bullets": [
+            "La calidad del diseño forma parte de cómo vendes.",
+            "Un equipo de marketing edita el contenido dentro de un sistema diseñado.",
+            "Quieres el alojamiento resuelto sin gestionar plugins.",
+            "Tus integraciones funcionan mediante incrustaciones o herramientas de automatización."
+          ],
+          "heading": "Elige Webflow cuando",
+          "paragraphs": []
+        },
+        {
+          "bullets": [
+            "Gestionas muchas páginas de áreas de práctica, servicios o ubicaciones y publicas a menudo.",
+            "Las integraciones de captación, CRM y seguimiento de llamadas necesitan lógica personalizada.",
+            "Quieres control total sobre el alojamiento, los datos y el código.",
+            "Tienes, o pagarás, mantenimiento continuo."
+          ],
+          "heading": "Elige WordPress cuando",
+          "paragraphs": []
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Exporta una lista de todas las URL actuales y anota las páginas que reciben tráfico de búsqueda.",
+        "Decide la nueva URL de cada página y configura una redirección permanente para cada cambio.",
+        "Haz inventario del contenido que no se exportará automáticamente y presupuesta tiempo para trasladarlo.",
+        "Reconstruye los formularios y prueba cada envío de principio a fin.",
+        "Reinstala la analítica, el seguimiento de conversiones y el seguimiento de llamadas antes del lanzamiento.",
+        "Vuelve a comprobar la accesibilidad en las nuevas plantillas.",
+        "Traslada el dominio, la plataforma y las cuentas de analítica a nombre de tu empresa si aún no lo están."
+      ],
+      "callout": {
+        "body": "Antes de recomendar una plataforma, siéntate con la persona que realmente actualizará el sitio y haz que edite una página real en cada opción, como cambiar la biografía de un miembro del personal o añadir una ubicación. Diez minutos viendo a alguien usar el editor te dicen más que cualquier tabla de características, y es el paso que la mayoría de las decisiones de plataforma se saltan.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Cambiar de plataforma es una migración de sitio. Trátala con un mapa de URL, redirecciones y un inventario de contenido, no como un rediseño con un nuevo acceso.",
+      "heading": "Notas de migración si vas a cambiar",
+      "paragraphs": ["Antes de comprometerte con un cambio, repasa esta checklist:"]
+    },
+    {
+      "heading": "Conclusión",
+      "paragraphs": [
+        "Elige la plataforma que encaje con cómo edita tu equipo, con la rapidez con la que crece tu número de páginas y con el control que necesitas sobre las integraciones y los datos. Después comprueba el coste a tres años y el coste de salida antes de firmar.",
+        "Pixel2Tech construye y mantiene sitios de WordPress mediante nuestro servicio de [desarrollo web](/services/website-development). Si alguna de las otras dos encaja mejor con tu equipo, te lo diremos."
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://wordpress.org/about/", "label": "WordPress.org: Acerca de WordPress" },
+    { "href": "https://webflow.com/pricing", "label": "Webflow: Precios" },
+    { "href": "https://www.squarespace.com/pricing", "label": "Squarespace: Precios" },
+    {
+      "href": "https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site",
+      "label": "Centro de ayuda de Squarespace: Exportar tu sitio"
+    },
+    {
+      "href": "https://w3techs.com/technologies/overview/content_management",
+      "label": "W3Techs: Estadísticas de uso de sistemas de gestión de contenidos"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C: Pautas de Accesibilidad al Contenido Web (WCAG) 2.2"
+    }
+  ],
+  "title": "WordPress vs Webflow vs Squarespace para empresas de servicios",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
