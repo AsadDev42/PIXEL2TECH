@@ -1,0 +1,308 @@
+{
+  "cta": {
+    "body": "分享你的上線日期及 Search Console 存取權。我們會執行以上的分流，並告訴你哪些修復應首先恢復最多流量。",
+    "title": "重新上線後失去流量，不確定原因？"
+  },
+  "description": "新網站上線後失去排名或潛在客戶？分流常見原因（缺失重新導向、noindex 標籤、刪減內容、頁面緩慢）並贏回流量。",
+  "faqs": [
+    {
+      "a": "一旦原因被修復，復原跟隨 Google 的重新爬取。Google 表示，一個中小型網站可能需要數週，令大多數頁面移到新 URL，較大網站需時更長。在 Search Console 驗證修復通常需時約兩週，有時更長。在此之後仍停滯的復原，通常意味一個原因仍未修復。",
+      "q": "網站改版後，SEO 需時多久才能復原？"
+    },
+    {
+      "a": "一些波動是正常的。Google 指出，網站在重大更改後被重新爬取及重新索引時，可能看到排名變化。不正常的是下跌集中在特定頁面、舊 URL 返回 404 錯誤，或頁面被 noindex 或 robots.txt 排除。檢查頁面索引報告，並按頁面比較點擊，然後才決定它會自行穩定下來。",
+      "q": "推出新網站後流量下跌是正常嗎？"
+    },
+    {
+      "a": "結合多個來源：Search Console 成效報告中獲得點擊的頁面、頁面索引報告中現在返回 404 的 URL、任何已保存的 XML 網站地圖、Internet Archive 的 Wayback Machine、反向連結工具匯出、你的分析登陸頁面報告，以及舊網站檔案或資料庫的任何備份。把它們合併成一份清單並移除重複。",
+      "q": "如舊網站已消失，我如何找出舊 URL？"
+    },
+    {
+      "a": "很少。回退只有在舊網站完全完好、你能恢復其確切 URL，且新網站有你無法快速修復的問題時才有意義。否則，一次回退及之後的重新推出意味兩次遷移及兩輪重新爬取。在新網站上修復重新導向、noindex 標籤及缺失內容通常更快。",
+      "q": "我應回退到舊網站嗎？"
+    },
+    {
+      "a": "Google 的網站遷移指引表示，應盡可能長時間保留重新導向，一般至少一年，令它能把訊號轉移到新 URL，包括重新爬取及重新分配來自其他網站的連結。在此之後很少有理由移除它們，因為其他網站及舊書籤可以在遷移後很久仍把訪客送到舊 URL。",
+      "q": "301 重新導向應保留多久？"
+    }
+  ],
+  "heading": "改版後流量下跌？SEO 復原清單",
+  "internalLinks": [
+    {
+      "label": "小型企業的網站改版成本",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "WooCommerce 遷移到 Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "為何你的網站沒有產生潛在客戶",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "企業最常犯的最大 SEO 錯誤",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "SEO 及搜尋增長服務",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "新網站上線後失去排名或潛在客戶？分流常見原因（缺失重新導向、noindex 標籤、刪減內容、頁面緩慢）並贏回流量。",
+  "keyTakeaways": [
+    "改版後在 Google 重新爬取期間出現一些排名波動是正常的。集中在特定頁面的損失、上升的 404，或被標記為 noindex 的頁面則不正常。",
+    "先檢查 robots.txt、noindex 標籤、canonical 標籤及測試階段遺留的密碼。它們只需數分鐘修復，並能隱藏整個網站。",
+    "從 Search Console、舊網站地圖、Wayback Machine、反向連結匯出及備份重建重新導向對照表。使用永久伺服器端重新導向，並按 Google 建議保留至少一年。",
+    "在失去流量的頁面上恢復被刪減的內容、內部連結、標題及結構化資料，並對照 Core Web Vitals 目標修復緩慢的範本。",
+    "如流量保持但潛在客戶下跌，在責怪 SEO 前先測試表格、電話連結及轉換標籤。"
+  ],
+  "keywords": [
+    "traffic dropped after website redesign",
+    "lost rankings after website redesign",
+    "website migration seo recovery",
+    "301 redirects after redesign",
+    "organic traffic drop new website",
+    "google search console after relaunch"
+  ],
+  "kind": "article",
+  "nav": "改版後流量下跌？SEO 復原清單",
+  "path": "/blog/website-traffic-drop-after-redesign",
+  "sections": [
+    {
+      "definition": "流量通常在改版後下跌，是因為新網站改變了搜尋引擎依賴的東西：舊 URL 現在返回 404 而非重新導向、測試階段遺留的 noindex 標籤或 robots.txt 封鎖、被刪減的內容、失去的內部連結、被重設的標題，或更慢的頁面。其中大多數可以在一個下午內在 Search Console 診斷。",
+      "heading": "為何流量在網站改版後下跌？",
+      "paragraphs": [
+        "先決定你是否真的有問題。Google 的[網站遷移指南](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)表示，對網站作任何重大更改，你可能在 Google 重新爬取及重新索引時看到排名波動，而一個中小型網站可能需要數週，令大多數頁面移到新 URL。",
+        "因此，最初數週的搖擺是預期之內的。一個集中在特定頁面，或與 Search Console 中的錯誤同時出現的下跌，則不是。下表幫助你區分兩者。"
+      ],
+      "table": {
+        "caption": "正常穩定過程與真實問題的跡象",
+        "headers": ["正常穩定過程", "真實問題的跡象"],
+        "rows": [
+          ["排名數週內波動，然後穩定", "特定頁面失去大部分點擊且沒有回來"],
+          ["舊 URL 逐漸被結果中的新 URL 取代", "舊 URL 在 Search Console 中顯示為未找到 (404)"],
+          ["已索引頁面數量短暫下跌，然後復原", "已索引頁面下跌，而 noindex 或 robots.txt 排除增加"],
+          ["潛在客戶隨流量上升及下跌", "流量保持，但表格或來電潛在客戶下跌"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "打開 yourdomain.com/robots.txt，尋找 \"Disallow: /\" 或封鎖重要資料夾的規則。",
+        "查看幾個關鍵頁面的來源，搜尋 robots 元標籤中的 \"noindex\"。亦檢查 HTTP 回應標頭中的 X-Robots-Tag。",
+        "在 WordPress 上，確保勸阻搜尋引擎索引網站的設定已關閉。",
+        "檢查 canonical 標籤：它們應指向正式域名，而非測試域名。",
+        "確保正式網站不在密碼之後，或向爬蟲提供登入頁面。"
+      ],
+      "definition": "先檢查意外封鎖。一個從測試階段帶過來的單一 noindex 標籤或 robots.txt 規則，可以把整個網站從搜尋中隱藏，而修復只需數分鐘。",
+      "heading": "最初 30 分鐘：robots.txt、noindex 及測試遺留物",
+      "paragraphs": ["開發網站通常對搜尋引擎隱藏，而隱藏它們的設定有時在上線後存留。先檢查這些："],
+      "subsections": [
+        {
+          "heading": "在 Search Console 中確認",
+          "paragraphs": [
+            "打開[頁面索引報告](https://support.google.com/webmasters/answer/7440203)，查看頁面未被索引的原因。「URL 被標記為 'noindex'」及「URL 被 robots.txt 封鎖」是首先要檢查的兩個原因。Google 的說明頁面亦指出，已索引頁面下跌而錯誤沒有相應上升，可能意味你正透過 robots.txt、noindex 或必需的登入封鎖現有頁面。",
+            "緊記 robots.txt 及 noindex 做不同的工作。Google 的 [robots.txt 文件](https://developers.google.com/search/docs/crawling-indexing/robots/intro)表示，robots.txt 並非把頁面排除在 Google 之外的機制，被封鎖的 URL 仍可能在沒有描述的情況下出現在結果中。在你修復一個頁面後，在 URL 檢查中進行即時測試以確認容許索引，然後要求索引。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "重新導向對照表列出每個舊 URL 及最能取代它的單一新 URL，並以永久伺服器端重新導向提供。",
+      "heading": "重新導向：找出現在 404 的舊 URL 並重建重新導向對照表",
+      "paragraphs": [
+        "現在返回 404 的舊 URL 是持續損失的最常見原因。來自其他網站的連結、書籤及 Google 的索引都指向舊地址，沒有重新導向，附於那些頁面的價值便無處可去。",
+        "在頁面索引報告中，「未找到 (404)」列出 Google 要求但找不到的 URL，而「重新導向錯誤」標記過長的鏈、循環及損壞的重新導向目標。如舊網站已消失，從你能找到的盡量多這些來源重建舊 URL 的完整清單："
+      ],
+      "subsections": [
+        {
+          "heading": "如何撰寫重新導向",
+          "paragraphs": [
+            "把每個舊 URL 對應到其最接近的等同頁面，而非主頁。Google 的[重新導向文件](https://developers.google.com/search/docs/crawling-indexing/301-redirects)建議，每當你更改一個頁面的 URL 時，使用永久伺服器端重新導向 (301 或 308)，並表示只在你無法使用伺服器端或元重新整理重新導向時才使用 JavaScript 重新導向。",
+            "避免鏈，即一個舊 URL 在到達新頁面前先重新導向到另一個舊 URL。更新舊重新導向，令每一個都直接指向最終目的地。Google 的網站遷移指南表示，應盡可能長時間保留重新導向，一般至少一年，令它能把訊號轉移到新 URL。"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "當舊網站已消失時，在哪裏找出舊 URL",
+        "headers": ["來源", "它給你甚麼", "限制"],
+        "rows": [
+          [
+            "Search Console 成效報告",
+            "上線前獲得點擊及展示的頁面；比較日期範圍並按頁面匯出",
+            "只有出現在 Google 結果中的頁面"
+          ],
+          [
+            "頁面索引報告",
+            "Google 現在視為 404 或重新導向錯誤的舊 URL",
+            "只有 Google 曾嘗試爬取的 URL"
+          ],
+          ["舊 XML 網站地圖", "舊網站告訴搜尋引擎的頁面", "只有在有人保存了副本時"],
+          [
+            "Internet Archive 的 Wayback Machine",
+            "舊頁面的存檔副本、其 URL 及其內容",
+            "小型網站的覆蓋不均"
+          ],
+          ["反向連結工具匯出", "其他網站連結到的舊 URL", "只有工具爬取所及的完整程度"],
+          ["分析登陸頁面報告", "獲得瀏覽的舊 URL", "只有舊追蹤運行的時期"],
+          ["舊網站備份或資料庫", "每個頁面及帖文 URL", "需要存取舊主機或檔案"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "服務頁面被縮短為一個標題及三個要點。",
+        "獨立服務頁面被合併成一個一般性的「服務」頁面。",
+        "常見問題部分被移除，或移到只在點擊後才載入的小工具中。",
+        "地點或服務範圍頁面被刪除。",
+        "網誌文章在遷移中被遺下。",
+        "案例研究、簡介或資源頁面被移除。"
+      ],
+      "definition": "改版經常刪減文字以令頁面看起來更乾淨，而被刪去的文字有時正是排名的文字。",
+      "heading": "在改版中遺失的內容",
+      "paragraphs": ["在失去最多點擊的頁面上尋找這些模式："],
+      "subsections": [
+        {
+          "heading": "逐頁比較舊與新",
+          "paragraphs": [
+            "在 Wayback Machine 或已保存的爬取中調出每個受影響頁面的舊版本，並把它放在新版本旁邊。如舊頁面回答了新頁面沒有回答的問題，以符合新設計的形式恢復該內容。如兩項服務被合併成一個頁面，考慮再次把它們分開，令每項都有一個符合人們搜尋內容的頁面。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "內部連結告訴搜尋引擎哪些頁面重要。一個更簡單的選單可以悄悄降級那些曾經從主頁一次點擊便可到達的頁面。",
+      "heading": "內部連結、導覽及孤立頁面",
+      "paragraphs": [
+        "新設計經常把導覽修剪至幾個項目，並刪除頁尾連結。曾經從每個頁面連結的頁面，現在可能無處連結，這令它們更難被發現，並表示它們不太重要。",
+        "用網站爬蟲爬取新網站，列出內部連結很少或沒有的重要頁面。透過導覽、相關服務區塊、地點清單及相關頁面的內文連結把它們加回來。然後檢查 XML 網站地圖是否列出你希望索引的每個頁面，且沒有列出你不希望的，並在 Search Console 中重新提交。"
+      ]
+    },
+    {
+      "bullets": [
+        "標題被「頁面名稱 | 品牌」模式取代，刪去了服務及城市。",
+        "元描述留空或在頁面間重複。",
+        "新範本造成缺失或重複的 H1 標題。",
+        "本地企業、常見問題或麵包屑標記等結構化資料未被帶過來。",
+        "媒體重新上載時圖像替代文字遺失。",
+        "Open Graph 標籤缺失，因此分享的連結不顯示圖像或顯示錯誤標題。"
+      ],
+      "definition": "範本預設值可以覆蓋舊網站建立的頁面特定標題、描述、標題及結構化資料。",
+      "heading": "被重設的標題、元資料、標題及結構化資料",
+      "paragraphs": ["檢查失去流量的頁面有否這些重設："],
+      "subsections": [
+        {
+          "heading": "恢復有效的東西",
+          "paragraphs": [
+            "從 Wayback Machine 或上線前爬取中調出舊標題及描述，並恢復表現好的那些，按新頁面內容調整。在範本層面重建結構化資料，令每一類型的每個頁面自動獲得它。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "一個更沉重的設計可以把頁面拖慢至足以損害排名及轉換，尤其在流動裝置上。",
+      "heading": "速度及 Core Web Vitals 倒退",
+      "paragraphs": [
+        "大型主頁影片、滑桿、動畫庫、額外字體及追蹤指令碼是通常的元兇。Google 的 [Core Web Vitals](https://web.dev/articles/vitals) 目標是 Largest Contentful Paint 在 2.5 秒內、Interaction to Next Paint 為 200 毫秒或以下，以及 Cumulative Layout Shift 為 0.1 或以下，在流動及桌面頁面載入的第 75 百分位數測量。",
+        "如新範本未達這些目標，應修復範本而非個別頁面：調整圖像大小並壓縮、優先處理主要圖像、移除無人使用的指令碼，並為遲載入的元素預留空間，令版面不會跳動。"
+      ]
+    },
+    {
+      "bullets": [
+        "提交每個表格，並確認電郵通知及 CRM 條目都送達。",
+        "檢查垃圾郵件過濾器及通知地址，它有時在上線後仍指向開發人員的收件箱。",
+        "確認電話號碼，包括來電追蹤號碼，正確且可在流動裝置上點擊。",
+        "檢查你的轉換標籤依賴的感謝頁面 URL 是否仍存在。",
+        "核實 Google Analytics、Google Ads 及 Meta 標籤在新範本上觸發。",
+        "檢查新的同意橫額是否改變了哪些標籤觸發，以及這是否符合你的意圖。",
+        "按頁面比較轉換率，而非只作全站總計。"
+      ],
+      "definition": "如工作階段穩定但來電及表格潛在客戶下跌，問題通常在轉換路徑或追蹤中，而非搜尋。",
+      "heading": "當流量正常但潛在客戶下跌",
+      "paragraphs": ["在觸碰任何與 SEO 有關的東西前，先處理這份清單："],
+      "subsections": [
+        {
+          "heading": "深入了解潛在客戶問題",
+          "paragraphs": [
+            "如追蹤檢查無誤而潛在客戶仍下跌，問題可能是頁面本身：較弱的行動呼籲、較長的表格或缺失的信任訊號。我們的[沒有產生潛在客戶的網站](/blog/website-not-generating-leads)指南涵蓋通常的原因。"
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "一旦原因被修復，大多數復原在 Google 重新爬取受影響頁面時發生。對於一個小型或中型網站，預期需時數週而非數天。",
+      "heading": "復原需時多久，你應每週監察甚麼？",
+      "paragraphs": [
+        "Google 的網站遷移指南表示，一個中小型網站可能需要數週，令大多數頁面遷移，較大網站需時更長。在修復頁面索引報告中的問題後，點擊驗證修復；Google 的說明頁面表示，驗證通常需時約兩週，但在某些情況下可能需時更長。",
+        "你應回退到舊網站嗎？只有在舊網站仍完好存在、新網站有你無法快速修復的根本問題，且你能確切恢復舊 URL 時才應如此。一次回退之後再重新推出是兩次遷移，因此在大多數情況下向前修復更快。"
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "按頁面計算的點擊及展示，與上線前相同時期比較。",
+            "頁面索引報告：404、noindex、robots.txt 封鎖及重新導向錯誤。",
+            "你最重要的舊 URL：仍以單一跳轉重新導向到正確頁面。",
+            "你主要服務及地點詞語的排名。",
+            "表格提交及來電，與上線前比較。",
+            "新範本的 Core Web Vitals 報告。"
+          ],
+          "heading": "每週監察清單",
+          "paragraphs": ["每週檢查這些，直至數字穩定："]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "爬取舊網站並保存完整的 URL 清單，附有標題、元描述及結構化資料。",
+        "從 Search Console 匯出頂級頁面及其他的網站連結到的 URL。",
+        "建立重新導向對照表並在測試網站上測試。",
+        "在上線時移除測試 noindex 標籤、robots.txt 封鎖及密碼，然後一小時後再次檢查。",
+        "比較關鍵頁面的內容，舊與新對照。",
+        "測試每個表格、電話連結及轉換標籤。",
+        "在 Search Console 中提交新的 XML 網站地圖。",
+        "把舊網站的完整備份保存在你能到達的地方。"
+      ],
+      "callout": {
+        "body": "在重新推出前，把舊網站的完整 URL 清單及一份其 XML 網站地圖副本，保存到舊主機帳戶以外的地方，例如一個共享雲端硬碟。主機經常在上線後一週被取消，而該清單是你日後無法完美重建的唯一東西。它只需數分鐘，並把任何上線後問題變成一次查找而非一次調查。",
+        "title": "來自工作室"
+      },
+      "definition": "大多數改版流量損失都可以透過上線日前數小時的準備來預防。",
+      "heading": "上線前清單，令它下次不再發生",
+      "paragraphs": ["在任何改版或平台切換上線前執行這份清單："],
+      "subsections": [
+        {
+          "heading": "妥善規劃下一次",
+          "paragraphs": [
+            "如你正在計劃改版，把這些步驟預算為其自己的行項；我們的[網站改版成本](/blog/website-redesign-cost-small-business)指南展示它們的位置。如你已在復原中，Pixel2Tech 的 [SEO 及搜尋增長](/services/seo-and-search-growth) 團隊可以在你的網站上執行這次分流，並與你一起重建重新導向對照表。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central：附 URL 更改的網站遷移"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "label": "Google Search Central：重新導向與 Google 搜尋"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7440203",
+      "label": "Search Console 說明：頁面索引報告"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      "label": "Google Search Central：robots.txt 簡介"
+    },
+    {
+      "href": "https://web.dev/articles/vitals",
+      "label": "web.dev：Web Vitals"
+    }
+  ],
+  "title": "改版後流量下跌？SEO 復原清單",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
