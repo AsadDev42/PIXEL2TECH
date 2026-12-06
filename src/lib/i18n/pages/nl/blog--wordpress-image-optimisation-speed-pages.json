@@ -1,0 +1,95 @@
+{
+  "cta": {
+    "body": "Grote afbeeldingen zijn de meest voorkomende reden waarom een WordPress-pagina traag aanvoelt, en de oplossing is een korte routine in plaats van een herbouw. Pas het formaat aan vóór het uploaden, kies het juiste formaat, comprimeer en controleer, en herhaal dat op elke pagina. Als je wilt dat Pixel2Tech je WordPress-site controleert en een goede afbeeldingsroutine instelt, kan ons WordPress- en Shopify-team helpen, te beginnen met de pagina's die je klanten het meest bezoeken.",
+    "title": "Laat Pixel2Tech je WordPress-site controleren en een goede afbeeldingsroutine instellen"
+  },
+  "description": "Grote afbeeldingen vertragen WordPress-pagina's meer dan wat dan ook. Volg deze praktische routine voor afbeeldingsoptimalisatie om elke pagina te versnellen zonder kwaliteitsverlies.",
+  "faqs": [
+    {
+      "a": "Het hangt af van hoe groot de afbeeldingen in het begin waren. Pagina's met meerdere te grote foto's verbeteren meestal het meest, omdat afbeeldingen vaak het grootste deel van de pagina vormen. De eerlijke manier om het te weten is de pagina vóór en na te testen met dezelfde snelheidstool, op dezelfde verbinding, en de resultaten te vergelijken.",
+      "q": "Hoeveel kan afbeeldingsoptimalisatie een WordPress-pagina versnellen?"
+    },
+    {
+      "a": "Niet als je verstandige instellingen gebruikt en het resultaat controleert. Compressie op een matig kwaliteitsniveau is op het scherm onzichtbaar voor de meeste foto's. Problemen ontstaan wanneer de kwaliteit te laag wordt geduwd, en daarom omvat de routine een visuele controle voordat iets live gaat.",
+      "q": "Zullen afbeeldingen er slechter uitzien door compressie?"
+    },
+    {
+      "a": "WebP is een goede keuze voor foto's en de meeste algemene afbeeldingen, omdat het vergelijkbare kwaliteit geeft bij een kleinere grootte. Bewaar PNG of SVG voor logo's en afbeeldingen die scherpe randen of transparantie nodig hebben. Als je site oudere browsers bedient, zorg er dan voor dat er een terugvalformaat aanwezig is voordat je alles converteert.",
+      "q": "Moet ik al mijn afbeeldingen naar WebP converteren?"
+    },
+    {
+      "a": "Een plugin helpt, vooral voor het comprimeren van afbeeldingen die al in de bibliotheek staan en voor het automatisch genereren van kleinere versies. Maar een plugin kan een te groot origineel niet alleen herstellen. Het formaat aanpassen vóór het uploaden en het juiste formaat kiezen blijven belangrijk, met of zonder plugin.",
+      "q": "Heb ik een plugin nodig voor afbeeldingsoptimalisatie?"
+    }
+  ],
+  "heading": "WordPress-afbeeldingsoptimalisatie: een praktische routine die elke pagina versnelt",
+  "internalLinks": [
+    {
+      "label": "Hoe je een trage WordPress-site versnelt",
+      "to": "/blog/speed-up-slow-wordpress-site-checklist"
+    },
+    {
+      "label": "WordPress-onderhoud: de maandelijkse taken die voorkomen dat kleine problemen downtime worden",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "Grote afbeeldingen vertragen WordPress-pagina's meer dan wat dan ook. Volg deze praktische routine voor afbeeldingsoptimalisatie om elke pagina te versnellen zonder kwaliteitsverlies.",
+  "keyTakeaways": [
+    "Vind eerst de zwaarste afbeeldingen, omdat een klein aantal bestanden meestal het grootste deel van de vertraging veroorzaakt.",
+    "Pas elke afbeelding aan naar de grootte waarop ze werkelijk zal worden weergegeven, voordat je haar uploadt.",
+    "Gebruik JPEG voor foto's, PNG alleen waar je transparantie nodig hebt, en een modern formaat zoals WebP waar je site het ondersteunt.",
+    "Comprimeer elke afbeelding en controleer het resultaat met je eigen ogen voordat ze live gaat.",
+    "Maak afbeeldingsoptimalisatie deel van het publiceren, zodat de mediabibliotheek zich nooit meer vult met te grote bestanden."
+  ],
+  "keywords": [
+    "wordpress image optimisation",
+    "speed up wordpress site",
+    "compress wordpress images",
+    "webp images wordpress",
+    "wordpress page speed"
+  ],
+  "kind": "article",
+  "nav": "WordPress-afbeeldingsoptimalisatie: een praktische routine die elke pagina versnelt",
+  "path": "/blog/wordpress-image-optimisation-speed-pages",
+  "sections": [
+    {
+      "heading": "Begin met de afbeeldingen die het meest kosten",
+      "paragraphs": [
+        "De meeste trage WordPress-pagina's hebben dezelfde oorzaak, en het is niet het thema of de hosting. Het zijn de afbeeldingen. Eén foto die rechtstreeks van een camera of telefoon wordt geüpload, kan meerdere megabytes groot zijn, en een pagina met vijf daarvan vraagt elke bezoeker veel meer te downloaden dan de pagina nodig heeft. De oplossing is geen eenmalige opruiming. Het is een korte routine die je uitvoert telkens wanneer een afbeelding op de site komt, zodat elke nieuwe pagina snel begint en snel blijft.",
+        "Ontdek voordat je iets verandert welke afbeeldingen de schade aanrichten. Open de mediabibliotheek en sorteer op bestandsgrootte, of voer een snelheidstest uit op je traagste pagina's en kijk naar de lijst met bronnen die hij rapporteert. Je zult meestal hetzelfde patroon vinden: een handvol grote foto's op de startpagina, een dienstenpagina of een blogbericht maakt het grootste deel van het gewicht uit. Dat zijn de afbeeldingen die je eerst moet herstellen, omdat ze de grootste verbetering geven voor het minste werk.",
+        "Controleer ook de afmetingen, naast de bestandsgrootte. Een foto die wordt weergegeven op 800 pixels breed maar is opgeslagen op 4000 pixels breed, draagt vijf keer het detail dat niemand ooit zal zien. Noteer de pagina's waar deze afbeeldingen verschijnen en werk ze af in volgorde van verkeer. De startpagina en de pagina's die aanvragen opleveren, komen eerst. Oudere blogberichten kunnen volgen zodra de belangrijke pagina's zijn hersteld. Lees voor een bredere blik op wat een WordPress-site vertraagt [How to Speed Up a Slow WordPress Site](/blog/speed-up-slow-wordpress-site-checklist)."
+      ]
+    },
+    {
+      "heading": "Pas het formaat aan vóór het uploaden, niet daarna",
+      "paragraphs": [
+        "De meest effectieve stap in de hele routine gebeurt voordat WordPress er überhaupt bij betrokken is. Pas elke afbeelding aan naar de breedte waarop ze werkelijk zal worden weergegeven. Een heldenafbeelding over de volle breedte in een desktopindeling hoeft zelden breder te zijn dan 1920 pixels. Een afbeelding in een inhoudskolom is meestal prima met 800 tot 1200 pixels. Een kleine miniatuur heeft slechts een paar honderd pixels nodig. Wanneer je eerst het formaat aanpast, verwijder je het grootste deel van het gewicht in één stap, en alles daarna wordt gemakkelijker.",
+        "Gebruik hiervoor een eenvoudige afbeeldingseditor, zelfs een gratis, en bewaar het originele bestand ergens veilig voor het geval je later een grotere versie nodig hebt. Geef het aangepaste bestand een duidelijke naam die beschrijft wat het toont, met woorden gescheiden door koppeltekens, omdat dat ook zoekmachines helpt de afbeelding te begrijpen. Upload alleen de aangepaste versie. WordPress maakt zijn eigen kleinere kopieën voor verschillende toepassingen, maar het kan een te groot origineel niet ongedaan maken, dus het origineel dat je uploadt, bepaalt het plafond voor al het andere."
+      ]
+    },
+    {
+      "heading": "Kies het juiste formaat voor elke afbeelding",
+      "paragraphs": [
+        "Niet elke afbeelding heeft hetzelfde formaat nodig, en goed kiezen bespaart gewicht zonder zichtbaar verlies. Foto's, met hun zachte tonen en vele kleuren, horen thuis in JPEG of WebP. Een foto opgeslagen als PNG is vaak meerdere keren groter zonder zichtbaar voordeel. Logo's, pictogrammen en afbeeldingen met scherpe randen of tekst zijn beter als PNG of SVG, waar scherpe lijnen meer tellen dan bestandsgrootte. Schermafbeeldingen werken meestal goed als JPEG of WebP, tenzij ze kleine tekst bevatten die perfect scherp moet blijven.",
+        "WebP is de moeite waard om te gebruiken waar je site en de browsers van je publiek het ondersteunen, omdat het vergelijkbare kwaliteit als JPEG geeft bij een kleinere bestandsgrootte. Veel optimalisatieplugins kunnen WebP-versies van je afbeeldingen genereren en ze automatisch serveren, met het originele formaat als terugval voor oudere browsers. Als je niet zeker weet of je opzet het ondersteunt, test dan eerst één pagina en controleer haar in een paar browsers voordat je de hele bibliotheek converteert."
+      ]
+    },
+    {
+      "heading": "Comprimeer elke afbeelding en controleer dan het resultaat",
+      "paragraphs": [
+        "Formaat aanpassen en formaatkeuze verwijderen het grootste deel van het gewicht, en compressie verwijdert de rest. Compressie verkleint de bestandsgrootte door detail weg te gooien dat het oog nauwelijks opmerkt, en voor webgebruik is de afweging bijna altijd de moeite waard. Haal elke afbeelding door een compressietool of -plugin voordat ze live gaat, en gebruik een verstandige kwaliteitsinstelling in plaats van het maximum. Voor de meeste foto's ziet een kwaliteitsniveau in het midden van het bereik er op het scherm identiek uit aan het origineel, terwijl de bestandsgrootte sterk wordt verkleind.",
+        "Controleer het resultaat altijd zelf voordat je publiceert. Open de gecomprimeerde afbeelding op ware grootte op een normaal scherm en kijk naar de gebieden die het eerst lijden: gezichten, tekst, kleurverlopen en fijne details. Als je banden, blokkerige plekken of onscherpe randen ziet, verhoog dan de kwaliteit iets en probeer het opnieuw. Deze controle duurt seconden en is de stap die compressie veilig houdt. Een routine die niemand controleert, zal uiteindelijk een beschadigde afbeelding publiceren, en een routine die wordt gecontroleerd, blijft betrouwbaar. Combineer dit met een regelmatige onderhoudsgewoonte, zoals beschreven in [WordPress Maintenance: The Monthly Tasks That Stop Small Problems Becoming Downtime](/blog/wordpress-monthly-maintenance-tasks)."
+      ]
+    },
+    {
+      "heading": "Maak de routine deel van het publiceren, geen eenmalige redding",
+      "paragraphs": [
+        "De reden waarom afbeeldingsoptimalisatie in de meeste bedrijven mislukt, is dat ze wordt behandeld als een project, niet als een gewoonte. Iemand besteedt een dag aan het herstellen van de bibliotheek, daarna komen de volgende tien uploads op ware grootte binnen en vertraagt de site opnieuw. De oplossing is de routine in de publicatiechecklist zelf op te nemen, naast het schrijven van de titel en het controleren van de links. Wie een afbeelding uploadt, volgt telkens dezelfde drie stappen: formaat aanpassen, formaat kiezen, comprimeren en controleren. Geen afbeelding gaat live zonder deze stappen.",
+        "Wijs de routine toe aan een persoon, niet aan een vage intentie. Als meerdere mensen op je site publiceren, schrijf de stappen dan op in één kort document en bewaar het waar zij publiceren. Bekijk de mediabibliotheek eenmaal per maand en zoek naar alles wat te groot is en erdoor is geglipt, herstel het dan en vraag waarom het erdoor glipte. Een routine die is opgeschreven, maandelijks wordt gecontroleerd en een eigenaar heeft, is een routine die standhoudt, en een site die snel blijft, is een site die haar bezoekers behoudt."
+      ]
+    }
+  ],
+  "title": "WordPress-afbeeldingsoptimalisatie: elke pagina versnellen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

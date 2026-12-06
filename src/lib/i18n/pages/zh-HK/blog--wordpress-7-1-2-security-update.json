@@ -1,0 +1,279 @@
+{
+  "title": "WordPress 7.1.2 保安更新：負責人現在必須做的事",
+  "nav": "WordPress 7.1.2 保安修復：企業負責人現在必須做的事",
+  "heading": "WordPress 7.1.2 保安修復：企業負責人現在必須做的事",
+  "description": "WordPress 7.1.2 修補 CVE-2026-87902，這是一個在發布數小時內被攻擊的核心漏洞。檢查你的版本、安全更新，並識別入侵跡象。",
+  "intro": "WordPress 7.1.2 修補 CVE-2026-87902，這是一個在發布數小時內被攻擊的核心漏洞。檢查你的版本、安全更新，並識別入侵跡象。",
+  "keywords": [
+    "wordpress 7.1.2 security update",
+    "cve-2026-87902",
+    "wordpress vulnerability september 2026",
+    "how to check wordpress version",
+    "signs wordpress site hacked",
+    "wordpress maintenance plan small business",
+    "wordpress auto updates security release"
+  ],
+  "keyTakeaways": [
+    "於 2026 年 9 月 22 日發布的 WordPress 7.1.2 修復 CVE-2026-87902：一個在 CVSS 4.0 下評為 9.2 的未經認證漏洞，令攻擊者可令 WordPress 包含伺服器上其他地方的 PHP 檔案，可能導致遠端程式碼執行。",
+    "4.7.0 至 7.1.1 的每個版本都受影響。較舊分支也有已修復版本（7.0.6、6.9.9、6.8.10 等等直至 4.7.37），因此你不需要主版本升級即可獲得修補。",
+    "Patchstack 在發布當日 11:49 UTC 記錄了第一次利用嘗試，CISA 於 2026 年 9 月 25 日將該 CVE 加入其已知被利用漏洞目錄。",
+    "今天檢查三件事：你的 WordPress 版本、自動背景更新是否運作，以及你是否仍親自持有管理員和主機登入。",
+    "修補封住了漏洞，但不會移除在修補前植入的任何東西。尋找未知管理員使用者、陌生 PHP 檔案、奇怪的重新導向和 Google 中的垃圾頁面。"
+  ],
+  "sections": [
+    {
+      "heading": "WordPress 7.1.2 保安更新修復了甚麼？",
+      "definition": "WordPress 7.1.2 是於 2026 年 9 月 22 日發布的保安版本。它修復 CVE-2026-87902，這是一個在 CVSS 4.0 下評為 9.2 的嚴重漏洞，令未經認證的攻擊者可令 WordPress 包含伺服器上其他地方的 PHP 檔案，可能導致遠端程式碼執行。4.7.0 至 7.1.1 的每個版本都受影響。",
+      "paragraphs": [
+        "[WordPress.org 的發布帖文](https://wordpress.org/news/2026/09/wordpress-7-1-2-release/)以簡單措辭描述該錯誤：頁面模板解析可被引導至現行主題資料夾之外可讀取的本地 PHP 檔案。它感謝研究員 Robert Ressl 的負責任披露，並表示應立即更新。",
+        "Patchstack 的[技術分析](https://patchstack.com/articles/wordpress-7-1-2-security-release-unauthenticated-lfi-to-rce/)解釋了為何它嚴重。漏洞位於 `get_page_template()`，訪客請求中的一個值被用於構建模板檔案名，而未有通過 WordPress 自身的遍歷檢查。不需要登入、不需要帳戶，也不需要你團隊任何人的點擊。",
+        "這是負責人應該聽到的部分。這不是你忘記移除的外掛。這是 WordPress 核心，而攻擊者不需要密碼。"
+      ]
+    },
+    {
+      "heading": "哪些 WordPress 網站暴露於 CVE-2026-87902？",
+      "definition": "任何運行 WordPress 4.7.0 至 7.1.1 的網站都有脆弱的程式碼。攻擊者能否一路走到執行程式碼，取決於主題和伺服器。",
+      "paragraphs": [
+        "Patchstack 將其表述為檔案包含總是發生，程式碼執行則視乎主機是否配合。它列出的條件是：現行主題有一個名稱以 `page-` 開頭的頂層資料夾、伺服器某處有可讀取的 PHP 檔案如 PEAR 的 `pearcmd.php`，以及 PHP 的 `register_argc_argv` 設定已開啟，據稱這是官方 PHP Docker 映像和運行 PHP 8.5 以下的 cPanel 伺服器的預設值。[SecurityWeek](https://www.securityweek.com/critical-wordpress-vulnerability-exploited-immediately-after-disclosure/)將 Twenty Twelve、Twenty Fourteen、Neve、Hestia 和 Sydney 列為受影響主題。",
+        "不要試圖用該清單來推論自己不用更新。你大概看不到伺服器的 PHP 設定，而修復不需任何成本。時間線也沒有留待等待的空間："
+      ],
+      "bullets": [
+        "2026 年 9 月 22 日：WordPress 7.1.2 推出。The Hacker News 報道 Patchstack 在同日 11:49 UTC 記錄了第一次利用嘗試。",
+        "2026 年 9 月 24 日：Help Net Security 更新其報道，加入 Patchstack 的說明：攻擊者使用 `pearcmd.php` 將 PHP 檔案寫入磁碟、公開掃描工具正在流傳，以及攻擊流量是第一晚的十倍以上。",
+        "2026 年 9 月 25 日：CISA 將 CVE-2026-87902（列為 WordPress 核心遠端檔案包含漏洞）加入其已知被利用漏洞目錄。聯邦民事機構須於 9 月 28 日前修復。"
+      ],
+      "table": {
+        "caption": "按分支劃分的已修復 WordPress 版本",
+        "headers": ["如果你的網站運行", "至少更新至", "備註"],
+        "rows": [
+          ["7.1.0 或 7.1.1", "7.1.2", "目前版本"],
+          ["7.0.x", "7.0.6", "已移植修復"],
+          ["6.9.x", "6.9.9", "已移植修復"],
+          ["6.8.x", "6.8.10", "已移植修復"],
+          [
+            "任何較舊分支直至 4.7",
+            "該分支的最新版本",
+            "修復直至 4.7.37；WordPress 稱這些為禮遇，只支援最新版本"
+          ],
+          ["舊於 4.7.0", "不受此 CVE 影響", "運行多年舊軟件本身就是緊急情況"]
+        ]
+      }
+    },
+    {
+      "heading": "15 分鐘負責人檢查",
+      "definition": "你不需要開發人員來查明你是否已修補。你需要管理員登入、在儀表板花五分鐘，以及一個關於誰控制你主機的清晰答案。",
+      "paragraphs": [
+        "如果你的網站是多年前由已離開的人建立的，你可能不知道這些答案。按順序逐項處理；每項需數分鐘。"
+      ],
+      "table": {
+        "caption": "WordPress 7.1.2 負責人自我檢查",
+        "headers": ["檢查", "查看位置", "好答案", "危險信號"],
+        "rows": [
+          [
+            "版本",
+            "儀表板 > 更新，或工具 > 網站健康 > 資訊 > WordPress",
+            "7.1.2，或你分支的已修復版本",
+            "在有修復的分支中為 7.1.1 或更低，或你無法登入檢查"
+          ],
+          [
+            "自動更新",
+            "儀表板 > 更新（描述網站如何保持更新的那行），以及網站健康的狀態分頁",
+            "保安和維護版本自動安裝，網站健康沒有關於背景更新的警告",
+            "自動更新已關閉，或有無人讀過的網站健康警告"
+          ],
+          [
+            "管理員存取",
+            "使用者 > 所有使用者，按管理員篩選",
+            "你有自己的管理員帳戶，並認識每位其他管理員",
+            "你用共享帳戶登入，或看到你不認識的名字"
+          ],
+          [
+            "主機存取",
+            "你主機公司的控制面板",
+            "帳戶以你公司的名義，你可以登入",
+            "主機向已離職的開發人員或代理公司收費，你從未見過登入"
+          ],
+          [
+            "備份",
+            "你主機的備份畫面或你的備份外掛",
+            "儲存在 Web 伺服器以外地方的近期備份",
+            "無人能告訴你上次備份何時運行"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "如果你完全無法登入",
+          "paragraphs": [
+            "這才是真正的發現，而且比這個修補更大。我們的[網站擁有權清單](/blog/website-ownership-checklist)會帶你逐步在急需之前，取回網域、主機和程式碼的控制權。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "如何安全地更新 WordPress？",
+      "definition": "備份、套用你分支的保安版本，然後測試帶來生意的頁面。對於這樣的修補版本，通常需數分鐘。",
+      "paragraphs": [
+        "像 7.1.2 這樣的點版本設計上很小，而 WordPress 為直至 4.7 的每個分支發布了已修復版本，因此舊網站無需跳到新的主版本即可獲得修復。這大大降低損壞風險。在高度自訂的網站上並不能完全消除。"
+      ],
+      "bullets": [
+        "先備份檔案和數據庫，並下載一份副本或確認其儲存在伺服器之外。",
+        "在簡單的宣傳網站上，從儀表板 > 更新進行更新。WordPress 自己的帖文表示，支援自動背景更新的網站會自行開始該過程。",
+        "在高度自訂的網站，或有人直接編輯了 WordPress 核心檔案的網站上，先在預備副本上套用更新。許多主機提供一鍵預備。",
+        "更新後，測試聯絡表格、預約流程、電話點擊致電、如有結帳則測試結帳，以及廣告指向的頁面。",
+        "如果外掛或主題損壞，不要將 WordPress 回退到 7.1.1。停用損壞的外掛，或暫時切換到預設主題，並修復外掛。回到脆弱版本是唯一不在考慮之列的選項。"
+      ]
+    },
+    {
+      "heading": "已更新但已被入侵：你在修補前被擊中的跡象",
+      "definition": "更新關上了門。它不會移除攻擊者在門開着時留在裏面的任何東西。",
+      "paragraphs": [
+        "攻擊在發布當日開始，因此在 9 月 23 日或之後更新的網站有一個窗口期。The Hacker News 報道了這些攻擊中見到的檔案名，包括 `wp-pear-rce-flag.php`、`poc87902.php`，以及以 `luci_` 或 `zeta_` 開頭後跟隨機字元、寫入 `/tmp/` 和 `/var/tmp/` 的檔案。你的開發人員或主機可以搜尋它們。你可以檢查其餘部分："
+      ],
+      "bullets": [
+        "你不認識的管理員帳戶，或電郵地址已更改的熟悉帳戶。",
+        "`wp-content/uploads` 中的 PHP 檔案，該處通常應存放圖片和文件。",
+        "主題或外掛資料夾中近期被修改、而你方無人觸碰過的檔案。",
+        "訪客，特別是在電話上或從 Google 來的，被重新導向到其他網站。",
+        "在 `site:yourdomain.com` Google 搜尋中出現你未有撰寫的頁面，通常是其他語言的藥房、賭場或仿冒品垃圾頁面。",
+        "Google Search Console 保安問題報告中的警告，或主機關於惡意軟件或異常外發郵件的電郵。"
+      ],
+      "subsections": [
+        {
+          "heading": "如果你發現任何這些",
+          "paragraphs": [
+            "不要只是刪除你發現的檔案便算。更改所有管理員、主機、數據庫和 FTP 密碼，請人搜尋通常伴隨第一個檔案的其他檔案，如果損壞廣泛，從 9 月 22 日之前取得的備份還原。然後檢查 Search Console，直至垃圾頁面消失。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "修補後：甚麼加固措施真正有幫助？",
+      "definition": "加固不會阻止下一個核心漏洞，但它限制攻擊者能做的事，以及入侵未被察覺的時間。",
+      "paragraphs": [
+        "WordPress 自己的[加固指南](https://developer.wordpress.org/advanced-administration/security/hardening/)提出一點，很適合本週：一旦漏洞被修復，利用它所需的資訊幾乎肯定是公開的。這正是這裏發生的事。對小型企業網站最重要的基礎："
+      ],
+      "bullets": [
+        "最小權限帳戶：每位真人一個管理員，只發布的人用編輯，不用共享登入。",
+        "透過在 `wp-config.php` 加入 `define( 'DISALLOW_FILE_EDIT', true );` 關閉儀表板檔案編輯器。指南指出這會阻止透過儀表板的程式碼編輯，但不會阻止檔案上載。",
+        "Web 應用程式防火牆，可在主機、透過 CDN，或從保安供應商取得。Patchstack 表示其客戶受此 CVE 的緩解規則覆蓋。",
+        "你至少還原過一次的異地、有日期的備份，這樣你知道它們有效。",
+        "保持自動保安更新開啟。大多數小型企業網站自動修補，遠比等待人手察覺安全。"
+      ],
+      "callout": {
+        "title": "來自工作室",
+        "body": "當核心保安版本推出時，我們不會從更新按鈕開始。我們從已確認可下載的備份開始，然後是每位管理員使用者的清單和近期更改檔案的快速掃描，之後才更新。順序很重要：如果網站已被觸碰，你希望在更新和清理更改時間戳之前先記錄證據。之後我們透過提交真實查詢來測試潛在客戶表格，因為已修補但靜默地不發送潛在客戶的網站，是另一種停機。"
+      }
+    },
+    {
+      "heading": "你的維護計劃真的存在嗎？",
+      "definition": "維護計劃只有在有人能連同日期告訴你，網站上次何時更新、備份和檢查時，才是真實的。",
+      "paragraphs": [
+        "許多企業每月向開發人員或主機支付費用，並假設這涵蓋了此事。本週是一個好測試。發送這些問題，看看它們回覆得多快、多具體："
+      ],
+      "bullets": [
+        "網站目前運行哪個 WordPress 版本，7.1.2 或分支修復何時套用？",
+        "自動保安更新是否開啟？如果不是，為何不是，由誰套用？",
+        "上次備份是何時，儲存在哪裏，上次有人測試還原是何時？",
+        "在此 CVE 之後，你有否檢查入侵跡象，還是只套用了更新？",
+        "今天誰有管理員和主機存取權，你可以給我一份清單嗎？",
+        "如果網站明天被入侵，我們的計劃包括甚麼，甚麼需額外收費？"
+      ],
+      "subsections": [
+        {
+          "heading": "如何解讀答案",
+          "paragraphs": [
+            "好的供應商會以日期和版本號回答。含糊的回覆、承諾會檢查，或沉默，都告訴你計劃只存在於發票上，其他地方都不存在。這值得現在知道，而非在客戶告訴你網站重新導向到賭場之後。如果你好奇有多少自動化流量在探測像你這樣的網站，我們關於[網上機械人數量超過人類](/blog/bots-outnumber-humans-online-2026-website-security)的文章涵蓋了更廣泛的情況。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "你應在何時尋求幫助？",
+      "paragraphs": [
+        "如果你無法登入、版本仍低於修復，或發現任何入侵跡象，同日尋求幫助。那是緊急工作：更新、清理、更改憑證，並確認 Google 沒有標記網站。",
+        "如果更新順利，但無人能回答上述維護問題，則取得適當的護理計劃。每月更新、已測試的備份，以及在每次保安版本後檢查網站的人，成本低於一次清理。",
+        "如果網站運行已放棄的主題、依賴不再獲得更新的外掛，或由你已無法聯絡的人建立，考慮重建。我們對 [WordPress、Webflow 和 Squarespace](/blog/wordpress-vs-webflow-vs-squarespace-service-business) 的比較可幫助你決定留守 WordPress 還是轉到為你處理更新的平台。",
+        "Pixel2Tech 的 [WordPress 和 Shopify 團隊](/services/wordpress-and-shopify) 處理這三者：緊急更新和惡意軟件檢查、持續維護，以及從無人再照顧的建置遷移。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "甚麼是 CVE-2026-87902？",
+      "a": "這是一個嚴重的 WordPress 核心漏洞，在 CVSS 4.0 下評為 9.2，位於頁面模板函數 get_page_template()。未經認證的攻擊者可令 WordPress 包含主題資料夾之外可讀取的 PHP 檔案，當某些主題和伺服器條件符合時，可能導致遠端程式碼執行。WordPress 7.1.2 於 2026 年 9 月 22 日修復了它。"
+    },
+    {
+      "q": "哪些 WordPress 版本受影響？",
+      "a": "4.7.0 至 7.1.1 的每個版本。WordPress 發布了 7.1.2 以及較舊分支的已修復版本，包括 7.0.6、6.9.9 和 6.8.10，直至 4.7.37。如果你使用較舊分支，更新至該分支的最新版本，或更好，更新至 7.1.2。"
+    },
+    {
+      "q": "我的網站是否自動更新至 WordPress 7.1.2？",
+      "a": "如果自動背景更新運作，應該已更新，因為 WordPress 以該方式推送保安版本。檢查儀表板 > 更新或工具 > 網站健康 > 資訊以確認版本。有些主機和開發人員會關閉自動更新，因此不要假設它已發生。"
+    },
+    {
+      "q": "更新後我的網站安全嗎？",
+      "a": "它對針對此漏洞的新嘗試是安全的，但未必乾淨。利用嘗試在發布當日 9 月 22 日開始，因此檢查未知管理員使用者、陌生 PHP 檔案、重新導向和 Google 中的垃圾頁面，如有任何異常請專業人士檢查。"
+    },
+    {
+      "q": "更新 WordPress 會否損壞我的網站？",
+      "a": "保安點版本很少會，但高度自訂的網站或過時外掛可能衝突。先備份，如網站複雜則使用預備副本，如有損壞，修復或停用外掛或主題，而非回到脆弱版本。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "WordPress.org：WordPress 7.1.2 保安版本（2026 年 9 月 22 日）",
+      "href": "https://wordpress.org/news/2026/09/wordpress-7-1-2-release/"
+    },
+    {
+      "label": "Help Net Security：CVE-2026-87902 與 WordPress 7.1.2 保安版本",
+      "href": "https://www.helpnetsecurity.com/2026/09/23/cve-2026-87902-wordpress-7-1-2-security-release/"
+    },
+    {
+      "label": "Patchstack：WordPress 7.1.2 保安版本，未經認證 LFI 至 RCE",
+      "href": "https://patchstack.com/articles/wordpress-7-1-2-security-release-unauthenticated-lfi-to-rce/"
+    },
+    {
+      "label": "The Hacker News：攻擊者在披露數小時內利用 WordPress CVE-2026-87902",
+      "href": "https://thehackernews.com/2026/09/attackers-exploit-wordpress-cve-2026.html"
+    },
+    {
+      "label": "CISA：CISA 將一個已知被利用漏洞加入目錄（2026 年 9 月 25 日）",
+      "href": "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+      "label": "WordPress 開發者資源：加固 WordPress",
+      "href": "https://developer.wordpress.org/advanced-administration/security/hardening/"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "網站開發服務",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "WordPress 和 Shopify 服務",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "網站擁有權清單",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "網上機械人數量超過人類：對網站保安的意義",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "服務企業的 WordPress 與 Webflow 與 Squarespace 比較",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    }
+  ],
+  "cta": {
+    "title": "不確定你的網站是否獲得 WordPress 7.1.2 修復？",
+    "body": "將你的 URL 傳給我們。Pixel2Tech 會確認你的 WordPress 版本、套用你分支的修復、檢查此攻擊留下的檔案和帳戶，並清楚告訴你目前的維護設定是否正在履行其工作。"
+  },
+  "kind": "article",
+  "path": "/blog/wordpress-7-1-2-security-update",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

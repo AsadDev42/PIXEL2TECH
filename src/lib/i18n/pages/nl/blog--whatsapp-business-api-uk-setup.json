@@ -1,0 +1,222 @@
+{
+  "nav": "WhatsApp Business API UK checklist: installatiestappen, toestemmingsregels en hoe de prijzen werken",
+  "title": "WhatsApp Business API UK: installatie, toestemming en prijzen",
+  "description": "Gebruik deze WhatsApp Business API UK checklist om te zien wie haar nodig heeft, hoe u toegang krijgt, de nummer- en naamregels, UK GDPR- en PECR-toestemming en hoe de prijzen werken.",
+  "keyTakeaways": [
+    "Blijf op de gratis WhatsApp Business app zolang één of twee mensen vanaf een telefoon antwoorden, en stap over op de API wanneer u meerdere agents, geautomatiseerde berichten of een CRM-verbinding nodig heeft.",
+    "U bereikt de API via een Meta-bedrijfsportfolio en een WhatsApp Business Account, en verbindt haar vervolgens zelf of via een Meta-partner met Meta's Cloud API.",
+    "Gebruik een nummer dat het bedrijf bezit en dat een code per sms of spraakoproep kan ontvangen, en kies een weergavenaam die overeenkomt met de handelsnaam op uw website.",
+    "Verzamel onder UK GDPR en PECR een duidelijke WhatsApp-opt-in, bewaar er een record van en onderteken een gegevensverwerkingsovereenkomst met elke provider die uw berichten verwerkt.",
+    "Meta rekent per afgeleverd bericht op basis van categorie en het landnummer van de ontvanger, en haar tarieven veranderen, dus controleer Meta's officiële prijspagina voordat u budgetteert."
+  ],
+  "sections": [
+    {
+      "heading": "Wie in het VK de API nodig heeft en wie op de gratis app kan blijven",
+      "paragraphs": [
+        "De meeste Britse bedrijven beginnen met de gratis WhatsApp Business app op één telefoon. Ze werkt goed zolang de eigenaar of één medewerker elke chat beantwoordt. De WhatsApp Business API is de versie voor software. Uw CRM, helpdesk, online winkel of de gedeelde inbox van een provider verzendt en ontvangt de berichten, zodat meerdere mensen en geautomatiseerde flows met één nummer kunnen werken. Deze WhatsApp Business API UK checklist behandelt wie haar nodig heeft, hoe u toegang krijgt, de nummer- en naamregels, de toestemmingsregels die in het VK gelden en hoe Meta's prijscategorieën werken.",
+        "De app is genoeg wanneer het berichtvolume laag is, antwoorden van één of twee mensen komen en niets automatisch hoeft te gebeuren. De API is zinvol wanneer een van deze dingen waar wordt:"
+      ],
+      "bullets": [
+        "Meerdere medewerkers moeten hetzelfde nummer beantwoorden zonder een telefoon door te geven.",
+        "U wilt dat bestelbevestigingen, boekingsherinneringen of leveringsupdates uitgaan wanneer er iets gebeurt in uw winkel of boekingssysteem.",
+        "U wilt dat uw CRM elk gesprek vastlegt in het klantrecord.",
+        "U wilt dat een chatbot herhaalde vragen beantwoordt en overdraagt aan een persoon.",
+        "Uw team verliest aanvragen omdat berichten op te veel plaatsen tegelijk binnenkomen."
+      ]
+    },
+    {
+      "heading": "Wat de WhatsApp Business API is, en wat ze niet is",
+      "definition": "De WhatsApp Business API is Meta's WhatsApp Business Platform, waarmee software WhatsApp-berichten voor een bedrijf kan verzenden en ontvangen via een geregistreerd telefoonnummer en een goedgekeurde weergavenaam.",
+      "paragraphs": [
+        "Er is geen API-app om te downloaden. U gebruikt het platform via iets anders. Dat kan Meta's Cloud API zijn, die een ontwikkelaar met uw systemen verbindt, of een Meta-partner die er een inbox en campagnetools bovenop verkoopt. Meta noemt deze partners Business Solution Providers of Solution Partners.",
+        "Het platform heeft regels die de gratis app niet heeft. Berichten die uw bedrijf start, moeten sjablonen gebruiken die Meta beoordeelt en goedkeurt. Meta staat vrije antwoorden alleen toe binnen een klantenservicevenster, dat opent wanneer een klant u een bericht stuurt. Meta's prijspagina beschrijft dit venster als 24 uur, en elk nieuw bericht van de klant reset het. Plan uw berichten rond die regel voordat iemand een sjabloon schrijft."
+      ]
+    },
+    {
+      "heading": "WhatsApp Business API UK installatie, stap voor stap",
+      "paragraphs": [
+        "De route is voor een Brits bedrijf dezelfde als overal elders. Wat verandert, is het papierwerk dat u gebruikt om te bewijzen wie u bent en de toestemmingsregels die u volgt. Werk deze stappen in volgorde af:"
+      ],
+      "bullets": [
+        "Maak een Meta-bedrijfsportfolio, vroeger Business Manager genoemd, in eigendom van een zakelijk e-mailadres, met ten minste twee beheerders.",
+        "Voer uw wettelijke bedrijfsnaam precies in zoals ze in uw officiële records staat. Voor een limited company is dat meestal de naam in uw Companies House-record.",
+        "Start de bedrijfsverificatie met documenten die de wettelijke naam en uw adres of telefoonnummer tonen. Controleer Meta's huidige lijst van geaccepteerde documenten voordat u uploadt.",
+        "Zorg dat uw website dezelfde bedrijfsnaam, adres en telefoonnummer toont, plus een privacyverklaring die WhatsApp-berichten vermeldt.",
+        "Maak een WhatsApp Business Account binnen het portfolio, via Meta's ontwikkelaarstools of via de aanmeldflow van uw gekozen partner.",
+        "Registreer het telefoonnummer en de weergavenaam, en stel de tweestapsverificatie-PIN in die Meta bij registratie vraagt.",
+        "Voeg een betaalmethode toe in WhatsApp Manager en dien vervolgens uw eerste berichtsjablonen in ter beoordeling.",
+        "Verbind webhooks met uw CRM, winkel of helpdesk zodat inkomende berichten en afleverstatussen uw systemen bereiken, en test elke flow vóór de lancering."
+      ],
+      "subsections": [
+        {
+          "heading": "Rechtstreeks naar Meta's Cloud API gaan",
+          "paragraphs": [
+            "Meta host de Cloud API, dus u draait geen WhatsApp-servers. U heeft toch een ontwikkelaar nodig, omdat de Cloud API geen inbox heeft. Iemand moet de software bouwen of verbinden die berichten ontvangt, ze opslaat en antwoorden verzendt. Deze route past bij een bedrijf met één duidelijke taak, zoals bestelupdates uit uw winkel, en iemand die de toegangstokens, sjablonen en fixes kan beheren."
+          ]
+        },
+        {
+          "heading": "Via een Meta-partner gaan",
+          "paragraphs": [
+            "Een partner richt het account met u in en geeft uw team een gedeelde inbox, sjabloontools, chatbotbouwers en kant-en-klare integraties. Het is de snellere route voor een team zonder ontwikkelaars. Vraag vóór het ondertekenen of het WhatsApp Business Account onder uw bedrijfsportfolio of dat van hem zal vallen, of hij Meta's kosten tegen kostprijs doorberekent, of zijn offertes inclusief btw zijn en of u contacten, opt-in-records en geschiedenis kunt exporteren als u vertrekt."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Regels voor telefoonnummer en weergavenaam",
+      "paragraphs": [
+        "Meta's documentatie over telefoonnummers legt uit wat een nummer nodig heeft voordat u het kunt registreren. Lees de huidige versie voordat u kiest, omdat Meta haar bijwerkt. Op het moment van schrijven zegt ze:"
+      ],
+      "bullets": [
+        "Het bedrijf moet het nummer bezitten, en het heeft een landcode en netnummer nodig. Verkorte nummers worden niet ondersteund.",
+        "Het nummer moet een verificatiecode per sms of spraakoproep kunnen ontvangen. Vaste lijnen worden ondersteund, met verificatie per spraakoproep als standaardmethode.",
+        "Een nummer dat al in gebruik is met de WhatsApp-app kan niet worden geregistreerd totdat het uit de app is verwijderd. Een Meta-partner kan een app-nummer in plaats daarvan via co-existentie overzetten.",
+        "U moet een tweestapsverificatie-PIN instellen wanneer u het nummer registreert, en u heeft die PIN later nodig om het te wijzigen of het nummer te verwijderen.",
+        "Nieuwe bedrijfsportfolio's kunnen twee zakelijke telefoonnummers registreren. Meta verhoogt die limiet naar 20 wanneer het bedrijf is geverifieerd of een hogere berichtenlimiet bereikt."
+      ],
+      "subsections": [
+        {
+          "heading": "Een weergavenaam kiezen die Meta goedkeurt",
+          "paragraphs": [
+            "U moet een weergavenaam geven wanneer u het nummer registreert, en ze verschijnt op uw WhatsApp-profiel. Meta beoordeelt haar aan de hand van haar richtlijnen voor weergavenamen, die in het Meta Business Help Center staan. De veiligste keuze is de handelsnaam die klanten al zien op uw website, facturen en bewegwijzering, op dezelfde manier geschreven.",
+            "Meta's documentatie over weergavenamen zegt dat u de naam tot 10 keer in een periode van 30 dagen kunt wijzigen. Nadat Meta een nieuwe naam heeft goedgekeurd, heeft u 14 dagen om het nummer opnieuw te registreren, anders gaat de naam terug ter beoordeling. Kies de eerste keer zorgvuldig en stem de naam intern af voordat iemand de registratie start."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Basis van opt-in en UK GDPR voor WhatsApp-berichten",
+      "paragraphs": [
+        "Twee sets regels gelden voor een Brits bedrijf op WhatsApp. De eerste is WhatsApps eigen Business Messaging Policy. Ze zegt dat u alleen contact mag opnemen met mensen die u hun nummer hebben gegeven en ermee hebben ingestemd van u op WhatsApp te horen, en dat u stopverzoeken moet respecteren. Ze maakt het bedrijf ook verantwoordelijk voor het naleven van de lokale wet.",
+        "De tweede is Britse wetgeving. UK GDPR dekt hoe u het telefoonnummer en de berichten verzamelt, opslaat en gebruikt. PECR dekt elektronische marketing. De richtlijnen van de ICO over e-mailmarketing definiëren elektronische post breed genoeg om directe berichten te omvatten, en ze vereisen specifieke toestemming voor marketing tenzij de soft opt-in geldt. De soft opt-in dekt bestaande klanten, voor vergelijkbare producten, wanneer ze een duidelijke kans hadden om zich af te melden op het moment dat u hun gegevens verzamelde en in elk bericht sindsdien. De ICO heeft gezegd dat deze richtlijnen worden herzien na de Data (Use and Access) Act 2025, dus controleer de huidige versie vóór een campagne.",
+        "Dit is algemene informatie, geen juridisch advies. In de praktijk kunnen de meeste Britse bedrijven de basis dekken met een korte lijst:"
+      ],
+      "bullets": [
+        "Vraag om een WhatsApp-opt-in met een niet-aangevinkt selectievakje of een duidelijke knop die WhatsApp en het type berichten benoemt, gescheiden van uw voorwaarden.",
+        "Bewaar het opt-in-record met het nummer, de datum, de tijd, de bron en de exacte bewoording die de klant zag.",
+        "Houd marketingtoestemming gescheiden van serviceberichten, zodat een klant aanbiedingen kan stoppen en toch bestelupdates kan krijgen.",
+        "Werk uw privacyverklaring bij om WhatsApp te vermelden, wie de berichten verwerkt en hoe lang u ze bewaart.",
+        "Onderteken een gegevensverwerkingsovereenkomst met elke provider die berichten voor u verwerkt, zoals UK GDPR vereist voor verwerkers.",
+        "Vraag waar uw provider gespreksgegevens opslaat en hoe hij overdrachten buiten het VK dekt.",
+        "Noem uw bedrijf in elk marketingbericht en geef een eenvoudige manier om te stoppen, en eer haar vervolgens in elk systeem dat berichten verzendt."
+      ]
+    },
+    {
+      "heading": "Hoe Meta's WhatsApp-prijscategorieën werken",
+      "definition": "Meta rekent voor het WhatsApp Business Platform per afgeleverd bericht. Het tarief hangt af van de berichtcategorie en van de markt, die Meta definieert als het landnummer van het WhatsApp-nummer van de ontvanger.",
+      "paragraphs": [
+        "Meta's prijspagina noemt vijf berichtcategorieën. Marketing, utility en authentication zijn sjablooncategorieën. Service dekt de vrije antwoorden die u binnen een open klantenservicevenster verzendt. Meta Business Agent is de categorie voor berichten die door Meta's AI-agent worden verwerkt, die Meta anders factureert. Meta rekent niets voor berichten die klanten naar u sturen.",
+        "De markt telt meer dan veel Britse bedrijven verwachten. Dat uw bedrijf in het VK is, stelt het tarief niet vast. Het nummer van de ontvanger doet dat. Meta rekent een bericht naar een +44-nummer tegen het Britse tarief, en rekent hetzelfde bericht naar een klant met een Iers of Duits nummer tegen het tarief van die markt. Als u in het buitenland verkoopt, kijk dan waar de nummers van uw klanten vandaan komen voordat u kosten schat.",
+        "Meta's pagina legt ook uit wanneer berichten gratis zijn. Wanneer een klant u een bericht stuurt vanuit een Click to WhatsApp-advertentie en u antwoordt binnen het klantenservicevenster, opent Meta een gratis instapvenster. Elk zakelijk telefoonnummer krijgt een maandelijkse toewijzing van gratis serviceberichten. Meta wijzigde deze regels op 1 oktober 2026, toen het weer begon te rekenen voor serviceberichten en voor utility-sjablonen die binnen een open klantenservicevenster worden verzonden. Die wijziging is een goede reden om elke kostengids, inclusief deze, als startpunt te behandelen en Meta's pagina zelf te lezen."
+      ],
+      "table": {
+        "caption": "Meta's WhatsApp-berichtcategorieën, zoals genoemd op Meta's prijspagina in november 2026",
+        "headers": ["Categorie", "Type", "Typisch gebruik"],
+        "rows": [
+          ["Marketing", "Sjabloon", "Aanbiedingen, productlanceringen en nieuwsbrieven"],
+          ["Utility", "Sjabloon", "Bestelbevestigingen, leveringsupdates en boekingsherinneringen"],
+          ["Authentication", "Sjabloon", "Eenmalige toegangscodes voor logins en accountcontroles"],
+          ["Service", "Niet-sjabloon", "Vrije antwoorden binnen het klantenservicevenster"],
+          ["Meta Business Agent", "Niet-sjabloon", "Gesprekken verwerkt door Meta's AI-agent"]
+        ]
+      },
+      "callout": {
+        "title": "Waar u huidige prijzen controleert",
+        "body": "Wij publiceren geen prijzen per bericht in deze gids, omdat Meta haar tariefkaarten wijzigt en de cijfers verouderen. Meta publiceert de huidige tarieven, per markt en valuta, op haar officiële prijspagina op developers.facebook.com. Controleer haar voordat u een budget vaststelt, en controleer haar opnieuw vóór elke nieuwe campagne."
+      }
+    },
+    {
+      "heading": "Plan uw eerste sjablonen en kosten vóór de lancering",
+      "paragraphs": [
+        "Schrijf een berichtenkaart van één pagina voordat u iets bij Meta indient. Som elk bericht op dat het bedrijf zal verzenden, wat het triggert, haar categorie, de toestemming waarop het berust en wie op antwoorden reageert. Houd elk sjabloon bij één taak. Een sjabloon dat een bestelupdate mengt met een kortingscode leest als marketing, en u moet verwachten dat Meta het zo categoriseert.",
+        "Schat vervolgens het volume. Tel hoeveel bestelupdates, herinneringen en campagneberichten u elke maand verwacht, gesplitst naar de landen waar de nummers van uw klanten vandaan komen. Vermenigvuldig met Meta's huidige tarieven voor elke categorie en markt, en voeg vervolgens de platformkosten van uw provider en de btw toe. Bekijk de schatting na de eerste maand aan de hand van Meta's factuurgegevens, omdat echte antwoordpercentages zelden overeenkomen met een prognose.",
+        "Als WhatsApp aanvragen van uw website of advertenties zal aannemen, beslis dan wie antwoordt en hoe snel. Een gemist WhatsApp-bericht frustreert een klant net zo veel als een gemiste oproep. Onze gids over het [automatiseren van lead-follow-up](/blog/automate-lead-follow-up) behandelt routeringsregels, en onze gids over [AI-chatondersteuning](/blog/ai-chat-support-automate-vs-keep-human) helpt u beslissen welke vragen een bot moet beantwoorden. Voor een diepere doorloop van de Cloud API, partnercontracten en co-existentie, lees onze [WhatsApp Business API installatiegids voor bedrijven in het VK, de EU en de VS](/blog/whatsapp-business-api-setup-guide).",
+        "Pixel2Techs [automatisering- en CRM-team](/services/automation-and-crm) richt WhatsApp in voor klanten in het VK, de VS en Europa en verbindt het met Shopify, CRM's en helpdesks. Als u een chatbot op het nummer wilt, kan ons [AI-oplossingenteam](/services/ai-solutions) de overdracht aan uw personeel bouwen. Om uw installatie te bespreken, [neem contact met ons op](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Hoe lang duurt de installatie van de WhatsApp Business API UK?",
+      "a": "De technische stappen zijn kort zodra uw documenten en nummer klaar zijn. De trage delen zijn Meta's bedrijfsverificatie en sjabloonbeoordeling, die volgens Meta's tijdschema lopen, niet dat van u. Start de verificatie eerst, zelfs als de lancering weken weg is. Bereid de website, privacyverklaring en opt-in-bewoording voor terwijl u wacht, zodat niets anders de lanceringsdatum ophoudt."
+    },
+    {
+      "q": "Kan ik mijn bestaande Britse mobiele of vaste nummer gebruiken?",
+      "a": "Meestal ja. Meta's documentatie vermeldt vaste lijnen als een ondersteund nummertype, met verificatie per spraakoproep als standaardmethode. Een nummer dat al actief is op de WhatsApp-app moet uit de app worden verwijderd voordat u het registreert, tenzij een Meta-partner het via co-existentie overzet. Houd het nummer in eigendom van het bedrijf, niet van een medewerker."
+    },
+    {
+      "q": "Heb ik toestemming nodig om WhatsApp-berichten naar Britse klanten te sturen?",
+      "a": "Voor marketing in de meeste gevallen ja. WhatsApps eigen beleid vereist een opt-in voordat u een gesprek start, en PECR dekt elektronische marketing in het VK. De soft opt-in van de ICO kan bestaande klanten dekken die iets vergelijkbaars hebben gekocht en zich konden afmelden. Bestelupdates hebben ook een wettelijke basis onder UK GDPR nodig. Vraag juridisch advies voor uw situatie."
+    },
+    {
+      "q": "Is de WhatsApp Business API gratis voor Britse bedrijven?",
+      "a": "Toegang tot Meta's Cloud API heeft geen installatiekosten, maar het verzenden van berichten kost geld. Meta rekent per afgeleverd bericht, op basis van de berichtcategorie en het landnummer van de ontvanger. Sommige berichten zijn in specifieke situaties gratis, die Meta op haar prijspagina vermeldt. Providers voegen hun eigen platformkosten daarbovenop toe, dus vraag om beide cijfers apart."
+    },
+    {
+      "q": "Moet een Brits bedrijf rechtstreeks naar Meta gaan of een provider gebruiken?",
+      "a": "Ga rechtstreeks naar de Cloud API als u een ontwikkelaar en één duidelijke taak heeft, zoals bestelupdates uit uw winkel. Gebruik een Meta-partner als uw team een gedeelde inbox, chatbottools en kant-en-klare integraties nodig heeft zonder ze te bouwen. Houd in elk geval het WhatsApp Business Account onder uw eigen Meta-bedrijfsportfolio, zodat u later van provider kunt wisselen."
+    }
+  ],
+  "cta": {
+    "title": "Richt de WhatsApp Business API goed in voor uw Britse klanten",
+    "body": "Vertel ons welke berichten u wilt verzenden, wie erop antwoordt en welke systemen uw klantgegevens bevatten. Pixel2Techs automatisering- en CRM-team helpt u kiezen tussen de Cloud API en een provider, de opt-in-bewoording en berichtenkaart te schrijven en WhatsApp te verbinden met uw winkel, CRM of helpdesk."
+  },
+  "kind": "article",
+  "path": "/blog/whatsapp-business-api-uk-setup",
+  "heading": "WhatsApp Business API UK checklist: installatiestappen, toestemmingsregels en hoe de prijzen werken",
+  "intro": "Gebruik deze WhatsApp Business API UK checklist om te zien wie haar nodig heeft, hoe u toegang krijgt, de nummer- en naamregels, UK GDPR- en PECR-toestemming en hoe de prijzen werken.",
+  "keywords": [
+    "whatsapp business api uk",
+    "whatsapp business api uk gdpr",
+    "whatsapp api for uk businesses",
+    "whatsapp business platform uk",
+    "whatsapp opt in pecr",
+    "whatsapp business api pricing categories"
+  ],
+  "internalLinks": [
+    {
+      "label": "Automatisering- en CRM-services",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "AI-oplossingen",
+      "to": "/services/ai-solutions"
+    },
+    {
+      "label": "WhatsApp Business API installatie: een gids voor bedrijven in het VK, de EU en de VS",
+      "to": "/blog/whatsapp-business-api-setup-guide"
+    },
+    {
+      "label": "Hoe u lead-follow-up en routering voor kleine bedrijven automatiseert",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "AI-chatondersteuning die echt helpt: wat te automatiseren, wat menselijk te houden",
+      "to": "/blog/ai-chat-support-automate-vs-keep-human"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Prijzen op het WhatsApp Business Platform (Meta for Developers)",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "label": "WhatsApp zakelijke telefoonnummers (Meta for Developers)",
+      "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/phone-numbers"
+    },
+    {
+      "label": "WhatsApp weergavenamen (Meta for Developers)",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/display-names"
+    },
+    {
+      "label": "WhatsApp Business Messaging Policy",
+      "href": "https://whatsappbusiness.com/policy/"
+    },
+    {
+      "label": "Elektronische postmarketing onder PECR (ICO)",
+      "href": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/"
+    }
+  ],
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

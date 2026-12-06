@@ -1,0 +1,124 @@
+{
+  "cta": {
+    "body": "Pixel2Tech zorgt voor WordPress- en Shopify-websites voor dienstverlenende bedrijven en webwinkels, inclusief updates, back-ups, beveiligingscontroles en doorlopende correcties. Als je site al een tijdje geen goede onderhoudscontrole heeft gehad, is een maandelijkse routine de eenvoudigste plek om te beginnen.",
+    "title": "Laat Pixel2Tech voor je WordPress-site zorgen"
+  },
+  "description": "Een praktische maandelijkse WordPress-onderhoudsroutine voor ondernemers: updates, back-ups, beveiligingscontroles, snelheidscontroles en inhoudscontroles die downtime voorkomen.",
+  "faqs": [
+    {
+      "a": "Een eenvoudige maandelijkse WordPress-onderhoudsroutine omvat zeven stappen: bevestig een recente, geteste back-up; update de kern, het thema en de plugins, en test daarna belangrijke pagina's en formulieren; verwijder ongebruikte plugins, thema's en gebruikersaccounts; bekijk beveiligingsrapporten en aanmeldactiviteit; controleer snelheid en mobiele weergave; herstel kapotte links en verouderde inhoud; en schrijf een korte notitie in een onderhoudslogboek.",
+      "q": "Welke WordPress-onderhoudstaken moeten elke maand worden gedaan?"
+    },
+    {
+      "a": "Maak eerst een back-up, update dan de WordPress-kern, dan het thema, dan de plugins, één groep tegelijk. Alles tegelijk bijwerken maakt het moeilijk om te zien welke wijziging een probleem heeft veroorzaakt. Controleer daarna de startpagina, een dienstenpagina, de contactpagina en elke afreken- of boekingsstap, en dien een testaanvraag in via je eigen formulier.",
+      "q": "In welke volgorde moeten WordPress-updates worden gedaan?"
+    },
+    {
+      "a": "Controleer dat er een recente back-up bestaat en dat ze zowel de bestanden als de database omvat. Als back-ups automatisch worden uitgevoerd, lees dan de rapporten, omdat een mislukte back-uptaak die niemand leest hetzelfde is als helemaal geen back-up. Test af en toe het herstelproces op een stagingkopie in plaats van op de live site.",
+      "q": "Hoe weet ik of mijn WordPress-back-ups echt werken?"
+    },
+    {
+      "a": "Ja. Ongebruikte plugins en thema's zijn niet onschadelijk: ze hebben nog steeds updates nodig en voegen nog steeds risico toe, zelfs wanneer ze inactief zijn. Als een plugin al maanden niet is gebruikt, verwijder haar dan in plaats van haar geïnstalleerd te laten. Dezelfde maandelijkse controle is een goed moment om gebruikersaccounts te verwijderen van mensen die niet meer met je werken.",
+      "q": "Moet ik inactieve WordPress-plugins en -thema's verwijderen?"
+    },
+    {
+      "a": "Een onderhoudslogboek van één pagina noteert de datum, wat werd bijgewerkt, wat werd getest en alles wat volgende maand aandacht nodig heeft. Als er later een probleem optreedt, toont het logboek wat er veranderde en wanneer. Als iemand anders de site overneemt, toont het hem de routine. Combineer het met een vaste dag elke maand voor de controles.",
+      "q": "Waarom een WordPress-onderhoudslogboek bijhouden?"
+    }
+  ],
+  "heading": "WordPress-onderhoud: de maandelijkse taken die voorkomen dat kleine problemen downtime worden",
+  "internalLinks": [
+    {
+      "label": "WordPress vs Webflow vs Squarespace voor een website van een dienstverlenend bedrijf",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "WordPress 7.1.2 beveiligingsfix: wat ondernemers nu moeten doen",
+      "to": "/blog/wordpress-7-1-2-security-update"
+    }
+  ],
+  "intro": "Een praktische maandelijkse WordPress-onderhoudsroutine voor ondernemers: updates, back-ups, beveiligingscontroles, snelheidscontroles en inhoudscontroles die downtime voorkomen.",
+  "keyTakeaways": [
+    "Een stille website kan kleine problemen verbergen totdat de site uitvalt of een aanvraag nooit aankomt.",
+    "Test back-ups, inclusief bestanden en database, voordat je iets bijwerkt.",
+    "Werk bij in volgorde: back-up, kern, thema, dan plugins, en test daarna belangrijke pagina's en formulieren.",
+    "Bekijk gebruikers, beveiligingsrapporten en aanmeldactiviteit, en verwijder ongebruikte accounts, plugins en thema's.",
+    "Controleer snelheid en mobiele weergave, en herstel kapotte links en verouderde inhoud.",
+    "Houd een maandelijks logboek van één pagina bij, met een vaste dag elke maand voor de routine."
+  ],
+  "keywords": [
+    "WordPress maintenance",
+    "WordPress backups",
+    "WordPress updates",
+    "WordPress security",
+    "website speed",
+    "monthly maintenance"
+  ],
+  "kind": "article",
+  "nav": "WordPress-onderhoud: de maandelijkse taken die voorkomen dat kleine problemen downtime worden",
+  "path": "/blog/wordpress-monthly-maintenance-tasks",
+  "sections": [
+    {
+      "heading": "Waarom een stille website toch aandacht nodig heeft",
+      "paragraphs": [
+        "Een WordPress-website kan er goed uitzien terwijl kleine problemen zich eronder opbouwen. Een plugin loopt achter met updates. Een back-up stopt met draaien. Een ongebruikt gebruikersaccount blijft actief. Een formulier stopt met het verzenden van berichten. Niets daarvan is te zien op de startpagina, tot de dag dat de site uitvalt of een aanvraag nooit aankomt.",
+        "Maandelijks onderhoud gaat niet over voortdurend herbouwen. Het is een korte, regelmatige routine die kleine problemen opvangt terwijl ze nog gemakkelijk op te lossen zijn."
+      ]
+    },
+    {
+      "heading": "Begin met een back-up die je echt hebt getest",
+      "paragraphs": [
+        "Back-ups tellen alleen als je ervan kunt herstellen. Controleer voordat je iets bijwerkt dat er een recente back-up bestaat en dat ze zowel de bestanden als de database omvat. Test af en toe het herstelproces op een stagingkopie, niet op de live site.",
+        "Als je back-up automatisch is, controleer dan de rapporten. Automatisch betekent niet dat het werkt. Een mislukte back-uptaak die niemand leest, is hetzelfde als helemaal geen back-up."
+      ]
+    },
+    {
+      "heading": "Werk bij in de juiste volgorde en controleer daarna",
+      "paragraphs": [
+        "Een verstandige updatevolgorde is: eerst back-up, dan WordPress-kern, dan het thema, dan plugins, één groep tegelijk. Alles tegelijk bijwerken maakt het moeilijk om te weten welke wijziging een probleem heeft veroorzaakt.",
+        "Controleer na updates de pagina's die het belangrijkst zijn: de startpagina, een dienstenpagina, de contactpagina en de afreken- of boekingsstap als je die hebt. Dien een testaanvraag in via je eigen formulier. Veel site-eigenaren ontdekken kapotte formulieren maanden na de breuk, omdat niemand ze heeft getest.",
+        "Verwijder plugins en thema's die je niet meer gebruikt. Ongebruikte code is niet onschadelijk. Ze heeft nog steeds updates nodig en voegt nog steeds risico toe. Als een plugin al maanden niet is gebruikt, verwijder haar dan in plaats van haar geïnstalleerd en inactief te laten."
+      ]
+    },
+    {
+      "heading": "Bekijk gebruikers, reacties en beveiligingsbasis",
+      "paragraphs": [
+        "Bekijk eenmaal per maand wie zich kan aanmelden op je site. Verwijder accounts van mensen die niet meer met je werken en controleer dat beheerders alleen de mensen zijn die dat toegangsniveau echt nodig hebben. Sterke, unieke wachtwoorden en tweefactorauthenticatie voor beheerdersaccounts zijn basisstappen die de meest voorkomende inbraken voorkomen.",
+        "Controleer op spamreacties en ongewenste gebruikersregistraties. Een plotselinge stijging van een van beide kan een vroeg teken zijn dat een formulier of instelling aandacht nodig heeft. Bevestig ook dat je beveiligingsplugin of -dienst actief is en rapporteert, in plaats van aan te nemen dat hij draait."
+      ]
+    },
+    {
+      "heading": "Controleer snelheid en mobiele weergave, niet alleen desktop",
+      "paragraphs": [
+        "Snelheids- en lay-outproblemen ontstaan vaak geleidelijk, naarmate nieuwe plugins en afbeeldingen worden toegevoegd. Open eenmaal per maand je hoofdpagina's op een telefoon, niet alleen op een desktopcomputer. Controleer dat knoppen gemakkelijk aan te tikken zijn, tekst leesbaar is zonder inzoomen en afbeeldingen in een verstandige volgorde laden.",
+        "Kijk ook naar je grootste afbeeldingen. Eén ongecomprimeerde afbeelding die door een teamlid is geüpload, kan een hele pagina vertragen. Het formaat aanpassen en afbeeldingen comprimeren vóór het uploaden is een kleine gewoonte die de site na verloop van tijd snel houdt."
+      ]
+    },
+    {
+      "heading": "Houd inhoud en links actueel",
+      "paragraphs": [
+        "Kapotte links en verouderde informatie schaden het vertrouwen stilletjes. Controleer dat je contactgegevens, openingstijden, dienstenbeschrijvingen en prijsnotities nog steeds overeenkomen met de werkelijkheid. Werk teampagina's bij wanneer mensen zich aansluiten of vertrekken, en verwijder seizoensaanbiedingen die zijn beëindigd.",
+        "Een snelle linkcontrole eenmaal per maand is genoeg voor de meeste kleine sites. Herstel eerst kapotte interne links, omdat dat pagina's zijn die je beheert. Controleer daarna belangrijke externe links, zoals boekingstools en sociale profielen."
+      ]
+    },
+    {
+      "heading": "Schrijf op wat je hebt gedaan",
+      "paragraphs": [
+        "Een onderhoudslogboek van één pagina bespaart tijd en discussies. Noteer de datum, wat werd bijgewerkt, wat werd getest en alles wat volgende maand aandacht nodig heeft. Als er later een probleem optreedt, toont het logboek wat er veranderde en wanneer. Als iemand anders de site overneemt, toont het logboek hem de routine.",
+        "Een eenvoudige maandelijkse checklist zou er zo uit kunnen zien:",
+        "1. Bevestig een recente, geteste back-up",
+        "2. Update kern, thema en plugins, test daarna belangrijke pagina's en formulieren",
+        "3. Verwijder ongebruikte plugins, thema's en gebruikersaccounts",
+        "4. Bekijk beveiligingsrapporten en aanmeldactiviteit",
+        "5. Controleer snelheid en mobiele weergave op hoofdpagina's",
+        "6. Herstel kapotte links en verouderde inhoud",
+        "7. Schrijf een korte notitie in het onderhoudslogboek",
+        "Stel een vaste dag elke maand in voor deze routine. De bedrijven die downtime lijden, zijn zelden degenen met de slechtste websites. Het zijn degenen zonder enige routine.",
+        "Pixel2Tech zorgt voor WordPress- en Shopify-websites voor dienstverlenende bedrijven en webwinkels, inclusief updates, back-ups, beveiligingscontroles en doorlopende correcties. Als je site al een tijdje geen goede onderhoudscontrole heeft gehad, is een maandelijkse routine de eenvoudigste plek om te beginnen."
+      ]
+    }
+  ],
+  "title": "Maandelijkse WordPress-onderhoudstaken die downtime voorkomen",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

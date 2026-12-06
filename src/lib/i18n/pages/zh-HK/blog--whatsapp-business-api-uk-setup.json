@@ -1,0 +1,222 @@
+{
+  "nav": "WhatsApp Business API英國清單：設定步驟、同意規則及定價運作方式",
+  "title": "WhatsApp Business API英國：設定、同意與定價",
+  "description": "使用這份WhatsApp Business API英國清單，了解誰需要它、如何取得存取權、號碼和名稱規則、英國GDPR和PECR同意，以及定價如何運作。",
+  "keyTakeaways": [
+    "當一兩個人用一部電話回覆時，繼續使用免費的WhatsApp Business應用程式；當你需要多名客服、自動訊息或CRM連接時，轉用API。",
+    "你透過Meta企業資產組合和WhatsApp Business帳戶使用API，然後自行或透過Meta合作夥伴將其連接到Meta的Cloud API。",
+    "使用企業擁有、可透過短訊或語音通話接收驗證碼的號碼，並選擇與你網站商號相符的顯示名稱。",
+    "根據英國GDPR和PECR，收集清晰的WhatsApp選擇加入同意，保存其記錄，並與任何處理你訊息的供應商簽署數據處理協議。",
+    "Meta按訊息類別和收件人的國家電話區號，按已送達訊息收費，其費率會變動，因此在制定預算前請查看Meta的官方定價頁面。"
+  ],
+  "sections": [
+    {
+      "heading": "英國誰需要API，誰可繼續用免費應用程式",
+      "paragraphs": [
+        "大多數英國企業由一部電話上的免費WhatsApp Business應用程式開始。當東主或一名員工回覆每個對話時，它運作良好。WhatsApp Business API是供軟件使用的版本。你的CRM、服務台、網上商店或供應商的共享收件箱會發送和接收訊息，因此多人及自動流程可共用一個號碼。這份WhatsApp Business API英國清單涵蓋誰需要它、如何取得存取權、號碼和名稱規則、英國適用的同意規則，以及Meta定價類別如何運作。",
+        "當訊息量低、回覆來自一兩個人，而且無需任何自動操作時，應用程式已足夠。當以下任何一項成立時，API就變得有意義："
+      ],
+      "bullets": [
+        "多名員工需要回覆同一號碼，而無需傳遞一部電話。",
+        "你希望當商店或預約系統發生事情時，自動發出訂單確認、預約提醒或送貨更新。",
+        "你希望CRM將每個對話記錄在顧客記錄中。",
+        "你希望聊天機械人回答重複問題並轉交給真人。",
+        "你的團隊因訊息同時湧入太多地方而流失查詢。"
+      ]
+    },
+    {
+      "heading": "WhatsApp Business API是甚麼，又不是甚麼",
+      "definition": "WhatsApp Business API是Meta的WhatsApp Business Platform，讓軟件透過已註冊的電話號碼和已批的顯示名稱，為企業發送和接收WhatsApp訊息。",
+      "paragraphs": [
+        "沒有可下載的API應用程式。你透過其他東西使用該平台。那可以是Meta的Cloud API，由開發人員連接到你的系統；或是Meta合作夥伴，在其上銷售收件箱和推廣工具。Meta稱這些合作夥伴為Business Solution Providers或Solution Partners。",
+        "該平台有免費應用程式沒有的規則。你的企業主動發出的訊息必須使用經Meta審核和批准的範本。Meta只允許在客戶服務時段內自由回覆，該時段在顧客向你發訊息時開啟。Meta的定價頁面描述該時段為24小時，顧客的每條新訊息都會重置它。在任何人撰寫範本之前，先圍繞這條規則規劃你的訊息。"
+      ]
+    },
+    {
+      "heading": "WhatsApp Business API英國設定，逐步進行",
+      "paragraphs": [
+        "英國企業的路徑與其他地方相同。不同的是你用來證明身份的文件和你遵循的同意規則。按順序完成這些步驟："
+      ],
+      "bullets": [
+        "建立由公司電郵地址擁有、至少有兩名管理員的Meta企業資產組合（前稱Business Manager）。",
+        "準確輸入你正式記錄上的法定企業名稱。對於有限公司，通常是Companies House記錄上的名稱。",
+        "以顯示法定名稱和你地址或電話號碼的文件開始企業驗證。上載前查看Meta目前接受的文件清單。",
+        "確保你的網站顯示相同的企業名稱、地址和電話號碼，以及提及WhatsApp訊息的私隱通知。",
+        "透過Meta的開發人員工具或你所選合作夥伴的註冊流程，在資產組合內建立WhatsApp Business帳戶。",
+        "註冊電話號碼和顯示名稱，並設定Meta在註冊時要求的兩步驗證PIN。",
+        "在WhatsApp Manager中加入付款方式，然後提交你的首批訊息範本審核。",
+        "將webhook連接到你的CRM、商店或服務台，讓入站訊息和送達狀態到達你的系統，並在上線前測試每個流程。"
+      ],
+      "subsections": [
+        {
+          "heading": "直接使用Meta的Cloud API",
+          "paragraphs": [
+            "Meta託管Cloud API，因此你無需運行任何WhatsApp伺服器。你仍然需要開發人員，因為Cloud API沒有收件箱。必須有人建立或連接接收訊息、儲存訊息和發送回覆的軟件。這條路徑適合有一個明確工作（例如商店訂單更新）的企業，以及能負責存取權杖、範本和修復的人。"
+          ]
+        },
+        {
+          "heading": "透過Meta合作夥伴",
+          "paragraphs": [
+            "合作夥伴與你一起設定帳戶，並為你的團隊提供共享收件箱、範本工具、聊天機械人建立工具和現成整合。對於沒有開發人員的團隊，這是更快的路徑。簽署前，詢問WhatsApp Business帳戶會放在你的企業資產組合還是他的之下、他是否按成本轉嫁Meta的收費、他的報價是否包含VAT，以及如果你離開，能否匯出聯絡人、選擇加入記錄和歷史。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "電話號碼和顯示名稱規則",
+      "paragraphs": [
+        "Meta的電話號碼文件列明號碼在註冊前需要甚麼。由於Meta會更新它，選擇前請閱讀目前版本。在撰寫本文時，它說："
+      ],
+      "bullets": [
+        "企業必須擁有該號碼，且它需要國家區號和地區區號。不支援短號碼。",
+        "號碼必須能透過短訊或語音通話接收驗證碼。固網電話受支援，以語音通話驗證為標準方法。",
+        "已在WhatsApp應用程式使用的號碼，在從應用程式刪除前不能註冊。Meta合作夥伴可透過共存方式轉移應用程式號碼。",
+        "註冊號碼時必須設定兩步驗證PIN，之後更改或刪除號碼時需要該PIN。",
+        "新的企業資產組合可註冊兩個企業電話號碼。當企業通過驗證或達到更高的訊息上限時，Meta將該上限提高到20個。"
+      ],
+      "subsections": [
+        {
+          "heading": "選擇Meta會批准的顯示名稱",
+          "paragraphs": [
+            "註冊號碼時必須提供顯示名稱，它會出現在你的WhatsApp個人資料上。Meta按其顯示名稱指引審核它，該指引位於Meta Business幫助中心。最安全的選擇是顧客已在你網站、發票和招牌上看到的商號，並以相同方式書寫。",
+            "Meta的顯示名稱文件說，你可在30天內更改名稱最多10次。Meta批准新名稱後，你有14天重新註冊號碼，否則名稱會回到審核。第一次要慎重選擇，並在任何人開始註冊前在內部達成一致。"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "WhatsApp訊息的選擇加入和英國GDPR基礎",
+      "paragraphs": [
+        "兩套規則適用於英國企業在WhatsApp上的運作。第一套是WhatsApp自己的Business Messaging Policy。它說你只能聯絡已向你提供號碼並同意在WhatsApp上接收你訊息的人，且你必須尊重停止要求。它亦使企業負責遵守當地法律。",
+        "第二套是英國法律。英國GDPR涵蓋你如何收集、儲存和使用電話號碼及訊息。PECR涵蓋電子市場推廣。ICO關於電子郵件推廣的指引將電子郵件定義得夠廣，足以包括直接訊息，並要求市場推廣須有具體同意，除非軟性選擇加入適用。軟性選擇加入涵蓋現有顧客、類似產品，以及他們在你收集其資料時和之後每條訊息中都有清晰的退出機會。ICO表示該指引在Data (Use and Access) Act 2025之後正在檢討，因此在推廣活動前請查看目前版本。",
+        "這是一般資訊，不是法律意見。實務上，大多數英國企業可用一份簡短清單涵蓋基礎："
+      ],
+      "bullets": [
+        "以未勾選的方格或清晰按鈕要求WhatsApp選擇加入，註明WhatsApp和訊息類型，並與你的條款分開。",
+        "保存選擇加入記錄，包括號碼、日期、時間、來源和顧客看到的確切措辭。",
+        "將市場推廣同意與服務訊息分開，讓顧客可停止優惠而仍能收到訂單更新。",
+        "更新你的私隱通知，提及WhatsApp、誰處理訊息及你保留多久。",
+        "與任何為你處理訊息的供應商簽署數據處理協議，正如英國GDPR對處理者的要求。",
+        "詢問你的供應商在哪裡儲存對話數據，以及如何處理英國境外的傳輸。",
+        "在每條市場推廣訊息中註明你的企業名稱，並提供簡單的停止方式，然後在每個發送訊息的系統中遵守它。"
+      ]
+    },
+    {
+      "heading": "Meta的WhatsApp定價類別如何運作",
+      "definition": "Meta就WhatsApp Business Platform按已送達訊息收費。費率取決於訊息類別和市場，Meta將市場定義為收件人WhatsApp號碼的國家電話區號。",
+      "paragraphs": [
+        "Meta的定價頁面列出五個訊息類別。市場推廣、公用和驗證是範本類別。服務涵蓋你在開啟的客戶服務時段內發送的自由回覆。Meta Business Agent是Meta的AI代理處理的訊息類別，Meta以不同方式收費。Meta不就顧客向你發送的訊息收費。",
+        "市場的重要性超出許多英國企業的預期。你的企業在英國並不決定費率，收件人的號碼才決定。Meta向+44號碼收取英國費率，向愛爾蘭或德國號碼的顧客收取該市場的費率。如果你向海外銷售，在估算成本前先查看你顧客號碼的來源。",
+        "Meta的頁面亦解釋訊息何時免費。當顧客從Click to WhatsApp廣告向你發訊息，而你在客戶服務時段內回覆，Meta會開啟一個免費入口時段。每個企業電話號碼每月都有免費服務訊息配額。Meta在2026年10月1日更改了這些規則，恢復就服務訊息和在開啟的客戶服務時段內發送的公用範本收費。這一更改是將任何成本指南（包括本指南）視為起點並親自閱讀Meta頁面的好理由。"
+      ],
+      "table": {
+        "caption": "Meta定價頁面在2026年11月列出的Meta WhatsApp訊息類別",
+        "headers": ["類別", "類型", "典型用途"],
+        "rows": [
+          ["市場推廣", "範本", "優惠、產品推出和通訊"],
+          ["公用", "範本", "訂單確認、送貨更新和預約提醒"],
+          ["驗證", "範本", "登入和帳戶檢查的一次性密碼"],
+          ["服務", "非範本", "客戶服務時段內的自由回覆"],
+          ["Meta Business Agent", "非範本", "由Meta的AI代理處理的對話"]
+        ]
+      },
+      "callout": {
+        "title": "在哪裡查看目前價格",
+        "body": "我們不在本指南公布每條訊息的價格，因為Meta會更改其費率表，數字會過時。Meta在developers.facebook.com的官方定價頁面公布按市場和貨幣劃分的目前費率。在制定預算前查看它，並在每個新推廣活動前再查看。"
+      }
+    },
+    {
+      "heading": "上線前規劃你的首批範本和成本",
+      "paragraphs": [
+        "在向Meta提交任何東西之前，先寫一頁訊息地圖。列出企業將發送的每條訊息、觸發它的事件、其類別、它依賴的同意，以及誰回覆回覆。每個範本只做一項工作。將訂單更新與折扣碼混合的範本讀起來像市場推廣，你應預期Meta會如此分類。",
+        "然後估算數量。計算你每月預期的訂單更新、提醒和推廣訊息數量，按顧客號碼來源國家分開。乘以Meta每個類別和市場的目前費率，然後加上你的供應商平台費和VAT。第一個月後，對照Meta的賬單數據檢討估算，因為實際回覆率很少與預測相符。",
+        "如果WhatsApp將從你的網站或廣告接收查詢，決定誰回覆及多快回覆。漏掉的WhatsApp訊息與漏接的電話一樣令顧客沮喪。我們的[自動化潛在客戶跟進](/blog/automate-lead-follow-up)指南涵蓋路由規則，我們的[AI聊天支援](/blog/ai-chat-support-automate-vs-keep-human)指南幫助你決定機械人應回答哪些問題。如欲深入了解Cloud API、合作夥伴合約和共存，請閱讀我們的[英國、歐盟和美國企業WhatsApp Business API設定指南](/blog/whatsapp-business-api-setup-guide)。",
+        "Pixel2Tech的[自動化和CRM團隊](/services/automation-and-crm)為英國、美國和歐洲的客戶設定WhatsApp，並將其連接到Shopify、CRM和服務台。如果你想在該號碼上設置聊天機械人，我們的[AI解決方案團隊](/services/ai-solutions)可建立轉交給你員工的流程。如欲商討你的設定，[聯絡我們](/contact)。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "WhatsApp Business API英國設定需時多久？",
+      "a": "文件和號碼準備好後，技術步驟很短。緩慢的部分是Meta的企業驗證和範本審核，它們按Meta的時間表運行，而非你的。先開始驗證，即使上線在數週後。在等待期間準備網站、私隱通知和選擇加入措辭，讓其他事情不會拖延上線日期。"
+    },
+    {
+      "q": "我可以使用現有的英國流動或固網號碼嗎？",
+      "a": "通常可以。Meta的文件將固網電話列為受支援的號碼類型，以語音通話驗證為標準方法。已在WhatsApp應用程式啟用的號碼，必須在註冊前從應用程式刪除，除非Meta合作夥伴透過共存轉移它。保持號碼由企業擁有，而非員工個人。"
+    },
+    {
+      "q": "我需要同意才能向英國顧客發送WhatsApp訊息嗎？",
+      "a": "就市場推廣而言，大多數情況需要。WhatsApp自己的政策要求在開始對話前選擇加入，PECR涵蓋英國的電子市場推廣。ICO的軟性選擇加入可涵蓋購買過類似產品並可退出的現有顧客。訂單更新在英國GDPR下亦需要合法依據。就你的情況尋求法律意見。"
+    },
+    {
+      "q": "WhatsApp Business API對英國企業免費嗎？",
+      "a": "存取Meta的Cloud API沒有設定費，但發送訊息需付費。Meta按訊息類別和收件人的國家電話區號，按已送達訊息收費。某些訊息在特定情況下免費，Meta在其定價頁面列出。供應商會在此之上加收自己的平台費，因此請分別索取兩個數字。"
+    },
+    {
+      "q": "英國企業應直接找Meta還是使用供應商？",
+      "a": "如果你有開發人員和一個明確工作（例如商店的訂單更新），直接使用Cloud API。如果你的團隊需要共享收件箱、聊天機械人工具和現成整合而無需自行建立，使用Meta合作夥伴。無論哪種方式，都將WhatsApp Business帳戶保持在你自己的Meta企業資產組合之下，以便日後更換供應商。"
+    }
+  ],
+  "cta": {
+    "title": "為你的英國顧客正確設定WhatsApp Business API",
+    "body": "告訴我們你想發送哪些訊息、誰回覆它們，以及哪些系統保存你的顧客數據。Pixel2Tech的自動化和CRM團隊將幫助你在Cloud API和供應商之間選擇、撰寫選擇加入措辭和訊息地圖，並將WhatsApp連接到你的商店、CRM或服務台。"
+  },
+  "kind": "article",
+  "path": "/blog/whatsapp-business-api-uk-setup",
+  "heading": "WhatsApp Business API英國清單：設定步驟、同意規則及定價運作方式",
+  "intro": "使用這份WhatsApp Business API英國清單，了解誰需要它、如何取得存取權、號碼和名稱規則、英國GDPR和PECR同意，以及定價如何運作。",
+  "keywords": [
+    "whatsapp business api uk",
+    "whatsapp business api uk gdpr",
+    "whatsapp api for uk businesses",
+    "whatsapp business platform uk",
+    "whatsapp opt in pecr",
+    "whatsapp business api pricing categories"
+  ],
+  "internalLinks": [
+    {
+      "label": "自動化和CRM服務",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "AI解決方案",
+      "to": "/services/ai-solutions"
+    },
+    {
+      "label": "WhatsApp Business API設定：英國、歐盟和美國企業指南",
+      "to": "/blog/whatsapp-business-api-setup-guide"
+    },
+    {
+      "label": "如何為小型企業自動化潛在客戶跟進和路由",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "真正有幫助的AI聊天支援：甚麼自動化、甚麼保留人手",
+      "to": "/blog/ai-chat-support-automate-vs-keep-human"
+    }
+  ],
+  "sources": [
+    {
+      "label": "WhatsApp Business Platform定價（Meta for Developers）",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "label": "WhatsApp企業電話號碼（Meta for Developers）",
+      "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/phone-numbers"
+    },
+    {
+      "label": "WhatsApp顯示名稱（Meta for Developers）",
+      "href": "https://developers.facebook.com/documentation/business-messaging/whatsapp/display-names"
+    },
+    {
+      "label": "WhatsApp Business Messaging Policy",
+      "href": "https://whatsappbusiness.com/policy/"
+    },
+    {
+      "label": "PECR下的電子郵件推廣（ICO）",
+      "href": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/"
+    }
+  ],
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

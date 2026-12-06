@@ -1,0 +1,283 @@
+{
+  "title": "WordPress 7.1.2 beveiligingsupdate: wat eigenaren nu moeten doen",
+  "nav": "WordPress 7.1.2 beveiligingsfix: wat bedrijfseigenaren nu moeten doen",
+  "heading": "WordPress 7.1.2 beveiligingsfix: wat bedrijfseigenaren nu moeten doen",
+  "description": "WordPress 7.1.2 patcht CVE-2026-87902, een kernfout die binnen enkele uren na release werd aangevallen. Controleer uw versie, update veilig en herken tekenen van compromis.",
+  "intro": "WordPress 7.1.2 patcht CVE-2026-87902, een kernfout die binnen enkele uren na release werd aangevallen. Controleer uw versie, update veilig en herken tekenen van compromis.",
+  "keywords": [
+    "wordpress 7.1.2 security update",
+    "cve-2026-87902",
+    "wordpress vulnerability september 2026",
+    "how to check wordpress version",
+    "signs wordpress site hacked",
+    "wordpress maintenance plan small business",
+    "wordpress auto updates security release"
+  ],
+  "keyTakeaways": [
+    "WordPress 7.1.2, uitgebracht op 22 september 2026, lost CVE-2026-87902 op: een niet-geauthenticeerde fout beoordeeld met 9.2 onder CVSS 4.0 die een aanvaller in staat stelt WordPress een PHP-bestand van elders op de server te laten opnemen, wat kan leiden tot uitvoering van code op afstand.",
+    "Elke versie van 4.7.0 tot 7.1.1 is getroffen. Opgeloste releases bestaan ook voor oudere takken (7.0.6, 6.9.9, 6.8.10 en zo verder tot 4.7.37), dus u heeft geen grote upgrade nodig om de patch te krijgen.",
+    "Patchstack registreerde de eerste exploitatiepoging om 11:49 UTC op de releasedag, en CISA voegde de CVE op 25 september 2026 toe aan zijn catalogus van bekende uitgebuite kwetsbaarheden.",
+    "Controleer vandaag drie dingen: uw WordPress-versie, of automatische achtergrondupdates werken, en of u zelf nog admin- en hostinglogins heeft.",
+    "Patchen sluit het gat maar verwijdert niets dat vóór het patchen is geplant. Zoek naar onbekende admin-gebruikers, onbekende PHP-bestanden, vreemde omleidingen en spampagina's in Google."
+  ],
+  "sections": [
+    {
+      "heading": "Wat heeft de WordPress 7.1.2 beveiligingsupdate opgelost?",
+      "definition": "WordPress 7.1.2 is een beveiligingsrelease gepubliceerd op 22 september 2026. Het lost CVE-2026-87902 op, een kritieke fout beoordeeld met 9.2 onder CVSS 4.0 die een niet-geauthenticeerde aanvaller in staat stelt WordPress een PHP-bestand van elders op de server te laten opnemen, wat kan leiden tot uitvoering van code op afstand. Elke versie van 4.7.0 tot 7.1.1 is getroffen.",
+      "paragraphs": [
+        "Het [releasebericht van WordPress.org](https://wordpress.org/news/2026/09/wordpress-7-1-2-release/) beschrijft de bug in eenvoudige termen: de resolutie van paginasjablonen kon worden gestuurd naar een leesbaar lokaal PHP-bestand buiten de mappen van het actieve thema. Het bedankt onderzoeker Robert Ressl voor verantwoorde openbaarmaking en zegt dat u onmiddellijk moet updaten.",
+        "Patchstacks [technische analyse](https://patchstack.com/articles/wordpress-7-1-2-security-release-unauthenticated-lfi-to-rce/) legt uit waarom het ernstig is. De fout zit in `get_page_template()`, en een waarde uit het verzoek van de bezoeker werd gebruikt om sjabloonbestandsnamen te bouwen zonder door WordPresss eigen traversal-controle te gaan. Geen login, geen account en geen klik van iemand in uw team is nodig.",
+        "Dat is het deel dat eigenaren moeten horen. Dit is geen plugin die u vergeten bent te verwijderen. Het is de WordPress-kern, en de aanvaller heeft geen wachtwoord nodig."
+      ]
+    },
+    {
+      "heading": "Welke WordPress-sites zijn blootgesteld aan CVE-2026-87902?",
+      "definition": "Elke site met WordPress 4.7.0 tot en met 7.1.1 heeft de kwetsbare code. Of een aanvaller helemaal tot code-uitvoering kan gaan, hangt af van het thema en de server.",
+      "paragraphs": [
+        "Patchstack formuleert het als bestandsopname altijd, code-uitvoering wanneer de host overeenkomt. De voorwaarden die het opsomt zijn een actief thema met een map op het hoogste niveau waarvan de naam begint met `page-`, een leesbaar PHP-bestand zoals PEARs `pearcmd.php` ergens op de server, en de PHP-instelling `register_argc_argv` ingeschakeld, die volgens Patchstack standaard is in officiële PHP Docker-images en op cPanel-servers met PHP onder 8.5. [SecurityWeek](https://www.securityweek.com/critical-wordpress-vulnerability-exploited-immediately-after-disclosure/) noemt Twenty Twelve, Twenty Fourteen, Neve, Hestia en Sydney onder de getroffen thema's.",
+        "Probeer uzelf niet met die lijst uit de update te redeneren. U kunt de PHP-instellingen van uw server waarschijnlijk niet zien, en de fix kost niets. De tijdlijn liet ook geen ruimte om te wachten:"
+      ],
+      "bullets": [
+        "22 september 2026: WordPress 7.1.2 verschijnt. The Hacker News meldt dat Patchstack de eerste exploitatiepoging om 11:49 UTC op dezelfde dag registreerde.",
+        "24 september 2026: Help Net Security werkt zijn verhaal bij met Patchstacks opmerking dat aanvallers `pearcmd.php` gebruikten om PHP-bestanden naar schijf te schrijven, dat openbare scanningtools circuleerden en dat het aanvalsverkeer meer dan tien keer het volume van de eerste avond bedroeg.",
+        "25 september 2026: CISA voegt CVE-2026-87902, vermeld als een WordPress Core Remote File Inclusion Vulnerability, toe aan zijn catalogus van bekende uitgebuite kwetsbaarheden. Federale civiele instanties kregen tot 28 september om het op te lossen."
+      ],
+      "table": {
+        "caption": "Opgeloste WordPress-versies per tak",
+        "headers": ["Als uw site draait", "Update ten minste naar", "Opmerkingen"],
+        "rows": [
+          ["7.1.0 of 7.1.1", "7.1.2", "De huidige release"],
+          ["7.0.x", "7.0.6", "Teruggeporteerde fix"],
+          ["6.9.x", "6.9.9", "Teruggeporteerde fix"],
+          ["6.8.x", "6.8.10", "Teruggeporteerde fix"],
+          [
+            "Elke oudere tak terug tot 4.7",
+            "De nieuwste release in die tak",
+            "Fixes gaan terug tot 4.7.37; WordPress noemt deze een beleefdheid en ondersteunt alleen de nieuwste versie"
+          ],
+          [
+            "Ouder dan 4.7.0",
+            "Niet getroffen door deze CVE",
+            "Jarenoude software draaien is zijn eigen noodgeval"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "De 15-minuten eigenaarcontrole",
+      "definition": "U heeft geen ontwikkelaar nodig om erachter te komen of u gepatcht bent. U heeft een admin-login, vijf minuten in het dashboard en een duidelijk antwoord nodig over wie uw hosting beheert.",
+      "paragraphs": [
+        "Als uw site jaren geleden is gebouwd door iemand die inmiddels is vertrokken, kent u mogelijk geen van deze antwoorden uit uw hoofd. Werk ze in volgorde door; elk duurt een paar minuten."
+      ],
+      "table": {
+        "caption": "Eigenaar zelfcontrole voor WordPress 7.1.2",
+        "headers": ["Controle", "Waar kijken", "Goed antwoord", "Rode vlag"],
+        "rows": [
+          [
+            "Versie",
+            "Dashboard > Updates, of Tools > Site Health > Info > WordPress",
+            "7.1.2, of de opgeloste release voor uw tak",
+            "7.1.1 of lager in een tak die een fix heeft, of u kunt niet inloggen om te controleren"
+          ],
+          [
+            "Automatische updates",
+            "Dashboard > Updates (de regel die beschrijft hoe de site up-to-date wordt gehouden), en het statustabblad van Site Health",
+            "Beveiligings- en onderhoudsreleases installeren automatisch, zonder Site Health-waarschuwing over achtergrondupdates",
+            "Auto-updates uitgeschakeld, of een Site Health-waarschuwing die niemand heeft gelezen"
+          ],
+          [
+            "Admin-toegang",
+            "Gebruikers > Alle gebruikers, gefilterd op Beheerder",
+            "U heeft uw eigen admin-account en herkent elke andere admin",
+            "U logt in met een gedeeld account, of u ziet namen die u niet kent"
+          ],
+          [
+            "Hosting-toegang",
+            "Het controlepaneel van uw hostingbedrijf",
+            "Het account staat op naam van uw bedrijf en u kunt inloggen",
+            "De hosting wordt gefactureerd aan een voormalige ontwikkelaar of bureau en u heeft de login nooit gezien"
+          ],
+          [
+            "Back-ups",
+            "Het back-upscherm van uw host of uw back-upplugin",
+            "Een recente back-up die ergens anders dan op de webserver is opgeslagen",
+            "Niemand kan u vertellen wanneer de laatste back-up draaide"
+          ]
+        ]
+      },
+      "subsections": [
+        {
+          "heading": "Als u helemaal niet kunt inloggen",
+          "paragraphs": [
+            "Dat is de echte bevinding, en die is groter dan deze patch. Onze [checklist voor website-eigendom](/blog/website-ownership-checklist) leidt u door het herwinnen van controle over uw domein, hosting en code voordat u ze in haast nodig heeft."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hoe update u WordPress veilig?",
+      "definition": "Maak een back-up, pas de beveiligingsrelease voor uw tak toe en test vervolgens de pagina's die zaken opleveren. Voor een patchrelease zoals deze duurt dat meestal minuten.",
+      "paragraphs": [
+        "Een puntrelease zoals 7.1.2 is opzettelijk klein, en WordPress publiceerde opgeloste versies voor elke tak terug tot 4.7, dus een oude site kan de fix krijgen zonder naar een nieuwe hoofdversie te springen. Dat verlaagt het risico op breuk aanzienlijk. Het verwijdert het niet op een sterk aangepaste site."
+      ],
+      "bullets": [
+        "Maak eerst een back-up van bestanden en database en download een kopie of bevestig dat deze buiten de server is opgeslagen.",
+        "Update op een eenvoudige brochuresite vanuit Dashboard > Updates. WordPresss eigen bericht zegt dat sites die automatische achtergrondupdates ondersteunen het proces zelf zullen starten.",
+        "Pas de update op een sterk aangepaste site, of een waar iemand WordPress-kernbestanden direct heeft bewerkt, eerst toe op een staging-kopie. Veel hosts bieden staging met één klik aan.",
+        "Test na het updaten het contactformulier, de boekingsstroom, telefoon klik-om-te-bellen, checkout als u die heeft, en de pagina's waar uw advertenties naar wijzen.",
+        "Als een plugin of thema breekt, zet WordPress dan niet terug naar 7.1.1. Deactiveer de plugin die brak, of schakel tijdelijk over naar een standaardthema, en repareer de plugin. Teruggaan naar de kwetsbare versie is de enige optie die van tafel is."
+      ]
+    },
+    {
+      "heading": "Bijgewerkt maar al gehackt: tekenen dat u vóór het patchen bent getroffen",
+      "definition": "Een update sluit de deur. Het verwijdert niets dat een aanvaller binnen heeft achtergelaten terwijl de deur open was.",
+      "paragraphs": [
+        "Aanvallen begonnen op de releasedag, dus een site die op 23 september of later update, had een venster. The Hacker News meldde bestandsnamen die in deze aanvallen zijn gezien, waaronder `wp-pear-rce-flag.php`, `poc87902.php` en bestanden die beginnen met `luci_` of `zeta_` gevolgd door willekeurige tekens, geschreven naar `/tmp/` en `/var/tmp/`. Uw ontwikkelaar of host kan daarnaar zoeken. U kunt de rest controleren:"
+      ],
+      "bullets": [
+        "Beheerderaccounts die u niet herkent, of bekende accounts waarvan het e-mailadres is gewijzigd.",
+        "PHP-bestanden in `wp-content/uploads`, dat normaal afbeeldingen en documenten zou moeten bevatten.",
+        "Recent gewijzigde bestanden in thema- of pluginmappen die niemand aan uw kant heeft aangeraakt.",
+        "Bezoekers, vooral op telefoons of afkomstig van Google, die worden omgeleid naar andere sites.",
+        "Pagina's die u niet heeft geschreven en die verschijnen in een Google-zoekopdracht `site:uwdomein.com`, vaak apotheek-, casino- of namaakspam in andere talen.",
+        "Een waarschuwing in het rapport Beveiligingsproblemen van Google Search Console, of een e-mail van uw host over malware of ongebruikelijke uitgaande e-mail."
+      ],
+      "subsections": [
+        {
+          "heading": "Als u een van deze vindt",
+          "paragraphs": [
+            "Verwijder niet gewoon het bestand dat u zag en ga verder. Wijzig elk admin-, hosting-, database- en FTP-wachtwoord, laat iemand zoeken naar de andere bestanden die meestal bij het eerste horen, en herstel vanuit een back-up van vóór 22 september als de schade groot is. Controleer vervolgens Search Console totdat spampagina's eruit vallen."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Na de patch: welke hardening helpt echt?",
+      "definition": "Hardening stopt de volgende kernkwetsbaarheid niet, maar het beperkt wat een aanvaller kan doen en hoe lang een compromis onopgemerkt blijft.",
+      "paragraphs": [
+        "WordPresss eigen [hardeninggids](https://developer.wordpress.org/advanced-administration/security/hardening/) maakt een punt dat deze week goed past: zodra een kwetsbaarheid is opgelost, is de informatie die nodig is om deze uit te buiten vrijwel zeker openbaar. Dat is precies wat hier gebeurde. De basis die het belangrijkst is voor een site van een klein bedrijf:"
+      ],
+      "bullets": [
+        "Accounts met minste rechten: één beheerder per echte persoon, redacteuren voor mensen die alleen publiceren, en geen gedeelde logins.",
+        "Schakel de dashboard-bestandseditor uit door `define( 'DISALLOW_FILE_EDIT', true );` toe te voegen aan `wp-config.php`. De gids merkt op dat dit codebewerkingen via het dashboard stopt, maar bestandsuploads niet zal stoppen.",
+        "Een webapplicatiefirewall, bij uw host, via een CDN of van een beveiligingsleverancier. Patchstack zegt dat zijn klanten gedekt waren door een mitigatieregel voor deze CVE.",
+        "Externe, gedateerde back-ups die u ten minste één keer heeft hersteld, zodat u weet dat ze werken.",
+        "Laat automatische beveiligingsupdates aan. De meeste sites van kleine bedrijven zijn veel veiliger automatisch gepatcht dan wachtend tot een mens het opmerkt."
+      ],
+      "callout": {
+        "title": "Uit de studio",
+        "body": "Wanneer een kernbeveiligingsrelease landt, beginnen we niet met de updateknop. We beginnen met een back-up waarvan we hebben bevestigd dat deze downloadt, dan een lijst van elke admin-gebruiker en een snelle scan van recent gewijzigde bestanden, en pas dan updaten we. De volgorde telt: als de site al was aangeraakt, wilt u het bewijs vastgelegd hebben voordat update en opschoning tijdstempels wijzigen. Daarna testen we de leadformulieren door een echte aanvraag in te dienen, want een site die gepatcht is maar stilletjes geen leads verzendt, is zijn eigen soort storing."
+      }
+    },
+    {
+      "heading": "Bestaat uw onderhoudsplan echt?",
+      "definition": "Een onderhoudsplan is alleen echt als iemand u, met datums, kan vertellen wanneer uw site voor het laatst is bijgewerkt, geback-upt en gecontroleerd.",
+      "paragraphs": [
+        "Veel bedrijven betalen een maandelijks bedrag aan een ontwikkelaar of host en nemen aan dat dit dit dekt. Deze week is een goede test. Stuur deze vragen en kijk hoe snel, en hoe specifiek, ze terugkomen:"
+      ],
+      "bullets": [
+        "Op welke WordPress-versie staat de site op dit moment, en wanneer is 7.1.2 of de takfix toegepast?",
+        "Staan automatische beveiligingsupdates aan? Zo niet, waarom niet, en wie past ze toe?",
+        "Wanneer was de laatste back-up, waar is deze opgeslagen, en wanneer heeft iemand voor het laatst een herstel getest?",
+        "Heeft u na deze CVE gecontroleerd op tekenen van compromis, of alleen de update toegepast?",
+        "Wie heeft vandaag admin- en hostingtoegang, en kunt u mij een lijst sturen?",
+        "Als de site morgen gehackt zou worden, wat omvat ons plan en wat kost extra?"
+      ],
+      "subsections": [
+        {
+          "heading": "Hoe de antwoorden te lezen",
+          "paragraphs": [
+            "Een goede leverancier antwoordt met datums en versienummers. Een vaag antwoord, een belofte om te controleren, of stilte vertelt u dat het plan op een factuur bestaat en nergens anders. Dat is het waard om nu te weten in plaats van nadat een klant u vertelt dat uw site omleidt naar een casino. Als u nieuwsgierig bent hoeveel geautomatiseerd verkeer sites zoals de uwe sondeert, behandelt ons stuk over [bots die mensen online in aantal overtreffen](/blog/bots-outnumber-humans-online-2026-website-security) het bredere beeld."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wanneer moet u hulp inschakelen?",
+      "paragraphs": [
+        "Schakel dezelfde dag hulp in als u niet kunt inloggen, als uw versie nog onder de fix zit, of als u enig teken van compromis heeft gevonden. Dat is noodwerk: updaten, opschonen, inloggegevens wijzigen en bevestigen dat Google de site niet markeert.",
+        "Zorg voor een goed zorgplan als de update goed ging maar niemand de bovenstaande onderhoudsvragen kon beantwoorden. Maandelijkse updates, geteste back-ups en iemand die de site na elke beveiligingsrelease controleert, kosten minder dan één opschoning.",
+        "Overweeg een herbouw als de site een verlaten thema draait, afhankelijk is van plugins die geen updates meer krijgen, of is gebouwd door iemand die u niet meer kunt bereiken. Onze vergelijking van [WordPress, Webflow en Squarespace](/blog/wordpress-vs-webflow-vs-squarespace-service-business) kan u helpen beslissen of u bij WordPress blijft of overstapt naar een platform dat updates voor u afhandelt.",
+        "Pixel2Techs [WordPress- en Shopify-team](/services/wordpress-and-shopify) behandelt alle drie: noodupdates en malwarecontroles, doorlopend onderhoud en migraties weg van builds waar niemand meer naar omkijkt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat is CVE-2026-87902?",
+      "a": "Het is een kritieke WordPress-kernkwetsbaarheid, beoordeeld met 9.2 onder CVSS 4.0, in de paginasjabloonfunctie get_page_template(). Een niet-geauthenticeerde aanvaller kan WordPress een leesbaar PHP-bestand van buiten de themamappen laten opnemen, wat kan leiden tot uitvoering van code op afstand wanneer aan bepaalde thema- en servervoorwaarden is voldaan. WordPress 7.1.2 loste het op 22 september 2026 op."
+    },
+    {
+      "q": "Welke WordPress-versies zijn getroffen?",
+      "a": "Elke versie van 4.7.0 tot en met 7.1.1. WordPress bracht 7.1.2 uit plus opgeloste versies voor oudere takken, waaronder 7.0.6, 6.9.9 en 6.8.10, tot 4.7.37. Als u op een oudere tak zit, update dan naar de nieuwste release in die tak of, beter, naar 7.1.2."
+    },
+    {
+      "q": "Heeft mijn site automatisch geüpdatet naar WordPress 7.1.2?",
+      "a": "Dat zou moeten zijn gebeurd als automatische achtergrondupdates werken, aangezien WordPress beveiligingsreleases op die manier pusht. Controleer Dashboard > Updates of Tools > Site Health > Info om de versie te bevestigen. Sommige hosts en ontwikkelaars schakelen auto-updates uit, dus neem niet aan dat het is gebeurd."
+    },
+    {
+      "q": "Is mijn site veilig zodra ik heb geüpdatet?",
+      "a": "Hij is veilig tegen nieuwe pogingen tegen deze fout, maar niet noodzakelijkerwijs schoon. Exploitatiepogingen begonnen op 22 september, de dag van de release, dus controleer op onbekende admin-gebruikers, onbekende PHP-bestanden, omleidingen en spampagina's in Google, en laat een professional kijken als iets vreemd lijkt."
+    },
+    {
+      "q": "Kan het updaten van WordPress mijn site breken?",
+      "a": "Een beveiligingspuntrelease doet dat zelden, maar sterk aangepaste sites of verouderde plugins kunnen conflicteren. Maak eerst een back-up, gebruik een staging-kopie als de site complex is, en als iets breekt, repareer of deactiveer de plugin of het thema in plaats van terug te gaan naar de kwetsbare versie."
+    }
+  ],
+  "sources": [
+    {
+      "label": "WordPress.org: WordPress 7.1.2 beveiligingsrelease (22 september 2026)",
+      "href": "https://wordpress.org/news/2026/09/wordpress-7-1-2-release/"
+    },
+    {
+      "label": "Help Net Security: CVE-2026-87902 en de WordPress 7.1.2 beveiligingsrelease",
+      "href": "https://www.helpnetsecurity.com/2026/09/23/cve-2026-87902-wordpress-7-1-2-security-release/"
+    },
+    {
+      "label": "Patchstack: WordPress 7.1.2 beveiligingsrelease, niet-geauthenticeerde LFI naar RCE",
+      "href": "https://patchstack.com/articles/wordpress-7-1-2-security-release-unauthenticated-lfi-to-rce/"
+    },
+    {
+      "label": "The Hacker News: Aanvallers buitten WordPress CVE-2026-87902 binnen enkele uren na openbaarmaking uit",
+      "href": "https://thehackernews.com/2026/09/attackers-exploit-wordpress-cve-2026.html"
+    },
+    {
+      "label": "CISA: CISA voegt één bekende uitgebuite kwetsbaarheid toe aan catalogus (25 september 2026)",
+      "href": "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+      "label": "WordPress Developer Resources: WordPress hardenen",
+      "href": "https://developer.wordpress.org/advanced-administration/security/hardening/"
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Website-ontwikkelingsdiensten",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "WordPress- en Shopify-diensten",
+      "to": "/services/wordpress-and-shopify"
+    },
+    {
+      "label": "Checklist voor website-eigendom",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "Bots overtreffen mensen online in aantal: wat het betekent voor websitebeveiliging",
+      "to": "/blog/bots-outnumber-humans-online-2026-website-security"
+    },
+    {
+      "label": "WordPress vs Webflow vs Squarespace voor dienstverlenende bedrijven",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    }
+  ],
+  "cta": {
+    "title": "Niet zeker of uw site de WordPress 7.1.2 fix heeft gekregen?",
+    "body": "Stuur ons uw URL. Pixel2Tech zal uw WordPress-versie bevestigen, de fix voor uw tak toepassen, controleren op de bestanden en accounts die deze aanval achterlaat, en u duidelijk vertellen of uw huidige onderhoudsinstelling zijn werk doet."
+  },
+  "kind": "article",
+  "path": "/blog/wordpress-7-1-2-security-update",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

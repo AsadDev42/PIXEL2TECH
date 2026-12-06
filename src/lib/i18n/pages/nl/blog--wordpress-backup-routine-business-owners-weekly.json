@@ -1,0 +1,100 @@
+{
+  "cta": {
+    "body": "Een wekelijkse back-uproutine is een van de goedkoopste vormen van verzekering die een ondernemer kan hebben. Ze duurt enkele minuten, kost weinig en verandert een ramp in een korte onderbreking. Stel ze deze week in, test een herstel en schrijf de routine op. Als je hulp wilt bij het instellen van back-ups, beveiliging en veilige updates voor je WordPress-site, bouwt en onderhoudt Pixel2Tech WordPress-websites voor dienstverlenende bedrijven, met routines die je site veilig houden zonder werk aan je week toe te voegen.",
+    "title": "Stel back-ups, beveiliging en veilige updates in"
+  },
+  "description": "Een wekelijkse WordPress-back-uproutine duurt enkele minuten en bespaart weken werk. Hier lees je wat je moet opslaan, waar je het bewaart en hoe je test of het werkt.",
+  "faqs": [
+    {
+      "a": "Wekelijks is juist voor de meeste bedrijfswebsites die een paar keer per maand veranderen. Als je site dagelijks verandert, met nieuwe berichten, bestellingen of boekingen, maak dan dagelijks een back-up. Maak altijd een extra back-up vóór elke update, nieuwe plugin of ontwerpwijziging, wat je normale schema ook is. De juiste frequentie is degene die beperkt hoeveel werk je je kunt veroorloven te verliezen.",
+      "q": "Hoe vaak moet ik een back-up van mijn WordPress-site maken?"
+    },
+    {
+      "a": "Een herstelpunt van je host is een momentopname die je host bewaart, en die kan nuttig zijn, maar je hebt er geen controle over en ze gaat mogelijk maar kort terug. Je eigen back-up is een kopie die je zelf beheert, apart opgeslagen, met een schema dat je zelf kiest. Bewaar beide als je kunt, maar vertrouw nooit alleen op de host, omdat momentopnames van de host verloren kunnen gaan, beperkt kunnen zijn of niet beschikbaar kunnen zijn wanneer je ze het hardst nodig hebt.",
+      "q": "Wat is het verschil tussen een back-up en een herstelpunt van mijn host?"
+    },
+    {
+      "a": "Veel hosts bieden back-ups aan, en sommige nemen ze op in het pakket, maar een speciale back-upplugin geeft je meer controle over wat wordt opgeslagen, hoe vaak en waar het wordt opgeslagen. De beste opzet voor de meeste eigenaren is beide: de back-up van de host als vangnet en een pluginback-up in je eigen cloudaccount. Controleer wat je host werkelijk omvat voordat je aanneemt dat je gedekt bent.",
+      "q": "Heb ik een back-upplugin nodig, of kan mijn host het afhandelen?"
+    },
+    {
+      "a": "De enige manier om het te weten is een herstel te testen op een stagingkopie van je site en te controleren dat de pagina's, afbeeldingen en formulieren allemaal werken. Controleer ook elke week dat het back-upbestand bestaat, dat de datum recent is en dat de grootte dicht bij de grootte van je site ligt. Als de back-up veel kleiner is dan de site, of als ze ontbreekt, is er iets mis en moet dat worden hersteld voordat je haar nodig hebt.",
+      "q": "Hoe weet ik of mijn back-up echt werkt?"
+    }
+  ],
+  "heading": "Een WordPress-back-uproutine die elke ondernemer wekelijks zou moeten uitvoeren",
+  "internalLinks": [
+    {
+      "label": "Basisprincipes van WordPress-beveiliging voor ondernemers",
+      "to": "/blog/wordpress-security-basics-business-owners"
+    },
+    {
+      "label": "WordPress-pluginupdates zonder je site te breken",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    }
+  ],
+  "intro": "Een wekelijkse WordPress-back-uproutine duurt enkele minuten en bespaart weken werk. Hier lees je wat je moet opslaan, waar je het bewaart en hoe je test of het werkt.",
+  "keyTakeaways": [
+    "Maak een back-up van zowel je bestanden als je database, omdat een website beide nodig heeft om weer tot leven te komen.",
+    "Bewaar minstens één kopie weg van je webserver, bijvoorbeeld in cloudopslag of op een aparte schijf.",
+    "Voer de back-up wekelijks uit, en altijd vóór updates, ontwerpwijzigingen of nieuwe plugins.",
+    "Test een herstel minstens één keer, zodat je weet dat de back-up werkt voordat je haar nodig hebt.",
+    "Schrijf de routine op en wijs één persoon aan als eigenaar, zodat ze ook in een drukke week plaatsvindt."
+  ],
+  "keywords": [
+    "WordPress backup routine weekly",
+    "how to back up WordPress site",
+    "WordPress backup plugin business owners",
+    "test WordPress restore staging",
+    "Pixel2Tech WordPress maintenance"
+  ],
+  "kind": "article",
+  "nav": "Een WordPress-back-uproutine die elke ondernemer wekelijks zou moeten uitvoeren",
+  "path": "/blog/wordpress-backup-routine-business-owners-weekly",
+  "sections": [
+    {
+      "heading": "Wat een WordPress-back-up moet bevatten",
+      "paragraphs": [
+        "Een wekelijkse WordPress-back-uproutine duurt enkele minuten en bespaart weken werk wanneer er iets misgaat. Een mislukte update, een gehackte plugin of een eenvoudige fout kan een website in seconden offline halen, en zonder recente back-up wordt herstel een herbouw. Deze gids toont wat je moet opslaan, waar je het bewaart en hoe je test of je back-up echt werkt, zodat een slechte dag nooit een verloren website wordt.",
+        "Een volledige WordPress-back-up bestaat uit twee delen: de bestanden en de database. De bestanden omvatten je thema's, je plugins, je uploads en de WordPress-kernbestanden. De database bevat je berichten, je pagina's, je reacties, je instellingen en je gebruikersaccounts. Zonder de bestanden heeft je site geen ontwerp en geen media. Zonder de database heeft ze geen inhoud. Beide zijn nodig, en een back-up die slechts één ervan opslaat, is geen echte back-up.",
+        "De meeste back-upplugins slaan beide delen samen op, wat de eenvoudigste aanpak is voor een ondernemer. Controleer de plugininstellingen om te bevestigen dat beide zijn opgenomen en dat de back-up de uploadsmap dekt waar je afbeeldingen staan. Sommige opzetten sluiten grote mappen standaard uit, wat je media kan achterlaten. Een snelle controle van de back-upgrootte tegenover de grootte van je site onthult meestal een probleem: als de back-up veel kleiner is dan de site, ontbreekt er iets.",
+        "Noteer wat je back-up bevat en waar ze zich bevindt. Als je het herstel ooit aan een ontwikkelaar moet overdragen, bespaart die notitie tijd en voorkomt ze giswerk. Ze moet de gebruikte plugin, het schema, de opslaglocatie en de inloggegevens voor het opslagaccount vermelden, veilig bewaard. Een back-up die je niet kunt vinden of openen is niet beter dan helemaal geen back-up."
+      ]
+    },
+    {
+      "heading": "Waar je je back-ups bewaart",
+      "paragraphs": [
+        "Bewaar je enige back-up nooit op dezelfde server als je website. Als de server uitvalt, wordt gehackt of wordt opgeschort, gaat de back-up mee met de site ten onder. De regel is eenvoudig: bewaar minstens één kopie ergens anders. Cloudopslag is een goede optie voor de meeste kleine bedrijven, omdat ze automatisch is, oudere kopieën bewaart en gescheiden is van je hostingaccount.",
+        "Een gebruikelijke opzet is recente back-ups in de cloud te bewaren en af en toe een kopie op een aparte schijf of in een ander cloudaccount. Een bedrijf kan bijvoorbeeld de laatste vier wekelijkse back-ups in de cloud bewaren en een maandelijkse kopie downloaden naar een externe schijf die op kantoor wordt bewaard. Dit geeft je meerdere kansen op herstel, zelfs als één kopie beschadigd of verouderd is. Houd het aantal kopieën beheersbaar. Vier tot acht recente back-ups is meestal genoeg, en oudere kopieën kunnen volgens een schema worden verwijderd.",
+        "Controleer wie toegang heeft tot de back-ups. Het opslagaccount moet worden beschermd met een sterk wachtwoord en tweefactorauthenticatie, en alleen de mensen die toegang nodig hebben, zouden die moeten hebben. Een back-up bevat een volledige kopie van je website, inclusief klantgegevens, dus behandel haar met dezelfde zorg als de live site. Lees voor meer over het veilig houden van de site zelf [WordPress Security Basics for Business Owners](/blog/wordpress-security-basics-business-owners)."
+      ]
+    },
+    {
+      "heading": "Voer haar wekelijks uit, en altijd vóór een wijziging",
+      "paragraphs": [
+        "Een wekelijks schema werkt voor de meeste bedrijfswebsites. Het is vaak genoeg dat je nooit meer dan een week werk verliest, en licht genoeg dat het geen last wordt. Kies een rustig moment, zoals vroeg op maandagochtend of op zondagavond, en stel de back-up zo in dat ze automatisch wordt uitgevoerd. Een automatisch schema is beter dan een handmatig schema, omdat het ook in een drukke week plaatsvindt.",
+        "Voer altijd een extra back-up uit voordat je een wijziging aanbrengt. Voordat je WordPress, een thema of een plugin bijwerkt, voordat je een nieuwe plugin toevoegt en voordat je het ontwerp of de inhoud in bulk bewerkt, maak je eerst een verse back-up. Als de wijziging iets breekt, kun je binnen enkele minuten herstellen in plaats van uren te besteden aan het ongedaan maken. Deze gewoonte is het waardevolste deel van de routine en kost telkens slechts enkele minuten.",
+        "Zorg ervoor dat de back-up echt is uitgevoerd. Een automatisch schema dat stilletjes mislukt, is een veelvoorkomend probleem, en eigenaren ontdekken het vaak pas wanneer ze de back-up nodig hebben. Controleer eenmaal per week dat er een nieuw back-upbestand bestaat, dat de datum recent is en dat de grootte er normaal uitziet. Veel plugins sturen een e-mail wanneer een back-up is voltooid of mislukt, dus zorg ervoor dat die e-mails iemand bereiken die ze leest. Lees voor een veilige manier om de updates zelf af te handelen [WordPress Plugin Updates Without Breaking Your Site](/blog/wordpress-plugin-updates-safe-routine)."
+      ]
+    },
+    {
+      "heading": "Test een herstel voordat je er een nodig hebt",
+      "paragraphs": [
+        "Een back-up die je nooit hebt getest, is hoop, geen plan. Een herstel testen klinkt technisch, maar het is eenvoudig met de meeste back-upplugins. De gebruikelijke methode is de back-up te herstellen naar een stagingkopie van de site, een privé-testversie die bezoekers niet kunnen zien, en te controleren dat de pagina's, afbeeldingen en formulieren allemaal werken. Je hostingprovider of je ontwikkelaar kan staging instellen als je dat nog niet hebt.",
+        "Test minstens één keer, kort nadat je de routine hebt ingesteld, en opnieuw na elke grote wijziging aan de site. Controleer tijdens de test de startpagina, enkele belangrijke pagina's, het contactformulier en de afbeeldingen. Als er iets ontbreekt, zoek dan uit waarom voordat je de back-up echt nodig hebt. Veelvoorkomende oorzaken zijn een uitgesloten map, een back-up die halverwege stopte, of een opslagaccount dat geen ruimte meer had. Elk daarvan is gemakkelijk op te lossen zodra je ervan weet.",
+        "Houd een kort verslag van de test bij: de datum, wat werd hersteld en of het werkte. Dat verslag is nuttig als je ooit moet bewijzen dat de routine werkt, en het herinnert je eraan wanneer de volgende test moet plaatsvinden. Een test om de paar maanden is genoeg voor de meeste sites, plus een verse test na elke wijziging aan de back-upplugin of de opslagopzet."
+      ]
+    },
+    {
+      "heading": "Schrijf de routine op en wijs een eigenaar aan",
+      "paragraphs": [
+        "Een routine die alleen in het hoofd van één persoon leeft, stopt wanneer die persoon het druk heeft, op vakantie is of het bedrijf verlaat. Schrijf haar op in een kort document: wat wordt geback-upt, hoe vaak, waar de kopieën leven, hoe je controleert dat een back-up is uitgevoerd en hoe je haar herstelt. Bewaar het document waar je team het kan vinden, en bewaar de inloggegevens in een veilige wachtwoordbeheerder, niet in het document zelf.",
+        "Wijs één persoon aan als eigenaar van de routine. Die persoon controleert elke week dat de back-up is uitgevoerd, volgt op als ze is mislukt en voert de hersteltest uit wanneer die moet plaatsvinden. De eigenaar hoeft niet technisch te zijn. Hij moet weten wat hij moet controleren en wie hij moet bellen als er iets mis is. Voor een klein bedrijf kan de eigenaar jijzelf zijn, een teamlid of je webontwikkelaar onder een onderhoudsplan. Wat telt, is dat een specifieke persoon verantwoordelijk is.",
+        "Herzie de routine twee keer per jaar. Controleer dat de opslag nog ruimte heeft, dat de plugin nog wordt ondersteund, dat het schema nog past bij hoe vaak de site verandert en dat de eigenaar nog toegang heeft. Een website die dagelijks wordt bijgewerkt, heeft misschien een dagelijkse in plaats van een wekelijkse back-up nodig, terwijl een site die zelden verandert, het met wekelijks kan doen. Laat het tempo van verandering het tempo van back-ups bepalen en pas de routine aan wanneer het bedrijf verandert."
+      ]
+    }
+  ],
+  "title": "Een wekelijkse WordPress-back-uproutine voor ondernemers",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

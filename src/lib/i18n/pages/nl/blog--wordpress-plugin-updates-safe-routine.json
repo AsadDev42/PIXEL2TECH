@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pluginupdates zijn geen taak om doorheen te haasten. Ze zijn een korte, regelmatige gewoonte die een WordPress-site veilig en werkend houdt. Pixel2Tech onderhoudt WordPress- en Shopify-sites met geplande updateroutines, back-ups en controles, zodat updates het bedrijf beschermen in plaats van het te onderbreken. Als updates riskant aanvoelen op je site, begin dan met de bovenstaande back-up- en batchroutine en houd het logboek bij.",
+    "title": "Houd updates veilig, week na week"
+  },
+  "description": "WordPress-pluginupdates houden je site veilig, maar een gehaaste update kan haar breken. Een veilige wekelijkse routine met back-up, stagingcontrole en terugdraaiplan.",
+  "faqs": [
+    {
+      "a": "Controleer wekelijks voor de meeste sites van kleine bedrijven. Beveiligingsupdates moeten niet wachten op een maandelijkse ronde, maar routine-updates zijn veiliger in een geplande wekelijkse sessie dan in een gehaaste, ad-hoc klik.",
+      "q": "Hoe vaak moeten WordPress-plugins worden bijgewerkt?"
+    },
+    {
+      "a": "Nee, niet op een live site. Werk bij in kleine batches en controleer na elke batch, zodat een probleem kan worden herleid tot een paar plugins in plaats van twintig.",
+      "q": "Moet ik op alles bijwerken klikken?"
+    },
+    {
+      "a": "Blijf kalm, herstel de back-up die vóór die batch is gemaakt en noteer welke batch het probleem heeft veroorzaakt. Onderzoek die plugin dan op zichzelf, of zoek hulp, voordat je haar opnieuw bijwerkt op de live site.",
+      "q": "Wat moet ik doen als een update de site breekt?"
+    },
+    {
+      "a": "Een stagingsite is de veiligste plek om grote updates te testen, maar zelfs zonder een stagingsite verminderen een verse back-up, kleine batches en een rustige updatetijd het risico aanzienlijk.",
+      "q": "Heb ik een stagingsite nodig?"
+    },
+    {
+      "a": "Controleer de acties die klanten uitvoeren, niet alleen of de startpagina laadt. Dien het contactformulier in, zoek naar een echte term, controleer het menu, de knoppen en formulieren op een telefoon en voeg voor een winkel een product toe aan de winkelwagen en bevestig dat betaalopties verschijnen bij het afrekenen. Controleer ook snelheid en uiterlijk op één of twee belangrijke pagina's, omdat een update de stijl kan veranderen of een sectie kan verbergen.",
+      "q": "Wat moet ik controleren na WordPress-pluginupdates?"
+    }
+  ],
+  "heading": "WordPress-pluginupdates zonder je site te breken: een veilige wekelijkse routine",
+  "internalLinks": [
+    {
+      "label": "WordPress-onderhoud: de maandelijkse taken die voorkomen dat kleine problemen downtime worden",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    },
+    {
+      "label": "Vragen over Shopify-afrekenen die klanten stellen voordat ze kopen (en waar je ze beantwoordt)",
+      "to": "/blog/shopify-checkout-questions-before-buy"
+    }
+  ],
+  "intro": "WordPress-pluginupdates houden je site veilig, maar een gehaaste update kan haar breken. Een veilige wekelijkse routine met back-up, stagingcontrole en terugdraaiplan.",
+  "keyTakeaways": [
+    "Werk plugins op een live site nooit bij zonder een verse back-up die je kunt herstellen.",
+    "Werk bij in kleine batches en controleer de site na elke batch, zodat een probleem gemakkelijk te traceren is.",
+    "Lees de updatenotities voor grote wijzigingen en stel updates uit die veranderen hoe een plugin werkt.",
+    "Test formulieren, afrekenen, zoeken en mobiele pagina's na elke updateronde.",
+    "Houd een eenvoudig updatelogboek bij, zodat de volgende persoon weet wat er veranderde en wanneer."
+  ],
+  "keywords": [
+    "WordPress plugin updates",
+    "WordPress maintenance",
+    "safe update routine",
+    "WordPress security",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "WordPress-pluginupdates zonder je site te breken: een veilige wekelijkse routine",
+  "path": "/blog/wordpress-plugin-updates-safe-routine",
+  "sections": [
+    {
+      "heading": "Begin met een back-up die je echt hebt getest",
+      "paragraphs": [
+        "WordPress-pluginupdates zijn gemakkelijk te negeren en gemakkelijk te haasten, en beide gewoonten veroorzaken problemen. Negeer ze en je site verzamelt bekende beveiligingsproblemen. Haast ze, door op een drukke ochtend op een live site op alles bijwerken te klikken, en één incompatibele plugin kan een formulier, een afrekening of een hele pagina breken. Een korte wekelijkse routine verwijdert het grootste deel van dat risico. Het kost minder tijd dan het herstellen van een kapotte site en houdt beveiliging, snelheid en stabiliteit in balans.",
+        "Een back-up die je nooit hebt hersteld, is hoop, geen vangnet. Maak vóór elke updateronde een volledige back-up die bestanden en de database omvat, en bewaar haar ergens gescheiden van de site zelf. Als je hosting- of back-uptool een herstel met één klik biedt, bevestig dan dat de hersteloptie beschikbaar is en dat je weet waar ze is. Deze stap duurt minuten, en het is de stap die een slechte update van een crisis in een korte vertraging verandert.",
+        "Noteer ook de huidige staat van de site voordat je iets verandert. Open de startpagina, een dienstenpagina, het contactformulier en, voor een winkel, een afrekentest, en bevestig dat ze werken. Een snelle notitie, zoals formulieren werken om 10:00 uur, geeft je een duidelijke vergelijking na de updates."
+      ]
+    },
+    {
+      "heading": "Werk bij in kleine batches, niet alles tegelijk",
+      "paragraphs": [
+        "Twintig plugins tegelijk bijwerken maakt het vinden van fouten bijna onmogelijk. Als er iets breekt, weet je niet welke update het heeft veroorzaakt. Werk in plaats daarvan bij in kleine batches, bijvoorbeeld drie tot vijf plugins tegelijk, te beginnen met de minst kritieke. Laad na elke batch de belangrijkste pagina's opnieuw en test de hoofdacties: een formulierindiening, een zoekopdracht, een menu op een telefoon en een afrekenstap als je online verkoopt.",
+        "Als een batch een probleem veroorzaakt, hoef je alleen die paar plugins te controleren. Draai die batch terug, herstel indien nodig en onderzoek die ene plugin, in plaats van een hele ochtend aan updates ongedaan te maken. De extra paar minuten controle besparen uren giswerk."
+      ]
+    },
+    {
+      "heading": "Lees de notities, vooral voor grote updates",
+      "paragraphs": [
+        "Niet elke update is hetzelfde. Een kleine beveiligings- of bugfixupdate is meestal veilig om snel toe te passen. Een grote versie-update, waarbij het eerste nummer verandert, kan instellingen veranderen, functies verwijderen of een nieuwere versie van WordPress of PHP vereisen. Lees de updatenotities voor grote updates voordat je ze toepast en controleer of de pluginauteur brekende wijzigingen of vereiste stappen vermeldt.",
+        "Als een grote update een functie verandert waarvan je site afhankelijk is, stel haar dan uit totdat je tijd hebt om haar goed te testen, idealiter op een stagingkopie van de site. Een stagingkopie is een privékopie waar je dingen veilig kunt breken. Als je geen staging hebt, werk dan ten minste bij op een rustig moment, met een verse back-up klaar, en vermijd bijwerken vlak vóór een campagne, een uitverkoop of een drukke periode."
+      ]
+    },
+    {
+      "heading": "Controleer wat klanten echt gebruiken, na elke ronde",
+      "paragraphs": [
+        "Controleer na de updates niet alleen of de startpagina laadt. Controleer de acties die klanten uitvoeren. Dien het contactformulier in en bevestig dat het bevestigingsbericht verschijnt. Zoek op de site naar een echte term die een klant zou gebruiken. Open de site op een telefoon en controleer het menu, de knoppen en formulieren. Voeg voor een winkel een product toe aan de winkelwagen, bereik de afrekenpagina en bevestig dat betaalopties verschijnen zoals verwacht.",
+        "Controleer ook snelheid en uiterlijk op één of twee belangrijke pagina's. Een pluginupdate kan de stijl veranderen, een pagina vertragen of een sectie verbergen die vroeger zichtbaar was. Deze wijzigingen in dezelfde sessie opvangen, terwijl het updatelogboek nog vers is, maakt ze veel gemakkelijker op te lossen dan ze dagen later te ontdekken via een klacht van een klant."
+      ]
+    },
+    {
+      "heading": "Houd een eenvoudig logboek bij en verwijder wat je niet meer gebruikt",
+      "paragraphs": [
+        "Een logboek van één regel per updateronde is genoeg: de datum, de bijgewerkte plugins en elk gevonden probleem en hoe het werd opgelost. Deel dat logboek met iedereen die de site beheert, zodat de volgende update niet dezelfde fout herhaalt. Na verloop van tijd toont het logboek ook welke plugins soepel bijwerken en welke herhaaldelijk problemen veroorzaken, wat nuttig is bij het beslissen of je een plugin behoudt, vervangt of verwijdert.",
+        "Kijk tijdens de routine naar plugins die je niet meer gebruikt. Ongebruikte plugins moeten worden gedeactiveerd en verwijderd, niet geïnstalleerd en verouderd worden gelaten, omdat ze nog steeds risico toevoegen. Een kleinere set goed onderhouden plugins is gemakkelijker bij te werken, gemakkelijker te beveiligen en gemakkelijker op te lossen dan een lange lijst half vergeten tools."
+      ]
+    }
+  ],
+  "title": "WordPress-pluginupdates: een veilige wekelijkse routine",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
