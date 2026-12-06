@@ -1,0 +1,322 @@
+{
+  "cta": {
+    "body": "Envíanos tu sitio actual y lo que quieres que corrija el rediseño. Mapearemos las partidas que necesita tu proyecto, marcaremos las que puedes omitir y te mostraremos dónde está el riesgo presupuestario.",
+    "title": "¿Quieres un presupuesto por partidas antes de pedir cotizaciones?"
+  },
+  "description": "Las cotizaciones de rediseño para el mismo sitio pueden variar varias veces. Consulta cada partida, qué impulsa el precio y cómo presupuestar antes de pedir cotizaciones.",
+  "faqs": [
+    {
+      "a": "Debería costar lo que requiere su alcance, y por eso una sola cifra no resulta útil. Enumera las partidas que necesitas (descubrimiento, diseño, desarrollo, contenido, integraciones, migración SEO, accesibilidad, pruebas y lanzamiento), anota cuáles se basan en plantilla o son personalizadas, y pide a los proveedores que pongan precio a cada una. Las cotizaciones elaboradas sobre el mismo alcance escrito se vuelven comparables, y puedes ver qué recortar o aplazar.",
+      "q": "¿Cuánto debería costar el rediseño del sitio web de una pequeña empresa?"
+    },
+    {
+      "a": "El plazo depende sobre todo del alcance y de la rapidez con la que lleguen el contenido y las aprobaciones. El diseño y la construcción suelen avanzar más rápido que la redacción, la fotografía y los comentarios de las partes interesadas. Tras el lanzamiento, dale tiempo a los motores de búsqueda para ponerse al día: Google indica que la mayoría de las páginas de un sitio pequeño o mediano pueden tardar unas semanas en pasar a sus nuevas URL, y los sitios más grandes tardan más.",
+      "q": "¿Cuánto tiempo lleva el rediseño de un sitio web?"
+    },
+    {
+      "a": "Un rediseño en la misma plataforma suele ser más barato, porque el alojamiento, la configuración del CMS y gran parte de la estructura del contenido se mantienen. Una reconstrucción añade un cambio de plataforma, migración de datos y una migración SEO completa. Reconstruye cuando la plataforma en sí es el problema, por ejemplo cuando cada edición necesita un desarrollador o el sitio no puede cumplir tus necesidades de velocidad o seguridad.",
+      "q": "¿Es más barato rediseñar o reconstruir un sitio web desde cero?"
+    },
+    {
+      "a": "Puede serlo, pero no tiene por qué. Google señala que los sitios pueden experimentar fluctuaciones en el posicionamiento mientras vuelve a rastrearlos e indexarlos tras cambios importantes. Las pérdidas duraderas suelen venir de URL antiguas que no se redirigieron, contenido que se eliminó, etiquetas noindex olvidadas o páginas más lentas. Asigna cada URL antigua a su página nueva más cercana con una redirección permanente y mantén las redirecciones durante al menos un año.",
+      "q": "¿Un rediseño del sitio web perjudica el SEO?"
+    },
+    {
+      "a": "Planifica el alojamiento o la suscripción a la plataforma, la renovación del dominio, las licencias de temas o plugins premium, el mantenimiento y las actualizaciones de seguridad, las copias de seguridad y el mantenimiento de la analítica. Muchas empresas también presupuestan nuevas páginas, actualizaciones de contenido y revisiones periódicas de accesibilidad y velocidad. Pide a cada proveedor que los enumere por separado del precio de construcción para poder compararlos año tras año.",
+      "q": "¿Qué costes continuos vienen después de un rediseño?"
+    }
+  ],
+  "heading": "Coste del rediseño de un sitio web para pequeñas empresas: presupuesto partida a partida",
+  "internalLinks": [
+    {
+      "label": "Cómo comparar cotizaciones de desarrollo web",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    {
+      "label": "Lista de verificación de propiedad del sitio web",
+      "to": "/blog/website-ownership-checklist"
+    },
+    {
+      "label": "¿El tráfico cayó tras un rediseño?",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "WordPress vs. Webflow vs. Squarespace para empresas de servicios",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    { "label": "Servicios de desarrollo web", "to": "/services/website-development" }
+  ],
+  "intro": "Lo que cuesta el rediseño del sitio web de una pequeña empresa, partida a partida: diseño, construcción, contenido, migración SEO y accesibilidad, además de una hoja de trabajo para completar antes de pedir cotizaciones.",
+  "keyTakeaways": [
+    "Un rediseño cuesta la suma de sus partidas: descubrimiento, diseño, desarrollo, integraciones, contenido, migración SEO, accesibilidad, pruebas y lanzamiento. Las cotizaciones difieren sobre todo porque suponen partidas distintas.",
+    "Plantilla frente a diseño personalizado, el número de plantillas de página únicas, las integraciones y quién escribe el contenido mueven el presupuesto más que el número de páginas.",
+    "Presupuesta un mapa de URL con redirecciones permanentes (Google recomienda mantener las redirecciones, en general, al menos un año) y comprobaciones WCAG 2.2 AA. Ambas cosas cuestan menos durante la construcción que después.",
+    "El alojamiento, las licencias, el mantenimiento y la analítica siguen costando dinero tras el lanzamiento, así que pide a cada proveedor que enumere los costes recurrentes por separado de la construcción.",
+    "El BLS indica una paga mediana de 2025 de $47.85 por hora para desarrolladores web y diseñadores digitales. Las tarifas de las agencias están por encima de los salarios porque cubren gastos generales, así que compara las horas estimadas y el alcance, no solo las tarifas."
+  ],
+  "keywords": [
+    "website redesign cost small business",
+    "how much does a website redesign cost",
+    "website redesign pricing",
+    "website redesign budget",
+    "cost to redesign a wordpress website",
+    "small business website redesign cost 2026"
+  ],
+  "kind": "article",
+  "nav": "Coste del rediseño web",
+  "path": "/blog/website-redesign-cost-small-business",
+  "sections": [
+    {
+      "definition": "El rediseño del sitio web de una pequeña empresa cuesta la suma de sus partidas: descubrimiento, diseño, desarrollo, contenido, migración SEO, accesibilidad, pruebas y lanzamiento. Una renovación con plantilla de un sitio pequeño se sitúa en el extremo inferior; el diseño personalizado en muchos tipos de página, con integraciones y textos nuevos, cuesta varias veces más. Presupuesta por alcance, no por una cifra llamativa.",
+      "heading": "¿Cuánto cuesta el rediseño del sitio web de una pequeña empresa?",
+      "paragraphs": [
+        "Si ya has reunido algunos precios, probablemente habrás notado que no coinciden. Los rangos de precios publicados en internet tampoco coinciden, y la mayoría no dice de dónde salen sus cifras.",
+        "Eso se debe a que «rediseño de sitio web» puede significar una nueva paleta de colores en las mismas 12 páginas, o una plataforma nueva, textos nuevos y 60 páginas reconstruidas. Ambos son rediseños. No son el mismo proyecto y nunca tendrán el mismo precio.",
+        "El paso útil es dejar de preguntar cuánto cuesta un rediseño y empezar a enumerar qué incluye el tuyo. Una vez que cada partida está sobre el papel, puedes ponerle precio, recortarla o aplazarla, y cada cotización que recibas puede comprobarse contra la misma lista.",
+        "Esta guía recorre esas partidas, los factores que las mueven, los costes recurrentes que llegan tras el lanzamiento y una hoja de trabajo para completar antes de contactar con cualquier agencia."
+      ]
+    },
+    {
+      "definition": "Toda cotización de rediseño se construye a partir del mismo conjunto de fases, se indiquen o no. Una cotización que omite una no la ha hecho gratuita; te la ha trasladado a ti.",
+      "heading": "Las partidas de un presupuesto de rediseño",
+      "paragraphs": [
+        "Esto es lo que cubre cada fase y lo que la encarece. Usa la tabla para decidir qué partidas necesita tu proyecto y detectar las que un proveedor puede haber omitido discretamente."
+      ],
+      "table": {
+        "caption": "Partidas del rediseño y qué determina su coste",
+        "headers": ["Partida", "Qué cubre", "Qué eleva el coste"],
+        "rows": [
+          [
+            "Descubrimiento y planificación",
+            "Objetivos, audiencia, revisión de analítica, mapa del sitio, requisitos técnicos",
+            "Muchas partes interesadas, objetivos poco claros, una decisión de plataforma aún abierta"
+          ],
+          [
+            "Arquitectura de la información",
+            "Jerarquía de páginas, navegación, estructura de URL, modelo de contenido",
+            "Decenas de páginas de servicios o ubicaciones, varias audiencias"
+          ],
+          [
+            "Diseño",
+            "Plantillas de página, componentes, diseños móviles, sistema de diseño",
+            "Diseño personalizado en lugar de un tema, muchas plantillas únicas, varias rondas de revisión"
+          ],
+          [
+            "Desarrollo",
+            "Construcción de plantillas, configuración del CMS, formularios, comportamiento adaptable",
+            "Funcionalidad personalizada, animación, filtrado o búsqueda complejos"
+          ],
+          [
+            "Integraciones",
+            "CRM, reservas, pagos, chat, seguimiento de llamadas, marketing por correo electrónico",
+            "Sincronización de datos bidireccional, trabajo personalizado con API, sistemas antiguos"
+          ],
+          [
+            "Contenido",
+            "Redacción, edición, fotografía, vídeo, traslado de páginas existentes",
+            "Textos nuevos para cada página, fotografía original, un blog grande que migrar"
+          ],
+          [
+            "Migración SEO",
+            "Mapa de URL, redirecciones 301, títulos y metadatos, datos estructurados, mapa del sitio XML",
+            "Sitios grandes, URL modificadas, un cambio de plataforma"
+          ],
+          [
+            "Accesibilidad",
+            "Comprobaciones WCAG durante el diseño y la construcción, pruebas con teclado y lector de pantalla",
+            "Formularios complejos, vídeos que necesitan subtítulos, muchos PDF"
+          ],
+          [
+            "Control de calidad y lanzamiento",
+            "Pruebas en navegadores y dispositivos, pruebas de formularios, comprobaciones de analítica, puesta en marcha",
+            "Muchas plantillas e integraciones que probar, una ventana de lanzamiento ajustada"
+          ],
+          [
+            "Formación y entrega",
+            "Formación de editores, documentación, traspaso de cuentas",
+            "Varios editores, flujos de edición personalizados"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Cuatro factores mueven el presupuesto de un rediseño más que cualquier otra cosa: plantilla frente a diseño personalizado, el número de plantillas de página únicas, las integraciones y quién produce el contenido.",
+      "heading": "¿Qué cambia más el precio?",
+      "paragraphs": [
+        "El número de páginas recibe la mayor atención en las solicitudes de cotización, pero rara vez es el factor principal por sí solo. Estos cuatro sí lo son, y cambiar de plataforma añade un quinto."
+      ],
+      "subsections": [
+        {
+          "heading": "Plantilla o diseño personalizado",
+          "paragraphs": [
+            "Un tema o plantilla premium te da un diseño probado y reduce las horas de diseño. La contrapartida es que tu sitio comparte estructura con otras empresas, y forzar un tema mucho más allá de sus valores predeterminados puede costar más que diseñar desde cero.",
+            "El diseño personalizado tiene sentido cuando tu servicio es difícil de explicar con diseños estándar, cuando parecer diferente importa a tus compradores o cuando necesitas tipos de página que el tema no tiene."
+          ]
+        },
+        {
+          "heading": "Las plantillas únicas importan más que el número de páginas",
+          "paragraphs": [
+            "Cuarenta páginas de servicios que comparten una plantilla cuestan mucho menos de construir que diez páginas que necesitan cada una su propio diseño. Cuando cuentes páginas para una cotización, cuenta también las plantillas: inicio, servicio, ubicación, biografía del equipo, entrada de blog, contacto y página de destino de campaña."
+          ]
+        },
+        {
+          "heading": "Integraciones",
+          "paragraphs": [
+            "Insertar un widget de reservas es rápido. Enviar los formularios a un CRM con el origen del cliente potencial, el tipo de servicio y la ubicación correctamente asignados requiere desarrollo y pruebas reales. Enumera cada sistema con el que el sitio debe comunicarse y di si los datos solo necesitan fluir en un sentido."
+          ]
+        },
+        {
+          "heading": "Volumen de contenido y quién lo escribe",
+          "paragraphs": [
+            "El contenido es la partida que más a menudo falta en las cotizaciones y la razón más común de que los lanzamientos se retrasen. Si la agencia escribe los textos, espera una partida real para ello. Si los escribes tú, pon una fecha para cuando estarán listos, porque un diseño terminado sin textos no puede lanzarse.",
+            "El contenido existente también tiene un coste. Trasladar 200 entradas de blog desde un CMS antiguo, limpiar su formato y revisar sus imágenes es un trabajo en sí mismo, aunque nadie reescriba ni una palabra."
+          ]
+        },
+        {
+          "heading": "Un cambio de plataforma añade una capa",
+          "paragraphs": [
+            "Quedarte en tu plataforma actual mantiene el alojamiento, la configuración del CMS y gran parte de la estructura del contenido. Cambiar de plataforma añade migración de datos, un mapa completo de redirecciones, nueva formación para tus editores y nuevos costes recurrentes. Cambia cuando la plataforma en sí es lo que te frena, no porque una nueva esté de moda, y presupuesta la migración como su propia partida."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "El trabajo de accesibilidad cuesta menos cuando se diseña dentro de las plantillas, porque una corrección hecha una vez en una plantilla se traslada a cada página construida a partir de ella.",
+      "heading": "Presupuesta la accesibilidad ahora, no tras una carta de reclamación",
+      "paragraphs": [
+        "La guía de marzo de 2022 del Departamento de Justicia sobre accesibilidad web dice que los requisitos de la ADA se aplican a todos los bienes y servicios que las empresas abiertas al público ofrecen, incluidos los ofrecidos en la web. La misma guía dice que el Departamento no tiene una normativa que establezca estándares técnicos detallados para estas empresas, y que pueden elegir cómo hacer accesibles sus ofertas en línea.",
+        "En la práctica, la mayoría de los equipos usa las Pautas de Accesibilidad al Contenido Web como objetivo. La versión actual, WCAG 2.2, es una Recomendación del W3C con fecha de 12 de diciembre de 2024, y el contenido que cumple 2.2 también cumple 2.1 y 2.0. El nivel AA es el objetivo habitual para un sitio empresarial.",
+        "Incluye estas comprobaciones en las partidas de diseño y construcción para que no sean una ocurrencia tardía: contraste de texto de al menos 4.5:1 para texto de tamaño normal, foco de teclado visible, campos de formulario etiquetados con mensajes de error claros, texto alternativo en imágenes significativas, subtítulos en vídeo y objetivos táctiles de al menos 24 por 24 píxeles CSS (WCAG 2.2 enumera algunas excepciones).",
+        "La lógica presupuestaria es sencilla. Si el contraste, los estilos de foco y las etiquetas de los formularios están bien en la biblioteca de componentes, cada página nueva los hereda. Si se corrigen tras el lanzamiento, alguien tiene que encontrar y corregir cada caso y luego volver a probar, y los mismos problemas vuelven cada vez que un editor construye una página a partir de un patrón antiguo.",
+        "Pide a los proveedores que indiquen en la propuesta el objetivo de accesibilidad y cómo lo prueban: solo un escaneo automatizado, o también comprobaciones manuales con teclado y lector de pantalla en las plantillas clave. La respuesta te dice si la partida es real."
+      ]
+    },
+    {
+      "bullets": [
+        "Alojamiento o suscripción a la plataforma, facturados mensual o anualmente. Los precios de los planes cambian a menudo, así que consulta la página de precios del propio proveedor antes de comprometerte.",
+        "Renovación del dominio y, si los usas, proveedores separados de DNS o correo electrónico.",
+        "Licencias premium de temas, plugins o aplicaciones, que a menudo se renuevan anualmente y dejan de recibir actualizaciones cuando caducan.",
+        "Mantenimiento: actualizaciones del núcleo y de los plugins, copias de seguridad, supervisión del tiempo de actividad y parches de seguridad.",
+        "Analítica y seguimiento de conversiones, incluidas las correcciones cuando cambian formularios o etiquetas.",
+        "Nuevas páginas y actualizaciones de contenido tras el lanzamiento, si tu propio equipo no las va a hacer.",
+        "Revisiones periódicas de accesibilidad y velocidad a medida que se añade contenido nuevo."
+      ],
+      "definition": "Un rediseño tiene un coste de construcción único y un coste de funcionamiento anual. Las cotizaciones suelen mostrar el primero y dejar el segundo para que lo descubras tú.",
+      "heading": "Costes ocultos y recurrentes tras el lanzamiento",
+      "paragraphs": [
+        "Pide a cada proveedor que enumere las partidas recurrentes por separado para poder presupuestarlas por año. Las habituales son:"
+      ]
+    },
+    {
+      "definition": "Divide una cotización en horas, contrasta esas horas con el alcance y usa los datos salariales del Bureau of Labor Statistics para entender cuánto cuesta el trabajo que hay detrás del precio.",
+      "heading": "¿Cómo puedes contrastar una cotización con los datos laborales de EE. UU.?",
+      "paragraphs": [
+        "El Bureau of Labor Statistics de EE. UU. informa de un [salario anual mediano de mayo de 2025](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) de $92,650 para desarrolladores web y $104,000 para diseñadores de interfaces web y digitales. Para ambas ocupaciones combinadas, indica una paga mediana de 2025 de $99,520 al año, o $47.85 por hora.",
+        "Esos son salarios de empleados, no tarifas de agencia. El precio por hora de una agencia también tiene que cubrir prestaciones, software, costes de oficina, gestión de proyectos, tiempo de ventas, horas que no se pueden facturar y beneficios. La tarifa de una agencia estadounidense normalmente estará muy por encima del salario mediano, y eso no es señal de sobreprecio.",
+        "Aritmética ilustrativa: si una propuesta estima 120 horas de diseño y desarrollo, 120 horas a la mediana de $47.85 suman unos $5,742 solo en salarios, antes de cualquier gasto general. Una cotización de un equipo con sede en EE. UU. muy por debajo de eso para el mismo alcance supone menos horas, se apoya mucho en una plantilla o está omitiendo partidas.",
+        "Los estudios fuera de EE. UU. pueden ofrecer precios más bajos porque sus costes laborales difieren, así que, entre países, compara horas y alcance en lugar de tarifas. En cualquier caso, pide a cada proveedor las horas estimadas por fase. No necesitas auditar su tarifa; necesitas ver si las horas coinciden con el trabajo."
+      ]
+    },
+    {
+      "definition": "Una renovación cambia el aspecto del sitio, un rediseño cambia cómo está organizado y lo que dice, y una reconstrucción cambia sobre qué funciona.",
+      "heading": "Rediseño, renovación o reconstrucción: ¿qué alcance necesitas?",
+      "paragraphs": [
+        "Elige el alcance más pequeño que resuelva el problema real. Si los clientes potenciales bajan porque el formulario de contacto está enterrado, una renovación con una mejor estructura de página puede bastar. Si tu equipo no puede editar el sitio sin un desarrollador, probablemente estés ante una reconstrucción."
+      ],
+      "table": {
+        "caption": "Elegir el alcance",
+        "headers": ["Alcance", "Qué cambia", "Encaja cuando", "Presupuesto y riesgo"],
+        "rows": [
+          [
+            "Renovación",
+            "Estilo visual, tipografías, colores, algunos diseños; misma plataforma, páginas y URL",
+            "La estructura y el contenido aún funcionan, el sitio solo parece anticuado",
+            "Coste más bajo; poco riesgo SEO si las URL se mantienen"
+          ],
+          [
+            "Rediseño",
+            "Navegación, estructura de páginas, plantillas y textos, a menudo en la misma plataforma",
+            "Los visitantes no encuentran los servicios, el mensaje no acierta, las páginas no convierten",
+            "Coste intermedio; necesita un mapa de URL si las páginas se mueven o se fusionan"
+          ],
+          [
+            "Reconstrucción",
+            "Plataforma o base de código, más todo lo de un rediseño",
+            "La plataforma te limita, el sitio es lento o inseguro, o editar es una molestia",
+            "Coste más alto; necesita una migración SEO y de datos completa"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Objetivo: la cifra o dos cifras que el nuevo sitio debería mover, como llamadas, clientes potenciales por formulario o reservas.",
+        "Alcance: renovación, rediseño o reconstrucción.",
+        "Plataforma: mantener la actual, cambiar o pedir una recomendación.",
+        "Plantillas: qué plantillas de página únicas necesitas y el número total de páginas.",
+        "Contenido: quién lo escribe, quién aporta las fotos y la fecha en que estará listo.",
+        "Integraciones: CRM, reservas, pagos, chat, seguimiento de llamadas, marketing por correo electrónico.",
+        "Formularios: cuántos, qué campos y adónde van los envíos.",
+        "Accesibilidad: WCAG 2.2 nivel AA, a menos que tengas un motivo para elegir otra cosa.",
+        "SEO: una lista de las URL actuales, las principales páginas de destino de Search Console y las páginas a las que enlazan otros sitios.",
+        "Analítica: qué conversiones deben registrarse desde el día del lanzamiento.",
+        "Propiedad: dominio, alojamiento, cuentas de la plataforma y derechos sobre el código a nombre de tu empresa.",
+        "Soporte: quién actualiza el sitio tras el lanzamiento y con qué frecuencia.",
+        "Rango de presupuesto y fecha de lanzamiento, incluidos los plazos inamovibles."
+      ],
+      "definition": "Responde a estas preguntas antes de contactar con nadie. Las respuestas se convierten en tu briefing, y el briefing es lo que hace comparables las cotizaciones.",
+      "heading": "Una hoja de trabajo de presupuesto para completar antes de pedir cotizaciones",
+      "paragraphs": [
+        "Cuando lleguen las ofertas, usa nuestra guía para [comparar cotizaciones de desarrollo web](/blog/compare-website-development-quotes) y alinearlas con esta hoja de trabajo."
+      ]
+    },
+    {
+      "bullets": [
+        "Sin plan de redirecciones ni mapa de URL. La guía de Google sobre traslado de sitios dice que hay que asignar las URL antiguas a las nuevas y mantener las redirecciones el mayor tiempo posible, en general al menos un año. Nuestra guía sobre [caídas de tráfico tras un rediseño](/blog/website-traffic-drop-after-redesign) muestra qué pasa cuando se salta este paso.",
+        "Sin partida de migración de contenido, o un vago «el cliente aporta el contenido» sin ayuda para trasladarlo.",
+        "Sin mención de la accesibilidad, ni de pruebas en teléfonos y navegadores reales.",
+        "Alojamiento, dominio o licencias de temas registrados a nombre de la agencia.",
+        "Sin cláusulas de propiedad o propiedad intelectual en el contrato.",
+        "«Revisiones ilimitadas», que suele significar revisiones indefinidas.",
+        "Un precio fijo sin alcance escrito, de modo que cada pregunta se convierte en una solicitud de cambio."
+      ],
+      "callout": {
+        "body": "Antes de poner precio a un rediseño, exporta cada URL que actualmente recibe clics de búsqueda o tiene enlaces desde otros sitios, y presupuesta el mapa de redirecciones como su propia partida. Suele ser una partida pequeña, y es la que decide si el sitio nuevo conserva el tráfico del antiguo. Si un proveedor no puede mostrarte esa partida, pídela antes de firmar.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Una cotización baja solo es un problema cuando el ahorro procede de trabajo que necesitarás de todos modos.",
+      "heading": "Señales de alarma en una cotización barata",
+      "paragraphs": [
+        "Busca estas lagunas antes de decidir que un precio más bajo es una mejor oferta:"
+      ]
+    },
+    {
+      "heading": "Lo que deberías poseer al final del proyecto",
+      "paragraphs": [
+        "Cuando se pague la factura final, deberías tener acceso de administrador al registrador del dominio, la cuenta de alojamiento o plataforma, el CMS, la analítica, Search Console y cada herramienta conectada, además de los archivos de diseño y una cesión escrita de los derechos sobre el diseño y el código personalizados. Nuestra [lista de verificación de propiedad del sitio web](/blog/website-ownership-checklist) enumera cada cuenta y el rol que necesitas en ella.",
+        "El equipo de [desarrollo web](/services/website-development) de Pixel2Tech define el alcance de los rediseños así, partida a partida. Si prefieres llevar el proceso tú mismo, la hoja de trabajo anterior basta para obtener cotizaciones coherentes de cualquier agencia."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm",
+      "label": "U.S. Bureau of Labor Statistics: Web Developers and Digital Designers"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central: traslados de sitio con cambios de URL"
+    },
+    {
+      "href": "https://www.ada.gov/resources/web-guidance/",
+      "label": "ADA.gov: Guidance on Web Accessibility and the ADA"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2"
+    }
+  ],
+  "title": "Coste del rediseño web para pequeñas empresas: guía de presupuesto 2026",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

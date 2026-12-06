@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech bouwt en onderhoudt WordPress-websites voor dienstverlenende bedrijven, inclusief de beveiligingsinstellingen, update-routine en back-ups die ze draaiende houden. Als je site dit jaar nog geen beveiligingscontrole heeft gehad, is een WordPress-review een praktische plek om te beginnen.",
+    "title": "Houd je WordPress-site veilig en draaiende"
+  },
+  "description": "WordPress-beveiliging voor ondernemers heeft geen specialist nodig. Een checklist van een uur voor inloggen, updates, back-ups en de instellingen die de meeste aanvallen stoppen.",
+  "faqs": [
+    {
+      "a": "Nee. WordPress draait een groot deel van de zakelijke websites, en de kernsoftware wordt regelmatig onderhouden en gepatcht. De meeste problemen komen door zwakke inloggegevens, oude plugins en ontbrekende updates, allemaal dingen die een ondernemer kan beheersen.",
+      "q": "Is WordPress zelf onveilig voor een zakelijke website?"
+    },
+    {
+      "a": "Niet voor de basis. Een gratis, betrouwbare beveiligingsplugin dekt inlogbescherming, bestandsmeldingen en scannen. Betaalde versies voegen gemak en ondersteuning toe, wat de moeite waard is als niemand in het team de gratis versie regelmatig zal controleren.",
+      "q": "Hebben we een betaalde beveiligingsplugin nodig?"
+    },
+    {
+      "a": "Minstens wekelijks voor een brochurewebsite, en dagelijks voor een site die vaak bestellingen, boekingen of nieuwe content krijgt. De juiste frequentie is die waarbij het verliezen van een dag aan wijzigingen acceptabel is voor het bedrijf.",
+      "q": "Hoe vaak moeten back-ups draaien?"
+    },
+    {
+      "a": "Wijzig elk wachtwoord, haal de site offline of in onderhoudsmodus, herstel vanaf de meest recente schone back-up en update alles voordat je weer live gaat. Zoek daarna uit hoe de aanvaller binnenkwam, anders gebeurt het opnieuw.",
+      "q": "Wat moeten we als eerste doen als de site is gehackt?"
+    },
+    {
+      "a": "Begin met inloggen: lange, unieke wachtwoorden, geen gebruikersnaam \"admin\", tweefactorauthenticatie en geen oude accounts. Update vervolgens wekelijks de kern, het thema en de plugins, eerst een back-up, en verwijder wat je niet gebruikt. Bewaar een back-up die je hebt getest, beperk inlogpogingen en controleer de site maandelijks op wijzigingen die je niet zelf hebt aangebracht. Deze basisprincipes kosten ongeveer een uur en stoppen de meeste geautomatiseerde aanvallen.",
+      "q": "Wat zijn de belangrijkste basisprincipes van WordPress-beveiliging voor een ondernemer?"
+    }
+  ],
+  "heading": "Basisprincipes van WordPress-beveiliging voor ondernemers: een checklist van een uur",
+  "internalLinks": [
+    {
+      "label": "WordPress-plugin-updates zonder je site te breken: een veilige wekelijkse routine",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WordPress-onderhoud: de maandelijkse taken die voorkomen dat kleine problemen downtime worden",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "WordPress-beveiliging voor ondernemers heeft geen specialist nodig. Een checklist van een uur over inloggen, updates, back-ups en de instellingen die de meeste aanvallen stoppen.",
+  "keyTakeaways": [
+    "De meeste WordPress-aanvallen zijn geautomatiseerde scans, geen gerichte hacking, dus basisverdedigingen stoppen de meeste ervan.",
+    "Sterke, unieke inloggegevens en tweefactorauthenticatie zijn belangrijker dan welke beveiligingsplugin dan ook.",
+    "Updates zijn beveiligingswerk: voer ze wekelijks uit, eerst een back-up, en verwijder wat je niet gebruikt.",
+    "Een back-up die je hebt getest, is het verschil tussen een slechte dag en een verloren website.",
+    "Beperk inlogpogingen, verberg de inlogpagina en controleer de site maandelijks op wijzigingen die je niet zelf hebt aangebracht."
+  ],
+  "keywords": [
+    "WordPress security basics",
+    "WordPress security checklist",
+    "secure WordPress site",
+    "business WordPress security",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Basisprincipes van WordPress-beveiliging voor ondernemers: een checklist van een uur",
+  "path": "/blog/wordpress-security-basics-business-owners",
+  "sections": [
+    {
+      "heading": "Herstel eerst de inloggegevens, want daar beginnen aanvallen",
+      "paragraphs": [
+        "De meeste WordPress-sites worden niet gehackt door een bekwame aanvaller die ze persoonlijk viseert. Ze worden gevonden door geautomatiseerde scans die zoeken naar zwakke inloggegevens, oude plugins en ontbrekende updates. Dat is goed nieuws voor een ondernemer, want de oplossingen zijn eenvoudig en kosten ongeveer een uur. Deze checklist behandelt de basisprincipes die de meeste aanvallen stoppen, in de volgorde die het belangrijkst is.",
+        "De inlogpagina is het meest aangevallen deel van een WordPress-site. Begin daar. Elk gebruikersaccount moet een lang, uniek wachtwoord hebben, opgeslagen in een wachtwoordbeheerder in plaats van opgeschreven of hergebruikt van een andere dienst. De beheerdersgebruikersnaam mag nooit \"admin\" zijn, want dat is de eerste naam die elke geautomatiseerde scan probeert. Maak een nieuw beheerdersaccount aan met een minder voor de hand liggende gebruikersnaam en verwijder vervolgens het oude \"admin\"-account, waarbij je de inhoud ervan naar het nieuwe verplaatst.",
+        "Schakel tweefactorauthenticatie in voor elk account dat kan publiceren of instellingen kan wijzigen. De meeste beveiligingsplugins bieden het aan, en het instellen duurt een paar minuten. Met tweefactorauthenticatie aan is een gestolen wachtwoord alleen niet genoeg om binnen te komen, wat de meest voorkomende weg naar een site afsluit. Verwijder ook oude accounts. Een voormalige werknemer of freelancer wiens account nog werkt, is een deur die je vergeten bent op slot te doen."
+      ]
+    },
+    {
+      "heading": "Update alles en verwijder wat je niet gebruikt",
+      "paragraphs": [
+        "Verouderde plugins en thema's zijn de op één na meest voorkomende weg naar een WordPress-site. Stel een wekelijks moment in, elke week op hetzelfde tijdstip, om de kern, het thema en elke plugin die je gebruikt bij te werken. Maak een back-up voordat je update en controleer de site daarna, zodat een kapotte update dezelfde dag wordt opgemerkt. Lees voor een veilige routine die het volledige updateproces dekt [WordPress-plugin-updates zonder je site te breken](/blog/wordpress-plugin-updates-safe-routine).",
+        "Net zo belangrijk is het verwijderen van wat je niet gebruikt. Elke inactieve plugin en elk inactief thema is nog steeds code op de server, en oude code is waar kwetsbaarheden zich verbergen. Als een plugin drie maanden niet is gebruikt, verwijder hem dan, in plaats van hem alleen te deactiveren. Hetzelfde geldt voor thema's: bewaar het actieve thema en één standaardthema als terugvaloptie, en verwijder de rest. Een kleinere site is een veiligere site, en is ook sneller te back-uppen."
+      ]
+    },
+    {
+      "heading": "Bewaar een back-up die je daadwerkelijk hebt getest",
+      "paragraphs": [
+        "Een back-up is alleen nuttig als hij werkt. Veel bedrijven ontdekken te laat dat hun back-ups al maanden stilletjes faalden. Controleer vandaag het back-upschema: automatische back-ups moeten minstens wekelijks draaien, en dagelijks als de site vaak verandert of bestellingen aanneemt. Bewaar minstens één kopie ergens anders dan op dezelfde server, zodat een serverprobleem de back-up niet meeneemt.",
+        "Test vervolgens het herstel, minstens één keer. Een stagingkopie of een lokale test is genoeg om te bevestigen dat de back-up de database en de bestanden bevat, en dat de site werkt wanneer hij wordt hersteld. Schrijf de herstelstappen op terwijl je het doet, zodat de volgende persoon niet onder druk hoeft te gissen. Een geteste back-up verandert een hack in een middag werk. Een ongeteste verandert hem in een herbouw."
+      ]
+    },
+    {
+      "heading": "Voeg de eenvoudige beschermingen toe die geautomatiseerde scans blokkeren",
+      "paragraphs": [
+        "Een paar kleine instellingen blokkeren een groot deel van de geautomatiseerde aanvallen. Beperk inlogpogingen, zodat een scan die honderden wachtwoorden probeert na een handvol pogingen wordt buitengesloten. Wijzig het adres van de inlogpagina als je configuratie dat toelaat, zodat scans die naar het standaardadres zoeken niets vinden. Schakel bestandsbewerking vanuit het WordPress-dashboard uit, zodat een aanvaller die binnenkomt thema- en pluginbestanden niet gemakkelijk kan wijzigen.",
+        "Voeg een betrouwbare beveiligingsplugin toe en schakel de basisbeschermingen in: beperking van inlogpogingen, meldingen bij bestandswijzigingen en een firewall als die is inbegrepen. Je hoeft niet elke functie in te schakelen, en je hebt geen twee beveiligingsplugins nodig die met elkaar concurreren. Eén goed geconfigureerde plugin, plus de bovenstaande instellingen, dekt de basis. Controleer de meldingen wekelijks en handel er dezelfde dag naar."
+      ]
+    },
+    {
+      "heading": "Controleer de site maandelijks op wijzigingen die je niet zelf hebt aangebracht",
+      "paragraphs": [
+        "Beveiliging is geen eenmalige klus. Besteed één keer per maand vijftien minuten aan het controleren van de site op tekenen van problemen. Bekijk de gebruikerslijst op accounts die je niet herkent. Bekijk de pluginlijst op iets nieuws. Controleer de homepage en een paar belangrijke pagina's op links of tekst die je niet hebt toegevoegd. Controleer het logboek van de beveiligingsplugin op herhaalde mislukte inlogpogingen vanaf dezelfde plek.",
+        "Als iets er verkeerd uitziet, negeer het dan niet. Wijzig alle wachtwoorden, herstel vanaf een schone back-up als je die hebt, en vraag je host of ontwikkelaar om te zoeken naar verborgen bestanden. Een probleem in de eerste maand ontdekken is een kleine klus. Het na een jaar ontdekken, wanneer zoekmachines de site al hebben gemarkeerd, is een veel grotere."
+      ]
+    }
+  ],
+  "title": "Basisprincipes van WordPress-beveiliging voor ondernemers",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

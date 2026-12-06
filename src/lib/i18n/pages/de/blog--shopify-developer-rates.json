@@ -1,0 +1,315 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-developer-rates",
+  "nav": "Shopify-Entwicklerpreise 2026: Was US-Marken zahlen und warum",
+  "title": "Stundensätze für Shopify-Entwickler 2026: Was US-Marken zahlen",
+  "description": "Die Preise für Shopify-Entwickler hängen vom Einstellungsmodell und der Aufgabe ab. Vergleichen Sie Preise von Freelancern, Agenturen und Offshore-Teams, monatliche Retainer und wie Sie einen Entwickler prüfen.",
+  "heading": "Shopify-Entwicklerpreise 2026: Was US-Marken zahlen und warum",
+  "intro": "Was Shopify-Entwickler 2026 verlangen, warum die angebotenen Preise so stark variieren und wie Sie Freelancer, Agenturen und Offshore-Teams vergleichen, bevor Sie jemanden einstellen.",
+  "translatedAt": "2026-12-06",
+  "sections": [
+    {
+      "heading": "Wie viel verlangt ein Shopify-Entwickler pro Stunde?",
+      "definition": "Die Stundensätze für Shopify-Entwickler variieren, weil unterschiedliche Dinge verglichen werden. Stand September 2026 liegt der Medianlohn des BLS für US-Webentwickler und Digitaldesigner bei $47.85 pro Stunde (Angestelltenlohn), die von Shopify zitierten Marktplatz-Mediane reichen von etwa $15 bis $55+ pro Stunde, und Agenturen berechnen mehr, um Management, Qualitätssicherung und Kontinuität abzudecken.",
+      "paragraphs": [
+        "Suchen Sie nach Preisen für Shopify-Entwickler, sehen Sie Spannen wie $15 bis $95 oder $25 bis $160. Beides kann stimmen, denn jede Spanne vermischt drei verschiedene Zahlen: was ein Angestellter verdient, was ein Freelancer auf einem Marktplatz verlangt und was eine Agentur abrechnet. Diese Vermischung führt dazu, dass Käufer ein Angebot über $30 mit einem über $150 vergleichen, als wären sie dieselbe Leistung.",
+        "Beginnen Sie mit den Gehaltsdaten. Das [BLS Occupational Outlook Handbook](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) meldet für Mai 2025 einen Median von $99,520 pro Jahr, also $47.85 pro Stunde, für Webentwickler und Digitaldesigner zusammen. Webentwickler allein hatten einen Median von $92,650, wobei die untersten 10 Prozent unter $48,100 und die obersten 10 Prozent über $162,290 lagen.",
+        "Ein Lohn ist kein Stundensatz. Die [BLS-Veröffentlichung zu den Arbeitgeberkosten für Juni 2026](https://www.bls.gov/news.release/ecec.nr0.htm) zeigt, dass Löhne 70.0 Prozent der Gesamtvergütung für Beschäftigte in der Privatwirtschaft ausmachen und Sozialleistungen den Rest bilden. Als veranschaulichende Schätzung: $47.85 geteilt durch 0.70 ergibt rund $68 pro Stunde an Arbeitgeberkosten für einen Entwickler auf Medianniveau, noch vor Recruiting, Software, Management und nicht abrechenbaren Stunden. Jeder Auftragnehmer und jede Agentur muss diese Kosten irgendwo in ihrem Preis wieder hereinholen.",
+        "Marktplatzpreise liegen am anderen Ende. Shopifys [Leitfaden vom Mai 2026 zur Zusammenarbeit mit einem Entwickler](https://www.shopify.com/blog/developers-for-retail-website), der Upwork zitiert, listet Medianpreise von etwa $15 pro Stunde für Front-End-Entwickler auf Einstiegsniveau, $35 für Front-End-Arbeit auf mittlerem bis fortgeschrittenem Niveau und $55 oder mehr für Full-Stack-Entwickler. Das sind Mediane für allgemeine Webentwickler auf einem globalen Marktplatz, nicht speziell für Shopify-Spezialisten, die einer US-Marke ein Angebot machen.",
+        "Die Stundenzahl verschleiert auch die Geschwindigkeit. Als veranschauliches Beispiel: Ein Entwickler zu $30 pro Stunde, der 20 Stunden für einen benutzerdefinierten Abschnitt braucht, kostet $600, während einer zu $90 pro Stunde, der Dutzende ähnlicher Abschnitte gebaut hat und 6 Stunden braucht, $540 kostet. Bitten Sie neben dem Satz um eine Schätzung in Stunden und vergleichen Sie die Gesamtsummen."
+      ],
+      "table": {
+        "caption": "Woher gängige Zahlen zu Shopify-Preisen stammen (Stand September 2026)",
+        "headers": ["Zahl", "Was sie misst", "Quelle"],
+        "rows": [
+          [
+            "$47.85/Std. Median",
+            "Lohn, der US-Angestellten in Webentwicklung und Digitaldesign gezahlt wird (Mai 2025)",
+            "BLS Occupational Outlook Handbook"
+          ],
+          [
+            "Etwa $68/Std. (veranschaulichend)",
+            "Derselbe Medianlohn, hochgerechnet, sodass Löhne 70 % der Gesamtvergütung ausmachen",
+            "Unsere Berechnung aus BLS-Daten zu Löhnen und Arbeitgeberkosten"
+          ],
+          [
+            "Etwa $15 bis $35/Std.",
+            "Medianpreise für Front-End-Entwickler vom Einstiegs- bis zum fortgeschrittenen Niveau auf Upwork",
+            "Shopifys Einstellungsleitfaden für Entwickler vom Mai 2026, der Upwork zitiert"
+          ],
+          [
+            "Etwa $55+/Std.",
+            "Medianpreise für Full-Stack-Entwickler auf Upwork",
+            "Shopifys Einstellungsleitfaden für Entwickler vom Mai 2026, der Upwork zitiert"
+          ],
+          [
+            "Variiert je nach Firma",
+            "Agenturpreise, die in der Regel Projektmanagement, Qualitätssicherung und Design bündeln",
+            "Bitten Sie jede Agentur um eine schriftliche Preisliste"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Agentur vs. Freelancer vs. Offshore-Team vs. Festanstellung",
+      "definition": "Das Einstellungsmodell bestimmt den größten Teil des Preises: Freelancer kosten pro Stunde am wenigsten, Agenturen kosten mehr, bieten aber Kontinuität und Qualitätssicherung, Offshore-Teams tauschen Zeitzonen-Überschneidung gegen niedrigere Preise, und Festanstellungen lohnen sich nur bei stetiger Nachfrage in Vollzeit.",
+      "paragraphs": [
+        "Der größte Teil der Lücke zwischen Angeboten entsteht dadurch, wen Sie einstellen, nicht dadurch, wie qualifiziert sie sind. Ein Solo-Freelancer und eine Agentur mit fünf Personen können dieselben Liquid-Kenntnisse haben. Der Preis der Agentur umfasst einen Projektmanager, ein zweites Augenpaar auf dem Code und jemanden, der die Arbeit übernimmt, wenn ein Entwickler geht.",
+        "Shopifys offizielles [Partner Directory](https://www.shopify.com/partners/directory) lässt Sie Partner nach Leistung, Standort und Preis filtern und zeigt Bewertungen, Arbeitsbeispiele und Partnerstufe. Es ist eine vernünftige erste Auswahl, auch wenn ein Verzeichniseintrag Ihnen sagt, dass eine Firma existiert, nicht dass sie zu Ihrem Auftrag passt.",
+        "Offshore-Teams sind ein weiteres Einstellungsmodell, keine eigene Kategorie. Sie können sich für Arbeit mit klarem Briefing und schriftlichem QA-Prozess eignen. Wenn Sie diesen Weg erwägen, behandelt unser Leitfaden zum [Outsourcing von Webentwicklung](/blog/how-to-outsource-web-development) Verträge, Überschneidungsstunden und Zahlungsbedingungen."
+      ],
+      "table": {
+        "caption": "Einstellungsmodelle für Shopify im Vergleich",
+        "headers": ["Modell", "Am besten für", "Worauf Sie achten sollten"],
+        "rows": [
+          [
+            "Freelancer",
+            "Kleine, klar definierte Aufgaben; ein Shop-Betreiber, der die Arbeit selbst prüfen kann",
+            "Einzelner Ausfallpunkt; Verfügbarkeit bei Launches; Code, der undokumentiert bleibt"
+          ],
+          [
+            "Agentur in den USA, im Vereinigten Königreich oder in der EU",
+            "Redesigns, Migrationen, Projekte, die Design plus Entwicklung brauchen",
+            "Höhere Preise; Junior-Mitarbeiter, die Arbeit erledigen, die Seniors verkauft haben"
+          ],
+          [
+            "Offshore-Studio oder -Team",
+            "Laufende Entwicklung mit klarer Aufgabenliste und schriftlichen Spezifikationen",
+            "Zeitzonenlücken; vage Briefings werden zu Nacharbeit"
+          ],
+          [
+            "Festangestellter Entwickler",
+            "Shops mit Vollzeitbedarf an kontinuierlicher Entwicklung",
+            "Volle Arbeitgeberkosten, Recruiting-Zeit und Leerlaufwochen zwischen Projekten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Stündlich, Festumfang oder monatlicher Retainer: Welches Preismodell passt?",
+      "definition": "Nutzen Sie die Stundenabrechnung für kleine oder unsichere Aufgaben, den Festumfang für Projekte, die Sie schriftlich spezifizieren können, und einen Retainer, wenn Sie jeden Monat eine stetige Liste von Änderungen haben.",
+      "paragraphs": [
+        "Die Stundenabrechnung ist fair für kleine Aufträge und für Untersuchungsarbeit, etwa herauszufinden, was eine Produktseite verlangsamt. Das Risiko sind offene Stunden, also setzen Sie eine Obergrenze und bitten Sie um einen kurzen schriftlichen Befund, bevor der Entwickler weitermacht.",
+        "Der Festumfang eignet sich für Projekte mit klaren Grenzen: ein neuer benutzerdefinierter Abschnitt, eine Landingpage-Vorlage, eine Migration mit bekannter Kataloggröße. Der Preis ist nur so fest wie das Umfangsdokument. Alles, was darin fehlt, wird zu einem Änderungsauftrag.",
+        "Ein Retainer kauft jeden Monat ein Stundenkontingent oder eine Reihe von Ergebnissen. Er funktioniert, wenn Ihre Aufgabenliste stetig ist, zum Beispiel neue Kampagnenabschnitte, App-Änderungen und Fehlerbehebungen. Fragen Sie, was mit ungenutzten Stunden geschieht, wie schnell dringende Probleme aufgegriffen werden und ob der Retainer Prüfungen von Theme- und App-Updates umfasst."
+      ],
+      "bullets": [
+        "Was ein Shopify-Retainer festhalten sollte: monatliche Stunden oder Leistungen, Reaktionszeit bei dringenden Problemen und was als dringend gilt.",
+        "Wie mit ungenutzten Stunden umgegangen wird (übertragen, gedeckelt oder verfallen).",
+        "Wer Theme-Updates und App-Änderungen prüft, bevor sie live gehen.",
+        "Wo der Code liegt (ein Git-Repository, das Ihnen gehört) und wie Änderungen dokumentiert werden.",
+        "Wie jede Seite den Retainer beenden kann und was übergeben wird."
+      ]
+    },
+    {
+      "heading": "Was gängige Shopify-Aufgaben umfassen",
+      "paragraphs": [
+        "Angebote werden verständlicher, wenn Sie wissen, was in der Aufgabe steckt. Eine einzeilige Anfrage wie „eine Größentabelle hinzufügen“ kann eine Theme-Einstellung, einen benutzerdefinierten Abschnitt oder eine App bedeuten, und diese unterscheiden sich im Aufwand um den Faktor zehn.",
+        "Wenn Sie zwischen einem Premium-Theme und einem maßgeschneiderten Build entscheiden, geht unser Vergleich von [Shopify-Theme-Anpassung vs. benutzerdefiniertes Theme](/blog/shopify-theme-customization-vs-custom-theme) tiefer auf diese Wahl ein. Für shop-spezifische Backend-Logik siehe [benutzerdefinierte Shopify-App vs. öffentliche App](/blog/custom-shopify-app-vs-public-app)."
+      ],
+      "table": {
+        "caption": "Typische Shopify-Aufgaben und was ihre Kosten treibt",
+        "headers": ["Aufgabe", "Was sie umfasst", "Hauptkostentreiber", "Übliche Preisgestaltung"],
+        "rows": [
+          [
+            "Theme-Einstellungen und Inhaltsänderungen",
+            "Änderungen im Theme-Editor; kein Code",
+            "Anzahl der betroffenen Vorlagen und Seiten",
+            "Stündlich"
+          ],
+          [
+            "Benutzerdefinierter Abschnitt oder Block",
+            "Liquid, ein Schema mit Einstellungen und Presets, CSS und JavaScript, Tests über Vorlagen hinweg",
+            "Wie konfigurierbar er für Ihr Team sein muss",
+            "Festpreis pro Abschnitt"
+          ],
+          [
+            "App-Installation und -Integration",
+            "App konfigurieren, ihre Blöcke platzieren, übrig gebliebenen Code entfernen, Geschwindigkeit prüfen",
+            "Ob die App Theme App Extensions nutzt oder Theme-Code bearbeitet",
+            "Stündlich oder Festpreis"
+          ],
+          [
+            "Benutzerdefinierte App",
+            "Shop-spezifische App auf der GraphQL Admin API, Hosting, Pflege der API-Versionen",
+            "Integrationen, Datenvolumen und laufende Wartung",
+            "Festpreis für den Build plus Retainer"
+          ],
+          [
+            "Plattformmigration",
+            "Datenzuordnung, Importe, Weiterleitungen, Einstellungen neu aufbauen, Launch-Tests",
+            "Kataloggröße, benutzerdefinierte Daten und Abonnements",
+            "Festumfang"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Welche Shopify-Kenntnisse sollte ein Entwickler 2026 haben?",
+      "paragraphs": [
+        "Die Plattform hat sich so stark verändert, dass Erfahrung von vor fünf Jahren zur Belastung werden kann. Ein Entwickler, der für jede App immer noch theme.liquid bearbeitet oder neue Integrationen gegen die REST API schreibt, baut Ihnen etwas, das schwerer zu warten ist.",
+        "Shopifys Dokumentation ist in zwei Punkten eindeutig. Ihre [Referenz zur REST Admin API](https://shopify.dev/docs/api/admin-rest) erklärt, dass REST am 1. Oktober 2024 zu einer Legacy-API wurde und dass ab dem 1. April 2025 alle neuen öffentlichen Apps nur mit der GraphQL Admin API gebaut werden müssen. Und [Theme App Extensions](https://shopify.dev/docs/apps/build/online-store/theme-app-extensions), die Apps Blöcke hinzufügen lassen, ohne dass jemand Theme-Code bearbeitet, funktionieren mit Online Store 2.0-Themes."
+      ],
+      "bullets": [
+        "Liquid und Online Store 2.0: JSON-Vorlagen, Abschnitte, Blöcke und Presets, damit Ihr Team Seiten im Theme-Editor neu anordnen kann.",
+        "Theme App Extensions: weiß, wann eine App einen Block hinzufügen sollte, statt Code ins Theme einzufügen.",
+        "GraphQL Admin API: baut neue Integrationen auf GraphQL, nicht auf der Legacy-REST-API.",
+        "Shopify CLI und Git: arbeitet an einem Entwicklungs- oder unveröffentlichten Theme und hält Code in Versionskontrolle.",
+        "Performance-Gewohnheiten: prüft, was jede App und jedes Skript zum Seitengewicht beiträgt, bevor es ausgeliefert wird.",
+        "Grundlagen der Barrierefreiheit: Tastaturnavigation, Fokuszustände, Beschriftungen und Farbkontrast in benutzerdefinierten Abschnitten."
+      ]
+    },
+    {
+      "heading": "Fragen an einen Shopify-Entwickler vor der Einstellung",
+      "paragraphs": [
+        "Gute Entwickler beantworten diese Fragen schnell und konkret. Vage Antworten sind das nützliche Signal, also notieren Sie sie."
+      ],
+      "bullets": [
+        "Wo werden Sie am Theme arbeiten? Besorgniserregende Antwort: „direkt am Live-Theme.“",
+        "Wie wird mein Team bearbeiten, was Sie bauen? Besorgniserregende Antwort: „Schicken Sie mir eine Nachricht, dann ändere ich es.“ Benutzerdefinierte Abschnitte sollten im Theme-Editor bearbeitbar sein.",
+        "Welche API wird diese Integration nutzen? Besorgniserregende Antwort: die REST Admin API für neue Arbeit, ohne Plan für GraphQL.",
+        "Wie fügen Sie App-Funktionen zum Storefront hinzu? Besorgniserregende Antwort: immer durch Bearbeiten von theme.liquid.",
+        "Wem gehört der Code, und wo wird er gespeichert? Besorgniserregende Antwort: „auf meinem Rechner“ oder keine schriftliche Antwort.",
+        "Was geschieht, wenn der Theme-Entwickler ein Update veröffentlicht? Besorgniserregende Antwort: kein Plan, Updates mit Ihren Änderungen zusammenzuführen.",
+        "Welchen Zugang brauchen Sie? Besorgniserregende Antwort: „Schicken Sie mir einfach Ihre Zugangsdaten.“"
+      ]
+    },
+    {
+      "heading": "Wie geben Sie einem Shopify-Entwickler sicher Zugang?",
+      "definition": "Geben Sie Entwicklern ein Mitarbeiterkonto (Collaborator Account) mit nur den Berechtigungen, die ihre Aufgabe braucht, lassen Sie sie an einer unveröffentlichten Kopie Ihres Themes arbeiten und behalten Sie Code und Datenexporte unter Ihrer Kontrolle.",
+      "paragraphs": [
+        "Shopify hat Mitarbeiterkonten dafür geschaffen. Laut dem [Shopify Help Center](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) sind Mitarbeiter Shopify-Partner, die Sie in Ihren Shop lassen. Sie können einen 4-stelligen Anfragecode verlangen, ihre Berechtigungen wählen, und sie zählen nicht zu Ihrem Limit für Mitarbeiterkonten. Der Zugang läuft von selbst ab, wenn ein Mitarbeiter sich 90 Tage lang nicht angemeldet hat, und die Inhaberschaft kann nicht an einen Mitarbeiter übertragen werden.",
+        "Schützen Sie über den Zugang hinaus die Arbeit selbst. Bitten Sie den Entwickler, das Live-Theme zu duplizieren und auf der Kopie zu bauen. Exportieren Sie Produkte, Kunden und Bestellungen vor großen Änderungen als CSV, denn Datenexporte und Backup-Apps sind Ihr Sicherheitsnetz, wenn ein Import schiefgeht."
+      ],
+      "bullets": [
+        "Senden Sie einen Mitarbeiter-Anfragecode, statt Ihr Passwort zu teilen.",
+        "Gewähren Sie nur die Berechtigungen, die die Aufgabe braucht; entfernen Sie sie, wenn der Auftrag endet.",
+        "Verlangen Sie Arbeit an einem duplizierten oder Entwicklungs-Theme, mit Vorschau vor der Veröffentlichung.",
+        "Halten Sie Theme-Code in einem Git-Repository, das Ihrer Firma gehört.",
+        "Halten Sie Eigentum an Code und Design im Vertrag fest, mit Übergang bei Zahlung.",
+        "Exportieren Sie wichtige Daten vor Migrationen, Massenbearbeitungen oder App-Änderungen als CSV."
+      ],
+      "callout": {
+        "title": "Aus dem Studio",
+        "body": "Bevor wir größere Shopify-Arbeit anbieten, bitten wir um Mitarbeiterzugang, der auf Themes und Apps beschränkt ist, und nehmen uns Zeit, das Bestehende zu lesen. Die meisten Überraschungen bei Schätzungen kommen aus vorhandenem Code: eine alte App, die Skripte ins Theme injiziert hat, ein stark bearbeitetes Theme, das keine Updates annehmen kann, oder Produktdaten, die nur durch Tags zusammengehalten werden. Ein kurzes bezahltes Audit vor einem großen Angebot kostet weniger als ein Änderungsauftrag auf halbem Weg."
+      }
+    },
+    {
+      "heading": "Wie Sie ein Briefing schreiben, das vergleichbare Angebote bringt",
+      "paragraphs": [
+        "Die meiste Angebotsspanne entsteht aus unterschiedlichen Lesarten derselben kurzen Anfrage. Ein einseitiges Briefing verengt sie, und es macht das günstigste Angebot leichter beurteilbar, weil Sie sehen, was es ausgelassen hat.",
+        "Senden Sie dasselbe Briefing an jeden Entwickler und jede Agentur, bitten Sie um eine Aufschlüsselung nach Positionen und fragen Sie jeden, was er wissen müsste, um den Preis zu festigen. Die Fragen, die sie stellen, sagen Ihnen so viel wie die Zahl.",
+        "Wenn Angebote zurückkommen, ordnen Sie sie nach Aufgabe statt nach Gesamtsumme. Wenn ein Entwickler QA auf dem Handy eingepreist hat und ein anderer nicht, oder einer das Entfernen von übrig gebliebenem Code einer alten App einschloss und ein anderer annahm, er sei sauber, sehen Sie kein günstiges und ein teures Angebot. Sie sehen zwei verschiedene Aufträge."
+      ],
+      "bullets": [
+        "Shop-URL, Name und Version des aktuellen Themes und Shopify-Plan.",
+        "Das Geschäftsziel (zum Beispiel weniger Support-Tickets zu Größen), nicht nur die Funktion.",
+        "Screenshots oder Figma-Links für alles Visuelle, einschließlich Mobilansicht.",
+        "Welche Seiten oder Vorlagen im Umfang sind und welche nicht.",
+        "Beteiligte Apps und ob welche entfernt werden sollen.",
+        "Wer in Ihrem Team das Ergebnis bearbeiten wird und wie oft.",
+        "Frist, Budgetrahmen und wie Sie bevorzugt zahlen (stündlich, Festpreis, Retainer).",
+        "Abnahmekriterien: wie Sie entscheiden, dass die Arbeit fertig ist."
+      ]
+    },
+    {
+      "heading": "Wo Pixel2Tech ins Bild passt",
+      "paragraphs": [
+        "Wir sind ein Studio in Lahore, das Shopify-Shops, benutzerdefinierte Abschnitte und shop-spezifische Integrationen entwirft und baut, und wir haben Social- und Werbekreationen für Shopify-Marken wie MADLUVV produziert. Wir arbeiten nach schriftlichen Briefings, an duplizierten Themes, mit Code in Repositories, die unseren Kunden gehören.",
+        "Wenn Sie Angebote vergleichen, ist die Briefing-Checkliste oben bei jedem Anbieter nützlich. Wenn Sie möchten, dass wir uns Ihres ansehen, sehen Sie sich unsere [Shopify-Entwicklungsleistungen](/shopify-development-agency) an."
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech ist ein Design- und Entwicklungsstudio in Lahore, Pakistan, das mit Kunden in den USA, im Vereinigten Königreich und in Europa arbeitet und die hier besprochenen Shopify-Entwicklungsleistungen anbietet.",
+  "keyTakeaways": [
+    "Es gibt keinen einheitlichen Satz für Shopify-Entwickler. Veröffentlichte Zahlen vermischen Angestelltengehälter, Freelancer-Preise auf Marktplätzen und Agenturpreise, also vergleichen Sie Gleiches mit Gleichem.",
+    "Das US Bureau of Labor Statistics beziffert den Medianlohn für Webentwickler und Digitaldesigner im Mai 2025 auf $47.85 pro Stunde. Das verdient ein Angestellter, nicht das, was einem Kunden berechnet wird.",
+    "Shopifys eigener Einstellungsleitfaden 2026, der Upwork zitiert, listet Medianpreise auf Marktplätzen von etwa $15 bis $35 pro Stunde für Front-End-Arbeit und $55+ für Full-Stack-Entwickler. Agenturen verlangen mehr, weil sie Projektmanagement, Qualitätssicherung und Kontinuität bündeln.",
+    "Bepreisen Sie die Aufgabe, nicht die Stunde: Eine Änderung einer Theme-Einstellung, ein benutzerdefinierter Abschnitt, eine App-Integration, eine benutzerdefinierte App und eine Migration bringen sehr unterschiedlichen Aufwand und unterschiedliches Risiko mit sich.",
+    "Prüfen Sie vor der Einstellung die Erfahrung mit Online Store 2.0-Abschnitten, Theme App Extensions und der GraphQL Admin API, und gewähren Sie Zugang über ein Mitarbeiterkonto, niemals über Ihre eigenen Zugangsdaten."
+  ],
+  "faqs": [
+    {
+      "q": "Wie viel verlangt ein Shopify-Entwickler pro Stunde in den USA?",
+      "a": "Das hängt vom Einstellungsmodell ab. Das BLS meldet für Mai 2025 einen Medianlohn von $47.85 pro Stunde für US-Webentwickler und Digitaldesigner, aber das ist Angestelltenlohn, kein Kundenpreis. Shopifys Einstellungsleitfaden 2026 zitiert Upwork-Mediane von etwa $15 bis $35 pro Stunde für Front-End-Arbeit und $55+ für Full-Stack. US-Agenturen verlangen in der Regel mehr, weil ihre Preise Projektmanagement und Qualitätssicherung umfassen."
+    },
+    {
+      "q": "Soll ich eine Shopify-Agentur oder einen Freelancer beauftragen?",
+      "a": "Beauftragen Sie einen Freelancer für kleine, klar definierte Aufgaben, wenn Sie die Arbeit selbst prüfen können. Beauftragen Sie eine Agentur, wenn das Projekt Design, Entwicklung und Qualitätssicherung zusammen braucht, einen festen Launch-Termin hat oder ins Stocken geraten würde, wenn eine Person nicht mehr verfügbar wäre. Bei laufender Arbeit ist der entscheidende Faktor meist die Kontinuität: Wer übernimmt Ihren Shop, wenn Ihr Hauptentwickler geht?"
+    },
+    {
+      "q": "Was sollte ein Retainer für einen Shopify-Entwickler umfassen?",
+      "a": "Ein Retainer sollte die monatlichen Stunden oder Leistungen, Reaktionszeiten für dringende Probleme und den Umgang mit ungenutzten Stunden festhalten. Er sollte auch die Prüfung von Theme- und App-Updates vor dem Livegang abdecken, Code in einem Repository zu halten, das Ihnen gehört, und Änderungen zu dokumentieren. Schließlich sollte er erklären, wie jede Seite die Vereinbarung beenden kann und was übergeben wird."
+    },
+    {
+      "q": "Wie gebe ich einem Shopify-Entwickler sicher Zugang?",
+      "a": "Nutzen Sie ein Mitarbeiterkonto, statt Ihre Zugangsdaten zu teilen. Shopify lässt Sie einen 4-stelligen Mitarbeiter-Anfragecode verlangen und genau wählen, welche Berechtigungen der Entwickler erhält. Mitarbeiter zählen nicht zu Ihrem Mitarbeiterlimit, und ihr Zugang läuft nach 90 Tagen ohne Anmeldung ab. Lassen Sie sie an einem duplizierten Theme arbeiten und entfernen Sie den Zugang, wenn der Auftrag endet."
+    },
+    {
+      "q": "Woran erkenne ich, ob ein Shopify-Entwickler erfahren ist?",
+      "a": "Fragen Sie, wie er bearbeitbare Abschnitte baut, wie er App-Funktionen hinzufügt, ohne Theme-Code zu bearbeiten, und welche API er für neue Integrationen nutzt. Erfahrene Entwickler erwähnen Online Store 2.0-Abschnitte und -Blöcke, Theme App Extensions und die GraphQL Admin API, und sie arbeiten an unveröffentlichten Themes mit Versionskontrolle. Bitten Sie um Live-Shops, die Sie prüfen können, nicht nur um Screenshots."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Migration von WooCommerce zu Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Shopify-Theme-Anpassung vs. benutzerdefiniertes Theme",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "Benutzerdefinierte Shopify-App vs. öffentliche App",
+      "to": "/blog/custom-shopify-app-vs-public-app"
+    },
+    {
+      "label": "Webentwicklung nach Pakistan outsourcen",
+      "to": "/blog/how-to-outsource-web-development"
+    },
+    {
+      "label": "Shopify-Entwicklungsleistungen",
+      "to": "/shopify-development-agency"
+    }
+  ],
+  "sources": [
+    {
+      "label": "U.S. Bureau of Labor Statistics — Web Developers and Digital Designers",
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+    },
+    {
+      "label": "U.S. Bureau of Labor Statistics — Employer Costs for Employee Compensation",
+      "href": "https://www.bls.gov/news.release/ecec.nr0.htm"
+    },
+    {
+      "label": "Shopify — So bauen Sie eine Einzelhandels-Website mit einem Entwickler",
+      "href": "https://www.shopify.com/blog/developers-for-retail-website"
+    },
+    {
+      "label": "Shopify Partner Directory",
+      "href": "https://www.shopify.com/partners/directory"
+    },
+    {
+      "label": "Shopify Help Center — Mitarbeiterkonten",
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts"
+    },
+    {
+      "label": "Shopify.dev — Referenz zur REST Admin API (Legacy-Status)",
+      "href": "https://shopify.dev/docs/api/admin-rest"
+    }
+  ],
+  "cta": {
+    "title": "Möchten Sie eine zweite Meinung zu einem Shopify-Angebot?",
+    "body": "Senden Sie uns Ihr Briefing und die Angebote, die Sie erhalten haben. Wir zeigen Ihnen, was jedes umfasst, was fehlt und wo der Umfang wahrscheinlich wachsen wird, ob Sie uns beauftragen oder nicht."
+  },
+  "keywords": [
+    "shopify developer hourly rate",
+    "cost to hire a shopify developer",
+    "shopify agency vs freelancer",
+    "shopify developer retainer",
+    "questions to ask a shopify developer",
+    "hire shopify developer",
+    "shopify expert cost"
+  ],
+  "translationMethod": "machine"
+}

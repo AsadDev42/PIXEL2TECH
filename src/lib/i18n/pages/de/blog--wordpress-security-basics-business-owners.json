@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech erstellt und pflegt WordPress-Websites für Dienstleistungsunternehmen, einschließlich Sicherheitseinrichtung, Update-Routine und Backups, die sie am Laufen halten. Wenn Ihre Website dieses Jahr noch keine Sicherheitsprüfung hatte, ist ein WordPress-Review ein praktischer Ausgangspunkt.",
+    "title": "Halten Sie Ihre WordPress-Website sicher und am Laufen"
+  },
+  "description": "WordPress-Sicherheit für Geschäftsinhaber braucht keinen Spezialisten. Eine einstündige Checkliste für Anmeldungen, Updates, Backups und die Einstellungen, die die meisten Angriffe stoppen.",
+  "faqs": [
+    {
+      "a": "Nein. WordPress betreibt einen großen Teil der Unternehmenswebsites, und die Kernsoftware wird regelmäßig gepflegt und gepatcht. Die meisten Probleme entstehen durch schwache Anmeldungen, alte Plugins und fehlende Updates – alles Dinge, die ein Geschäftsinhaber kontrollieren kann.",
+      "q": "Ist WordPress selbst für eine Unternehmenswebsite unsicher?"
+    },
+    {
+      "a": "Nicht für die Grundlagen. Ein kostenloses, seriöses Sicherheits-Plugin deckt Anmeldeschutz, Datei-Warnungen und Scans ab. Kostenpflichtige Versionen bieten Komfort und Support, was sich lohnt, wenn niemand im Team die kostenlose Version regelmäßig prüft.",
+      "q": "Brauchen wir ein kostenpflichtiges Sicherheits-Plugin?"
+    },
+    {
+      "a": "Mindestens wöchentlich für eine Broschüren-Website und täglich für eine Website, die häufig Bestellungen, Buchungen oder neue Inhalte erhält. Die richtige Häufigkeit ist die, bei der der Verlust eines Tages an Änderungen für das Unternehmen akzeptabel ist.",
+      "q": "Wie oft sollten Backups laufen?"
+    },
+    {
+      "a": "Ändern Sie jedes Passwort, nehmen Sie die Website offline oder in den Wartungsmodus, stellen Sie sie aus dem jüngsten sauberen Backup wieder her und aktualisieren Sie alles, bevor Sie wieder live gehen. Finden Sie dann heraus, wie der Angreifer hereingekommen ist, sonst passiert es wieder.",
+      "q": "Was sollten wir zuerst tun, wenn die Website gehackt wurde?"
+    },
+    {
+      "a": "Beginnen Sie mit den Anmeldungen: lange, einzigartige Passwörter, kein Benutzername \"admin\", Zwei-Faktor-Authentifizierung und keine alten Konten. Aktualisieren Sie dann wöchentlich Kern, Theme und Plugins, vorher ein Backup, und löschen Sie, was Sie nicht nutzen. Behalten Sie ein Backup, das Sie getestet haben, begrenzen Sie Anmeldeversuche und prüfen Sie die Website monatlich auf Änderungen, die Sie nicht vorgenommen haben. Diese Grundlagen dauern etwa eine Stunde und stoppen die meisten automatisierten Angriffe.",
+      "q": "Was sind die wichtigsten WordPress-Sicherheitsgrundlagen für einen Geschäftsinhaber?"
+    }
+  ],
+  "heading": "WordPress-Sicherheitsgrundlagen für Geschäftsinhaber: Eine Checkliste, die eine Stunde dauert",
+  "internalLinks": [
+    {
+      "label": "WordPress-Plugin-Updates, ohne Ihre Website zu beschädigen: Eine sichere wöchentliche Routine",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "WordPress-Wartung: Die monatlichen Aufgaben, die verhindern, dass kleine Probleme zu Ausfallzeiten werden",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "WordPress-Sicherheit für Geschäftsinhaber braucht keinen Spezialisten. Eine einstündige Checkliste zu Anmeldungen, Updates, Backups und den Einstellungen, die die meisten Angriffe stoppen.",
+  "keyTakeaways": [
+    "Die meisten WordPress-Angriffe sind automatisierte Scans, kein gezieltes Hacking, sodass grundlegende Schutzmaßnahmen die meisten davon stoppen.",
+    "Starke, einzigartige Anmeldungen und Zwei-Faktor-Authentifizierung sind wichtiger als jedes Sicherheits-Plugin.",
+    "Updates sind Sicherheitsarbeit: Führen Sie sie wöchentlich aus, vorher ein Backup, und entfernen Sie, was Sie nicht nutzen.",
+    "Ein Backup, das Sie getestet haben, ist der Unterschied zwischen einem schlechten Tag und einer verlorenen Website.",
+    "Begrenzen Sie Anmeldeversuche, verstecken Sie die Anmeldeseite und prüfen Sie die Website monatlich auf Änderungen, die Sie nicht vorgenommen haben."
+  ],
+  "keywords": [
+    "WordPress security basics",
+    "WordPress security checklist",
+    "secure WordPress site",
+    "business WordPress security",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "WordPress-Sicherheitsgrundlagen für Geschäftsinhaber: Eine Checkliste, die eine Stunde dauert",
+  "path": "/blog/wordpress-security-basics-business-owners",
+  "sections": [
+    {
+      "heading": "Reparieren Sie zuerst die Anmeldungen, denn dort beginnen Angriffe",
+      "paragraphs": [
+        "Die meisten WordPress-Websites werden nicht von einem geschickten Angreifer gehackt, der sie persönlich ins Visier nimmt. Sie werden von automatisierten Scans gefunden, die nach schwachen Anmeldungen, alten Plugins und fehlenden Updates suchen. Das ist eine gute Nachricht für einen Geschäftsinhaber, denn die Lösungen sind einfach und dauern etwa eine Stunde. Diese Checkliste behandelt die Grundlagen, die die meisten Angriffe stoppen, in der Reihenfolge, die am wichtigsten ist.",
+        "Die Anmeldeseite ist der am häufigsten angegriffene Teil einer WordPress-Website. Beginnen Sie dort. Jedes Benutzerkonto sollte ein langes, einzigartiges Passwort haben, das in einem Passwort-Manager gespeichert ist, statt aufgeschrieben oder von einem anderen Dienst wiederverwendet zu werden. Der Administrator-Benutzername sollte niemals \"admin\" lauten, denn das ist der erste Name, den jeder automatisierte Scan ausprobiert. Erstellen Sie ein neues Administratorkonto mit einem weniger offensichtlichen Benutzernamen und löschen Sie dann das alte \"admin\"-Konto, wobei Sie dessen Inhalte auf das neue übertragen.",
+        "Aktivieren Sie die Zwei-Faktor-Authentifizierung für jedes Konto, das veröffentlichen oder Einstellungen ändern kann. Die meisten Sicherheits-Plugins bieten sie an, und die Einrichtung dauert wenige Minuten. Mit aktivierter Zwei-Faktor-Authentifizierung reicht ein gestohlenes Passwort allein nicht aus, um hereinzukommen, was den häufigsten Weg in eine Website schließt. Entfernen Sie auch alte Konten. Ein ehemaliger Mitarbeiter oder Freelancer, dessen Konto noch funktioniert, ist eine Tür, die Sie vergessen haben abzuschließen."
+      ]
+    },
+    {
+      "heading": "Aktualisieren Sie alles und entfernen Sie, was Sie nicht nutzen",
+      "paragraphs": [
+        "Veraltete Plugins und Themes sind der zweithäufigste Weg in eine WordPress-Website. Legen Sie eine wöchentliche Zeit fest, jede Woche zur gleichen Zeit, um den Kern, das Theme und jedes von Ihnen genutzte Plugin zu aktualisieren. Erstellen Sie vor dem Update ein Backup und prüfen Sie die Website danach, damit ein fehlerhaftes Update noch am selben Tag auffällt. Für eine sichere Routine, die den gesamten Update-Prozess abdeckt, lesen Sie [WordPress-Plugin-Updates, ohne Ihre Website zu beschädigen](/blog/wordpress-plugin-updates-safe-routine).",
+        "Genauso wichtig ist es, zu entfernen, was Sie nicht nutzen. Jedes inaktive Plugin und Theme ist immer noch Code auf dem Server, und alter Code ist der Ort, an dem sich Schwachstellen verstecken. Wenn ein Plugin seit drei Monaten nicht genutzt wurde, löschen Sie es, statt es nur zu deaktivieren. Dasselbe gilt für Themes: Behalten Sie das aktive Theme und ein Standard-Theme als Fallback und löschen Sie den Rest. Eine kleinere Website ist eine sicherere Website und lässt sich auch schneller sichern."
+      ]
+    },
+    {
+      "heading": "Behalten Sie ein Backup, das Sie tatsächlich getestet haben",
+      "paragraphs": [
+        "Ein Backup ist nur nützlich, wenn es funktioniert. Viele Unternehmen entdecken zu spät, dass ihre Backups monatelang still fehlgeschlagen sind. Prüfen Sie heute den Backup-Zeitplan: Automatische Backups sollten mindestens wöchentlich laufen, und täglich, wenn sich die Website oft ändert oder Bestellungen annimmt. Bewahren Sie mindestens eine Kopie an einem anderen Ort als auf demselben Server auf, damit ein Serverproblem das Backup nicht mitreißt.",
+        "Testen Sie dann die Wiederherstellung, mindestens einmal. Eine Staging-Kopie oder ein lokaler Test genügt, um zu bestätigen, dass das Backup die Datenbank und die Dateien enthält und dass die Website nach der Wiederherstellung funktioniert. Schreiben Sie die Wiederherstellungsschritte auf, während Sie es tun, damit die nächste Person unter Druck nicht raten muss. Ein getestetes Backup macht aus einem Hack einen Nachmittag Arbeit. Ein ungetestetes macht daraus einen Neuaufbau."
+      ]
+    },
+    {
+      "heading": "Fügen Sie die einfachen Schutzmaßnahmen hinzu, die automatisierte Scans blockieren",
+      "paragraphs": [
+        "Einige kleine Einstellungen blockieren einen großen Teil automatisierter Angriffe. Begrenzen Sie Anmeldeversuche, sodass ein Scan, der Hunderte von Passwörtern ausprobiert, nach wenigen Versuchen ausgesperrt wird. Ändern Sie die Adresse der Anmeldeseite, wenn Ihre Einrichtung es erlaubt, damit Scans, die nach der Standardadresse suchen, nichts finden. Deaktivieren Sie die Dateibearbeitung im WordPress-Dashboard, damit ein Angreifer, der hereinkommt, Theme- und Plugin-Dateien nicht leicht ändern kann.",
+        "Fügen Sie ein seriöses Sicherheits-Plugin hinzu und aktivieren Sie seine grundlegenden Schutzmaßnahmen: Begrenzung der Anmeldeversuche, Warnungen bei Dateiänderungen und eine Firewall, falls eine enthalten ist. Sie müssen nicht jede Funktion aktivieren, und Sie brauchen keine zwei Sicherheits-Plugins, die miteinander konkurrieren. Ein gut konfiguriertes Plugin plus die obigen Einstellungen deckt die Grundlagen ab. Prüfen Sie seine Warnungen wöchentlich und reagieren Sie noch am selben Tag darauf."
+      ]
+    },
+    {
+      "heading": "Prüfen Sie die Website monatlich auf Änderungen, die Sie nicht vorgenommen haben",
+      "paragraphs": [
+        "Sicherheit ist keine einmalige Aufgabe. Verbringen Sie einmal im Monat fünfzehn Minuten damit, die Website auf Anzeichen von Problemen zu prüfen. Sehen Sie sich die Benutzerliste auf Konten an, die Sie nicht kennen. Sehen Sie sich die Plugin-Liste auf etwas Neues an. Prüfen Sie die Startseite und einige wichtige Seiten auf Links oder Texte, die Sie nicht hinzugefügt haben. Prüfen Sie das Protokoll des Sicherheits-Plugins auf wiederholte fehlgeschlagene Anmeldungen vom selben Ort.",
+        "Wenn etwas falsch aussieht, ignorieren Sie es nicht. Ändern Sie alle Passwörter, stellen Sie die Website aus einem sauberen Backup wieder her, falls Sie eines haben, und bitten Sie Ihren Hoster oder Entwickler, nach versteckten Dateien zu suchen. Ein Problem im ersten Monat zu entdecken, ist eine kleine Aufgabe. Es nach einem Jahr zu entdecken, wenn Suchmaschinen die Website bereits markiert haben, ist eine viel größere."
+      ]
+    }
+  ],
+  "title": "WordPress-Sicherheitsgrundlagen für Geschäftsinhaber",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

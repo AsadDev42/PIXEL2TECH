@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech crea e mantiene siti web WordPress per aziende di servizi, inclusa la configurazione di sicurezza, la routine di aggiornamento e i backup che li mantengono funzionanti. Se il tuo sito non ha avuto un controllo di sicurezza quest'anno, una revisione WordPress è un punto di partenza pratico.",
+    "title": "Mantieni il tuo sito WordPress sicuro e funzionante"
+  },
+  "description": "La sicurezza di WordPress per imprenditori non richiede uno specialista. Una checklist di un'ora per accessi, aggiornamenti, backup e le impostazioni che fermano la maggior parte degli attacchi.",
+  "faqs": [
+    {
+      "a": "No. WordPress alimenta una grande parte dei siti web aziendali e il software principale viene mantenuto e corretto regolarmente. La maggior parte dei problemi deriva da accessi deboli, plugin vecchi e aggiornamenti mancanti, tutti elementi che un imprenditore può controllare.",
+      "q": "WordPress stesso è pericoloso per un sito web aziendale?"
+    },
+    {
+      "a": "Non per le nozioni di base. Un plugin di sicurezza gratuito e affidabile copre la protezione degli accessi, gli avvisi sui file e la scansione. Le versioni a pagamento aggiungono comodità e assistenza, che valgono la pena se nessuno del team controllerà regolarmente quella gratuita.",
+      "q": "Abbiamo bisogno di un plugin di sicurezza a pagamento?"
+    },
+    {
+      "a": "Almeno ogni settimana per un sito vetrina, e ogni giorno per un sito che riceve spesso ordini, prenotazioni o nuovi contenuti. La frequenza giusta è quella in cui perdere un giorno di modifiche è accettabile per l'azienda.",
+      "q": "Con quale frequenza devono essere eseguiti i backup?"
+    },
+    {
+      "a": "Cambia ogni password, metti il sito offline o in modalità manutenzione, ripristina dal backup pulito più recente e aggiorna tutto prima di tornare online. Poi scopri come è entrato l'attaccante, altrimenti succederà di nuovo.",
+      "q": "Cosa dobbiamo fare per primo se il sito viene hackerato?"
+    },
+    {
+      "a": "Inizia dagli accessi: password lunghe e univoche, nessun nome utente \"admin\", autenticazione a due fattori e nessun account vecchio. Poi aggiorna il core, il tema e i plugin ogni settimana con un backup prima, ed elimina ciò che non usi. Mantieni un backup che hai testato, limita i tentativi di accesso e controlla il sito ogni mese per individuare modifiche che non hai fatto tu. Queste nozioni di base richiedono circa un'ora e fermano la maggior parte degli attacchi automatizzati.",
+      "q": "Quali sono le nozioni di base sulla sicurezza di WordPress più importanti per un imprenditore?"
+    }
+  ],
+  "heading": "Nozioni di base sulla sicurezza di WordPress per imprenditori: una checklist di un'ora",
+  "internalLinks": [
+    {
+      "label": "Aggiornamenti dei plugin WordPress senza rompere il tuo sito: una routine settimanale sicura",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "Manutenzione WordPress: le attività mensili che impediscono ai piccoli problemi di diventare tempi di inattività",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "La sicurezza di WordPress per imprenditori non richiede uno specialista. Una checklist di un'ora che copre accessi, aggiornamenti, backup e le impostazioni che fermano la maggior parte degli attacchi.",
+  "keyTakeaways": [
+    "La maggior parte degli attacchi a WordPress sono scansioni automatizzate, non hacking mirato, quindi le difese di base ne fermano la maggior parte.",
+    "Accessi forti e univoci e l'autenticazione a due fattori contano più di qualsiasi plugin di sicurezza.",
+    "Gli aggiornamenti sono lavoro di sicurezza: eseguili ogni settimana, con un backup prima, e rimuovi ciò che non usi.",
+    "Un backup che hai testato è la differenza tra una brutta giornata e un sito web perso.",
+    "Limita i tentativi di accesso, nascondi la pagina di accesso e controlla il sito ogni mese per individuare modifiche che non hai fatto tu."
+  ],
+  "keywords": [
+    "WordPress security basics",
+    "WordPress security checklist",
+    "secure WordPress site",
+    "business WordPress security",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Nozioni di base sulla sicurezza di WordPress per imprenditori: una checklist di un'ora",
+  "path": "/blog/wordpress-security-basics-business-owners",
+  "sections": [
+    {
+      "heading": "Correggi prima gli accessi, perché è lì che iniziano gli attacchi",
+      "paragraphs": [
+        "La maggior parte dei siti WordPress non viene hackerata da un attaccante esperto che li prende di mira personalmente. Vengono trovati da scansioni automatizzate alla ricerca di accessi deboli, plugin vecchi e aggiornamenti mancanti. Questa è una buona notizia per un imprenditore, perché le soluzioni sono semplici e richiedono circa un'ora. Questa checklist copre le nozioni di base che fermano la maggior parte degli attacchi, nell'ordine più importante.",
+        "La pagina di accesso è la parte più attaccata di un sito WordPress. Inizia da lì. Ogni account utente deve avere una password lunga e univoca, conservata in un gestore di password invece di essere annotata o riutilizzata da un altro servizio. Il nome utente amministratore non deve mai essere \"admin\", perché è il primo nome che ogni scansione automatizzata prova. Crea un nuovo account amministratore con un nome utente meno ovvio, poi elimina il vecchio account \"admin\", spostando i suoi contenuti nel nuovo.",
+        "Attiva l'autenticazione a due fattori per ogni account che può pubblicare o modificare le impostazioni. La maggior parte dei plugin di sicurezza la offre e la configurazione richiede pochi minuti. Con l'autenticazione a due fattori attiva, una password rubata da sola non basta per entrare, il che chiude la via d'ingresso più comune in un sito. Rimuovi anche i vecchi account. Un ex dipendente o un libero professionista il cui account funziona ancora è una porta che hai dimenticato di chiudere a chiave."
+      ]
+    },
+    {
+      "heading": "Aggiorna tutto e rimuovi ciò che non usi",
+      "paragraphs": [
+        "Plugin e temi obsoleti sono la seconda via d'ingresso più comune in un sito WordPress. Stabilisci un momento settimanale, alla stessa ora ogni settimana, per aggiornare il core, il tema e ogni plugin che usi. Fai un backup prima di aggiornare e controlla il sito dopo, in modo che un aggiornamento difettoso venga individuato lo stesso giorno. Per una routine sicura che copre l'intero processo di aggiornamento, leggi [Aggiornamenti dei plugin WordPress senza rompere il tuo sito](/blog/wordpress-plugin-updates-safe-routine).",
+        "Altrettanto importante è rimuovere ciò che non usi. Ogni plugin e tema inattivo è comunque codice sul server, e il codice vecchio è dove si nascondono le vulnerabilità. Se un plugin non è stato usato per tre mesi, eliminalo, non limitarti a disattivarlo. Lo stesso vale per i temi: mantieni il tema attivo e un tema predefinito come riserva, ed elimina il resto. Un sito più piccolo è un sito più sicuro, ed è anche più veloce da sottoporre a backup."
+      ]
+    },
+    {
+      "heading": "Mantieni un backup che hai effettivamente testato",
+      "paragraphs": [
+        "Un backup è utile solo se funziona. Molte aziende scoprono troppo tardi che i loro backup fallivano silenziosamente da mesi. Controlla oggi la pianificazione dei backup: i backup automatici devono essere eseguiti almeno ogni settimana, e ogni giorno se il sito cambia spesso o riceve ordini. Conserva almeno una copia in un luogo diverso dallo stesso server, in modo che un problema del server non porti via anche il backup.",
+        "Poi testa il ripristino, almeno una volta. Una copia di staging o un test locale è sufficiente per confermare che il backup contiene il database e i file, e che il sito funziona una volta ripristinato. Annota i passaggi di ripristino mentre lo fai, in modo che la persona successiva non debba indovinare sotto pressione. Un backup testato trasforma un hacking in un pomeriggio di lavoro. Uno non testato lo trasforma in una ricostruzione."
+      ]
+    },
+    {
+      "heading": "Aggiungi le protezioni semplici che bloccano le scansioni automatizzate",
+      "paragraphs": [
+        "Alcune piccole impostazioni bloccano una grande parte degli attacchi automatizzati. Limita i tentativi di accesso, in modo che una scansione che prova centinaia di password venga bloccata dopo pochi tentativi. Cambia l'indirizzo della pagina di accesso se la tua configurazione lo consente, in modo che le scansioni alla ricerca dell'indirizzo standard non trovino nulla. Disabilita la modifica dei file dall'interno della dashboard di WordPress, in modo che un attaccante che riesce a entrare non possa modificare facilmente i file del tema e dei plugin.",
+        "Aggiungi un plugin di sicurezza affidabile e attiva le sue protezioni di base: limitazione dei tentativi di accesso, avvisi di modifica dei file e un firewall se incluso. Non è necessario attivare ogni funzione, e non servono due plugin di sicurezza in competizione tra loro. Un plugin ben configurato, più le impostazioni sopra, copre le nozioni di base. Controlla i suoi avvisi ogni settimana e intervieni lo stesso giorno."
+      ]
+    },
+    {
+      "heading": "Controlla il sito ogni mese per individuare modifiche che non hai fatto tu",
+      "paragraphs": [
+        "La sicurezza non è un lavoro una tantum. Una volta al mese, dedica quindici minuti a controllare il sito alla ricerca di segnali di problemi. Guarda l'elenco degli utenti per individuare account che non riconosci. Guarda l'elenco dei plugin per individuare qualcosa di nuovo. Controlla la homepage e alcune pagine chiave per individuare link o testi che non hai aggiunto. Controlla il registro del plugin di sicurezza per individuare accessi falliti ripetuti dallo stesso luogo.",
+        "Se qualcosa sembra sbagliato, non ignorarlo. Cambia tutte le password, ripristina da un backup pulito se ne hai uno e chiedi al tuo host o sviluppatore di cercare file nascosti. Individuare un problema nel primo mese è un piccolo lavoro. Individuarlo dopo un anno, quando i motori di ricerca hanno già segnalato il sito, è un lavoro molto più grande."
+      ]
+    }
+  ],
+  "title": "Nozioni di base sulla sicurezza di WordPress per imprenditori",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

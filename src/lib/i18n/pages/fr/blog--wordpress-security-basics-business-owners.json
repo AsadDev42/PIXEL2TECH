@@ -1,0 +1,99 @@
+{
+  "cta": {
+    "body": "Pixel2Tech crée et entretient des sites web WordPress pour les entreprises de services, y compris la configuration de sécurité, la routine de mises à jour et les sauvegardes qui les maintiennent en fonctionnement. Si votre site n'a pas eu de contrôle de sécurité cette année, un audit WordPress est un point de départ pratique.",
+    "title": "Gardez votre site WordPress sécurisé et fonctionnel"
+  },
+  "description": "La sécurité WordPress pour les chefs d'entreprise n'a pas besoin d'un spécialiste. Une liste de contrôle d'une heure pour les connexions, les mises à jour, les sauvegardes et les réglages qui stoppent la plupart des attaques.",
+  "faqs": [
+    {
+      "a": "Non. WordPress propulse une grande partie des sites web d'entreprises, et le logiciel de base est maintenu et corrigé régulièrement. La plupart des problèmes viennent de connexions faibles, de plugins anciens et de mises à jour manquantes, autant de choses qu'un chef d'entreprise peut contrôler.",
+      "q": "WordPress lui-même est-il dangereux pour un site web d'entreprise ?"
+    },
+    {
+      "a": "Pas pour les bases. Un plugin de sécurité gratuit et réputé couvre la protection des connexions, les alertes sur les fichiers et l'analyse. Les versions payantes ajoutent du confort et de l'assistance, ce qui vaut le coup si personne dans l'équipe ne vérifiera régulièrement la version gratuite.",
+      "q": "Avons-nous besoin d'un plugin de sécurité payant ?"
+    },
+    {
+      "a": "Au moins chaque semaine pour un site vitrine, et chaque jour pour un site qui prend des commandes, des réservations ou du nouveau contenu souvent. La bonne fréquence est celle où perdre une journée de changements est acceptable pour l'entreprise.",
+      "q": "À quelle fréquence les sauvegardes doivent-elles s'exécuter ?"
+    },
+    {
+      "a": "Changez tous les mots de passe, mettez le site hors ligne ou en mode maintenance, restaurez à partir de la sauvegarde propre la plus récente et mettez tout à jour avant de remettre le site en ligne. Trouvez ensuite comment l'attaquant est entré, sinon cela se reproduira.",
+      "q": "Que devons-nous faire en premier si le site est piraté ?"
+    },
+    {
+      "a": "Commencez par les connexions : des mots de passe longs et uniques, aucun identifiant \"admin\", l'authentification à deux facteurs et aucun ancien compte. Mettez ensuite à jour le cœur, le thème et les plugins chaque semaine avec une sauvegarde d'abord, et supprimez ce que vous n'utilisez pas. Gardez une sauvegarde que vous avez testée, limitez les tentatives de connexion et vérifiez le site chaque mois pour repérer les changements que vous n'avez pas faits. Ces bases prennent environ une heure et stoppent la plupart des attaques automatisées.",
+      "q": "Quelles sont les bases de sécurité WordPress les plus importantes pour un chef d'entreprise ?"
+    }
+  ],
+  "heading": "Bases de la sécurité WordPress pour les chefs d'entreprise : une liste de contrôle d'une heure",
+  "internalLinks": [
+    {
+      "label": "Mises à jour de plugins WordPress sans casser votre site : une routine hebdomadaire sûre",
+      "to": "/blog/wordpress-plugin-updates-safe-routine"
+    },
+    {
+      "label": "Maintenance WordPress : les tâches mensuelles qui empêchent les petits problèmes de devenir des interruptions",
+      "to": "/blog/wordpress-monthly-maintenance-tasks"
+    }
+  ],
+  "intro": "La sécurité WordPress pour les chefs d'entreprise n'a pas besoin d'un spécialiste. Une liste de contrôle d'une heure couvrant les connexions, les mises à jour, les sauvegardes et les réglages qui stoppent la plupart des attaques.",
+  "keyTakeaways": [
+    "La plupart des attaques WordPress sont des analyses automatisées, pas du piratage ciblé, donc des défenses de base en stoppent la plupart.",
+    "Des connexions fortes et uniques et l'authentification à deux facteurs comptent plus que n'importe quel plugin de sécurité.",
+    "Les mises à jour sont un travail de sécurité : lancez-les chaque semaine, avec une sauvegarde d'abord, et supprimez ce que vous n'utilisez pas.",
+    "Une sauvegarde que vous avez testée fait la différence entre une mauvaise journée et un site web perdu.",
+    "Limitez les tentatives de connexion, masquez la page de connexion et vérifiez le site chaque mois pour repérer les changements que vous n'avez pas faits."
+  ],
+  "keywords": [
+    "WordPress security basics",
+    "WordPress security checklist",
+    "secure WordPress site",
+    "business WordPress security",
+    "Pixel2Tech WordPress"
+  ],
+  "kind": "article",
+  "nav": "Bases de la sécurité WordPress pour les chefs d'entreprise : une liste de contrôle d'une heure",
+  "path": "/blog/wordpress-security-basics-business-owners",
+  "sections": [
+    {
+      "heading": "Corrigez d'abord les connexions, car c'est là que les attaques commencent",
+      "paragraphs": [
+        "La plupart des sites WordPress ne sont pas piratés par un attaquant compétent qui les cible personnellement. Ils sont trouvés par des analyses automatisées à la recherche de connexions faibles, de plugins anciens et de mises à jour manquantes. C'est une bonne nouvelle pour un chef d'entreprise, car les corrections sont simples et prennent environ une heure. Cette liste de contrôle couvre les bases qui stoppent la plupart des attaques, dans l'ordre le plus important.",
+        "La page de connexion est la partie la plus attaquée d'un site WordPress. Commencez par là. Chaque compte utilisateur doit avoir un mot de passe long et unique, stocké dans un gestionnaire de mots de passe plutôt que noté ou réutilisé depuis un autre service. L'identifiant administrateur ne doit jamais être \"admin\", car c'est le premier nom que chaque analyse automatisée essaie. Créez un nouveau compte administrateur avec un identifiant moins évident, puis supprimez l'ancien compte \"admin\" en transférant son contenu vers le nouveau.",
+        "Activez l'authentification à deux facteurs pour chaque compte qui peut publier ou modifier des réglages. La plupart des plugins de sécurité la proposent, et sa configuration prend quelques minutes. Avec l'authentification à deux facteurs activée, un mot de passe volé seul ne suffit pas à entrer, ce qui ferme la voie d'entrée la plus courante dans un site. Supprimez aussi les anciens comptes. Un ancien employé ou un freelance dont le compte fonctionne encore est une porte que vous avez oublié de verrouiller."
+      ]
+    },
+    {
+      "heading": "Mettez tout à jour et supprimez ce que vous n'utilisez pas",
+      "paragraphs": [
+        "Les plugins et thèmes obsolètes sont la deuxième voie d'entrée la plus courante dans un site WordPress. Fixez un moment hebdomadaire, à la même heure chaque semaine, pour mettre à jour le cœur, le thème et chaque plugin que vous utilisez. Faites une sauvegarde avant la mise à jour et vérifiez le site après, afin qu'une mise à jour défectueuse soit repérée le jour même. Pour une routine sûre qui couvre tout le processus de mise à jour, lisez [Mises à jour de plugins WordPress sans casser votre site](/blog/wordpress-plugin-updates-safe-routine).",
+        "Tout aussi important : supprimez ce que vous n'utilisez pas. Chaque plugin et thème inactif reste du code sur le serveur, et le code ancien est l'endroit où se cachent les vulnérabilités. Si un plugin n'a pas été utilisé depuis trois mois, supprimez-le, ne le désactivez pas seulement. Il en va de même pour les thèmes : gardez le thème actif et un thème par défaut comme solution de secours, et supprimez le reste. Un site plus petit est un site plus sûr, et il est aussi plus rapide à sauvegarder."
+      ]
+    },
+    {
+      "heading": "Gardez une sauvegarde que vous avez réellement testée",
+      "paragraphs": [
+        "Une sauvegarde n'est utile que si elle fonctionne. Beaucoup d'entreprises découvrent trop tard que leurs sauvegardes échouaient silencieusement depuis des mois. Vérifiez aujourd'hui le calendrier de sauvegarde : les sauvegardes automatiques doivent s'exécuter au moins chaque semaine, et chaque jour si le site change souvent ou prend des commandes. Conservez au moins une copie ailleurs que sur le même serveur, afin qu'un problème de serveur n'emporte pas la sauvegarde avec lui.",
+        "Testez ensuite la restauration, au moins une fois. Une copie de préproduction ou un test local suffit pour confirmer que la sauvegarde contient la base de données et les fichiers, et que le site fonctionne une fois restauré. Notez les étapes de restauration pendant que vous le faites, afin que la personne suivante n'ait pas à deviner sous pression. Une sauvegarde testée transforme un piratage en un après-midi de travail. Une sauvegarde non testée le transforme en reconstruction."
+      ]
+    },
+    {
+      "heading": "Ajoutez les protections simples qui bloquent les analyses automatisées",
+      "paragraphs": [
+        "Quelques petits réglages bloquent une grande partie des attaques automatisées. Limitez les tentatives de connexion, afin qu'une analyse qui essaie des centaines de mots de passe soit bloquée après quelques essais. Changez l'adresse de la page de connexion si votre configuration le permet, afin que les analyses à la recherche de l'adresse standard ne trouvent rien. Désactivez l'édition de fichiers depuis le tableau de bord WordPress, afin qu'un attaquant qui entre ne puisse pas facilement modifier les fichiers du thème et des plugins.",
+        "Ajoutez un plugin de sécurité réputé et activez ses protections de base : limitation des tentatives de connexion, alertes de modification de fichiers et un pare-feu s'il est inclus. Vous n'avez pas besoin d'activer toutes les fonctions, ni de deux plugins de sécurité qui se font concurrence. Un plugin bien configuré, plus les réglages ci-dessus, couvre les bases. Vérifiez ses alertes chaque semaine et agissez le jour même."
+      ]
+    },
+    {
+      "heading": "Vérifiez le site chaque mois pour repérer les changements que vous n'avez pas faits",
+      "paragraphs": [
+        "La sécurité n'est pas un travail ponctuel. Une fois par mois, passez quinze minutes à vérifier le site pour repérer les signes de problèmes. Regardez la liste des utilisateurs pour repérer les comptes que vous ne reconnaissez pas. Regardez la liste des plugins pour repérer quelque chose de nouveau. Vérifiez la page d'accueil et quelques pages clés pour repérer des liens ou du texte que vous n'avez pas ajoutés. Vérifiez le journal du plugin de sécurité pour repérer des connexions échouées répétées depuis le même endroit.",
+        "Si quelque chose semble anormal, ne l'ignorez pas. Changez tous les mots de passe, restaurez à partir d'une sauvegarde propre si vous en avez une, et demandez à votre hébergeur ou à votre développeur de chercher des fichiers cachés. Détecter un problème dès le premier mois est un petit travail. Le détecter après un an, quand les moteurs de recherche ont déjà signalé le site, en est un bien plus grand."
+      ]
+    }
+  ],
+  "title": "Bases de la sécurité WordPress pour les chefs d'entreprise",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

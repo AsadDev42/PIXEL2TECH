@@ -1,0 +1,315 @@
+{
+  "kind": "article",
+  "path": "/blog/shopify-developer-rates",
+  "nav": "Tarifas de desarrolladores de Shopify en 2026: qué pagan las marcas de EE. UU. y por qué",
+  "title": "Tarifas por hora de desarrolladores de Shopify en 2026: qué pagan las marcas de EE. UU.",
+  "description": "Las tarifas de los desarrolladores de Shopify dependen del modelo de contratación y de la tarea. Compara precios de freelancers, agencias y equipos externos, contratos de mantenimiento mensuales y cómo evaluar a un desarrollador.",
+  "heading": "Tarifas de desarrolladores de Shopify en 2026: qué pagan las marcas de EE. UU. y por qué",
+  "intro": "Cuánto cobran los desarrolladores de Shopify en 2026, por qué las tarifas cotizadas difieren tanto y cómo comparar freelancers, agencias y equipos externos antes de contratar.",
+  "translatedAt": "2026-12-06",
+  "sections": [
+    {
+      "heading": "¿Cuánto cobra un desarrollador de Shopify por hora?",
+      "definition": "Las tarifas por hora de los desarrolladores de Shopify varían porque la gente compara cosas distintas. A septiembre de 2026, el salario mediano del BLS para desarrolladores web y diseñadores digitales de EE. UU. es de $47.85 por hora (pago de empleado), las medianas de marketplaces citadas por Shopify van de unos $15 a $55+ por hora, y las agencias facturan más para cubrir gestión, control de calidad y continuidad.",
+      "paragraphs": [
+        "Busca tarifas de desarrolladores de Shopify y verás rangos como $15 a $95, o $25 a $160. Ambos pueden ser ciertos, porque cada uno mezcla tres cifras distintas: lo que se paga a un empleado, lo que cobra un freelancer en un marketplace y lo que factura una agencia. Mezclarlas es la forma en que los compradores terminan comparando una cotización de $30 con una de $150 como si fueran el mismo servicio.",
+        "Empieza con los datos salariales. El [Manual de Perspectivas Ocupacionales del BLS](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) reporta una mediana de mayo de 2025 de $99,520 al año, o $47.85 por hora, para desarrolladores web y diseñadores digitales combinados. Solo los desarrolladores web tuvieron una mediana de $92,650, con el 10 por ciento más bajo por debajo de $48,100 y el 10 por ciento más alto por encima de $162,290.",
+        "Un salario no es una tarifa. El [comunicado del BLS sobre costos del empleador de junio de 2026](https://www.bls.gov/news.release/ecec.nr0.htm) muestra que los salarios representan el 70.0 por ciento de la compensación total de los trabajadores del sector privado, y los beneficios componen el resto. Como estimación ilustrativa: $47.85 dividido entre 0.70 da unos $68 por hora en costo para el empleador de un desarrollador mediano, antes de contratación, software, gestión y horas que no se pueden facturar. Cualquier contratista o agencia tiene que recuperar esos costos en algún punto de su precio.",
+        "Las tarifas de marketplace están en el otro extremo. La [guía de mayo de 2026 de Shopify sobre trabajar con un desarrollador](https://www.shopify.com/blog/developers-for-retail-website), que cita a Upwork, lista tarifas medianas de aproximadamente $15 por hora para desarrolladores front-end de nivel inicial, $35 para trabajo front-end de nivel intermedio a avanzado y $55 o más para desarrolladores full-stack. Esas son medianas de desarrolladores web en general en un marketplace global, no específicamente de especialistas en Shopify que cotizan para una marca estadounidense.",
+        "La cifra por hora también oculta la velocidad. Como ejemplo ilustrativo: un desarrollador a $30 por hora que necesita 20 horas para una sección personalizada cuesta $600, mientras que uno a $90 por hora que ha creado docenas de secciones similares y necesita 6 horas cuesta $540. Pide una estimación en horas junto con la tarifa y compara los totales."
+      ],
+      "table": {
+        "caption": "De dónde provienen las cifras comunes de tarifas de Shopify (a septiembre de 2026)",
+        "headers": ["Cifra", "Qué mide", "Fuente"],
+        "rows": [
+          [
+            "$47.85/hora mediana",
+            "Salario pagado a empleados de EE. UU. en desarrollo web y diseño digital (mayo de 2025)",
+            "Manual de Perspectivas Ocupacionales del BLS"
+          ],
+          [
+            "Unos $68/hora (ilustrativo)",
+            "El mismo salario mediano ajustado para que los salarios sean el 70 % de la compensación total",
+            "Nuestro cálculo a partir de los datos de salarios y costos del empleador del BLS"
+          ],
+          [
+            "Unos $15 a $35/hora",
+            "Tarifas medianas para desarrolladores front-end de nivel inicial a avanzado en Upwork",
+            "Guía de contratación de desarrolladores de Shopify de mayo de 2026, que cita a Upwork"
+          ],
+          [
+            "Unos $55+/hora",
+            "Tarifas medianas para desarrolladores full-stack en Upwork",
+            "Guía de contratación de desarrolladores de Shopify de mayo de 2026, que cita a Upwork"
+          ],
+          [
+            "Varía según la empresa",
+            "Tarifas de agencia, que suelen incluir gestión de proyecto, control de calidad y diseño",
+            "Pide a cada agencia una lista de tarifas por escrito"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Agencia vs. freelancer vs. equipo externo vs. interno",
+      "definition": "El modelo de contratación define la mayor parte del precio: los freelancers cuestan menos por hora, las agencias cuestan más pero aportan continuidad y control de calidad, los equipos externos intercambian solapamiento de zona horaria por tarifas más bajas, y las contrataciones internas solo compensan con una demanda constante a tiempo completo.",
+      "paragraphs": [
+        "La mayor parte de la brecha entre cotizaciones proviene de a quién contratas, no de su nivel de habilidad. Un freelancer en solitario y una agencia de cinco personas pueden tener las mismas habilidades en Liquid. El precio de la agencia incluye un gerente de proyecto, un segundo par de ojos sobre el código y alguien que retome el trabajo si un desarrollador se va.",
+        "El [Directorio de Socios](https://www.shopify.com/partners/directory) oficial de Shopify te permite filtrar socios por servicio, ubicación y precio, y muestra reseñas, muestras de trabajo y nivel de socio. Es un punto de partida razonable para una lista corta, aunque aparecer en el directorio te dice que una empresa existe, no que encaja con tu trabajo.",
+        "Los equipos externos son un modelo de contratación más, no una categoría propia. Pueden funcionar para trabajo con un brief claro y un proceso de control de calidad por escrito. Si estás considerando esa ruta, nuestra guía sobre [externalizar el desarrollo web](/blog/how-to-outsource-web-development) cubre contratos, horas de solapamiento y condiciones de pago."
+      ],
+      "table": {
+        "caption": "Modelos de contratación de Shopify comparados",
+        "headers": ["Modelo", "Ideal para", "Cuidado con"],
+        "rows": [
+          [
+            "Freelancer",
+            "Tareas pequeñas y bien definidas; un propietario de tienda que puede revisar el trabajo",
+            "Punto único de fallo; disponibilidad durante los lanzamientos; código que queda sin documentar"
+          ],
+          [
+            "Agencia de EE. UU., Reino Unido o UE",
+            "Rediseños, migraciones, proyectos que necesitan diseño más desarrollo",
+            "Tarifas más altas; personal júnior haciendo el trabajo vendido por seniors"
+          ],
+          [
+            "Estudio o equipo externo",
+            "Desarrollo continuo con una lista de tareas clara y especificaciones por escrito",
+            "Brechas de zona horaria; los briefs vagos se convierten en retrabajo"
+          ],
+          [
+            "Desarrollador interno",
+            "Tiendas con demanda de desarrollo continua a tiempo completo",
+            "Costo total para el empleador, tiempo de contratación y semanas ociosas entre proyectos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por hora, alcance fijo o contrato mensual: ¿qué modelo de precios encaja?",
+      "definition": "Usa el cobro por hora para tareas pequeñas o inciertas, el alcance fijo para proyectos que puedas especificar por escrito y un contrato mensual cuando tengas una lista constante de cambios cada mes.",
+      "paragraphs": [
+        "La facturación por hora es honesta para trabajos pequeños y para trabajo de investigación, como descubrir qué ralentiza una página de producto. El riesgo son las horas abiertas, así que fija un tope y pide una breve conclusión por escrito antes de que el desarrollador continúe.",
+        "El alcance fijo encaja con proyectos de límites claros: una nueva sección personalizada, una plantilla de página de destino, una migración con un tamaño de catálogo conocido. El precio es tan fijo como el documento de alcance. Todo lo que falte en él se convierte en una orden de cambio.",
+        "Un contrato mensual compra un bloque de horas o un conjunto de resultados cada mes. Funciona cuando tu lista de tareas es constante, por ejemplo nuevas secciones de campaña, cambios en apps y corrección de errores. Pregunta qué pasa con las horas no utilizadas, con qué rapidez se atienden los problemas urgentes y si el contrato incluye revisiones de actualizaciones del tema y de las apps."
+      ],
+      "bullets": [
+        "Lo que debe especificar un contrato de mantenimiento de Shopify: horas o entregables mensuales, tiempo de respuesta para problemas urgentes y qué cuenta como urgente.",
+        "Cómo se tratan las horas no utilizadas (se acumulan, tienen tope o se pierden).",
+        "Quién revisa las actualizaciones del tema y los cambios de apps antes de que se publiquen.",
+        "Dónde vive el código (un repositorio Git de tu propiedad) y cómo se documentan los cambios.",
+        "Cómo puede terminar el contrato cualquiera de las partes y qué se entrega."
+      ]
+    },
+    {
+      "heading": "Qué implican las tareas comunes de Shopify",
+      "paragraphs": [
+        "Las cotizaciones tienen más sentido cuando sabes qué contiene la tarea. Una solicitud de una línea como «añadir una tabla de tallas» puede significar un ajuste del tema, una sección personalizada o una app, y estas difieren en esfuerzo por un factor de diez.",
+        "Si estás decidiendo entre un tema prémium y un desarrollo a medida, nuestra comparación de [personalización de temas de Shopify vs. un tema personalizado](/blog/shopify-theme-customization-vs-custom-theme) profundiza en esa elección. Para la lógica de backend específica de tu tienda, consulta [app de Shopify personalizada vs. app pública](/blog/custom-shopify-app-vs-public-app)."
+      ],
+      "table": {
+        "caption": "Tareas típicas de Shopify y qué impulsa su costo",
+        "headers": ["Tarea", "Qué implica", "Principal factor de costo", "Precio habitual"],
+        "rows": [
+          [
+            "Ajustes del tema y edición de contenido",
+            "Cambios en el editor del tema; sin código",
+            "Número de plantillas y páginas afectadas",
+            "Por hora"
+          ],
+          [
+            "Sección o bloque personalizado",
+            "Liquid, un esquema con ajustes y preajustes, CSS y JavaScript, pruebas en distintas plantillas",
+            "Qué tan configurable debe ser para tu equipo",
+            "Fijo por sección"
+          ],
+          [
+            "Instalación e integración de una app",
+            "Configurar la app, colocar sus bloques, eliminar código sobrante, comprobar la velocidad",
+            "Si la app usa extensiones de app para temas o edita el código del tema",
+            "Por hora o fijo"
+          ],
+          [
+            "App personalizada",
+            "App específica de la tienda construida sobre la GraphQL Admin API, alojamiento, mantenimiento de versiones de la API",
+            "Integraciones, volumen de datos y mantenimiento continuo",
+            "Desarrollo fijo más contrato mensual"
+          ],
+          [
+            "Migración de plataforma",
+            "Mapeo de datos, importaciones, redirecciones, reconstrucción de ajustes, pruebas de lanzamiento",
+            "Tamaño del catálogo, datos personalizados y suscripciones",
+            "Alcance fijo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Qué habilidades de Shopify debe tener un desarrollador en 2026?",
+      "paragraphs": [
+        "La plataforma ha cambiado lo suficiente como para que la experiencia de hace cinco años pueda ser un lastre. Un desarrollador que sigue editando theme.liquid para cada app, o que escribe integraciones nuevas contra la API REST, te construirá algo más difícil de mantener.",
+        "La documentación de Shopify es explícita en dos puntos. Su [referencia de la REST Admin API](https://shopify.dev/docs/api/admin-rest) indica que REST se convirtió en una API heredada el 1 de octubre de 2024, y que a partir del 1 de abril de 2025 todas las apps públicas nuevas deben construirse solo con la GraphQL Admin API. Y las [extensiones de app para temas](https://shopify.dev/docs/apps/build/online-store/theme-app-extensions), que permiten a las apps añadir bloques sin que nadie edite el código del tema, funcionan con temas de Online Store 2.0."
+      ],
+      "bullets": [
+        "Liquid y Online Store 2.0: plantillas JSON, secciones, bloques y preajustes para que tu equipo pueda reorganizar páginas en el editor del tema.",
+        "Extensiones de app para temas: sabe cuándo una app debe añadir un bloque en lugar de pegar código en el tema.",
+        "GraphQL Admin API: construye integraciones nuevas sobre GraphQL, no sobre la API REST heredada.",
+        "Shopify CLI y Git: trabaja en un tema de desarrollo o no publicado y mantiene el código en control de versiones.",
+        "Hábitos de rendimiento: comprueba qué añade cada app y script al peso de la página antes de publicarlo.",
+        "Conceptos básicos de accesibilidad: navegación con teclado, estados de foco, etiquetas y contraste de color en secciones personalizadas."
+      ]
+    },
+    {
+      "heading": "Preguntas para hacer a un desarrollador de Shopify antes de contratar",
+      "paragraphs": [
+        "Los buenos desarrolladores responden a estas preguntas rápido y con concreción. Las respuestas vagas son la señal útil, así que anótalas."
+      ],
+      "bullets": [
+        "¿Dónde trabajarás en el tema? Respuesta preocupante: «directamente en el tema publicado».",
+        "¿Cómo editará mi equipo lo que construyas? Respuesta preocupante: «envíame un mensaje y lo cambio». Las secciones personalizadas deben poder editarse en el editor del tema.",
+        "¿Qué API usará esta integración? Respuesta preocupante: la REST Admin API para trabajo nuevo, sin ningún plan para GraphQL.",
+        "¿Cómo añades funciones de apps a la tienda? Respuesta preocupante: siempre editando theme.liquid.",
+        "¿A quién pertenece el código y dónde se guarda? Respuesta preocupante: «en mi computadora» o ninguna respuesta por escrito.",
+        "¿Qué pasa cuando el desarrollador del tema publica una actualización? Respuesta preocupante: ningún plan para fusionar las actualizaciones con tus cambios.",
+        "¿Qué acceso necesitas? Respuesta preocupante: «solo envíame tus credenciales»."
+      ]
+    },
+    {
+      "heading": "¿Cómo dar acceso a un desarrollador de Shopify de forma segura?",
+      "definition": "Dale a los desarrolladores una cuenta de colaborador con solo los permisos que su tarea necesita, haz que trabajen en una copia no publicada de tu tema y mantén el código y las exportaciones de datos bajo tu control.",
+      "paragraphs": [
+        "Shopify creó las cuentas de colaborador para esto. Según el [Centro de Ayuda de Shopify](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts), los colaboradores son Socios de Shopify a los que permites entrar en tu tienda. Puedes exigir un código de solicitud de 4 dígitos, elegir sus permisos, y no cuentan para tu límite de cuentas de personal. El acceso caduca por sí solo si un colaborador no inicia sesión durante 90 días, y la propiedad no puede transferirse a un colaborador.",
+        "Más allá del acceso, protege el trabajo en sí. Pide al desarrollador que duplique el tema publicado y construya sobre la copia. Exporta productos, clientes y pedidos a CSV antes de cambios grandes, ya que las exportaciones de datos y las apps de respaldo son tu red de seguridad si una importación sale mal."
+      ],
+      "bullets": [
+        "Envía un código de solicitud de colaborador en lugar de compartir tu contraseña.",
+        "Concede solo los permisos que la tarea necesita; retíralos cuando termine el trabajo.",
+        "Exige trabajo en un tema duplicado o de desarrollo, con vista previa antes de publicar.",
+        "Mantén el código del tema en un repositorio Git propiedad de tu empresa.",
+        "Pon la propiedad del código y del diseño en el contrato, con transferencia al pagar.",
+        "Exporta los datos clave a CSV antes de migraciones, ediciones masivas o cambios de apps."
+      ],
+      "callout": {
+        "title": "Desde el estudio",
+        "body": "Antes de cotizar trabajo de Shopify más grande, pedimos acceso de colaborador limitado a temas y apps y dedicamos tiempo a leer lo que ya existe. La mayoría de las sorpresas en las estimaciones provienen del código existente: una app antigua que inyectó scripts en el tema, un tema muy editado que no puede recibir actualizaciones, o datos de productos sostenidos solo por etiquetas. Una auditoría breve y pagada antes de una cotización grande cuesta menos que una orden de cambio a mitad de camino."
+      }
+    },
+    {
+      "heading": "Cómo escribir un brief que consiga cotizaciones comparables",
+      "paragraphs": [
+        "La mayor parte de la dispersión de cotizaciones proviene de lecturas distintas de la misma solicitud breve. Un brief de una página la reduce, y hace que la cotización más barata sea más fácil de juzgar, porque puedes ver lo que dejó fuera.",
+        "Envía el mismo brief a cada desarrollador o agencia, pide un desglose por partidas y pregunta a cada uno qué necesitaría saber para cerrar el precio. Las preguntas que hacen te dicen tanto como la cifra.",
+        "Cuando lleguen las cotizaciones, alinéalas por tarea y no por total. Si un desarrollador incluyó el control de calidad en móvil y otro no, o uno incluyó eliminar el código sobrante de una app antigua y otro asumió que estaba limpio, no estás viendo una cotización barata y una cara. Estás viendo dos trabajos distintos."
+      ],
+      "bullets": [
+        "URL de la tienda, nombre y versión del tema actual, y plan de Shopify.",
+        "El objetivo de negocio (por ejemplo, menos tickets de soporte sobre tallas), no solo la función.",
+        "Capturas de pantalla o enlaces de Figma para todo lo visual, incluido el móvil.",
+        "Qué páginas o plantillas están dentro del alcance y cuáles no.",
+        "Apps implicadas y si alguna debería eliminarse.",
+        "Quién de tu equipo editará el resultado y con qué frecuencia.",
+        "Fecha límite, rango de presupuesto y cómo prefieres pagar (por hora, fijo, contrato mensual).",
+        "Criterios de aceptación: cómo decidirás que el trabajo está terminado."
+      ]
+    },
+    {
+      "heading": "Dónde encaja Pixel2Tech",
+      "paragraphs": [
+        "Somos un estudio en Lahore que diseña y construye tiendas de Shopify, secciones personalizadas e integraciones específicas para cada tienda, y hemos producido creatividad social y publicitaria para marcas de Shopify como MADLUVV. Trabajamos con briefs por escrito, en temas duplicados, con el código en repositorios propiedad de nuestros clientes.",
+        "Si estás comparando cotizaciones, la lista de verificación del brief anterior es útil con cualquier proveedor. Si quieres que revisemos el tuyo, consulta nuestros [servicios de desarrollo de Shopify](/shopify-development-agency)."
+      ]
+    }
+  ],
+  "disclosure": "Pixel2Tech es un estudio de diseño y desarrollo en Lahore, Pakistán, que trabaja con clientes en EE. UU., Reino Unido y Europa, y ofrece los servicios de desarrollo de Shopify que se tratan aquí.",
+  "keyTakeaways": [
+    "No existe una tarifa única para desarrolladores de Shopify. Las cifras publicadas mezclan salarios de empleados, tarifas de freelancers de marketplaces y tarifas de agencias, así que compara cosas equivalentes.",
+    "La Oficina de Estadísticas Laborales de EE. UU. sitúa el salario mediano de mayo de 2025 para desarrolladores web y diseñadores digitales en $47.85 por hora. Eso es lo que gana un empleado, no lo que se factura a un cliente.",
+    "La propia guía de contratación de 2026 de Shopify, que cita a Upwork, lista tarifas medianas de marketplace de unos $15 a $35 por hora para trabajo front-end y $55+ para desarrolladores full-stack. Las agencias cobran más porque incluyen gestión de proyecto, control de calidad y continuidad.",
+    "Pon precio a la tarea, no a la hora: un cambio de ajuste del tema, una sección personalizada, una integración de app, una app personalizada y una migración conllevan un esfuerzo y un riesgo muy distintos.",
+    "Antes de contratar, comprueba la experiencia con secciones de Online Store 2.0, extensiones de app para temas y la GraphQL Admin API, y concede acceso mediante una cuenta de colaborador, nunca con tus propias credenciales."
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuánto cobra un desarrollador de Shopify por hora en EE. UU.?",
+      "a": "Depende del modelo de contratación. El BLS reporta un salario mediano de mayo de 2025 de $47.85 por hora para desarrolladores web y diseñadores digitales de EE. UU., pero eso es pago de empleado, no una tarifa para clientes. La guía de contratación de 2026 de Shopify cita medianas de Upwork de unos $15 a $35 por hora para trabajo front-end y $55+ para full-stack. Las agencias de EE. UU. suelen cobrar más porque sus tarifas incluyen gestión de proyecto y control de calidad."
+    },
+    {
+      "q": "¿Debería contratar a una agencia de Shopify o a un freelancer?",
+      "a": "Contrata a un freelancer para tareas pequeñas y bien definidas cuando puedas revisar el trabajo tú mismo. Contrata a una agencia cuando el proyecto necesita diseño, desarrollo y control de calidad juntos, tiene una fecha de lanzamiento estricta o se detendría si una sola persona dejara de estar disponible. Para trabajo continuo, el factor decisivo suele ser la continuidad: quién se hace cargo de tu tienda si tu desarrollador principal se va."
+    },
+    {
+      "q": "¿Qué debe incluir un contrato de mantenimiento con un desarrollador de Shopify?",
+      "a": "Un contrato debe indicar las horas o entregables mensuales, los tiempos de respuesta para problemas urgentes y qué pasa con las horas no utilizadas. También debe cubrir la revisión de las actualizaciones del tema y de las apps antes de que se publiquen, mantener el código en un repositorio de tu propiedad y documentar los cambios. Por último, debe explicar cómo puede terminar el acuerdo cualquiera de las partes y qué se entrega."
+    },
+    {
+      "q": "¿Cómo doy acceso a un desarrollador de Shopify de forma segura?",
+      "a": "Usa una cuenta de colaborador en lugar de compartir tus credenciales. Shopify te permite exigir un código de solicitud de colaborador de 4 dígitos y elegir exactamente qué permisos obtiene el desarrollador. Los colaboradores no cuentan para tu límite de personal, y su acceso caduca tras 90 días sin iniciar sesión. Haz que trabajen en un tema duplicado y retira el acceso cuando termine el trabajo."
+    },
+    {
+      "q": "¿Cómo sé si un desarrollador de Shopify tiene experiencia?",
+      "a": "Pregunta cómo construye secciones editables, cómo añade funciones de apps sin editar el código del tema y qué API usa para integraciones nuevas. Los desarrolladores con experiencia mencionan secciones y bloques de Online Store 2.0, extensiones de app para temas y la GraphQL Admin API, y trabajan en temas no publicados con control de versiones. Pide tiendas reales que puedas inspeccionar, no solo capturas de pantalla."
+    }
+  ],
+  "internalLinks": [
+    {
+      "label": "Migración de WooCommerce a Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Personalización de temas de Shopify vs. tema personalizado",
+      "to": "/blog/shopify-theme-customization-vs-custom-theme"
+    },
+    {
+      "label": "App de Shopify personalizada vs. app pública",
+      "to": "/blog/custom-shopify-app-vs-public-app"
+    },
+    {
+      "label": "Externalizar el desarrollo web a Pakistán",
+      "to": "/blog/how-to-outsource-web-development"
+    },
+    {
+      "label": "Servicios de desarrollo de Shopify",
+      "to": "/shopify-development-agency"
+    }
+  ],
+  "sources": [
+    {
+      "label": "U.S. Bureau of Labor Statistics — Web Developers and Digital Designers",
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+    },
+    {
+      "label": "U.S. Bureau of Labor Statistics — Employer Costs for Employee Compensation",
+      "href": "https://www.bls.gov/news.release/ecec.nr0.htm"
+    },
+    {
+      "label": "Shopify — Cómo crear un sitio web minorista con un desarrollador",
+      "href": "https://www.shopify.com/blog/developers-for-retail-website"
+    },
+    {
+      "label": "Directorio de Socios de Shopify",
+      "href": "https://www.shopify.com/partners/directory"
+    },
+    {
+      "label": "Centro de Ayuda de Shopify — Cuentas de colaborador",
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts"
+    },
+    {
+      "label": "Shopify.dev — Referencia de la REST Admin API (estado heredado)",
+      "href": "https://shopify.dev/docs/api/admin-rest"
+    }
+  ],
+  "cta": {
+    "title": "¿Quieres una segunda opinión sobre una cotización de Shopify?",
+    "body": "Envíanos tu brief y las cotizaciones que has recibido. Te señalaremos qué incluye cada una, qué falta y dónde es probable que crezca el alcance, nos contrates o no."
+  },
+  "keywords": [
+    "shopify developer hourly rate",
+    "cost to hire a shopify developer",
+    "shopify agency vs freelancer",
+    "shopify developer retainer",
+    "questions to ask a shopify developer",
+    "hire shopify developer",
+    "shopify expert cost"
+  ],
+  "translationMethod": "machine"
+}

@@ -1,0 +1,319 @@
+{
+  "cta": {
+    "body": "Envoyez-nous votre site actuel et ce que vous voulez que la refonte corrige. Nous cartographierons les postes dont votre projet a besoin, signalerons ceux que vous pouvez éviter et vous montrerons où se situe le risque budgétaire.",
+    "title": "Vous voulez un budget poste par poste avant de demander des devis ?"
+  },
+  "description": "Les devis de refonte pour un même site peuvent varier du simple à plusieurs fois plus. Découvrez chaque poste, ce qui fait le prix et comment budgéter avant de demander des devis.",
+  "faqs": [
+    {
+      "a": "Elle devrait coûter ce que son périmètre exige, et c'est pourquoi un chiffre unique n'est pas utile. Listez les postes dont vous avez besoin (découverte, design, développement, contenu, intégrations, migration SEO, accessibilité, tests et lancement), notez lesquels reposent sur un modèle ou sont sur mesure, et demandez aux prestataires de chiffrer chacun. Les devis établis sur le même périmètre écrit deviennent comparables, et vous voyez ce qu'il faut couper ou reporter.",
+      "q": "Combien devrait coûter la refonte du site web d'une petite entreprise ?"
+    },
+    {
+      "a": "Le calendrier dépend surtout du périmètre et de la rapidité avec laquelle le contenu et les validations arrivent. Le design et la construction avancent souvent plus vite que la rédaction, la photographie et les retours des parties prenantes. Après le lancement, laissez aux moteurs de recherche le temps de suivre : Google indique que la plupart des pages d'un site de petite ou moyenne taille peuvent mettre quelques semaines à passer à leurs nouvelles URL, et que les sites plus grands prennent plus de temps.",
+      "q": "Combien de temps prend une refonte de site web ?"
+    },
+    {
+      "a": "Une refonte sur la même plateforme est généralement moins chère, car l'hébergement, la configuration du CMS et une grande partie de la structure du contenu sont conservés. Une reconstruction ajoute un changement de plateforme, une migration des données et une migration SEO complète. Reconstruisez lorsque la plateforme elle-même est le problème, par exemple lorsque chaque modification nécessite un développeur ou que le site ne peut pas répondre à vos besoins de vitesse ou de sécurité.",
+      "q": "Est-il moins cher de refondre ou de reconstruire un site web à partir de zéro ?"
+    },
+    {
+      "a": "Cela peut arriver, mais ce n'est pas obligatoire. Google note que les sites peuvent connaître des fluctuations de classement pendant qu'il les réexplore et les réindexe après des changements importants. Les pertes durables viennent généralement d'anciennes URL non redirigées, de contenu supprimé, de balises noindex oubliées ou de pages plus lentes. Associez chaque ancienne URL à sa page nouvelle la plus proche avec une redirection permanente et conservez les redirections pendant au moins un an.",
+      "q": "Une refonte de site web nuit-elle au SEO ?"
+    },
+    {
+      "a": "Prévoyez l'hébergement ou l'abonnement à la plateforme, le renouvellement du domaine, les licences de thèmes ou d'extensions premium, la maintenance et les mises à jour de sécurité, les sauvegardes et l'entretien de l'analytique. De nombreuses entreprises budgètent aussi de nouvelles pages, des mises à jour de contenu et des revues périodiques d'accessibilité et de vitesse. Demandez à chaque prestataire de les lister séparément du prix de construction afin de pouvoir les comparer année après année.",
+      "q": "Quels coûts récurrents surviennent après une refonte ?"
+    }
+  ],
+  "heading": "Coût de la refonte d'un site web pour les petites entreprises : budget poste par poste",
+  "internalLinks": [
+    {
+      "label": "Comment comparer les devis de développement web",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    { "label": "Checklist de propriété du site web", "to": "/blog/website-ownership-checklist" },
+    {
+      "label": "Le trafic a chuté après une refonte ?",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "WordPress vs Webflow vs Squarespace pour les entreprises de services",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    { "label": "Services de développement web", "to": "/services/website-development" }
+  ],
+  "intro": "Ce que coûte la refonte du site web d'une petite entreprise, poste par poste : design, construction, contenu, migration SEO et accessibilité, plus une feuille de travail à remplir avant de demander des devis.",
+  "keyTakeaways": [
+    "Une refonte coûte la somme de ses postes : découverte, design, développement, intégrations, contenu, migration SEO, accessibilité, tests et lancement. Les devis diffèrent surtout parce qu'ils supposent des postes différents.",
+    "Modèle ou design sur mesure, le nombre de gabarits de page uniques, les intégrations et la personne qui rédige le contenu font bouger le budget plus que le nombre de pages.",
+    "Budgétez une cartographie des URL avec des redirections permanentes (Google recommande de conserver les redirections, en général, au moins un an) et des contrôles WCAG 2.2 AA. Les deux coûtent moins cher pendant la construction qu'après.",
+    "L'hébergement, les licences, la maintenance et l'analytique continuent de coûter de l'argent après le lancement ; demandez donc à chaque prestataire de lister les coûts récurrents séparément de la construction.",
+    "Le BLS indique un salaire médian 2025 de $47.85 de l'heure pour les développeurs web et les designers numériques. Les tarifs des agences sont supérieurs aux salaires car ils couvrent les frais généraux ; comparez donc les heures estimées et le périmètre, pas seulement les tarifs."
+  ],
+  "keywords": [
+    "website redesign cost small business",
+    "how much does a website redesign cost",
+    "website redesign pricing",
+    "website redesign budget",
+    "cost to redesign a wordpress website",
+    "small business website redesign cost 2026"
+  ],
+  "kind": "article",
+  "nav": "Coût d'une refonte de site web",
+  "path": "/blog/website-redesign-cost-small-business",
+  "sections": [
+    {
+      "definition": "La refonte du site web d'une petite entreprise coûte la somme de ses postes : découverte, design, développement, contenu, migration SEO, accessibilité, tests et lancement. Une actualisation sur modèle d'un petit site se situe en bas de l'échelle ; un design sur mesure sur de nombreux types de pages, avec intégrations et nouveaux textes, coûte plusieurs fois plus. Budgétez par périmètre, pas par un chiffre accrocheur.",
+      "heading": "Combien coûte la refonte du site web d'une petite entreprise ?",
+      "paragraphs": [
+        "Si vous avez déjà rassemblé quelques prix, vous avez probablement remarqué qu'ils ne concordent pas. Les fourchettes de prix publiées en ligne ne concordent pas non plus, et la plupart ne disent pas d'où viennent leurs chiffres.",
+        "C'est parce que « refonte de site web » peut désigner une nouvelle palette de couleurs sur les mêmes 12 pages, ou une nouvelle plateforme, de nouveaux textes et 60 pages reconstruites. Les deux sont des refontes. Ce n'est pas le même projet, et ils n'auront jamais le même prix.",
+        "La démarche utile consiste à cesser de demander combien coûte une refonte et à commencer à lister ce que la vôtre comprend. Une fois chaque poste sur le papier, vous pouvez le chiffrer, le couper ou le reporter, et chaque devis reçu peut être vérifié par rapport à la même liste.",
+        "Ce guide passe en revue ces postes, les facteurs qui les font bouger, les coûts récurrents qui arrivent après le lancement, et une feuille de travail à remplir avant de contacter une agence."
+      ]
+    },
+    {
+      "definition": "Chaque devis de refonte est construit à partir du même ensemble de phases, qu'elles soient énoncées ou non. Un devis qui en omet une ne l'a pas rendue gratuite ; il vous l'a transférée.",
+      "heading": "Les postes d'un budget de refonte",
+      "paragraphs": [
+        "Voici ce que couvre chaque phase et ce qui la rend coûteuse. Utilisez le tableau pour décider des postes dont votre projet a besoin et repérer ceux qu'un prestataire a pu discrètement omettre."
+      ],
+      "table": {
+        "caption": "Postes d'une refonte et ce qui détermine leur coût",
+        "headers": ["Poste", "Ce qu'il couvre", "Ce qui fait monter le coût"],
+        "rows": [
+          [
+            "Découverte et planification",
+            "Objectifs, audience, revue de l'analytique, plan du site, exigences techniques",
+            "Nombreuses parties prenantes, objectifs flous, décision de plateforme encore ouverte"
+          ],
+          [
+            "Architecture de l'information",
+            "Hiérarchie des pages, navigation, structure des URL, modèle de contenu",
+            "Des dizaines de pages de services ou de lieux, plusieurs audiences"
+          ],
+          [
+            "Design",
+            "Gabarits de page, composants, mises en page mobiles, système de design",
+            "Design sur mesure plutôt qu'un thème, nombreux gabarits uniques, plusieurs cycles de révision"
+          ],
+          [
+            "Développement",
+            "Construction des gabarits, configuration du CMS, formulaires, comportement responsive",
+            "Fonctionnalités sur mesure, animation, filtrage ou recherche complexes"
+          ],
+          [
+            "Intégrations",
+            "CRM, réservation, paiements, chat, suivi des appels, e-mail marketing",
+            "Synchronisation de données bidirectionnelle, travail d'API sur mesure, systèmes anciens"
+          ],
+          [
+            "Contenu",
+            "Rédaction, relecture, photographie, vidéo, transfert des pages existantes",
+            "Nouveaux textes pour chaque page, photographie originale, un grand blog à migrer"
+          ],
+          [
+            "Migration SEO",
+            "Cartographie des URL, redirections 301, titres et métadonnées, données structurées, sitemap XML",
+            "Grands sites, URL modifiées, changement de plateforme"
+          ],
+          [
+            "Accessibilité",
+            "Contrôles WCAG pendant le design et la construction, tests au clavier et au lecteur d'écran",
+            "Formulaires complexes, vidéos nécessitant des sous-titres, nombreux PDF"
+          ],
+          [
+            "Assurance qualité et lancement",
+            "Tests sur navigateurs et appareils, tests de formulaires, contrôles d'analytique, mise en ligne",
+            "Nombreux gabarits et intégrations à tester, fenêtre de lancement serrée"
+          ],
+          [
+            "Formation et transfert",
+            "Formation des éditeurs, documentation, transfert des comptes",
+            "Plusieurs éditeurs, flux d'édition sur mesure"
+          ]
+        ]
+      }
+    },
+    {
+      "definition": "Quatre facteurs font bouger le budget d'une refonte plus que tout le reste : modèle ou design sur mesure, le nombre de gabarits de page uniques, les intégrations et la personne qui produit le contenu.",
+      "heading": "Qu'est-ce qui change le plus le prix ?",
+      "paragraphs": [
+        "Le nombre de pages reçoit le plus d'attention dans les demandes de devis, mais c'est rarement le principal facteur à lui seul. Ces quatre-là le sont, et un changement de plateforme en ajoute un cinquième."
+      ],
+      "subsections": [
+        {
+          "heading": "Modèle ou design sur mesure",
+          "paragraphs": [
+            "Un thème ou modèle premium vous donne une mise en page éprouvée et réduit les heures de design. En contrepartie, votre site partage une structure avec d'autres entreprises, et tordre un thème loin de ses réglages par défaut peut coûter plus cher que de concevoir à partir de zéro.",
+            "Le design sur mesure a du sens lorsque votre service est difficile à expliquer avec des mises en page standard, lorsque paraître différent compte pour vos acheteurs, ou lorsque vous avez besoin de types de pages que le thème n'a pas."
+          ]
+        },
+        {
+          "heading": "Les gabarits uniques comptent plus que le nombre de pages",
+          "paragraphs": [
+            "Quarante pages de services qui partagent un seul gabarit coûtent bien moins cher à construire que dix pages qui ont chacune besoin de leur propre mise en page. Quand vous comptez les pages pour un devis, comptez aussi les gabarits : accueil, service, lieu, biographie d'équipe, article de blog, contact et page d'atterrissage de campagne."
+          ]
+        },
+        {
+          "heading": "Intégrations",
+          "paragraphs": [
+            "Intégrer un widget de réservation est rapide. Envoyer les envois de formulaires dans un CRM avec la source du prospect, le type de service et le lieu correctement associés demande un vrai travail de développement et de test. Listez chaque système avec lequel le site doit communiquer, et précisez si les données ne doivent circuler que dans un sens."
+          ]
+        },
+        {
+          "heading": "Volume de contenu et qui le rédige",
+          "paragraphs": [
+            "Le contenu est le poste le plus souvent absent des devis et la raison la plus fréquente des retards de lancement. Si l'agence rédige les textes, attendez-vous à un vrai poste pour cela. Si c'est vous qui les rédigez, fixez une date à laquelle ils seront prêts, car un design terminé sans textes ne peut pas être lancé.",
+            "Le contenu existant a aussi un coût. Transférer 200 articles de blog depuis un ancien CMS, nettoyer leur mise en forme et vérifier leurs images est un travail en soi, même si personne ne réécrit un mot."
+          ]
+        },
+        {
+          "heading": "Un changement de plateforme ajoute une couche",
+          "paragraphs": [
+            "Rester sur votre plateforme actuelle conserve l'hébergement, la configuration du CMS et une grande partie de la structure du contenu. Changer de plateforme ajoute la migration des données, une cartographie complète des redirections, une nouvelle formation pour vos éditeurs et de nouveaux coûts récurrents. Changez lorsque la plateforme elle-même est ce qui vous freine, pas parce qu'une nouvelle est à la mode, et budgétez la migration comme un poste à part."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Le travail d'accessibilité coûte le moins cher lorsqu'il est intégré aux gabarits dès la conception, car une correction faite une fois dans un gabarit se reporte sur chaque page construite à partir de lui.",
+      "heading": "Budgétez l'accessibilité maintenant, pas après une mise en demeure",
+      "paragraphs": [
+        "Les orientations du ministère américain de la Justice de mars 2022 sur l'accessibilité web indiquent que les exigences de l'ADA s'appliquent à tous les biens et services que les entreprises ouvertes au public proposent, y compris ceux proposés sur le web. Ces mêmes orientations indiquent que le ministère n'a pas de réglementation fixant des normes techniques détaillées pour ces entreprises, et qu'elles peuvent choisir comment rendre leurs offres en ligne accessibles.",
+        "En pratique, la plupart des équipes utilisent les Règles pour l'accessibilité des contenus Web comme cible. La version actuelle, WCAG 2.2, est une Recommandation du W3C datée du 12 décembre 2024, et le contenu conforme à la version 2.2 est également conforme aux versions 2.1 et 2.0. Le niveau AA est l'objectif habituel pour un site d'entreprise.",
+        "Inscrivez ces contrôles dans les postes de design et de construction pour qu'ils ne soient pas une pensée après coup : un contraste de texte d'au moins 4.5:1 pour le texte de taille normale, un focus clavier visible, des champs de formulaire étiquetés avec des messages d'erreur clairs, un texte alternatif sur les images porteuses de sens, des sous-titres sur les vidéos et des zones tactiles d'au moins 24 sur 24 pixels CSS (WCAG 2.2 énumère quelques exceptions).",
+        "La logique budgétaire est simple. Si le contraste, les styles de focus et les étiquettes de formulaires sont corrects dans la bibliothèque de composants, chaque nouvelle page en hérite. S'ils sont corrigés après le lancement, quelqu'un doit trouver et corriger chaque occurrence, puis retester, et les mêmes problèmes reviennent chaque fois qu'un éditeur construit une page à partir d'un ancien modèle.",
+        "Demandez aux prestataires d'indiquer dans la proposition l'objectif d'accessibilité et la manière dont ils le testent : un scan automatisé seul, ou aussi des contrôles manuels au clavier et au lecteur d'écran sur les gabarits clés. La réponse vous dit si le poste est réel."
+      ]
+    },
+    {
+      "bullets": [
+        "Hébergement ou abonnement à la plateforme, facturé mensuellement ou annuellement. Les prix des formules changent souvent ; consultez donc la page tarifaire du prestataire lui-même avant de vous engager.",
+        "Renouvellement du domaine et, si vous les utilisez, des fournisseurs DNS ou de messagerie distincts.",
+        "Licences premium de thèmes, d'extensions ou d'applications, qui se renouvellent souvent chaque année et cessent de recevoir des mises à jour lorsqu'elles expirent.",
+        "Maintenance : mises à jour du cœur et des extensions, sauvegardes, surveillance de disponibilité et correctifs de sécurité.",
+        "Analytique et suivi des conversions, y compris les corrections lorsque les formulaires ou les balises changent.",
+        "Nouvelles pages et mises à jour de contenu après le lancement, si votre propre équipe ne s'en charge pas.",
+        "Revues périodiques d'accessibilité et de vitesse à mesure que du nouveau contenu est ajouté."
+      ],
+      "definition": "Une refonte a un coût de construction unique et un coût de fonctionnement annuel. Les devis montrent généralement le premier et vous laissent découvrir le second.",
+      "heading": "Coûts cachés et récurrents après le lancement",
+      "paragraphs": [
+        "Demandez à chaque prestataire de lister les postes récurrents séparément afin de pouvoir les budgéter par année. Les plus courants :"
+      ]
+    },
+    {
+      "definition": "Décomposez un devis en heures, confrontez ces heures au périmètre, et utilisez les données salariales du Bureau of Labor Statistics pour comprendre ce que coûte le travail derrière le prix.",
+      "heading": "Comment vérifier un devis avec les données du travail américaines ?",
+      "paragraphs": [
+        "Le Bureau of Labor Statistics des États-Unis rapporte un [salaire annuel médian de mai 2025](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) de $92,650 pour les développeurs web et de $104,000 pour les concepteurs d'interfaces web et numériques. Pour les deux professions combinées, il indique une rémunération médiane 2025 de $99,520 par an, soit $47.85 de l'heure.",
+        "Ce sont des salaires d'employés, pas des tarifs d'agence. Le prix horaire d'une agence doit aussi couvrir les avantages sociaux, les logiciels, les frais de bureau, la gestion de projet, le temps commercial, les heures non facturables et le bénéfice. Le tarif d'une agence américaine se situera normalement bien au-dessus du salaire médian, et ce n'est pas un signe de surfacturation.",
+        "Calcul illustratif : si une proposition estime 120 heures de design et de développement, 120 heures au taux médian de $47.85 représentent environ $5,742 de salaires à eux seuls, avant tout frais général. Un devis d'une équipe basée aux États-Unis très inférieur à cela, pour le même périmètre, suppose moins d'heures, s'appuie fortement sur un modèle, ou omet des postes.",
+        "Les studios hors des États-Unis peuvent pratiquer des prix plus bas parce que leurs coûts de main-d'œuvre diffèrent ; comparez donc, entre pays, les heures et le périmètre plutôt que les tarifs. Dans tous les cas, demandez à chaque prestataire les heures estimées par phase. Vous n'avez pas besoin d'auditer son tarif ; vous devez voir si les heures correspondent au travail."
+      ]
+    },
+    {
+      "definition": "Une actualisation change l'apparence du site, une refonte change son organisation et ce qu'il dit, et une reconstruction change ce sur quoi il fonctionne.",
+      "heading": "Refonte, actualisation ou reconstruction : de quel périmètre avez-vous besoin ?",
+      "paragraphs": [
+        "Choisissez le plus petit périmètre qui résout le vrai problème. Si les prospects diminuent parce que le formulaire de contact est enfoui, une actualisation avec une meilleure structure de page peut suffire. Si votre équipe ne peut pas modifier le site sans un développeur, vous êtes probablement face à une reconstruction."
+      ],
+      "table": {
+        "caption": "Choisir le périmètre",
+        "headers": ["Périmètre", "Ce qui change", "Convient lorsque", "Budget et risque"],
+        "rows": [
+          [
+            "Actualisation",
+            "Style visuel, polices, couleurs, certaines mises en page ; même plateforme, mêmes pages et mêmes URL",
+            "La structure et le contenu fonctionnent encore, le site paraît simplement daté",
+            "Coût le plus bas ; peu de risque SEO si les URL restent les mêmes"
+          ],
+          [
+            "Refonte",
+            "Navigation, structure des pages, gabarits et textes, souvent sur la même plateforme",
+            "Les visiteurs ne trouvent pas les services, le message est à côté, les pages ne convertissent pas",
+            "Coût intermédiaire ; nécessite une cartographie des URL si les pages bougent ou fusionnent"
+          ],
+          [
+            "Reconstruction",
+            "Plateforme ou base de code, plus tout ce qu'il y a dans une refonte",
+            "La plateforme vous limite, le site est lent ou peu sûr, ou l'édition est pénible",
+            "Coût le plus élevé ; nécessite une migration SEO et de données complète"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Objectif : le ou les deux chiffres que le nouveau site doit faire bouger, comme les appels, les prospects par formulaire ou les réservations.",
+        "Périmètre : actualisation, refonte ou reconstruction.",
+        "Plateforme : conserver l'actuelle, en changer, ou demander une recommandation.",
+        "Gabarits : les gabarits de page uniques dont vous avez besoin, et le nombre total de pages.",
+        "Contenu : qui le rédige, qui fournit les photos, et la date à laquelle il sera prêt.",
+        "Intégrations : CRM, réservation, paiements, chat, suivi des appels, e-mail marketing.",
+        "Formulaires : combien, quels champs, et où vont les envois.",
+        "Accessibilité : WCAG 2.2 niveau AA, sauf si vous avez une raison de choisir autre chose.",
+        "SEO : une liste des URL actuelles, les principales pages d'atterrissage de la Search Console et les pages vers lesquelles d'autres sites font des liens.",
+        "Analytique : les conversions qui doivent être suivies dès le jour du lancement.",
+        "Propriété : domaine, hébergement, comptes de plateforme et droits sur le code au nom de votre entreprise.",
+        "Assistance : qui met à jour le site après le lancement, et à quelle fréquence.",
+        "Fourchette de budget et date de lancement, y compris les délais impératifs."
+      ],
+      "definition": "Répondez à ces questions avant de contacter qui que ce soit. Les réponses deviennent votre brief, et le brief est ce qui rend les devis comparables.",
+      "heading": "Une feuille de travail budgétaire à remplir avant de demander des devis",
+      "paragraphs": [
+        "Lorsque les offres arrivent, utilisez notre guide pour [comparer les devis de développement web](/blog/compare-website-development-quotes) afin de les aligner sur cette feuille de travail."
+      ]
+    },
+    {
+      "bullets": [
+        "Aucun plan de redirection ni cartographie des URL. Les conseils de Google sur le déplacement de site disent d'associer les anciennes URL aux nouvelles et de conserver les redirections aussi longtemps que possible, en général au moins un an. Notre guide sur les [chutes de trafic après une refonte](/blog/website-traffic-drop-after-redesign) montre ce qui se passe lorsque cette étape est sautée.",
+        "Aucun poste de migration de contenu, ou un vague « le client fournit le contenu » sans aide pour le transférer.",
+        "Aucune mention de l'accessibilité, ni de tests sur de vrais téléphones et navigateurs.",
+        "Hébergement, domaine ou licences de thème enregistrés au nom de l'agence.",
+        "Aucune clause de propriété ou de propriété intellectuelle dans le contrat.",
+        "« Révisions illimitées », ce qui signifie généralement des révisions indéfinies.",
+        "Un prix fixe sans périmètre écrit, de sorte que chaque question devient une demande de modification."
+      ],
+      "callout": {
+        "body": "Avant de chiffrer une refonte, exportez chaque URL qui reçoit actuellement des clics de recherche ou vers laquelle d'autres sites font des liens, et chiffrez la cartographie des redirections comme un poste à part. C'est généralement un petit poste, et c'est celui qui décide si le nouveau site conserve le trafic de l'ancien. Si un prestataire ne peut pas vous montrer ce poste, demandez-le avant de signer.",
+        "title": "Retour d'expérience du studio"
+      },
+      "definition": "Un devis bas n'est un problème que lorsque les économies proviennent d'un travail dont vous aurez de toute façon besoin.",
+      "heading": "Signaux d'alerte dans un devis bon marché",
+      "paragraphs": [
+        "Recherchez ces lacunes avant de décider qu'un prix plus bas est une meilleure affaire :"
+      ]
+    },
+    {
+      "heading": "Ce que vous devriez posséder à la fin du projet",
+      "paragraphs": [
+        "Lorsque la facture finale est payée, vous devriez détenir l'accès administrateur au bureau d'enregistrement du domaine, au compte d'hébergement ou de plateforme, au CMS, à l'analytique, à la Search Console et à chaque outil connecté, ainsi que les fichiers de design et un transfert écrit des droits sur le design et le code sur mesure. Notre [checklist de propriété du site web](/blog/website-ownership-checklist) liste chaque compte et le rôle dont vous avez besoin.",
+        "L'équipe de [développement web](/services/website-development) de Pixel2Tech définit le périmètre des refontes de cette manière, poste par poste. Si vous préférez mener le processus vous-même, la feuille de travail ci-dessus suffit pour obtenir des devis cohérents de n'importe quelle agence."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm",
+      "label": "U.S. Bureau of Labor Statistics: Web Developers and Digital Designers"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central : déplacements de site avec changements d'URL"
+    },
+    {
+      "href": "https://www.ada.gov/resources/web-guidance/",
+      "label": "ADA.gov: Guidance on Web Accessibility and the ADA"
+    },
+    {
+      "href": "https://www.w3.org/TR/WCAG22/",
+      "label": "W3C: Web Content Accessibility Guidelines (WCAG) 2.2"
+    }
+  ],
+  "title": "Coût de la refonte d'un site web pour les petites entreprises : guide budgétaire 2026",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
