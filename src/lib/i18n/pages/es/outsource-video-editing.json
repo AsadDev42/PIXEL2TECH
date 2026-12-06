@@ -4,7 +4,7 @@
   "title": "Externalizar la edición de vídeo para agencias y creadores",
   "description": "Externaliza la edición de vídeo de YouTube, podcasts, reels y bodas. Envía tu material, acordamos el brief y recibes un presupuesto fijo de Pixel2Tech.",
   "heading": "Externaliza la edición de vídeo de tu agencia, tu canal o tu estudio",
-  "intro": "Pixel2Tech es un estudio de edición de vídeo profesional en Lahore, Pakistán, al que empresas de todo el mundo, incluidos EE. UU., Reino Unido, Canadá y la UE, externalizan su edición. Envías tu material y recibes los vídeos terminados.",
+  "intro": "Respuesta rápida: externalizar la edición de vídeo suele costar $31–$327 por vídeo terminado en servicios productizados, o $500–$1,500 por vídeo de YouTube con un autónomo, y $1,500–$10,000 al mes con un retainer. Pixel2Tech presupuesta cada proyecto a precio fijo y por escrito tras una llamada inicial gratuita, para que conozcas el coste total antes de que empiece la edición. Pixel2Tech es un estudio de edición de vídeo en Lahore, Pakistán, al que empresas de todo el mundo, incluidos EE. UU., Reino Unido, Canadá y la UE, externalizan su edición. Envía tu material grabado y recibe los vídeos terminados: reels, vídeos de YouTube, pódcast, vídeos de boda y creatividades publicitarias, editados para la plataforma donde se publicará cada uno. Nuestro portafolio tiene 117 vídeos editados en 9 colecciones, y también editamos en marca blanca para agencias.",
   "sections": [
     {
       "heading": "Edición de vídeo profesional para cada plataforma",
@@ -33,6 +33,37 @@
       ]
     },
     {
+      "heading": "¿Cuánto cuesta externalizar la edición de vídeo?",
+      "paragraphs": [
+        "Rangos de mercado de guías de precios publicadas en 2026: lo que cobran otros editores, no nuestra lista de precios. Pixel2Tech presupuesta cada proyecto a precio fijo y por escrito.",
+        "Rangos de las guías de precios publicadas por Increditors en 2026; precios consultados el 24 de octubre de 2026. Pixel2Tech no publica una lista de precios: cada proyecto recibe un presupuesto fijo por escrito tras una llamada inicial gratuita."
+      ],
+      "table": {
+        "headers": [
+          "Tema",
+          "Rango típico de mercado",
+          "Qué determina el precio"
+        ],
+        "rows": [
+          [
+            "Vídeo corto (Reels, Shorts, TikTok)",
+            "$31–$94 por vídeo terminado en servicios productizados; $25–$175 con un autónomo",
+            "Duración, subtítulos, ganchos y cuántas versiones necesitas"
+          ],
+          [
+            "Vídeo largo (YouTube, pódcast)",
+            "$81–$327 por vídeo en servicios productizados; $500–$1,500 con un autónomo",
+            "Duración, efectos, capítulos y rondas de revisión"
+          ],
+          [
+            "Retainer mensual (volumen regular)",
+            "$1,500–$10,000 al mes por 4–20 vídeos",
+            "Volumen, formatos, plazos de entrega y cuántos editores trabajan en la cuenta"
+          ]
+        ]
+      }
+    },
+    {
       "heading": "¿Qué debe incluir un brief de edición de vídeo externalizada?",
       "paragraphs": [
         "Un buen traspaso define la edición antes de empezar la producción. Envía estos datos con tu material para que podamos presupuestar el trabajo y ver qué falta."
@@ -56,7 +87,9 @@
     },
     {
       "heading": "Cómo funciona la edición de vídeo externalizada",
-      "paragraphs": ["Tres pasos, del material en bruto a los archivos finales."],
+      "paragraphs": [
+        "Tres pasos, del material en bruto a los archivos finales."
+      ],
       "bullets": [
         "Envía el material y un brief: Comparte el material, los formatos que necesitas, una referencia de estilo y la fecha límite. Las agencias nos dicen cómo quieren que nos presentemos ante su cliente.",
         "Presupuesto fijo: Detallamos los vídeos, las versiones, las rondas de revisión y los formatos de entrega en un presupuesto por escrito. El trabajo empieza cuando está acordado.",
@@ -65,7 +98,9 @@
     },
     {
       "heading": "Planifica tu edición",
-      "paragraphs": ["Guías y servicios relacionados."],
+      "paragraphs": [
+        "Guías y servicios relacionados."
+      ],
       "bullets": [
         "Edición de vídeos de boda: Vídeos y reels de boda para videógrafos y parejas.",
         "Externalizar a un equipo offshore: Material, aprobaciones, zonas horarias y entrega con un editor offshore.",
@@ -114,7 +149,15 @@
     {
       "q": "¿Es mejor externalizar la edición de vídeo que contratar a un editor?",
       "a": "Depende de tu volumen. Un editor a tiempo completo tiene sentido cuando hay trabajo suficiente cada semana para mantener ocupada a una persona. Externalizar encaja con equipos cuyo volumen sube y baja, o que necesitan varios formatos, como vídeos largos, clips cortos y anuncios, sin contratar a alguien para cada especialidad."
+    },
+    {
+      "q": "¿Cuánto tarda en llegar el primer vídeo editado?",
+      "a": "Depende de la duración del vídeo, de cuántos sean y de la complejidad de la edición. Acordamos el plazo de entrega y la fecha límite en el presupuesto escrito, en tu zona horaria, antes de empezar a editar. El material enviado al final de la jornada laboral en EE. UU. puede volver como un corte antes de que tu equipo se conecte, porque trabajamos varias horas por delante."
+    },
+    {
+      "q": "¿De quién son el material grabado y los vídeos terminados?",
+      "a": "Tuyos. Tu material sigue siendo tuyo, y los vídeos terminados se entregan para que los publiques o se los entregues a tu cliente. La propiedad, las rondas de revisión y las licencias de música se acuerdan por escrito en el presupuesto, antes de empezar a editar, para que no haya disputas en la entrega."
     }
   ],
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-06"
 }
