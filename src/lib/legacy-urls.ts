@@ -70,10 +70,6 @@ const GONE_EXACT = new Set([
   "wishlist",
   "coming-soon",
   "maintenance",
-  // Retired demo projects still reported as 404 in Search Console (Dec 2026).
-  // Neither has a replacement case study; explicitly retire these exact URLs.
-  "portfolio/custom-platforms-web-apps-client-dashboard",
-  "portfolio/video-editing-long-form-vlog-cuts",
 ]);
 
 const DATED_POST = /^\d{4}\/\d{1,2}\/\d{1,2}\/([a-z0-9-]+)$/;
@@ -300,6 +296,9 @@ const REDIRECT_MAP: Record<string, string> = {
   "portfolio/design-mobile-apps-travel-companion": "/portfolio",
   "portfolio/design-mobile-apps-habit-tracker": "/portfolio",
   "portfolio/custom-platforms-web-apps-booking-platform": "/portfolio",
+  // Reported as 404 in Search Console (Dec 2026); follows its web-apps
+  // siblings to the portfolio index instead of the earlier 410 verdict.
+  "portfolio/custom-platforms-web-apps-client-dashboard": "/portfolio",
   "portfolio/custom-platforms-web-apps-analytics-portal": "/portfolio",
   "portfolio/custom-platforms-web-apps-membership-portal": "/portfolio",
   "portfolio/custom-platforms-web-apps-crm-workspace": "/portfolio",
@@ -324,6 +323,9 @@ const REDIRECT_MAP: Record<string, string> = {
   "portfolio/creative-social-media-cafe-seasonal-creatives": "/services/social-media-design",
   "portfolio/video-editing-short-form-product-teaser-shorts": "/services/video-editing-and-ads",
   "portfolio/video-editing-long-form-tutorial-series": "/services/video-editing-and-ads",
+  // Reported as 404 in Search Console (Dec 2026); follows its long-form
+  // siblings to the video service page instead of the earlier 410 verdict.
+  "portfolio/video-editing-long-form-vlog-cuts": "/services/video-editing-and-ads",
   "portfolio/video-editing-long-form-interview-episodes": "/services/video-editing-and-ads",
   "portfolio/video-editing-commercial-facebook-video-ads": "/services/video-editing-and-ads",
   "portfolio/custom-platforms-automation-email-automation": "/services/automation-and-crm",
