@@ -1,0 +1,142 @@
+{
+  "cta": {
+    "body": "Comparte tu material, tus canales de publicación y tus planes futuros de edición. Podemos acordar la edición, las versiones de exportación y la entrega antes de que empiece la producción.",
+    "title": "Termina con archivos que tu equipo pueda usar."
+  },
+  "description": "Planifica una entrega clara de edición de video: másteres aprobados, subtítulos, proyectos fuente, medios vinculados, licencias de música y un archivo organizado para futuras actualizaciones.",
+  "faqs": [
+    {
+      "a": "No. Los proyectos editables, el material en bruto y los medios vinculados deben nombrarse en el alcance acordado. Confirma las dependencias de software, los derechos de terceros y quién mantendrá el archivo.",
+      "q": "¿Los archivos de proyecto siempre están incluidos en la edición de video?"
+    },
+    {
+      "a": "Eso depende de los canales de publicación y de la audiencia. Una exportación para redes sociales puede usar subtítulos incrustados, mientras que un reproductor web compatible puede usar un archivo de subtítulos temporizados seleccionable. Especifica cada versión requerida.",
+      "q": "¿Necesito subtítulos incrustados y separados?"
+    },
+    {
+      "a": "Abre las exportaciones aprobadas, compara el índice de entrega con los archivos y prueba el archivo editable en el sistema del equipo receptor cuando la entrega editable esté incluida.",
+      "q": "¿Cómo compruebo que una entrega es usable?"
+    },
+    {
+      "a": "Una entrega de edición de video suele empezar con los másteres finales aprobados, las versiones por canal y un índice de entrega que describe el propósito de cada archivo. Si se acuerda la entrega editable, también puede incluir un archivo de proyecto organizado con los medios referenciados, un readme que enumere la aplicación de edición, la versión y las dependencias, archivos de subtítulos y transcripciones, y un registro de recursos con logos, material de stock, música y grabaciones de voz.",
+      "q": "¿Qué debe incluir una entrega de edición de video?"
+    },
+    {
+      "a": "Usa un patrón de nombres que incluya el proyecto, el tema, el formato, el idioma y la revisión, como product-introduction_16x9_en_approved-v03.mp4 en lugar de export3.mp4. Guarda los archivos aprobados en una carpeta separada de entrega final y los archivos de revisión en borrador en otro lugar, para que nadie publique una versión antigua por error. Un nombre como final-new-revised puede seguir siendo la edición equivocada sin un registro de quién la aprobó.",
+      "q": "¿Cómo deben nombrarse los archivos finales en una entrega de edición de video?"
+    }
+  ],
+  "heading": "Lista de verificación de entrega de edición de video: archivos que tu equipo necesita",
+  "internalLinks": [
+    {
+      "label": "Servicios de edición de video",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Trabajo de formato largo y pódcast",
+      "to": "/portfolio/long-form-video-and-podcast-production"
+    }
+  ],
+  "intro": "Planifica una entrega clara de edición de video: másteres aprobados, subtítulos, proyectos fuente, medios vinculados, licencias de música y un archivo organizado para futuras actualizaciones.",
+  "keyTakeaways": [
+    "Acuerda la entrega antes de que empiece la edición, incluido si se incluyen los archivos de proyecto editables.",
+    "Mantén las exportaciones listas para publicar separadas del material original y de los archivos de trabajo.",
+    "Prueba que otro editor pueda entender el archivo y localizar la versión aprobada."
+  ],
+  "kind": "article",
+  "nav": "Lista de verificación de entrega de edición de video: archivos que tu equipo necesita",
+  "path": "/blog/video-editing-handover-checklist",
+  "sections": [
+    {
+      "heading": "Un video terminado y un proyecto editable son entregables diferentes",
+      "paragraphs": [
+        "Una exportación lista para publicar es el archivo que sube tu equipo de marketing. Un proyecto de edición contiene la secuencia y las referencias necesarias para revisar el trabajo. Puede depender de material, audio, fuentes, plugins y gráficos vinculados guardados en otro lugar. Recibir solo un archivo de proyecto no significa que otro editor pueda abrirlo con éxito. Acuerda qué incluye la entrega antes de que el proyecto llegue a la aprobación final.",
+        "Esto importa cuando un fundador cambia una llamada a la acción, un pódcast necesita una introducción nueva o un video de producto debe reemplazar una pantalla desactualizada. La entrega correcta depende de quién mantendrá el trabajo. Un cliente que solo necesita archivos de distribución aprobados tiene un requisito diferente de un editor interno que se hace cargo de una serie recurrente. Pon esa responsabilidad en el brief en lugar de dejarla para la conversación de la factura final."
+      ]
+    },
+    {
+      "heading": "Separa los másteres finales, las versiones por canal y las exportaciones de revisión",
+      "paragraphs": [
+        "Crea una carpeta obvia de entrega final que contenga solo archivos aprobados. Distingue el máster principal de las adaptaciones verticales, las versiones más cortas, las variantes de idioma y las versiones con subtítulos incrustados. Incluye un índice de entrega que describa el uso previsto de cada archivo. Un archivo llamado final-new-revised puede seguir siendo la edición equivocada si no hay un registro de quién la aprobó y dónde pertenece.",
+        "Un patrón de nombres útil incluye el proyecto, el tema, el formato, el idioma y la revisión. Por ejemplo, product-introduction_16x9_en_approved-v03.mp4 es más informativo que export3.mp4. Guarda los archivos de revisión en borrador en otro lugar para que un colega no pueda publicar una versión antigua por error. Registra si los archivos finales incluyen música, narración, subtítulos y cualquier tarjeta final específica del canal."
+      ],
+      "table": {
+        "caption": "Índice de entrega de ejemplo",
+        "headers": ["Grupo de archivos", "Propósito", "Qué registrar"],
+        "rows": [
+          [
+            "Máster aprobado",
+            "Publicación principal",
+            "Relación de aspecto, idioma y fecha de aprobación"
+          ],
+          [
+            "Variantes por canal",
+            "Ubicaciones específicas",
+            "Recorte, duración y tratamiento de subtítulos"
+          ],
+          [
+            "Subtítulos y transcripción",
+            "Publicación accesible",
+            "Idioma, tiempos y revisión coincidente"
+          ],
+          ["Archivo editable", "Cambios futuros", "Versión de software y dependencias requeridas"]
+        ]
+      }
+    },
+    {
+      "heading": "Reúne los medios a los que el proyecto realmente hace referencia",
+      "paragraphs": [
+        "Si la entrega editable está incluida, pide un archivo organizado con el material fuente que la secuencia necesita. Eso puede incluir material de cámara, capturas de pantalla, grabaciones de voz, música, gráficos y archivos de imagen. Decide si el archivo contiene todo el material en bruto o solo los medios usados en la edición. Esas opciones tienen implicaciones diferentes de almacenamiento y de edición futura, así que describe la elección con claridad.",
+        "Registra la aplicación de edición y su versión, además de cualquier proyecto de motion graphics vinculado, fuentes especiales o plugins requeridos. Donde sea práctico, acuerda si los gráficos pueden suministrarse como archivos renderizados para que un editor futuro no necesite la herramienta original. Un readme breve debe explicar las ubicaciones de las carpetas y las dependencias sin resolver. Prueba la entrega desde el archivo entregado en lugar de confiar en la estación de trabajo del productor, donde los archivos que faltan pueden seguir existiendo localmente."
+      ]
+    },
+    {
+      "heading": "Trata los subtítulos y las transcripciones como archivos separados que revisar",
+      "paragraphs": [
+        "Los subtítulos incrustados forman parte de la imagen y no pueden desactivarse ni corregirse de forma independiente. Un archivo de subtítulos temporizados puede subirse a un reproductor compatible y puede admitir idiomas seleccionables. Una transcripción ofrece una versión de texto legible. Decide qué formas necesitan tu audiencia y tus canales de publicación, y luego solicita los archivos relevantes como entregables explícitos.",
+        "Revisa los nombres, los términos técnicos, los tiempos y la información sonora significativa contra la edición aprobada. La [guía de medios del W3C](https://www.w3.org/WAI/media/av/) explica los diferentes papeles de los subtítulos, las transcripciones y las descripciones. No describas una exportación como totalmente accesible solo porque tenga titulares animados. Mantén la revisión de la transcripción y los subtítulos alineada con el video, especialmente cuando una frase se elimina tarde en la revisión."
+      ]
+    },
+    {
+      "heading": "Documenta los permisos de uso sin asumir la propiedad",
+      "paragraphs": [
+        "Incluye un registro de recursos que describa los logos suministrados, el material de stock, la música, las grabaciones de voz y cualquier plantilla de terceros. Pregunta qué derechos de uso se aplican al trabajo entregado y quién puede obtener la evidencia de licencia relevante. La disponibilidad dentro de una herramienta de edición no responde automáticamente si un recurso puede reutilizarse en una campaña, territorio o proyecto de cliente diferente.",
+        "Acuerda el tratamiento de las plantillas editables, el material en bruto y las fuentes con licencia en el alcance del proyecto. Algunas dependencias pueden necesitar ser adquiridas por el equipo receptor en lugar de copiarse en un archivo. Esta es una cuestión práctica de entrega, no un sustituto de los términos reales de la licencia. Pixel2Tech puede discutir contigo el alcance de entrega requerido antes de la producción, para que los archivos y permisos necesarios para tu uso planificado se identifiquen pronto."
+      ]
+    },
+    {
+      "heading": "Prueba la reproducción en el lugar donde la audiencia lo verá",
+      "paragraphs": [
+        "Abre los archivos finales, revisa el primer y el último fotograma y recorre la edición. Escucha si falta narración, si hay silencios inesperados y finales de música abruptos. Revisa los subtítulos en un teléfono e inspecciona cualquier texto pequeño de la interfaz. Revisa también la versión subida a tu destino: el procesamiento, el recorte y el comportamiento del reproductor pueden diferir de un archivo de revisión local.",
+        "Para la publicación en YouTube, compara la especificación de exportación con la [guía de codificación propia de YouTube](https://support.google.com/youtube/answer/1722171?hl=en), en lugar de tratar un ajuste de exportación como adecuado para cada destino. El brief debe nombrar el destino y las versiones requeridas. Si tu campaña necesita salidas en horizontal, cuadrado y vertical, usa una [lista de entrega formato por formato](/blog/video-deliverables-aspect-ratio-brief) para que el editor pueda planificar las adaptaciones."
+      ]
+    },
+    {
+      "heading": "Nombra un propietario para el archivo y los cambios futuros",
+      "paragraphs": [
+        "Elige una ubicación de almacenamiento compartido que tu empresa controle y documenta quién puede acceder a ella. Confirma que el equipo receptor puede descargar la entrega y que el acceso importante no depende de la cuenta personal de un contratista que se va. Acuerda los arreglos de conservación con el equipo de producción, pero no supongas que tu agencia guarda cada archivo original indefinidamente. Mantén el archivo que necesitas para tu propia continuidad.",
+        "Guarda el brief aprobado, los comentarios finales y el índice de entrega junto a los recursos. Cuando solicites una actualización, nombra la revisión fuente exacta y describe el cambio previsto. Para una serie de pódcast recurrente, guarda también la intro actual, los tercios inferiores, el estilo de subtítulos y las reglas de miniaturas. Nuestro [flujo de trabajo de edición de pódcast](/blog/podcast-to-short-form-video-workflow) explica cómo organizar la etapa de producción antes de que los archivos lleguen a este archivo."
+      ]
+    },
+    {
+      "heading": "Envía esta solicitud de entrega con tu brief de edición",
+      "paragraphs": [
+        "Un ejemplo útil es: «Nuestro editor interno mantendrá esta serie tras el lanzamiento. Por favor, incluye exportaciones aprobadas en horizontal y vertical, archivos de subtítulos coincidentes, un archivo de proyecto editable con los medios acordados, y un readme que cubra las versiones de las aplicaciones y las dependencias. Identifica los recursos de terceros y cualquier permiso que necesitemos por separado. Revisaremos el archivo y confirmaremos la recepción antes de cerrar el proyecto».",
+        "Si solo necesitas videos terminados, dilo en su lugar y enumera los formatos de publicación con claridad. [Explora nuestro portafolio de video](/portfolio?category=video-editing), y luego [envía tu material y tus requisitos de entrega](/contact). Podemos hablar de la edición, los subtítulos y la entrega que tu equipo usará realmente. El objetivo es una entrega usable con responsabilidades entendidas, en lugar de la carpeta más grande posible de archivos sin explicación."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.w3.org/WAI/media/av/",
+      "label": "W3C: audio y video accesibles"
+    },
+    {
+      "href": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "label": "YouTube: ajustes de codificación de subida recomendados"
+    }
+  ],
+  "title": "Lista de verificación de entrega de edición de video: archivos que tu equipo necesita",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

@@ -1,0 +1,340 @@
+{
+  "cta": {
+    "body": "Comparte la fecha de tu lanzamiento y el acceso a Search Console. Ejecutaremos la clasificación anterior y te diremos qué arreglos deberían recuperar primero la mayor parte del tráfico.",
+    "title": "¿Perdiste tráfico tras un relanzamiento y no sabes por qué?"
+  },
+  "description": "¿Perdiste posicionamiento o leads tras el lanzamiento de un sitio nuevo? Clasifica las causas habituales (redirecciones ausentes, etiquetas noindex, contenido recortado, páginas lentas) y recupera el tráfico.",
+  "faqs": [
+    {
+      "a": "Una vez corregidas las causas, la recuperación sigue el nuevo rastreo de Google. Google dice que un sitio pequeño o mediano puede tardar unas semanas en trasladar la mayoría de las páginas a las nuevas URL, y los sitios más grandes tardan más. Validar las correcciones en Search Console suele llevar hasta unas dos semanas, a veces mucho más. Una recuperación que se estanca después de eso suele significar que una causa sigue sin corregirse.",
+      "q": "¿Cuánto se tarda en recuperar el SEO tras un rediseño web?"
+    },
+    {
+      "a": "Cierta fluctuación es normal. Google señala que los sitios pueden ver cambios de posicionamiento mientras vuelve a rastrear y reindexar tras cambios significativos. Lo que no es normal es una caída concentrada en páginas específicas, URL antiguas que devuelven errores 404, o páginas excluidas por noindex o robots.txt. Revisa el informe de indexación de páginas y compara los clics por página antes de decidir que se asentará por sí solo.",
+      "q": "¿Es normal que el tráfico caiga tras lanzar un sitio web nuevo?"
+    },
+    {
+      "a": "Combina varias fuentes: el informe de Rendimiento de Search Console para las páginas que obtuvieron clics, el informe de indexación de páginas para las URL que ahora devuelven 404, cualquier mapa del sitio XML guardado, la Wayback Machine de Internet Archive, exportaciones de herramientas de backlinks, tu informe de páginas de destino de analítica y cualquier copia de seguridad de los archivos o la base de datos del sitio antiguo. Fusiónalas en una sola lista y elimina los duplicados.",
+      "q": "¿Cómo encuentro las URL antiguas si el sitio antiguo ya no existe?"
+    },
+    {
+      "a": "Rara vez. Revertir solo tiene sentido si el sitio antiguo está totalmente intacto, puedes restaurar sus URL exactas y el sitio nuevo tiene problemas que no puedes corregir rápidamente. De lo contrario, una reversión y un relanzamiento posterior significan dos migraciones y dos rondas de nuevo rastreo. Corregir las redirecciones, las etiquetas noindex y el contenido ausente en el sitio nuevo suele ser más rápido.",
+      "q": "¿Debería revertir al sitio web antiguo?"
+    },
+    {
+      "a": "La guía de cambio de sitio de Google dice que mantengas las redirecciones el mayor tiempo posible, en general al menos un año, para que pueda transferir las señales a las nuevas URL, incluido el nuevo rastreo y la reasignación de enlaces de otros sitios. Rara vez hay una razón para eliminarlas después de eso, porque otros sitios y marcadores antiguos pueden seguir enviando visitantes a las URL antiguas mucho después del traslado.",
+      "q": "¿Cuánto tiempo deberían permanecer las redirecciones 301?"
+    }
+  ],
+  "heading": "¿Cayó el tráfico tras un rediseño? Lista de comprobación para recuperar el SEO",
+  "internalLinks": [
+    {
+      "label": "Costo de un rediseño web para pequeñas empresas",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Migración de WooCommerce a Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Por qué tu sitio web no está generando leads",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Los mayores errores de SEO que cometen las empresas",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "Servicios de SEO y crecimiento en búsqueda",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "¿Perdiste posicionamiento o leads tras el lanzamiento de un sitio nuevo? Clasifica las causas habituales (redirecciones ausentes, etiquetas noindex, contenido recortado, páginas lentas) y recupera el tráfico.",
+  "keyTakeaways": [
+    "Cierta fluctuación de posicionamiento tras un rediseño es normal mientras Google vuelve a rastrear. Las pérdidas concentradas en páginas específicas, el aumento de 404 o las páginas marcadas como noindex no lo son.",
+    "Revisa primero robots.txt, las etiquetas noindex, las etiquetas canónicas y las contraseñas que quedaron de staging. Llevan minutos corregirse y pueden ocultar un sitio entero.",
+    "Reconstruye el mapa de redirecciones desde Search Console, los mapas del sitio antiguos, la Wayback Machine, las exportaciones de backlinks y las copias de seguridad. Usa redirecciones permanentes del lado del servidor y consérvalas al menos un año, como recomienda Google.",
+    "Restaura el contenido recortado, los enlaces internos, los títulos y los datos estructurados en las páginas que perdieron tráfico, y corrige las plantillas lentas frente a los objetivos de Core Web Vitals.",
+    "Si el tráfico se mantuvo pero los leads cayeron, prueba los formularios, los enlaces telefónicos y las etiquetas de conversión antes de culpar al SEO."
+  ],
+  "keywords": [
+    "traffic dropped after website redesign",
+    "lost rankings after website redesign",
+    "website migration seo recovery",
+    "301 redirects after redesign",
+    "organic traffic drop new website",
+    "google search console after relaunch"
+  ],
+  "kind": "article",
+  "nav": "¿Cayó el tráfico tras un rediseño? Lista de comprobación para recuperar el SEO",
+  "path": "/blog/website-traffic-drop-after-redesign",
+  "sections": [
+    {
+      "definition": "El tráfico suele caer tras un rediseño porque el sitio nuevo cambió algo de lo que dependían los motores de búsqueda: URL antiguas que ahora devuelven 404 en lugar de redirigir, una etiqueta noindex o un bloqueo de robots.txt que quedó de staging, contenido que se recortó, enlaces internos perdidos, títulos reiniciados o páginas más lentas. La mayoría de estos problemas pueden diagnosticarse en Search Console en una tarde.",
+      "heading": "¿Por qué cae el tráfico tras un rediseño web?",
+      "paragraphs": [
+        "Empieza decidiendo si tienes un problema en absoluto. La [guía de cambio de sitio](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) de Google dice que, con cualquier cambio significativo en un sitio, puedes ver fluctuaciones de posicionamiento mientras Google lo vuelve a rastrear y reindexar, y que un sitio pequeño o mediano puede tardar unas semanas en trasladar la mayoría de las páginas a las nuevas URL.",
+        "Así que un tambaleo en las primeras semanas es esperable. Una caída concentrada en páginas concretas, o que coincide con errores en Search Console, no lo es. La tabla siguiente te ayuda a distinguir ambas cosas."
+      ],
+      "table": {
+        "caption": "Asentamiento normal frente a señales de un problema real",
+        "headers": ["Asentamiento normal", "Señales de un problema real"],
+        "rows": [
+          [
+            "Los posicionamientos se mueven durante unas semanas y luego se estabilizan",
+            "Páginas específicas pierden la mayoría de sus clics y no vuelven"
+          ],
+          [
+            "Las URL antiguas son reemplazadas gradualmente por las nuevas en los resultados",
+            "Las URL antiguas aparecen como No encontrado (404) en Search Console"
+          ],
+          [
+            "El conteo de páginas indexadas baja brevemente y luego se recupera",
+            "Las páginas indexadas caen mientras crecen las exclusiones por noindex o robots.txt"
+          ],
+          [
+            "Los leads suben y bajan con el tráfico",
+            "El tráfico se mantiene, pero los leads por formulario o llamada caen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Abre tudominio.com/robots.txt y busca \"Disallow: /\" o reglas que bloqueen carpetas importantes.",
+        "Mira el código fuente de algunas páginas clave y busca \"noindex\" en la etiqueta meta robots. Revisa también los encabezados de respuesta HTTP en busca de un X-Robots-Tag.",
+        "En WordPress, asegúrate de que el ajuste que disuade a los motores de búsqueda de indexar el sitio esté desactivado.",
+        "Revisa las etiquetas canónicas: deberían apuntar al dominio en vivo, no al dominio de staging.",
+        "Asegúrate de que el sitio en vivo no esté tras una contraseña ni sirva una página de inicio de sesión a los rastreadores."
+      ],
+      "definition": "Revisa primero los bloqueos accidentales. Una sola etiqueta noindex o una regla de robots.txt trasladada desde staging puede ocultar un sitio entero de la búsqueda, y lleva minutos corregirlo.",
+      "heading": "Primeros 30 minutos: robots.txt, noindex y restos de staging",
+      "paragraphs": [
+        "Los sitios de desarrollo suelen estar ocultos a los motores de búsqueda, y los ajustes que los ocultan a veces sobreviven al lanzamiento. Revisa esto antes que nada:"
+      ],
+      "subsections": [
+        {
+          "heading": "Confírmalo en Search Console",
+          "paragraphs": [
+            "Abre el [informe de indexación de páginas](https://support.google.com/webmasters/answer/7440203) y mira por qué las páginas no están indexadas. «URL marcada como 'noindex'» y «URL bloqueada por robots.txt» son las dos primeras razones a revisar. La página de ayuda de Google también señala que una caída de páginas indexadas sin un aumento equivalente de errores puede significar que estás bloqueando páginas existentes mediante robots.txt, noindex o un inicio de sesión requerido.",
+            "Ten en cuenta que robots.txt y noindex hacen trabajos distintos. La [documentación de robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro) de Google dice que robots.txt no es un mecanismo para mantener una página fuera de Google, y que una URL bloqueada aún puede aparecer en los resultados sin descripción. Después de corregir una página, ejecuta una prueba en vivo en Inspección de URL para confirmar que la indexación está permitida, y luego solicita la indexación."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Un mapa de redirecciones enumera cada URL antigua y la única URL nueva que mejor la reemplaza, servida con una redirección permanente del lado del servidor.",
+      "heading": "Redirecciones: encuentra las URL antiguas que ahora dan 404 y reconstruye el mapa de redirecciones",
+      "paragraphs": [
+        "Las URL antiguas que ahora devuelven 404 son la causa más común de pérdidas duraderas. Los enlaces de otros sitios, los marcadores y el índice de Google apuntan todos a las direcciones antiguas, y sin redirecciones el valor asociado a esas páginas no tiene a dónde ir.",
+        "En el informe de indexación de páginas, «No encontrado (404)» enumera las URL que Google solicitó y no pudo encontrar, y «Error de redirección» marca cadenas demasiado largas, bucles y destinos de redirección rotos. Si el sitio antiguo ya no existe, reconstruye la lista completa de URL antiguas desde tantas de estas fuentes como puedas:"
+      ],
+      "subsections": [
+        {
+          "heading": "Cómo escribir las redirecciones",
+          "paragraphs": [
+            "Relaciona cada URL antigua con su página equivalente más cercana, no con la página de inicio. La [documentación de redirecciones](https://developers.google.com/search/docs/crawling-indexing/301-redirects) de Google recomienda una redirección permanente del lado del servidor (una 301 o 308) siempre que cambies la URL de una página, y dice que uses redirecciones JavaScript solo si no puedes usar redirecciones del lado del servidor o de meta refresh.",
+            "Evita las cadenas, donde una URL antigua redirige a otra URL antigua antes de llegar a la página nueva. Actualiza las redirecciones antiguas para que cada una apunte directamente al destino final. La guía de cambio de sitio de Google dice que mantengas las redirecciones el mayor tiempo posible, en general al menos un año, para que pueda transferir las señales a las nuevas URL."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Dónde encontrar las URL antiguas cuando el sitio antiguo ya no existe",
+        "headers": ["Fuente", "Qué te da", "Límites"],
+        "rows": [
+          [
+            "Informe de Rendimiento de Search Console",
+            "Páginas que obtuvieron clics e impresiones antes del lanzamiento; compara rangos de fechas y exporta por página",
+            "Solo páginas que aparecieron en los resultados de Google"
+          ],
+          [
+            "Informe de indexación de páginas",
+            "URL antiguas que Google ahora ve como 404 o errores de redirección",
+            "Solo URL que Google ha intentado rastrear"
+          ],
+          [
+            "Mapa del sitio XML antiguo",
+            "Las páginas de las que el sitio antiguo informó a los motores de búsqueda",
+            "Solo si alguien guardó una copia"
+          ],
+          [
+            "Wayback Machine de Internet Archive",
+            "Copias archivadas de páginas antiguas, sus URL y su contenido",
+            "La cobertura de sitios pequeños es irregular"
+          ],
+          [
+            "Exportaciones de herramientas de backlinks",
+            "URL antiguas a las que enlazan otros sitios",
+            "Tan completa como el rastreo de la herramienta"
+          ],
+          [
+            "Informe de páginas de destino de analítica",
+            "URL antiguas que recibieron visitas",
+            "Solo para el periodo en que funcionó el seguimiento antiguo"
+          ],
+          [
+            "Copia de seguridad o base de datos del sitio antiguo",
+            "Cada URL de página y entrada",
+            "Necesita acceso al alojamiento o los archivos antiguos"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Páginas de servicio acortadas a un titular y tres viñetas.",
+        "Páginas de servicio separadas fusionadas en una sola página general de «Servicios».",
+        "Secciones de preguntas frecuentes eliminadas, o trasladadas a widgets que solo se cargan tras un clic.",
+        "Páginas de ubicación o de área de servicio eliminadas.",
+        "Entradas de blog que quedaron atrás en la migración.",
+        "Casos de estudio, biografías o páginas de recursos eliminadas."
+      ],
+      "definition": "Los rediseños a menudo recortan palabras para que las páginas se vean más limpias, y el texto que se fue era a veces el texto que posicionaba.",
+      "heading": "Contenido que desapareció en el rediseño",
+      "paragraphs": ["Busca estos patrones en las páginas que perdieron más clics:"],
+      "subsections": [
+        {
+          "heading": "Compara lo antiguo y lo nuevo, página por página",
+          "paragraphs": [
+            "Abre la versión antigua de cada página afectada en la Wayback Machine o en un rastreo guardado y ponla junto a la nueva. Si la página antigua respondía preguntas que la nueva no responde, restaura ese contenido en una forma que encaje con el nuevo diseño. Si dos servicios se fusionaron en una página, considera separarlos de nuevo para que cada uno tenga una página que coincida con lo que la gente busca."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Los enlaces internos le dicen a los motores de búsqueda qué páginas importan. Un menú más sencillo puede degradar en silencio páginas que antes estaban a un clic de la página de inicio.",
+      "heading": "Enlaces internos, navegación y páginas huérfanas",
+      "paragraphs": [
+        "Los diseños nuevos a menudo recortan la navegación a unos pocos elementos y eliminan los enlaces del pie de página. Páginas que estaban enlazadas desde todas las páginas pueden estar ahora enlazadas desde ninguna, lo que las hace más difíciles de descubrir y señala que importan menos.",
+        "Rastrea el sitio nuevo con un rastreador de sitios y enumera las páginas importantes con pocos o ningún enlace interno. Vuelve a añadirlas mediante la navegación, bloques de servicios relacionados, listas de ubicaciones y enlaces en el texto desde páginas relevantes. Luego comprueba que el mapa del sitio XML enumera cada página que quieres indexada y ninguna que no quieras, y vuelve a enviarlo en Search Console."
+      ]
+    },
+    {
+      "bullets": [
+        "Títulos reemplazados por un patrón «Nombre de página | Marca» que elimina el servicio y la ciudad.",
+        "Meta descripciones dejadas en blanco o duplicadas en varias páginas.",
+        "Encabezados H1 ausentes o duplicados por las nuevas plantillas.",
+        "Datos estructurados como LocalBusiness, FAQ o marcado de migas de pan no trasladados.",
+        "Texto alternativo de imágenes perdido cuando se volvieron a subir los medios.",
+        "Etiquetas Open Graph ausentes, para que los enlaces compartidos no muestren imagen o muestren el título equivocado."
+      ],
+      "definition": "Los valores predeterminados de las plantillas pueden sobrescribir los títulos, descripciones, encabezados y datos estructurados específicos de cada página que el sitio antiguo había construido.",
+      "heading": "Títulos, meta, encabezados y datos estructurados que se reiniciaron",
+      "paragraphs": ["Revisa las páginas que perdieron tráfico en busca de estos reinicios:"],
+      "subsections": [
+        {
+          "heading": "Restaura lo que funcionaba",
+          "paragraphs": [
+            "Extrae los títulos y descripciones antiguos de la Wayback Machine o de un rastreo previo al lanzamiento y restaura los que rendían, ajustados al contenido de la nueva página. Recrea los datos estructurados a nivel de plantilla para que cada página de un tipo los reciba automáticamente."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Un diseño más pesado puede ralentizar las páginas lo suficiente como para dañar tanto el posicionamiento como las conversiones, especialmente en móvil.",
+      "heading": "Regresiones de velocidad y Core Web Vitals",
+      "paragraphs": [
+        "Los videos grandes de héroe, los sliders, las bibliotecas de animación, las fuentes extra y los scripts de seguimiento son los culpables habituales. Los objetivos de [Core Web Vitals](https://web.dev/articles/vitals) de Google son Largest Contentful Paint en 2.5 segundos, Interaction to Next Paint de 200 milisegundos o menos y Cumulative Layout Shift de 0.1 o menos, medidos en el percentil 75 de las cargas de página en móvil y escritorio.",
+        "Si las nuevas plantillas no alcanzan esos objetivos, corrige las plantillas en lugar de páginas individuales: redimensiona y comprime las imágenes, prioriza la imagen principal, elimina los scripts que nadie usa y reserva espacio para los elementos que se cargan tarde para que el diseño no salte."
+      ]
+    },
+    {
+      "bullets": [
+        "Envía cada formulario y confirma que llegan tanto la notificación por correo como la entrada en el CRM.",
+        "Revisa los filtros de spam y la dirección de notificación, que a veces sigue apuntando a la bandeja de un desarrollador tras el lanzamiento.",
+        "Confirma que los números de teléfono, incluidos los números de seguimiento de llamadas, son correctos y se pueden tocar en móvil.",
+        "Comprueba que las URL de la página de agradecimiento de las que dependían tus etiquetas de conversión siguen existiendo.",
+        "Verifica que las etiquetas de Google Analytics, Google Ads y Meta se activan en las nuevas plantillas.",
+        "Comprueba si un nuevo banner de consentimiento cambió qué etiquetas se activan, y si eso coincide con lo que pretendías.",
+        "Compara las tasas de conversión por página, no solo como un total de todo el sitio."
+      ],
+      "definition": "Si las sesiones se mantienen estables pero las llamadas y los leads por formulario cayeron, el problema suele estar en la ruta de conversión o en el seguimiento, no en la búsqueda.",
+      "heading": "Cuando el tráfico está bien pero los leads cayeron",
+      "paragraphs": ["Recorre esta lista antes de tocar nada relacionado con el SEO:"],
+      "subsections": [
+        {
+          "heading": "Profundiza en los problemas de leads",
+          "paragraphs": [
+            "Si el seguimiento está bien y los leads siguen bajos, el problema pueden ser las propias páginas: llamadas a la acción más débiles, formularios más largos o señales de confianza ausentes. Nuestra guía sobre un [sitio web que no está generando leads](/blog/website-not-generating-leads) cubre las causas habituales."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Una vez corregidas las causas, la mayor parte de la recuperación ocurre a medida que Google vuelve a rastrear las páginas afectadas. Para un sitio pequeño o mediano, espera semanas en lugar de días.",
+      "heading": "¿Cuánto tarda la recuperación, y qué deberías supervisar cada semana?",
+      "paragraphs": [
+        "La guía de cambio de sitio de Google dice que un sitio pequeño o mediano puede tardar unas semanas en trasladar la mayoría de las páginas, y los sitios más grandes tardan más. Después de corregir problemas en el informe de indexación de páginas, haz clic en Validar corrección; la página de ayuda de Google dice que la validación suele llevar hasta unas dos semanas, pero en algunos casos puede llevar mucho más.",
+        "¿Deberías revertir al sitio antiguo? Solo si el sitio antiguo sigue existiendo intacto, el nuevo tiene problemas fundamentales que no puedes corregir rápidamente y puedes restaurar las URL antiguas exactamente. Una reversión seguida de un segundo relanzamiento son dos migraciones, así que en la mayoría de los casos corregir hacia adelante es más rápido."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Clics e impresiones por página, comparados con el mismo periodo antes del lanzamiento.",
+            "Informe de indexación de páginas: 404, noindex, bloqueos de robots.txt y errores de redirección.",
+            "Tus URL antiguas más importantes: siguen redirigiendo a la página correcta en un solo salto.",
+            "Posicionamientos para tus términos principales de servicio y ubicación.",
+            "Envíos de formularios y llamadas, comparados con antes del lanzamiento.",
+            "El informe de Core Web Vitals para las nuevas plantillas."
+          ],
+          "heading": "Lista de comprobación de supervisión semanal",
+          "paragraphs": ["Revisa esto cada semana hasta que las cifras se asienten:"]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Rastrea el sitio antiguo y guarda la lista completa de URL con títulos, meta descripciones y datos estructurados.",
+        "Exporta las páginas principales desde Search Console y las URL a las que enlazan otros sitios.",
+        "Construye el mapa de redirecciones y pruébalo en staging.",
+        "Elimina las etiquetas noindex de staging, los bloqueos de robots.txt y las contraseñas en el lanzamiento, y vuelve a comprobarlo una hora después.",
+        "Compara el contenido de las páginas clave, antiguo frente a nuevo.",
+        "Prueba cada formulario, enlace telefónico y etiqueta de conversión.",
+        "Envía el nuevo mapa del sitio XML en Search Console.",
+        "Guarda una copia de seguridad completa del sitio antiguo donde puedas acceder a ella."
+      ],
+      "callout": {
+        "body": "Antes de un relanzamiento, guarda la lista completa de URL del sitio antiguo y una copia de su mapa del sitio XML en algún lugar fuera de la cuenta de alojamiento antigua, como una unidad compartida. El alojamiento suele cancelarse la semana después del lanzamiento, y esa lista es lo único que no puedes reconstruir perfectamente después. Lleva minutos y convierte cualquier problema tras el lanzamiento en una consulta en lugar de una investigación.",
+        "title": "Desde el estudio"
+      },
+      "definition": "La mayoría de las pérdidas de tráfico por rediseño se pueden prevenir con unas horas de preparación antes del día del lanzamiento.",
+      "heading": "Una lista de comprobación previa al lanzamiento para que no vuelva a pasar",
+      "paragraphs": [
+        "Ejecuta esto antes de que cualquier rediseño o cambio de plataforma entre en vivo:"
+      ],
+      "subsections": [
+        {
+          "heading": "Planifica bien el siguiente",
+          "paragraphs": [
+            "Si estás planificando un rediseño, presupuesta estos pasos como su propia partida; nuestra guía sobre [costos de rediseño web](/blog/website-redesign-cost-small-business) muestra dónde encajan. Si ya estás en recuperación, el equipo de [SEO y crecimiento en búsqueda](/services/seo-and-search-growth) de Pixel2Tech puede ejecutar esta clasificación en tu sitio y reconstruir contigo el mapa de redirecciones."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central: cambios de sitio con cambios de URL"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "label": "Google Search Central: redirecciones y Búsqueda de Google"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7440203",
+      "label": "Ayuda de Search Console: informe de indexación de páginas"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      "label": "Google Search Central: introducción a robots.txt"
+    },
+    {
+      "href": "https://web.dev/articles/vitals",
+      "label": "web.dev: Web Vitals"
+    }
+  ],
+  "title": "¿Cayó el tráfico tras un rediseño? Lista de comprobación para recuperar el SEO",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

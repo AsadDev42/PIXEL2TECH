@@ -1,0 +1,146 @@
+{
+  "cta": {
+    "body": "Envoyez vos images et vos canaux de publication. Nous discuterons de l'histoire, du recadrage, du travail d'animation et des livrables dont chaque emplacement a besoin.",
+    "title": "Planifiez les versions avant le montage."
+  },
+  "description": "Briefez correctement les versions vidéo paysage, verticales et carrées. Planifiez le recadrage, les sous-titres, les graphiques, les cartes de fin et les vérifications de livraison avant le début du montage.",
+  "faqs": [
+    {
+      "a": "Pas par le seul recadrage. Le cadrage source, les détails d'interface, les graphiques et l'histoire visée déterminent si une version verticale nécessite un recadrage, une nouvelle mise en page ou du matériel source supplémentaire.",
+      "q": "Chaque vidéo paysage peut-elle devenir une vidéo verticale ?"
+    },
+    {
+      "a": "Uniquement lorsque cela sert l'emplacement et le spectateur. Convenez de l'histoire pour chaque version ; un montage social ciblé peut avoir une ouverture et une fin différentes de celles du montage complet pour le site web.",
+      "q": "Chaque format doit-il avoir la même durée ?"
+    },
+    {
+      "a": "Envoyez la liste des destinations, l'audience, l'action suivante, les images existantes, les fichiers de marque, les exigences en matière de sous-titres et les versions que vous attendez de recevoir. Demandez un cadre d'exemple dans chaque format avant la production complète.",
+      "q": "Que dois-je envoyer à un monteur avant de demander plusieurs tailles ?"
+    },
+    {
+      "a": "Une matrice de livraison vidéo liste chaque version requise et les décisions qui y sont attachées : format d'image, emplacement visé, périmètre approximatif de l'histoire, langue, traitement des sous-titres et action finale. Examiner une proposition par rapport à elle montre si une demande de tailles supplémentaires cache un travail supplémentaire de composition et de montage. Liez-la au script et aux images approuvés, et confirmez qui approuve chaque variante.",
+      "q": "Qu'est-ce qu'une matrice de livraison vidéo ?"
+    },
+    {
+      "a": "Séparez l'approbation de la composition de la livraison technique. Confirmez d'abord que chaque version est lisible et compréhensible, puis vérifiez que le fichier se lit correctement et respecte les dimensions, l'encodage et les paramètres audio de la destination. Téléversez un test lorsque c'est possible et inspectez le résultat traité, y compris l'image d'ouverture, la synchronisation des sous-titres, le son, le recadrage et l'action finale, car un fichier local correct peut quand même s'afficher différemment.",
+      "q": "Comment vérifier les exports vidéo dans différents formats d'image avant la publication ?"
+    }
+  ],
+  "heading": "Une vidéo, plusieurs formats : un brief de livrables",
+  "internalLinks": [
+    {
+      "label": "Montage vidéo et publicités",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Voir les collections vidéo",
+      "to": "/portfolio?category=video-editing"
+    }
+  ],
+  "intro": "Briefez correctement les versions vidéo paysage, verticales et carrées. Planifiez le recadrage, les sous-titres, les graphiques, les cartes de fin et les vérifications de livraison avant le début du montage.",
+  "keyTakeaways": [
+    "Un format d'image différent peut nécessiter une composition différente, plutôt qu'un simple recadrage.",
+    "Précisez où chaque version apparaîtra et ce que le spectateur doit faire ensuite.",
+    "Approuvez un cadre d'exemple dans chaque format avant de produire l'ensemble complet des exports."
+  ],
+  "kind": "article",
+  "nav": "Une vidéo, plusieurs formats : un brief de livrables",
+  "path": "/blog/video-deliverables-aspect-ratio-brief",
+  "sections": [
+    {
+      "heading": "Pourquoi un seul fichier maître ne répond pas à chaque emplacement",
+      "paragraphs": [
+        "Une vidéo peut apparaître sur un site web, dans une présentation commerciale, dans un flux social vertical et dans le cadre d'une campagne publicitaire. Ces emplacements ne partagent pas nécessairement le même cadrage, la même durée ou le même contexte de visionnage. Une présentation produit large peut contenir des détails d'interface qui deviennent illisibles une fois recadrés. Un entretien en portrait peut laisser un espace utile pour les sous-titres qu'un recadrage carré supprime.",
+        "Commencez par lister les destinations réelles, plutôt que de demander tous les formats. Pour chacune, expliquez l'audience, le contexte de visionnage et l'action suivante. Cela donne au monteur une raison de créer une version spécifique. Cela aide aussi à distinguer un export technique d'un montage distinct qui a besoin d'une introduction, d'un ordre d'histoire ou d'un appel à l'action différent."
+      ]
+    },
+    {
+      "heading": "Construisez une matrice de livraison avant le début du montage",
+      "paragraphs": [
+        "Une matrice de livraison nomme chaque version requise et les décisions qui y sont attachées. Enregistrez le format d'image, l'emplacement visé, le périmètre approximatif de l'histoire, la langue, le traitement des sous-titres et l'action finale. Utilisez-la pour examiner la proposition afin qu'une demande de tailles supplémentaires en apparence petite ne dissimule pas un travail supplémentaire de composition et de montage. Les exigences exactes de la plateforme doivent être vérifiées par rapport à la destination lorsque les fichiers sont préparés.",
+        "L'exemple ci-dessous est une structure de planification, pas une liste universelle de spécifications de plateformes. Une campagne peut avoir besoin de moins de versions ou d'un ensemble distinct pour différentes audiences. Liez la matrice au script et aux images approuvés afin que l'équipe de production puisse voir quel matériel chaque version utilise. Confirmez qui approuve les variantes et comment les modifications du montage principal les affectent."
+      ],
+      "table": {
+        "caption": "Exemple de matrice de livraison vidéo",
+        "headers": ["Version", "Contexte du spectateur", "Adaptation à planifier"],
+        "rows": [
+          [
+            "Introduction paysage",
+            "Site web ou présentation",
+            "De la place pour l'idée principale et le visuel d'appui"
+          ],
+          [
+            "Montage vertical",
+            "Flux sur téléphone",
+            "Sujets recadrés, sous-titres lisibles et ouverture ciblée"
+          ],
+          [
+            "Variation carrée",
+            "Un emplacement nécessitant une composition carrée",
+            "Graphiques repositionnés et limites de texte vérifiées"
+          ],
+          [
+            "Maître sans sous-titres",
+            "Localisation future ou emplacements sélectionnés",
+            "Image propre plus fichiers de sous-titres correspondants"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Recadrez l'idée, pas seulement le centre de l'image",
+      "paragraphs": [
+        "Pour les entretiens, identifiez qui doit rester visible, où tombe son regard et si un autre intervenant entre dans le champ. Un recadrage central peut supprimer la personne qui parle ou couper un geste significatif. Quand une conversation utilise deux intervenants dans un cadre large, un montage vertical peut nécessiter des gros plans alternés ou une mise en page divisée conçue délibérément. Décidez du traitement avec des images d'exemple avant de monter la conversation complète.",
+        "Pour les démonstrations de produits, décidez quelle action d'interface compte dans chaque plan. Un écran large réduit à la largeur d'un téléphone peut nécessiter un gros plan, un encadré d'appui ou une séquence plus courte. Gardez l'action exacte ; masquer un prérequis peut changer le sens de la démonstration. Si l'enregistrement n'a pas commencé, planifiez le cadrage source et les captures en pensant aux sorties requises plutôt que d'espérer que chaque recadrage fonctionnera après coup."
+      ]
+    },
+    {
+      "heading": "Adaptez les graphiques, les sous-titres et l'animation au cadre",
+      "paragraphs": [
+        "Déplacer le même bloc de texte dans un cadre plus petit peut changer ses sauts de ligne, son temps de lecture et sa relation avec le sujet. Vérifiez les noms, les bandeaux inférieurs, les diagrammes et les cartes de fin individuellement. Pour l'animation, les mises en page des scènes peuvent devoir être reconstruites pour qu'un processus se lise toujours dans le bon ordre. Approuvez un cadre de style représentatif dans chaque format requis avant que l'équipe n'applique ce traitement à l'ensemble de la vidéo.",
+        "Planifiez les sous-titres en fonction du contenu réel et des contrôles de la destination. Gardez le texte essentiel à l'écart des zones susceptibles d'être occupées par des éléments d'interface, et testez sur l'appareil visé. Lorsque des sous-titres sélectionnables ou des transcriptions sont nécessaires, nommez-les séparément dans la matrice de livraison. Le [guide média du W3C](https://www.w3.org/WAI/media/av/) explique pourquoi les sous-titres et les alternatives textuelles répondent à des besoins d'audience différents ; aucun n'est une raison de remplir chaque cadre de titres en double."
+      ]
+    },
+    {
+      "heading": "Donnez à chaque montage une ouverture et une fin complètes",
+      "paragraphs": [
+        "Une variante courte doit introduire une idée complète. Couper un montage long à un moment arbitraire peut supprimer la mise en place, laisser une référence non résolue ou se terminer avant la réponse promise. Examinez la section sélectionnée comme si le spectateur n'avait jamais regardé la version principale. Demandez-vous ce que le spectateur apprend et si l'action suivante découle naturellement de cette histoire particulière.",
+        "L'action peut aussi changer selon l'emplacement. Un visiteur de site web peut déjà être à côté d'un formulaire de contact, tandis qu'un spectateur social peut avoir besoin d'une invitation claire à visiter la page pertinente. Gardez les détails de destination à jour et évitez un appel à l'action que l'expérience environnante ne peut pas soutenir. Si l'offre, l'audience ou le message principal change, décrivez la demande comme une nouvelle variation créative plutôt que comme une simple taille d'export différente."
+      ]
+    },
+    {
+      "heading": "Vérifiez les exports techniques par rapport à la destination réelle",
+      "paragraphs": [
+        "Séparez l'approbation de la composition de la livraison technique. L'examen de la composition demande si le contenu est lisible et compréhensible. La vérification de livraison demande si le fichier se lit correctement et respecte les dimensions, l'encodage et les paramètres audio requis. Pour une destination YouTube, utilisez les [recommandations d'encodage publiées par YouTube](https://support.google.com/youtube/answer/1722171?hl=en) comme référence. D'autres emplacements peuvent avoir leurs propres exigences et comportements de traitement.",
+        "Téléversez un test lorsque c'est possible et inspectez le résultat traité. Vérifiez l'image d'ouverture, la synchronisation des sous-titres, le son, le recadrage et l'action finale. Un fichier local correct peut quand même être affiché différemment par un lecteur de destination. Enregistrez la sortie approuvée et son emplacement visé dans l'index de transfert. Notre [liste de contrôle pour le transfert de montage vidéo](/blog/video-editing-handover-checklist) couvre les fichiers et les notes d'appui qui aident une équipe à publier la bonne version."
+      ]
+    },
+    {
+      "heading": "Contrôlez les révisions sur l'ensemble complet",
+      "paragraphs": [
+        "Verrouillez l'histoire principale avant de peaufiner chaque variation, tout en testant tôt la faisabilité des formats. Sinon, un changement tardif de formulation peut nécessiter des sous-titres de remplacement, une nouvelle synchronisation de la narration et des graphiques mis à jour dans plusieurs versions. Gardez un seul responsable des retours et référez-vous à la version exacte et au timecode. Une correction dans un nom de produit doit être suivie sur toute la liste de livraison plutôt que corrigée uniquement dans le fichier qu'un examinateur a ouvert par hasard.",
+        "Utilisez une liste de contrôle avec une ligne par sortie finale et un statut d'approbation visible. Incluez la langue, la durée, le format d'image et le traitement des sous-titres dans le nom de fichier ou l'index de livraison. Gardez les brouillons hors du dossier de publication. C'est particulièrement utile pour le contenu récurrent, où la carte de fin d'une campagne précédente ou une ancienne introduction peut accidentellement survivre dans un nouveau lot."
+      ]
+    },
+    {
+      "heading": "Un brief multiformat pour votre prochain projet",
+      "paragraphs": [
+        "Voici un brief hypothétique : « Nous avons besoin d'une introduction produit paysage pour notre site web et d'un montage social vertical distinct centré sur le même problème d'acheteur. Veuillez proposer le recadrage et les changements graphiques, nous montrer un cadre d'exemple dans les deux formats, et inclure les fichiers de sous-titres correspondants. Les deux versions doivent mener à la même page produit actuelle. Nous fournirons les enregistrements d'écran approuvés et une liste de retours consolidée. »",
+        "Joignez les liens de destination, les images source disponibles, les actifs de marque et une liste des versions requises. Si l'histoire est principalement animée, lisez notre [flux de production de vidéos explicatives animées](/blog/animated-explainer-video-production-process) avant de décider quelles scènes nécessitent une adaptation. Pixel2Tech peut discuter du montage et du travail d'animation autour de votre plan de publication. [Envoyez votre brief](/contact) et consultez le [portfolio vidéo](/portfolio?category=video-editing) pour des exemples dans différents formats."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.w3.org/WAI/media/av/",
+      "label": "W3C : audio et vidéo accessibles"
+    },
+    {
+      "href": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "label": "YouTube : paramètres d'encodage recommandés pour le téléversement"
+    }
+  ],
+  "title": "Une vidéo, plusieurs formats : un brief de livrables",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

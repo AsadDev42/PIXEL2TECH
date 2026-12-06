@@ -1,0 +1,146 @@
+{
+  "cta": {
+    "body": "Envíanos tu material y tus canales de publicación. Hablaremos de la historia, el reencuadre, el trabajo de motion graphics y los entregables que necesita cada ubicación.",
+    "title": "Planifica las versiones antes de la edición."
+  },
+  "description": "Prepara bien las versiones de video en horizontal, vertical y cuadrado. Planifica el reencuadre, los subtítulos, los gráficos, las pantallas finales y las comprobaciones de entrega antes de que empiece la edición.",
+  "faqs": [
+    {
+      "a": "No solo con un recorte. El encuadre de origen, el detalle de la interfaz, los gráficos y la historia que quieres contar determinan si una versión vertical necesita un reencuadre, un nuevo diseño o material de origen adicional.",
+      "q": "¿Todo video horizontal puede convertirse en un video vertical?"
+    },
+    {
+      "a": "Solo cuando eso beneficia a la ubicación y al espectador. Acuerda la historia de cada versión; un corte social enfocado puede tener un inicio y un final distintos de la edición completa para el sitio web.",
+      "q": "¿Todos los formatos deberían tener la misma duración?"
+    },
+    {
+      "a": "Envía la lista de destinos, el público, la acción siguiente, el material existente, los archivos de marca, los requisitos de subtítulos y las versiones que esperas recibir. Pide un fotograma de muestra en cada formato antes de la producción completa.",
+      "q": "¿Qué debería enviarle a un editor antes de pedir varios tamaños?"
+    },
+    {
+      "a": "Una matriz de entrega de video enumera cada versión requerida y las decisiones asociadas a ella: relación de aspecto, ubicación prevista, alcance aproximado de la historia, idioma, tratamiento de los subtítulos y acción final. Revisar una propuesta comparándola con la matriz muestra si una petición de tamaños extra esconde trabajo adicional de composición y edición. Vincula la matriz al guion y al material aprobados, y confirma quién aprueba cada variante.",
+      "q": "¿Qué es una matriz de entrega de video?"
+    },
+    {
+      "a": "Separa la aprobación de la composición de la entrega técnica. Primero confirma que cada versión se lee y se entiende bien, y luego comprueba que el archivo se reproduce correctamente y cumple las dimensiones, la codificación y los ajustes de audio del destino. Sube una prueba cuando sea práctico e inspecciona el resultado procesado, incluida la imagen inicial, la sincronización de los subtítulos, el sonido, el recorte y la acción final, porque un archivo local correcto aún puede mostrarse de otra manera.",
+      "q": "¿Cómo compruebas las exportaciones de video en distintas relaciones de aspecto antes de publicar?"
+    }
+  ],
+  "heading": "Un video, varios formatos: un brief de entregables",
+  "internalLinks": [
+    {
+      "label": "Edición de video y anuncios",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Ver colecciones de video",
+      "to": "/portfolio?category=video-editing"
+    }
+  ],
+  "intro": "Prepara bien las versiones de video en horizontal, vertical y cuadrado. Planifica el reencuadre, los subtítulos, los gráficos, las pantallas finales y las comprobaciones de entrega antes de que empiece la edición.",
+  "keyTakeaways": [
+    "Una relación de aspecto distinta puede requerir una composición distinta, en lugar de un simple recorte.",
+    "Especifica dónde aparecerá cada versión y qué debería hacer el espectador a continuación.",
+    "Aprueba un fotograma de muestra en cada formato antes de producir el conjunto completo de exportaciones."
+  ],
+  "kind": "article",
+  "nav": "Un video, varios formatos: un brief de entregables",
+  "path": "/blog/video-deliverables-aspect-ratio-brief",
+  "sections": [
+    {
+      "heading": "Por qué un solo archivo maestro no responde a todas las ubicaciones",
+      "paragraphs": [
+        "Un video puede aparecer en un sitio web, en una presentación de ventas, dentro de un feed social vertical y como parte de una campaña publicitaria. Esas ubicaciones no comparten necesariamente el mismo encuadre, duración o contexto del espectador. Un recorrido amplio por un producto puede contener detalles de la interfaz que se vuelven ilegibles al recortarse. Una entrevista en vertical puede dejar espacio útil para subtítulos que un recorte cuadrado elimina.",
+        "Empieza enumerando los destinos reales, en lugar de pedir todos los formatos. Para cada uno, explica el público, el contexto de visualización y la acción siguiente. Esto le da al editor una razón para crear una versión específica. También ayuda a distinguir una exportación técnica de una edición independiente que necesita una introducción, un orden de la historia o una llamada a la acción diferentes."
+      ]
+    },
+    {
+      "heading": "Crea una matriz de entrega antes de que empiece la edición",
+      "paragraphs": [
+        "Una matriz de entrega nombra cada versión requerida y las decisiones asociadas a ella. Registra la relación de aspecto, la ubicación prevista, el alcance aproximado de la historia, el idioma, el tratamiento de los subtítulos y la acción final. Úsala para revisar la propuesta, de modo que una petición de tamaños extra que parece pequeña no oculte trabajo adicional de composición y edición. Los requisitos exactos de cada plataforma deberían comprobarse con el destino cuando se preparen los archivos.",
+        "El ejemplo siguiente es una estructura de planificación, no una lista universal de especificaciones de plataformas. Una campaña puede necesitar menos versiones o un conjunto independiente para públicos distintos. Vincula la matriz al guion y al material aprobados para que el equipo de producción pueda ver qué material usa cada versión. Confirma quién aprueba las variantes y cómo les afectan los cambios en la edición principal."
+      ],
+      "table": {
+        "caption": "Ejemplo de matriz de entrega de video",
+        "headers": ["Versión", "Contexto del espectador", "Adaptación a planificar"],
+        "rows": [
+          [
+            "Introducción horizontal",
+            "Sitio web o presentación",
+            "Espacio para la idea principal y el elemento visual de apoyo"
+          ],
+          [
+            "Corte vertical",
+            "Feed en el teléfono",
+            "Sujetos reencuadrados, subtítulos legibles y un inicio enfocado"
+          ],
+          [
+            "Variación cuadrada",
+            "Una ubicación que necesita composición cuadrada",
+            "Gráficos reposicionados y límites del texto comprobados"
+          ],
+          [
+            "Master sin subtítulos",
+            "Localización futura o ubicaciones seleccionadas",
+            "Imagen limpia más archivos de subtítulos coincidentes"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reencuadra la idea, no solo el centro de la imagen",
+      "paragraphs": [
+        "En las entrevistas, identifica quién debe permanecer visible, dónde cae su mirada y si entra otro interlocutor en el plano. Un recorte central puede eliminar a la persona que está hablando o cortar un gesto significativo. Cuando una conversación usa dos interlocutores en un encuadre amplio, una edición vertical puede necesitar primeros planos alternos o un diseño dividido pensado deliberadamente. Decide el tratamiento con material de muestra antes de editar la conversación completa.",
+        "En las demostraciones de producto, decide qué acción de la interfaz importa en cada plano. Una pantalla ancha reducida al ancho de un teléfono puede necesitar un primer plano, una anotación de apoyo o una secuencia más corta. Mantén la precisión de la acción; ocultar un requisito previo puede cambiar el significado de la demostración. Si la grabación aún no ha empezado, planifica el encuadre de origen y las capturas pensando en los resultados requeridos, en lugar de esperar que todos los recortes funcionen después."
+      ]
+    },
+    {
+      "heading": "Adapta los gráficos, los subtítulos y la animación al encuadre",
+      "paragraphs": [
+        "Mover el mismo cuadro de texto a un encuadre más pequeño puede cambiar sus saltos de línea, su tiempo de lectura y su relación con el sujeto. Revisa los nombres, los tercios inferiores, los diagramas y las pantallas finales de forma individual. En la animación, puede que haya que reconstruir los diseños de las escenas para que un proceso siga leyéndose en el orden correcto. Aprueba un fotograma de estilo representativo en cada formato requerido antes de que el equipo aplique ese tratamiento a todo el video.",
+        "Planifica los subtítulos en función del contenido real y de los controles del destino. Mantén el texto esencial alejado de las zonas que probablemente ocupen los elementos de la interfaz, y haz pruebas en el dispositivo previsto. Cuando se necesiten subtítulos seleccionables o transcripciones, nómbralos por separado en la matriz de entrega. La [guía de medios del W3C](https://www.w3.org/WAI/media/av/) explica por qué los subtítulos y las alternativas de texto responden a necesidades distintas del público; ninguno es una razón para llenar cada fotograma con titulares duplicados."
+      ]
+    },
+    {
+      "heading": "Dale a cada corte un inicio y un final completos",
+      "paragraphs": [
+        "Una variante corta debería presentar una idea completa. Cortar una edición larga en un momento arbitrario puede eliminar la preparación, dejar una referencia sin resolver o terminar antes de la respuesta prometida. Revisa la sección seleccionada como si el espectador nunca hubiera visto la versión principal. Pregúntate qué aprende el espectador y si la acción siguiente se deriva de forma natural de esa historia en concreto.",
+        "La acción también puede cambiar según la ubicación. Un visitante del sitio web puede estar ya junto a un formulario de contacto, mientras que un espectador social puede necesitar una invitación clara para visitar la página correspondiente. Mantén actualizados los detalles del destino y evita una llamada a la acción que la experiencia circundante no pueda respaldar. Si cambia la oferta, el público o el mensaje principal, describe la petición como una nueva variación creativa en lugar de solo un tamaño de exportación distinto."
+      ]
+    },
+    {
+      "heading": "Comprueba las exportaciones técnicas frente al destino real",
+      "paragraphs": [
+        "Separa la aprobación de la composición de la entrega técnica. La revisión de la composición pregunta si el contenido se lee y se entiende. La comprobación de entrega pregunta si el archivo se reproduce correctamente y cumple las dimensiones, la codificación y los ajustes de audio requeridos. Para un destino en YouTube, usa las [recomendaciones de codificación publicadas por YouTube](https://support.google.com/youtube/answer/1722171?hl=en) como referencia. Otras ubicaciones pueden tener sus propios requisitos y comportamiento de procesamiento.",
+        "Sube una prueba cuando sea práctico e inspecciona el resultado procesado. Comprueba la imagen inicial, la sincronización de los subtítulos, el sonido, el recorte y la acción final. Un archivo local correcto aún puede mostrarse de otra manera en el reproductor de un destino. Registra el resultado aprobado y su ubicación prevista en el índice de entrega. Nuestra [lista de comprobación para la entrega de edición de video](/blog/video-editing-handover-checklist) cubre los archivos y las notas de apoyo que ayudan a un equipo a publicar la versión correcta."
+      ]
+    },
+    {
+      "heading": "Controla las revisiones en todo el conjunto",
+      "paragraphs": [
+        "Cierra la historia principal antes de pulir cada variación, pero comprueba pronto la viabilidad de los formatos. De lo contrario, un cambio tardío de redacción puede requerir subtítulos de reemplazo, nuevos tiempos de narración y gráficos actualizados en varias versiones. Mantén un único responsable de los comentarios y haz referencia a la versión exacta y al código de tiempo. Una corrección en el nombre de un producto debería seguirse en toda la lista de entrega, en lugar de arreglarse solo en el archivo que un revisor abrió por casualidad.",
+        "Usa una lista de comprobación con una fila por cada resultado final y un estado de aprobación visible. Incluye el idioma, la duración, la relación de aspecto y el tratamiento de los subtítulos en el nombre del archivo o en el índice de entrega. Mantén los borradores fuera de la carpeta de publicación. Esto es especialmente útil para el contenido recurrente, donde la pantalla final de una campaña anterior o una introducción antigua pueden sobrevivir por accidente en un nuevo lote."
+      ]
+    },
+    {
+      "heading": "Un brief multiformato para tu próximo proyecto",
+      "paragraphs": [
+        "Aquí tienes un brief hipotético: «Necesitamos una introducción de producto horizontal para nuestro sitio web y un corte social vertical independiente centrado en el mismo problema del comprador. Propón los cambios de reencuadre y de gráficos, muéstranos un fotograma de muestra en ambos formatos e incluye los archivos de subtítulos correspondientes. Ambas versiones deberían llevar a la misma página de producto actual. Nosotros suministraremos las grabaciones de pantalla aprobadas y una lista de comentarios consolidada».",
+        "Adjunta los enlaces de destino, el material de origen disponible, los recursos de marca y una lista de las versiones requeridas. Si la historia es principalmente animada, lee nuestro [flujo de producción de videos explicativos animados](/blog/animated-explainer-video-production-process) antes de decidir qué escenas necesitan adaptación. Pixel2Tech puede hablar contigo de la edición y el trabajo de motion graphics en torno a tu plan de publicación. [Envíanos tu brief](/contact) y consulta el [portafolio de video](/portfolio?category=video-editing) para ver ejemplos en distintos formatos."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.w3.org/WAI/media/av/",
+      "label": "W3C: audio y video accesibles"
+    },
+    {
+      "href": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "label": "YouTube: ajustes de codificación de subida recomendados"
+    }
+  ],
+  "title": "Un video, varios formatos: un brief de entregables",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

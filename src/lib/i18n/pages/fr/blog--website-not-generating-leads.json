@@ -1,0 +1,281 @@
+{
+  "cta": {
+    "body": "Envoyez-nous votre site et indiquez-nous où les demandes doivent arriver. Nous effectuerons l'audit mobile décrit dans ce guide et vous dirons quelle fuite corriger en premier, avant même de parler d'une refonte.",
+    "title": "Vous souhaitez que quelqu'un teste votre parcours de génération de leads ?"
+  },
+  "description": "Vous recevez des visiteurs mais peu de demandes ? Vérifiez le suivi, la réception des formulaires, l'adéquation du trafic, l'offre, la confiance et le délai de réponse grâce à ce diagnostic pour les entreprises de services aux États-Unis.",
+  "faqs": [
+    {
+      "a": "Généralement pour l'une de ces cinq raisons : les demandes ne sont pas enregistrées, les e-mails de formulaire ou les appels se perdent, le trafic ne correspond pas à la bonne audience, la page n'indique pas clairement l'étape suivante, ou les demandes arrivent et personne ne répond rapidement. Vérifiez d'abord la mesure et la réception, car un formulaire défectueux ou un numéro de téléphone non suivi peut faire paraître inactif un site qui fonctionne. Comparez ensuite les résultats par source de trafic et par page de destination.",
+      "q": "Pourquoi mon site web reçoit-il du trafic mais aucun lead ?"
+    },
+    {
+      "a": "Il n'existe pas de chiffre universel fiable. Les benchmarks publiés mélangent les secteurs, les sources de trafic et les définitions d'une conversion, donc le chiffre d'une autre entreprise ne vous apprend pas grand-chose. Mesurez votre propre référence par page de service et par source de trafic, comptez les appels en plus des formulaires, et suivez les leads qualifiés plutôt que les envois bruts. L'amélioration par rapport à votre propre référence est le chiffre qui compte.",
+      "q": "Quel est un bon taux de conversion pour le site web d'une entreprise de services ?"
+    },
+    {
+      "a": "Aussi peu que nécessaire pour bien répondre. Pour la plupart des entreprises de services, cela signifie un nom, un numéro de téléphone ou un e-mail, et une ou deux questions de qualification comme le code postal ou le type de service. Chaque champ supplémentaire coûte quelques envois, et chaque champ que vous retirez donne moins de contexte à votre équipe. Si votre équipe pose la même question lors de chaque premier appel, elle a sa place dans le formulaire.",
+      "q": "Combien de champs un formulaire de contact doit-il comporter ?"
+    },
+    {
+      "a": "Envoyez-le vous-même avec un nom de test unique depuis un téléphone et depuis un ordinateur, puis confirmez trois choses : la notification est arrivée dans la bonne boîte de réception (vérifiez aussi les spams), l'entrée est apparue dans votre CRM ou votre journal de formulaire, et l'événement a été enregistré dans Google Analytics. Répétez l'opération après chaque modification de plugin, de thème ou d'hébergement, et au moins une fois par mois sinon.",
+      "q": "Comment savoir si mon formulaire de contact fonctionne ?"
+    },
+    {
+      "a": "Lorsque c'est possible, publiez un prix de départ, une fourchette habituelle ou les facteurs qui déterminent le prix. Cela aide les visiteurs à se qualifier eux-mêmes, et les demandes que vous recevez sont plus sérieuses. Lorsque le prix dépend vraiment d'une visite sur place ou d'une étude de dossier, expliquez comment se déroule le processus d'estimation et s'il est payant. Un simple « contactez-nous pour les tarifs » ne donne aucun repère aux visiteurs.",
+      "q": "Dois-je afficher les prix sur le site web de mon entreprise de services ?"
+    }
+  ],
+  "heading": "Votre site web ne génère pas de leads ? Un diagnostic pour les entreprises de services",
+  "internalLinks": [
+    {
+      "label": "Pages de destination Google Ads pour les entreprises de services",
+      "to": "/blog/google-ads-landing-page-service-business"
+    },
+    {
+      "label": "Suivi des conversions hors ligne pour les entreprises de services",
+      "to": "/blog/offline-conversion-tracking-service-business"
+    },
+    {
+      "label": "Comment automatiser le suivi des leads",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "Pourquoi le trafic chute après une refonte",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Développement de sites web",
+      "to": "/services/website-development"
+    }
+  ],
+  "intro": "Vous recevez des visiteurs mais peu de demandes ? Vérifiez le suivi, la réception des formulaires, l'adéquation du trafic, l'offre, la confiance et le délai de réponse grâce à ce diagnostic pour les entreprises de services aux États-Unis.",
+  "keyTakeaways": [
+    "Écartez d'abord le problème de données manquantes. Envoyez chaque formulaire, appelez chaque numéro et confirmez que chaque lead apparaît dans votre boîte de réception, votre CRM et Google Analytics avant de modifier le design.",
+    "Ventilez les résultats par source de trafic et par page de destination. La bonne audience sans demandes, c'est un problème de page. La mauvaise audience, c'est un problème de ciblage, et une refonte ne le réglera pas.",
+    "Donnez à chaque page une étape suivante évidente sur mobile : appel en un toucher, formulaire court ou lien de réservation. Ne demandez que ce dont vous avez besoin pour répondre.",
+    "Les témoignages doivent être authentiques. La règle de la FTC sur les avis et témoignages des consommateurs, en vigueur depuis le 21 octobre 2024, couvre les témoignages qu'une entreprise publie sur son propre site web.",
+    "La fuite se situe souvent après le formulaire. Dans un audit HBR portant sur 2 241 entreprises américaines, 23 % n'ont jamais répondu à un lead web."
+  ],
+  "keywords": [
+    "website not generating leads",
+    "website traffic but no leads",
+    "why is my website not getting leads",
+    "service business website conversion rate",
+    "contact form not converting",
+    "improve website conversions small business"
+  ],
+  "kind": "article",
+  "nav": "Votre site web ne génère pas de leads ? Un diagnostic pour les entreprises de services",
+  "path": "/blog/website-not-generating-leads",
+  "sections": [
+    {
+      "definition": "Un site de services qui reçoit des visites mais peu de demandes présente généralement l'un de ces cinq problèmes : les demandes arrivent mais ne sont pas enregistrées, les e-mails de formulaire ou les appels se perdent, le trafic ne correspond pas à la bonne audience, la page masque l'étape suivante, ou personne ne répond assez vite. Vérifiez-les dans cet ordre, car chaque correction dépend de la précédente.",
+      "heading": "Pourquoi votre site web reçoit-il du trafic mais aucun lead ?",
+      "paragraphs": [
+        "La plupart des conseils sur ce sujet passent directement aux titres, aux boutons et aux couleurs. Ils comptent, mais ils arrivent en quatrième ou cinquième position. Si votre formulaire de contact échoue silencieusement depuis une mise à jour de plugin, une nouvelle section d'accueil ne changera rien.",
+        "Ce guide s'adresse aux dirigeants et responsables marketing d'entreprises de services aux États-Unis, comme les cabinets d'avocats, les services à domicile, les cliniques et les prestataires B2B, où un lead est un appel, un formulaire ou une réservation plutôt qu'un achat. Parcourez-le de haut en bas et notez ce que vous trouvez à chaque étape. Ces notes deviendront votre brief, que vous corrigiez les choses vous-même ou que vous les confiiez à quelqu'un d'autre."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Avant de chiffrer une refonte pour un site de génération de leads, nous effectuons un audit d'une heure depuis un téléphone : nous envoyons chaque formulaire avec un nom de test unique, nous touchons chaque numéro de téléphone et chaque lien de réservation, et nous notons ce qui arrive, où, et en combien de temps. Cela ne coûte rien, et cela vous dit si vous devez réparer un site web ou réparer la plomberie.",
+        "title": "Du studio"
+      },
+      "definition": "Avant de juger votre taux de conversion, confirmez que chaque demande est bien comptabilisée. Un événement de formulaire défectueux, un numéro de téléphone non suivi ou un CRM non synchronisé peut faire paraître inactif un site web qui fonctionne.",
+      "heading": "Premier contrôle : perdez-vous des leads, ou perdez-vous les données ?",
+      "paragraphs": [
+        "Commencez par une simple réconciliation. Comptez les demandes que votre équipe a réellement traitées le mois dernier : e-mails, appels, rendez-vous réservés. Comparez ensuite ce nombre avec ce que Google Analytics et votre CRM ont enregistré pour la même période. Si les chiffres sont très éloignés, corrigez la mesure avant de toucher au design.",
+        "Dans Google Analytics 4, un envoi de formulaire ne compte comme conversion que si vous le collectez comme un événement et que vous le marquez comme événement clé. La [documentation de Google sur les événements clés](https://support.google.com/analytics/answer/9267568) explique que tout événement collecté peut être marqué ainsi, et que les événements clés apparaissent ensuite comme une colonne dans des rapports comme Pages de destination et Acquisition d'utilisateurs. Vous aurez besoin de cette colonne pour l'étape suivante, configurez-la donc dès maintenant.",
+        "Les leads téléphoniques sont l'angle mort habituel. Sur un site de services, de nombreux visiteurs touchent le numéro au lieu de remplir un formulaire. Si vous ne comptez que les formulaires, une page qui génère des appels toute la journée semblera être un échec. Au minimum, suivez les touchers sur les liens téléphoniques. Si le téléphone est votre canal principal, utilisez le suivi des appels. Nous expliquons le câblage dans le [suivi des conversions hors ligne pour les entreprises de services](/blog/offline-conversion-tracking-service-business)."
+      ],
+      "table": {
+        "caption": "Problèmes de mesure qui ressemblent à un problème de leads",
+        "headers": ["Symptôme", "Cause probable", "Test rapide"],
+        "rows": [
+          [
+            "Votre équipe a traité des demandes, l'analytique n'en montre aucune",
+            "L'événement de formulaire ne se déclenche pas, ou n'est pas marqué comme événement clé",
+            "Envoyez le formulaire et surveillez l'événement dans GA4 Temps réel"
+          ],
+          [
+            "L'analytique montre des envois, la boîte de réception est vide",
+            "Les e-mails de notification vont dans les spams ou à une ancienne adresse",
+            "Envoyez un test avec un nom unique et cherchez dans chaque boîte de réception et dossier spam"
+          ],
+          [
+            "Des appels ont lieu mais aucune conversion n'est enregistrée",
+            "Les touchers téléphoniques ou les appels ne sont pas suivis",
+            "Touchez le numéro sur un téléphone et cherchez l'événement"
+          ],
+          [
+            "Les chiffres ont chuté juste après une mise à jour du site",
+            "Balise de suivi ou plugin de formulaire cassé dans la version publiée",
+            "Comparez la semaine avant et après la date de publication"
+          ],
+          [
+            "Les plateformes publicitaires signalent des conversions que votre CRM ne trouve pas",
+            "Balises de conversion en double ou qui se déclenchent mal",
+            "Faites correspondre les horodatages des conversions avec les entrées du CRM"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Envoyez chaque formulaire chaque semaine avec un nom de test unique et confirmez qu'il arrive dans le CRM et la bonne boîte de réception.",
+        "Envoyez les notifications de formulaire depuis une adresse authentifiée de votre domaine, pas depuis l'e-mail du visiteur.",
+        "Conservez une copie de chaque envoi en dehors de l'e-mail : CRM, entrées de formulaire ou tableur.",
+        "Appelez votre propre numéro à l'heure du déjeuner, après 17 h et un samedi. Notez ce qu'entend un appelant.",
+        "Vérifiez que la boîte vocale a de l'espace et que le message d'accueil indique quand vous rappellerez.",
+        "Confirmez que le numéro de téléphone sur le site correspond à votre fiche d'établissement Google et à vos annonces."
+      ],
+      "heading": "Réception des formulaires, filtres anti-spam et appels manqués",
+      "paragraphs": [
+        "Un formulaire qui affiche un message de remerciement n'a pas nécessairement livré quoi que ce soit. De nombreux formulaires de sites web envoient des e-mails de notification directement depuis le serveur web, parfois en utilisant l'adresse du visiteur comme expéditeur. Les fournisseurs de messagerie traitent les e-mails non authentifiés avec suspicion. Les [consignes d'envoi d'e-mails de Gmail](https://support.google.com/a/answer/81126) exigent que chaque expéditeur configure l'authentification SPF ou DKIM pour son domaine, et les expéditeurs en masse ont besoin de SPF, DKIM et DMARC.",
+        "La solution pratique consiste à envoyer les notifications de formulaire via un service d'e-mail authentifié sur votre propre domaine, et à stocker chaque envoi ailleurs que dans une boîte de réception : votre CRM, le journal d'entrées de l'outil de formulaire ou une base de données. Un filtre anti-spam peut alors retarder un lead, mais pas l'effacer.",
+        "Les appels fuient de manière plus discrète. Un numéro qui sonne à un accueil vide à l'heure du déjeuner, une boîte vocale pleine, ou un message hors horaires qui ne dit pas quand quelqu'un rappellera, font perdre des personnes qui avaient déjà décidé d'appeler. Rien de tout cela n'apparaît dans l'analytique."
+      ]
+    },
+    {
+      "definition": "Si les bonnes personnes visitent et ne demandent rien, vous avez un problème de conversion. Si les mauvaises personnes visitent, vous avez un problème de trafic, et redesigner la page ne le réglera pas.",
+      "heading": "S'agit-il d'un problème de trafic ou d'un problème de conversion ?",
+      "paragraphs": [
+        "Ouvrez le rapport Pages de destination dans GA4 avec la colonne des événements clés visible, puis ajoutez la source de trafic comme dimension secondaire. Vous cherchez des tendances par page et par source, pas un taux de conversion global pour tout le site.",
+        "Trois tendances sont fréquentes. Les articles de blog qui se classent sur des recherches informationnelles attirent des lecteurs qui veulent une réponse, pas un prestataire, donc un faible taux de demandes y est normal. Les campagnes payantes avec des mots-clés larges peuvent attirer des personnes hors de votre zone de service, ou des personnes qui cherchent un emploi, de l'aide pour du bricolage ou des conseils gratuits. Et les pages de services qui attirent les bons visiteurs mais ne produisent toujours rien sont votre vrai problème de conversion.",
+        "Si la recherche payante est la fuite, une [page de destination Google Ads dédiée](/blog/google-ads-landing-page-service-business) compte généralement plus que le texte de la page d'accueil. Si le trafic a chuté juste après une refonte, vérifiez les classements et les redirections dans Search Console avant de changer quoi que ce soit d'autre."
+      ],
+      "table": {
+        "caption": "Lire le rapport des pages de destination",
+        "headers": ["Ce que vous voyez", "Ce que cela signifie généralement", "Où le corriger"],
+        "rows": [
+          [
+            "Trafic élevé et peu de demandes sur les articles de blog issus de recherches informationnelles",
+            "Des lecteurs qui font des recherches, pas des achats",
+            "Ajoutez un lien de service ou une offre pertinente, mais ne jugez pas l'article comme une page de vente"
+          ],
+          [
+            "Clics payants avec presque aucune demande",
+            "Inadéquation de mot-clé, de lieu ou d'audience",
+            "Rapport des termes de recherche, mots-clés négatifs, paramètres de lieu, page de destination dédiée"
+          ],
+          [
+            "Page de service avec des visiteurs qualifiés et peu de demandes",
+            "Problème de clarté, d'offre ou de friction",
+            "Le test des cinq secondes, l'offre et la friction, et les sections sur la confiance ci-dessous"
+          ],
+          [
+            "Le trafic a chuté brutalement après un changement du site",
+            "Classements perdus ou redirections cassées",
+            "Search Console et votre carte de redirections"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Le test des cinq secondes : ce que vous faites, pour qui, et où",
+      "paragraphs": [
+        "Montrez votre page de service principale à quelqu'un qui ne connaît pas votre entreprise pendant cinq secondes, puis cachez-la. Posez trois questions : que fait cette entreprise, à qui s'adresse-t-elle, et où travaille-t-elle ? S'il ne peut pas répondre aux trois, la page demande trop d'efforts aux visiteurs.",
+        "Les entreprises de services échouent souvent sur la troisième question. Le titre d'une entreprise de plomberie dit « Un service de qualité en toute confiance » et ne nomme jamais de ville. Un cabinet d'avocats liste ses domaines de pratique mais pas l'État où ses avocats sont autorisés à exercer. Une entreprise B2B décrit ses « solutions » sans dire ce qu'elle livre réellement.",
+        "Réécrivez le haut de la page pour que le titre nomme le service et le lieu, et que la ligne en dessous nomme le client et le résultat. Pour un plombier hypothétique, cela pourrait donner : « Réparation et remplacement de chauffe-eau à Mesa et Chandler. Devis écrits avant le début des travaux. » C'est moins astucieux et bien plus utile."
+      ]
+    },
+    {
+      "bullets": [
+        "Un appel à l'action principal par page, répété après les sections clés",
+        "Le numéro de téléphone comme lien d'appel en un toucher sur mobile, avec le même numéro partout",
+        "Des formulaires avec uniquement les champs dont vous avez besoin pour répondre, plus une question de qualification",
+        "Une promesse claire après l'envoi : qui répondra, comment et sous quel délai",
+        "Aucune fenêtre contextuelle qui couvre la page sur mobile avant que quelqu'un ait lu quoi que ce soit",
+        "Des liens de réservation qui ouvrent de vrais créneaux disponibles, pas une page de contact générique"
+      ],
+      "definition": "Chaque page doit rendre une étape suivante évidente : appeler, demander un devis ou réserver un créneau. Ne proposez une deuxième option que lorsqu'elle sert un autre type de visiteur.",
+      "heading": "Offre et friction : une étape suivante par page",
+      "paragraphs": [
+        "Une page de service avec « Appelez-nous », « Obtenez un devis », « Réservez une consultation », « Téléchargez notre guide » et une boîte d'inscription à la newsletter demande au visiteur de choisir avant qu'il ait décidé de vous faire confiance. Choisissez l'action qui correspond à la façon dont vos clients achètent habituellement. Les services d'urgence doivent mettre en avant l'appel en un toucher. Les achats réfléchis comme les affaires juridiques ou les rénovations conviennent mieux à un formulaire court ou à un lien de réservation.",
+        "La longueur du formulaire est un compromis, pas une règle. Chaque champ que vous ajoutez coûte quelques envois, et chaque champ que vous retirez signifie que votre équipe en sait moins avant de répondre. Demandez ce dont vous avez besoin pour bien répondre : un nom, un numéro de téléphone ou un e-mail, et une ou deux questions de qualification comme le code postal ou le type de service. Tout le reste peut attendre la première conversation.",
+        "Sur mobile, l'étape suivante doit être visible sans faire défiler et rester accessible pendant que le visiteur lit. Une fine barre d'appel fixe fait bien ce travail, tant qu'elle ne couvre pas le contenu et ne saute pas pendant le chargement de la page."
+      ]
+    },
+    {
+      "heading": "Signaux de confiance qui fonctionnent, et règles de la FTC pour les témoignages",
+      "paragraphs": [
+        "Les visiteurs cherchent des preuves que vous êtes réel, local et compétent : des personnes nommées, des licences et certifications, des photos de travaux réels, des avis avec des détails, et une adresse physique lorsqu'il y en a une. Les photos de stock de mannequins souriants produisent l'effet inverse.",
+        "Sur les sites juridiques et professionnels, une courte vidéo dans laquelle le praticien explique le déroulement d'un processus peut créer une confiance qu'un paragraphe ne peut pas créer. Nous avons produit des vidéos explicatives juridiques pour Affinity Law, et le principe que nous appliquerions à tout cabinet est le même : expliquez le processus clairement et ne promettez pas de résultats.",
+        "Les avis et témoignages comportent aussi un risque juridique. La [règle de la FTC sur les avis et témoignages des consommateurs](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) est entrée en vigueur le 21 octobre 2024, et les tribunaux peuvent imposer des sanctions civiles pour des violations en connaissance de cause. Les orientations de la FTC indiquent qu'une entreprise qui place des témoignages sur son propre site web les diffuse, et ne se contente pas de les héberger, donc un témoignage faux ou mensonger sur votre site peut engager votre responsabilité.",
+        "La règle couvre aussi les avis non divulgués d'initiés comme les employés et les proches, les incitations qui exigent un avis positif ou négatif, la suppression d'avis par des menaces ou de fausses accusations, et le fait de présenter un site que vous contrôlez comme une source d'avis indépendante. Les incitations pour des avis honnêtes sont autorisées tant qu'elles n'exigent pas un sentiment particulier. L'[annonce d'août 2024 de la FTC](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) mentionne également les faux avis générés par l'IA.",
+        "Les professions ajoutent leurs propres limites. La publicité des avocats, par exemple, est aussi régie par les règles des barreaux d'État, donc les témoignages et les résultats d'affaires sur le site d'un cabinet d'avocats doivent être examinés par l'avocat responsable. Cette section est une information générale, pas un conseil juridique."
+      ]
+    },
+    {
+      "definition": "Les Core Web Vitals de Google fixent trois objectifs pour une bonne expérience : Largest Contentful Paint en 2,5 secondes maximum, Interaction to Next Paint de 200 millisecondes ou moins, et Cumulative Layout Shift de 0,1 ou moins, mesurés au 75e percentile des chargements de page.",
+      "heading": "Problèmes de vitesse et de mobile qui tuent discrètement les demandes",
+      "paragraphs": [
+        "Ce sont les seuils publiés sur [web.dev](https://web.dev/articles/vitals), et chacun correspond à un problème de leads. Un chargement lent fait perdre les visiteurs mobiles impatients avant qu'ils voient votre numéro. Une mauvaise réactivité signifie qu'un toucher sur « Appeler » ou « Envoyer » semble ne rien faire, donc les gens touchent à nouveau ou partent. Le décalage de mise en page déplace le bouton juste au moment où quelqu'un tend la main vers lui.",
+        "Sur les sites de services, les causes sont généralement les mêmes : une vidéo d'accueil en lecture automatique, un carrousel avec cinq images en pleine taille, plusieurs widgets de chat et d'avis qui se chargent en même temps, et des scripts de suivi ajoutés au fil des ans et jamais retirés. Vérifiez les données de terrain dans PageSpeed Insights ou Search Console pour vos pages de services principales, pas seulement la page d'accueil, et corrigez les modèles que ces pages partagent.",
+        "Testez ensuite le formulaire lui-même sur un téléphone milieu de gamme. Les sélecteurs de date difficiles à utiliser, les champs qui ouvrent le mauvais clavier, les erreurs de validation qui n'apparaissent qu'après l'envoi, et les CAPTCHA qui échouent silencieusement coûtent tous des demandes sans apparaître dans aucun score de vitesse."
+      ]
+    },
+    {
+      "heading": "Délai de réponse aux leads : la fuite après le formulaire",
+      "paragraphs": [
+        "Un site web peut parfaitement faire son travail et quand même « ne pas générer de leads » si personne n'y répond. Des recherches publiées dans Harvard Business Review montrent que c'est fréquent. Les auteurs ont [audité 2 241 entreprises américaines](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) en envoyant des leads web : 37 % ont répondu en moins d'une heure, 24 % ont mis plus de 24 heures et 23 % n'ont jamais répondu. Parmi les entreprises qui ont répondu sous 30 jours, le délai moyen de réponse était de 42 heures.",
+        "Dans une analyse distincte portant sur 1,25 million de leads, les entreprises qui ont essayé de contacter un lead en moins d'une heure avaient près de sept fois plus de chances de le qualifier que celles qui ont attendu ne serait-ce qu'une heure de plus, et plus de 60 fois plus de chances que celles qui ont attendu 24 heures ou plus. La recherche date de 2011, mais les causes nommées par les auteurs, comme le fait de récupérer les leads du CRM une fois par jour, décrivent encore beaucoup de petites entreprises.",
+        "Les solutions sont opérationnelles : une notification instantanée à une personne nommée, un accusé de réception automatique qui indique quand vous répondrez, une attribution en tourniquet lorsque plusieurs personnes traitent les leads, et une escalade lorsqu'un lead reste sans réponse. Notre guide sur [l'automatisation du suivi des leads](/blog/automate-lead-follow-up) détaille chaque étape."
+      ]
+    },
+    {
+      "bullets": [
+        "Semaine 1, mesure : réconciliez les vraies demandes du mois dernier avec GA4 et votre CRM, corrigez les événements de formulaire, suivez les touchers téléphoniques et marquez les événements de leads comme événements clés.",
+        "Semaine 1, réception : authentifiez l'e-mail de formulaire, stockez les envois en dehors de la boîte de réception, et testez chaque formulaire et chaque numéro de téléphone.",
+        "Semaine 2, segmentation : examinez les pages de destination par source, puis mettez en pause ou resserrez les campagnes payantes qui envoient la mauvaise audience.",
+        "Semaine 2, réponse : configurez les notifications, un accusé de réception automatique et un objectif de délai de réponse que votre équipe peut réellement tenir.",
+        "Semaine 3, clarté et offre : réécrivez le haut de vos trois pages de services à plus fort trafic et réduisez chacune à une action principale.",
+        "Semaine 3, confiance : remplacez les images de stock, ajoutez les détails de licence et de certification, et auditez les témoignages par rapport à la règle de la FTC.",
+        "Semaine 4, vitesse et mobile : corrigez les modèles partagés derrière vos pages de services et retestez chaque formulaire sur un vrai téléphone.",
+        "Fin du mois : comparez les demandes par page de service avec votre référence de la première semaine, en utilisant les mêmes définitions."
+      ],
+      "heading": "Un plan de correction sur 30 jours, par ordre de priorité",
+      "paragraphs": [
+        "Travaillez dans cet ordre. Les corrections de chaque semaine rendent les données de la semaine suivante fiables, donc vous ne jugez jamais une page sur des chiffres erronés."
+      ],
+      "subsections": [
+        {
+          "heading": "Quand une refonte est la bonne réponse",
+          "paragraphs": [
+            "Parfois, le diagnostic pointe bien vers une reconstruction : les modèles sont trop lents à corriger, le site ne peut pas prendre en charge une page par service, ou le système de gestion de contenu entrave chaque changement. Pixel2Tech suit cette même séquence avant d'en recommander une. Si vous avez besoin d'une reconstruction, notre [service de développement de sites web](/services/website-development) couvre la structure des pages, la vitesse et le suivi décrits ici. Souvent, quelques semaines de corrections ciblées représentent une meilleure dépense."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+      "label": "FTC : Règle sur les avis et témoignages des consommateurs, questions et réponses"
+    },
+    {
+      "href": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+      "label": "FTC : Règle finale interdisant les faux avis et témoignages (août 2024)"
+    },
+    {
+      "href": "https://support.google.com/analytics/answer/9267568",
+      "label": "Aide Google Analytics : À propos des événements clés"
+    },
+    {
+      "href": "https://web.dev/articles/vitals",
+      "label": "web.dev : Web Vitals"
+    },
+    {
+      "href": "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+      "label": "Harvard Business Review : The Short Life of Online Sales Leads (2011)"
+    },
+    {
+      "href": "https://support.google.com/a/answer/81126",
+      "label": "Aide Gmail : Consignes d'envoi d'e-mails"
+    }
+  ],
+  "title": "Votre site web ne génère pas de leads ? Un diagnostic pour les entreprises de services",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

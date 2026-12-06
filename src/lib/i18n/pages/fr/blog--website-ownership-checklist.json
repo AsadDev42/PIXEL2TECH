@@ -1,0 +1,305 @@
+{
+  "cta": {
+    "body": "Envoyez-nous votre domaine et la liste des identifiants que vous possédez. Nous vous dirons quels comptes votre entreprise contrôle, lesquels elle ne contrôle pas, et dans quel ordre les corriger.",
+    "title": "Vous ne savez pas qui détient les clés de votre site web ?"
+  },
+  "description": "Découvrez si vous possédez vraiment votre site web. Vérifiez le domaine, l'hébergement, l'e-mail, les comptes de plateforme, les outils d'analyse et les droits sur le code, puis utilisez notre liste de transfert.",
+  "faqs": [
+    {
+      "a": "Cela dépend des comptes et du contrat. Vous possédez le domaine s'il est enregistré au nom de votre entreprise, ainsi que les comptes d'hébergement et de plateforme s'ils sont à votre nom. Le droit d'auteur sur le design et le code personnalisés appartient normalement à la personne qui les a créés, sauf si l'œuvre remplit légalement les conditions d'une œuvre réalisée pour le compte d'autrui ou si le contrat vous le cède. Vérifiez à la fois les comptes et le contrat.",
+      "q": "À qui appartient mon site web si un développeur l'a construit ?"
+    },
+    {
+      "a": "Demandez d'abord au designer de modifier les coordonnées du titulaire au nom de votre entreprise ou de déplacer le domaine vers un compte de bureau d'enregistrement que vous possédez. Pour un transfert vers un nouveau bureau d'enregistrement, faites retirer le verrouillage de transfert et demandez le code d'autorisation ; les règles de l'ICANN exigent que le bureau d'enregistrement le fournisse au titulaire du domaine dans un délai de cinq jours civils. Attention aux verrouillages de 60 jours après l'enregistrement, les transferts ou les changements de titulaire.",
+      "q": "Comment transférer mon domaine depuis mon web designer ?"
+    },
+    {
+      "a": "S'ils contrôlent l'hébergement, le domaine ou le compte de plateforme, ils le peuvent techniquement, et c'est pourquoi ces comptes devraient être à votre nom. Le fait qu'ils en aient le droit dépend de votre contrat et d'éventuelles factures impayées. Si vous êtes inquiet, transférez les comptes au nom de votre entreprise dès maintenant, conservez votre propre sauvegarde, et consultez un avocat si un litige est déjà en cours.",
+      "q": "Un développeur peut-il mettre mon site web hors ligne ?"
+    },
+    {
+      "a": "Au nom de votre entreprise, toujours. Le titulaire est le détenteur légal du domaine, et le compte du bureau d'enregistrement contrôle les renouvellements, le DNS et les transferts. Une agence peut gérer le domaine avec un accès délégué ou un identifiant distinct sans en être propriétaire. Si un bureau d'enregistrement ou une agence suggère le contraire pour des raisons de commodité, demandez l'arrangement et la procédure de sortie par écrit.",
+      "q": "Le domaine doit-il être à mon nom ou à celui de l'agence ?"
+    },
+    {
+      "a": "Au minimum : le domaine et l'identifiant du bureau d'enregistrement à votre nom, le compte d'hébergement ou de plateforme détenu par votre entreprise, un accès administrateur au CMS, aux outils d'analyse, à Search Console et au Profil d'entreprise, toutes les licences répertoriées et transférées, les fichiers de design et le code, une sauvegarde complète, et une cession signée des droits d'auteur pour le travail personnalisé. Liez le paiement final à cette liste.",
+      "q": "Que doit inclure un transfert de site web ?"
+    }
+  ],
+  "heading": "Possédez-vous vraiment votre site web ? Liste de contrôle du domaine, de l'hébergement et du code",
+  "internalLinks": [
+    {
+      "label": "WordPress vs Webflow vs Squarespace pour les entreprises de services",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Coût d'une refonte de site web pour les petites entreprises",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Comment comparer les devis de développement de site web",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    {
+      "label": "Votre trafic a chuté après une refonte ?",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    { "label": "Services de développement de sites web", "to": "/services/website-development" }
+  ],
+  "intro": "Découvrez si vous possédez vraiment votre site web. Vérifiez le domaine, l'hébergement, l'e-mail, les comptes de plateforme, les outils d'analyse et les droits sur le code, puis utilisez notre liste de transfert.",
+  "keyTakeaways": [
+    "Vous possédez votre site web uniquement si votre entreprise détient l'enregistrement du domaine, les comptes d'hébergement et de plateforme, l'administration de l'e-mail, les comptes d'analyse et de publicité, ainsi qu'une cession écrite des droits d'auteur pour le design et le code personnalisés.",
+    "Vérifiez d'abord le domaine. Le titulaire devrait être votre entreprise, l'identifiant du bureau d'enregistrement devrait être le vôtre, et le renouvellement automatique devrait être activé. L'ICANN exige que les bureaux d'enregistrement fournissent au titulaire du domaine le code de transfert dans un délai de cinq jours civils suivant la demande.",
+    "Sur Shopify, les agences devraient travailler via des comptes collaborateurs. Shopify ne permet pas de transférer la propriété d'une boutique à un collaborateur.",
+    "Faites de votre entreprise un propriétaire vérifié dans Search Console, un Administrateur dans Google Analytics et le propriétaire principal de votre Profil d'entreprise Google.",
+    "Selon les règles américaines du droit d'auteur, une œuvre commandée n'est considérée comme réalisée pour le compte d'autrui que dans neuf catégories, avec un accord signé. Demandez une clause de cession explicite et faites-la examiner par un avocat."
+  ],
+  "keywords": [
+    "who owns my website after it is built",
+    "website ownership checklist",
+    "domain registered in developer's name",
+    "website handover checklist",
+    "transfer domain from web designer",
+    "website source code ownership"
+  ],
+  "kind": "article",
+  "nav": "Possédez-vous vraiment votre site web ? Liste de contrôle du domaine, de l'hébergement et du code",
+  "path": "/blog/website-ownership-checklist",
+  "sections": [
+    {
+      "definition": "Vous possédez votre site web uniquement si vous en contrôlez les éléments : l'enregistrement du domaine à votre nom, les comptes d'hébergement et de plateforme, l'e-mail professionnel, les comptes d'analyse et de publicité, ainsi qu'un contrat écrit qui vous cède les droits d'auteur sur le design et le code. Payer la facture finale ne transfère pas tout cela à lui seul.",
+      "heading": "À qui appartient votre site web après qu'un développeur l'a construit ?",
+      "paragraphs": [
+        "La plupart des problèmes de propriété restent invisibles jusqu'au moment où vous en avez besoin. Vous voulez changer d'agence, votre freelance ne répond plus, vous vendez l'entreprise, ou un avis de renouvellement arrive dans la boîte de réception de quelqu'un d'autre et le domaine expire.",
+        "Chacun de ces moments est facile si les comptes sont déjà à votre nom, et difficile dans le cas contraire. Cette liste de contrôle passe en revue chaque niveau dans l'ordre où vous devriez le vérifier, et se termine par une liste de transfert à compléter avant d'effectuer le paiement final.",
+        "Une remarque avant de commencer : il s'agit de conseils pratiques, et non de conseils juridiques. Pour la rédaction de contrats et les litiges, consultez un avocat dans votre juridiction."
+      ]
+    },
+    {
+      "definition": "Le domaine est le seul actif que vous ne pouvez pas remplacer, donc le titulaire (la personne ou l'organisation répertoriée comme détentrice) devrait être votre entreprise.",
+      "heading": "Étape 1 : vérifiez le domaine, le DNS et le SSL",
+      "paragraphs": [
+        "Connectez-vous au bureau d'enregistrement où le domaine est enregistré, ou demandez à votre développeur de quel bureau il s'agit. Les outils de recherche publics affichent souvent des informations masquées désormais, donc le compte du bureau d'enregistrement est l'endroit fiable pour vérifier. Confirmez trois choses : le nom ou l'organisation du titulaire est votre entreprise, l'e-mail du compte est un e-mail que vous contrôlez, et le renouvellement automatique est activé avec un moyen de paiement qui vous appartient.",
+        "Depuis septembre 2026, la FAQ de l'ICANN pour les titulaires indique que votre bureau d'enregistrement doit vous fournir le code d'autorisation de transfert dans un délai de cinq jours civils suivant votre demande. Un transfert vers un autre bureau d'enregistrement peut être refusé dans les 60 jours suivant l'enregistrement initial ou un transfert précédent, et la modification du nom, de l'organisation ou de l'adresse e-mail du titulaire peut également bloquer les transferts pendant 60 jours. Les bureaux d'enregistrement appliquent ces règles de manière légèrement différente, donc lisez la page d'aide de votre bureau avant de commencer.",
+        "Ensuite, vérifiez le DNS. Si le domaine pointe vers un fournisseur DNS distinct, comme un CDN ou votre hébergeur, ce compte doit également être le vôtre, car celui qui contrôle le DNS contrôle la destination de votre site web et de vos e-mails. Les certificats SSL sont généralement émis automatiquement par l'hébergeur, mais notez qui reçoit les alertes de renouvellement."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Demandez par écrit que les coordonnées du titulaire soient modifiées au nom de votre entreprise, ou que le domaine soit déplacé vers un compte de bureau d'enregistrement que vous créez.",
+            "Proposez de rembourser les frais de renouvellement qu'ils ont pris en charge pour vous.",
+            "Ne modifiez pas les coordonnées et ne lancez pas un transfert de bureau d'enregistrement le même jour sans vérifier les règles de verrouillage ci-dessus.",
+            "Si un bureau d'enregistrement refuse de fournir le code d'autorisation au titulaire répertorié, l'ICANN accepte les plaintes relatives aux transferts."
+          ],
+          "heading": "Si le domaine est enregistré au nom de votre développeur",
+          "paragraphs": [
+            "C'est fréquent, et généralement sans mauvaise intention : il était plus rapide pour le développeur d'acheter le domaine sur son propre compte. Réglez cela calmement :"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Compte d'hébergement : détenu et facturé par votre entreprise.",
+        "Accès développeur : un utilisateur ou un identifiant collaborateur distinct, jamais votre propre mot de passe.",
+        "E-mail professionnel, par exemple Google Workspace ou Microsoft 365 : votre entreprise détient le compte administrateur principal.",
+        "Sauvegardes : vous savez où elles se trouvent, à quelle fréquence elles s'exécutent, et vous en avez téléchargé une copie complète au moins une fois.",
+        "Sites de préproduction : vous savez où ils se trouvent, et ils sont bloqués pour les moteurs de recherche."
+      ],
+      "definition": "L'hébergement et l'e-mail devraient être facturés à votre entreprise et détenus par un identifiant administrateur que vous contrôlez, le développeur étant ajouté comme utilisateur distinct.",
+      "heading": "Étape 2 : hébergement, e-mail professionnel et sauvegardes",
+      "paragraphs": [
+        "Le contact de facturation est souvent le véritable propriétaire en pratique. Si l'hébergement est payé avec la carte de votre agence dans le cadre d'une offre groupée, vous ne contrôlez pas le compte, et quitter l'agence peut signifier reconstruire ailleurs dans l'urgence."
+      ]
+    },
+    {
+      "definition": "Sur les plateformes hébergées, la propriété est un rôle au sein du compte, donc vérifiez qui détient le rôle de propriétaire plutôt que qui possède un identifiant.",
+      "heading": "Étape 3 : comptes de plateforme et licences",
+      "paragraphs": [
+        "Chaque plateforme gère cela différemment. Le principe reste le même : l'entreprise possède le compte, et l'aide extérieure obtient son propre accès que vous pouvez retirer."
+      ],
+      "subsections": [
+        {
+          "heading": "Shopify",
+          "paragraphs": [
+            "Shopify distingue le propriétaire de la boutique du personnel et des collaborateurs. Les [comptes collaborateurs](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) sont le moyen pour les Partenaires Shopify, comme les agences et les freelances, d'obtenir un accès : vous leur donnez un code de demande, et vous pouvez générer un nouveau code à tout moment pour invalider les anciens. Les collaborateurs ne comptent pas dans la limite d'utilisateurs de votre boutique, et le propriétaire de la boutique peut les retirer.",
+            "Shopify précise également que vous ne pouvez pas transférer la propriété d'une boutique à un collaborateur. Si votre développeur a créé la boutique sous son propre identifiant et que vous y travaillez en tant que membre du personnel, la propriété doit vous être transférée correctement, et non simplement partagée."
+          ]
+        },
+        {
+          "heading": "WordPress",
+          "paragraphs": [
+            "Vous devriez disposer de votre propre identifiant Administrateur. Les thèmes et plugins premium sont sous licence par compte, et si les licences se trouvent dans le compte de votre développeur, les mises à jour et l'assistance s'arrêtent lorsque cette relation prend fin. Demandez que les licences soient achetées au nom de votre entreprise ou transférées à celle-ci, et conservez une liste de chaque plugin payant avec sa date de renouvellement."
+          ]
+        },
+        {
+          "heading": "Webflow et Squarespace",
+          "paragraphs": [
+            "Le site devrait se trouver dans un espace de travail ou un compte détenu par votre entreprise, l'agence étant ajoutée comme invitée ou contributrice. Déplacer un site entre comptes plus tard est généralement possible, mais c'est plus lent que de le configurer correctement dès le premier jour. Si vous choisissez encore une plateforme, notre [comparaison WordPress vs Webflow vs Squarespace](/blog/wordpress-vs-webflow-vs-squarespace-service-business) explique la facilité avec laquelle on peut quitter chacune d'elles."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Vos historiques d'analyse, de recherche et de publicité sont des documents d'entreprise. Si les comptes appartiennent à votre agence, l'historique part avec l'agence.",
+      "heading": "Étape 4 : comptes de données et de marketing",
+      "paragraphs": [
+        "Vérifiez chaque compte ci-dessous et notez le rôle que votre entreprise détient aujourd'hui. Tout rôle différent de celui de la colonne du milieu est un écart à combler."
+      ],
+      "subsections": [
+        {
+          "heading": "Un détail de Search Console à connaître",
+          "paragraphs": [
+            "[Search Console](https://support.google.com/webmasters/answer/7687615) distingue les propriétaires vérifiés, qui ont prouvé leur propriété avec un jeton tel qu'un fichier HTML téléversé, des propriétaires délégués, qui ont été ajoutés par un propriétaire vérifié. Les deux disposent des mêmes autorisations.",
+            "Lorsque vous retirez un ancien propriétaire, Google indique que vous devez également supprimer ses jetons de validation, sinon il pourra se valider à nouveau plus tard. Et si tous les propriétaires vérifiés sont retirés, les utilisateurs restants et les propriétaires délégués perdent l'accès après une période de grâce. Assurez-vous qu'au moins un propriétaire vérifié est une personne de votre entreprise."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Comptes de données et de marketing à auditer",
+        "headers": ["Compte", "Rôle dont votre entreprise a besoin", "Ce qu'il faut vérifier"],
+        "rows": [
+          [
+            "Google Search Console",
+            "Propriétaire vérifié",
+            "Qui d'autre est répertorié comme propriétaire, et si les jetons de validation des anciens propriétaires ont été supprimés"
+          ],
+          [
+            "Google Analytics",
+            "Administrateur sur le compte",
+            "Seuls les Administrateurs peuvent ajouter et supprimer des utilisateurs et attribuer des rôles"
+          ],
+          [
+            "Profil d'entreprise Google",
+            "Propriétaire principal",
+            "Un profil a un seul propriétaire principal ; les gestionnaires ne peuvent pas ajouter ni retirer d'utilisateurs"
+          ],
+          [
+            "Google Ads et publicités Meta",
+            "Admin sur un compte ou un portefeuille d'entreprise détenu par votre entreprise",
+            "L'agence devrait être partenaire ou utilisatrice, et non propriétaire"
+          ],
+          [
+            "Tag Manager, suivi des appels, CRM, e-mail marketing",
+            "Admin ou propriétaire",
+            "Facturation à votre nom, avec l'agence comme utilisatrice"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Cession des droits d'auteur sur le design et le code personnalisés à votre entreprise lors du paiement final.",
+        "Une licence pour tout code, framework ou outil préexistant que l'agence réutilise, afin que vous puissiez continuer à faire fonctionner et à modifier le site.",
+        "Une liste des licences tierces (thèmes, plugins, polices, photos libres de droits) et le nom au titre duquel chacune est détenue.",
+        "Livraison des fichiers sources : fichiers de design, accès au dépôt de code et contenu exporté.",
+        "Aucune clé de licence, aucun dispositif de blocage ni aucun verrouillage d'hébergement qui empêche le site de fonctionner si vous partez."
+      ],
+      "definition": "Avoir une copie des fichiers n'est pas la même chose que détenir les droits sur ceux-ci ; le contrat décide qui détient les droits d'auteur.",
+      "heading": "Étape 5 : code, fichiers de design et clauses de propriété intellectuelle",
+      "paragraphs": [
+        "La [Circulaire 30](https://www.copyright.gov/circs/circ30.pdf) du Bureau américain du droit d'auteur explique qu'une œuvre est « réalisée pour le compte d'autrui » dans deux situations : lorsqu'un employé la crée dans le cadre de ses fonctions habituelles, ou lorsqu'une œuvre commandée relève de l'une des neuf catégories spécifiques et que les deux parties signent un accord écrit indiquant qu'il s'agit d'une œuvre réalisée pour le compte d'autrui. Si une œuvre ne remplit pas l'une de ces conditions, elle n'est pas une œuvre réalisée pour le compte d'autrui.",
+        "Les sites web construits par une agence externe ou un freelance ne relèvent pas clairement de ces neuf catégories, donc une simple phrase « œuvre réalisée pour le compte d'autrui » peut ne pas produire l'effet attendu. Demandez à un avocat d'examiner le contrat, et recherchez ces clauses :"
+      ],
+      "subsections": [
+        {
+          "heading": "Avant de signer le prochain contrat",
+          "paragraphs": [
+            "Si vous choisissez un prestataire maintenant, ajoutez ces clauses à votre cahier des charges et tenez-en compte lorsque vous [comparez les devis de développement de site web](/blog/compare-website-development-quotes). Les agences qui hésitent sur les conditions de propriété avant le début du projet deviennent rarement plus conciliantes après sa fin."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "PKNIC gère le registre .pk, et son site indique que le titulaire du nom de domaine est responsable de la mise à jour des coordonnées enregistrées.",
+      "heading": "Domaines .pk et comptes PKNIC",
+      "paragraphs": [
+        "De nombreuses entreprises au Pakistan ont enregistré leur domaine .pk ou .com.pk via un revendeur, ou via le freelance qui a construit le site. PKNIC note que ses revendeurs et agents agréés sont des entreprises indépendantes, donc le compte qui contrôle votre domaine peut se trouver chez un tiers plutôt que directement chez PKNIC.",
+        "Le site de PKNIC propose des options distinctes pour modifier les coordonnées enregistrées d'un domaine et pour changer de bureau d'enregistrement. Demandez à la personne qui a enregistré le domaine de mettre à jour les coordonnées du titulaire et de contact au nom de votre entreprise, et obtenez l'identifiant du compte qui le gère. PKNIC précise également qu'un nom de domaine ne peut pas être modifié après l'enregistrement, donc un nouveau nom signifie un nouvel enregistrement, et non une modification."
+      ]
+    },
+    {
+      "bullets": [
+        "Répertoriez chaque compte de cette liste de contrôle et marquez ceux auxquels vous ne pouvez pas accéder.",
+        "Envoyez un e-mail au développeur avec la liste, ce qu'il vous faut pour chacun (rôle de propriétaire, transfert ou identifiant) et un délai raisonnable.",
+        "Proposez de payer les factures ou frais de renouvellement en suspens ; de nombreux litiges portent sur l'argent, et non sur l'accès.",
+        "Pour le domaine, contactez l'équipe d'assistance du bureau d'enregistrement et demandez quelle preuve de propriété elle accepte.",
+        "Pour les comptes Google, utilisez la procédure de demande de propriété ou d'accès propre à chaque produit.",
+        "Si un bureau d'enregistrement refuse de fournir le code d'autorisation au titulaire répertorié, déposez une plainte relative au transfert auprès de l'ICANN.",
+        "Si le développeur refuse et que vous pensez que le contrat vous donne la propriété, consultez un avocat avant de mettre le site hors ligne ou de le reconstruire."
+      ],
+      "definition": "La plupart des problèmes d'accès se règlent par une demande écrite claire et une offre de régulariser ce qui est dû. L'escalade est réservée aux cas où cela échoue.",
+      "heading": "Comment récupérer l'accès poliment et légalement",
+      "paragraphs": ["Suivez ces étapes dans l'ordre :"],
+      "subsections": [
+        {
+          "heading": "Ce qu'il ne faut pas faire",
+          "paragraphs": [
+            "Ne vous connectez pas à des comptes enregistrés au nom de quelqu'un d'autre avec des identifiants qui ne vous ont pas été donnés, et ne modifiez pas leurs mots de passe, même si vous disposez encore d'un ancien identifiant. Cela peut créer des problèmes juridiques et rend une résolution amiable moins probable. Conservez chaque demande par écrit afin qu'il existe une trace de ce que vous avez demandé et quand."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Domaine enregistré au nom de votre entreprise, identifiant du bureau d'enregistrement à votre nom, renouvellement automatique activé.",
+        "Compte du fournisseur DNS à votre nom.",
+        "Compte d'hébergement ou de plateforme détenu et facturé par votre entreprise.",
+        "Compte administrateur de l'e-mail professionnel détenu par votre entreprise.",
+        "Identifiant administrateur du CMS pour vous, le développeur disposant d'un compte distinct.",
+        "Boutique Shopify détenue par votre entreprise, l'agence intervenant comme collaboratrice.",
+        "Licences de thème, plugin, application et police à votre nom, avec une liste écrite et les dates de renouvellement.",
+        "Search Console : votre entreprise est un propriétaire vérifié.",
+        "Google Analytics : votre entreprise dispose d'un accès Administrateur.",
+        "Profil d'entreprise Google : votre entreprise est le propriétaire principal.",
+        "Comptes publicitaires, pixels et balises dans des comptes détenus par votre entreprise.",
+        "Fichiers de design et dépôt de code livrés ou partagés.",
+        "Une sauvegarde complète du site téléchargée et conservée par vous.",
+        "Cession signée des droits d'auteur pour le design et le code personnalisés.",
+        "Un document d'une page répertoriant chaque service dont le site dépend et la personne à contacter pour chacun."
+      ],
+      "callout": {
+        "body": "Les transferts les plus propres commencent avant le début des travaux. Faites créer par le client les comptes de domaine, d'hébergement, de plateforme et d'analyse, puis invitez l'agence comme utilisatrice. À la fin du projet, rien n'a besoin d'être déplacé ; l'accès de l'agence est simplement retiré. Cela prend quelques minutes au lancement et évite de longs allers-retours par la suite.",
+        "title": "Du studio"
+      },
+      "definition": "Conditionnez le paiement final à l'achèvement de cette liste.",
+      "heading": "Liste de contrôle de transfert à imprimer avant le paiement final",
+      "paragraphs": [
+        "Imprimez-la, joignez-la au contrat, et cochez chaque ligne avec votre développeur lors de l'appel de transfert :"
+      ]
+    },
+    {
+      "heading": "Faites de la propriété une partie du projet dès le premier jour",
+      "paragraphs": [
+        "Le moment le moins coûteux pour régler la propriété est avant le début des travaux. Mettez la liste de contrôle dans votre cahier des charges, créez les comptes vous-même, et ajoutez votre agence comme utilisatrice. Lorsque vous changerez plus tard d'agence ou de plateforme, vous déplacerez un site que vous contrôlez déjà.",
+        "Si vous n'êtes pas sûr de ce que vous possédez aujourd'hui, l'équipe de [développement de sites web](/services/website-development) de Pixel2Tech peut réaliser cet audit sur votre site actuel et vous dire quels comptes doivent être déplacés, et dans quel ordre."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en",
+      "label": "ICANN : FAQ pour les titulaires sur le transfert de votre nom de domaine"
+    },
+    { "href": "https://www.pknic.net.pk/", "label": "PKNIC : registre .pk" },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "label": "Centre d'aide Shopify : comptes collaborateurs"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7687615",
+      "label": "Aide Search Console : gérer les propriétaires, les utilisateurs et les autorisations"
+    },
+    {
+      "href": "https://support.google.com/business/answer/3403100",
+      "label": "Aide Profil d'entreprise Google : propriétaires et gestionnaires de profil"
+    },
+    {
+      "href": "https://www.copyright.gov/circs/circ30.pdf",
+      "label": "Bureau américain du droit d'auteur : Circulaire 30, Œuvres réalisées pour le compte d'autrui"
+    }
+  ],
+  "title": "Possédez-vous vraiment votre site web ? Liste de contrôle du domaine, de l'hébergement et du code",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

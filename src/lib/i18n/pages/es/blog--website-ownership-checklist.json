@@ -1,0 +1,311 @@
+{
+  "cta": {
+    "body": "Envíanos tu dominio y una lista de los accesos que tienes. Te diremos qué cuentas controla tu empresa, cuáles no, y en qué orden corregirlas.",
+    "title": "¿No sabes quién tiene las llaves de tu sitio web?"
+  },
+  "description": "Descubre si realmente eres dueño de tu sitio web. Audita el dominio, el alojamiento, el correo, las cuentas de la plataforma, la analítica y los derechos del código, y luego usa nuestra lista de verificación de entrega.",
+  "faqs": [
+    {
+      "a": "Depende de las cuentas y del contrato. Eres dueño del dominio si está registrado a nombre de tu empresa, y de las cuentas de alojamiento y de la plataforma si están a tu nombre. Los derechos de autor del diseño y el código personalizados pertenecen normalmente a quien los creó, a menos que el trabajo cumpla legalmente los requisitos de obra por encargo o que el contrato te los asigne. Revisa tanto las cuentas como el contrato.",
+      "q": "¿Quién es dueño de mi sitio web si lo creó un desarrollador?"
+    },
+    {
+      "a": "Primero pide al diseñador que cambie los datos del titular a tu empresa o que traslade el dominio a una cuenta de registrador que sea tuya. Para trasladarlo a un nuevo registrador, pide que se retire el bloqueo de transferencia y solicita el código de autorización; las normas de ICANN exigen que el registrador lo facilite al titular del dominio en un plazo de cinco días naturales. Ten cuidado con los bloqueos de 60 días tras el registro, las transferencias o los cambios de titular.",
+      "q": "¿Cómo transfiero mi dominio desde mi diseñador web?"
+    },
+    {
+      "a": "Si controla el alojamiento, el dominio o la cuenta de la plataforma, técnicamente puede hacerlo, y por eso esas cuentas deben estar a tu nombre. Que tenga derecho a hacerlo depende de tu contrato y de las facturas pendientes. Si te preocupa, pasa las cuentas a nombre de tu empresa ahora, guarda tu propia copia de seguridad y habla con un abogado si ya hay una disputa en curso.",
+      "q": "¿Puede un desarrollador dar de baja mi sitio web?"
+    },
+    {
+      "a": "A nombre de tu empresa, siempre. El titular es el propietario legal del dominio, y la cuenta del registrador controla las renovaciones, el DNS y las transferencias. Una agencia puede gestionar el dominio con acceso delegado o un inicio de sesión separado sin ser su propietaria. Si un registrador o una agencia sugiere otra cosa por comodidad, pide el acuerdo y el proceso de salida por escrito.",
+      "q": "¿El dominio debe estar a mi nombre o al de la agencia?"
+    },
+    {
+      "a": "Como mínimo: el dominio y el acceso al registrador a tu nombre, la cuenta de alojamiento o de la plataforma propiedad de tu empresa, acceso de administrador al CMS, a la analítica, a Search Console y al Perfil de Empresa, todas las licencias enumeradas y transferidas, los archivos de diseño y el código, una copia de seguridad completa y una cesión firmada de los derechos de autor del trabajo personalizado. Vincula el pago final a esa lista.",
+      "q": "¿Qué debe incluir la entrega de un sitio web?"
+    }
+  ],
+  "heading": "¿Realmente eres dueño de tu sitio web? Lista de verificación de dominio, alojamiento y código",
+  "internalLinks": [
+    {
+      "label": "WordPress vs Webflow vs Squarespace para empresas de servicios",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Coste de rediseñar un sitio web para pequeñas empresas",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Cómo comparar presupuestos de desarrollo web",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    {
+      "label": "¿El tráfico cayó tras un rediseño?",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    {
+      "label": "Servicios de desarrollo web",
+      "to": "/services/website-development"
+    }
+  ],
+  "intro": "Descubre si realmente eres dueño de tu sitio web. Audita el dominio, el alojamiento, el correo, las cuentas de la plataforma, la analítica y los derechos del código, y luego usa nuestra lista de verificación de entrega.",
+  "keyTakeaways": [
+    "Solo eres dueño de tu sitio web si tu empresa posee el registro del dominio, las cuentas de alojamiento y de la plataforma, la administración del correo, las cuentas de analítica y publicidad, y una cesión escrita de los derechos de autor del diseño y el código personalizados.",
+    "Revisa primero el dominio. El titular debe ser tu empresa, el acceso al registrador debe ser tuyo y la renovación automática debe estar activada. ICANN exige que los registradores entreguen al titular del dominio el código de transferencia en un plazo de cinco días naturales desde la solicitud.",
+    "En Shopify, las agencias deben trabajar mediante cuentas de colaborador. Shopify no permite transferir la propiedad de la tienda a un colaborador.",
+    "Haz que tu empresa sea propietaria verificada en Search Console, administradora en Google Analytics y propietaria principal de tu Perfil de Empresa de Google.",
+    "Según las normas de derechos de autor de EE. UU., el trabajo por encargo solo cuenta como obra por encargo en nueve categorías y con un acuerdo firmado. Pide una cláusula de cesión explícita y haz que un abogado la revise."
+  ],
+  "keywords": [
+    "who owns my website after it is built",
+    "website ownership checklist",
+    "domain registered in developer's name",
+    "website handover checklist",
+    "transfer domain from web designer",
+    "website source code ownership"
+  ],
+  "kind": "article",
+  "nav": "¿Realmente eres dueño de tu sitio web? Lista de verificación de dominio, alojamiento y código",
+  "path": "/blog/website-ownership-checklist",
+  "sections": [
+    {
+      "definition": "Solo eres dueño de tu sitio web si controlas sus partes: el registro del dominio a tu nombre, las cuentas de alojamiento y de la plataforma, el correo empresarial, las cuentas de analítica y publicidad, y un contrato escrito que te asigne los derechos de autor del diseño y el código. Pagar la factura final no transfiere todo eso por sí solo.",
+      "heading": "¿Quién es dueño de tu sitio web después de que un desarrollador lo crea?",
+      "paragraphs": [
+        "La mayoría de los problemas de propiedad permanecen invisibles hasta que necesitas algo. Quieres cambiar de agencia, tu freelancer deja de responder, estás vendiendo la empresa o un aviso de renovación llega a la bandeja de otra persona y el dominio caduca.",
+        "Cada uno de esos momentos es fácil si las cuentas ya están a tu nombre y difícil si no lo están. Esta lista de verificación recorre cada capa en el orden en que debes revisarla y termina con una lista de entrega que debes completar antes de hacer el pago final.",
+        "Una nota antes de empezar: esto es orientación práctica, no asesoramiento legal. Para la redacción de contratos y las disputas, habla con un abogado en tu jurisdicción."
+      ]
+    },
+    {
+      "definition": "El dominio es el único activo que no puedes reemplazar, así que el titular (la persona u organización registrada como propietaria) debe ser tu empresa.",
+      "heading": "Paso 1: revisa el dominio, el DNS y el SSL",
+      "paragraphs": [
+        "Inicia sesión en el registrador donde está registrado el dominio, o pregunta a tu desarrollador cuál es. Las herramientas públicas de búsqueda suelen mostrar ahora datos ocultos, así que la cuenta del registrador es el lugar fiable para comprobarlo. Confirma tres cosas: que el nombre u organización del titular sea tu empresa, que el correo de la cuenta sea uno que controlas y que la renovación automática esté activada con un método de pago tuyo.",
+        "A fecha de septiembre de 2026, las preguntas frecuentes para titulares de ICANN dicen que tu registrador debe darte el código de autorización de transferencia en un plazo de cinco días naturales desde tu solicitud. Una transferencia a otro registrador puede rechazarse dentro de los 60 días posteriores al registro inicial o a una transferencia anterior, y cambiar el nombre, la organización o el correo del titular también puede bloquear las transferencias durante 60 días. Los registradores aplican estas normas con ligeras diferencias, así que lee la página de ayuda de tu registrador antes de empezar.",
+        "A continuación, revisa el DNS. Si el dominio apunta a un proveedor de DNS separado, como un CDN o tu alojamiento, esa cuenta también debe ser tuya, porque quien controla el DNS controla adónde van tu sitio web y tu correo. Los certificados SSL suelen emitirlos automáticamente el alojamiento, pero anota quién recibe los avisos de renovación."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Pide por escrito que los datos del titular se cambien a tu empresa, o que el dominio se traslade a una cuenta de registrador que tú crees.",
+            "Ofrece reembolsar cualquier gasto de renovación que hayan cubierto en tu nombre.",
+            "No cambies los datos de contacto e inicies una transferencia de registrador el mismo día sin revisar las normas de bloqueo anteriores.",
+            "Si un registrador no facilita el código de autorización al titular registrado, ICANN acepta reclamaciones de transferencia."
+          ],
+          "heading": "Si el dominio está registrado a nombre de tu desarrollador",
+          "paragraphs": [
+            "Es habitual, y normalmente no es malintencionado: al desarrollador le resultó más rápido comprar el dominio en su propia cuenta. Soluciónalo con calma:"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Cuenta de alojamiento: propiedad y facturación a nombre de tu empresa.",
+        "Acceso del desarrollador: un usuario o inicio de sesión de colaborador separado, nunca tu propia contraseña.",
+        "Correo empresarial, por ejemplo Google Workspace o Microsoft 365: tu empresa posee la cuenta de administrador de nivel superior.",
+        "Copias de seguridad: sabes dónde están, con qué frecuencia se ejecutan, y has descargado una copia completa al menos una vez.",
+        "Sitios de prueba: sabes dónde están y están bloqueados para los motores de búsqueda."
+      ],
+      "definition": "El alojamiento y el correo deben facturarse a tu empresa y ser propiedad de un acceso de administrador que tú controlas, con el desarrollador añadido como usuario separado.",
+      "heading": "Paso 2: alojamiento, correo empresarial y copias de seguridad",
+      "paragraphs": [
+        "El contacto de facturación suele ser el propietario real en la práctica. Si el alojamiento se paga con la tarjeta de tu agencia como parte de un paquete, no controlas la cuenta, y dejar la agencia puede significar reconstruir en otro lugar bajo presión de tiempo."
+      ]
+    },
+    {
+      "definition": "En las plataformas alojadas, la propiedad es un rol dentro de la cuenta, así que revisa quién tiene el rol de propietario en lugar de quién tiene un acceso.",
+      "heading": "Paso 3: cuentas de la plataforma y licencias",
+      "paragraphs": [
+        "Cada plataforma lo gestiona de forma distinta. El principio es el mismo: la empresa es propietaria de la cuenta y la ayuda externa obtiene su propio acceso que tú puedes retirar."
+      ],
+      "subsections": [
+        {
+          "heading": "Shopify",
+          "paragraphs": [
+            "Shopify separa al propietario de la tienda del personal y los colaboradores. Las [cuentas de colaborador](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) son la forma en que los Shopify Partners, como agencias y freelancers, obtienen acceso: les das un código de solicitud, y puedes generar un código nuevo en cualquier momento para invalidar los antiguos. Los colaboradores no cuentan para el límite de usuarios de tu tienda, y el propietario de la tienda puede eliminarlos.",
+            "Shopify también indica que no puedes transferir la propiedad de la tienda a un colaborador. Si tu desarrollador creó la tienda con su propio acceso y tú trabajas en ella como personal, la propiedad debe transferirse a ti correctamente, no solo compartirse."
+          ]
+        },
+        {
+          "heading": "WordPress",
+          "paragraphs": [
+            "Debes tener tu propio acceso de Administrador. Los temas y plugins premium se licencian por cuenta, y si las licencias están en la cuenta de tu desarrollador, las actualizaciones y el soporte se detienen cuando esa relación termina. Pide que las licencias se compren a nombre de tu empresa o se transfieran a ella, y guarda una lista de cada plugin de pago con su fecha de renovación."
+          ]
+        },
+        {
+          "heading": "Webflow y Squarespace",
+          "paragraphs": [
+            "El sitio debe estar en un espacio de trabajo o cuenta propiedad de tu empresa, con la agencia añadida como invitada o colaboradora. Mover un sitio entre cuentas más tarde suele ser posible, pero es más lento que configurarlo correctamente el primer día. Si aún estás eligiendo una plataforma, nuestra [comparación de WordPress vs Webflow vs Squarespace](/blog/wordpress-vs-webflow-vs-squarespace-service-business) explica lo difícil que es abandonar cada una."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Tu historial de analítica, búsqueda y publicidad son registros de tu empresa. Si las cuentas pertenecen a tu agencia, el historial se va cuando la agencia se va.",
+      "heading": "Paso 4: cuentas de datos y marketing",
+      "paragraphs": [
+        "Revisa cada cuenta siguiente y anota el rol que tu empresa tiene hoy. Cualquier cosa distinta del rol de la columna central es una brecha que cerrar."
+      ],
+      "subsections": [
+        {
+          "heading": "Un detalle de Search Console que vale la pena conocer",
+          "paragraphs": [
+            "[Search Console](https://support.google.com/webmasters/answer/7687615) distingue entre propietarios verificados, que demostraron la propiedad con un token como un archivo HTML subido, y propietarios delegados, que fueron añadidos por un propietario verificado. Ambos tienen los mismos permisos.",
+            "Cuando eliminas a un antiguo propietario, Google dice que también debes eliminar sus tokens de verificación, o podrá volver a verificarse más tarde. Y si se eliminan todos los propietarios verificados, los usuarios restantes y los propietarios delegados pierden el acceso tras un periodo de gracia. Asegúrate de que al menos un propietario verificado sea alguien de tu empresa."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Cuentas de datos y marketing que auditar",
+        "headers": ["Cuenta", "Rol que tu empresa necesita", "Qué revisar"],
+        "rows": [
+          [
+            "Google Search Console",
+            "Propietario verificado",
+            "Quién más aparece como propietario, y si se eliminaron los tokens de verificación de antiguos propietarios"
+          ],
+          [
+            "Google Analytics",
+            "Administrador en la cuenta",
+            "Solo los Administradores pueden añadir y eliminar usuarios y asignar roles"
+          ],
+          [
+            "Perfil de Empresa de Google",
+            "Propietario principal",
+            "Un perfil tiene un propietario principal; los administradores no pueden añadir ni eliminar usuarios"
+          ],
+          [
+            "Google Ads y anuncios de Meta",
+            "Administrador en una cuenta o cartera empresarial propiedad de tu empresa",
+            "La agencia debe ser socia o usuaria, no propietaria"
+          ],
+          [
+            "Tag Manager, seguimiento de llamadas, CRM, email marketing",
+            "Administrador o propietario",
+            "Facturación a tu nombre, con la agencia como usuaria"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Cesión de los derechos de autor del diseño y el código personalizados a tu empresa tras el pago final.",
+        "Una licencia para cualquier código, framework o herramienta preexistente que la agencia reutilice, para que puedas seguir operando y cambiando el sitio.",
+        "Una lista de licencias de terceros (temas, plugins, fuentes, fotos de stock) y a nombre de quién está cada una.",
+        "Entrega de los archivos fuente: archivos de diseño, acceso al repositorio de código y contenido exportado.",
+        "Sin claves de licencia, interruptores de desactivación ni bloqueos de alojamiento que impidan que el sitio funcione si te vas."
+      ],
+      "definition": "Tener una copia de los archivos no es lo mismo que poseer los derechos sobre ellos; el contrato decide quién posee los derechos de autor.",
+      "heading": "Paso 5: código, archivos de diseño y cláusulas de propiedad intelectual",
+      "paragraphs": [
+        "La [Circular 30](https://www.copyright.gov/circs/circ30.pdf) de la Oficina de Derechos de Autor de EE. UU. explica que una obra es «obra por encargo» en dos situaciones: cuando un empleado la crea como parte de sus funciones habituales, o cuando una obra encargada entra en una de nueve categorías específicas y ambas partes firman un acuerdo escrito que dice que es una obra por encargo. Si una obra no cumple alguno de esos requisitos, no es una obra por encargo.",
+        "Los sitios web creados por una agencia externa o un freelancer no encajan claramente en esas nueve categorías, así que una frase de «obra por encargo» por sí sola puede no hacer lo que esperas. Pide a un abogado que revise el contrato y busca estas cláusulas:"
+      ],
+      "subsections": [
+        {
+          "heading": "Antes de firmar el próximo contrato",
+          "paragraphs": [
+            "Si estás eligiendo un proveedor ahora, añade estas cláusulas a tu brief y tenlas en cuenta al [comparar presupuestos de desarrollo web](/blog/compare-website-development-quotes). Las agencias que dudan sobre los términos de propiedad antes de que empiece el proyecto rara vez se vuelven más flexibles después de que termina."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "PKNIC gestiona el registro .pk, y su sitio dice que el titular del nombre de dominio es responsable de mantener actualizada la información de contacto registrada.",
+      "heading": "Dominios .pk y cuentas de PKNIC",
+      "paragraphs": [
+        "Muchas empresas en Pakistán registraron su dominio .pk o .com.pk a través de un revendedor, o a través del freelancer que creó el sitio. PKNIC señala que sus revendedores y agentes designados son empresas independientes, así que la cuenta que controla tu dominio puede estar en manos de un tercero y no de PKNIC directamente.",
+        "El sitio de PKNIC tiene opciones separadas para cambiar los datos registrados de un dominio y para cambiar su registrador. Pide a quien registró el dominio que actualice los datos del titular y de contacto a tu empresa, y consigue el acceso a la cuenta que lo gestiona. PKNIC también indica que un nombre de dominio no puede modificarse tras el registro, así que un nombre nuevo significa un registro nuevo, no una edición."
+      ]
+    },
+    {
+      "bullets": [
+        "Enumera cada cuenta de esta lista de verificación y marca las que no puedes acceder.",
+        "Envía un correo al desarrollador con la lista, lo que necesitas para cada una (rol de propietario, transferencia o acceso) y un plazo razonable.",
+        "Ofrece pagar las facturas o gastos de renovación pendientes; muchas disputas son por dinero, no por acceso.",
+        "Para el dominio, contacta con el equipo de soporte del registrador y pregunta qué prueba de propiedad acepta.",
+        "Para las cuentas de Google, usa el proceso propio de cada producto para solicitar la propiedad o el acceso.",
+        "Si un registrador se niega a entregar el código de autorización al titular registrado, presenta una reclamación de transferencia ante ICANN.",
+        "Si el desarrollador se niega y crees que el contrato te da la propiedad, habla con un abogado antes de dar de baja el sitio o reconstruirlo."
+      ],
+      "definition": "La mayoría de los problemas de acceso terminan con una solicitud escrita clara y una oferta de saldar lo que se deba. La escalada es para los casos en que eso falla.",
+      "heading": "Cómo recuperar el acceso de forma educada y legal",
+      "paragraphs": ["Sigue estos pasos en orden:"],
+      "subsections": [
+        {
+          "heading": "Qué no hacer",
+          "paragraphs": [
+            "No inicies sesión en cuentas registradas a nombre de otra persona con credenciales que no te hayan dado, ni cambies sus contraseñas, aunque aún tengas un acceso antiguo. Puede crear problemas legales y hace menos probable una resolución amistosa. Mantén cada solicitud por escrito para que quede constancia de lo que pediste y cuándo."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Dominio registrado a nombre de tu empresa, acceso al registrador a tu nombre, renovación automática activada.",
+        "Cuenta del proveedor de DNS a tu nombre.",
+        "Cuenta de alojamiento o de la plataforma propiedad y facturación a nombre de tu empresa.",
+        "Cuenta de administrador del correo empresarial en poder de tu empresa.",
+        "Acceso de administrador al CMS para ti, con el desarrollador en una cuenta separada.",
+        "Tienda de Shopify propiedad de tu empresa, con la agencia como colaboradora.",
+        "Licencias de temas, plugins, aplicaciones y fuentes a tu nombre, con una lista escrita y fechas de renovación.",
+        "Search Console: tu empresa es propietaria verificada.",
+        "Google Analytics: tu empresa tiene acceso de Administrador.",
+        "Perfil de Empresa de Google: tu empresa es la propietaria principal.",
+        "Cuentas publicitarias, píxeles y etiquetas en cuentas propiedad de tu empresa.",
+        "Archivos de diseño y repositorio de código entregados o compartidos.",
+        "Una copia de seguridad completa del sitio descargada y guardada por ti.",
+        "Cesión firmada de los derechos de autor del diseño y el código personalizados.",
+        "Un documento de una página con cada servicio del que depende el sitio y a quién contactar por cada uno."
+      ],
+      "callout": {
+        "body": "Las entregas más limpias empiezan antes de que comience cualquier trabajo. Haz que el cliente cree las cuentas de dominio, alojamiento, plataforma y analítica, y luego invite a la agencia como usuaria. Al final del proyecto no hay nada que mover; el acceso de la agencia simplemente se elimina. Lleva unos minutos al inicio y evita un largo intercambio posterior.",
+        "title": "Desde el estudio"
+      },
+      "definition": "Haz que el pago final esté condicionado a que esta lista esté completa.",
+      "heading": "Lista de verificación de entrega imprimible antes del pago final",
+      "paragraphs": [
+        "Imprímela, adjúntala al contrato y marca cada línea con tu desarrollador en la llamada de entrega:"
+      ]
+    },
+    {
+      "heading": "Haz que la propiedad forme parte del proyecto desde el primer día",
+      "paragraphs": [
+        "El momento más barato para resolver la propiedad es antes de que empiece el trabajo. Pon la lista de verificación en tu brief, crea las cuentas tú mismo y añade a tu agencia como usuaria. Cuando más tarde cambies de agencia o de plataforma, estarás moviendo un sitio que ya controlas.",
+        "Si no estás seguro de qué posees hoy, el equipo de [desarrollo web](/services/website-development) de Pixel2Tech puede ejecutar esta auditoría en tu sitio actual y decirte qué cuentas deben moverse, y en qué orden."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en",
+      "label": "ICANN: Preguntas frecuentes para titulares sobre la transferencia de tu nombre de dominio"
+    },
+    {
+      "href": "https://www.pknic.net.pk/",
+      "label": "PKNIC: registro .pk"
+    },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "label": "Centro de ayuda de Shopify: Cuentas de colaborador"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7687615",
+      "label": "Ayuda de Search Console: Gestionar propietarios, usuarios y permisos"
+    },
+    {
+      "href": "https://support.google.com/business/answer/3403100",
+      "label": "Ayuda del Perfil de Empresa de Google: Propietarios y administradores del perfil"
+    },
+    {
+      "href": "https://www.copyright.gov/circs/circ30.pdf",
+      "label": "Oficina de Derechos de Autor de EE. UU.: Circular 30, Obras por encargo"
+    }
+  ],
+  "title": "¿Realmente eres dueño de tu sitio web? Lista de verificación de dominio, alojamiento y código",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

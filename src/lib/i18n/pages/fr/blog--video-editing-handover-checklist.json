@@ -1,0 +1,140 @@
+{
+  "cta": {
+    "body": "Partagez vos images, vos canaux de publication et vos projets de montage futurs. Nous pourrons convenir du montage, des versions d'export et du transfert avant le début de la production.",
+    "title": "Terminez avec des fichiers que votre équipe peut utiliser."
+  },
+  "description": "Planifiez un transfert de montage vidéo clair : masters approuvés, sous-titres, projets sources, médias liés, licences musicales et une archive organisée pour les mises à jour futures.",
+  "faqs": [
+    {
+      "a": "Non. Les projets modifiables, les images brutes et les médias liés devraient être nommés dans le périmètre convenu. Confirmez les dépendances logicielles, les droits des tiers et qui maintiendra l'archive.",
+      "q": "Les fichiers de projet sont-ils toujours inclus dans le montage vidéo ?"
+    },
+    {
+      "a": "Cela dépend des canaux de publication et de l'audience. Un export pour les réseaux sociaux peut utiliser des sous-titres incrustés, tandis qu'un lecteur web compatible peut utiliser un fichier de sous-titres temporisés sélectionnable. Précisez chaque version requise.",
+      "q": "Ai-je besoin à la fois de sous-titres incrustés et de sous-titres séparés ?"
+    },
+    {
+      "a": "Ouvrez les exports approuvés, comparez l'index de livraison avec les fichiers, et testez l'archive modifiable sur le système de l'équipe destinataire lorsque la livraison modifiable est incluse.",
+      "q": "Comment vérifier qu'un transfert est utilisable ?"
+    },
+    {
+      "a": "Un transfert de montage vidéo commence généralement par les masters finaux approuvés, les versions par canal et un index de livraison décrivant l'objectif de chaque fichier. Si une livraison modifiable est convenue, elle peut également inclure une archive de projet organisée avec les médias référencés, un fichier lisez-moi répertoriant l'application de montage, la version et les dépendances, les fichiers de sous-titres et les transcriptions, ainsi qu'un registre des ressources (logos, stock, musique et enregistrements vocaux).",
+      "q": "Que doit inclure un transfert de montage vidéo ?"
+    },
+    {
+      "a": "Utilisez un modèle de nommage qui inclut le projet, le sujet, le format, la langue et la révision, comme product-introduction_16x9_en_approved-v03.mp4 plutôt que export3.mp4. Conservez les fichiers approuvés dans un dossier de livraison finale distinct et les fichiers de relecture provisoires ailleurs, afin que personne ne publie une ancienne version par erreur. Un nom comme final-new-revised peut toujours être le mauvais montage sans un registre indiquant qui l'a approuvé.",
+      "q": "Comment les fichiers finaux doivent-ils être nommés dans un transfert de montage vidéo ?"
+    }
+  ],
+  "heading": "Liste de contrôle du transfert de montage vidéo : les fichiers dont votre équipe a besoin",
+  "internalLinks": [
+    { "label": "Services de montage vidéo", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "Travaux long format et podcast",
+      "to": "/portfolio/long-form-video-and-podcast-production"
+    }
+  ],
+  "intro": "Planifiez un transfert de montage vidéo clair : masters approuvés, sous-titres, projets sources, médias liés, licences musicales et une archive organisée pour les mises à jour futures.",
+  "keyTakeaways": [
+    "Convenez du transfert avant le début du montage, notamment si les fichiers de projet modifiables sont inclus.",
+    "Gardez les exports prêts à publier séparés des images originales et des fichiers de travail.",
+    "Testez qu'un autre monteur peut comprendre l'archive et localiser la version approuvée."
+  ],
+  "kind": "article",
+  "nav": "Liste de contrôle du transfert de montage vidéo : les fichiers dont votre équipe a besoin",
+  "path": "/blog/video-editing-handover-checklist",
+  "sections": [
+    {
+      "heading": "Une vidéo terminée et un projet modifiable sont des livrables différents",
+      "paragraphs": [
+        "Un export prêt à publier est le fichier que votre équipe marketing téléverse. Un projet de montage contient la séquence et les références nécessaires pour réviser le travail. Il peut dépendre d'images, d'audio, de polices, de plugins et de graphismes liés stockés ailleurs. Recevoir un fichier de projet seul ne signifie pas qu'un autre monteur pourra l'ouvrir avec succès. Convenez de ce que le transfert inclut avant que le projet n'atteigne l'approbation finale.",
+        "Cela compte lorsqu'un fondateur modifie un appel à l'action, qu'un podcast a besoin d'une nouvelle introduction ou qu'une vidéo produit doit remplacer un écran obsolète. Le bon transfert dépend de qui maintiendra le travail. Un client qui n'a besoin que de fichiers de distribution approuvés a une exigence différente de celle d'un monteur interne qui reprend une série récurrente. Mettez cette responsabilité dans le cahier des charges plutôt que de la laisser à la conversation sur la facture finale."
+      ]
+    },
+    {
+      "heading": "Séparez les masters finaux, les versions par canal et les exports de relecture",
+      "paragraphs": [
+        "Créez un dossier de livraison finale évident contenant uniquement les fichiers approuvés. Distinguez le master principal des adaptations verticales, des versions plus courtes, des variantes linguistiques et des versions avec sous-titres incrustés. Incluez un index de livraison qui décrit l'utilisation prévue de chaque fichier. Un fichier appelé final-new-revised peut toujours être le mauvais montage s'il n'existe aucun registre indiquant qui l'a approuvé et où il appartient.",
+        "Un modèle de nommage utile inclut le projet, le sujet, le format, la langue et la révision. Par exemple, product-introduction_16x9_en_approved-v03.mp4 est plus informatif que export3.mp4. Conservez les fichiers de relecture provisoires ailleurs afin qu'un collègue ne puisse pas publier une ancienne version par erreur. Notez si les fichiers finaux incluent de la musique, une narration, des sous-titres et une éventuelle carte de fin spécifique au canal."
+      ],
+      "table": {
+        "caption": "Exemple d'index de livraison",
+        "headers": ["Groupe de fichiers", "Objectif", "Ce qu'il faut noter"],
+        "rows": [
+          [
+            "Master approuvé",
+            "Publication principale",
+            "Format d'image, langue et date d'approbation"
+          ],
+          [
+            "Variantes par canal",
+            "Emplacements spécifiques",
+            "Recadrage, durée et traitement des sous-titres"
+          ],
+          [
+            "Sous-titres et transcription",
+            "Publication accessible",
+            "Langue, synchronisation et révision correspondante"
+          ],
+          [
+            "Archive modifiable",
+            "Modifications futures",
+            "Version du logiciel et dépendances requises"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Rassemblez les médias que le projet référence réellement",
+      "paragraphs": [
+        "Si une livraison modifiable est incluse, demandez une archive organisée avec le matériel source dont la séquence a besoin. Cela peut inclure des images de caméra, des captures d'écran, des enregistrements vocaux, de la musique, des graphismes et des fichiers image. Décidez si l'archive contient tout le matériel brut ou uniquement les médias utilisés dans le montage. Ces options ont des implications différentes en matière de stockage et de montage futur, donc décrivez le choix clairement.",
+        "Notez l'application de montage et sa version, ainsi que tout projet de motion design lié, toute police spéciale ou tout plugin requis. Lorsque c'est pratique, convenez si les graphismes peuvent être fournis sous forme de fichiers rendus afin qu'un futur monteur n'ait pas besoin de l'outil d'origine. Un court fichier lisez-moi devrait expliquer l'emplacement des dossiers et les dépendances non résolues. Testez le transfert à partir de l'archive livrée plutôt que de vous fier au poste de travail du producteur, où des fichiers manquants peuvent encore exister localement."
+      ]
+    },
+    {
+      "heading": "Traitez les sous-titres et les transcriptions comme des fichiers distincts à relire",
+      "paragraphs": [
+        "Les sous-titres incrustés font partie de l'image et ne peuvent pas être désactivés ni corrigés indépendamment. Un fichier de sous-titres temporisés peut être téléversé sur un lecteur compatible et peut prendre en charge des langues sélectionnables. Une transcription fournit une version texte lisible. Décidez des formes dont votre audience et vos canaux de publication ont besoin, puis demandez les fichiers concernés comme livrables explicites.",
+        "Vérifiez les noms, les termes techniques, la synchronisation et les informations sonores significatives par rapport au montage approuvé. Les [conseils du W3C sur les médias](https://www.w3.org/WAI/media/av/) expliquent les différents rôles des sous-titres, des transcriptions et des descriptions. Ne décrivez pas un export comme entièrement accessible simplement parce qu'il comporte des titres animés. Gardez la révision de la transcription et des sous-titres alignée avec la vidéo, en particulier lorsqu'une phrase est retirée tardivement lors de la relecture."
+      ]
+    },
+    {
+      "heading": "Documentez les autorisations d'utilisation sans supposer la propriété",
+      "paragraphs": [
+        "Incluez un registre des ressources décrivant les logos fournis, le matériel de stock, la musique, les enregistrements vocaux et tout modèle tiers. Demandez quels droits d'utilisation s'appliquent au travail livré et qui peut obtenir les preuves de licence pertinentes. La disponibilité dans un outil de montage ne répond pas automatiquement à la question de savoir si une ressource peut être réutilisée dans une campagne, un territoire ou un projet client différent.",
+        "Convenez du traitement des modèles modifiables, des images brutes et des polices sous licence dans le périmètre du projet. Certaines dépendances peuvent devoir être acquises par l'équipe destinataire plutôt que copiées dans une archive. Il s'agit d'une question pratique de transfert, et non d'un substitut aux conditions réelles de la licence. Pixel2Tech peut discuter avec vous du périmètre de livraison requis avant la production, afin que les fichiers et les autorisations nécessaires à l'utilisation que vous prévoyez soient identifiés tôt."
+      ]
+    },
+    {
+      "heading": "Testez la lecture à l'endroit où l'audience regardera",
+      "paragraphs": [
+        "Ouvrez les fichiers finaux, vérifiez la première et la dernière image et parcourez le montage. Écoutez pour détecter une narration manquante, un silence inattendu et des fins de musique abruptes. Vérifiez les sous-titres sur un téléphone et inspectez tout petit texte d'interface. Examinez également la version téléversée sur votre destination : le traitement, le recadrage et le comportement du lecteur peuvent différer d'un fichier de relecture local.",
+        "Pour une publication sur YouTube, comparez les spécifications d'export avec les [propres conseils d'encodage de YouTube](https://support.google.com/youtube/answer/1722171?hl=en), plutôt que de traiter un préréglage d'export comme adapté à chaque destination. Le cahier des charges devrait nommer la destination et les versions requises. Si votre campagne nécessite des sorties paysage, carrées et verticales, utilisez une [liste de livraison format par format](/blog/video-deliverables-aspect-ratio-brief) afin que le monteur puisse planifier les adaptations."
+      ]
+    },
+    {
+      "heading": "Désignez un responsable pour l'archive et les modifications futures",
+      "paragraphs": [
+        "Choisissez un emplacement de stockage partagé que votre entreprise contrôle et documentez qui peut y accéder. Confirmez que l'équipe destinataire peut télécharger la livraison et que l'accès important ne dépend pas du compte personnel d'un prestataire partant. Convenez des dispositions de conservation avec l'équipe de production, mais ne supposez pas que votre agence conserve chaque fichier original indéfiniment. Maintenez l'archive dont vous avez besoin pour votre propre continuité.",
+        "Conservez le cahier des charges approuvé, les retours finaux et l'index de livraison à côté des ressources. Lorsque vous demandez une mise à jour, nommez la révision source exacte et décrivez le changement prévu. Pour une série de podcasts récurrente, conservez également l'introduction actuelle, les synthés, le style de sous-titres et les règles de miniatures. Notre [flux de travail de montage de podcast](/blog/podcast-to-short-form-video-workflow) explique comment organiser l'étape de production avant que les fichiers n'atteignent cette archive."
+      ]
+    },
+    {
+      "heading": "Envoyez cette demande de transfert avec votre cahier des charges de montage",
+      "paragraphs": [
+        "Un exemple utile est : « Notre monteur interne maintiendra cette série après le lancement. Veuillez inclure les exports paysage et verticaux approuvés, les fichiers de sous-titres correspondants, une archive de projet modifiable avec les médias convenus, et un fichier lisez-moi couvrant les versions des applications et les dépendances. Identifiez les ressources tierces et toute autorisation dont nous avons besoin séparément. Nous examinerons l'archive et confirmerons la réception avant de clore le projet. »",
+        "Si vous n'avez besoin que de vidéos terminées, dites-le plutôt et répertoriez clairement les formats de publication. [Explorez notre portfolio vidéo](/portfolio?category=video-editing), puis [envoyez vos images et vos exigences de livraison](/contact). Nous pourrons discuter du montage, des sous-titres et du transfert que votre équipe utilisera réellement. L'objectif est une livraison utilisable avec des responsabilités comprises, plutôt que le plus grand dossier possible de fichiers inexpliqués."
+      ]
+    }
+  ],
+  "sources": [
+    { "href": "https://www.w3.org/WAI/media/av/", "label": "W3C : audio et vidéo accessibles" },
+    {
+      "href": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "label": "YouTube : paramètres d'encodage recommandés pour le téléversement"
+    }
+  ],
+  "title": "Liste de contrôle du transfert de montage vidéo : les fichiers dont votre équipe a besoin",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

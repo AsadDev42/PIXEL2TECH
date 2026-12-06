@@ -1,0 +1,338 @@
+{
+  "cta": {
+    "body": "Teilen Sie Ihr Launch-Datum und Ihren Zugang zur Search Console. Wir führen die obige Triage durch und sagen Ihnen, welche Behebungen zuerst den meisten Traffic zurückgewinnen sollten.",
+    "title": "Traffic nach einem Relaunch verloren und nicht sicher, warum?"
+  },
+  "description": "Rankings oder Leads nach dem Launch einer neuen Website verloren? Triagieren Sie die üblichen Ursachen (fehlende Weiterleitungen, noindex-Tags, gekürzter Content, langsame Seiten) und gewinnen Sie Traffic zurück.",
+  "faqs": [
+    {
+      "a": "Sobald die Ursachen behoben sind, folgt die Erholung dem erneuten Crawling durch Google. Google sagt, dass eine kleine bis mittelgroße Website einige Wochen benötigen kann, bis die meisten Seiten auf neue URLs umgezogen sind, und größere Websites länger brauchen. Die Validierung von Behebungen in der Search Console dauert in der Regel bis zu etwa zwei Wochen, manchmal viel länger. Eine Erholung, die danach stockt, bedeutet in der Regel, dass eine Ursache noch unbehoben ist.",
+      "q": "Wie lange dauert es, SEO nach einer Website-Neugestaltung wiederherzustellen?"
+    },
+    {
+      "a": "Eine gewisse Schwankung ist normal. Google weist darauf hin, dass Websites Ranking-Änderungen sehen können, während es nach bedeutenden Änderungen erneut crawlt und neu indexiert. Nicht normal ist ein Rückgang, der sich auf bestimmte Seiten konzentriert, alte URLs, die 404-Fehler zurückgeben, oder Seiten, die durch noindex oder robots.txt ausgeschlossen sind. Prüfen Sie den Bericht zur Seitenindexierung und vergleichen Sie Klicks nach Seite, bevor Sie entscheiden, dass es sich von selbst beruhigt.",
+      "q": "Ist es normal, dass der Traffic nach dem Launch einer neuen Website fällt?"
+    },
+    {
+      "a": "Kombinieren Sie mehrere Quellen: den Leistungsbericht der Search Console für Seiten, die Klicks erhielten, den Bericht zur Seitenindexierung für URLs, die jetzt 404 zurückgeben, jede gespeicherte XML-Sitemap, die Wayback Machine des Internet Archive, Exporte aus Backlink-Tools, Ihren Bericht zu Landingpages in Analytics und jedes Backup der Dateien oder Datenbank der alten Website. Führen Sie sie in einer Liste zusammen und entfernen Sie Duplikate.",
+      "q": "Wie finde ich alte URLs, wenn die alte Website weg ist?"
+    },
+    {
+      "a": "Selten. Ein Rollback ergibt nur Sinn, wenn die alte Website vollständig intakt ist, Sie ihre genauen URLs wiederherstellen können und die neue Website Probleme hat, die Sie nicht schnell beheben können. Andernfalls bedeuten ein Rollback und ein späterer Relaunch zwei Migrationen und zwei Runden erneuten Crawlings. Weiterleitungen, noindex-Tags und fehlenden Content auf der neuen Website zu beheben ist in der Regel schneller.",
+      "q": "Sollte ich zur alten Website zurückkehren?"
+    },
+    {
+      "a": "Die Anleitung von Google zum Website-Umzug sagt, Weiterleitungen so lange wie möglich zu behalten, in der Regel mindestens ein Jahr, damit sie Signale auf die neuen URLs übertragen kann, einschließlich erneutem Crawling und der Neuzuordnung von Links von anderen Websites. Es gibt selten einen Grund, sie danach zu entfernen, denn andere Websites und alte Lesezeichen können Besucher noch lange nach dem Umzug zu den alten URLs senden.",
+      "q": "Wie lange sollten 301-Weiterleitungen bestehen bleiben?"
+    }
+  ],
+  "heading": "Traffic nach einer Neugestaltung eingebrochen? Checkliste zur SEO-Wiederherstellung",
+  "internalLinks": [
+    {
+      "label": "Kosten einer Website-Neugestaltung für kleine Unternehmen",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Migration von WooCommerce zu Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Warum Ihre Website keine Leads generiert",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Die größten SEO-Fehler, die Unternehmen machen",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    { "label": "Leistungen für SEO und Suchwachstum", "to": "/services/seo-and-search-growth" }
+  ],
+  "intro": "Rankings oder Leads nach dem Launch einer neuen Website verloren? Triagieren Sie die üblichen Ursachen (fehlende Weiterleitungen, noindex-Tags, gekürzter Content, langsame Seiten) und gewinnen Sie Traffic zurück.",
+  "keyTakeaways": [
+    "Eine gewisse Ranking-Schwankung nach einer Neugestaltung ist normal, während Google erneut crawlt. Verluste, die sich auf bestimmte Seiten konzentrieren, steigende 404-Fehler oder als noindex markierte Seiten sind es nicht.",
+    "Prüfen Sie zuerst robots.txt, noindex-Tags, Canonical-Tags und Passwörter, die von Staging übrig sind. Sie brauchen Minuten zur Behebung und können eine ganze Website verbergen.",
+    "Bauen Sie die Weiterleitungsübersicht aus Search Console, alten Sitemaps, der Wayback Machine, Backlink-Exporten und Backups neu auf. Nutzen Sie permanente serverseitige Weiterleitungen und behalten Sie sie mindestens ein Jahr, wie Google empfiehlt.",
+    "Stellen Sie gekürzten Content, interne Links, Titel und strukturierte Daten auf den Seiten wieder her, die Traffic verloren haben, und beheben Sie langsame Templates gegen die Ziele der Core Web Vitals.",
+    "Wenn der Traffic hielt, aber Leads fielen, testen Sie Formulare, Telefon-Links und Conversion-Tags, bevor Sie SEO die Schuld geben."
+  ],
+  "keywords": [
+    "traffic dropped after website redesign",
+    "lost rankings after website redesign",
+    "website migration seo recovery",
+    "301 redirects after redesign",
+    "organic traffic drop new website",
+    "google search console after relaunch"
+  ],
+  "kind": "article",
+  "nav": "Traffic nach einer Neugestaltung eingebrochen? Checkliste zur SEO-Wiederherstellung",
+  "path": "/blog/website-traffic-drop-after-redesign",
+  "sections": [
+    {
+      "definition": "Traffic fällt nach einer Neugestaltung in der Regel, weil die neue Website etwas geändert hat, auf das sich Suchmaschinen verließen: alte URLs, die jetzt 404 zurückgeben statt weiterzuleiten, ein übrig gebliebenes noindex-Tag oder eine robots.txt-Sperre von Staging, Content, der gekürzt wurde, verlorene interne Links, zurückgesetzte Titel oder langsamere Seiten. Die meisten davon lassen sich an einem Nachmittag in der Search Console diagnostizieren.",
+      "heading": "Warum fällt der Traffic nach einer Website-Neugestaltung?",
+      "paragraphs": [
+        "Beginnen Sie damit zu entscheiden, ob Sie überhaupt ein Problem haben. Der [Leitfaden von Google zum Website-Umzug](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) sagt, dass Sie bei jeder bedeutenden Änderung an einer Website Ranking-Schwankungen sehen können, während Google sie erneut crawlt und neu indexiert, und dass eine kleine bis mittelgroße Website einige Wochen benötigen kann, bis die meisten Seiten auf neue URLs umgezogen sind.",
+        "Ein Wackeln in den ersten Wochen ist also zu erwarten. Ein Rückgang, der sich auf bestimmte Seiten konzentriert oder der mit Fehlern in der Search Console zusammenfällt, ist es nicht. Die folgende Tabelle hilft Ihnen, beides zu unterscheiden."
+      ],
+      "table": {
+        "caption": "Normales Einpendeln vs. Anzeichen eines echten Problems",
+        "headers": ["Normales Einpendeln", "Anzeichen eines echten Problems"],
+        "rows": [
+          [
+            "Rankings bewegen sich einige Wochen lang, dann stabilisieren sie sich",
+            "Bestimmte Seiten verlieren den größten Teil ihrer Klicks und kommen nicht zurück"
+          ],
+          [
+            "Alte URLs werden in den Ergebnissen allmählich durch neue ersetzt",
+            "Alte URLs erscheinen in der Search Console als Nicht gefunden (404)"
+          ],
+          [
+            "Die Anzahl indexierter Seiten sinkt kurz, erholt sich dann",
+            "Indexierte Seiten fallen, während noindex- oder robots.txt-Ausschlüsse wachsen"
+          ],
+          [
+            "Leads steigen und fallen mit dem Traffic",
+            "Traffic hält, aber Formular- oder Anruf-Leads fallen"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Öffnen Sie ihre-domain.com/robots.txt und suchen Sie nach \"Disallow: /\" oder Regeln, die wichtige Ordner blockieren.",
+        "Sehen Sie sich den Quelltext einiger Schlüsselseiten an und suchen Sie nach \"noindex\" im Robots-Meta-Tag. Prüfen Sie auch die HTTP-Antwort-Header auf ein X-Robots-Tag.",
+        "Stellen Sie bei WordPress sicher, dass die Einstellung, die Suchmaschinen davon abhält, die Website zu indexieren, ausgeschaltet ist.",
+        "Prüfen Sie Canonical-Tags: Sie sollten auf die Live-Domain zeigen, nicht auf die Staging-Domain.",
+        "Stellen Sie sicher, dass die Live-Website nicht hinter einem Passwort steht oder Crawlern eine Login-Seite ausliefert."
+      ],
+      "definition": "Prüfen Sie zuerst auf versehentliche Blockierung. Ein einziges noindex-Tag oder eine robots.txt-Regel, die von Staging übernommen wurde, kann eine ganze Website vor der Suche verbergen, und die Behebung dauert Minuten.",
+      "heading": "Erste 30 Minuten: robots.txt, noindex und Staging-Überreste",
+      "paragraphs": [
+        "Entwicklungs-Websites sind in der Regel vor Suchmaschinen verborgen, und die Einstellungen, die sie verbergen, überleben manchmal den Launch. Prüfen Sie diese vor allem anderen:"
+      ],
+      "subsections": [
+        {
+          "heading": "Bestätigen Sie es in der Search Console",
+          "paragraphs": [
+            "Öffnen Sie den [Bericht zur Seitenindexierung](https://support.google.com/webmasters/answer/7440203) und sehen Sie sich an, warum Seiten nicht indexiert sind. „URL mit ‚noindex‘ markiert“ und „URL durch robots.txt blockiert“ sind die ersten beiden Gründe, die Sie prüfen sollten. Die Hilfeseite von Google weist auch darauf hin, dass ein Rückgang indexierter Seiten ohne passenden Anstieg der Fehler bedeuten kann, dass Sie bestehende Seiten durch robots.txt, noindex oder einen erforderlichen Login blockieren.",
+            "Beachten Sie, dass robots.txt und noindex unterschiedliche Aufgaben erfüllen. Die [robots.txt-Dokumentation](https://developers.google.com/search/docs/crawling-indexing/robots/intro) von Google sagt, dass robots.txt kein Mechanismus ist, um eine Seite aus Google herauszuhalten, und dass eine blockierte URL trotzdem ohne Beschreibung in den Ergebnissen erscheinen kann. Führen Sie nach der Behebung einer Seite einen Live-Test in der URL-Prüfung durch, um zu bestätigen, dass die Indexierung erlaubt ist, und bitten Sie dann um Indexierung."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Eine Weiterleitungsübersicht listet jede alte URL und die einzige neue URL auf, die sie am besten ersetzt, bereitgestellt mit einer permanenten serverseitigen Weiterleitung.",
+      "heading": "Weiterleitungen: Finden Sie alte URLs, die jetzt 404 liefern, und bauen Sie die Weiterleitungsübersicht neu auf",
+      "paragraphs": [
+        "Alte URLs, die jetzt 404 zurückgeben, sind die häufigste Ursache für dauerhafte Verluste. Links von anderen Websites, Lesezeichen und der Index von Google zeigen alle auf die alten Adressen, und ohne Weiterleitungen hat der Wert, der an diesen Seiten hängt, keinen Ort, an den er gehen kann.",
+        "Im Bericht zur Seitenindexierung listet „Nicht gefunden (404)“ URLs auf, die Google angefordert hat und nicht finden konnte, und „Weiterleitungsfehler“ markiert Ketten, die zu lang sind, Schleifen und defekte Weiterleitungsziele. Wenn die alte Website weg ist, bauen Sie die vollständige Liste alter URLs aus so vielen dieser Quellen wie möglich neu auf:"
+      ],
+      "subsections": [
+        {
+          "heading": "So schreiben Sie die Weiterleitungen",
+          "paragraphs": [
+            "Ordnen Sie jede alte URL ihrer engsten Entsprechung zu, nicht der Startseite. Die [Weiterleitungs-Dokumentation](https://developers.google.com/search/docs/crawling-indexing/301-redirects) von Google empfiehlt eine permanente serverseitige Weiterleitung (eine 301 oder 308), wann immer Sie die URL einer Seite ändern, und sagt, JavaScript-Weiterleitungen nur zu nutzen, wenn Sie keine serverseitigen oder Meta-Refresh-Weiterleitungen nutzen können.",
+            "Vermeiden Sie Ketten, bei denen eine alte URL auf eine andere alte URL weiterleitet, bevor sie die neue Seite erreicht. Aktualisieren Sie die alten Weiterleitungen, sodass jede direkt zum endgültigen Ziel zeigt. Der Leitfaden von Google zum Website-Umzug sagt, Weiterleitungen so lange wie möglich zu behalten, in der Regel mindestens ein Jahr, damit sie Signale auf die neuen URLs übertragen kann."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Wo Sie alte URLs finden, wenn die alte Website weg ist",
+        "headers": ["Quelle", "Was sie Ihnen gibt", "Grenzen"],
+        "rows": [
+          [
+            "Leistungsbericht der Search Console",
+            "Seiten, die vor dem Launch Klicks und Impressionen erhielten; vergleichen Sie Datumsbereiche und exportieren Sie nach Seite",
+            "Nur Seiten, die in Google-Ergebnissen erschienen"
+          ],
+          [
+            "Bericht zur Seitenindexierung",
+            "Alte URLs, die Google jetzt als 404 oder Weiterleitungsfehler sieht",
+            "Nur URLs, die Google zu crawlen versucht hat"
+          ],
+          [
+            "Alte XML-Sitemap",
+            "Die Seiten, von denen die alte Website Suchmaschinen erzählt hat",
+            "Nur, wenn jemand eine Kopie gespeichert hat"
+          ],
+          [
+            "Wayback Machine des Internet Archive",
+            "Archivierte Kopien alter Seiten, ihrer URLs und ihres Contents",
+            "Abdeckung kleiner Websites ist ungleichmäßig"
+          ],
+          [
+            "Exporte aus Backlink-Tools",
+            "Alte URLs, auf die andere Websites verlinken",
+            "Nur so vollständig wie der Crawl des Tools"
+          ],
+          [
+            "Bericht zu Landingpages in Analytics",
+            "Alte URLs, die Besuche erhielten",
+            "Nur für den Zeitraum, in dem das alte Tracking lief"
+          ],
+          [
+            "Backup oder Datenbank der alten Website",
+            "Jede Seiten- und Beitrags-URL",
+            "Benötigt Zugang zum alten Hosting oder zu den Dateien"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Leistungsseiten auf eine Überschrift und drei Stichpunkte gekürzt.",
+        "Separate Leistungsseiten zu einer allgemeinen „Leistungen“-Seite zusammengeführt.",
+        "FAQ-Bereiche entfernt oder in Widgets verschoben, die erst nach einem Klick laden.",
+        "Standort- oder Servicegebiets-Seiten gestrichen.",
+        "Blogbeiträge bei der Migration zurückgelassen.",
+        "Fallstudien, Biografien oder Ressourcen-Seiten entfernt."
+      ],
+      "definition": "Neugestaltungen kürzen oft Worte, um Seiten sauberer wirken zu lassen, und der Text, der ging, war manchmal der Text, der rankte.",
+      "heading": "Content, der bei der Neugestaltung verloren ging",
+      "paragraphs": [
+        "Achten Sie auf diese Muster auf den Seiten, die die meisten Klicks verloren haben:"
+      ],
+      "subsections": [
+        {
+          "heading": "Vergleichen Sie Alt und Neu, Seite für Seite",
+          "paragraphs": [
+            "Rufen Sie die alte Version jeder betroffenen Seite in der Wayback Machine oder einem gespeicherten Crawl auf und stellen Sie sie neben die neue. Wenn die alte Seite Fragen beantwortete, die die neue nicht beantwortet, stellen Sie diesen Content in einer Form wieder her, die zum neuen Design passt. Wenn zwei Leistungen zu einer Seite zusammengeführt wurden, erwägen Sie, sie wieder zu trennen, damit jede eine Seite hat, die zu dem passt, wonach Menschen suchen."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Interne Links sagen Suchmaschinen, welche Seiten wichtig sind. Ein einfacheres Menü kann Seiten still herabstufen, die früher einen Klick von der Startseite entfernt waren.",
+      "heading": "Interne Links, Navigation und verwaiste Seiten",
+      "paragraphs": [
+        "Neue Designs kürzen die Navigation oft auf wenige Punkte und streichen Footer-Links. Seiten, die von jeder Seite verlinkt waren, sind jetzt möglicherweise von nirgendwo verlinkt, was sie schwerer auffindbar macht und signalisiert, dass sie weniger wichtig sind.",
+        "Crawlen Sie die neue Website mit einem Website-Crawler und listen Sie wichtige Seiten mit wenigen oder keinen internen Links auf. Fügen Sie sie über Navigation, Blöcke verwandter Leistungen, Standortlisten und In-Text-Links von relevanten Seiten wieder hinzu. Prüfen Sie dann, dass die XML-Sitemap jede Seite listet, die Sie indexiert haben möchten, und keine, die Sie nicht möchten, und reichen Sie sie erneut in der Search Console ein."
+      ]
+    },
+    {
+      "bullets": [
+        "Titel durch ein Muster „Seitenname | Marke“ ersetzt, das die Leistung und die Stadt streicht.",
+        "Meta-Beschreibungen leer gelassen oder über Seiten hinweg dupliziert.",
+        "Fehlende oder doppelte H1-Überschriften aus den neuen Templates.",
+        "Strukturierte Daten wie LocalBusiness-, FAQ- oder Breadcrumb-Markup nicht übernommen.",
+        "Alt-Texte für Bilder verloren, als Medien erneut hochgeladen wurden.",
+        "Open-Graph-Tags fehlen, sodass geteilte Links kein Bild oder den falschen Titel zeigen."
+      ],
+      "definition": "Template-Standards können die seitenspezifischen Titel, Beschreibungen, Überschriften und strukturierten Daten überschreiben, die die alte Website aufgebaut hatte.",
+      "heading": "Titel, Meta, Überschriften und strukturierte Daten, die zurückgesetzt wurden",
+      "paragraphs": [
+        "Prüfen Sie die Seiten, die Traffic verloren haben, auf diese Zurücksetzungen:"
+      ],
+      "subsections": [
+        {
+          "heading": "Stellen Sie wieder her, was funktioniert hat",
+          "paragraphs": [
+            "Holen Sie die alten Titel und Beschreibungen aus der Wayback Machine oder einem Crawl vor dem Launch und stellen Sie die wieder her, die Leistung brachten, angepasst an den neuen Seiten-Content. Erstellen Sie strukturierte Daten auf Template-Ebene neu, sodass jede Seite eines Typs sie automatisch erhält."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Ein schwereres Design kann Seiten so weit verlangsamen, dass es sowohl Rankings als auch Conversions schadet, besonders auf dem Mobilgerät.",
+      "heading": "Rückschritte bei Geschwindigkeit und Core Web Vitals",
+      "paragraphs": [
+        "Große Hero-Videos, Slider, Animationsbibliotheken, zusätzliche Schriften und Tracking-Skripte sind die üblichen Schuldigen. Die Ziele der [Core Web Vitals](https://web.dev/articles/vitals) von Google sind Largest Contentful Paint innerhalb von 2,5 Sekunden, Interaction to Next Paint von 200 Millisekunden oder weniger und Cumulative Layout Shift von 0,1 oder weniger, gemessen am 75. Perzentil der Seitenladevorgänge auf Mobilgerät und Desktop.",
+        "Wenn die neuen Templates diese Ziele verfehlen, beheben Sie die Templates statt einzelner Seiten: Skalieren und komprimieren Sie Bilder, priorisieren Sie das Hauptbild, entfernen Sie Skripte, die niemand nutzt, und reservieren Sie Platz für Elemente, die spät laden, damit das Layout nicht springt."
+      ]
+    },
+    {
+      "bullets": [
+        "Senden Sie jedes Formular ab und bestätigen Sie, dass sowohl die E-Mail-Benachrichtigung als auch der CRM-Eintrag ankommen.",
+        "Prüfen Sie Spam-Filter und die Benachrichtigungsadresse, die nach dem Launch manchmal noch auf das Postfach eines Entwicklers zeigt.",
+        "Bestätigen Sie, dass Telefonnummern, einschließlich Call-Tracking-Nummern, korrekt und auf dem Mobilgerät antippbar sind.",
+        "Prüfen Sie, dass die Dankesseiten-URLs, auf die sich Ihre Conversion-Tags verließen, noch existieren.",
+        "Verifizieren Sie, dass Google Analytics, Google Ads und Meta-Tags auf den neuen Templates feuern.",
+        "Prüfen Sie, ob ein neues Einwilligungs-Banner geändert hat, welche Tags feuern, und ob das dem entspricht, was Sie beabsichtigt haben.",
+        "Vergleichen Sie Conversion-Raten nach Seite, nicht nur als websiteweite Gesamtsumme."
+      ],
+      "definition": "Wenn Sitzungen stabil sind, aber Anrufe und Formular-Leads fielen, liegt das Problem in der Regel im Conversion-Pfad oder im Tracking, nicht in der Suche.",
+      "heading": "Wenn der Traffic in Ordnung ist, aber Leads fielen",
+      "paragraphs": ["Arbeiten Sie diese Liste durch, bevor Sie etwas SEO-bezogenes anfassen:"],
+      "subsections": [
+        {
+          "heading": "Gehen Sie tiefer bei Lead-Problemen",
+          "paragraphs": [
+            "Wenn das Tracking in Ordnung ist und Leads trotzdem unten sind, liegt das Problem möglicherweise an den Seiten selbst: schwächere Calls-to-Action, längere Formulare oder fehlende Vertrauenssignale. Unser Leitfaden zu einer [Website, die keine Leads generiert](/blog/website-not-generating-leads) behandelt die üblichen Ursachen."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Sobald die Ursachen behoben sind, geschieht die meiste Erholung, während Google die betroffenen Seiten erneut crawlt. Erwarten Sie bei einer kleinen oder mittleren Website Wochen statt Tage.",
+      "heading": "Wie lange dauert die Erholung, und was sollten Sie wöchentlich überwachen?",
+      "paragraphs": [
+        "Der Leitfaden von Google zum Website-Umzug sagt, dass eine kleine bis mittelgroße Website einige Wochen benötigen kann, bis die meisten Seiten umgezogen sind, und größere Websites länger brauchen. Klicken Sie nach der Behebung von Problemen im Bericht zur Seitenindexierung auf Fix validieren; die Hilfeseite von Google sagt, dass die Validierung in der Regel bis zu etwa zwei Wochen dauert, in manchen Fällen aber viel länger dauern kann.",
+        "Sollten Sie zur alten Website zurückkehren? Nur, wenn die alte Website noch intakt existiert, die neue grundlegende Probleme hat, die Sie nicht schnell beheben können, und Sie die alten URLs exakt wiederherstellen können. Ein Rollback gefolgt von einem zweiten Relaunch sind zwei Migrationen, sodass Beheben nach vorn in den meisten Fällen schneller ist."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Klicks und Impressionen nach Seite, verglichen mit demselben Zeitraum vor dem Launch.",
+            "Bericht zur Seitenindexierung: 404-Fehler, noindex, robots.txt-Sperren und Weiterleitungsfehler.",
+            "Ihre wichtigsten alten URLs: Leiten sie noch in einem Sprung auf die richtige Seite weiter?",
+            "Rankings für Ihre Hauptbegriffe zu Leistung und Standort.",
+            "Formulareinsendungen und Anrufe, verglichen mit der Zeit vor dem Launch.",
+            "Der Bericht zu Core Web Vitals für die neuen Templates."
+          ],
+          "heading": "Wöchentliche Checkliste zur Überwachung",
+          "paragraphs": ["Prüfen Sie diese jede Woche, bis sich die Zahlen beruhigen:"]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Crawlen Sie die alte Website und speichern Sie die vollständige URL-Liste mit Titeln, Meta-Beschreibungen und strukturierten Daten.",
+        "Exportieren Sie Top-Seiten aus der Search Console und die URLs, auf die andere Websites verlinken.",
+        "Bauen Sie die Weiterleitungsübersicht und testen Sie sie auf Staging.",
+        "Entfernen Sie beim Launch Staging-noindex-Tags, robots.txt-Sperren und Passwörter und prüfen Sie eine Stunde später erneut.",
+        "Vergleichen Sie den Content von Schlüsselseiten, Alt gegen Neu.",
+        "Testen Sie jedes Formular, jeden Telefon-Link und jeden Conversion-Tag.",
+        "Reichen Sie die neue XML-Sitemap in der Search Console ein.",
+        "Behalten Sie ein vollständiges Backup der alten Website dort, wo Sie es erreichen können."
+      ],
+      "callout": {
+        "body": "Speichern Sie vor einem Relaunch die vollständige URL-Liste der alten Website und eine Kopie ihrer XML-Sitemap irgendwo außerhalb des alten Hosting-Kontos, etwa auf einem geteilten Laufwerk. Hosting wird oft in der Woche nach dem Launch gekündigt, und diese Liste ist das eine Ding, das Sie später nicht perfekt neu aufbauen können. Es dauert Minuten und verwandelt jedes Problem nach dem Launch in ein Nachschlagen statt in eine Untersuchung.",
+        "title": "Aus dem Studio"
+      },
+      "definition": "Die meisten Traffic-Verluste durch Neugestaltungen sind mit wenigen Stunden Vorbereitung vor dem Launch-Tag vermeidbar.",
+      "heading": "Eine Checkliste vor dem Launch, damit es nächstes Mal nicht passiert",
+      "paragraphs": [
+        "Führen Sie diese durch, bevor eine Neugestaltung oder ein Plattformwechsel live geht:"
+      ],
+      "subsections": [
+        {
+          "heading": "Planen Sie die nächste richtig",
+          "paragraphs": [
+            "Wenn Sie eine Neugestaltung planen, budgetieren Sie diese Schritte als eigenen Posten; unser Leitfaden zu [Kosten einer Website-Neugestaltung](/blog/website-redesign-cost-small-business) zeigt, wo sie hineinpassen. Wenn Sie sich bereits in der Erholung befinden, kann das Team für [SEO und Suchwachstum](/services/seo-and-search-growth) von Pixel2Tech diese Triage auf Ihrer Website durchführen und die Weiterleitungsübersicht mit Ihnen neu aufbauen."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central: Website-Umzüge mit URL-Änderungen"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "label": "Google Search Central: Weiterleitungen und Google Suche"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7440203",
+      "label": "Search Console Hilfe: Bericht zur Seitenindexierung"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      "label": "Google Search Central: Einführung in robots.txt"
+    },
+    { "href": "https://web.dev/articles/vitals", "label": "web.dev: Web Vitals" }
+  ],
+  "title": "Traffic nach einer Neugestaltung eingebrochen? Checkliste zur SEO-Wiederherstellung",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

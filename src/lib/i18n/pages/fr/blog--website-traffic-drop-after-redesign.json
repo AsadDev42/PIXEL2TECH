@@ -1,0 +1,340 @@
+{
+  "cta": {
+    "body": "Partagez votre date de lancement et l'accès à Search Console. Nous effectuerons le triage ci-dessus et vous dirons quelles corrections devraient récupérer le plus de trafic en premier.",
+    "title": "Vous avez perdu du trafic après une refonte et vous ne savez pas pourquoi ?"
+  },
+  "description": "Vous avez perdu des classements ou des leads après le lancement d'un nouveau site ? Triez les causes habituelles (redirections manquantes, balises noindex, contenu supprimé, pages lentes) et regagnez du trafic.",
+  "faqs": [
+    {
+      "a": "Une fois les causes corrigées, la récupération suit le réexamen par Google. Google indique qu'un site de petite à moyenne taille peut prendre quelques semaines pour que la plupart des pages passent aux nouvelles URL, et les sites plus grands prennent plus de temps. La validation des corrections dans Search Console prend généralement jusqu'à environ deux semaines, parfois beaucoup plus. Une récupération qui stagne après cela signifie généralement qu'une cause n'est toujours pas corrigée.",
+      "q": "Combien de temps faut-il pour récupérer son SEO après une refonte de site web ?"
+    },
+    {
+      "a": "Une certaine fluctuation est normale. Google note que les sites peuvent voir des changements de classement pendant qu'il réexamine et réindexe après des modifications importantes. Ce qui n'est pas normal, c'est une baisse concentrée sur des pages spécifiques, d'anciennes URL qui renvoient des erreurs 404, ou des pages exclues par noindex ou robots.txt. Consultez le rapport d'indexation des pages et comparez les clics par page avant de décider que cela se stabilisera tout seul.",
+      "q": "Est-il normal que le trafic baisse après le lancement d'un nouveau site web ?"
+    },
+    {
+      "a": "Combinez plusieurs sources : le rapport Performances de Search Console pour les pages qui ont généré des clics, le rapport d'indexation des pages pour les URL qui renvoient désormais un 404, tout sitemap XML enregistré, la Wayback Machine de l'Internet Archive, les exports d'outils de backlinks, votre rapport de pages de destination analytique et toute sauvegarde des fichiers ou de la base de données de l'ancien site. Fusionnez-les en une seule liste et supprimez les doublons.",
+      "q": "Comment retrouver les anciennes URL si l'ancien site a disparu ?"
+    },
+    {
+      "a": "Rarement. Un retour en arrière n'a de sens que si l'ancien site est entièrement intact, que vous pouvez restaurer ses URL exactes, et que le nouveau site présente des problèmes que vous ne pouvez pas corriger rapidement. Sinon, un retour en arrière et un relancement ultérieur signifient deux migrations et deux cycles de réexamen. Corriger les redirections, les balises noindex et le contenu manquant sur le nouveau site est généralement plus rapide.",
+      "q": "Dois-je revenir à l'ancien site web ?"
+    },
+    {
+      "a": "Les conseils de Google sur les déplacements de site indiquent de conserver les redirections aussi longtemps que possible, généralement au moins un an, afin qu'il puisse transférer les signaux vers les nouvelles URL, y compris le réexamen et la réattribution des liens provenant d'autres sites. Il n'y a rarement de raison de les supprimer après cela, car d'autres sites et d'anciens favoris peuvent continuer à envoyer des visiteurs vers les anciennes URL longtemps après le déplacement.",
+      "q": "Combien de temps les redirections 301 doivent-elles rester en place ?"
+    }
+  ],
+  "heading": "Le trafic a chuté après une refonte ? Liste de contrôle pour la récupération SEO",
+  "internalLinks": [
+    {
+      "label": "Coût d'une refonte de site web pour les petites entreprises",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "Migration de WooCommerce vers Shopify",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
+    {
+      "label": "Pourquoi votre site web ne génère pas de leads",
+      "to": "/blog/website-not-generating-leads"
+    },
+    {
+      "label": "Les plus grandes erreurs SEO que commettent les entreprises",
+      "to": "/blog/biggest-seo-mistakes-businesses-make-2026"
+    },
+    {
+      "label": "Services SEO et de croissance dans la recherche",
+      "to": "/services/seo-and-search-growth"
+    }
+  ],
+  "intro": "Vous avez perdu des classements ou des leads après le lancement d'un nouveau site ? Triez les causes habituelles (redirections manquantes, balises noindex, contenu supprimé, pages lentes) et regagnez du trafic.",
+  "keyTakeaways": [
+    "Une certaine fluctuation des classements après une refonte est normale pendant que Google réexamine. Des pertes concentrées sur des pages spécifiques, une hausse des 404 ou des pages marquées noindex ne le sont pas.",
+    "Vérifiez d'abord robots.txt, les balises noindex, les balises canoniques et les mots de passe restés de la préproduction. Ils prennent quelques minutes à corriger et peuvent masquer un site entier.",
+    "Reconstruisez la carte de redirections à partir de Search Console, des anciens sitemaps, de la Wayback Machine, des exports de backlinks et des sauvegardes. Utilisez des redirections permanentes côté serveur et conservez-les au moins un an, comme le recommande Google.",
+    "Restaurez le contenu supprimé, les liens internes, les titres et les données structurées sur les pages qui ont perdu du trafic, et corrigez les modèles lents par rapport aux objectifs des Core Web Vitals.",
+    "Si le trafic s'est maintenu mais que les leads ont chuté, testez les formulaires, les liens téléphoniques et les balises de conversion avant d'accuser le SEO."
+  ],
+  "keywords": [
+    "traffic dropped after website redesign",
+    "lost rankings after website redesign",
+    "website migration seo recovery",
+    "301 redirects after redesign",
+    "organic traffic drop new website",
+    "google search console after relaunch"
+  ],
+  "kind": "article",
+  "nav": "Le trafic a chuté après une refonte ? Liste de contrôle pour la récupération SEO",
+  "path": "/blog/website-traffic-drop-after-redesign",
+  "sections": [
+    {
+      "definition": "Le trafic baisse généralement après une refonte parce que le nouveau site a modifié quelque chose sur lequel les moteurs de recherche s'appuyaient : d'anciennes URL qui renvoient désormais des 404 au lieu de rediriger, une balise noindex ou un blocage robots.txt resté de la préproduction, du contenu supprimé, des liens internes perdus, des titres réinitialisés ou des pages plus lentes. La plupart de ces problèmes peuvent être diagnostiqués dans Search Console en un après-midi.",
+      "heading": "Pourquoi le trafic baisse-t-il après une refonte de site web ?",
+      "paragraphs": [
+        "Commencez par déterminer si vous avez vraiment un problème. Le [guide de Google sur les déplacements de site](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) indique qu'avec tout changement important apporté à un site, vous pouvez constater des fluctuations de classement pendant que Google le réexamine et le réindexe, et qu'un site de petite à moyenne taille peut prendre quelques semaines pour que la plupart des pages passent aux nouvelles URL.",
+        "Une oscillation dans les premières semaines est donc attendue. Une baisse concentrée sur des pages particulières, ou qui coïncide avec des erreurs dans Search Console, ne l'est pas. Le tableau ci-dessous vous aide à distinguer les deux."
+      ],
+      "table": {
+        "caption": "Stabilisation normale vs signes d'un vrai problème",
+        "headers": ["Stabilisation normale", "Signes d'un vrai problème"],
+        "rows": [
+          [
+            "Les classements bougent pendant quelques semaines, puis se stabilisent",
+            "Des pages spécifiques perdent la plupart de leurs clics et ne reviennent pas"
+          ],
+          [
+            "Les anciennes URL sont progressivement remplacées par les nouvelles dans les résultats",
+            "Les anciennes URL apparaissent comme Introuvable (404) dans Search Console"
+          ],
+          [
+            "Le nombre de pages indexées baisse brièvement, puis se rétablit",
+            "Les pages indexées chutent pendant que les exclusions noindex ou robots.txt augmentent"
+          ],
+          [
+            "Les leads montent et baissent avec le trafic",
+            "Le trafic se maintient, mais les leads par formulaire ou par appel chutent"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Ouvrez votredomaine.com/robots.txt et cherchez « Disallow: / » ou des règles qui bloquent des dossiers importants.",
+        "Affichez la source de quelques pages clés et cherchez « noindex » dans la balise meta robots. Vérifiez aussi les en-têtes de réponse HTTP pour un X-Robots-Tag.",
+        "Sur WordPress, assurez-vous que le paramètre qui décourage les moteurs de recherche d'indexer le site est désactivé.",
+        "Vérifiez les balises canoniques : elles doivent pointer vers le domaine en production, pas vers le domaine de préproduction.",
+        "Assurez-vous que le site en production n'est pas protégé par un mot de passe et ne sert pas une page de connexion aux robots d'exploration."
+      ],
+      "definition": "Vérifiez d'abord un blocage accidentel. Une seule balise noindex ou une règle robots.txt reportée de la préproduction peut masquer un site entier dans la recherche, et cela prend quelques minutes à corriger.",
+      "heading": "Les 30 premières minutes : robots.txt, noindex et restes de préproduction",
+      "paragraphs": [
+        "Les sites de développement sont généralement masqués des moteurs de recherche, et les paramètres qui les masquent survivent parfois au lancement. Vérifiez-les avant tout le reste :"
+      ],
+      "subsections": [
+        {
+          "heading": "Confirmez-le dans Search Console",
+          "paragraphs": [
+            "Ouvrez le [rapport d'indexation des pages](https://support.google.com/webmasters/answer/7440203) et regardez pourquoi les pages ne sont pas indexées. « URL marquée 'noindex' » et « URL bloquée par robots.txt » sont les deux premières raisons à vérifier. La page d'aide de Google note aussi qu'une baisse des pages indexées sans hausse correspondante des erreurs peut signifier que vous bloquez des pages existantes via robots.txt, noindex ou une connexion requise.",
+            "Gardez à l'esprit que robots.txt et noindex ont des rôles différents. La [documentation de Google sur robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro) indique que robots.txt n'est pas un mécanisme pour garder une page hors de Google, et qu'une URL bloquée peut quand même apparaître dans les résultats sans description. Après avoir corrigé une page, lancez un test en direct dans l'Inspection d'URL pour confirmer que l'indexation est autorisée, puis demandez l'indexation."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Une carte de redirections liste chaque ancienne URL et l'unique nouvelle URL qui la remplace le mieux, servie avec une redirection permanente côté serveur.",
+      "heading": "Redirections : trouvez les anciennes URL qui renvoient désormais un 404 et reconstruisez la carte de redirections",
+      "paragraphs": [
+        "Les anciennes URL qui renvoient désormais un 404 sont la cause la plus fréquente de pertes durables. Les liens d'autres sites, les favoris et l'index de Google pointent tous vers les anciennes adresses, et sans redirections, la valeur attachée à ces pages n'a nulle part où aller.",
+        "Dans le rapport d'indexation des pages, « Introuvable (404) » liste les URL que Google a demandées et n'a pas pu trouver, et « Erreur de redirection » signale les chaînes trop longues, les boucles et les cibles de redirection cassées. Si l'ancien site a disparu, reconstruisez la liste complète des anciennes URL à partir du plus grand nombre possible de ces sources :"
+      ],
+      "subsections": [
+        {
+          "heading": "Comment écrire les redirections",
+          "paragraphs": [
+            "Associez chaque ancienne URL à sa page équivalente la plus proche, pas à la page d'accueil. La [documentation de Google sur les redirections](https://developers.google.com/search/docs/crawling-indexing/301-redirects) recommande une redirection permanente côté serveur (301 ou 308) chaque fois que vous modifiez l'URL d'une page, et indique d'utiliser les redirections JavaScript uniquement si vous ne pouvez pas utiliser de redirections côté serveur ou par méta-actualisation.",
+            "Évitez les chaînes, où une ancienne URL redirige vers une autre ancienne URL avant d'atteindre la nouvelle page. Mettez à jour les anciennes redirections pour que chacune pointe directement vers la destination finale. Le guide de Google sur les déplacements de site indique de conserver les redirections aussi longtemps que possible, généralement au moins un an, afin qu'il puisse transférer les signaux vers les nouvelles URL."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Où trouver les anciennes URL quand l'ancien site a disparu",
+        "headers": ["Source", "Ce qu'elle vous donne", "Limites"],
+        "rows": [
+          [
+            "Rapport Performances de Search Console",
+            "Les pages qui ont généré des clics et des impressions avant le lancement ; comparez les plages de dates et exportez par page",
+            "Uniquement les pages apparues dans les résultats Google"
+          ],
+          [
+            "Rapport d'indexation des pages",
+            "Les anciennes URL que Google voit désormais comme des 404 ou des erreurs de redirection",
+            "Uniquement les URL que Google a essayé d'explorer"
+          ],
+          [
+            "Ancien sitemap XML",
+            "Les pages dont l'ancien site parlait aux moteurs de recherche",
+            "Uniquement si quelqu'un en a conservé une copie"
+          ],
+          [
+            "Wayback Machine de l'Internet Archive",
+            "Des copies archivées des anciennes pages, leurs URL et leur contenu",
+            "La couverture des petits sites est inégale"
+          ],
+          [
+            "Exports d'outils de backlinks",
+            "Les anciennes URL vers lesquelles d'autres sites font des liens",
+            "Aussi complète que l'exploration de l'outil"
+          ],
+          [
+            "Rapport de pages de destination analytique",
+            "Les anciennes URL qui ont reçu des visites",
+            "Uniquement pour la période où l'ancien suivi fonctionnait"
+          ],
+          [
+            "Sauvegarde ou base de données de l'ancien site",
+            "L'URL de chaque page et de chaque article",
+            "Nécessite l'accès à l'ancien hébergement ou aux fichiers"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Pages de services raccourcies à un titre et trois puces.",
+        "Pages de services distinctes fusionnées en une seule page générale « Services ».",
+        "Sections FAQ supprimées, ou déplacées dans des widgets qui ne se chargent qu'après un clic.",
+        "Pages de lieu ou de zone de service supprimées.",
+        "Articles de blog laissés de côté dans la migration.",
+        "Études de cas, biographies ou pages de ressources supprimées."
+      ],
+      "definition": "Les refontes suppriment souvent des mots pour rendre les pages plus épurées, et le texte qui a disparu était parfois le texte qui se classait.",
+      "heading": "Contenu disparu lors de la refonte",
+      "paragraphs": ["Cherchez ces tendances sur les pages qui ont perdu le plus de clics :"],
+      "subsections": [
+        {
+          "heading": "Comparez l'ancien et le nouveau, page par page",
+          "paragraphs": [
+            "Affichez l'ancienne version de chaque page concernée dans la Wayback Machine ou une exploration enregistrée et placez-la à côté de la nouvelle. Si l'ancienne page répondait à des questions auxquelles la nouvelle ne répond pas, restaurez ce contenu sous une forme adaptée au nouveau design. Si deux services ont été fusionnés en une seule page, envisagez de les séparer à nouveau pour que chacun ait une page qui correspond à ce que les gens recherchent."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Les liens internes indiquent aux moteurs de recherche quelles pages comptent. Un menu plus simple peut discrètement rétrograder des pages qui étaient auparavant à un clic de la page d'accueil.",
+      "heading": "Liens internes, navigation et pages orphelines",
+      "paragraphs": [
+        "Les nouveaux designs réduisent souvent la navigation à quelques éléments et suppriment les liens de pied de page. Des pages qui étaient liées depuis chaque page peuvent désormais n'être liées de nulle part, ce qui les rend plus difficiles à découvrir et signale qu'elles comptent moins.",
+        "Explorez le nouveau site avec un robot d'exploration de site et listez les pages importantes avec peu ou aucun lien interne. Rajoutez-les via la navigation, les blocs de services associés, les listes de lieux et les liens dans le texte depuis des pages pertinentes. Vérifiez ensuite que le sitemap XML liste chaque page que vous voulez indexer et aucune que vous ne voulez pas, et soumettez-le à nouveau dans Search Console."
+      ]
+    },
+    {
+      "bullets": [
+        "Titres remplacés par un modèle « Nom de la page | Marque » qui supprime le service et la ville.",
+        "Meta descriptions laissées vides ou dupliquées sur plusieurs pages.",
+        "En-têtes H1 manquants ou en double dans les nouveaux modèles.",
+        "Données structurées comme LocalBusiness, FAQ ou fil d'Ariane non reportées.",
+        "Texte alternatif des images perdu lorsque les médias ont été retéléversés.",
+        "Balises Open Graph manquantes, donc les liens partagés n'affichent aucune image ou le mauvais titre."
+      ],
+      "definition": "Les valeurs par défaut des modèles peuvent écraser les titres, descriptions, en-têtes et données structurées propres à chaque page que l'ancien site avait accumulés.",
+      "heading": "Titres, meta, en-têtes et données structurées réinitialisés",
+      "paragraphs": ["Vérifiez ces réinitialisations sur les pages qui ont perdu du trafic :"],
+      "subsections": [
+        {
+          "heading": "Restaurez ce qui fonctionnait",
+          "paragraphs": [
+            "Récupérez les anciens titres et descriptions depuis la Wayback Machine ou une exploration d'avant lancement et restaurez ceux qui performaient, adaptés au contenu de la nouvelle page. Recréez les données structurées au niveau du modèle pour que chaque page d'un type les reçoive automatiquement."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Un design plus lourd peut ralentir les pages suffisamment pour nuire à la fois aux classements et aux conversions, surtout sur mobile.",
+      "heading": "Régressions de vitesse et des Core Web Vitals",
+      "paragraphs": [
+        "Les grandes vidéos d'accueil, les carrousels, les bibliothèques d'animation, les polices supplémentaires et les scripts de suivi sont les coupables habituels. Les objectifs des [Core Web Vitals](https://web.dev/articles/vitals) de Google sont Largest Contentful Paint en 2,5 secondes maximum, Interaction to Next Paint de 200 millisecondes ou moins et Cumulative Layout Shift de 0,1 ou moins, mesurés au 75e percentile des chargements de page sur mobile et sur ordinateur.",
+        "Si les nouveaux modèles manquent ces objectifs, corrigez les modèles plutôt que les pages individuelles : redimensionnez et compressez les images, priorisez l'image principale, supprimez les scripts que personne n'utilise, et réservez de l'espace pour les éléments qui se chargent tardivement afin que la mise en page ne saute pas."
+      ]
+    },
+    {
+      "bullets": [
+        "Envoyez chaque formulaire et confirmez que la notification par e-mail et l'entrée dans le CRM arrivent toutes les deux.",
+        "Vérifiez les filtres anti-spam et l'adresse de notification, qui pointe parfois encore vers la boîte d'un développeur après le lancement.",
+        "Confirmez que les numéros de téléphone, y compris les numéros de suivi des appels, sont corrects et touchables sur mobile.",
+        "Vérifiez que les URL des pages de remerciement sur lesquelles vos balises de conversion s'appuyaient existent toujours.",
+        "Vérifiez que les balises Google Analytics, Google Ads et Meta se déclenchent sur les nouveaux modèles.",
+        "Vérifiez si une nouvelle bannière de consentement a modifié les balises qui se déclenchent, et si cela correspond à ce que vous vouliez.",
+        "Comparez les taux de conversion par page, pas seulement comme un total pour tout le site."
+      ],
+      "definition": "Si les sessions sont stables mais que les appels et les leads par formulaire ont chuté, le problème se situe généralement dans le parcours de conversion ou le suivi, pas dans la recherche.",
+      "heading": "Quand le trafic va bien mais que les leads ont chuté",
+      "paragraphs": ["Parcourez cette liste avant de toucher à quoi que ce soit lié au SEO :"],
+      "subsections": [
+        {
+          "heading": "Approfondissez les problèmes de leads",
+          "paragraphs": [
+            "Si le suivi est correct et que les leads sont toujours en baisse, le problème peut venir des pages elles-mêmes : appels à l'action plus faibles, formulaires plus longs ou signaux de confiance manquants. Notre guide sur un [site web qui ne génère pas de leads](/blog/website-not-generating-leads) couvre les causes habituelles."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Une fois les causes corrigées, l'essentiel de la récupération se produit pendant que Google réexamine les pages concernées. Pour un site petit ou moyen, attendez-vous à des semaines plutôt qu'à des jours.",
+      "heading": "Combien de temps prend la récupération, et que devez-vous surveiller chaque semaine ?",
+      "paragraphs": [
+        "Le guide de Google sur les déplacements de site indique qu'un site de petite à moyenne taille peut prendre quelques semaines pour que la plupart des pages se déplacent, et les sites plus grands prennent plus de temps. Après avoir corrigé les problèmes dans le rapport d'indexation des pages, cliquez sur Valider la correction ; la page d'aide de Google indique que la validation prend généralement jusqu'à environ deux semaines, mais peut dans certains cas prendre beaucoup plus de temps.",
+        "Devez-vous revenir à l'ancien site ? Uniquement si l'ancien site existe toujours intact, si le nouveau présente des problèmes fondamentaux que vous ne pouvez pas corriger rapidement, et si vous pouvez restaurer les anciennes URL exactement. Un retour en arrière suivi d'un second relancement représente deux migrations, donc dans la plupart des cas, corriger en avançant est plus rapide."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Clics et impressions par page, comparés à la même période avant le lancement.",
+            "Rapport d'indexation des pages : 404, noindex, blocages robots.txt et erreurs de redirection.",
+            "Vos anciennes URL les plus importantes : toujours en redirection vers la bonne page en un seul saut.",
+            "Classements pour vos principaux termes de service et de lieu.",
+            "Envois de formulaires et appels, comparés à avant le lancement.",
+            "Le rapport Core Web Vitals pour les nouveaux modèles."
+          ],
+          "heading": "Liste de contrôle de surveillance hebdomadaire",
+          "paragraphs": ["Vérifiez-les chaque semaine jusqu'à ce que les chiffres se stabilisent :"]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Explorez l'ancien site et enregistrez la liste complète des URL avec les titres, les meta descriptions et les données structurées.",
+        "Exportez les pages principales depuis Search Console et les URL vers lesquelles d'autres sites font des liens.",
+        "Construisez la carte de redirections et testez-la en préproduction.",
+        "Retirez les balises noindex de préproduction, les blocages robots.txt et les mots de passe au lancement, puis vérifiez à nouveau une heure plus tard.",
+        "Comparez le contenu des pages clés, ancien contre nouveau.",
+        "Testez chaque formulaire, lien téléphonique et balise de conversion.",
+        "Soumettez le nouveau sitemap XML dans Search Console.",
+        "Conservez une sauvegarde complète de l'ancien site à un endroit accessible."
+      ],
+      "callout": {
+        "body": "Avant un relancement, enregistrez la liste complète des URL de l'ancien site et une copie de son sitemap XML quelque part en dehors de l'ancien compte d'hébergement, comme un disque partagé. L'hébergement est souvent résilié la semaine suivant le lancement, et cette liste est la seule chose que vous ne pouvez pas reconstruire parfaitement plus tard. Cela prend quelques minutes et transforme tout problème post-lancement en une recherche plutôt qu'en une enquête.",
+        "title": "Du studio"
+      },
+      "definition": "La plupart des pertes de trafic liées aux refontes peuvent être évitées avec quelques heures de préparation avant le jour du lancement.",
+      "heading": "Une liste de contrôle avant lancement pour que cela ne se reproduise pas",
+      "paragraphs": [
+        "Exécutez-la avant que toute refonte ou tout changement de plateforme ne soit mis en production :"
+      ],
+      "subsections": [
+        {
+          "heading": "Planifiez correctement la prochaine",
+          "paragraphs": [
+            "Si vous planifiez une refonte, budgétisez ces étapes comme un poste à part entière ; notre guide sur les [coûts de refonte de site web](/blog/website-redesign-cost-small-business) montre où elles s'insèrent. Si vous êtes déjà en récupération, l'équipe [SEO et croissance dans la recherche](/services/seo-and-search-growth) de Pixel2Tech peut effectuer ce triage sur votre site et reconstruire la carte de redirections avec vous."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "label": "Google Search Central : Déplacements de site avec changements d'URL"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "label": "Google Search Central : Redirections et recherche Google"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7440203",
+      "label": "Aide Search Console : Rapport d'indexation des pages"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      "label": "Google Search Central : Introduction à robots.txt"
+    },
+    {
+      "href": "https://web.dev/articles/vitals",
+      "label": "web.dev : Web Vitals"
+    }
+  ],
+  "title": "Le trafic a chuté après une refonte ? Liste de contrôle pour la récupération SEO",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}

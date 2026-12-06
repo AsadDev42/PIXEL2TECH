@@ -1,0 +1,305 @@
+{
+  "cta": {
+    "body": "Senden Sie uns Ihre Domain und eine Liste der Logins, die Sie haben. Wir sagen Ihnen, welche Konten Ihr Unternehmen kontrolliert, welche nicht, und in welcher Reihenfolge Sie sie beheben.",
+    "title": "Nicht sicher, wer die Schlüssel zu Ihrer Website hält?"
+  },
+  "description": "Finden Sie heraus, ob Sie Ihre Website wirklich besitzen. Prüfen Sie Domain, Hosting, E-Mail, Plattformkonten, Analytics und Coderechte und nutzen Sie dann unsere Übergabe-Checkliste.",
+  "faqs": [
+    {
+      "a": "Es hängt von den Konten und dem Vertrag ab. Sie besitzen die Domain, wenn sie auf Ihr Unternehmen registriert ist, und die Hosting- und Plattformkonten, wenn sie auf Ihren Namen laufen. Das Urheberrecht an individuellem Design und Code gehört in der Regel dem, der es erstellt hat, es sei denn, die Arbeit qualifiziert sich rechtlich als Made for Hire oder der Vertrag weist es Ihnen zu. Prüfen Sie sowohl die Konten als auch den Vertrag.",
+      "q": "Wem gehört meine Website, wenn ein Entwickler sie gebaut hat?"
+    },
+    {
+      "a": "Bitten Sie zuerst den Designer, die Registrantendaten auf Ihr Unternehmen zu ändern oder die Domain in ein Registrar-Konto zu verschieben, das Ihnen gehört. Für einen Wechsel zu einem neuen Registrar lassen Sie die Transfersperre entfernen und fordern Sie den Autorisierungscode an; die Regeln der ICANN verlangen, dass der Registrar ihn dem Domaininhaber innerhalb von fünf Kalendertagen bereitstellt. Achten Sie auf 60-Tage-Sperren nach Registrierung, Transfers oder Registrantenänderungen.",
+      "q": "Wie übertrage ich meine Domain von meinem Webdesigner?"
+    },
+    {
+      "a": "Wenn er das Hosting, die Domain oder das Plattformkonto kontrolliert, kann er es technisch, weshalb diese Konten auf Ihren Namen laufen sollten. Ob er es darf, hängt von Ihrem Vertrag und etwaigen unbezahlten Rechnungen ab. Wenn Sie besorgt sind, verschieben Sie die Konten jetzt auf den Namen Ihres Unternehmens, behalten Sie Ihr eigenes Backup und sprechen Sie mit einem Anwalt, wenn ein Streit bereits läuft.",
+      "q": "Kann ein Entwickler meine Website abschalten?"
+    },
+    {
+      "a": "Immer auf den Namen Ihres Unternehmens. Der Registrant ist der rechtliche Inhaber der Domain, und das Registrar-Konto kontrolliert Verlängerungen, DNS und Transfers. Eine Agentur kann die Domain mit delegiertem Zugriff oder einem separaten Login verwalten, ohne sie zu besitzen. Wenn ein Registrar oder eine Agentur aus Bequemlichkeit etwas anderes vorschlägt, bitten Sie um die Regelung und den Ausstiegsprozess schriftlich.",
+      "q": "Sollte die Domain auf meinen Namen oder den der Agentur laufen?"
+    },
+    {
+      "a": "Mindestens: die Domain und der Registrar-Login auf Ihren Namen, das Hosting- oder Plattformkonto im Besitz Ihres Unternehmens, Admin-Zugriff auf CMS, Analytics, Search Console und Business Profile, alle Lizenzen aufgelistet und übertragen, Designdateien und Code, ein vollständiges Backup und eine unterzeichnete Urheberrechtsabtretung für die individuelle Arbeit. Binden Sie die Schlusszahlung an diese Liste.",
+      "q": "Was sollte eine Website-Übergabe enthalten?"
+    }
+  ],
+  "heading": "Gehört Ihnen Ihre Website? Checkliste zu Domain, Hosting & Code",
+  "internalLinks": [
+    {
+      "label": "WordPress vs. Webflow vs. Squarespace für Dienstleistungsunternehmen",
+      "to": "/blog/wordpress-vs-webflow-vs-squarespace-service-business"
+    },
+    {
+      "label": "Kosten für ein Website-Redesign für kleine Unternehmen",
+      "to": "/blog/website-redesign-cost-small-business"
+    },
+    {
+      "label": "So vergleichen Sie Angebote für Website-Entwicklung",
+      "to": "/blog/compare-website-development-quotes"
+    },
+    {
+      "label": "Traffic nach einem Redesign eingebrochen?",
+      "to": "/blog/website-traffic-drop-after-redesign"
+    },
+    { "label": "Leistungen zur Website-Entwicklung", "to": "/services/website-development" }
+  ],
+  "intro": "Finden Sie heraus, ob Sie Ihre Website wirklich besitzen. Prüfen Sie Domain, Hosting, E-Mail, Plattformkonten, Analytics und Coderechte und nutzen Sie dann unsere Übergabe-Checkliste.",
+  "keyTakeaways": [
+    "Sie besitzen Ihre Website nur, wenn Ihr Unternehmen die Domainregistrierung, die Hosting- und Plattformkonten, den E-Mail-Admin, die Analytics- und Werbekonten und eine schriftliche Urheberrechtsabtretung für das individuelle Design und den Code hält.",
+    "Prüfen Sie zuerst die Domain. Der Registrant sollte Ihr Unternehmen sein, der Registrar-Login sollte Ihrer sein und Auto-Renew sollte an sein. Die ICANN verlangt, dass Registrare dem Domaininhaber den Transfercode innerhalb von fünf Kalendertagen nach einer Anfrage geben.",
+    "Bei Shopify sollten Agenturen über Collaborator-Konten arbeiten. Shopify erlaubt nicht, Shop-Eigentum auf einen Collaborator zu übertragen.",
+    "Machen Sie Ihr Unternehmen zu einem verifizierten Eigentümer in der Search Console, zu einem Administrator in Google Analytics und zum primären Eigentümer Ihres Google Business Profile.",
+    "Nach US-Urheberrechtsregeln zählt beauftragte Arbeit nur in neun Kategorien mit unterzeichneter Vereinbarung als Made for Hire. Bitten Sie um eine ausdrückliche Abtretungsklausel und lassen Sie sie von einem Anwalt prüfen."
+  ],
+  "keywords": [
+    "who owns my website after it is built",
+    "website ownership checklist",
+    "domain registered in developer's name",
+    "website handover checklist",
+    "transfer domain from web designer",
+    "website source code ownership"
+  ],
+  "kind": "article",
+  "nav": "Gehört Ihnen Ihre Website? Checkliste zu Domain, Hosting & Code",
+  "path": "/blog/website-ownership-checklist",
+  "sections": [
+    {
+      "definition": "Sie besitzen Ihre Website nur, wenn Sie ihre Teile kontrollieren: die Domainregistrierung auf Ihren Namen, die Hosting- und Plattformkonten, die Geschäfts-E-Mail, die Analytics- und Werbekonten und einen schriftlichen Vertrag, der Ihnen das Urheberrecht an Design und Code zuweist. Die Schlussrechnung zu bezahlen überträgt all das nicht von selbst.",
+      "heading": "Wem gehört Ihre Website, nachdem ein Entwickler sie gebaut hat?",
+      "paragraphs": [
+        "Die meisten Eigentumsprobleme bleiben unsichtbar, bis Sie etwas brauchen. Sie möchten die Agentur wechseln, Ihr Freelancer antwortet nicht mehr, Sie verkaufen das Unternehmen oder ein Verlängerungshinweis geht an den Posteingang eines anderen und die Domain verfällt.",
+        "Jeder dieser Momente ist einfach, wenn die Konten bereits auf Ihren Namen laufen, und schwer, wenn sie es nicht tun. Diese Checkliste führt durch jede Ebene in der Reihenfolge, in der Sie sie prüfen sollten, und endet mit einer Übergabeliste, die Sie vor der Schlusszahlung vervollständigen sollten.",
+        "Ein Hinweis, bevor Sie beginnen: Dies ist praktische Anleitung, keine Rechtsberatung. Sprechen Sie für Vertragswortlaut und Streitigkeiten mit einem Anwalt in Ihrer Gerichtsbarkeit."
+      ]
+    },
+    {
+      "definition": "Die Domain ist das eine Asset, das Sie nicht ersetzen können, daher sollte der Registrant (die Person oder Organisation, die als Inhaber aufgeführt ist) Ihr Unternehmen sein.",
+      "heading": "Schritt 1: Prüfen Sie Domain, DNS und SSL",
+      "paragraphs": [
+        "Melden Sie sich beim Registrar an, bei dem die Domain registriert ist, oder fragen Sie Ihren Entwickler, welcher Registrar es ist. Öffentliche Lookup-Werkzeuge zeigen heute oft geschwärzte Details, daher ist das Registrar-Konto der zuverlässige Ort zur Prüfung. Bestätigen Sie drei Dinge: Der Registrantenname oder die Organisation ist Ihr Unternehmen, die Konto-E-Mail ist eine, die Sie kontrollieren, und Auto-Renew ist an mit einer Zahlungsmethode, die Ihnen gehört.",
+        "Stand September 2026 sagen die Registranten-FAQs der ICANN, dass Ihr Registrar Ihnen den Transfer-Autorisierungscode innerhalb von fünf Kalendertagen nach Ihrer Anfrage geben muss. Ein Transfer zu einem anderen Registrar kann innerhalb von 60 Tagen nach der Erstregistrierung oder einem vorherigen Transfer verweigert werden, und die Änderung des Namens, der Organisation oder der E-Mail-Adresse des Registranten kann Transfers ebenfalls für 60 Tage blockieren. Registrare handhaben diese Regeln leicht unterschiedlich, lesen Sie daher die Hilfeseite Ihres Registrars, bevor Sie beginnen.",
+        "Prüfen Sie als Nächstes DNS. Wenn die Domain auf einen separaten DNS-Anbieter zeigt, etwa ein CDN oder Ihren Host, muss auch dieses Konto Ihres sein, weil wer DNS kontrolliert, kontrolliert, wohin Ihre Website und E-Mail gehen. SSL-Zertifikate werden in der Regel automatisch vom Host ausgestellt, aber notieren Sie, wer die Verlängerungswarnungen erhält."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Bitten Sie schriftlich darum, die Registrantendaten auf Ihr Unternehmen zu ändern oder die Domain in ein Registrar-Konto zu verschieben, das Sie erstellen.",
+            "Bieten Sie an, alle Verlängerungsgebühren zurückzuzahlen, die er in Ihrem Namen übernommen hat.",
+            "Ändern Sie Kontaktdaten nicht und beginnen Sie einen Registrar-Transfer nicht am selben Tag, ohne die Sperrregeln oben zu prüfen.",
+            "Wenn ein Registrar dem aufgeführten Registranten den Autorisierungscode nicht bereitstellt, akzeptiert die ICANN Transferbeschwerden."
+          ],
+          "heading": "Wenn die Domain auf den Namen Ihres Entwicklers registriert ist",
+          "paragraphs": [
+            "Das ist üblich und in der Regel nicht böswillig: Es war für den Entwickler schneller, die Domain auf seinem eigenen Konto zu kaufen. Beheben Sie es ruhig:"
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Hosting-Konto: im Besitz Ihres Unternehmens und von ihm abgerechnet.",
+        "Entwicklerzugriff: ein separater Nutzer- oder Collaborator-Login, niemals Ihr eigenes Passwort.",
+        "Geschäfts-E-Mail, zum Beispiel Google Workspace oder Microsoft 365: Ihr Unternehmen hält das Admin-Konto auf oberster Ebene.",
+        "Backups: Sie wissen, wo sie sind, wie oft sie laufen, und Sie haben mindestens einmal eine vollständige Kopie heruntergeladen.",
+        "Staging-Websites: Sie wissen, wo sie liegen, und sie sind für Suchmaschinen blockiert."
+      ],
+      "definition": "Hosting und E-Mail sollten an Ihr Unternehmen abgerechnet werden und einem Admin-Login gehören, den Sie kontrollieren, mit dem Entwickler als separatem Nutzer hinzugefügt.",
+      "heading": "Schritt 2: Hosting, Geschäfts-E-Mail und Backups",
+      "paragraphs": [
+        "Der Abrechnungskontakt ist in der Praxis oft der echte Eigentümer. Wenn Hosting als Teil eines Pakets auf der Karte Ihrer Agentur bezahlt wird, kontrollieren Sie das Konto nicht, und die Agentur zu verlassen kann bedeuten, anderswo unter Zeitdruck neu aufzubauen."
+      ]
+    },
+    {
+      "definition": "Bei gehosteten Plattformen ist Eigentum eine Rolle innerhalb des Kontos, prüfen Sie daher, wer die Eigentümerrolle hält, statt wer einen Login hat.",
+      "heading": "Schritt 3: Plattformkonten und Lizenzen",
+      "paragraphs": [
+        "Jede Plattform handhabt das anders. Das Prinzip ist dasselbe: Das Unternehmen besitzt das Konto, und externe Hilfe erhält ihren eigenen Zugriff, den Sie entfernen können."
+      ],
+      "subsections": [
+        {
+          "heading": "Shopify",
+          "paragraphs": [
+            "Shopify trennt den Shop-Eigentümer von Mitarbeitern und Collaborators. [Collaborator-Konten](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts) sind die Art, wie Shopify Partners, etwa Agenturen und Freelancer, Zugriff erhalten: Sie geben ihnen einen Anforderungscode, und Sie können jederzeit einen neuen Code generieren, um alte ungültig zu machen. Collaborators zählen nicht zu Ihrem Nutzerlimit des Shops, und der Shop-Eigentümer kann sie entfernen.",
+            "Shopify sagt auch, dass Sie Shop-Eigentum nicht auf einen Collaborator übertragen können. Wenn Ihr Entwickler den Shop unter seinem eigenen Login erstellt hat und Sie als Mitarbeiter darin arbeiten, muss das Eigentum ordnungsgemäß auf Sie übertragen werden, nicht nur geteilt."
+          ]
+        },
+        {
+          "heading": "WordPress",
+          "paragraphs": [
+            "Sie sollten einen eigenen Administrator-Login haben. Premium-Themes und Plugins sind pro Konto lizenziert, und wenn die Lizenzen im Konto Ihres Entwicklers liegen, stoppen Updates und Support, wenn diese Beziehung endet. Bitten Sie darum, Lizenzen auf den Namen Ihres Unternehmens zu kaufen oder auf es zu übertragen, und führen Sie eine Liste jedes bezahlten Plugins mit seinem Verlängerungsdatum."
+          ]
+        },
+        {
+          "heading": "Webflow und Squarespace",
+          "paragraphs": [
+            "Die Website sollte in einem Workspace oder Konto liegen, das Ihrem Unternehmen gehört, mit der Agentur als Gast oder Mitwirkendem hinzugefügt. Eine Website später zwischen Konten zu verschieben ist in der Regel möglich, aber langsamer, als sie am ersten Tag korrekt einzurichten. Wenn Sie noch eine Plattform wählen, behandelt unser [Vergleich WordPress vs. Webflow vs. Squarespace](/blog/wordpress-vs-webflow-vs-squarespace-service-business), wie schwer jede zu verlassen ist."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "Ihre Analytics-, Such- und Werbehistorie sind Geschäftsunterlagen. Wenn die Konten Ihrer Agentur gehören, geht die Historie, wenn die Agentur geht.",
+      "heading": "Schritt 4: Daten- und Marketingkonten",
+      "paragraphs": [
+        "Prüfen Sie jedes Konto unten und notieren Sie die Rolle, die Ihr Unternehmen heute hält. Alles andere als die Rolle in der mittleren Spalte ist eine zu schließende Lücke."
+      ],
+      "subsections": [
+        {
+          "heading": "Ein Detail zur Search Console, das es wert ist zu wissen",
+          "paragraphs": [
+            "Die [Search Console](https://support.google.com/webmasters/answer/7687615) unterscheidet verifizierte Eigentümer, die Eigentum mit einem Token wie einer hochgeladenen HTML-Datei bewiesen haben, von delegierten Eigentümern, die von einem verifizierten Eigentümer hinzugefügt wurden. Beide haben dieselben Berechtigungen.",
+            "Wenn Sie einen früheren Eigentümer entfernen, sagt Google, dass Sie auch seine Verifizierungs-Tokens löschen müssen, sonst kann er sich später erneut verifizieren. Und wenn alle verifizierten Eigentümer entfernt werden, verlieren die verbleibenden Nutzer und delegierten Eigentümer nach einer Schonfrist den Zugriff. Stellen Sie sicher, dass mindestens ein verifizierter Eigentümer jemand innerhalb Ihres Unternehmens ist."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Zu prüfende Daten- und Marketingkonten",
+        "headers": ["Konto", "Rolle, die Ihr Unternehmen braucht", "Was zu prüfen ist"],
+        "rows": [
+          [
+            "Google Search Console",
+            "Verifizierter Eigentümer",
+            "Wer sonst als Eigentümer aufgeführt ist und ob die Verifizierungs-Tokens früherer Eigentümer entfernt wurden"
+          ],
+          [
+            "Google Analytics",
+            "Administrator auf dem Konto",
+            "Nur Administratoren können Nutzer hinzufügen und löschen und Rollen zuweisen"
+          ],
+          [
+            "Google Business Profile",
+            "Primärer Eigentümer",
+            "Ein Profil hat einen primären Eigentümer; Manager können keine Nutzer hinzufügen oder entfernen"
+          ],
+          [
+            "Google Ads und Meta Ads",
+            "Admin auf einem Konto oder Business-Portfolio, das Ihrem Unternehmen gehört",
+            "Die Agentur sollte Partner oder Nutzer sein, nicht Eigentümer"
+          ],
+          [
+            "Tag Manager, Call Tracking, CRM, E-Mail-Marketing",
+            "Admin oder Eigentümer",
+            "Abrechnung auf Ihren Namen, mit der Agentur als Nutzer"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Abtretung des Urheberrechts am individuellen Design und Code an Ihr Unternehmen bei Schlusszahlung.",
+        "Eine Lizenz für allen vorbestehenden Code, Frameworks oder Werkzeuge, die die Agentur wiederverwendet, damit Sie die Website weiter betreiben und ändern können.",
+        "Eine Liste der Lizenzen Dritter (Themes, Plugins, Schriften, Stockfotos) und auf wessen Namen jede läuft.",
+        "Lieferung von Quelldateien: Designdateien, Zugriff auf das Code-Repository und exportierte Inhalte.",
+        "Keine Lizenzschlüssel, Kill Switches oder Hosting-Lock-ins, die die Website stoppen, wenn Sie gehen."
+      ],
+      "definition": "Eine Kopie der Dateien zu haben ist nicht dasselbe wie die Rechte daran zu besitzen; der Vertrag entscheidet, wer das Urheberrecht hält.",
+      "heading": "Schritt 5: Code, Designdateien und IP-Klauseln",
+      "paragraphs": [
+        "Das [Circular 30](https://www.copyright.gov/circs/circ30.pdf) des US Copyright Office erklärt, dass ein Werk in zwei Situationen „Made for Hire“ ist: wenn ein Mitarbeiter es als Teil seiner regulären Pflichten erstellt oder wenn ein beauftragtes Werk in eine von neun spezifischen Kategorien fällt und beide Parteien eine schriftliche Vereinbarung unterzeichnen, die sagt, es sei ein Work Made for Hire. Wenn ein Werk eine dieser Anforderungen nicht erfüllt, ist es kein Work Made for Hire.",
+        "Websites, die von einer externen Agentur oder einem Freelancer gebaut werden, passen nicht klar in diese neun Kategorien, daher tut ein „Work for Hire“-Satz allein möglicherweise nicht, was Sie erwarten. Bitten Sie einen Anwalt, den Vertrag zu prüfen, und achten Sie auf diese Klauseln:"
+      ],
+      "subsections": [
+        {
+          "heading": "Bevor Sie den nächsten Vertrag unterzeichnen",
+          "paragraphs": [
+            "Wenn Sie jetzt einen Anbieter wählen, fügen Sie diese Klauseln zu Ihrem Briefing hinzu und gewichten Sie sie beim [Vergleichen von Angeboten für Website-Entwicklung](/blog/compare-website-development-quotes). Agenturen, die vor Projektbeginn bei Eigentumsbedingungen zögern, werden danach selten einfacher damit."
+          ]
+        }
+      ]
+    },
+    {
+      "definition": "PKNIC betreibt die .pk-Registry, und seine Website sagt, der Domaininhaber sei verantwortlich dafür, die registrierten Kontaktinformationen aktuell zu halten.",
+      "heading": ".pk-Domains und PKNIC-Konten",
+      "paragraphs": [
+        "Viele Unternehmen in Pakistan haben ihre .pk- oder .com.pk-Domain über einen Reseller registriert oder über den Freelancer, der die Website gebaut hat. PKNIC merkt an, dass seine ernannten Reseller und Agenten unabhängige Unternehmen sind, daher kann das Konto, das Ihre Domain kontrolliert, bei einem Dritten liegen statt direkt bei PKNIC.",
+        "Die Website von PKNIC hat separate Optionen zum Ändern der registrierten Details einer Domain und zum Ändern ihres Registrars. Bitten Sie den, der die Domain registriert hat, Inhaber- und Kontaktdaten auf Ihr Unternehmen zu aktualisieren, und erhalten Sie den Login für das Konto, das sie verwaltet. PKNIC sagt auch, dass eine Domain nach der Registrierung nicht geändert werden kann, ein neuer Name bedeutet also eine neue Registrierung, keine Bearbeitung."
+      ]
+    },
+    {
+      "bullets": [
+        "Listen Sie jedes Konto aus dieser Checkliste auf und markieren Sie, auf welche Sie nicht zugreifen können.",
+        "Schreiben Sie dem Entwickler per E-Mail die Liste, was Sie für jedes brauchen (Eigentümerrolle, Transfer oder Login) und eine angemessene Frist.",
+        "Bieten Sie an, ausstehende Rechnungen oder Verlängerungsgebühren zu bezahlen; viele Streitigkeiten drehen sich um Geld, nicht um Zugriff.",
+        "Kontaktieren Sie für die Domain das Support-Team des Registrars und fragen Sie, welchen Eigentumsnachweis es akzeptiert.",
+        "Nutzen Sie für Google-Konten den eigenen Eigentums- oder Zugriffsanfrageprozess jedes Produkts.",
+        "Wenn ein Registrar sich weigert, den Autorisierungscode an den aufgeführten Registranten freizugeben, reichen Sie eine Transferbeschwerde bei der ICANN ein.",
+        "Wenn der Entwickler sich weigert und Sie glauben, der Vertrag gibt Ihnen Eigentum, sprechen Sie mit einem Anwalt, bevor Sie die Website abschalten oder neu aufbauen."
+      ],
+      "definition": "Die meisten Zugriffsprobleme enden mit einer klaren schriftlichen Anfrage und einem Angebot, alles Geschuldete zu begleichen. Eskalation ist für die Fälle, in denen das scheitert.",
+      "heading": "So erhalten Sie Zugriff höflich und rechtlich zurück",
+      "paragraphs": ["Arbeiten Sie diese Schritte in Reihenfolge durch:"],
+      "subsections": [
+        {
+          "heading": "Was Sie nicht tun sollten",
+          "paragraphs": [
+            "Melden Sie sich nicht in Konten an, die auf jemand anderen registriert sind, mit Zugangsdaten, die Sie nicht erhalten haben, und ändern Sie deren Passwörter nicht, selbst wenn Sie noch einen alten Login haben. Es kann rechtliche Probleme schaffen und macht eine freundliche Lösung unwahrscheinlicher. Halten Sie jede Anfrage schriftlich fest, damit es eine Aufzeichnung gibt, worum Sie gebeten haben und wann."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Domain auf Ihr Unternehmen registriert, Registrar-Login auf Ihren Namen, Auto-Renew an.",
+        "DNS-Anbieter-Konto auf Ihren Namen.",
+        "Hosting- oder Plattformkonto im Besitz Ihres Unternehmens und von ihm abgerechnet.",
+        "Admin-Konto für Geschäfts-E-Mail im Besitz Ihres Unternehmens.",
+        "CMS-Administrator-Login für Sie, mit dem Entwickler auf einem separaten Konto.",
+        "Shopify-Shop im Besitz Ihres Unternehmens, mit der Agentur als Collaborator.",
+        "Theme-, Plugin-, App- und Schriftlizenzen auf Ihren Namen, mit schriftlicher Liste und Verlängerungsdaten.",
+        "Search Console: Ihr Unternehmen ist ein verifizierter Eigentümer.",
+        "Google Analytics: Ihr Unternehmen hat Administrator-Zugriff.",
+        "Google Business Profile: Ihr Unternehmen ist der primäre Eigentümer.",
+        "Werbekonten, Pixel und Tags in Konten, die Ihrem Unternehmen gehören.",
+        "Designdateien und Code-Repository geliefert oder geteilt.",
+        "Ein vollständiges Website-Backup, von Ihnen heruntergeladen und gespeichert.",
+        "Unterzeichnete Urheberrechtsabtretung für das individuelle Design und den Code.",
+        "Ein einseitiges Dokument, das jeden Dienst auflistet, von dem die Website abhängt, und wen man zu jedem kontaktiert."
+      ],
+      "callout": {
+        "body": "Die saubersten Übergaben beginnen, bevor irgendeine Arbeit beginnt. Lassen Sie den Kunden die Domain-, Hosting-, Plattform- und Analytics-Konten erstellen und laden Sie dann die Agentur als Nutzer ein. Am Ende des Projekts muss nichts verschoben werden; der Zugriff der Agentur wird einfach entfernt. Es dauert wenige Minuten beim Kickoff und vermeidet später ein langes Hin und Her.",
+        "title": "Aus dem Studio"
+      },
+      "definition": "Machen Sie die Schlusszahlung von der Vollständigkeit dieser Liste abhängig.",
+      "heading": "Ausdruckbare Übergabe-Checkliste vor der Schlusszahlung",
+      "paragraphs": [
+        "Drucken Sie sie aus, fügen Sie sie dem Vertrag bei und haken Sie jede Zeile mit Ihrem Entwickler im Übergabe-Anruf ab:"
+      ]
+    },
+    {
+      "heading": "Machen Sie Eigentum vom ersten Tag an zum Teil des Projekts",
+      "paragraphs": [
+        "Die günstigste Zeit, Eigentum zu klären, ist, bevor die Arbeit beginnt. Tragen Sie die Checkliste in Ihr Briefing ein, erstellen Sie die Konten selbst und fügen Sie Ihre Agentur als Nutzer hinzu. Wenn Sie später Agenturen oder Plattformen wechseln, werden Sie eine Website verschieben, die Sie bereits kontrollieren.",
+        "Wenn Sie nicht sicher sind, was Ihnen heute gehört, kann das [Website-Entwicklungs-Team](/services/website-development) von Pixel2Tech dieses Audit auf Ihrer aktuellen Website durchführen und Ihnen sagen, welche Konten verschoben werden müssen und in welcher Reihenfolge."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en",
+      "label": "ICANN: FAQs für Registranten zum Übertragen Ihrer Domain"
+    },
+    { "href": "https://www.pknic.net.pk/", "label": "PKNIC: .pk-Registry" },
+    {
+      "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
+      "label": "Shopify Help Center: Collaborator-Konten"
+    },
+    {
+      "href": "https://support.google.com/webmasters/answer/7687615",
+      "label": "Search Console Hilfe: Eigentümer, Nutzer und Berechtigungen verwalten"
+    },
+    {
+      "href": "https://support.google.com/business/answer/3403100",
+      "label": "Google Business Profile Hilfe: Profil-Eigentümer und Manager"
+    },
+    {
+      "href": "https://www.copyright.gov/circs/circ30.pdf",
+      "label": "U.S. Copyright Office: Circular 30, Works Made for Hire"
+    }
+  ],
+  "title": "Gehört Ihnen Ihre Website? Checkliste zu Domain, Hosting & Code",
+  "translatedAt": "2026-12-06",
+  "translationMethod": "machine"
+}
