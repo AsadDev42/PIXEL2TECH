@@ -192,8 +192,8 @@ function Hero() {
             Helping Your Business <span className="block text-primary">Move Forward.</span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:mt-6 sm:text-lg">
-            Branding, websites, video and SEO from one team. We help US and UK businesses turn a
-            clear plan into work that&apos;s ready to launch.
+            Branding, websites, video and SEO from one team. We help US and UK businesses move
+            forward, turning a clear plan into work that&apos;s ready to launch.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <BookCallButton source="home_hero" className={`${BTN_PRIMARY} w-full sm:w-auto`} />
