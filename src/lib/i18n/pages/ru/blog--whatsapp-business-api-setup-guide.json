@@ -33,7 +33,10 @@
   ],
   "heading": "Настройка WhatsApp Business API: руководство для бизнеса в Великобритании, ЕС и США",
   "internalLinks": [
-    { "label": "Услуги автоматизации и CRM", "to": "/services/automation-and-crm" },
+    {
+      "label": "Услуги автоматизации и CRM",
+      "to": "/services/automation-and-crm"
+    },
     {
       "label": "Как автоматизировать работу с лидами и их маршрутизацию",
       "to": "/blog/automate-lead-follow-up"
@@ -45,6 +48,10 @@
     {
       "label": "Стоимость ИИ-чат-бота для малого бизнеса",
       "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "Чек-лист WhatsApp Business API для Великобритании: настройка, согласие и цены",
+      "to": "/blog/whatsapp-business-api-uk-setup"
     }
   ],
   "intro": "Как настроить WhatsApp Business API в Великобритании, ЕС или США: верификация, Cloud API против BSP, тарифы Meta за сообщение в USD, GBP и EUR, а также правила получения согласия.",
@@ -353,6 +360,6 @@
     }
   ],
   "title": "Настройка и цены WhatsApp Business API: Великобритания, ЕС, США (2026)",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }

@@ -33,8 +33,14 @@
   ],
   "heading": "WhatsApp Business API instellen: een gids voor bedrijven in het VK, de EU en de VS",
   "internalLinks": [
-    { "label": "Automatisering en CRM-diensten", "to": "/services/automation-and-crm" },
-    { "label": "Leadopvolging en routering automatiseren", "to": "/blog/automate-lead-follow-up" },
+    {
+      "label": "Automatisering en CRM-diensten",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "Leadopvolging en routering automatiseren",
+      "to": "/blog/automate-lead-follow-up"
+    },
     {
       "label": "Waarom bedrijven betere systemen nodig hebben",
       "to": "/blog/why-businesses-need-better-systems"
@@ -42,6 +48,10 @@
     {
       "label": "Kosten van een AI-chatbot voor kleine bedrijven",
       "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "WhatsApp Business API UK-checklist: installatie, toestemming en prijzen",
+      "to": "/blog/whatsapp-business-api-uk-setup"
     }
   ],
   "intro": "Hoe u de WhatsApp Business API instelt in het VK, de EU of de VS: verificatie, Cloud API versus BSP, de tarieven van Meta per bericht in USD, GBP en EUR, en de regels voor opt-in.",
@@ -342,6 +352,6 @@
     }
   ],
   "title": "WhatsApp Business API instellen en prijzen: VK, EU, VS (2026)",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }

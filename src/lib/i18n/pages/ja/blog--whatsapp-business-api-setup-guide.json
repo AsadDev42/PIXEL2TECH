@@ -33,7 +33,10 @@
   ],
   "heading": "WhatsApp Business API セットアップ：英国・EU・米国の事業者向けガイド",
   "internalLinks": [
-    { "label": "自動化と CRM のサービス", "to": "/services/automation-and-crm" },
+    {
+      "label": "自動化と CRM のサービス",
+      "to": "/services/automation-and-crm"
+    },
     {
       "label": "リードのフォローアップとルーティングを自動化する方法",
       "to": "/blog/automate-lead-follow-up"
@@ -45,6 +48,10 @@
     {
       "label": "中小事業者向け AI チャットボットのコスト",
       "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "WhatsApp Business API 英国チェックリスト：設定、同意、料金",
+      "to": "/blog/whatsapp-business-api-uk-setup"
     }
   ],
   "intro": "英国、EU、米国で WhatsApp Business API をセットアップする方法：認証、Cloud API と BSP の比較、米ドル・英ポンド・ユーロ建ての Meta のメッセージ単価、オプトインの規則を解説します。",
@@ -341,6 +348,6 @@
     }
   ],
   "title": "WhatsApp Business API のセットアップと料金：英国、EU、米国（2026年）",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }

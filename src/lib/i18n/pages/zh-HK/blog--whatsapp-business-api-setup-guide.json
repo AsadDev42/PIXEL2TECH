@@ -31,9 +31,17 @@
       ],
       "table": {
         "caption": "WhatsApp Business 應用程式與 WhatsApp Business Platform 比較（截至 2026 年 9 月）",
-        "headers": ["問題", "WhatsApp Business 應用程式", "WhatsApp Business Platform（Cloud API）"],
+        "headers": [
+          "問題",
+          "WhatsApp Business 應用程式",
+          "WhatsApp Business Platform（Cloud API）"
+        ],
         "rows": [
-          ["使用成本", "免費", "Meta 按類別和國家，就每則已送達的訊息收費；服務供應商可能另收平台費"],
+          [
+            "使用成本",
+            "免費",
+            "Meta 按類別和國家，就每則已送達的訊息收費；服務供應商可能另收平台費"
+          ],
           ["由誰回覆", "使用已連結手機和裝置的人", "透過軟件，任何數量的客服人員或機械人"],
           ["自動化", "歡迎訊息、離開訊息和快速回覆", "任何你的系統或服務供應商可以觸發的動作"],
           ["商家主動發出的訊息", "廣播名單", "已獲批核的訊息範本"],
@@ -269,10 +277,26 @@
     }
   ],
   "internalLinks": [
-    { "label": "自動化及 CRM 服務", "to": "/services/automation-and-crm" },
-    { "label": "如何自動跟進和分配潛在客戶", "to": "/blog/automate-lead-follow-up" },
-    { "label": "為甚麼企業需要更好的系統", "to": "/blog/why-businesses-need-better-systems" },
-    { "label": "小型企業的 AI 聊天機械人成本", "to": "/blog/ai-chatbot-cost-small-business" }
+    {
+      "label": "自動化及 CRM 服務",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "如何自動跟進和分配潛在客戶",
+      "to": "/blog/automate-lead-follow-up"
+    },
+    {
+      "label": "為甚麼企業需要更好的系統",
+      "to": "/blog/why-businesses-need-better-systems"
+    },
+    {
+      "label": "小型企業的 AI 聊天機械人成本",
+      "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "WhatsApp Business API 英國清單：設定、同意與收費",
+      "to": "/blog/whatsapp-business-api-uk-setup"
+    }
   ],
   "sources": [
     {
@@ -304,5 +328,5 @@
     "title": "讓 WhatsApp 與你的 CRM 互通",
     "body": "告訴我們你的客戶身處哪些國家、你發送多少訊息，以及哪些系統存放客戶數據。我們會建議你使用 Cloud API 還是 BSP，以美元、英鎊或歐元估算你的 Meta 成本，並把 WhatsApp 連接到你的網店或 CRM。"
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-07"
 }

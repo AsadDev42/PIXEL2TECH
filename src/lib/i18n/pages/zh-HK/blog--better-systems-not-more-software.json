@@ -1,11 +1,33 @@
 {
   "kind": "article",
   "path": "/blog/better-systems-not-more-software",
-  "nav": "更好的系統，而不是更多軟件",
-  "title": "為何企業需要更好的系統而不是更多軟件",
-  "description": "了解為何企業在使用多個軟件工具下仍掙扎，以及 AI、自動化和連接系統如何協助公司更有效地擴展。",
-  "heading": "為何企業需要更好的系統而不是更多軟件",
-  "intro": "了解為何企業在使用多個軟件工具下仍掙扎，以及 AI、自動化和連接系統如何協助公司更有效地擴展。",
+  "nav": "需要更好系統的徵兆",
+  "title": "你的企業需要更好系統的徵兆",
+  "description": "企業已經超出工具負荷的徵兆：人手工作、重複資料、互不連接的應用程式——以及連接系統如何解決這些問題。",
+  "heading": "你的企業需要更好系統的徵兆：人手工作的隱藏成本",
+  "intro": "企業已經超出工具負荷的徵兆：人手工作、重複資料、互不連接的應用程式——以及連接系統如何解決這些問題。",
+  "internalLinks": [
+    {
+      "label": "自動化和CRM服務",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "AI解決方案",
+      "to": "/services/ai-solutions"
+    },
+    {
+      "label": "更好的系統，而非更多軟件：整體框架",
+      "to": "/blog/why-businesses-need-better-systems"
+    },
+    {
+      "label": "我們的作品集",
+      "to": "/portfolio"
+    },
+    {
+      "label": "聯絡我們",
+      "to": "/contact"
+    }
+  ],
   "sections": [
     {
       "heading": "簡介",
@@ -127,5 +149,5 @@
     "企業 AI",
     "數碼企業系統"
   ],
-  "translatedAt": "2026-12-06"
+  "translatedAt": "2026-12-07"
 }

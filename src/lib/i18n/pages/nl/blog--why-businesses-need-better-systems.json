@@ -178,6 +178,10 @@
     {
       "label": "Neem contact op",
       "to": "/contact"
+    },
+    {
+      "label": "Signalen dat je bedrijf betere systemen nodig heeft",
+      "to": "/blog/better-systems-not-more-software"
     }
   ],
   "sources": [
@@ -190,6 +194,6 @@
       "href": "https://www.mckinsey.com/capabilities/operations/our-insights"
     }
   ],
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }
