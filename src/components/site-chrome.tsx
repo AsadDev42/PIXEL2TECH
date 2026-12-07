@@ -109,7 +109,14 @@ type NavItem = {
   feature?: { title: string; cards: MenuCard[] | "latest-posts" };
 };
 
-type MenuCard = { label: string; desc: string; to: StaticTo | `/services/${string}`; img: string };
+type MenuCard = {
+  label: string;
+  desc: string;
+  to: StaticTo | `/services/${string}`;
+  img: string;
+  /** Descriptive alt text for the card image (Seobility: no empty alt). */
+  alt: string;
+};
 
 const ABOUT_CARDS: MenuCard[] = [
   {
@@ -117,12 +124,14 @@ const ABOUT_CARDS: MenuCard[] = [
     desc: "Meet the designers, developers and editors",
     to: "/our-people",
     img: officeStudioAsset.url,
+    alt: "Pixel2Tech designers and developers working at their desks",
   },
   {
     label: "AI-powered creative",
     desc: "AI images and video ads, checked by people",
     to: "/services/ai-creative",
     img: klingAsset.url,
+    alt: "AI video still generated with Kling O1",
   },
 ];
 
@@ -132,6 +141,7 @@ function latestPostCards(): MenuCard[] {
     desc: p.tag,
     to: `/blog/${p.slug}` as StaticTo,
     img: p.img,
+    alt: p.imgAlt,
   }));
 }
 
@@ -758,7 +768,7 @@ function MenuFeature({ feature }: { feature: NonNullable<NavItem["feature"]> }) 
               <span className="block aspect-[16/10] overflow-hidden rounded-xl bg-muted">
                 <MediaImage
                   src={card.img}
-                  alt=""
+                  alt={card.alt}
                   width={400}
                   height={250}
                   loading="lazy"
