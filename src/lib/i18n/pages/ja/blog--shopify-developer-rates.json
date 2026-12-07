@@ -29,7 +29,10 @@
   ],
   "heading": "2026年のShopify開発者料金：米国のブランドが支払う金額とその理由",
   "internalLinks": [
-    { "label": "WooCommerceからShopifyへの移行", "to": "/blog/woocommerce-to-shopify-migration" },
+    {
+      "label": "WooCommerceからShopifyへの移行",
+      "to": "/blog/woocommerce-to-shopify-migration"
+    },
     {
       "label": "Shopifyテーマのカスタマイズとカスタムテーマの比較",
       "to": "/blog/shopify-theme-customization-vs-custom-theme"
@@ -42,7 +45,10 @@
       "label": "パキスタンへのWeb開発アウトソーシング",
       "to": "/blog/how-to-outsource-web-development"
     },
-    { "label": "Shopify開発サービス", "to": "/shopify-development-agency" }
+    {
+      "label": "Shopify開発サービス",
+      "to": "/shopify-development-agency"
+    }
   ],
   "intro": "2026年にShopify開発者がいくら請求するのか、見積もり料金がなぜこれほど違うのか、そして雇用前にフリーランサー、制作会社、オフショアチームをどう比較すべきかを解説します。",
   "keyTakeaways": [
@@ -50,7 +56,8 @@
     "米国労働統計局（BLS）によると、2025年5月時点のWeb開発者とデジタルデザイナーの賃金中央値は時給$47.85です。これは従業員が受け取る金額であり、クライアントに請求される金額ではありません。",
     "Shopify自身の2026年採用ガイドはUpworkを引用し、マーケットプレイス料金の中央値として、フロントエンドの仕事で時給約$15〜$35、フルスタック開発者で$55以上を挙げています。制作会社はプロジェクト管理、QA、継続性を料金に含めるため、より高くなります。",
     "時間ではなくタスクで価格を判断しましょう。テーマ設定の変更、カスタムセクション、アプリ連携、カスタムアプリ、移行では、工数とリスクが大きく異なります。",
-    "雇用前に、Online Store 2.0のセクション、テーマアプリ拡張機能、GraphQL Admin APIの経験を確認し、自分のログイン情報ではなくコラボレーターアカウントでアクセス権を付与してください。"
+    "雇用前に、Online Store 2.0のセクション、テーマアプリ拡張機能、GraphQL Admin APIの経験を確認し、自分のログイン情報ではなくコラボレーターアカウントでアクセス権を付与してください。",
+    "ブレンド単価は4つの水準に分かれます（Digital Heroes、2026年）。オフショアは1時間あたり$25～$55、ニアショアは$45～$85、オンショアのフリーランスは$75～$150、米国・英国の老舗エージェンシーは$125～$250です。その差はオフショア・アービトラージであり、範囲が小さいからではありません。"
   ],
   "keywords": [
     "shopify developer hourly rate",
@@ -66,7 +73,7 @@
   "path": "/blog/shopify-developer-rates",
   "sections": [
     {
-      "definition": "Shopify開発者の時間単価に幅があるのは、人々が異なるものを比較しているからです。2026年9月時点で、米国のWeb開発者とデジタルデザイナーのBLS賃金中央値は時給$47.85（従業員の給与）で、Shopifyが引用するマーケットプレイスの中央値は時給約$15〜$55以上、制作会社は管理、QA、継続性をカバーするため、それより高く請求します。",
+      "definition": "Shopify開発者の時間単価に幅があるのは、人々が異なるものを比較しているからです。2026年12月時点で、米国のWeb開発者とデジタルデザイナーのBLS賃金中央値は時給$47.85（従業員の給与）で、Shopifyが引用するマーケットプレイスの中央値は時給約$15〜$55以上、制作会社は管理、QA、継続性をカバーするため、それより高く請求します。",
       "heading": "Shopify開発者は1時間あたりいくら請求しますか？",
       "paragraphs": [
         "Shopify開発者の料金を検索すると、$15〜$95、あるいは$25〜$160といった幅が表示されます。どちらも正しい可能性があります。なぜなら、それぞれが3つの異なる数字、つまり従業員への支払額、マーケットプレイスでフリーランサーが請求する額、制作会社が請求する額を混ぜ合わせているからです。この混同こそが、買い手が$30の見積もりと$150の見積もりを同じサービスであるかのように比較してしまう原因です。",
@@ -76,7 +83,7 @@
         "時間単価は作業スピードも隠します。例として、時給$30の開発者がカスタムセクションに20時間かければ$600ですが、類似のセクションを何十も作った経験があり6時間で済む時給$90の開発者なら$540です。料金と合わせて時間の見積もりも求め、合計額で比較してください。"
       ],
       "table": {
-        "caption": "よく見かけるShopify料金の数字の出典（2026年9月時点）",
+        "caption": "よく見かけるShopify料金の数字の出典（2026年12月時点）",
         "headers": ["数字", "何を測っているか", "出典"],
         "rows": [
           [
@@ -138,6 +145,41 @@
             "社内開発者",
             "フルタイムで継続的な開発需要があるストア",
             "雇用主コストの全額、採用にかかる時間、プロジェクト間の空き週"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2026年の料金水準はどうなっているか",
+      "definition": "ブレンド時間単価は、オフショアチームから米国・英国の老舗エージェンシーまで4つの水準に分かれます。その差こそがオフショア・アービトラージです。",
+      "paragraphs": [
+        "Digital Heroesの2026年Shopifyコストガイドに掲載された自社の実績データでは、ブレンド単価は4つの水準に分かれます。オフショアチームは1時間あたり$25～$55、ニアショアチームは$45～$85、オンショアのフリーランスは$75～$150、米国・英国の老舗エージェンシーは$125～$250です。",
+        "水準間の差こそがオフショア・アービトラージです。米国・英国の老舗エージェンシーで1時間あたり$125～$250請求されるのと同じシニアのShopify作業が、オフショアでは$25～$55で提供されます。Pixel2Techはラホールにあるオフショアスタジオなので、その構築はオフショアの水準に位置します。節約は料金の差によるもので、範囲が小さいからではありません。料金だけではプロジェクトの価格は決まりません。時間単価の背後にある時間数と範囲を必ず確認してください。",
+        "時間単価の作業ではなく構築全体で見ると、AgencyProの2026年ガイドでは基本的なストア設定が$2,000～$10,000、カスタムテーマ構築が$10,000～$50,000以上、Plus構築が$30,000～$150,000以上とされ、CartWorksはエージェンシー構築を$8,000～$40,000としています（2026年9月）。相場は重なり合っています。価格を動かすのは業者の肩書きよりも、進め方と範囲です。"
+      ],
+      "table": {
+        "caption": "採用水準別のShopify開発者ブレンド単価（Digital Heroes、2026年）",
+        "headers": ["水準", "一般的なブレンド単価", "通常の意味"],
+        "rows": [
+          [
+            "オフショアチーム",
+            "1時間あたり$25～$55",
+            "南アジアまたは東欧からの提供。明確な指示書と文書化されたQAに適している"
+          ],
+          [
+            "ニアショアチーム",
+            "1時間あたり$45～$85",
+            "ラテンアメリカまたは中央ヨーロッパ。一部タイムゾーンが重なる"
+          ],
+          [
+            "オンショアのフリーランス",
+            "1時間あたり$75～$150",
+            "米国、英国またはカナダ。直接やり取りできるが、頼れる相手は一人だけ"
+          ],
+          [
+            "米国または英国のエージェンシー",
+            "1時間あたり$125～$250",
+            "老舗エージェンシー。チーム、QA、継続性が含まれる"
           ]
         ]
       }
@@ -290,7 +332,10 @@
       "href": "https://www.shopify.com/blog/developers-for-retail-website",
       "label": "Shopify: How to build a retail website with a developer"
     },
-    { "href": "https://www.shopify.com/partners/directory", "label": "Shopify Partner Directory" },
+    {
+      "href": "https://www.shopify.com/partners/directory",
+      "label": "Shopify Partner Directory"
+    },
     {
       "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
       "label": "Shopifyヘルプセンター：コラボレーターアカウント"
@@ -298,9 +343,21 @@
     {
       "href": "https://shopify.dev/docs/api/admin-rest",
       "label": "Shopify.dev：REST Admin APIリファレンス（レガシーステータス）"
+    },
+    {
+      "label": "Digital Heroes: Best Shopify Development Companies: Cost Guide",
+      "href": "https://digitalheroesco.com/journal/best-best-shopify-development-companies-digital-heroes/"
+    },
+    {
+      "label": "AgencyPro: Shopify Agency Cost: 2026 Pricing Guide",
+      "href": "https://agencypro.app/blog/how-much-does-shopify-agency-cost"
+    },
+    {
+      "label": "CartWorks: How Much Does It Cost to Build a Shopify Store in 2026?",
+      "href": "https://cartworks.io/blogs/shopify/cost-to-build-a-shopify-store"
     }
   ],
   "title": "Shopify開発者の時間単価2026：米国のブランドが支払う金額",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }

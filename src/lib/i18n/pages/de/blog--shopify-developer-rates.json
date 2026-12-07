@@ -6,11 +6,11 @@
   "description": "Die Preise für Shopify-Entwickler hängen vom Einstellungsmodell und der Aufgabe ab. Vergleichen Sie Preise von Freelancern, Agenturen und Offshore-Teams, monatliche Retainer und wie Sie einen Entwickler prüfen.",
   "heading": "Shopify-Entwicklerpreise 2026: Was US-Marken zahlen und warum",
   "intro": "Was Shopify-Entwickler 2026 verlangen, warum die angebotenen Preise so stark variieren und wie Sie Freelancer, Agenturen und Offshore-Teams vergleichen, bevor Sie jemanden einstellen.",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "sections": [
     {
       "heading": "Wie viel verlangt ein Shopify-Entwickler pro Stunde?",
-      "definition": "Die Stundensätze für Shopify-Entwickler variieren, weil unterschiedliche Dinge verglichen werden. Stand September 2026 liegt der Medianlohn des BLS für US-Webentwickler und Digitaldesigner bei $47.85 pro Stunde (Angestelltenlohn), die von Shopify zitierten Marktplatz-Mediane reichen von etwa $15 bis $55+ pro Stunde, und Agenturen berechnen mehr, um Management, Qualitätssicherung und Kontinuität abzudecken.",
+      "definition": "Die Stundensätze für Shopify-Entwickler variieren, weil unterschiedliche Dinge verglichen werden. Stand Dezember 2026 liegt der Medianlohn des BLS für US-Webentwickler und Digitaldesigner bei $47.85 pro Stunde (Angestelltenlohn), die von Shopify zitierten Marktplatz-Mediane reichen von etwa $15 bis $55+ pro Stunde, und Agenturen berechnen mehr, um Management, Qualitätssicherung und Kontinuität abzudecken.",
       "paragraphs": [
         "Suchen Sie nach Preisen für Shopify-Entwickler, sehen Sie Spannen wie $15 bis $95 oder $25 bis $160. Beides kann stimmen, denn jede Spanne vermischt drei verschiedene Zahlen: was ein Angestellter verdient, was ein Freelancer auf einem Marktplatz verlangt und was eine Agentur abrechnet. Diese Vermischung führt dazu, dass Käufer ein Angebot über $30 mit einem über $150 vergleichen, als wären sie dieselbe Leistung.",
         "Beginnen Sie mit den Gehaltsdaten. Das [BLS Occupational Outlook Handbook](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) meldet für Mai 2025 einen Median von $99,520 pro Jahr, also $47.85 pro Stunde, für Webentwickler und Digitaldesigner zusammen. Webentwickler allein hatten einen Median von $92,650, wobei die untersten 10 Prozent unter $48,100 und die obersten 10 Prozent über $162,290 lagen.",
@@ -19,7 +19,7 @@
         "Die Stundenzahl verschleiert auch die Geschwindigkeit. Als veranschauliches Beispiel: Ein Entwickler zu $30 pro Stunde, der 20 Stunden für einen benutzerdefinierten Abschnitt braucht, kostet $600, während einer zu $90 pro Stunde, der Dutzende ähnlicher Abschnitte gebaut hat und 6 Stunden braucht, $540 kostet. Bitten Sie neben dem Satz um eine Schätzung in Stunden und vergleichen Sie die Gesamtsummen."
       ],
       "table": {
-        "caption": "Woher gängige Zahlen zu Shopify-Preisen stammen (Stand September 2026)",
+        "caption": "Woher gängige Zahlen zu Shopify-Preisen stammen (Stand Dezember 2026)",
         "headers": ["Zahl", "Was sie misst", "Quelle"],
         "rows": [
           [
@@ -81,6 +81,41 @@
             "Festangestellter Entwickler",
             "Shops mit Vollzeitbedarf an kontinuierlicher Entwicklung",
             "Volle Arbeitgeberkosten, Recruiting-Zeit und Leerlaufwochen zwischen Projekten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Wie die Tarifstufen 2026 aussehen",
+      "definition": "Die gemischten Stundensätze fallen in vier Stufen, von Offshore-Teams bis zu etablierten Agenturen in den USA und Großbritannien — und die Lücke zwischen ihnen ist die Offshore-Arbitrage.",
+      "paragraphs": [
+        "First-Party-Lieferdaten von Digital Heroes, veröffentlicht im Shopify-Kostenleitfaden 2026, ordnen die gemischten Sätze in vier Stufen ein: Offshore-Teams bei $25 bis $55 pro Stunde, Nearshore-Teams bei $45 bis $85, Onshore-Freelancer bei $75 bis $150 und etablierte Agenturen in den USA oder Großbritannien bei $125 bis $250.",
+        "Die Lücke zwischen den Stufen ist die Offshore-Arbitrage: Dieselbe erfahrene Shopify-Arbeit, die bei einer etablierten Agentur in den USA oder Großbritannien $125 bis $250 pro Stunde kostet, wird offshore für $25 bis $55 geliefert. Pixel2Tech ist ein Offshore-Studio in Lahore, seine Projekte liegen also in der Offshore-Stufe — die Ersparnis kommt aus dem Tarifunterschied, nicht aus einem kleineren Umfang. Der Stundensatz allein bepreist ein Projekt noch nicht: Fragen Sie nach den Stunden und dem Umfang hinter jeder Stundenzahl.",
+        "Für ganze Projekte statt Stundenarbeit sieht der Guide 2026 von AgencyPro die einfache Shop-Einrichtung bei $2,000–$10,000, individuelle Themes bei $10,000–$50,000+ und Plus-Projekte bei $30,000–$150,000+, während CartWorks Agentur-Projekte bei $8,000–$40,000 sieht (September 2026). Die Spannen überschneiden sich: Der Weg und der Umfang bewegen den Preis stärker als das Etikett des Anbieters."
+      ],
+      "table": {
+        "caption": "Gemischte Stundensätze von Shopify-Entwicklern nach Einstellungsstufe (Digital Heroes, 2026)",
+        "headers": ["Stufe", "Typische gemischte Rate", "Was das in der Regel bedeutet"],
+        "rows": [
+          [
+            "Offshore-Team",
+            "$25 bis $55 pro Stunde",
+            "Lieferung aus Südasien oder Osteuropa; passt zu einem klaren Briefing und schriftlichem QA"
+          ],
+          [
+            "Nearshore-Team",
+            "$45 bis $85 pro Stunde",
+            "Lateinamerika oder Mitteleuropa; teilweise Überschneidung der Zeitzonen"
+          ],
+          [
+            "Onshore-Freelancer",
+            "$75 bis $150 pro Stunde",
+            "USA, Großbritannien oder Kanada; direkter Zugang, eine einzige Fehlerquelle"
+          ],
+          [
+            "Agentur in den USA oder Großbritannien",
+            "$125 bis $250 pro Stunde",
+            "Etablierte Agentur; Team, QA und Kontinuität inklusive"
           ]
         ]
       }
@@ -226,7 +261,8 @@
     "Das US Bureau of Labor Statistics beziffert den Medianlohn für Webentwickler und Digitaldesigner im Mai 2025 auf $47.85 pro Stunde. Das verdient ein Angestellter, nicht das, was einem Kunden berechnet wird.",
     "Shopifys eigener Einstellungsleitfaden 2026, der Upwork zitiert, listet Medianpreise auf Marktplätzen von etwa $15 bis $35 pro Stunde für Front-End-Arbeit und $55+ für Full-Stack-Entwickler. Agenturen verlangen mehr, weil sie Projektmanagement, Qualitätssicherung und Kontinuität bündeln.",
     "Bepreisen Sie die Aufgabe, nicht die Stunde: Eine Änderung einer Theme-Einstellung, ein benutzerdefinierter Abschnitt, eine App-Integration, eine benutzerdefinierte App und eine Migration bringen sehr unterschiedlichen Aufwand und unterschiedliches Risiko mit sich.",
-    "Prüfen Sie vor der Einstellung die Erfahrung mit Online Store 2.0-Abschnitten, Theme App Extensions und der GraphQL Admin API, und gewähren Sie Zugang über ein Mitarbeiterkonto, niemals über Ihre eigenen Zugangsdaten."
+    "Prüfen Sie vor der Einstellung die Erfahrung mit Online Store 2.0-Abschnitten, Theme App Extensions und der GraphQL Admin API, und gewähren Sie Zugang über ein Mitarbeiterkonto, niemals über Ihre eigenen Zugangsdaten.",
+    "Die gemischten Sätze fallen in vier Stufen (Digital Heroes, 2026): Offshore $25–$55 pro Stunde, Nearshore $45–$85, Onshore-Freelancer $75–$150 und etablierte Agenturen in den USA oder Großbritannien $125–$250 — die Lücke ist die Offshore-Arbitrage, kein kleinerer Umfang."
   ],
   "faqs": [
     {
@@ -296,6 +332,18 @@
     {
       "label": "Shopify.dev — Referenz zur REST Admin API (Legacy-Status)",
       "href": "https://shopify.dev/docs/api/admin-rest"
+    },
+    {
+      "label": "Digital Heroes — Kostenleitfaden: Die besten Shopify-Entwicklungsunternehmen",
+      "href": "https://digitalheroesco.com/journal/best-best-shopify-development-companies-digital-heroes/"
+    },
+    {
+      "label": "AgencyPro — Preisführer 2026: Kosten einer Shopify-Agentur",
+      "href": "https://agencypro.app/blog/how-much-does-shopify-agency-cost"
+    },
+    {
+      "label": "CartWorks — Was kostet der Aufbau eines Shopify-Shops im Jahr 2026?",
+      "href": "https://cartworks.io/blogs/shopify/cost-to-build-a-shopify-store"
     }
   ],
   "cta": {

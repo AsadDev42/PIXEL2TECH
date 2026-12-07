@@ -45,7 +45,10 @@
       "label": "Webontwikkeling uitbesteden aan Pakistan",
       "to": "/blog/how-to-outsource-web-development"
     },
-    { "label": "Shopify-ontwikkelingsdiensten", "to": "/shopify-development-agency" }
+    {
+      "label": "Shopify-ontwikkelingsdiensten",
+      "to": "/shopify-development-agency"
+    }
   ],
   "intro": "Wat Shopify-ontwikkelaars in 2026 rekenen, waarom de opgegeven tarieven zo sterk verschillen, en hoe je freelancers, bureaus en offshore teams vergelijkt voordat je iemand inhuurt.",
   "keyTakeaways": [
@@ -53,7 +56,8 @@
     "Het Amerikaanse Bureau of Labor Statistics stelt het mediane loon van mei 2025 voor webontwikkelaars en digitale ontwerpers op $47,85 per uur. Dat is wat een werknemer verdient, niet wat een klant gefactureerd krijgt.",
     "Shopify's eigen wervingsgids uit 2026, die Upwork citeert, vermeldt mediane markttarieven van ongeveer $15 tot $35 per uur voor front-endwerk en $55+ voor full-stackontwikkelaars. Bureaus rekenen meer omdat ze projectmanagement, QA en continuïteit in het tarief bundelen.",
     "Prijs de taak, niet het uur: een wijziging van een thema-instelling, een maatwerksectie, een app-integratie, een maatwerkapp en een migratie brengen heel verschillende inspanning en risico's met zich mee.",
-    "Controleer vóór het inhuren de ervaring met Online Store 2.0-secties, theme app extensions en de GraphQL Admin API, en verleen toegang via een collaboratoraccount, nooit via je eigen login."
+    "Controleer vóór het inhuren de ervaring met Online Store 2.0-secties, theme app extensions en de GraphQL Admin API, en verleen toegang via een collaboratoraccount, nooit via je eigen login.",
+    "Gemengde tarieven vallen in vier niveaus (Digital Heroes, 2026): offshore $25–$55 per uur, nearshore $45–$85, onshore-freelancers $75–$150 en gevestigde bureaus in de VS of het VK $125–$250 — het gat is de offshore-arbitrage, geen kleinere scope."
   ],
   "keywords": [
     "shopify developer hourly rate",
@@ -69,7 +73,7 @@
   "path": "/blog/shopify-developer-rates",
   "sections": [
     {
-      "definition": "De uurtarieven van Shopify-ontwikkelaars variëren omdat mensen verschillende dingen vergelijken. Per september 2026 bedraagt het mediane BLS-loon voor Amerikaanse webontwikkelaars en digitale ontwerpers $47,85 per uur (werknemersloon), lopen de door Shopify aangehaalde marktmedianen van ongeveer $15 tot $55+ per uur, en factureren bureaus meer om management, QA en continuïteit te dekken.",
+      "definition": "De uurtarieven van Shopify-ontwikkelaars variëren omdat mensen verschillende dingen vergelijken. Per december 2026 bedraagt het mediane BLS-loon voor Amerikaanse webontwikkelaars en digitale ontwerpers $47,85 per uur (werknemersloon), lopen de door Shopify aangehaalde marktmedianen van ongeveer $15 tot $55+ per uur, en factureren bureaus meer om management, QA en continuïteit te dekken.",
       "heading": "Hoeveel rekent een Shopify-ontwikkelaar per uur?",
       "paragraphs": [
         "Zoek naar tarieven van Shopify-ontwikkelaars en je ziet bereiken als $15 tot $95, of $25 tot $160. Beide kunnen kloppen, omdat elk drie verschillende cijfers mengt: wat een werknemer betaald krijgt, wat een freelancer op een marktplaats rekent en wat een bureau factureert. Ze door elkaar halen is hoe kopers een offerte van $30 vergelijken met een offerte van $150 alsof het dezelfde dienst was.",
@@ -79,7 +83,7 @@
         "Het uurcijfer verbergt ook snelheid. Als illustratief voorbeeld: een ontwikkelaar van $30 per uur die 20 uur nodig heeft voor een maatwerksectie kost $600, terwijl iemand van $90 per uur die tientallen vergelijkbare secties heeft gebouwd en 6 uur nodig heeft $540 kost. Vraag naast het tarief om een schatting in uren en vergelijk de totalen."
       ],
       "table": {
-        "caption": "Waar veelvoorkomende Shopify-tariefcijfers vandaan komen (per september 2026)",
+        "caption": "Waar veelvoorkomende Shopify-tariefcijfers vandaan komen (per december 2026)",
         "headers": ["Cijfer", "Wat het meet", "Bron"],
         "rows": [
           [
@@ -141,6 +145,41 @@
             "Interne ontwikkelaar",
             "Winkels met fulltime, continue ontwikkelvraag",
             "Volledige werkgeverskosten, wervingstijd en lege weken tussen projecten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hoe de tariefniveaus er in 2026 uitzien",
+      "definition": "Gemengde uurtarieven vallen in vier niveaus, van offshore-teams tot gevestigde bureaus in de VS en het VK — en het gat ertussen is de offshore-arbitrage.",
+      "paragraphs": [
+        "First-party leveringsdata van Digital Heroes, gepubliceerd in hun Shopify-kostengids 2026, plaatst de gemengde tarieven in vier niveaus: offshore-teams $25–$55 per uur, nearshore-teams $45–$85, onshore-freelancers $75–$150 en gevestigde bureaus in de VS of het VK $125–$250.",
+        "Het gat tussen de niveaus is de offshore-arbitrage: hetzelfde senior Shopify-werk dat bij een gevestigd bureau in de VS of het VK $125–$250 per uur kost, wordt offshore geleverd voor $25–$55. Pixel2Tech is een offshore-studio in Lahore, dus haar projecten vallen in het offshore-niveau — de besparing komt uit het tariefverschil, niet uit een kleinere scope. Het tarief alleen prijst een project nog steeds niet: vraag naar de uren en de scope achter elk uurtarief.",
+        "Voor complete builds in plaats van uurwerk zet de gids 2026 van AgencyPro een basiswinkelopzet op $2,000–$10,000, maatwerkthema's op $10,000–$50,000+ en Plus-projecten op $30,000–$150,000+, terwijl CartWorks bureauprojecten op $8,000–$40,000 zet (september 2026). De marges overlappen: de route en de scope bewegen de prijs meer dan het label van de leverancier."
+      ],
+      "table": {
+        "caption": "Gemengde uurtarieven van Shopify-ontwikkelaars per inhuurniveau (Digital Heroes, 2026)",
+        "headers": ["Niveau", "Gebruikelijk gemengd tarief", "Wat dat meestal betekent"],
+        "rows": [
+          [
+            "Offshore-team",
+            "$25–$55 per uur",
+            "Levering vanuit Zuid-Azië of Oost-Europa; past bij een duidelijke briefing en schriftelijke QA"
+          ],
+          [
+            "Nearshore-team",
+            "$45–$85 per uur",
+            "Latijns-Amerika of Midden-Europa; gedeeltelijke overlap van tijdzones"
+          ],
+          [
+            "Onshore-freelancer",
+            "$75–$150 per uur",
+            "VS, VK of Canada; directe toegang, één enkel punt van falen"
+          ],
+          [
+            "Bureau in de VS of het VK",
+            "$125–$250 per uur",
+            "Gevestigd bureau; team, QA en continuïteit inbegrepen"
           ]
         ]
       }
@@ -298,7 +337,10 @@
       "href": "https://www.shopify.com/blog/developers-for-retail-website",
       "label": "Shopify: How to build a retail website with a developer"
     },
-    { "href": "https://www.shopify.com/partners/directory", "label": "Shopify Partner Directory" },
+    {
+      "href": "https://www.shopify.com/partners/directory",
+      "label": "Shopify Partner Directory"
+    },
     {
       "href": "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
       "label": "Shopify Helpcentrum: Collaboratoraccounts"
@@ -306,9 +348,21 @@
     {
       "href": "https://shopify.dev/docs/api/admin-rest",
       "label": "Shopify.dev: REST Admin API-referentie (legacy-status)"
+    },
+    {
+      "label": "Digital Heroes — Kostengids: De beste Shopify-ontwikkelbedrijven",
+      "href": "https://digitalheroesco.com/journal/best-best-shopify-development-companies-digital-heroes/"
+    },
+    {
+      "label": "AgencyPro — Prijsgids 2026: Kosten van een Shopify-bureau",
+      "href": "https://agencypro.app/blog/how-much-does-shopify-agency-cost"
+    },
+    {
+      "label": "CartWorks — Wat kost het om in 2026 een Shopify-webshop te bouwen?",
+      "href": "https://cartworks.io/blogs/shopify/cost-to-build-a-shopify-store"
     }
   ],
   "title": "Uurtarieven van Shopify-ontwikkelaars in 2026: wat Amerikaanse merken betalen",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }

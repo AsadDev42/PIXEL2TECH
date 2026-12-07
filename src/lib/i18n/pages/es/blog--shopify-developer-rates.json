@@ -6,11 +6,11 @@
   "description": "Las tarifas de los desarrolladores de Shopify dependen del modelo de contratación y de la tarea. Compara precios de freelancers, agencias y equipos externos, contratos de mantenimiento mensuales y cómo evaluar a un desarrollador.",
   "heading": "Tarifas de desarrolladores de Shopify en 2026: qué pagan las marcas de EE. UU. y por qué",
   "intro": "Cuánto cobran los desarrolladores de Shopify en 2026, por qué las tarifas cotizadas difieren tanto y cómo comparar freelancers, agencias y equipos externos antes de contratar.",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "sections": [
     {
       "heading": "¿Cuánto cobra un desarrollador de Shopify por hora?",
-      "definition": "Las tarifas por hora de los desarrolladores de Shopify varían porque la gente compara cosas distintas. A septiembre de 2026, el salario mediano del BLS para desarrolladores web y diseñadores digitales de EE. UU. es de $47.85 por hora (pago de empleado), las medianas de marketplaces citadas por Shopify van de unos $15 a $55+ por hora, y las agencias facturan más para cubrir gestión, control de calidad y continuidad.",
+      "definition": "Las tarifas por hora de los desarrolladores de Shopify varían porque la gente compara cosas distintas. A diciembre de 2026, el salario mediano del BLS para desarrolladores web y diseñadores digitales de EE. UU. es de $47.85 por hora (pago de empleado), las medianas de marketplaces citadas por Shopify van de unos $15 a $55+ por hora, y las agencias facturan más para cubrir gestión, control de calidad y continuidad.",
       "paragraphs": [
         "Busca tarifas de desarrolladores de Shopify y verás rangos como $15 a $95, o $25 a $160. Ambos pueden ser ciertos, porque cada uno mezcla tres cifras distintas: lo que se paga a un empleado, lo que cobra un freelancer en un marketplace y lo que factura una agencia. Mezclarlas es la forma en que los compradores terminan comparando una cotización de $30 con una de $150 como si fueran el mismo servicio.",
         "Empieza con los datos salariales. El [Manual de Perspectivas Ocupacionales del BLS](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) reporta una mediana de mayo de 2025 de $99,520 al año, o $47.85 por hora, para desarrolladores web y diseñadores digitales combinados. Solo los desarrolladores web tuvieron una mediana de $92,650, con el 10 por ciento más bajo por debajo de $48,100 y el 10 por ciento más alto por encima de $162,290.",
@@ -19,7 +19,7 @@
         "La cifra por hora también oculta la velocidad. Como ejemplo ilustrativo: un desarrollador a $30 por hora que necesita 20 horas para una sección personalizada cuesta $600, mientras que uno a $90 por hora que ha creado docenas de secciones similares y necesita 6 horas cuesta $540. Pide una estimación en horas junto con la tarifa y compara los totales."
       ],
       "table": {
-        "caption": "De dónde provienen las cifras comunes de tarifas de Shopify (a septiembre de 2026)",
+        "caption": "De dónde provienen las cifras comunes de tarifas de Shopify (a diciembre de 2026)",
         "headers": ["Cifra", "Qué mide", "Fuente"],
         "rows": [
           [
@@ -81,6 +81,41 @@
             "Desarrollador interno",
             "Tiendas con demanda de desarrollo continua a tiempo completo",
             "Costo total para el empleador, tiempo de contratación y semanas ociosas entre proyectos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo son los niveles de tarifas en 2026",
+      "definition": "Las tarifas horarias combinadas se dividen en cuatro niveles, desde equipos offshore hasta agencias consolidadas de EE. UU. y Reino Unido, y la diferencia entre ellos es el arbitraje offshore.",
+      "paragraphs": [
+        "Los datos propios de entrega de Digital Heroes, publicados en su guía de costes de Shopify de 2026, sitúan las tarifas combinadas en cuatro niveles: equipos offshore a $25–$55 la hora, equipos nearshore a $45–$85, freelancers onshore a $75–$150 y agencias consolidadas de EE. UU. o Reino Unido a $125–$250.",
+        "La diferencia entre los niveles es el arbitraje offshore: el mismo trabajo senior de Shopify que se factura a $125–$250 la hora en una agencia consolidada de EE. UU. o Reino Unido se entrega offshore a $25–$55. Pixel2Tech es un estudio offshore en Lahore, así que sus creaciones están en el nivel offshore: el ahorro proviene de la diferencia de tarifa, no de un alcance menor. La tarifa por sí sola sigue sin fijar el precio de un proyecto: pide las horas y el alcance detrás de cualquier cifra por hora.",
+        "Para creaciones completas en lugar de trabajo por horas, la guía 2026 de AgencyPro sitúa la configuración básica de una tienda en $2,000–$10,000, las creaciones de temas personalizados en $10,000–$50,000+ y las creaciones Plus en $30,000–$150,000+, mientras que CartWorks sitúa las creaciones de agencia en $8,000–$40,000 (septiembre de 2026). Los rangos se solapan: la ruta y el alcance mueven el precio más que la etiqueta del proveedor."
+      ],
+      "table": {
+        "caption": "Tarifas combinadas de desarrolladores de Shopify por nivel de contratación (Digital Heroes, 2026)",
+        "headers": ["Nivel", "Tarifa combinada habitual", "Lo que suele significar"],
+        "rows": [
+          [
+            "Equipo offshore",
+            "$25 a $55 la hora",
+            "Entrega desde el sur de Asia o Europa del Este; conviene con un encargo claro y QA por escrito"
+          ],
+          [
+            "Equipo nearshore",
+            "$45 a $85 la hora",
+            "Latinoamérica o Europa Central; solapamiento parcial de husos horarios"
+          ],
+          [
+            "Freelancer onshore",
+            "$75 a $150 la hora",
+            "EE. UU., Reino Unido o Canadá; acceso directo, un solo punto de fallo"
+          ],
+          [
+            "Agencia de EE. UU. o Reino Unido",
+            "$125 a $250 la hora",
+            "Agencia consolidada; equipo, QA y continuidad incluidos"
           ]
         ]
       }
@@ -226,7 +261,8 @@
     "La Oficina de Estadísticas Laborales de EE. UU. sitúa el salario mediano de mayo de 2025 para desarrolladores web y diseñadores digitales en $47.85 por hora. Eso es lo que gana un empleado, no lo que se factura a un cliente.",
     "La propia guía de contratación de 2026 de Shopify, que cita a Upwork, lista tarifas medianas de marketplace de unos $15 a $35 por hora para trabajo front-end y $55+ para desarrolladores full-stack. Las agencias cobran más porque incluyen gestión de proyecto, control de calidad y continuidad.",
     "Pon precio a la tarea, no a la hora: un cambio de ajuste del tema, una sección personalizada, una integración de app, una app personalizada y una migración conllevan un esfuerzo y un riesgo muy distintos.",
-    "Antes de contratar, comprueba la experiencia con secciones de Online Store 2.0, extensiones de app para temas y la GraphQL Admin API, y concede acceso mediante una cuenta de colaborador, nunca con tus propias credenciales."
+    "Antes de contratar, comprueba la experiencia con secciones de Online Store 2.0, extensiones de app para temas y la GraphQL Admin API, y concede acceso mediante una cuenta de colaborador, nunca con tus propias credenciales.",
+    "Las tarifas combinadas se dividen en cuatro niveles (Digital Heroes, 2026): offshore $25–$55 la hora, nearshore $45–$85, freelancers onshore $75–$150 y agencias consolidadas de EE. UU. o Reino Unido $125–$250; la diferencia es el arbitraje offshore, no un alcance menor."
   ],
   "faqs": [
     {
@@ -296,6 +332,18 @@
     {
       "label": "Shopify.dev — Referencia de la REST Admin API (estado heredado)",
       "href": "https://shopify.dev/docs/api/admin-rest"
+    },
+    {
+      "label": "Digital Heroes: guía de costes de las mejores empresas de desarrollo de Shopify",
+      "href": "https://digitalheroesco.com/journal/best-best-shopify-development-companies-digital-heroes/"
+    },
+    {
+      "label": "AgencyPro: guía de precios 2026 sobre el coste de una agencia Shopify",
+      "href": "https://agencypro.app/blog/how-much-does-shopify-agency-cost"
+    },
+    {
+      "label": "CartWorks: ¿cuánto cuesta crear una tienda Shopify en 2026?",
+      "href": "https://cartworks.io/blogs/shopify/cost-to-build-a-shopify-store"
     }
   ],
   "cta": {

@@ -6,11 +6,11 @@
   "description": "Le tariffe degli sviluppatori Shopify dipendono dal modello di assunzione e dal compito. Confronta i prezzi di freelancer, agenzie e team offshore, i contratti di manutenzione mensili e come valutare uno sviluppatore.",
   "heading": "Tariffe degli sviluppatori Shopify nel 2026: cosa pagano i marchi USA e perché",
   "intro": "Quanto chiedono gli sviluppatori Shopify nel 2026, perché le tariffe quotate differiscono così tanto e come confrontare freelancer, agenzie e team offshore prima di assumere.",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "sections": [
     {
       "heading": "Quanto chiede uno sviluppatore Shopify all'ora?",
-      "definition": "Le tariffe orarie degli sviluppatori Shopify variano perché le persone confrontano cose diverse. A settembre 2026, il salario mediano del BLS per sviluppatori web e designer digitali negli USA è di $47.85 all'ora (retribuzione da dipendente), le mediane dei marketplace citate da Shopify vanno da circa $15 a $55+ all'ora, e le agenzie fatturano di più per coprire gestione, controllo qualità e continuità.",
+      "definition": "Le tariffe orarie degli sviluppatori Shopify variano perché le persone confrontano cose diverse. A dicembre 2026, il salario mediano del BLS per sviluppatori web e designer digitali negli USA è di $47.85 all'ora (retribuzione da dipendente), le mediane dei marketplace citate da Shopify vanno da circa $15 a $55+ all'ora, e le agenzie fatturano di più per coprire gestione, controllo qualità e continuità.",
       "paragraphs": [
         "Cerca le tariffe degli sviluppatori Shopify e vedrai intervalli come $15-$95, oppure $25-$160. Entrambi possono essere veri, perché ciascuno mescola tre cifre diverse: quanto viene pagato un dipendente, quanto chiede un freelancer su un marketplace e quanto fattura un'agenzia. Mescolarle è il modo in cui gli acquirenti finiscono per confrontare un preventivo da $30 con uno da $150 come se fossero lo stesso servizio.",
         "Parti dai dati salariali. Il [Manuale delle Prospettive Occupazionali del BLS](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) riporta una mediana di maggio 2025 di $99,520 all'anno, ovvero $47.85 all'ora, per sviluppatori web e designer digitali combinati. I soli sviluppatori web avevano una mediana di $92,650, con il 10 per cento più basso sotto $48,100 e il 10 per cento più alto sopra $162,290.",
@@ -19,7 +19,7 @@
         "La cifra oraria nasconde anche la velocità. Come esempio illustrativo: uno sviluppatore a $30 all'ora che impiega 20 ore per una sezione personalizzata costa $600, mentre uno a $90 all'ora che ha costruito decine di sezioni simili e impiega 6 ore costa $540. Chiedi una stima in ore insieme alla tariffa e confronta i totali."
       ],
       "table": {
-        "caption": "Da dove provengono le cifre comuni sulle tariffe Shopify (a settembre 2026)",
+        "caption": "Da dove provengono le cifre comuni sulle tariffe Shopify (a dicembre 2026)",
         "headers": ["Cifra", "Cosa misura", "Fonte"],
         "rows": [
           [
@@ -81,6 +81,41 @@
             "Sviluppatore interno",
             "Negozi con domanda di sviluppo continua a tempo pieno",
             "Costo totale per il datore di lavoro, tempi di reclutamento e settimane di inattività tra i progetti"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Come sono i livelli tariffari nel 2026",
+      "definition": "Le tariffe orarie miste si dividono in quattro livelli, dai team offshore alle agenzie consolidate di Stati Uniti e Regno Unito, e il divario tra loro è l'arbitraggio offshore.",
+      "paragraphs": [
+        "I dati di consegna diretti di Digital Heroes, pubblicati nella sua guida ai costi Shopify 2026, collocano le tariffe miste in quattro livelli: team offshore a $25–$55 l'ora, team nearshore a $45–$85, freelancer onshore a $75–$150 e agenzie consolidate di Stati Uniti o Regno Unito a $125–$250.",
+        "Il divario tra i livelli è l'arbitraggio offshore: lo stesso lavoro Shopify senior che in un'agenzia consolidata di Stati Uniti o Regno Unito si fattura $125–$250 l'ora viene consegnato offshore a $25–$55. Pixel2Tech è uno studio offshore a Lahore, quindi le sue creazioni rientrano nel livello offshore — il risparmio deriva dalla differenza di tariffa, non da un ambito ridotto. La tariffa da sola non fissa ancora il prezzo di un progetto: chiedete le ore e l'ambito dietro qualsiasi cifra oraria.",
+        "Per creazioni complete anziché lavoro orario, la guida 2026 di AgencyPro colloca la configurazione base di un negozio a $2,000–$10,000, la creazione di temi personalizzati a $10,000–$50,000+ e i progetti Plus a $30,000–$150,000+, mentre CartWorks colloca le creazioni di agenzia a $8,000–$40,000 (settembre 2026). Gli intervalli si sovrappongono: il percorso e l'ambito muovono il prezzo più dell'etichetta del fornitore."
+      ],
+      "table": {
+        "caption": "Tariffe miste degli sviluppatori Shopify per livello di assunzione (Digital Heroes, 2026)",
+        "headers": ["Livello", "Tariffa mista tipica", "Cosa significa di solito"],
+        "rows": [
+          [
+            "Team offshore",
+            "$25–$55 l'ora",
+            "Consegna da Sud-est asiatico o Europa dell'Est; adatto con un brief chiaro e QA scritta"
+          ],
+          [
+            "Team nearshore",
+            "$45–$85 l'ora",
+            "America Latina o Europa centrale; sovrapposizione parziale dei fusi orari"
+          ],
+          [
+            "Freelancer onshore",
+            "$75–$150 l'ora",
+            "Stati Uniti, Regno Unito o Canada; accesso diretto, unico punto critico"
+          ],
+          [
+            "Agenzia di Stati Uniti o Regno Unito",
+            "$125–$250 l'ora",
+            "Agenzia consolidata; team, QA e continuità inclusi"
           ]
         ]
       }
@@ -226,7 +261,8 @@
     "Il Bureau of Labor Statistics degli USA colloca il salario mediano di maggio 2025 per sviluppatori web e designer digitali a $47.85 all'ora. È ciò che guadagna un dipendente, non ciò che viene fatturato a un cliente.",
     "La guida all'assunzione 2026 di Shopify stessa, che cita Upwork, elenca tariffe mediane sui marketplace di circa $15-$35 all'ora per il lavoro front-end e $55+ per gli sviluppatori full-stack. Le agenzie chiedono di più perché includono gestione del progetto, controllo qualità e continuità.",
     "Dai un prezzo al compito, non all'ora: una modifica a un'impostazione del tema, una sezione personalizzata, un'integrazione di app, un'app personalizzata e una migrazione comportano sforzo e rischio molto diversi.",
-    "Prima di assumere, verifica l'esperienza con sezioni Online Store 2.0, estensioni app per temi e GraphQL Admin API, e concedi l'accesso tramite un account collaboratore, mai con le tue credenziali."
+    "Prima di assumere, verifica l'esperienza con sezioni Online Store 2.0, estensioni app per temi e GraphQL Admin API, e concedi l'accesso tramite un account collaboratore, mai con le tue credenziali.",
+    "Le tariffe miste si dividono in quattro livelli (Digital Heroes, 2026): offshore $25–$55 l'ora, nearshore $45–$85, freelancer onshore $75–$150 e agenzie consolidate di Stati Uniti o Regno Unito $125–$250 — il divario è l'arbitraggio offshore, non un ambito ridotto."
   ],
   "faqs": [
     {
@@ -296,6 +332,18 @@
     {
       "label": "Shopify.dev — Riferimento REST Admin API (stato legacy)",
       "href": "https://shopify.dev/docs/api/admin-rest"
+    },
+    {
+      "label": "Digital Heroes — Guida ai costi: le migliori aziende di sviluppo Shopify",
+      "href": "https://digitalheroesco.com/journal/best-best-shopify-development-companies-digital-heroes/"
+    },
+    {
+      "label": "AgencyPro — Guida ai prezzi 2026: il costo di un'agenzia Shopify",
+      "href": "https://agencypro.app/blog/how-much-does-shopify-agency-cost"
+    },
+    {
+      "label": "CartWorks — Quanto costa creare un negozio Shopify nel 2026?",
+      "href": "https://cartworks.io/blogs/shopify/cost-to-build-a-shopify-store"
     }
   ],
   "cta": {
