@@ -213,6 +213,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           foundingDate: STATS.foundingYear,
           founder: TEAM.filter((m) => m.founder).map((m) => ({
             "@type": "Person",
+            "@id": `${SITE.url}${m.profile}#person`,
             name: m.name,
             jobTitle: m.role,
             url: `${SITE.url}${m.profile}`,
