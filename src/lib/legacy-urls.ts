@@ -470,8 +470,14 @@ export function classifyLegacyPath(rawPath: string): LegacyVerdict | null {
   return null;
 }
 
+/** Returns only explicitly mapped legacy aliases with known equivalents. */
+export function exactLegacyRedirectTarget(rawPath: string): string | undefined {
+  const path = normalizePath(rawPath);
+  return Object.hasOwn(REDIRECT_MAP, path) ? REDIRECT_MAP[path] : undefined;
+}
+
 function classifyNormalized(path: string, first: string): LegacyVerdict | null {
-  const mapped = REDIRECT_MAP[path];
+  const mapped = exactLegacyRedirectTarget(path);
   if (mapped) return { type: "redirect", target: mapped };
 
   if (GONE_EXACT.has(path)) return { type: "gone" };
