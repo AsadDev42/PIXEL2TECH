@@ -1,9 +1,9 @@
 /** Short visible introductions. Detailed scope and search metadata live in the service catalogue. */
 export const SERVICE_HERO_COPY: Record<string, { title: string; intro: string }> = {
   "branding-and-design": {
-    title: "Branding and design agency for a consistent identity",
+    title: "Brand identity design for startups and small businesses",
     intro:
-      "Bring your logo, colors and everyday materials into one visual system, with clear guidelines and usable files.",
+      "Get a logo, color palette and typography that work together, plus clear brand guidelines your team can use on your website, social channels and print.",
   },
   "website-development": {
     title: "Website design agency for your next launch",

@@ -44,7 +44,7 @@ export const Route = createFileRoute("/wedding-video-editing-services")({
     const head = businessHead(
       PATH,
       "Wedding Video Editing Services for Videographers",
-      "Wedding film editing services for videographers and couples: highlights, ceremony edits and vertical reels from your footage. Request a fixed quote.",
+      "White-label wedding video editing for videographers, plus edits for couples with raw footage. Get a quote for highlight films, ceremony edits or vertical reels.",
     );
     return { ...head, scripts: [...head.scripts, faqJsonLd(FAQS)] };
   },
@@ -104,8 +104,8 @@ function WeddingVideoEditingServices() {
           heading="Who we edit wedding videos for"
           items={[
             {
-              title: "Wedding videographers",
-              body: "Outsource the editing so you can shoot more weddings. We edit to your style reference and you deliver the films under your own name.",
+              title: "White-label editing for wedding studios",
+              body: "Tell us what makes your films yours: how you open the story, which moments must stay in and how you handle color and sound. We edit to your brief. You review the cut and deliver the film under your studio name. If we have not worked together before, ask for a quote for a paid test edit.",
             },
             {
               title: "Couples with raw footage",
@@ -148,6 +148,11 @@ function WeddingVideoEditingServices() {
               href: "/outsource-video-editing",
               title: "Outsource video editing",
               desc: "Editing capacity for videographers, creators and agencies.",
+            },
+            {
+              href: "/blog/wedding-video-editing-outsourcing-europe",
+              title: "Wedding editing outsourcing guide for European videographers",
+              desc: "Plan the footage handoff, document your style and decide what to review in a paid test edit.",
             },
             {
               href: "/blog/how-to-brief-a-video-editor-first-cut",
