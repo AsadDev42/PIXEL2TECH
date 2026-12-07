@@ -1,8 +1,13 @@
 import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/react-start";
 
 import { renderErrorPage } from "./lib/error-page";
-import { classifyLegacyPath, legacyAssetTarget, renderGonePage } from "./lib/legacy-urls";
-import { getLocale, hasLocalizedPage, splitLocalePath } from "./lib/i18n";
+import {
+  classifyLegacyPath,
+  exactLegacyRedirectTarget,
+  legacyAssetTarget,
+  renderGonePage,
+} from "./lib/legacy-urls";
+import { getLocale, hasLocalizedPage, localizedPath, splitLocalePath } from "./lib/i18n";
 
 const errorMiddleware = createMiddleware().server(async ({ next }) => {
   try {
@@ -81,9 +86,16 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
   if (locale && locale.code !== "en") {
     const rest = `/${url.pathname.split("/").slice(2).join("/")}`.replace(/\/$/, "") || "/";
     if (!hasLocalizedPage(locale, rest)) {
+      // Keep the requested language when a known legacy alias has a translated
+      // equivalent. Don't apply broad legacy guesses to translated URLs.
+      const equivalent = exactLegacyRedirectTarget(rest);
+      const target =
+        equivalent && hasLocalizedPage(locale, equivalent)
+          ? localizedPath(locale, equivalent)
+          : rest;
       return new Response(null, {
         status: 301,
-        headers: { location: rest + url.search, "cache-control": "public, max-age=3600" },
+        headers: { location: target + url.search, "cache-control": "public, max-age=3600" },
       });
     }
   }
