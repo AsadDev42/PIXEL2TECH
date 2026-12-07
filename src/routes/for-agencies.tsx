@@ -8,15 +8,15 @@ export const Route = createFileRoute("/for-agencies")({
   head: () =>
     businessHead(
       "/for-agencies",
-      "White-label design & development for agencies",
-      "An in-house production partner for agency website builds, Shopify stores, design and video. See how briefs, reviews and handovers work with Pixel2Tech.",
+      "White-label partner for digital agencies",
+      "White-label production for agencies: websites, Shopify stores, design and video, delivered under your agency's name. See how briefs, reviews and handovers work.",
     ),
   component: () => (
     <BusinessLanding
       polished
       eyebrow="For agencies"
-      title="White-label production for your agency"
-      intro="Your agency owns the client relationship. Our team handles the agreed design, website or video work, with clear review points and handover."
+      title="White-label production under your agency's name"
+      intro="Your agency keeps the client relationship. Our team delivers the agreed design, website or video work under your name, with clear review points and handover."
       capabilities={[
         {
           title: "Website and store production",
@@ -24,14 +24,14 @@ export const Route = createFileRoute("/for-agencies")({
         },
         {
           title: "Brand and campaign design",
-          body: "Give us the brand guidelines and required formats. We develop layouts, social creatives and campaign assets that belong to the same visual system.",
+          body: "Give us the brand guidelines and required formats. We develop layouts, social creatives and campaign assets that all follow the same visual system.",
         },
         {
           title: "Video editing and motion",
           body: "Supply the footage, references and delivery formats. We edit the story, captions, graphics and versions agreed for each channel.",
         },
         {
-          title: "A defined part of your workflow",
+          title: "A clear role in your workflow",
           body: "Use us for a complete build or a clearly scoped production task. Share your review process so feedback reaches the right person and version.",
         },
       ]}
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/for-agencies")({
           items={[
             {
               title: "Your design is approved, but development is waiting",
-              body: "We review the files, required pages and functionality, then scope the build. Your team can keep directing the account while production moves forward.",
+              body: "We review the files, required pages and functionality, then scope the build. Your team keeps directing the client relationship while production moves forward.",
             },
             {
               title: "Campaign deadlines have filled your team's capacity",
@@ -169,7 +169,7 @@ export const Route = createFileRoute("/for-agencies")({
           ]}
         />
         <ProjectNextStep
-          title="Have a brief that needs a production team?"
+          title="Have a brief that needs a production partner?"
           body="Share the work you want us to own. We will review the requirements, flag missing inputs and discuss a scope your agency can plan around."
           source="agencies-next-step"
           label="Discuss an agency brief"
