@@ -17,6 +17,7 @@ import { Route as BlogSitemapDotxmlRouteImport } from './routes/blog-sitemap[.]x
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaviconDoticoRouteImport } from './routes/favicon[.]ico'
+import { Route as FeedDotxmlRouteImport } from './routes/feed[.]xml'
 import { Route as ForAgenciesRouteImport } from './routes/for-agencies'
 import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as HelpCenterRouteImport } from './routes/help-center'
@@ -54,6 +55,10 @@ import { Route as WeddingVideoEditingServicesRouteImport } from './routes/weddin
 import { Route as WhatsNewRouteImport } from './routes/whats-new'
 import { Route as WhiteLabelWebDevelopmentRouteImport } from './routes/white-label-web-development'
 import { Route as WpSitemapDotxmlRouteImport } from './routes/wp-sitemap[.]xml'
+import { Route as DotwellKnownAiDottxtRouteImport } from './routes/[.]well-known/ai[.]txt'
+import { Route as AiFaqDotjsonRouteImport } from './routes/ai/faq[.]json'
+import { Route as AiServiceDotjsonRouteImport } from './routes/ai/service[.]json'
+import { Route as AiSummaryDotjsonRouteImport } from './routes/ai/summary[.]json'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as IndustriesIndexRouteImport } from './routes/industries.index'
@@ -101,6 +106,11 @@ const ContactRoute = ContactRouteImport.update({
 const FaviconDoticoRoute = FaviconDoticoRouteImport.update({
   id: '/favicon.ico',
   path: '/favicon.ico',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FeedDotxmlRoute = FeedDotxmlRouteImport.update({
+  id: '/feed.xml',
+  path: '/feed.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForAgenciesRoute = ForAgenciesRouteImport.update({
@@ -291,6 +301,26 @@ const WpSitemapDotxmlRoute = WpSitemapDotxmlRouteImport.update({
   path: '/wp-sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DotwellKnownAiDottxtRoute = DotwellKnownAiDottxtRouteImport.update({
+  id: '/.well-known/ai.txt',
+  path: '/.well-known/ai.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiFaqDotjsonRoute = AiFaqDotjsonRouteImport.update({
+  id: '/ai/faq.json',
+  path: '/ai/faq.json',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiServiceDotjsonRoute = AiServiceDotjsonRouteImport.update({
+  id: '/ai/service.json',
+  path: '/ai/service.json',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiSummaryDotjsonRoute = AiSummaryDotjsonRouteImport.update({
+  id: '/ai/summary.json',
+  path: '/ai/summary.json',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
   id: '/blog/',
   path: '/blog/',
@@ -342,6 +372,7 @@ export interface FileRoutesByFullPath {
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/favicon.ico': typeof FaviconDoticoRoute
+  '/feed.xml': typeof FeedDotxmlRoute
   '/for-agencies': typeof ForAgenciesRoute
   '/guides': typeof GuidesRoute
   '/help-center': typeof HelpCenterRoute
@@ -379,6 +410,10 @@ export interface FileRoutesByFullPath {
   '/whats-new': typeof WhatsNewRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
+  '/.well-known/ai.txt': typeof DotwellKnownAiDottxtRoute
+  '/ai/faq.json': typeof AiFaqDotjsonRoute
+  '/ai/service.json': typeof AiServiceDotjsonRoute
+  '/ai/summary.json': typeof AiSummaryDotjsonRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/industries/$slug': typeof IndustriesSlugRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
@@ -397,6 +432,7 @@ export interface FileRoutesByTo {
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/favicon.ico': typeof FaviconDoticoRoute
+  '/feed.xml': typeof FeedDotxmlRoute
   '/for-agencies': typeof ForAgenciesRoute
   '/guides': typeof GuidesRoute
   '/help-center': typeof HelpCenterRoute
@@ -434,6 +470,10 @@ export interface FileRoutesByTo {
   '/whats-new': typeof WhatsNewRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
+  '/.well-known/ai.txt': typeof DotwellKnownAiDottxtRoute
+  '/ai/faq.json': typeof AiFaqDotjsonRoute
+  '/ai/service.json': typeof AiServiceDotjsonRoute
+  '/ai/summary.json': typeof AiSummaryDotjsonRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/industries/$slug': typeof IndustriesSlugRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
@@ -453,6 +493,7 @@ export interface FileRoutesById {
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/favicon.ico': typeof FaviconDoticoRoute
+  '/feed.xml': typeof FeedDotxmlRoute
   '/for-agencies': typeof ForAgenciesRoute
   '/guides': typeof GuidesRoute
   '/help-center': typeof HelpCenterRoute
@@ -490,6 +531,10 @@ export interface FileRoutesById {
   '/whats-new': typeof WhatsNewRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
+  '/.well-known/ai.txt': typeof DotwellKnownAiDottxtRoute
+  '/ai/faq.json': typeof AiFaqDotjsonRoute
+  '/ai/service.json': typeof AiServiceDotjsonRoute
+  '/ai/summary.json': typeof AiSummaryDotjsonRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/industries/$slug': typeof IndustriesSlugRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
@@ -510,6 +555,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/contact'
     | '/favicon.ico'
+    | '/feed.xml'
     | '/for-agencies'
     | '/guides'
     | '/help-center'
@@ -547,6 +593,10 @@ export interface FileRouteTypes {
     | '/whats-new'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
+    | '/.well-known/ai.txt'
+    | '/ai/faq.json'
+    | '/ai/service.json'
+    | '/ai/summary.json'
     | '/blog/$slug'
     | '/industries/$slug'
     | '/portfolio/$slug'
@@ -565,6 +615,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/contact'
     | '/favicon.ico'
+    | '/feed.xml'
     | '/for-agencies'
     | '/guides'
     | '/help-center'
@@ -602,6 +653,10 @@ export interface FileRouteTypes {
     | '/whats-new'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
+    | '/.well-known/ai.txt'
+    | '/ai/faq.json'
+    | '/ai/service.json'
+    | '/ai/summary.json'
     | '/blog/$slug'
     | '/industries/$slug'
     | '/portfolio/$slug'
@@ -620,6 +675,7 @@ export interface FileRouteTypes {
     | '/careers'
     | '/contact'
     | '/favicon.ico'
+    | '/feed.xml'
     | '/for-agencies'
     | '/guides'
     | '/help-center'
@@ -657,6 +713,10 @@ export interface FileRouteTypes {
     | '/whats-new'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
+    | '/.well-known/ai.txt'
+    | '/ai/faq.json'
+    | '/ai/service.json'
+    | '/ai/summary.json'
     | '/blog/$slug'
     | '/industries/$slug'
     | '/portfolio/$slug'
@@ -676,6 +736,7 @@ export interface RootRouteChildren {
   CareersRoute: typeof CareersRoute
   ContactRoute: typeof ContactRoute
   FaviconDoticoRoute: typeof FaviconDoticoRoute
+  FeedDotxmlRoute: typeof FeedDotxmlRoute
   ForAgenciesRoute: typeof ForAgenciesRoute
   GuidesRoute: typeof GuidesRoute
   HelpCenterRoute: typeof HelpCenterRoute
@@ -713,6 +774,10 @@ export interface RootRouteChildren {
   WhatsNewRoute: typeof WhatsNewRoute
   WhiteLabelWebDevelopmentRoute: typeof WhiteLabelWebDevelopmentRoute
   WpSitemapDotxmlRoute: typeof WpSitemapDotxmlRoute
+  DotwellKnownAiDottxtRoute: typeof DotwellKnownAiDottxtRoute
+  AiFaqDotjsonRoute: typeof AiFaqDotjsonRoute
+  AiServiceDotjsonRoute: typeof AiServiceDotjsonRoute
+  AiSummaryDotjsonRoute: typeof AiSummaryDotjsonRoute
   BlogSlugRoute: typeof BlogSlugRoute
   IndustriesSlugRoute: typeof IndustriesSlugRoute
   PortfolioSlugRoute: typeof PortfolioSlugRoute
@@ -779,6 +844,13 @@ declare module '@tanstack/react-router' {
       path: '/favicon.ico'
       fullPath: '/favicon.ico'
       preLoaderRoute: typeof FaviconDoticoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/feed.xml': {
+      id: '/feed.xml'
+      path: '/feed.xml'
+      fullPath: '/feed.xml'
+      preLoaderRoute: typeof FeedDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/for-agencies': {
@@ -1040,6 +1112,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WpSitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/.well-known/ai.txt': {
+      id: '/.well-known/ai.txt'
+      path: '/.well-known/ai.txt'
+      fullPath: '/.well-known/ai.txt'
+      preLoaderRoute: typeof DotwellKnownAiDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai/faq.json': {
+      id: '/ai/faq.json'
+      path: '/ai/faq.json'
+      fullPath: '/ai/faq.json'
+      preLoaderRoute: typeof AiFaqDotjsonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai/service.json': {
+      id: '/ai/service.json'
+      path: '/ai/service.json'
+      fullPath: '/ai/service.json'
+      preLoaderRoute: typeof AiServiceDotjsonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai/summary.json': {
+      id: '/ai/summary.json'
+      path: '/ai/summary.json'
+      fullPath: '/ai/summary.json'
+      preLoaderRoute: typeof AiSummaryDotjsonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/': {
       id: '/blog/'
       path: '/blog'
@@ -1108,6 +1208,7 @@ const rootRouteChildren: RootRouteChildren = {
   CareersRoute: CareersRoute,
   ContactRoute: ContactRoute,
   FaviconDoticoRoute: FaviconDoticoRoute,
+  FeedDotxmlRoute: FeedDotxmlRoute,
   ForAgenciesRoute: ForAgenciesRoute,
   GuidesRoute: GuidesRoute,
   HelpCenterRoute: HelpCenterRoute,
@@ -1145,6 +1246,10 @@ const rootRouteChildren: RootRouteChildren = {
   WhatsNewRoute: WhatsNewRoute,
   WhiteLabelWebDevelopmentRoute: WhiteLabelWebDevelopmentRoute,
   WpSitemapDotxmlRoute: WpSitemapDotxmlRoute,
+  DotwellKnownAiDottxtRoute: DotwellKnownAiDottxtRoute,
+  AiFaqDotjsonRoute: AiFaqDotjsonRoute,
+  AiServiceDotjsonRoute: AiServiceDotjsonRoute,
+  AiSummaryDotjsonRoute: AiSummaryDotjsonRoute,
   BlogSlugRoute: BlogSlugRoute,
   IndustriesSlugRoute: IndustriesSlugRoute,
   PortfolioSlugRoute: PortfolioSlugRoute,

@@ -27,7 +27,8 @@ export interface SitemapEntry {
  * use "now": a lastmod that changes on every request teaches Google to ignore it.
  */
 export const STATIC_LASTMOD: Record<string, string> = {
-  "/": "2026-11-13",
+  // Homepage copy changed 2026-12-07 (hero subhead wording pass, live).
+  "/": "2026-12-07",
   "/about": "2026-11-12",
   "/asad-farooq": "2026-11-15",
   "/saad": "2026-10-27",

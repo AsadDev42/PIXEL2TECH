@@ -163,6 +163,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
+      // The blog's RSS feed (src/routes/feed[.]xml.ts), advertised on every
+      // page so feed readers and AI crawlers can find it from any entry point.
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: `${SITE.name} Blog`,
+        href: `${SITE.url}/feed.xml`,
+      },
       { rel: "preconnect", href: "https://images.unsplash.com", crossOrigin: "anonymous" },
       // Self-hosted fonts (see src/styles.css): preload the two latin files every page uses.
       {

@@ -8,7 +8,9 @@ import { LoopSlider } from "@/components/loop-slider";
 import { AutoVideo } from "@/components/auto-video";
 import { BookCallButton } from "@/components/book-call-button";
 import { ContactForm } from "@/components/contact-form";
-import { Faq, faqJsonLd, type FaqItem } from "@/components/faq";
+import { Faq, faqJsonLd } from "@/components/faq";
+import { HOME_FAQS } from "@/lib/home-faqs";
+import { STATIC_LASTMOD } from "@/lib/sitemap-data";
 import { ResponsiveImage } from "@/components/responsive-image";
 import { TeamSlider } from "@/components/team-slider";
 import { StudioCommitments } from "@/components/studio-commitments";
@@ -67,32 +69,8 @@ const DESCRIPTION =
 
 const HERO_TILE_SIZES = "(max-width: 479px) 30vw, (max-width: 767px) 144px, 170px";
 
-const HOME_FAQS: FaqItem[] = [
-  {
-    q: "What services does Pixel2Tech offer?",
-    a: "Branding and design, website development, WordPress and Shopify stores, custom platforms and apps, automation and CRM, AI solutions, SEO, social media and email, and video editing and ads. All of it is done in-house.",
-  },
-  {
-    q: "How long does a typical project take?",
-    a: "Branding takes 2–3 weeks, websites 3–6 weeks, and custom software depends on scope. We share a clear timeline before starting.",
-  },
-  {
-    q: "How much does a project cost?",
-    a: "It depends on scope, but most projects start from a fixed package we agree on upfront. Book a free strategy call and we'll give you a clear quote.",
-  },
-  {
-    q: "Do you work with international clients?",
-    a: "Yes. We work with clients worldwide, including the US, UK, Canada and Europe, from our studio in Lahore, Pakistan, over email, WhatsApp and Google Meet, with a fixed written quote before we start.",
-  },
-  {
-    q: "Can you handle both design and development?",
-    a: "Yes. Design, development, content, and deployment all happen in-house, so there are no hand-offs between vendors.",
-  },
-  {
-    q: "What happens after I book a strategy call?",
-    a: "We discuss your goals on a 30-minute call, send a proposal with scope and timeline, and start once you approve.",
-  },
-];
+// The FAQ set lives in src/lib/home-faqs.ts: the homepage renders it, and
+// /ai/faq.json mirrors it for AI answer engines — one source, no drift.
 
 export const Route = createFileRoute("/")({
   component: HomePage,
@@ -128,6 +106,23 @@ export const Route = createFileRoute("/")({
     ],
     scripts: [
       faqJsonLd(HOME_FAQS),
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": `${SITE.url}/#webpage`,
+          url: `${SITE.url}/`,
+          name: TITLE,
+          description: DESCRIPTION,
+          inLanguage: "en",
+          // The homepage's last significant content change — the same date
+          // the sitemap advertises for "/" (STATIC_LASTMOD in sitemap-data).
+          dateModified: STATIC_LASTMOD["/"],
+          isPartOf: { "@id": `${SITE.url}/#website` },
+          about: { "@id": `${SITE.url}/#organization` },
+        }),
+      },
       {
         type: "application/ld+json",
         children: JSON.stringify({
