@@ -86,12 +86,12 @@ const post = {
     {
       heading: "Shopify plans are a running cost, not the build",
       body: [
-        "The Shopify plan is the subscription that keeps the store online, and it is charged separately from the build. According to the Shopify pricing page, checked on 6 November 2026, the Basic plan costs $19 per month when billed yearly, or $25 per month when billed monthly. The Grow plan costs $49 per month billed yearly, or $65 monthly, and the Advanced plan costs $299 billed yearly, or $399 monthly. Shopify Plus starts from $2,300 per month. A developer who folds the plan fee into the build price without saying so is making the build look more expensive than it is.",
+        "The Shopify plan is the subscription that keeps the store online, and it is charged separately from the build. According to the Shopify pricing page, checked in December 2026, the Basic plan costs $19 per month when billed yearly, or $25 per month when billed monthly. The Grow plan costs $49 per month billed yearly, or $65 monthly, and the Advanced plan costs $299 billed yearly, or $399 monthly. Shopify Plus starts from $2,300 per month. A developer who folds the plan fee into the build price without saying so is making the build look more expensive than it is.",
         "The plan also affects the build in a practical way. A store on Basic has fewer staff accounts and simpler reporting than a store on Advanced, so some features must be built with apps instead. A Plus store unlocks checkout customisation and wholesale features that change what the build includes. Choose the plan after the scope is clear, not before, and keep it on its own line in the budget.",
         "Plan fees are the largest part of the running cost, and they are covered in detail in our companion guide to [Shopify store running costs](/blog/shopify-store-cost). The rest of this guide stays with the build: the one-off work you pay for before the store opens.",
       ],
       table: {
-        caption: "Shopify plan fees (Shopify pricing page, checked 6 November 2026)",
+        caption: "Shopify plan fees (Shopify pricing page, checked December 2026)",
         headers: [
           "Plan",
           "Monthly price, billed yearly",
@@ -116,7 +116,7 @@ const post = {
         {
           heading: "Hiring an agency",
           body: [
-            "Published agency build ranges run from $8,000 to $50,000 or more, according to ECOSIRE in September 2026, and Dynamic Dreamz puts mid-market custom builds at $5,000–$15,000 and Plus builds at $15,000–$80,000, in figures published in July 2026. Agencies bill roughly $50–$199 per hour, according to DEV.to, and smaller e-commerce firms bill roughly $24–$49 per hour. An agency suits a store that needs design, development, migration and launch managed as one project, with a team behind it.",
+            "Published agency build ranges run from $8,000 to $50,000 or more, according to ECOSIRE in September 2026, and Dynamic Dreamz puts mid-market custom builds at $5,000–$15,000 and Plus builds at $15,000–$80,000, in figures published in July 2026. Agencies bill roughly $50–$199 per hour, according to DEV.to, and smaller e-commerce firms bill roughly $24–$49 per hour. An agency suits a store that needs design, development, migration and launch managed as one project, with a team behind it. Two more 2026 guides agree with these ranges: AgencyPro puts basic store setup at $2,000–$10,000, custom-theme builds at $10,000–$50,000+ and Plus builds at $30,000–$150,000+, and CartWorks puts agency builds at $8,000–$40,000 (September 2026). The widest spread is at the Plus end, where enterprise scope varies most — a standard Plus build starts around $30,000, while headless or ERP-integrated enterprise builds run past $100,000.",
             "Some agencies also charge a monthly retainer after launch. A Sōvyn roundup from 2026 found starting monthly retainers at twelve Shopify agencies ranging from $1,500 to $7,500. A retainer is a running cost, not part of the build, and it should be quoted separately.",
           ],
         },
@@ -185,7 +185,7 @@ const post = {
     {
       heading: "Shopify Plus builds: where the price jumps",
       body: [
-        "Shopify Plus is the enterprise plan, and its builds are priced differently from ordinary store builds. Dynamic Dreamz puts Plus builds at $15,000–$80,000 in figures published in July 2026, and the DEV.to Plus-scale scenario totals about $87,609 for the first year, verified in July 2026. The plan alone starts from $2,300 per month, according to the Shopify pricing page checked on 6 November 2026, so the running cost is substantial before any development is counted.",
+        "Shopify Plus is the enterprise plan, and its builds are priced differently from ordinary store builds. Dynamic Dreamz puts Plus builds at $15,000–$80,000 in figures published in July 2026, and the DEV.to Plus-scale scenario totals about $87,609 for the first year, verified in July 2026. The plan alone starts from $2,300 per month, according to the Shopify pricing page checked in December 2026, so the running cost is substantial before any development is counted.",
         "The build costs more because the work is different: checkout customisation, wholesale or B2B features, complex integrations with an ERP or warehouse system, migration from another enterprise platform, and performance work for high traffic. These are not theme tweaks. They are systems projects, and they are usually priced in phases with a discovery stage first.",
         "A store should only consider Plus when the volume justifies it — high order counts, international selling, wholesale, or a migration that needs enterprise features. For most growing stores, the Advanced plan covers the need at a far lower cost. If a supplier recommends Plus for a small store, ask them to show the specific features the store needs that the lower plans cannot provide.",
       ],
@@ -232,7 +232,7 @@ const post = {
     },
     {
       q: "Do I still pay monthly after the Shopify build?",
-      a: "Yes. The build is a one-off cost, and the plan and apps are monthly running costs. The Basic plan costs $19 per month when billed yearly, or $25 monthly, according to the Shopify pricing page checked on 6 November 2026. Our companion guide to Shopify store running costs covers the plan, transaction fees, apps and maintenance in detail.",
+      a: "Yes. The build is a one-off cost, and the plan and apps are monthly running costs. The Basic plan costs $19 per month when billed yearly, or $25 monthly, according to the Shopify pricing page checked in December 2026. Our companion guide to Shopify store running costs covers the plan, transaction fees, apps and maintenance in detail.",
     },
     {
       q: "How much should a small business budget for a Shopify build?",
@@ -259,6 +259,14 @@ const post = {
     {
       label: "OrbitalTech: Hire Shopify Developers — 2026 Rates",
       href: "https://www.orbitaltechltd.com/insights/hire-shopify-developer",
+    },
+    {
+      label: "AgencyPro — Shopify Agency Cost: 2026 Pricing Guide",
+      href: "https://agencypro.app/blog/how-much-does-shopify-agency-cost",
+    },
+    {
+      label: "CartWorks — How Much Does It Cost to Build a Shopify Store in 2026?",
+      href: "https://cartworks.io/blogs/shopify/cost-to-build-a-shopify-store",
     },
   ],
   cta: {

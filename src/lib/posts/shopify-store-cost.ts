@@ -16,9 +16,9 @@ const post: PostBody = {
   disclosure:
     "Pixel2Tech is a design and development studio in Lahore, Pakistan that works with clients in the US, UK and Europe, and offers the Shopify services discussed here.",
   keyTakeaways: [
-    "As of September 2026, Shopify's regional pricing pages list Basic at $25, £25 or €32 a month on monthly billing (US, UK and Ireland pages), or $19, £19 or €24 a month billed yearly.",
+    "As of December 2026, Shopify's regional pricing pages list Basic at $25, £25 or €32 a month on monthly billing (US, UK and Ireland pages), or $19, £19 or €24 a month billed yearly.",
     "Payment processing is usually the biggest running cost. Shopify Payments online card rates run from 2.5% to 2.9% plus 30¢ in the US, and from 2% + 25p (UK) or 2% + €0.25 (Ireland) on Basic.",
-    "Paid themes in the Shopify Theme Store are one-time purchases; the paid themes we checked in September 2026 ranged from $100 to $500. Many small stores start on a free theme.",
+    "Paid themes in the Shopify Theme Store are one-time purchases; the paid themes we checked in December 2026 ranged from $100 to $500. Many small stores start on a free theme.",
     "Build costs depend on who does it: DIY costs your time, Shopify cites Upwork medians of about $15 to $55+ an hour for developers, and Clutch reports most US e-commerce firms bill $100 to $149 an hour.",
     "Watch the fees that don't appear on the pricing card: third-party transaction fees, currency conversion fees, a 1.5% exchange fee on USD-priced apps and themes billed in GBP or EUR, and app charges that keep running after a trial.",
   ],
@@ -26,15 +26,15 @@ const post: PostBody = {
     {
       heading: "How much does a Shopify store cost in 2026?",
       definition:
-        "A Shopify store costs a monthly plan fee ($19 to $399 in the US, £19 to £344 in the UK, €24 to €384 on the Irish EUR page, as of September 2026), card processing on every sale, apps, an optional one-time theme, and the build. A lean store can run under $50 a month before processing.",
+        "A Shopify store costs a monthly plan fee ($19 to $399 in the US, £19 to £344 in the UK, €24 to €384 on the Irish EUR page, as of December 2026), card processing on every sale, apps, an optional one-time theme, and the build. A lean store can run under $50 a month before processing.",
       body: [
         "The plan price is the number everyone quotes and the one that matters least once you're selling. Card processing grows with every order, apps add up quietly, and the build is a one-off cost that ranges from your own weekends to a five-figure agency project.",
         "Shopify publishes prices per region, and they aren't straight currency conversions. The UK page lists Basic at the same £25 that the US page lists as $25, while the Irish page lists €32. Check the pricing page for the country your business is registered in before you budget.",
-        "All three pages also showed the same introductory offer as of September 2026: three days free, then $1, £1 or €1 a month for three months on the standard plans. That's a useful runway for setup, not your running cost.",
+        "All three pages also showed the same introductory offer as of December 2026: three days free, then $1, £1 or €1 a month for three months on the standard plans. That's a useful runway for setup, not your running cost.",
       ],
       table: {
         caption:
-          "Shopify plan prices by region, monthly billing / yearly billing per month (as of September 2026)",
+          "Shopify plan prices by region, monthly billing / yearly billing per month (as of December 2026)",
         headers: ["Plan", "US (USD)", "UK (GBP)", "Ireland (EUR)", "Third-party gateway fee"],
         rows: [
           ["Basic", "$25 / $19", "£25 / £19", "€32 / €24", "2%"],
@@ -71,7 +71,7 @@ const post: PostBody = {
       ],
       table: {
         caption:
-          "Shopify Payments online card rates on the UK and Irish pricing pages (as of September 2026; Irish rates shown excl. VAT)",
+          "Shopify Payments online card rates on the UK and Irish pricing pages (as of December 2026; Irish rates shown excl. VAT)",
         headers: [
           "Plan",
           "UK standard card",
@@ -99,7 +99,7 @@ const post: PostBody = {
     {
       heading: "How much do Shopify themes cost?",
       definition:
-        "Shopify has free themes and paid ones. Paid themes are a one-time charge, not a subscription; the paid themes we checked in the Theme Store in September 2026 were listed from $100 to $500.",
+        "Shopify has free themes and paid ones. Paid themes are a one-time charge, not a subscription; the paid themes we checked in the Theme Store in December 2026 were listed from $100 to $500.",
       body: [
         "Theme Store purchases are billed immediately as a one-time charge. Per Shopify's help page on [adding and buying themes](https://help.shopify.com/en/manual/online-store/themes/adding-themes), a purchased theme is licensed to the store you bought it for, you can preview it in your admin before paying, and third-party theme purchases are final sale.",
         "A well-configured free theme is enough for many new stores. Pay for a theme when it replaces custom development you'd otherwise buy, such as mega menus, size guides, bundle layouts or quick-order tables. Paying $350 for a theme that saves ten hours of developer time is a good trade; paying it for looks you could get from a free theme is not.",
@@ -111,11 +111,11 @@ const post: PostBody = {
       definition:
         "Most small stores need a handful of apps. Many have free tiers; the paid tiers we checked started at $15 to $20 a month per app, billed every 30 days alongside your plan.",
       body: [
-        "Apps are the line item that drifts. Each one is cheap on its own, but five or six paid apps can cost more than your plan, and many add scripts that slow your storefront. The prices below are examples we checked on the Shopify App Store in September 2026, not endorsements.",
+        "Apps are the line item that drifts. Each one is cheap on its own, but five or six paid apps can cost more than your plan, and many add scripts that slow your storefront. The prices below are examples we checked on the Shopify App Store in December 2026, not endorsements.",
         "Shopify's help page on [app charges](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/app-charges) explains the billing rules worth knowing. Recurring app plans are charged every 30 days, usage charges build up during each app's cycle, and uninstalling an app stops future cycles but doesn't remove a charge already generated for your next invoice.",
       ],
       table: {
-        caption: "Example app pricing on the Shopify App Store (as of September 2026)",
+        caption: "Example app pricing on the Shopify App Store (as of December 2026)",
         headers: ["Job", "Example app", "Listed pricing (USD)"],
         rows: [
           [
@@ -149,8 +149,7 @@ const post: PostBody = {
         "For agencies, Clutch's [e-commerce development pricing guide](https://clutch.co/developers/ecommerce/pricing) says most e-commerce development firms listed on Clutch charge $24 to $49 an hour, with firms in the United States typically at $100 to $149 and Spain at $50 to $99. It also reports that most e-commerce projects reviewed on Clutch cost less than $10,000. Clutch publishes these figures in USD. Our [Shopify developer rates guide](/blog/shopify-developer-rates) breaks down what drives these numbers.",
       ],
       table: {
-        caption:
-          "Shopify build options and what they typically cost (sources as of September 2026)",
+        caption: "Shopify build options and what they typically cost (sources as of December 2026)",
         headers: ["Route", "Typical cost", "What you usually get", "Source"],
         rows: [
           [
@@ -194,7 +193,7 @@ const post: PostBody = {
       ],
       table: {
         caption:
-          "Illustrative fixed monthly costs for a US store (prices as listed in September 2026)",
+          "Illustrative fixed monthly costs for a US store (prices as listed in December 2026)",
         headers: ["Line item", "Starter store", "Growing store", "Established store"],
         rows: [
           ["Shopify plan (yearly billing)", "Basic: $19", "Grow: $49", "Advanced: $299"],
@@ -250,7 +249,7 @@ const post: PostBody = {
     {
       heading: "Getting a second opinion on your Shopify budget",
       body: [
-        "If you're planning a new store, put the plan, processing, app and build numbers into one sheet before you pay for design. If you're already selling, your last three Shopify bills and your payout reports will show where the money goes.",
+        "If you're planning a new store, put the plan, processing, app and build numbers into one sheet before you pay for design. If you're already selling, your last three Shopify bills and your payout reports will show where the money goes. If you want the build itself priced, our [Shopify development agency](/shopify-development-agency) page explains how we scope and quote a store build.",
         "Buyers in the US, UK and Europe often hire a studio abroad to keep build costs down while keeping the store and accounts in their own name. Pixel2Tech designs and builds Shopify stores to a fixed quote agreed after a scoping call; our [WordPress and Shopify service](/services/wordpress-and-shopify) covers setup, migrations and ongoing fixes.",
       ],
     },
@@ -258,15 +257,15 @@ const post: PostBody = {
   faqs: [
     {
       q: "How much does Shopify cost per month in 2026?",
-      a: "As of September 2026, Shopify's US page lists Basic at $25, Grow at $65 and Advanced at $399 a month on monthly billing, or $19, $49 and $299 a month billed yearly. Plus starts at $2,300. On top of the plan, budget for card processing on every sale, any paid apps, and an optional one-time theme purchase.",
+      a: "As of December 2026, Shopify's US page lists Basic at $25, Grow at $65 and Advanced at $399 a month on monthly billing, or $19, $49 and $299 a month billed yearly. Plus starts at $2,300. On top of the plan, budget for card processing on every sale, any paid apps, and an optional one-time theme purchase.",
     },
     {
       q: "How much does Shopify cost in the UK and Europe?",
-      a: "Shopify's UK page lists Basic at £25, Grow at £65 and Advanced at £344 a month on monthly billing, or £19, £49 and £259 billed yearly, as of September 2026. The Irish page lists €32, €92 and €384 monthly, or €24, €69 and €289 yearly. Other EU country pages can differ, so check the page for your country.",
+      a: "Shopify's UK page lists Basic at £25, Grow at £65 and Advanced at £344 a month on monthly billing, or £19, £49 and £259 billed yearly, as of December 2026. The Irish page lists €32, €92 and €384 monthly, or €24, €69 and €289 yearly. Other EU country pages can differ, so check the page for your country.",
     },
     {
       q: "What are Shopify's transaction fees?",
-      a: "If you use Shopify Payments, you pay card rates only: 2.5% to 2.9% plus 30¢ online in the US, and from 2% + 25p in the UK or 2% + €0.25 in Ireland on Basic, as of September 2026. If you use a third-party gateway, Shopify adds 2% on Basic, 1% on Grow, 0.6% on Advanced or 0.2% on Plus.",
+      a: "If you use Shopify Payments, you pay card rates only: 2.5% to 2.9% plus 30¢ online in the US, and from 2% + 25p in the UK or 2% + €0.25 in Ireland on Basic, as of December 2026. If you use a third-party gateway, Shopify adds 2% on Basic, 1% on Grow, 0.6% on Advanced or 0.2% on Plus.",
     },
     {
       q: "How much does it cost to have someone build a Shopify store?",
@@ -274,7 +273,7 @@ const post: PostBody = {
     },
     {
       q: "Are Shopify themes a one-time cost?",
-      a: "Yes. Paid themes from the Shopify Theme Store are a one-time charge billed when you confirm the purchase, and the paid themes we checked in September 2026 were listed from $100 to $500. The theme is licensed to one store, you can preview it before buying, and third-party theme purchases are final sale.",
+      a: "Yes. Paid themes from the Shopify Theme Store are a one-time charge billed when you confirm the purchase, and the paid themes we checked in December 2026 were listed from $100 to $500. The theme is licensed to one store, you can preview it before buying, and third-party theme purchases are final sale.",
     },
     {
       q: "What hidden costs does Shopify have?",
@@ -299,6 +298,7 @@ const post: PostBody = {
     },
   ],
   internalLinks: [
+    { label: "Shopify development agency", to: "/shopify-development-agency" },
     { label: "Shopify developer rates in 2026", to: "/blog/shopify-developer-rates" },
     {
       label: "Shopify payment gateways in the US, UK and EU",

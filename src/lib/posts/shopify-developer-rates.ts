@@ -20,13 +20,14 @@ const post: PostBody = {
     "The US Bureau of Labor Statistics puts the May 2025 median wage for web developers and digital designers at $47.85 an hour. That is what an employee earns, not what a client is billed.",
     "Shopify's own 2026 hiring guide, citing Upwork, lists median marketplace rates of about $15 to $35 an hour for front-end work and $55+ for full-stack developers. Agencies charge more because they bundle project management, QA and continuity.",
     "Price the task, not the hour: a theme setting change, a custom section, an app integration, a custom app and a migration carry very different effort and risk.",
+    "Blended rates fall into four tiers (Digital Heroes, 2026): offshore $25–$55 an hour, nearshore $45–$85, onshore freelancers $75–$150, and established US or UK agencies $125–$250 — the gap is the offshore arbitrage, not a smaller scope.",
     "Before hiring, check experience with Online Store 2.0 sections, theme app extensions and the GraphQL Admin API, and grant access through a collaborator account, never your own login.",
   ],
   content: [
     {
       heading: "How much does a Shopify developer charge per hour?",
       definition:
-        "Shopify developer rates vary because people compare different things. As of September 2026, the BLS median wage for US web developers and digital designers is $47.85 an hour (employee pay), marketplace medians cited by Shopify run from about $15 to $55+ an hour, and agencies bill more to cover management, QA and continuity.",
+        "Shopify developer rates vary because people compare different things. As of December 2026, the BLS median wage for US web developers and digital designers is $47.85 an hour (employee pay), marketplace medians cited by Shopify run from about $15 to $55+ an hour, and agencies bill more to cover management, QA and continuity.",
       body: [
         "Search for Shopify developer rates and you'll see ranges like $15 to $95, or $25 to $160. Both can be true, because each blends three different numbers: what an employee is paid, what a freelancer charges on a marketplace, and what an agency bills. Mixing them is how buyers end up comparing a $30 quote with a $150 quote as if they were the same service.",
         "Start with the salary data. The [BLS Occupational Outlook Handbook](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) reports a May 2025 median of $99,520 a year, or $47.85 an hour, for web developers and digital designers combined. Web developers alone had a median of $92,650, with the lowest 10 percent under $48,100 and the top 10 percent above $162,290.",
@@ -35,7 +36,7 @@ const post: PostBody = {
         "The hourly number also hides speed. As an illustrative example: a developer at $30 an hour who needs 20 hours for a custom section costs $600, while one at $90 an hour who has built dozens of similar sections and needs 6 hours costs $540. Ask for an estimate in hours alongside the rate, and compare totals.",
       ],
       table: {
-        caption: "Where common Shopify rate figures come from (as of September 2026)",
+        caption: "Where common Shopify rate figures come from (as of December 2026)",
         headers: ["Figure", "What it measures", "Source"],
         rows: [
           [
@@ -98,6 +99,42 @@ const post: PostBody = {
             "In-house developer",
             "Stores with full-time, continuous development demand",
             "Full employer cost, recruiting time, and idle weeks between projects",
+          ],
+        ],
+      },
+    },
+    {
+      heading: "What the rate tiers look like in 2026",
+      definition:
+        "Blended hourly rates fall into four tiers, from offshore teams to established US and UK agencies — and the gap between them is the offshore arbitrage.",
+      body: [
+        "First-party delivery data from Digital Heroes, published in its 2026 Shopify cost guide, puts blended rates in four tiers: offshore teams at $25 to $55 an hour, nearshore teams at $45 to $85, onshore freelancers at $75 to $150, and established US or UK agencies at $125 to $250.",
+        "The gap between the tiers is the offshore arbitrage: the same senior Shopify work that bills $125 to $250 an hour at an established US or UK agency is delivered offshore at $25 to $55. Pixel2Tech is an offshore studio in Lahore, so its builds sit in the offshore tier — the saving comes from the rate difference, not from a smaller scope. The rate alone still does not price a project: ask for the hours and the scope behind any hourly number.",
+        "For whole builds rather than hourly work, AgencyPro's 2026 guide puts basic store setup at $2,000–$10,000, custom-theme builds at $10,000–$50,000+ and Plus builds at $30,000–$150,000+, while CartWorks puts agency builds at $8,000–$40,000 (September 2026). The ranges overlap: the route and the scope move the price more than the label on the supplier.",
+      ],
+      table: {
+        caption: "Blended Shopify developer rates by hiring tier (Digital Heroes, 2026)",
+        headers: ["Tier", "Typical blended rate", "What it usually means"],
+        rows: [
+          [
+            "Offshore team",
+            "$25 to $55 an hour",
+            "Delivery from South Asia or Eastern Europe; suits a clear brief and written QA",
+          ],
+          [
+            "Nearshore team",
+            "$45 to $85 an hour",
+            "Latin America or Central Europe; partial time-zone overlap",
+          ],
+          [
+            "Onshore freelancer",
+            "$75 to $150 an hour",
+            "US, UK or Canada; direct access, single point of failure",
+          ],
+          [
+            "US or UK agency",
+            "$125 to $250 an hour",
+            "Established agency; team, QA and continuity bundled",
           ],
         ],
       },
@@ -285,6 +322,18 @@ const post: PostBody = {
     {
       label: "Shopify.dev — REST Admin API reference (legacy status)",
       href: "https://shopify.dev/docs/api/admin-rest",
+    },
+    {
+      label: "Digital Heroes — Best Shopify Development Companies: Cost Guide",
+      href: "https://digitalheroesco.com/journal/best-best-shopify-development-companies-digital-heroes/",
+    },
+    {
+      label: "AgencyPro — Shopify Agency Cost: 2026 Pricing Guide",
+      href: "https://agencypro.app/blog/how-much-does-shopify-agency-cost",
+    },
+    {
+      label: "CartWorks — How Much Does It Cost to Build a Shopify Store in 2026?",
+      href: "https://cartworks.io/blogs/shopify/cost-to-build-a-shopify-store",
     },
   ],
   internalLinks: [

@@ -182,6 +182,16 @@ function ShopifyDevelopmentAgency() {
               desc: "Plans, apps, setup and the choices that move the price.",
             },
             {
+              href: "/blog/shopify-developer-rates",
+              title: "Shopify developer rates in 2026",
+              desc: "Hourly rates by hiring model, from offshore teams to US and UK agencies.",
+            },
+            {
+              href: "/blog/shopify-development-cost",
+              title: "What a Shopify build costs",
+              desc: "Agency, freelancer and DIY build ranges, and how to read a quote.",
+            },
+            {
               href: "/blog/shopify-theme-customization-vs-custom-theme",
               title: "Theme customization or custom theme",
               desc: "When a theme is enough and when custom work pays off.",
