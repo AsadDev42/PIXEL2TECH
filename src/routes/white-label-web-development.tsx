@@ -61,7 +61,7 @@ function WhiteLabelWebDevelopment() {
     <BusinessLanding
       eyebrow="White label web development"
       title="White label web development for agencies"
-      intro={`Pixel2Tech, a Lahore-based development studio, is a white label partner for agencies: it builds Shopify stores, WordPress sites and custom websites that your agency delivers under its own name. ${whiteLabel} projects in our portfolio are agency partner work: ${whiteLabelShopify} Shopify stores, ${whiteLabelWordPress} WordPress sites and ${whiteLabelOther} custom or Next.js builds, for brands in the US, UK, Canada, Australia and Europe.`}
+      intro={`Pixel2Tech is a Lahore-based development studio and a white-label partner for agencies: we build Shopify stores, WordPress sites and custom websites that your agency delivers under its own name. ${whiteLabel} projects in our portfolio are agency partner work — ${whiteLabelShopify} Shopify stores, ${whiteLabelWordPress} WordPress sites and ${whiteLabelOther} custom or Next.js builds — for brands in the US, UK, Canada, Australia and Europe.`}
       capabilities={[
         {
           title: "White label Shopify development",
@@ -152,6 +152,11 @@ function WhiteLabelWebDevelopment() {
               href: "/blog/white-label-shopify-development-for-agencies",
               title: "White label Shopify development",
               desc: "How agencies hand over Shopify builds and what to check in a partner.",
+            },
+            {
+              href: "/blog/white-label-web-development-cost",
+              title: "White label web development cost",
+              desc: "Pricing models and market rates for white-label builds.",
             },
             {
               href: "/blog/white-label-creative-for-agencies",
