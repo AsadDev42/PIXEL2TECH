@@ -14,9 +14,6 @@
     ]
   },
   "collections": {
-    "performance-marketing-video-ads": 10,
-    "short-form-social-media-videos": 10,
-    "long-form-video-and-podcast-production": 9,
     "animated-explainer-videos": 9
   },
   "cdn": {
@@ -25,8 +22,16 @@
       "cash-cow-youtube-videos": 17,
       "vip-talking-head-videos": 10,
       "wedding-video-and-reel-editing": 28,
-      "ugc-video-ads": 15
+      "ugc-video-ads": 15,
+      "performance-marketing-video-ads": 10,
+      "short-form-social-media-videos": 10,
+      "long-form-video-and-podcast-production": 9
     },
-    "localFiles": ["animated-explainer-videos"]
+    "localFiles": ["animated-explainer-videos"],
+    "releaseFiles": {
+      "performance-marketing-video-ads": [9],
+      "short-form-social-media-videos": [1],
+      "long-form-video-and-podcast-production": [9]
+    }
   }
 }

@@ -15,7 +15,10 @@ const SECONDS: Record<string, number> = DURATIONS;
  * /media/<id>/<name>.mp4.
  */
 function measuredPath(src: string): string {
-  const cdn = /\/public(\/(?:portfolio\/[a-z0-9-]+\/\d+|media\/[\w-]+\/[\w.-]+)\.mp4)$/.exec(src);
+  const cdn =
+    /\/public(\/(?:portfolio\/[a-z0-9-]+\/(?:\d+|stream\/[\w-]+)|media\/[\w-]+\/[\w.-]+)\.mp4)$/.exec(
+      src,
+    );
   if (cdn) return cdn[1]!;
   const release = /\/releases\/download\/[^/]+\/([a-z0-9-]+)-(\d+)\.mp4$/.exec(src);
   if (release) return `/portfolio/${release[1]}/${release[2]}.mp4`;

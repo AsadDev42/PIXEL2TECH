@@ -108,12 +108,18 @@ function numberedVideos(
         ? "landscape"
         : orientation;
     counts[o] += 1;
+    // Release assets redirect to signed URLs that expire within the hour, which
+    // stops Google from fetching and indexing the video; jsDelivr serves a
+    // stable file instead. Files jsDelivr cannot serve (over its 20 MB limit,
+    // or a file it persistently fails to fetch) stay on releases via
+    // `cdn.releaseFiles` in portfolio-video-host.json.
     return {
       src: localFiles[slug]?.[n - 1]
         ? videoHost.cdn.localFiles.includes(slug)
           ? `${videoHost.cdn.baseUrl}/${slug}/stream/${localFiles[slug][n - 1]}.mp4`
           : `/portfolio/${slug}/stream/${localFiles[slug][n - 1]}.mp4`
-        : Object.hasOwn(videoHost.collections, slug)
+        : Object.hasOwn(videoHost.collections, slug) ||
+            videoHost.cdn.releaseFiles[slug as keyof typeof videoHost.cdn.releaseFiles]?.includes(n)
           ? `${videoHost.baseUrl}/${slug}-${n}.mp4`
           : Object.hasOwn(videoHost.cdn.collections, slug)
             ? `${videoHost.cdn.baseUrl}/${slug}/${n}.mp4`
