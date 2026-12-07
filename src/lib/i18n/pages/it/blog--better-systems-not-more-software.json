@@ -1,5 +1,5 @@
 {
-  "description": "Le aziende continuano a comprare strumenti e continuano ad affrontare gli stessi problemi. Il problema di solito non è il software: è il sistema dietro di esso.",
+  "description": "I segnali che la tua azienda ha superato i suoi strumenti: lavoro manuale, dati duplicati e app scollegate — e come i sistemi connessi li risolvono.",
   "faqs": [
     {
       "a": "Perché il software risolve solo compiti individuali. Senza flussi di lavoro collegati e sistemi ben progettati, le aziende continuano a sperimentare lavoro manuale, informazioni duplicate e colli di bottiglia operativi.",
@@ -22,8 +22,30 @@
       "q": "Che cos'è la trasformazione digitale?"
     }
   ],
-  "heading": "Perché la maggior parte delle aziende non ha bisogno di più software. Ha bisogno di sistemi migliori",
-  "intro": "Le aziende continuano a comprare strumenti e continuano ad affrontare gli stessi problemi. Il problema di solito non è il software: è il sistema dietro di esso.",
+  "heading": "Segnali che la tua azienda ha bisogno di sistemi migliori: il costo nascosto del lavoro manuale",
+  "intro": "I segnali che la tua azienda ha superato i suoi strumenti: lavoro manuale, dati duplicati e app scollegate — e come i sistemi connessi li risolvono.",
+  "internalLinks": [
+    {
+      "label": "Servizi di automazione e CRM",
+      "to": "/services/automation-and-crm"
+    },
+    {
+      "label": "Soluzioni IA",
+      "to": "/services/ai-solutions"
+    },
+    {
+      "label": "Sistemi migliori, non più software: il framework",
+      "to": "/blog/why-businesses-need-better-systems"
+    },
+    {
+      "label": "Il nostro portfolio",
+      "to": "/portfolio"
+    },
+    {
+      "label": "Contattaci",
+      "to": "/contact"
+    }
+  ],
   "keywords": [
     "Sistemi aziendali",
     "Trasformazione digitale",
@@ -37,7 +59,7 @@
     "Sistemi aziendali digitali"
   ],
   "kind": "article",
-  "nav": "Sistemi migliori, non più software",
+  "nav": "Segnali che servono sistemi migliori",
   "path": "/blog/better-systems-not-more-software",
   "sections": [
     {
@@ -126,7 +148,7 @@
       ]
     }
   ],
-  "title": "Perché le aziende hanno bisogno di sistemi migliori invece di più software",
-  "translatedAt": "2026-12-06",
+  "title": "Segnali che la tua azienda ha bisogno di sistemi migliori",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }

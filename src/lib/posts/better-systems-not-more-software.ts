@@ -5,11 +5,16 @@ import type { PostBody } from "@/lib/blog-types";
  * "why-businesses-need-better-systems" with the August 8 post, so it could
  * never be opened (that URL always served the August 8 post). It now has
  * its own slug: better-systems-not-more-software.
+ *
+ * Intent split (2026-12-07 cannibalization fix): the August 8 post owns the
+ * "better systems, not more software" framework intent; this post owns the
+ * diagnostic intent — the signs a business needs better systems and the
+ * hidden cost of manual work (both are sections of this article).
  */
 const post: PostBody = {
-  metaTitle: "Why Businesses Need Better Systems Instead of More Software",
+  metaTitle: "Signs Your Business Needs Better Systems | Pixel2Tech",
   metaDescription:
-    "Learn why businesses struggle despite using multiple software tools and how AI, automation, and connected systems help companies scale more efficiently.",
+    "The signs your business has outgrown its tools: manual work, duplicated data and disconnected apps — and how connected systems fix them.",
   keywords: [
     "Business Systems",
     "Digital Transformation",
@@ -43,6 +48,16 @@ const post: PostBody = {
       q: "What is digital transformation?",
       a: "Digital transformation is the process of improving business operations through technology, automation, and connected systems to increase efficiency, improve customer experience, and support long-term growth.",
     },
+  ],
+  internalLinks: [
+    { label: "Automation and CRM services", to: "/services/automation-and-crm" },
+    { label: "AI solutions", to: "/services/ai-solutions" },
+    {
+      label: "Better systems, not more software: the framework",
+      to: "/blog/why-businesses-need-better-systems",
+    },
+    { label: "Our portfolio", to: "/portfolio" },
+    { label: "Contact us", to: "/contact" },
   ],
   content: [
     {

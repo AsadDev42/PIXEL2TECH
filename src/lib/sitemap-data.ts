@@ -103,10 +103,12 @@ export function pageEntries(): SitemapEntry[] {
         priority: "0.7",
         lastmod: latestLastmod(blogEntries()),
       },
-      { path: "/for-agencies", lastmod: "2026-11-10", changefreq: "monthly", priority: "0.8" },
+      // /for-agencies copy changed 2026-12-07 (wording cycle 1, live).
+      { path: "/for-agencies", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
       {
         path: "/shopify-development-agency",
-        lastmod: "2026-11-21",
+        // Cluster links added 2026-12-07 (T-04 interlinking, live).
+        lastmod: "2026-12-07",
         changefreq: "monthly",
         priority: "0.8",
       },
@@ -118,7 +120,8 @@ export function pageEntries(): SitemapEntry[] {
       },
       {
         path: "/outsource-video-editing",
-        lastmod: "2026-11-21",
+        // AEO upgrade (quick-answer block, price table, FAQs) live 2026-12-06 (T-02).
+        lastmod: "2026-12-06",
         changefreq: "monthly",
         priority: "0.8",
       },

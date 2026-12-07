@@ -339,6 +339,10 @@ const post: PostBody = {
       to: "/blog/why-businesses-need-better-systems",
     },
     { label: "AI chatbot cost for small businesses", to: "/blog/ai-chatbot-cost-small-business" },
+    {
+      label: "WhatsApp Business API UK checklist: setup, consent and pricing",
+      to: "/blog/whatsapp-business-api-uk-setup",
+    },
   ],
   cta: {
     title: "Get WhatsApp talking to your CRM",

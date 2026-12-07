@@ -2968,9 +2968,9 @@ const POSTS = [
   },
   {
     slug: "better-systems-not-more-software",
-    title: "Why Most Businesses Don't Need More Software. They Need Better Systems",
+    title: "Signs Your Business Needs Better Systems: The Hidden Cost of Manual Work",
     excerpt:
-      "Businesses keep buying tools and keep facing the same problems. The issue usually isn't the software - it's the system behind it.",
+      "Businesses keep buying tools and keep facing the same problems. Often the first clue is invisible manual work: people copying data between apps and holding the process together by hand.",
     tag: "Business",
     date: "July 27, 2026",
     time: "10:00 am",

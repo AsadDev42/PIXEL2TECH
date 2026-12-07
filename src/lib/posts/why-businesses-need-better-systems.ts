@@ -40,6 +40,10 @@ const post: PostBody = {
     { label: "Product Strategy", to: "/services" },
     { label: "Our Portfolio", to: "/portfolio" },
     { label: "Contact Us", to: "/contact" },
+    {
+      label: "Signs your business needs better systems",
+      to: "/blog/better-systems-not-more-software",
+    },
   ],
   sources: [
     {

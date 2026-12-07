@@ -33,7 +33,10 @@
   ],
   "heading": "Configurazione dell'API WhatsApp Business: una guida per le aziende di Regno Unito, UE e USA",
   "internalLinks": [
-    { "label": "Servizi di automazione e CRM", "to": "/services/automation-and-crm" },
+    {
+      "label": "Servizi di automazione e CRM",
+      "to": "/services/automation-and-crm"
+    },
     {
       "label": "Come automatizzare il follow-up e l'instradamento dei lead",
       "to": "/blog/automate-lead-follow-up"
@@ -45,6 +48,10 @@
     {
       "label": "Costo di un chatbot IA per le piccole imprese",
       "to": "/blog/ai-chatbot-cost-small-business"
+    },
+    {
+      "label": "Checklist WhatsApp Business API Regno Unito: configurazione, consenso e prezzi",
+      "to": "/blog/whatsapp-business-api-uk-setup"
     }
   ],
   "intro": "Come configurare l'API WhatsApp Business nel Regno Unito, nell'UE o negli USA: verifica, Cloud API o BSP, tariffe per messaggio di Meta in USD, GBP ed EUR e regole di consenso.",
@@ -349,6 +356,6 @@
     }
   ],
   "title": "Configurazione e prezzi dell'API WhatsApp Business: Regno Unito, UE, USA (2026)",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-07",
   "translationMethod": "machine"
 }

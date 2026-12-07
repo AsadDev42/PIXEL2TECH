@@ -56,7 +56,7 @@ const post: PostBody = {
       to: "/blog/custom-shopify-app-vs-public-app",
     },
     {
-      label: "Why Most Businesses Don't Need More Software. They Need Better Systems",
+      label: "Signs Your Business Needs Better Systems: The Hidden Cost of Manual Work",
       to: "/blog/better-systems-not-more-software",
     },
   ],
