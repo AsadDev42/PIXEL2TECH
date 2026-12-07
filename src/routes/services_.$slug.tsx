@@ -50,7 +50,8 @@ import { SERVICE_STORIES } from "@/lib/service-stories";
 import { SERVICE_HERO_COPY } from "@/lib/service-hero-copy";
 import { PlatformShowcase } from "@/components/platform-showcase";
 import { usePageEntrance } from "@/lib/use-anime";
-import { useRef } from "react";
+import { useContext, useRef } from "react";
+import { I18nContext } from "@/lib/i18n/runtime";
 
 const OG_IMAGE = "https://pixel2tech.com/media/3498a579-8ac4-4a89-a464-1e37e768b3d0/og-image.jpg";
 const ORG_REF = { "@id": `${SITE.url}/#organization` };
@@ -246,6 +247,7 @@ const SECTION = "scroll-mt-32 py-16 md:py-24";
 
 function ServiceLandingPage() {
   const { slug } = Route.useLoaderData();
+  const { code: locale } = useContext(I18nContext);
   const rootRef = useRef<HTMLDivElement>(null);
   usePageEntrance(rootRef);
   const page = getServiceView(slug);
@@ -258,7 +260,25 @@ function ServiceLandingPage() {
   const group = groupOf(page.slug);
   const example = SERVICE_EXAMPLES[page.slug];
   const story = SERVICE_STORIES[page.slug];
-  const hero = SERVICE_HERO_COPY[page.slug];
+  // These keys already exist in all nine non-English dictionaries. Keep the
+  // published translations until the revised English branding copy is localized.
+  const localizedBranding = page.slug === "branding-and-design" && locale !== "en";
+  const hero = localizedBranding
+    ? {
+        title: "Branding and design agency for a consistent identity",
+        intro:
+          "Bring your logo, colors and everyday materials into one visual system, with clear guidelines and usable files.",
+      }
+    : SERVICE_HERO_COPY[page.slug];
+  const articles = localizedBranding
+    ? page.articles
+        .filter(({ slug }) => slug !== "best-branding-agencies-europe")
+        .concat({
+          slug: "how-to-outsource-graphic-design",
+          title: "How to outsource graphic design",
+          desc: "A buyer's guide to working with a design team abroad.",
+        })
+    : page.articles;
   const intro =
     page.slug === "seo-and-search-growth" || page.slug === "custom-platforms-and-apps"
       ? page.answer
@@ -861,7 +881,7 @@ function ServiceLandingPage() {
               Further reading
             </h2>
             <ul className="mt-4 divide-y divide-border border-y border-border">
-              {page.articles.map((a) => (
+              {articles.map((a) => (
                 <li key={a.slug}>
                   <Link
                     to="/blog/$slug"
