@@ -120,12 +120,12 @@ export const PRICING_POINTS: { title: string; desc: string }[] = [
 
 const COPY: Record<ServiceTitle, ServicePageCopy> = {
   "Branding & Design": {
-    metaTitle: "Branding & Design Agency for US & UK Brands | Pixel2Tech",
+    metaTitle: "Brand Identity Design for Startups | Pixel2Tech",
     metaDescription:
-      "Branding and design agency for US and UK businesses. Logo design, brand identity and guidelines from one in-house team. Get a fixed written quote.",
+      "Logo design, typography and brand guidelines for startups and small businesses. Work directly with one in-house team and get a fixed written quote.",
     serviceType: "Brand identity design",
-    h1: "Branding and design agency",
-    h1Highlight: "for US and UK startups and small businesses",
+    h1: "Brand identity design",
+    h1Highlight: "for startups and small businesses",
     answer:
       "Pixel2Tech is a branding and design agency in Lahore, Pakistan working with businesses in the US, UK, Canada and the EU. Its brand identity design services cover logos, color palettes, typography and brand guidelines, plus the templates that apply them, so a company's website, social posts, ads and packaging all look like one brand.",
     tags: ["Logo", "Brand guide", "UI/UX"],
@@ -191,14 +191,14 @@ const COPY: Record<ServiceTitle, ServicePageCopy> = {
         desc: "The stages, timeline and deliverables of a startup identity project.",
       },
       {
+        slug: "best-branding-agencies-europe",
+        title: "Choosing a branding agency in Europe",
+        desc: "Compare eight studios and learn what to ask before hiring a branding partner.",
+      },
+      {
         slug: "brand-guidelines-for-small-business",
         title: "Brand guidelines for small businesses",
         desc: "What to put in a brand guide so your team can use it.",
-      },
-      {
-        slug: "how-to-outsource-graphic-design",
-        title: "How to outsource graphic design",
-        desc: "A buyer's guide to working with a design team abroad.",
       },
     ],
     faqs: [
