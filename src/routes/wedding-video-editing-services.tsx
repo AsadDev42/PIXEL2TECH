@@ -5,6 +5,8 @@ import { faqJsonLd, type FaqItem } from "@/components/faq";
 import { LandingFaq, LandingLinks } from "@/components/landing-extras";
 import { businessHead } from "@/lib/page-seo";
 import { ALL_ITEMS } from "@/lib/portfolio-data";
+import { I18nContext } from "@/lib/i18n/runtime";
+import { useContext } from "react";
 
 const PATH = "/wedding-video-editing-services";
 const WEDDING = ALL_ITEMS.find((item) => item.slug === "wedding-video-and-reel-editing");
@@ -52,6 +54,7 @@ export const Route = createFileRoute("/wedding-video-editing-services")({
 });
 
 function WeddingVideoEditingServices() {
+  const { code: locale } = useContext(I18nContext);
   return (
     <BusinessLanding
       eyebrow="Wedding video editing services"
@@ -103,10 +106,15 @@ function WeddingVideoEditingServices() {
         <ContentGrid
           heading="Who we edit wedding videos for"
           items={[
-            {
-              title: "White-label editing for wedding studios",
-              body: "Tell us what makes your films yours: how you open the story, which moments must stay in and how you handle color and sound. We edit to your brief. You review the cut and deliver the film under your studio name. If we have not worked together before, ask for a quote for a paid test edit.",
-            },
+            locale === "en"
+              ? {
+                  title: "White-label editing for wedding studios",
+                  body: "Tell us what makes your films yours: how you open the story, which moments must stay in and how you handle color and sound. We edit to your brief. You review the cut and deliver the film under your studio name. If we have not worked together before, ask for a quote for a paid test edit.",
+                }
+              : {
+                  title: "Wedding videographers",
+                  body: "Outsource the editing so you can shoot more weddings. We edit to your style reference and you deliver the films under your own name.",
+                },
             {
               title: "Couples with raw footage",
               body: "Have footage from a friend, a family member or a videographer who only delivered raw files? We turn it into a finished film and reels.",
@@ -149,11 +157,15 @@ function WeddingVideoEditingServices() {
               title: "Outsource video editing",
               desc: "Editing capacity for videographers, creators and agencies.",
             },
-            {
-              href: "/blog/wedding-video-editing-outsourcing-europe",
-              title: "Wedding editing outsourcing guide for European videographers",
-              desc: "Plan the footage handoff, document your style and decide what to review in a paid test edit.",
-            },
+            ...(locale === "en"
+              ? [
+                  {
+                    href: "/blog/wedding-video-editing-outsourcing-europe",
+                    title: "Wedding editing outsourcing guide for European videographers",
+                    desc: "Plan the footage handoff, document your style and decide what to review in a paid test edit.",
+                  },
+                ]
+              : []),
             {
               href: "/blog/how-to-brief-a-video-editor-first-cut",
               title: "Brief a video editor",
