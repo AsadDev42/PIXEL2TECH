@@ -7,10 +7,10 @@
  * copy and this plugin leaves them alone because they already carry a
  * Content-Encoding.
  *
- * On Lovable, Cloudflare compressed every response. With Cloudflare's proxy
- * off (DNS only), nothing in front of the app is known to do it, so the app
- * does it. If the hosting edge also compresses, it sees Content-Encoding and
- * skips the response, so nothing is compressed twice.
+ * Nothing in front of the app is known to compress responses (the DNS in
+ * front of the site is not a compressing proxy), so the app does it itself.
+ * If the hosting edge also compresses, it sees Content-Encoding and skips
+ * the response, so nothing is compressed twice.
  */
 import type { NitroAppPlugin } from "nitro/types";
 

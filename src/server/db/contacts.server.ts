@@ -25,9 +25,9 @@ const EMAIL_SHAPE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/i;
 const charLength = (value: string) => Array.from(value.trim()).length;
 
 /**
- * The same checks the old Supabase row-level-security policy ran on every
- * insert. The shared zod schema already enforces stricter rules; this is the
- * last line of defence in front of the database.
+ * Field-shape checks applied to every insert, mirroring the constraints the
+ * database enforces. The shared zod schema already enforces stricter rules;
+ * this is the last line of defence in front of the database.
  */
 export function contactProblems(row: NewContact): string[] {
   const problems: string[] = [];
