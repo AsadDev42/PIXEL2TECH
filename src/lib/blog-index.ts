@@ -30,6 +30,99 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "website-design-cost-saudi-arabia",
+    title: "Website Design Cost in Saudi Arabia: 2026 Prices in SAR by Site Type",
+    excerpt:
+      "Website design in Saudi Arabia costs SAR 5,000–15,000 for a typical business site in 2026; the full market runs SAR 1,500–150,000+. Prices by type, route and language.",
+    tag: "Web Development",
+    date: "December 8, 2026",
+    time: "10:20 am",
+    author: "Asad Farooq",
+    img: stock("1477959858617-67f85cf4f1df"),
+    imgAlt: "Modern city skyline with high-rise towers at sunset",
+    related: [
+      "website-design-cost-dubai",
+      "selling-dubai-qatar-website-gulf-buyers",
+      "local-seo-service-businesses-dubai-qatar",
+      "ecommerce-website-cost",
+    ],
+  },
+  {
+    slug: "salla-vs-zid-vs-shopify",
+    title: "Salla vs Zid vs Shopify: Which Store Platform Wins in Saudi Arabia (2026)",
+    excerpt:
+      "Salla, Zid or Shopify for a Saudi store in 2026? Plan prices side by side, mada and Tabby payments, ZATCA's 1 February 2027 deadline, and the real monthly cost at SAR 50,000 in sales.",
+    tag: "Ecommerce",
+    date: "December 8, 2026",
+    time: "10:00 am",
+    author: "Asad Farooq",
+    img: stock("1556740738-b6a63e27c4df"),
+    imgAlt:
+      "A shopkeeper in a retail store taking a card payment on a tablet point-of-sale terminal at the counter",
+    related: [
+      "shopify-development-cost",
+      "ecommerce-website-cost",
+      "woocommerce-development-cost",
+      "selling-dubai-qatar-website-gulf-buyers",
+    ],
+  },
+  {
+    slug: "email-marketing-cost",
+    title: "Email Marketing Cost: Agency Retainers, Platform Prices & What Each Tier Buys (2026)",
+    excerpt:
+      "Email marketing costs $400–$18,000 a month for agency retainers in 2026, plus $0–$195 for software. Prices by list size, platform and tier.",
+    tag: "Marketing",
+    date: "December 8, 2026",
+    time: "9:40 am",
+    author: "Asad Farooq",
+    img: stock("1563986768609-322da13575f3"),
+    imgAlt:
+      "Person working on a laptop showing a team chat app while holding a smartphone in a café",
+    related: [
+      "social-media-management-cost",
+      "seo-cost",
+      "crm-setup-cost-small-business",
+      "monthly-email-newsletter-service-businesses",
+    ],
+  },
+  {
+    slug: "corporate-video-production-cost",
+    title: "Corporate Video Production Cost: Per-Minute Prices by Video Type (2026)",
+    excerpt:
+      "Corporate video costs $1,000–$5,000 per finished minute in 2026. Prices by video type, production tier and budget line items, plus an $8,000 budget broken down — all from published guides.",
+    tag: "Video Editing",
+    date: "December 8, 2026",
+    time: "9:20 am",
+    author: "Asad Farooq",
+    img: stock("1557804506-669a67965ba0"),
+    imgAlt:
+      "A team planning session in a brick-walled office, with one person presenting at a whiteboard covered in sticky notes while three colleagues with laptops listen",
+    related: [
+      "explainer-video-cost",
+      "video-editing-cost",
+      "podcast-editing-cost",
+      "saas-product-demo-video-brief",
+    ],
+  },
+  {
+    slug: "google-ads-management-cost",
+    title: "Google Ads Management Cost: Agency Fees, CPC Benchmarks & Monthly Budgets (2026)",
+    excerpt:
+      "Google Ads management costs $750–$15,000 a month in 2026, on top of ad spend. Fees by spend band, CPC benchmarks by industry and worked monthly budgets at $1,000, $5,000 and $20,000 of spend.",
+    tag: "Marketing",
+    date: "December 8, 2026",
+    time: "9:00 am",
+    author: "Asad Farooq",
+    img: stock("1522202176988-66273c2fd55f"),
+    imgAlt: "Three colleagues laughing and working together at a table with laptops and notebooks",
+    related: [
+      "seo-cost",
+      "google-ads-landing-page-service-business",
+      "local-seo-for-small-business",
+      "landing-page-design-cost",
+    ],
+  },
+  {
     slug: "website-design-cost-dubai",
     title: "Website Design Cost in Dubai: 2026 Prices in AED by Site Type",
     excerpt:
