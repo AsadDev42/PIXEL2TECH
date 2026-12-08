@@ -26,6 +26,7 @@ const post: PostBody = {
     "Per finished minute, the median published price is $20.81 across 17 long-form plans. Credit and light-subscription plans run $9 to $33 a minute; dedicated teams run $63 to $172.",
     "A worked month of 4 long-form videos and 15 shorts costs $995 on a credit plan, $1,050 on credit bundles, $2,540 paying per video, $2,600 to $9,000 with freelancers, and about $9,500 on a full-service retainer.",
     "Agencies that resell white-label editing typically mark the wholesale price up by 50 to 150 percent. A $124 credit-plan edit is commonly resold at $250 to $500, and a $995 monthly seat as a $2,000 to $2,500 client retainer.",
+    "Medians from the freshest harvest (Rizen Media, 79 published prices read 30 October 2026): a long-form video costs $80 via a freelancer, $175 on a subscription plan and $338 from an agency; a short costs $25, $30 and $94. The freelancer median is a marketplace-catalogue figure, not the $500 to $1,500 project range for a full YouTube package.",
   ],
   content: [
     {
@@ -33,7 +34,7 @@ const post: PostBody = {
       definition:
         "Outsourced video editing in 2027 costs $81 to $327 for a long-form video and $31 to $94 for a short on published per-video price lists. Monthly plans run from $495 to $16,000 depending on volume and service level. Freelancers charge $500 to $1,500 per YouTube video, and a studio-made 60-second explainer costs $2,500 to $10,000.",
       body: [
-        "Every figure in this guide was read on a vendor's own published page. The core dataset is [Increditors' fee guide](https://increditors.com/video-editing-fees-2026/), which read 48 published fees from 8 sources on 24 October 2026; we re-read the main vendor pages on 6 December 2026 and updated the figures that had moved, including beCreatives, whose entry plan rose from $999 to $1,199 a month. Where a price is our arithmetic on a published plan, we say so.",
+        "Every figure in this guide was read on a vendor's own published page. The core dataset is [Increditors' fee guide](https://increditors.com/video-editing-fees-2026/), which read 48 published fees from 8 sources on 24 October 2026; we re-read the main vendor pages on 6 December 2026 and updated the figures that had moved, including beCreatives, whose entry plan rose from $999 to $1,199 a month. Where a price is our arithmetic on a published plan, we say so. A second harvest is now the freshest dataset available: [Rizen Media's study of 79 published prices](https://rizen.media/video-editing-rates-2026/) read every price on 30 October 2026 and was updated on 27 November 2026. Its medians, by provider type, are in the next section.",
         "Treat the ranges as a sanity check on any quote, not as a price list for a specific job. Editing is sold in five different units, and the unit changes what a month of content actually costs. The table below converts the main structures into one fee per finished video of each type.",
       ],
       table: {
@@ -130,10 +131,80 @@ const post: PostBody = {
       ],
     },
     {
+      heading: "What the medians say",
+      body: [
+        "Medians cut through the wide ranges above, because they come from one harvest read on a single day. [Rizen Media](https://rizen.media/video-editing-rates-2026/) read 79 published prices on 30 October 2026, updated 27 November 2026, and reports the median per finished video by provider type. A long-form video's median is $80 from a freelancer, $175 on a subscription plan and $338 from an agency; a short's is $25, $30 and $94; a podcast episode's is $84, $490 and $430.",
+        "Read the freelancer column carefully. Rizen's $80 long-form median is the cheapest tier on Upwork's project catalogue, while the $500 to $1,500 range in this guide is a project quote for a full YouTube package with intro, B-roll, thumbnail and captions. Same marketplace, different unit — which is why this guide keeps the two figures labelled and never swaps one for the other.",
+      ],
+      table: {
+        caption:
+          "Median published price per finished video, by provider type (Rizen Media, 79 prices read 30 October 2026)",
+        headers: ["Format", "Freelancer (Upwork)", "Subscription (per video)", "Agency"],
+        rows: [
+          [
+            "Short-form clip, up to 90 seconds",
+            "$25 (9 prices)",
+            "$30 (6 prices)",
+            "$94 (3 prices)",
+          ],
+          [
+            "Long-form YouTube video, 10 to 30 minutes",
+            "$80 (10 prices)",
+            "$175 (5 prices)",
+            "$338 (2 prices)",
+          ],
+          [
+            "Podcast episode, about 60 minutes of video",
+            "$84 (10 prices)",
+            "$490 (1 plan)",
+            "$430 (4 prices)",
+          ],
+        ],
+      },
+    },
+    {
+      heading: "Five routes to get a video edited",
+      body: [
+        "Prices are one half of the decision; the other half is who does the work. [Idyll Creative](https://idyllcreative.com/blog/youtube-editor-cost/) (published 29 November 2026) frames the same market as five routes, and each route breaks in a different place: a marketplace gig breaks on consistency, a freelancer on their calendar, an agency on distance, a subscription on its queue, and an in-house hire on the management load you take on.",
+        "The hours nobody counts belong in the comparison too. Briefing, rounds of notes, managing the editor and your own review time appear on no price page, and they are the real cost of the cheapest routes. A $40 marketplace gig that needs three revision rounds and an hour of your management is not a $40 video.",
+      ],
+      table: {
+        caption: "The five routes to an edited video (Idyll Creative, published 29 November 2026)",
+        headers: ["Route", "Published cost", "What breaks first"],
+        rows: [
+          [
+            "Marketplace gig",
+            "$40–$125 per video, or $75–$200 from overseas editors",
+            "Consistency",
+          ],
+          [
+            "Freelancer",
+            "$150–$300 beginner, $300–$800 intermediate, $800–$2,500 senior per video",
+            "Their calendar",
+          ],
+          [
+            "Agency",
+            "$278–$327 per video (Tasty Edits); $300–$1,500 for straightforward work, $4,000–$20,000+ for heavier production (Ad Snipper)",
+            "Distance — notes pass through a manager",
+          ],
+          [
+            "Subscription",
+            "$495–$1,199 a month",
+            "The queue, if the plan does not state how many videos you get",
+          ],
+          [
+            "In-house hire",
+            "Median $68,070 a year (Salary.com, April 2026)",
+            "Range — you become a manager",
+          ],
+        ],
+      },
+    },
+    {
       heading: "Long-form video editing prices: YouTube, podcasts and webinars",
       body: [
         "Long-form is where the structures diverge most. Video Husky prices a basic YouTube-style edit of up to 20 minutes at 2 credits, which is $81 to $90 depending on bundle size, a multi-camera interview at 4 credits ($162 to $180) and a 20 to 90 minute video at 5 credits ($202.50 to $225). Tasty Edits lists one horizontal video at $327, falling to $305 in a 4-video package and $278 in an 8-video package, with a 48-hour turnaround and unlimited revisions on every order.",
-        "Credit subscriptions land lower per video because you commit to volume. [VidChops](https://vidchops.com/pricing-details/) sells 4 credits for $495 and 8 for $995 a month; one credit covers one long-form video of 5 to 60 minutes of footage, which is $123.75 to $124.38 per long-form edit. A freelancer on Upwork is a project quote instead: $500 to $1,500 for one 10 to 20 minute YouTube video including intro and outro, B-roll, a thumbnail and a caption file.",
+        "Credit subscriptions land lower per video because you commit to volume. [VidChops](https://vidchops.com/pricing-details/) sells 4 credits for $495 and 8 for $995 a month; one credit covers one long-form video of 5 to 60 minutes of footage, which is $123.75 to $124.38 per long-form edit. A freelancer on Upwork is a project quote instead: $500 to $1,500 for one 10 to 20 minute YouTube video including intro and outro, B-roll, a thumbnail and a caption file. As a cross-check on the freelancer range, a US average compiled from Thumbtack listings in October 2026 puts a freelance video at $193 to $538 ([Ophelia's calculator](https://www.ophelias.ai/free-tools/video-editing-cost-calculator), figures checked 1 December 2026) — below the Upwork project range, which bundles the thumbnail, B-roll and captions.",
       ],
       table: {
         caption: "Published long-form editing fees (checked December 2026)",
@@ -175,7 +246,7 @@ const post: PostBody = {
     {
       heading: "Short-form video editing prices: Reels, TikTok and Shorts",
       body: [
-        "Shorts are priced at a fraction of long-form, and the volume discounts are steep. Tasty Edits charges $94 for one vertical video, $88 each in a 15-video package and $80 each at 30. Video Husky sells a short of up to one minute for one credit, $40.50 to $45, with AI captions and a motion-graphic hook included. VidChops lets one credit buy four shorts, which works out to $30.94 to $31.09 per short on its two plans.",
+        "Shorts are priced at a fraction of long-form, and the volume discounts are steep. Tasty Edits charges $94 for one vertical video, $88 each in a 15-video package and $80 each at 30. Video Husky sells a short of up to one minute for one credit, $40.50 to $45, with AI captions and a motion-graphic hook included. VidChops lets one credit buy four shorts, which works out to $30.94 to $31.09 per short on its two plans. At high volume the floor drops further: Editvideo.io's published rate works out to about $45 a short at 22 videos a month ([Umbrella Creators](https://umbrellacreators.com/tools/youtube-editor-cost-calculator), prices read 15 October 2026).",
         "On Upwork, 3 to 5 short clips of 15 to 60 seconds are a $200 to $600 project, or $40 to $200 a clip. The outlier is Vidico, a production company that prices social and short-form video at $500 to $3,000 per video. That is a different product: concept, filming and polish rather than cutting footage you already have, so do not use it to judge an editing-only quote.",
       ],
       table: {
@@ -398,7 +469,7 @@ const post: PostBody = {
     },
     {
       q: "How much do freelance video editors charge?",
-      a: "On Upwork, a 10 to 20 minute YouTube video is a $500 to $1,500 project, short clips run $40 to $200 each in projects of 3 to 5, and a brand video is $1,000 to $3,000. Hourly rates run $25 to $100 with a median around $40. Freelance editing retainers for 8 to 12 videos a month are published at $2,000 to $5,000.",
+      a: "On Upwork, a 10 to 20 minute YouTube video is a $500 to $1,500 project, short clips run $40 to $200 each in projects of 3 to 5, and a brand video is $1,000 to $3,000. Hourly rates run $25 to $100 with a median around $40. Freelance editing retainers for 8 to 12 videos a month are published at $2,000 to $5,000. A US average compiled from Thumbtack listings in October 2026 puts a freelance video at $193 to $538 (Ophelia's calculator, figures checked 1 December 2026).",
     },
     {
       q: "How much do agencies mark up white-label video editing?",
@@ -433,6 +504,29 @@ const post: PostBody = {
       label:
         "Video Editing Company: beCreatives alternatives and plan prices (checked 25 October 2026)",
       href: "https://videoeditingcompany.com/becreatives-alternatives/",
+    },
+    {
+      label:
+        "Rizen Media: Video Editing Rates 2026 — 79 published prices (prices read 30 October 2026; updated 27 November 2026)",
+      href: "https://rizen.media/video-editing-rates-2026/",
+    },
+    {
+      label: "Rizen Media: How Much Does Video Editing Cost? 2026 Guide (updated 28 November 2026)",
+      href: "https://rizen.media/video-editing-cost/",
+    },
+    {
+      label: "Idyll Creative: How much does a YouTube editor cost? (published 29 November 2026)",
+      href: "https://idyllcreative.com/blog/youtube-editor-cost/",
+    },
+    {
+      label:
+        "Umbrella Creators: YouTube Editor Cost Calculator (38 public price sources; prices read 15 October 2026)",
+      href: "https://umbrellacreators.com/tools/youtube-editor-cost-calculator",
+    },
+    {
+      label:
+        "Ophelia: Video Editing Cost Calculator (freelance average from Thumbtack, October 2026; figures checked 1 December 2026)",
+      href: "https://www.ophelias.ai/free-tools/video-editing-cost-calculator",
     },
   ],
   internalLinks: [
