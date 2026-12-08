@@ -2,12 +2,13 @@ import type { PostBody } from "@/lib/blog-types";
 
 const post: PostBody = {
   h1: "Shopify Hong Kong Guide: Payments, Shipping and Selling Abroad",
-  metaTitle: "Shopify Hong Kong: Payments, Shipping and Selling Abroad",
+  metaTitle: "Shopify Payment Gateways in Hong Kong: Setup & Shipping",
   metaDescription:
-    "A Shopify Hong Kong guide for brands. Set up Shopify Payments with an HKD account, choose payment methods, ship with local carriers and sell to buyers abroad.",
+    "Compare Shopify Payments and third-party gateways in Hong Kong. Check HKD bank requirements, online and in-person checkout, local shipping and selling abroad.",
   keywords: [
     "shopify hong kong",
     "shopify payments hong kong",
+    "shopify payment gateway hong kong",
     "shopify store hong kong",
     "hong kong ecommerce shipping",
     "alipay wechat pay shopify",
@@ -29,7 +30,7 @@ const post: PostBody = {
         "Shopify Payments is Shopify's own payment processor. A Hong Kong business can use it to take card, wallet and some local payments at checkout and get paid in HKD.",
       body: [
         "For a Shopify Hong Kong store, the usual setup is Shopify Payments for checkout, an HKD bank account for payouts and a shipping app for local carriers. Shopify Payments in Hong Kong accepts the main card brands including UnionPay, plus Apple Pay, Google Pay, Shop Pay, Alipay and WeChat Pay. Selling abroad then comes down to Markets, currencies and how you handle duties for each country.",
-        "This guide walks through each part in the order you set it up. It covers what Shopify documents for Hong Kong today, and it points out the places where you will need an app or an outside provider.",
+        "Start with three checks before you pick a Shopify payment gateway: can your business pass Hong Kong verification, does the gateway offer the methods your buyers use, and do you need to take payments in person? Those answers tell you whether Shopify Payments is enough or whether you need another provider.",
       ],
     },
     {
@@ -96,6 +97,11 @@ const post: PostBody = {
         "For most Hong Kong stores, Shopify Payments is the simpler choice. Orders, payouts, refunds and chargebacks sit in one admin, and wallets such as Alipay and WeChat Pay are switched on from the same screen.",
         "A third-party provider makes sense when your buyers expect a method that Shopify Payments does not list, or when your business is not eligible. Shopify points Hong Kong merchants to a list of prohibited business types in its Shopify Payments Terms of Service, so check your category before you build the checkout around it.",
         "Some providers are not set up through the provider selector at all. Shopify says some providers, including regional payment methods, are added in the Additional payment methods section instead. Before you move card payments to another provider, ask Shopify and the provider for the full fee picture, because the provider's rate is only part of the cost.",
+      ],
+      bullets: [
+        "Hong Kong online store: check Shopify’s [Hong Kong verification and HKD bank requirements](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/hong-kong/requirements) before you commit to a provider.",
+        "A payment method you cannot find: check the providers shown for your Hong Kong store address under Settings → Payments. Confirm the method with that provider before promising it to buyers.",
+        "Pop-up or retail till: Shopify Payments in Hong Kong is online-only. If you also sell in person with Shopify POS, plan for an external card terminal and a third-party processor.",
       ],
     },
     {

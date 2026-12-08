@@ -66,6 +66,17 @@ const post = {
         "The strongest hooks fall into three types. A result hook states the outcome first: the finished room, the booking increase, the before and after. A problem hook names a pain the viewer recognises: a checkout that loses sales, a brief that leads to endless revisions. A surprise hook shows something unexpected, then explains it.",
         "Pick the type that fits the video. A tutorial works well with a result hook, because the viewer wants to know what they will learn. A story about a common mistake works well with a problem hook, because the viewer wants to avoid it. Whatever type you choose, say it plainly in the first sentence. Clever wording that needs ten seconds to understand is not a hook. It is a delay.",
       ],
+      subsections: [
+        {
+          heading: "Three hook examples for Reels and Shorts",
+          body: [
+            "Result: open on the finished coffee bag, then say, ‘Here’s how we made this label easier to spot on a crowded shelf.’ Show the before and after in the first cut.",
+            "Problem: open on a product page with the size guide missing. Say, ‘If buyers keep asking how this fits, start with the product page.’ Cut straight to where the fit information should go.",
+            "Surprise: put two versions of the same clip side by side, one with a logo intro and one starting on the action. Ask, ‘Which one would you keep watching?’ Use the next shot to explain why the opening changes the feel.",
+            "If an outside editor is cutting the variants, send them the same footage and brief for each version. Our [guide to outsourcing video editing](/outsource-video-editing) shows what to include in the handoff.",
+          ],
+        },
+      ],
     },
     {
       heading: "Cut the introduction, and start in the middle",
