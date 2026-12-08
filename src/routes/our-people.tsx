@@ -383,7 +383,7 @@ function OurPeoplePage() {
                     >
                       <img
                         src={member.img}
-                        alt=""
+                        alt={`Portrait of ${member.name}, ${member.role} at Pixel2Tech`}
                         width={56}
                         height={56}
                         loading="lazy"

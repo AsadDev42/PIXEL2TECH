@@ -56,7 +56,7 @@ function ResultsPage() {
                   <span className="block aspect-[4/3] overflow-hidden rounded-2xl border border-border bg-muted">
                     <MediaImage
                       src={`/portfolio/${project.slug}/${project.shots.desktop[0]}.webp`}
-                      alt=""
+                      alt={`${project.client} delivered website on desktop`}
                       loading="eager"
                       className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105"
                     />

@@ -541,7 +541,7 @@ function ServicesPage() {
                 <div className="relative h-56 shrink-0 overflow-hidden bg-slate-900 sm:h-72">
                   <MediaImage
                     src={TILES.find((tile) => tile.title === point.visual)?.image}
-                    alt=""
+                    alt={TILES.find((tile) => tile.title === point.visual)?.alt ?? ""}
                     width={960}
                     height={600}
                     loading="lazy"
