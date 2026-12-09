@@ -65,7 +65,7 @@ export type ServicePageCopy = {
   /** Only real client work. Leave empty when nothing published fits. */
   work: RelatedWork[];
   evidence?: ServiceEvidence;
-  articles: [RelatedArticle, RelatedArticle, RelatedArticle];
+  articles: [RelatedArticle, RelatedArticle, RelatedArticle, ...RelatedArticle[]];
   /** Focused buying journeys within a broad service family. */
   projectLinks?: { href: string; title: string; desc: string }[];
   /** 4 to 6 questions, answers of 40 to 80 words. */
@@ -306,6 +306,16 @@ const COPY: Record<ServiceTitle, ServicePageCopy> = {
         slug: "website-ownership-checklist",
         title: "Website ownership and handover",
         desc: "Check the accounts, files and ongoing responsibilities your business needs to control.",
+      },
+      {
+        slug: "website-design-cost-dubai",
+        title: "Website design cost in Dubai",
+        desc: "2026 prices in AED by site type, from template packages to custom builds.",
+      },
+      {
+        slug: "website-design-cost-saudi-arabia",
+        title: "Website design cost in Saudi Arabia",
+        desc: "2026 prices in SAR by site type, from template packages to custom builds.",
       },
     ],
     faqs: [
