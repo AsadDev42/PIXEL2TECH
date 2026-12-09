@@ -1,0 +1,285 @@
+{
+  "cta": {
+    "body": "Stuur ons het voorstel en een korte briefing. Wij vertellen je hoe het zich verhoudt tot de gepubliceerde bandbreedtes voor 2026 in deze gids — per hostingtype, verlengingsprijs en wat er is inbegrepen — en wat hetzelfde budget zou moeten opleveren, of je nu met ons werkt of niet. Voor een nieuw project geven we een vaste offerte na een kort scopinggesprek, met het domein en de hosting op naam van jouw bedrijf.",
+    "title": "Wil je een second opinion over een hostingofferte?"
+  },
+  "description": "Webhosting kost in 2026 2–15 $ per maand met introductieaanbiedingen, maar verlengingen kosten 10–45 $. Hostingprijzen per type, de valkuil van de verlengingsprijs en uitgewerkte jaarlijkse budgetten.",
+  "disclosure": "Pixel2Tech is een design- en ontwikkelstudio in Lahore, Pakistan, dat klanten in de Verenigde Staten, Europa en de Golf op afstand bedient. Wij publiceren geen eigen prijzen, dus elk bedrag in deze gids is een marktbedrag dat is gelezen in een gepubliceerde prijsgids voor hosting uit 2026, met bron en leesdatum vermeld. De gidsen die wij citeren spreken elkaar op sommige punten tegen — de verlengingsprijs voor shared hosting begint in de ene gids bij 4 $ per maand en in de andere bij 10 $ — en wij geven aan waar ze het oneens zijn in plaats van één getal als dé prijs te presenteren.",
+  "faqs": [
+    {
+      "a": "Shared hosting is ongeveer 1–4 $ per maand met introductieaanbiedingen en 4–18 $ bij verlenging (SERP Mentor), of 2–15 $ voor de eerste termijn en 10–45 $ bij verlenging in de bredere bandbreedte van SiteGround. Managed WordPress kost ongeveer 20–35 $ per maand, een onbeheerde VPS 5–15 $, managed cloud vanaf ongeveer 11 $, en een dedicated server vanaf ongeveer 80 $ per maand.",
+      "q": "Wat kost webhosting per maand?"
+    },
+    {
+      "a": "Een kleine website kost na het eerste jaar doorgaans ongeveer 50–150 $ per jaar aan hosting, plus een domein van ongeveer 10–20 $ (SERP Mentor). Een uitgewerkt voorbeeld voor een klein bedrijf, op basis van gepubliceerde prijzen, komt uit op 38,84 $ in jaar één en 74,36 $ per jaar daarna (HostingGuider). Winkels en beheerde platformen kosten meer, vanaf een paar honderd dollar per jaar.",
+      "q": "Wat kost webhosting per jaar?"
+    },
+    {
+      "a": "De meeste shared hosts rekenen een promotieprijs voor de eerste termijn en verlengen daarna tegen het standaardtarief, vaak twee tot zes keer hoger. SiteGround StartUp gaat van 2,99 $ naar 17,99 $ per maand, Hostinger Premium van 2,99 $ naar 10,99 $, en Bluehost Starter van 3,99 $ naar 9,99 $ (HostingConnector). VPS- en cloudproviders rekenen meestal vanaf het begin dezelfde prijs.",
+      "q": "Waarom is mijn tweede jaar hosting duurder?"
+    },
+    {
+      "a": "Veel shared hosts bieden een gratis domein voor het eerste jaar, dat daarna tegen het normale tarief wordt verlengd — doorgaans 10–20 $ per jaar voor een .com (SERP Mentor), 10–30 $ in de bandbreedte van SiteGround, of 18,48 $ bij Namecheap en 22,99 $ bij GoDaddy (HostingGuider). Het domein en de hosting zijn afzonderlijke aankopen en kunnen van verschillende bedrijven komen.",
+      "q": "Is een domeinnaam inbegrepen bij hosting?"
+    },
+    {
+      "a": "Zelden. Bijna alle gerenommeerde hosts bieden gratis SSL-certificaten via Let's Encrypt, en betaalde certificaten zijn alleen nodig voor speciale gevallen zoals sommige enterprise- of organisatiegevalideerde vereisten (SERP Mentor; Troiana). Let op budgetplannen die SSL slechts één jaar gratis bieden — het Economy-plan van GoDaddy doet dat (HostingGuider).",
+      "q": "Moet ik betalen voor een SSL-certificaat?"
+    },
+    {
+      "a": "Voor een website die zelden verandert, een gratis static-hostingplatform zoals Cloudflare Pages, Netlify, Vercel of GitHub Pages plus een domein van 10–20 $ per jaar. Voor WordPress een goedkoop shared plan met een milde verlenging — AccuWeb Budget blijft 1,99 $ per maand en InterServer verlengt elke termijn tegen 7 $ per maand (HostingGuider; HostingConnector).",
+      "q": "Wat is de goedkoopste manier om een website te hosten?"
+    },
+    {
+      "a": "WordPress draait op gewone shared hosting vanaf een paar dollar per maand met introductieaanbiedingen, met een verlenging rond 4–18 $ (SERP Mentor). Managed WordPress-hosting, waarbij de host updates, caching, back-ups en beveiliging verzorgt, kost ongeveer 20–35 $ per maand en meer — 180–350 $ per jaar in de bandbreedte van HostingGuider — en WooCommerce-hosting voor een winkel kost 3–15 $ per maand als introductie en 15–45 $ bij verlenging (SiteGround).",
+      "q": "Wat kost WordPress-hosting?"
+    }
+  ],
+  "heading": "Kosten van webhosting: wat hosting kost in 2026, per type (2026)",
+  "internalLinks": [
+    { "label": "Diensten voor websiteontwikkeling", "to": "/services/website-development" },
+    { "label": "Kosten van websiteonderhoud", "to": "/blog/website-maintenance-cost" },
+    { "label": "Kosten van een e-commercewebsite", "to": "/blog/ecommerce-website-cost" },
+    { "label": "Kosten van Shopify-ontwikkeling", "to": "/blog/shopify-development-cost" },
+    { "label": "Kosten van WooCommerce-ontwikkeling", "to": "/blog/woocommerce-development-cost" }
+  ],
+  "intro": "Webhosting kost in 2026 2–15 $ per maand met introductieaanbiedingen, maar verlengingen kosten 10–45 $. Hostingprijzen per type, de valkuil van de verlengingsprijs en uitgewerkte jaarlijkse budgetten.",
+  "keyTakeaways": [
+    "Webhosting kost in 2026 2–15 $ per maand met introductieaanbiedingen, maar de verlengingsprijs is de echte prijs: shared hosting verlengt tegen 10–45 $ per maand (SiteGround) of 4–18 $ (SERP Mentor), dus een plan dat in jaar één 36 $ kost, kan vanaf jaar twee 200 $ per jaar kosten.",
+    "Shared hosting is de goedkoopste betaalde optie en alles wat de meeste kleine websites ooit nodig hebben, voor 1–10 $ per maand (HostingConnector); managed WordPress kost 20–35 $ per maand, een onbeheerde VPS 5–15 $, managed cloud vanaf ongeveer 11 $, en een dedicated server vanaf ongeveer 80 $ per maand.",
+    "De valkuil van de verlengingsprijs is het belangrijkste inzicht: de meeste shared hosts rekenen een promotieprijs voor de eerste termijn en verlengen daarna tegen een bedrag dat twee tot zes keer hoger is — SiteGround StartUp gaat van 2,99 $ naar 17,99 $ per maand, Hostinger Premium van 2,99 $ naar 10,99 $, Bluehost Starter van 3,99 $ naar 9,99 $ (HostingConnector).",
+    "Een kleine website kost na het eerste jaar doorgaans ongeveer 50–150 $ per jaar aan hosting, plus een domein van 10–20 $ per jaar (SERP Mentor); een uitgewerkt voorbeeld voor een klein bedrijf, op basis van gepubliceerde prijzen, komt uit op 38,84 $ in jaar één en 74,36 $ per jaar daarna (HostingGuider).",
+    "De extra's bepalen de echte rekening: een domein van 10–30 $ per jaar, domeinprivacy van 10–15 $ per jaar, zakelijke e-mail van 1–10 $ per mailbox per maand, betaalde migratie van 99–149 $ — terwijl SSL bij bijna elke gerenommeerde host gratis is via Let's Encrypt."
+  ],
+  "keywords": [
+    "kosten webhosting",
+    "wat kost webhosting",
+    "webhosting prijzen",
+    "hosting kosten per maand",
+    "shared hosting kosten",
+    "kosten website hosten",
+    "webhosting kosten per jaar"
+  ],
+  "kind": "article",
+  "nav": "Kosten van webhosting: wat hosting kost in 2026, per type (2026)",
+  "path": "/blog/website-hosting-cost",
+  "sections": [
+    {
+      "definition": "Webhosting kost in 2026 2–15 $ per maand met introductieaanbiedingen voor shared hosting, met een verlenging van 10–45 $ per maand, terwijl managed WordPress 20–35 $ per maand kost, een onbeheerde VPS 5–15 $, managed cloud vanaf ongeveer 11 $ en een dedicated server vanaf ongeveer 80 $ per maand. Een kleine website kost na het eerste jaar doorgaans ongeveer 50–150 $ per jaar aan hosting, plus een domein van 10–20 $ per jaar.",
+      "heading": "Hoeveel kost webhosting in 2026?",
+      "paragraphs": [
+        "Elk bedrag hier is gelezen in een gepubliceerde prijsgids voor hosting uit 2026 op 9 december 2026: de complete gids van SiteGround Academy over de kosten van webhosting, de maand- en jaarprijzen voor hosting van SERP Mentor (gecontroleerd in oktober 2026), de hostingkostengids van Troiana (26 september 2026), de hostingkostengids 2026 van HostingConnector (geverifieerd op 13 september 2026) en de webhostingkostengids van HostingGuider (prijzen gelezen van 25 september tot 4 oktober 2026). Waar een bedrag onze eigen berekening is op basis van een gepubliceerd tarief, zeggen we dat erbij.",
+        "Het eerlijke antwoord is een bandbreedte, geen getal, omdat het type hosting het grootste deel van de rekening bepaalt — en omdat de prijs waarvoor je je aanmeldt bijna nooit de prijs is die je blijft betalen. Een statische marketingsite kan gratis worden gehost, een website van een klein bedrijf voor een paar dollar per maand, en een drukke webwinkel voor een paar honderd dollar per jaar. Deze gids prijst elk type en laat daarna zien wat drie echte websites in jaar één en jaar twee werkelijk betalen. Als je de hele website plant, niet alleen de hosting, legt onze pagina over [diensten voor websiteontwikkeling](/services/website-development) uit hoe de bouw en de hosting samengaan."
+      ],
+      "table": {
+        "caption": "Kosten van webhosting in één oogopslag (gepubliceerde cijfers uit 2026, gelezen op 9 december 2026)",
+        "headers": [
+          "Hostingtype",
+          "Introductieprijs per maand",
+          "Verlengingsprijs per maand",
+          "Beste voor"
+        ],
+        "rows": [
+          [
+            "Statische hosting",
+            "Gratis",
+            "Gratis–20 $",
+            "Marketingsites, portfolio's, documentatie"
+          ],
+          [
+            "Shared hosting",
+            "1–15 $",
+            "4–45 $",
+            "Blogs, portfolio's, websites van kleine bedrijven"
+          ],
+          ["Managed WordPress", "15–35 $", "18–100 $", "Zakelijke WordPress-websites"],
+          ["WooCommerce-hosting", "3–15 $", "15–45 $", "Kleine tot middelgrote webwinkels"],
+          ["Onbeheerde VPS", "2–9 $", "5–15 $", "Ontwikkelaars, apps, self-hosted tools"],
+          ["Beheerde VPS", "30–54 $", "55–77 $", "Groeiende websites die beheer nodig hebben"],
+          ["Managed cloud", "8–11 $", "11–26 $", "Snelgroeiende websites met veel verkeer"],
+          ["Dedicated server", "35–100 $", "50–154 $", "Grote winkels, websites met veel resources"]
+        ]
+      }
+    },
+    {
+      "heading": "De valkuil van de verlengingsprijs: introductieprijs versus verlengingsprijs",
+      "paragraphs": [
+        "Dit is het ene inzicht dat bepaalt of een hostingofferte eerlijk is. De meeste shared hosts adverteren een promotieprijs die alleen voor de eerste termijn geldt — vaak met een vooruitbetaling van één tot vier jaar als voorwaarde — en daarna verlengt het plan tegen het standaardtarief, gewoonlijk twee tot zes keer hoger. Jaar één is de welkomstkorting; jaar twee is de werkelijke prijs.",
+        "De sprong is geen kleine-lettertjesdetail; het is het hele budget. Drie met naam genoemde plannen uit de gids van HostingConnector, geverifieerd in mei 2026, laten het patroon zien: Bluehost Starter gaat van 3,99 $ per maand naar 9,99 $, SiteGround StartUp van 2,99 $ naar 17,99 $, en Hostinger Premium van 2,99 $ naar 10,99 $. Daarom kunnen twee hosts met bijna identieke aanmeldprijzen over drie jaar enorm verschillende bedragen kosten — een host met een laag gepubliceerd verlengingstarief is op lange termijn veel goedkoper dan een host die verlengt tegen 14–18 $ per maand.",
+        "De uitzondering bevestigt de regel. InterServer verlengt elke termijn tegen 7 $ per maand, en HostingGuider merkt op dat het Budget-plan van AccuWeb zijn prijs van 1,99 $ bij verlenging behoudt — helemaal geen sprong. VPS- en cloudproviders zoals Hetzner, DigitalOcean en Cloudways slaan de promotie meestal helemaal over: de prijs die je ziet, is de prijs die je houdt. Controleer vóór je betaalt de verlengingsprijs op de plankaart of in de checkoutgegevens, en vergelijk langere eerste termijnen — veel hosts laten je de introductieprijs 24 of 36 maanden behouden als je voor die periode vooruitbetaalt."
+      ],
+      "table": {
+        "caption": "Introductieprijs versus verlengingsprijs bij met naam genoemde plannen (HostingConnector, geverifieerd mei 2026; HostingGuider, oktober 2026)",
+        "headers": ["Plan", "Introductieprijs", "Verlengingsprijs", "De sprong"],
+        "rows": [
+          ["Bluehost Starter", "3,99 $ per maand", "9,99 $ per maand", "Ongeveer 2,5×"],
+          ["SiteGround StartUp", "2,99 $ per maand", "17,99 $ per maand", "Ongeveer 6×"],
+          ["Hostinger Premium", "2,99 $ per maand", "10,99 $ per maand", "Ongeveer 3,7×"],
+          [
+            "InterServer Standard",
+            "1 $ voor 3 maanden",
+            "7 $ per maand, elke termijn",
+            "Geen sprong"
+          ],
+          ["AccuWeb Budget", "1,99 $ per maand", "1,99 $ per maand", "Geen sprong"],
+          ["Namecheap Stellar", "27,36 $ per jaar", "55,88 $ per jaar", "Ongeveer 2×"]
+        ]
+      }
+    },
+    {
+      "heading": "Kosten van shared hosting",
+      "paragraphs": [
+        "Shared hosting is de goedkoopste betaalde optie en het juiste startpunt voor de meeste websites. Bij shared hosting deel je de resources van een server — opslag, bandbreedte en rekenkracht — met honderden of duizenden andere websites, en daarom is het goedkoop en is er geen technische kennis voor nodig. SiteGround prijst het op 2–15 $ per maand voor de eerste termijn, daarna 10–45 $ per maand bij verlenging; de bandbreedte van SERP Mentor is lager, ongeveer 1–4 $ per maand met introductieaanbiedingen en 4–18 $ bij verlenging; HostingConnector plaatst de realistische bandbreedte op 1–10 $ per maand; en HostingGuider, dat officiële prijspagina's leest, vindt 1,89–5,99 $ als introductie en 1,99–17,99 $ bij verlenging, waarbij de meeste instapplannen beginnen tussen 2 $ en 4 $ en verlengen tussen 8 $ en 14 $.",
+        "De gidsen zijn het oneens over de exacte verlengingsbandbreedte omdat ze verschillende dingen meten — de bandbreedte van SiteGround omvat ook hogere niveaus naast instapplannen, terwijl SERP Mentor en HostingGuider zich op instapplannen richten — maar ze zijn het eens over de vorm: een paar dollar per maand om te beginnen, een verlenging die twee tot zes keer hoger is, en een eerste jaar van ongeveer 23–72 $ (HostingGuider) tegenover 24–180 $ in de bredere bandbreedte van SiteGround. Shared hosting is geschikt voor een blog, een portfolio of een website van een klein bedrijf met een paar duizend bezoekers per maand. Het plafond is laag: als de website van een buur wordt aangevallen of druk wordt, voel jij dat ook, en de support is over het algemeen traag. Onze gids over [kosten van websiteonderhoud](/blog/website-maintenance-cost) behandelt wat het kost om die website draaiende te houden bovenop hosting.",
+        "Twee details zijn belangrijker dan de hoofdprijs. Ten eerste de termijn: de laagste introductietarieven vereisen meestal een vooruitbetaling van 36 of 48 maanden, dus de 'maandelijkse' prijs is in werkelijkheid een meerjarige verplichting die vooraf wordt betaald. Ten tweede wat er is inbegrepen: de shared plannen van SiteGround omvatten een SSL-certificaat, een zakelijk e-mailaccount en dagelijkse back-ups zonder extra kosten, terwijl andere budgethosts diezelfde items als add-ons verkopen."
+      ]
+    },
+    {
+      "heading": "Kosten van managed WordPress- en WooCommerce-hosting",
+      "paragraphs": [
+        "Managed WordPress-hosting is shared hosting die is afgestemd op WordPress, waarbij de host updates, caching, beveiliging en back-ups verzorgt — het onderhoud dat een WordPress-website anders overslaat. SERP Mentor prijst het op ongeveer 20–35 $ per maand en meer; HostingConnector op 15–40 $; Troiana op 20–100 $; en HostingGuider, dat officiële prijspagina's leest, op 14,99–35 $ per maand als introductie en 17,99–35 $ bij verlenging, of 180–350 $ per jaar. Met naam genoemde plannen laten de spreiding zien: DreamPress 1 voor 14,99 $ per maand in jaar één, daarna 19,99 $; WPX Starter voor 17,99 $ per maand; Pressable S1 voor 25 $ per maand; Rocket.net Starter voor 30 $ per maand zonder beloofde verlengingsverhoging; en Kinsta Single 35k voor 35 $ per maand.",
+        "Budget-WordPress-hosting is een ander product en moet er niet mee worden verward: WordPress-afgestemde shared plannen, geen beheerde plannen, kosten ongeveer 3–4 $ per maand als introductie en 5,74–10,99 $ bij verlenging (HostingGuider). De premie ten opzichte van shared hosting koopt het onderhoud: updates die worden toegepast, een firewall die draait, caching die wordt verzorgd, back-ups die worden gemaakt en WordPress-specifieke support die tickets beantwoordt. De regel van Troiana is dat managed WordPress de moeite waard is voor elke WordPress-website die ertoe doet, en de gids prijst bedrijfskritische WordPress-websites op 20–50 $ per maand.",
+        "WooCommerce-hosting ligt iets hoger, omdat een winkel meer serverresources nodig heeft dan een blog. SiteGround prijst het op ongeveer 3–15 $ per maand voor de eerste termijn en 15–45 $ bij verlenging, waarbij grotere winkels meer betalen, en de jaarlijkse tabel plaatst een webwinkel op 36–180 $ in het eerste jaar en 180–540 $ per jaar na verlenging. Winkelwagens en checkout kunnen niet worden gecachet, dus winkels hebben meer CPU en geheugen nodig dan een brochuresite — en daarom groeit een winkel sneller uit shared hosting dan een blog. Onze gids over [kosten van een e-commercewebsite](/blog/ecommerce-website-cost) prijst de bouw van de winkel zelf, en onze gids over [kosten van WooCommerce-ontwikkeling](/blog/woocommerce-development-cost) behandelt de WooCommerce-bouw in detail."
+      ]
+    },
+    {
+      "heading": "Kosten van VPS-hosting",
+      "paragraphs": [
+        "Een VPS — een virtuele privéserver — is een deel van een server dat voor jou is gereserveerd, met meer controle en meer verantwoordelijkheid dan shared hosting. Een onbeheerde VPS is de goedkoopste manier om dedicated resources te krijgen: SERP Mentor prijst hem vanaf ongeveer 5,50 €–7 $ per maand om te beginnen, HostingGuider op 5–15 $ per maand zodra introductieaanbiedingen aflopen, HostingConnector op 6–60 $, en Troiana op 5–80 $. Met naam genoemde plannen laten zien hoe laag de ondergrens is: de 1 GiB Droplet van DigitalOcean voor 6 $ per maand, het 1 GB-plan van Vultr voor 5 $, IONOS VPS+ S+ voor 2 $ per maand gedurende drie maanden en daarna 6 $, en de 2 GB VPS van GoDaddy voor 8,99 $ per maand met een driejarig contract, daarna 14,99 $.",
+        "Het prijsverschil tussen onbeheerd en beheerd is de hele kern van een VPS. Een beheerde VPS, waarbij de host updates en beveiliging verzorgt, verlengt tegen 54,95–76,95 $ per maand (HostingGuider): ScalaHosting Build #1 begint bij 29,95 $ per maand met een contract van 36 maanden en verlengt tegen 54,95 $, Web Shuttle van HostArmada kost 29,95 $ voor de eerste maand en daarna 59,90 $, en FastComet Cloud 2 kost 53,87 $ en daarna 76,95 $. De bredere bandbreedte van SiteGround voor VPS tegen normale tarieven is 20–100 $ per maand.",
+        "Troiana verwoordt de afweging duidelijk: een VPS is uitstekende waarde voor een team met iemand die Linux kan beheren, patchen, monitoren en herstellen, en een aansprakelijkheid voor een team zonder zo iemand — omdat de kosten niet het maandbedrag zijn, maar de uren. SERP Mentor is het ermee eens: onbeheerde hosting is goedkoper in geld en duurder in uren. Als niemand in je team een server kan draaien, is de VPS van 5 $ de duurste optie op deze pagina."
+      ]
+    },
+    {
+      "heading": "Kosten van cloud- en dedicated hosting",
+      "paragraphs": [
+        "Cloudhosting is een stap hoger dan VPS in zowel resources als prijs: meerdere servers die in een netwerk zijn verbonden, met betere schaalbaarheid, betrouwbaarheid en uptime. Instap-cloudhosting kost ongeveer 8–11 $ per maand als introductie en 11–26 $ zodra een introductietermijn afloopt (HostingGuider); SERP Mentor prijst managed cloud vanaf ongeveer 11 $ per maand; Troiana prijst managed cloud of platformhosting op 50–500 $+ per maand voor echte applicaties; en de bandbreedte van SiteGround loopt van 10–100 $ per maand voor instapplannen tot 400 $ per maand voor beheerde configuraties met meer resources. Met naam genoemde plannen: Cloudways factureert per uur zonder contract — de 1 GB DigitalOcean-server kost 11 $ per maand en de 2 GB-server 24 $ — terwijl Hostinger Cloud Startup 7,99 $ per maand kost met een contract van 48 maanden en verlengt tegen 25,99 $.",
+        "Een dedicated server is de duurste optie: je huurt een hele fysieke server voor je websites. SiteGround prijst hem vanaf ongeveer 80 $ per maand, gewoonlijk tot 500 $; HostingConnector prijst dedicated hosting op 59–300 $+ per maand; en HostingGuider, dat officiële pagina's leest, vindt instap-dedicated servers van 49,99–154 $ per maand tegen normale tarieven, of ongeveer 600–1.848 $ per jaar. Met naam genoemde instapservers: InMotion Aspire voor 35 $ per maand, met een verlenging tegen 49,99 $; OVHcloud RISE-1 voor 60,30 $ per maand in het eerste jaar, daarna 67 $; InMotion Essential voor 99,99 $ per maand zonder introductiekorting; en de Xeon E-2134 van Liquid Web voor 77 $ per maand gedurende twee maanden, daarna 154 $.",
+        "Beheer verklaart een groot deel van de spreiding: Liquid Web verkoopt zijn servers volledig beheerd, terwijl InMotion 90 $ per maand extra vraagt voor de beheerde Premier Care-versie. Dedicated hosting is alleen de moeite waard voor grote winkels of websites met veel resources, en de jaarlijkse tabel van SiteGround plaatst een grote winkel op dedicated hosting op 960–6.000 $ in het eerste jaar en 960–8.400 $ per jaar daarna. Voor de meeste websites is cloudhosting het plafond — dedicated is voor workloads die echt een hele machine nodig hebben."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Begroot op jaar twee, niet op jaar één. Een persoonlijke blog kost ongeveer 71 $ per jaar, een website van een klein bedrijf ongeveer 74 $, en een webwinkel 180–540 $ — en in elk geval is de verlengingsprijs, niet de introductieprijs, het getal dat in het businessplan thuishoort. Als een plan nog steeds past tegen zijn verlengingstarief, is het de juiste maat; als het alleen past tegen het introductietarief, is het een eenjarig plan met een verrassing eraan vast.",
+        "title": "De kern"
+      },
+      "heading": "Uitgewerkte jaarlijkse budgetten: persoonlijke blog, website van een klein bedrijf, webwinkel",
+      "paragraphs": [
+        "Bandbreedtes worden pas nuttig als ze worden doorgerekend voor een echte website. De tabel hieronder prijst drie websites met alleen de gepubliceerde cijfers in deze gids, en elke regel is onze eigen berekening op basis van gepubliceerde tarieven. Het patroon is in alle drie hetzelfde: jaar één is de promotie, jaar twee is de prijs — begroot dus op jaar twee, niet op jaar één.",
+        "De persoonlijke blog is het goedkoopste eerlijke geval. SERP Mentor prijst een persoonlijke blog op ongeveer 71 $ in jaar twee: Namecheap Stellar voor ongeveer 56 $ per jaar bij verlenging, plus een domein van ongeveer 15 $, met e-mail inbegrepen. In jaar één kost dezelfde website ongeveer 23–72 $ aan hosting in de introductiebandbreedte van HostingGuider, met het domein meestal gratis — de blog verdubbelt dus ongeveer in kosten van jaar één naar jaar twee, en blijft in beide gevallen onder 100 $ per jaar.",
+        "De website van een klein bedrijf gebruikt het uitgewerkte voorbeeld van HostingGuider, uitsluitend opgebouwd uit gepubliceerde prijzen: Namecheap Stellar-hosting voor 27,36 $ in jaar één en 55,88 $ in jaar twee, een .com-domein voor 11,48 $ en daarna 18,48 $, met 30 e-mailmailboxen en wekelijkse back-ups inbegrepen voor 0 $ — een totaal van 38,84 $ in jaar één en 74,36 $ per jaar daarna. De webwinkel is de sprong: een WooCommerce-winkel kost 36–180 $ in jaar één in de introductiebandbreedte van SiteGround, daarna 180–540 $ per jaar bij verlenging, terwijl het managed-cloud-winkelvoorbeeld van SERP Mentor — Cloudways voor 11–30 $ per maand, een domein van ongeveer 15 $ en één mailbox van ongeveer 84 $ per jaar — uitkomt op ongeveer 230–460 $ per jaar vanaf jaar twee."
+      ],
+      "table": {
+        "caption": "Drie jaarlijkse hostingbudgetten, jaar 1 versus jaar 2+ (onze berekening op basis van gepubliceerde cijfers uit 2026)",
+        "headers": ["Website", "Totaal jaar 1", "Jaar 2 en daarna", "Wat is inbegrepen"],
+        "rows": [
+          [
+            "Persoonlijke blog",
+            "Ongeveer 23–72 $",
+            "Ongeveer 71 $ per jaar",
+            "Shared hosting (Namecheap Stellar ~56 $/jr bij verlenging) + domein ~15 $; e-mail inbegrepen"
+          ],
+          [
+            "Website van een klein bedrijf",
+            "38,84 $",
+            "74,36 $ per jaar",
+            "Namecheap Stellar + .com-domein; 30 mailboxen en wekelijkse back-ups inbegrepen"
+          ],
+          [
+            "Webwinkel",
+            "Ongeveer 36–180 $",
+            "Ongeveer 180–540 $ per jaar",
+            "WooCommerce-hosting bij verlenging; managed-cloud-winkel ~230–460 $ per jaar"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Domeinnaam: 10–30 $ per jaar voor een .com, vaak gratis in jaar één en daarna verlengd tegen het normale tarief (SiteGround; SERP Mentor; HostingGuider).",
+        "Domeinprivacy: 10–15 $ per jaar, soms vooraf aangevinkt bij de checkout — vink het uit als je het niet nodig hebt (HostingConnector).",
+        "Zakelijke e-mail: 1–7 $ per gebruiker per maand (Zoho, Google Workspace, Microsoft 365) of 5–10 $ per mailbox per maand; drie medewerkers op Google Workspace is ongeveer 252 $ per jaar (SERP Mentor; Troiana).",
+        "Back-ups: dagelijks inbegrepen bij sommige plannen, een add-on bij andere; DigitalOcean rekent 20% van de Droplet-prijs voor wekelijkse back-ups, 30% voor dagelijkse (HostingGuider).",
+        "SSL-certificaat: gratis bij bijna elke gerenommeerde host via Let's Encrypt; betaalde certificaten kosten 10–1.000 $ per jaar, en sommige budgetplannen bieden SSL slechts één jaar gratis (Troiana; SERP Mentor; SiteGround; HostingGuider).",
+        "Betaalde migratie: 99–149 $ bij sommige hosts, gratis bij andere — controleer dit vóór je tekent, want het is ook de prijs van vertrek (HostingConnector).",
+        "Overschrijdingen van bandbreedte en database: de meeste niveaus bieden een royale limiet en rekenen voor overschrijdingen, en een virale piek, scraping of grote afbeeldingen kan een rekening opleveren die ver boven de planprijs ligt (Troiana)."
+      ],
+      "heading": "Verborgen kosten: domeinprivacy, back-ups, e-mail, SSL en migratie",
+      "paragraphs": [
+        "De planprijs is zelden de hele rekening. De extra's hieronder zijn de regels die mensen verrassen, en de meeste worden beslist bij de checkout — en daarom zeggen alle gidsen hetzelfde: lees de factuur regel voor regel vóór je betaalt.",
+        "Een domeinnaam is de eerste extra. Een .com kost doorgaans 10–20 $ per jaar (SERP Mentor; Troiana), 10–30 $ voor veelvoorkomende extensies (SiteGround) of 10–17 $ (HostingConnector); veel hosts bieden er één gratis voor het eerste jaar, waarna het tegen het normale tarief wordt verlengd — Namecheap verlengt een .com tegen 18,48 $ per jaar en GoDaddy tegen 22,99 $ (HostingGuider). Domeinprivacy, waarmee je persoonlijke gegevens worden verborgen in het openbare WHOIS-register, is vaak 10–15 $ per jaar en soms vooraf aangevinkt bij de checkout (HostingConnector). E-mail is de volgende regel: basis-mailboxen worden vaak meegeleverd met shared hosting, maar dedicated zakelijke e-mail kost ongeveer 1–7 $ per gebruiker per maand voor Zoho Mail Lite, Google Workspace of Microsoft 365 (SERP Mentor), of 5–10 $ per mailbox per maand (Troiana) — en drie medewerkers op Google Workspace kosten ongeveer 252 $ per jaar in het uitgewerkte budget van SERP Mentor."
+      ]
+    },
+    {
+      "bullets": [
+        "Een verlengingsprijs die pas bij de checkout verborgen wordt, of een plan waarvan de verlenging twee tot zes keer de introductieprijs is zonder waarschuwing.",
+        "SSL, back-ups of een CDN die als betaalde add-ons worden verkocht, terwijl gerenommeerde hosts ze gratis meeleveren.",
+        "Een betaalde migratievergoeding van 99–149 $ — het is ook de prijs van vertrek (HostingConnector).",
+        "Geen dagelijkse back-ups, of back-ups die niet blijken te bestaan wanneer je ze nodig hebt (Troiana).",
+        "Support die drie dagen duurt, of een account dat wordt opgeschort wegens overschrijding van een resourcelimiet (Troiana).",
+        "Een website die tot stilstand vertraagt wanneer er een nieuwsbrief uitgaat — de hosting is te licht (Troiana).",
+        "Een statische marketingsite op een beheerd plan van 40 $, of een inactieve cloudinstantie op twee procent CPU — betalen voor capaciteit die de website niet nodig heeft (Troiana)."
+      ],
+      "heading": "Waarschuwingssignalen in goedkope hostingoffertes — en wanneer je moet upgraden",
+      "paragraphs": [
+        "Goedkope hosting is niet het probleem; onverklaard goedkoop wel. Een shared plan van 2 $ met een verlenging van 2 $ is een eerlijk product wanneer het als zodanig wordt verkocht (AccuWeb Budget behoudt zijn prijs van 1,99 $). De waarschuwingssignalen verschijnen wanneer een offerte volledige hosting ver onder de gepubliceerde bandbreedtes prijst zonder uit te leggen wat er is uitgesloten — er is stilletjes iets uit de dienst verwijderd. De gepubliceerde bandbreedtes in deze gids geven je de ondergrens voor elk type; een prijs ver daaronder is een vraag, geen koopje.",
+        "Het tweede patroon is de verlengingssprong die pas bij de checkout verborgen wordt: een plan dat in jaar één 36 $ kost en in jaar twee 200 $, is geen plan van 3 $ per maand. Het derde is de lock-in: builderplatformen bundelen hosting met de website en kunnen niet worden verlaten zonder opnieuw te bouwen, en een host die 99–149 $ vraagt voor migratie heeft je vertrek geprijsd. De regel van Troiana is dat vertrekken een kost is die later, één keer, wordt betaald — en het is meestal de duurste regel op de hele rekening.",
+        "Wanneer je moet upgraden is een andere vraag dan wat je moet betalen. De signalen van Troiana dat een website op het verkeerde niveau zit, zijn concreet: de website vertraagt tot stilstand wanneer er een nieuwsbrief uitgaat, een supportticket duurt drie dagen, de host schort het account op wegens overschrijding van een resourcelimiet, of back-ups blijken niet te bestaan wanneer ze nodig zijn. Als een van deze dingen in het afgelopen jaar is gebeurd, is de hosting te licht — en de oplossing is meestal een stap omhoog van 20–50 $ per maand in plaats van een migratie naar iets exotisch. De andere richting telt ook: een statische marketingsite op een beheerd plan van 40 $, of een applicatie op een grote cloudinstantie die op twee procent CPU draait, betaalt voor capaciteit die hij niet nodig heeft."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Verlengingsprijs: waartegen verlengt dit exacte plan, met welke termijn, en is de verlengingsprijs gepubliceerd of alleen zichtbaar bij de checkout?",
+            "Inbegrepen of add-on: zijn SSL, dagelijkse back-ups, een CDN en e-mail inbegrepen, of worden ze afzonderlijk in rekening gebracht — en hoe lang is elk gratis?",
+            "Migratie: is verhuizen naar binnen gratis, en wat kost verhuizen naar buiten?",
+            "Limieten: wat gebeurt er wanneer de website zijn bandbreedte-, opslag- of bezoekerslimiet overschrijdt — throttling, opschorting of een toeslag?",
+            "Support: wat is de werkelijke reactietijd, en is WordPress-specifieke hulp inbegrepen bij een beheerd plan?",
+            "Vertrek: is het domein geregistreerd op naam van jouw bedrijf, en kun je de website exporteren en vertrekken zonder opnieuw te bouwen?"
+          ],
+          "heading": "Vragen om te stellen vóór je koopt",
+          "paragraphs": [
+            "Stuur elke host dezelfde vragen en vergelijk de antwoorden regel voor regel in plaats van de hoofdprijzen te vergelijken."
+          ]
+        },
+        {
+          "heading": "Onze aanpak bij Pixel2Tech",
+          "paragraphs": [
+            "Wij zijn een studio in Lahore die klanten in de Verenigde Staten, Europa en de Golf op afstand bedient, en wij publiceren geen eigen prijzen — een vast bedrag voor een bouw komt na een scopinggesprek, met de website, het hostingtype en de doorlopende kosten schriftelijk benoemd. Wij offreren op deze manier: het domein op naam van jouw bedrijf, hosting gekozen op basis van de verlengingsprijs in plaats van het introductiebadge, SSL en dagelijkse back-ups inbegrepen in plaats van als extra's verkocht, en jouw website en gegevens van jou om mee te nemen als je vertrekt. Toets elke hostingofferte — ook de onze — aan de zes controles hierboven en de gepubliceerde bandbreedtes in deze gids."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hoe kies je de juiste hosting voor je website",
+      "paragraphs": [
+        "Stem het type af op wat de website is, niet op het budget. De beslisregels van Troiana zijn de duidelijkste versie: geen login en geen database, met inhoud die af en toe verandert, betekent statische hosting — gratis. Een WordPress-website met een niet-technische eigenaar betekent managed WordPress voor 20–50 $ per maand. Een maatwerkapplicatie met een technisch team betekent een VPS of managed cloud, afhankelijk van of het team zelf servers wil draaien. Een applicatie met een niet-technisch team betekent managed cloud, met een budget voor iemand om het in te stellen.",
+        "De veelgemaakte fout gaat beide kanten op: betalen voor capaciteit die de website niet nodig heeft, of — schadelijker — 20 $ per maand besparen door een applicatie die geld verdient te plaatsen op hosting die haar niet in de lucht kan houden. De goedkoopste legitieme manier om een website te hosten is een shared plan met een eerlijke verlengingsprijs, of een gratis static host plus een domein voor een website die zelden verandert. Welk type je ook kiest, zet de verlengingsdata voor hosting, domein en e-mail in één agenda, zodat niets zonder een beslissing wordt verlengd — en bekijk elke add-on vóór verlenging en verwijder wat je niet gebruikt. Als je een gehoste winkel vergelijkt met een platformbouw, prijst onze gids over [kosten van Shopify-ontwikkeling](/blog/shopify-development-cost) de platformroute."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.siteground.com/academy/website-hosting-cost",
+      "label": "SiteGround Academy: The Complete Guide to Website Hosting Costs in 2026 (gelezen op 9 december 2026)"
+    },
+    {
+      "href": "https://serpmentor.com/hosting/guides/how-much-does-web-hosting-cost",
+      "label": "SERP Mentor: How Much Does Web Hosting Cost? Monthly & Yearly Prices (gelezen op 9 december 2026)"
+    },
+    {
+      "href": "https://troiana.net/insights/how-much-does-hosting-cost/",
+      "label": "Troiana: How Much Does Website Hosting Cost? (gelezen op 9 december 2026)"
+    },
+    {
+      "href": "https://hostingconnector.com/how-much-does-web-hosting-cost/",
+      "label": "HostingConnector: How Much Does Web Hosting Really Cost in 2026? (gelezen op 9 december 2026)"
+    },
+    {
+      "href": "https://hostingguider.com/blog/web-hosting-cost/",
+      "label": "HostingGuider: How much does web hosting cost in 2026? (gelezen op 9 december 2026)"
+    }
+  ],
+  "title": "Kosten van webhosting: wat hosting kost in 2026, per type (2026)",
+  "translatedAt": "2026-12-09",
+  "translationMethod": "machine"
+}

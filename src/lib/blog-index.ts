@@ -30,6 +30,91 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "linkedin-ads-cost",
+    title: "LinkedIn Ads Cost: CPC, CPM & Cost Per Lead Benchmarks (2026)",
+    excerpt:
+      "LinkedIn ads cost about $9–$14 per click and $200+ per lead in 2026. Benchmarks by source, audience and objective, what $1,000, $3,000 and $10,000 a month buys, and the $10-a-day minimum.",
+    tag: "Marketing",
+    date: "December 9, 2026",
+    time: "11:20 am",
+    author: "Asad Farooq",
+    img: stock("1553877522-43269d4ea984"),
+    imgAlt: "A team meeting with sticky notes on a whiteboard",
+    related: [
+      "google-ads-management-cost",
+      "facebook-ads-management-cost",
+      "social-media-management-cost",
+      "seo-cost",
+    ],
+  },
+  {
+    slug: "content-marketing-cost",
+    title: "Content Marketing Cost: Agency Retainers, Per-Word Rates & What Each Tier Buys (2026)",
+    excerpt:
+      "Content marketing costs $500–$6,000 a month for published packages and $8,000+ at strategy agencies. Per-word rates, what each tier buys and worked budgets for 4, 8 and 12 posts a month, from published 2026 prices.",
+    tag: "Marketing",
+    date: "December 9, 2026",
+    time: "11:00 am",
+    author: "Asad Farooq",
+    img: stock("1497366216548-37526070297c"),
+    imgAlt: "A bright modern office workspace with desks and plants",
+    related: ["seo-cost", "social-media-management-cost", "email-marketing-cost", "branding-cost"],
+  },
+  {
+    slug: "website-design-cost-qatar",
+    title: "Website Design Cost in Qatar: 2026 Prices in QAR by Site Type",
+    excerpt:
+      "Website design in Qatar costs QAR 3,000–8,000 for a basic business site in 2026, and the published market runs from QAR 300 to QAR 200,000+ — with bilingual costs, running costs and five Qatar agencies compared.",
+    tag: "Web Development",
+    date: "December 9, 2026",
+    time: "10:40 am",
+    author: "Asad Farooq",
+    img: stock("1556761175-b413da4baf72"),
+    imgAlt: "Colleagues in a meeting around a table with laptops",
+    related: [
+      "website-design-cost-dubai",
+      "website-design-cost-saudi-arabia",
+      "local-seo-service-businesses-dubai-qatar",
+      "ecommerce-website-cost",
+    ],
+  },
+  {
+    slug: "website-hosting-cost",
+    title: "Website Hosting Cost: What Hosting Costs in 2026, by Type (2026)",
+    excerpt:
+      "Website hosting costs $2–$15 a month on intro offers in 2026, but renewals run $10–$45. Hosting prices by type, the renewal-price trap, hidden costs and worked yearly budgets for a blog, a small business site and an online store.",
+    tag: "Web Development",
+    date: "December 9, 2026",
+    time: "10:20 am",
+    author: "Asad Farooq",
+    img: stock("1461749280684-dccba630e2f6"),
+    imgAlt: "Lines of code on a laptop screen in a dark workspace",
+    related: [
+      "website-maintenance-cost",
+      "ecommerce-website-cost",
+      "shopify-development-cost",
+      "woocommerce-development-cost",
+    ],
+  },
+  {
+    slug: "facebook-ads-management-cost",
+    title: "Facebook Ads Management Cost: Agency Fees, Creative Costs & Monthly Budgets (2026)",
+    excerpt:
+      "Facebook ads management costs $750–$5,000 a month in 2026, on top of ad spend. Fees by spend band, creative costs, benchmarks and worked monthly budgets at $3,000, $10,000 and $30,000 of spend.",
+    tag: "Marketing",
+    date: "December 9, 2026",
+    time: "10:00 am",
+    author: "Asad Farooq",
+    img: stock("1519389950473-47ba0277781c"),
+    imgAlt: "A team of people working together at a table with laptops",
+    related: [
+      "google-ads-management-cost",
+      "social-media-management-cost",
+      "landing-page-design-cost",
+      "seo-cost",
+    ],
+  },
+  {
     slug: "website-design-cost-saudi-arabia",
     title: "Website Design Cost in Saudi Arabia: 2026 Prices in SAR by Site Type",
     excerpt:

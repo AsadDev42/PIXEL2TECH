@@ -1,0 +1,275 @@
+{
+  "cta": {
+    "body": "Inviaci la proposta e un breve brief. Ti diremo come si confronta con le fasce pubblicate per il 2026 in questa guida — per tipo di hosting, prezzo di rinnovo e ciò che è incluso — e cosa dovrebbe acquistare lo stesso budget, che tu lavori con noi o meno. Per un nuovo progetto, diamo un preventivo fisso dopo una breve chiamata di scoping, con dominio e hosting intestati alla tua azienda.",
+    "title": "Vuoi un secondo parere su un preventivo di hosting?"
+  },
+  "description": "L'hosting di un sito web costa 2–15 $ al mese con le offerte introduttive nel 2026, ma i rinnovi arrivano a 10–45 $. Prezzi dell'hosting per tipo, la trappola del prezzo di rinnovo e budget annuali calcolati.",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo a Lahore, in Pakistan, che serve clienti negli Stati Uniti, in Europa e nel Golfo da remoto. Non pubblichiamo i nostri prezzi, quindi ogni cifra in questa guida è una cifra di mercato letta su una guida ai prezzi dell'hosting pubblicata nel 2026, con fonte e data di lettura indicate. Le guide che citiamo non sono d'accordo tra loro in alcuni punti — il rinnovo dell'hosting condiviso di una guida parte da 4 $ al mese e quello di un'altra da 10 $ — e segnaliamo dove non sono d'accordo invece di presentare un unico numero come il prezzo.",
+  "faqs": [
+    {
+      "a": "L'hosting condiviso è circa 1–4 $ al mese con le offerte introduttive e 4–18 $ al rinnovo (SERP Mentor), o 2–15 $ per il primo periodo e 10–45 $ al rinnovo sulla fascia più ampia di SiteGround. L'hosting WordPress gestito costa circa 20–35 $ al mese, un VPS non gestito 5–15 $, il cloud gestito da circa 11 $, e un server dedicato da circa 80 $ al mese.",
+      "q": "Quanto costa l'hosting di un sito web al mese?"
+    },
+    {
+      "a": "Un piccolo sito web costa tipicamente circa 50–150 $ all'anno di hosting dopo il primo anno, più un dominio a circa 10–20 $ (SERP Mentor). Un esempio concreto per una piccola impresa, basato su prezzi pubblicati, arriva a 38,84 $ nel primo anno e 74,36 $ all'anno dopo (HostingGuider). Negozi e piattaforme gestite costano di più, da poche centinaia di dollari all'anno in su.",
+      "q": "Quanto costa l'hosting di un sito web all'anno?"
+    },
+    {
+      "a": "La maggior parte degli host condivisi applica un prezzo promozionale per il primo periodo, poi rinnova alla tariffa standard, spesso da due a sei volte superiore. SiteGround StartUp passa da 2,99 $ a 17,99 $ al mese, Hostinger Premium da 2,99 $ a 10,99 $, e Bluehost Starter da 3,99 $ a 9,99 $ (HostingConnector). I provider VPS e cloud di solito applicano lo stesso prezzo fin dall'inizio.",
+      "q": "Perché il secondo anno di hosting è più costoso?"
+    },
+    {
+      "a": "Molti host condivisi includono un dominio gratuito per il primo anno, che poi si rinnova alla tariffa normale — tipicamente 10–20 $ all'anno per un .com (SERP Mentor), 10–30 $ sulla fascia di SiteGround, o 18,48 $ presso Namecheap e 22,99 $ presso GoDaddy (HostingGuider). Il dominio e l'hosting sono acquisti separati e possono provenire da aziende diverse.",
+      "q": "Il nome di dominio è incluso nell'hosting?"
+    },
+    {
+      "a": "Raramente. Quasi tutti gli host affidabili includono certificati SSL gratuiti tramite Let's Encrypt, e i certificati a pagamento servono solo per casi speciali come alcuni requisiti enterprise o convalidati per l'organizzazione (SERP Mentor; Troiana). Attenzione ai piani economici che includono l'SSL gratuito solo per un anno — il piano Economy di GoDaddy lo fa (HostingGuider).",
+      "q": "Devo pagare per un certificato SSL?"
+    },
+    {
+      "a": "Per un sito che cambia raramente, una piattaforma gratuita di hosting statico come Cloudflare Pages, Netlify, Vercel o GitHub Pages più un dominio a 10–20 $ all'anno. Per WordPress, un piano condiviso economico con un rinnovo gentile — AccuWeb Budget resta a 1,99 $ al mese e InterServer si rinnova a 7 $ al mese a ogni termine (HostingGuider; HostingConnector).",
+      "q": "Qual è il modo più economico per ospitare un sito web?"
+    },
+    {
+      "a": "WordPress funziona su hosting condiviso ordinario da pochi dollari al mese con le offerte introduttive, con rinnovo intorno a 4–18 $ (SERP Mentor). L'hosting WordPress gestito, dove l'host gestisce aggiornamenti, caching, backup e sicurezza, costa circa 20–35 $ al mese e oltre — 180–350 $ all'anno sulla fascia di HostingGuider — e l'hosting WooCommerce per un negozio costa 3–15 $ al mese all'introduzione e 15–45 $ al rinnovo (SiteGround).",
+      "q": "Quanto costa l'hosting WordPress?"
+    }
+  ],
+  "heading": "Costo dell'hosting di un sito web: quanto costa l'hosting nel 2026, per tipo (2026)",
+  "internalLinks": [
+    { "label": "Servizi di sviluppo di siti web", "to": "/services/website-development" },
+    { "label": "Costo di manutenzione di un sito web", "to": "/blog/website-maintenance-cost" },
+    { "label": "Costo di un sito ecommerce", "to": "/blog/ecommerce-website-cost" },
+    { "label": "Costo di sviluppo Shopify", "to": "/blog/shopify-development-cost" },
+    { "label": "Costo di sviluppo WooCommerce", "to": "/blog/woocommerce-development-cost" }
+  ],
+  "intro": "L'hosting di un sito web costa 2–15 $ al mese con le offerte introduttive nel 2026, ma i rinnovi arrivano a 10–45 $. Prezzi dell'hosting per tipo, la trappola del prezzo di rinnovo e budget annuali calcolati.",
+  "keyTakeaways": [
+    "L'hosting di un sito web costa 2–15 $ al mese con le offerte introduttive nel 2026, ma il prezzo di rinnovo è il prezzo reale: l'hosting condiviso si rinnova a 10–45 $ al mese (SiteGround) o a 4–18 $ (SERP Mentor), quindi un piano che costa 36 $ nel primo anno può costare 200 $ all'anno dal secondo anno.",
+    "L'hosting condiviso è l'opzione a pagamento più economica e tutto ciò di cui la maggior parte dei piccoli siti ha mai bisogno, a 1–10 $ al mese (HostingConnector); l'hosting WordPress gestito costa 20–35 $ al mese, un VPS non gestito 5–15 $, il cloud gestito da circa 11 $, e un server dedicato da circa 80 $ al mese.",
+    "La trappola del prezzo di rinnovo è l'idea chiave: la maggior parte degli host condivisi applica un prezzo promozionale per il primo periodo, poi rinnova a un importo da due a sei volte superiore — SiteGround StartUp passa da 2,99 $ a 17,99 $ al mese, Hostinger Premium da 2,99 $ a 10,99 $, Bluehost Starter da 3,99 $ a 9,99 $ (HostingConnector).",
+    "Un piccolo sito web costa tipicamente circa 50–150 $ all'anno di hosting dopo il primo anno, più un dominio a 10–20 $ all'anno (SERP Mentor); un esempio concreto per una piccola impresa, basato su prezzi pubblicati, arriva a 38,84 $ nel primo anno e a 74,36 $ all'anno dopo (HostingGuider).",
+    "Sono gli extra a decidere la fattura reale: un dominio a 10–30 $ all'anno, la privacy del dominio a 10–15 $ all'anno, l'email aziendale a 1–10 $ per casella al mese, la migrazione a pagamento a 99–149 $ — mentre l'SSL è gratuito su quasi tutti gli host affidabili tramite Let's Encrypt."
+  ],
+  "keywords": [
+    "costo hosting sito web",
+    "quanto costa un hosting",
+    "prezzi hosting web",
+    "costo hosting mensile",
+    "hosting condiviso costo",
+    "costo hosting annuale",
+    "quanto costa ospitare un sito web"
+  ],
+  "kind": "article",
+  "nav": "Costo dell'hosting di un sito web: quanto costa l'hosting nel 2026, per tipo (2026)",
+  "path": "/blog/website-hosting-cost",
+  "sections": [
+    {
+      "definition": "L'hosting di un sito web costa 2–15 $ al mese con le offerte introduttive nel 2026 per l'hosting condiviso, con rinnovo a 10–45 $ al mese, mentre l'hosting WordPress gestito costa 20–35 $ al mese, un VPS non gestito 5–15 $, il cloud gestito da circa 11 $ e un server dedicato da circa 80 $ al mese. Un piccolo sito web costa tipicamente circa 50–150 $ all'anno di hosting dopo il primo anno, più un dominio a 10–20 $ all'anno.",
+      "heading": "Quanto costa l'hosting di un sito web nel 2026?",
+      "paragraphs": [
+        "Ogni cifra qui è stata letta su una guida ai prezzi dell'hosting pubblicata nel 2026 il 9 dicembre 2026: la guida completa di SiteGround Academy ai costi dell'hosting di un sito web, i prezzi mensili e annuali dell'hosting di SERP Mentor (verificati nell'ottobre 2026), la guida ai costi dell'hosting di Troiana (26 settembre 2026), la guida ai costi dell'hosting 2026 di HostingConnector (verificata il 13 settembre 2026) e la guida ai costi dell'hosting web di HostingGuider (prezzi letti dal 25 settembre al 4 ottobre 2026). Quando una cifra è un nostro calcolo su una tariffa pubblicata, lo diciamo.",
+        "La risposta onesta è una fascia, non un numero, perché il tipo di hosting determina la maggior parte della fattura — e perché il prezzo con cui ti iscrivi non è quasi mai il prezzo che continuerai a pagare. Un sito di marketing statico può essere ospitato gratuitamente, un sito di una piccola impresa per pochi dollari al mese, e un negozio online trafficato per poche centinaia di dollari all'anno. Questa guida prezza ogni tipo, poi mostra quanto pagano realmente tre siti nel primo e nel secondo anno. Se stai pianificando l'intero sito, non solo l'hosting, la nostra pagina dei [servizi di sviluppo di siti web](/services/website-development) spiega come la realizzazione e l'hosting si integrano."
+      ],
+      "table": {
+        "caption": "Costo dell'hosting di un sito web a colpo d'occhio (cifre pubblicate nel 2026, lette il 9 dicembre 2026)",
+        "headers": [
+          "Tipo di hosting",
+          "Prezzo introduttivo al mese",
+          "Prezzo di rinnovo al mese",
+          "Ideale per"
+        ],
+        "rows": [
+          [
+            "Hosting statico",
+            "Gratuito",
+            "Gratuito–20 $",
+            "Siti di marketing, portfolio, documentazione"
+          ],
+          ["Hosting condiviso", "1–15 $", "4–45 $", "Blog, portfolio, siti di piccole imprese"],
+          ["WordPress gestito", "15–35 $", "18–100 $", "Siti WordPress aziendali"],
+          ["Hosting WooCommerce", "3–15 $", "15–45 $", "Piccoli e medi negozi online"],
+          ["VPS non gestito", "2–9 $", "5–15 $", "Sviluppatori, app, strumenti self-hosted"],
+          ["VPS gestito", "30–54 $", "55–77 $", "Siti in crescita che necessitano gestione"],
+          ["Cloud gestito", "8–11 $", "11–26 $", "Siti in rapida crescita e ad alto traffico"],
+          ["Server dedicato", "35–100 $", "50–154 $", "Grandi negozi, siti con molte risorse"]
+        ]
+      }
+    },
+    {
+      "heading": "La trappola del prezzo di rinnovo: prezzo introduttivo vs prezzo di rinnovo",
+      "paragraphs": [
+        "Questa è l'unica idea che decide se un preventivo di hosting è onesto. La maggior parte degli host condivisi pubblicizza un prezzo promozionale che vale solo per il primo periodo — spesso richiedendo un pagamento anticipato da uno a quattro anni — e dopo di che il piano si rinnova alla tariffa standard, comunemente da due a sei volte superiore. Il primo anno è lo sconto di benvenuto; il secondo anno è il prezzo reale.",
+        "Il salto non è un dettaglio in piccolo; è l'intero budget. Tre piani nominati dalla guida di HostingConnector, verificata nel maggio 2026, mostrano lo schema: Bluehost Starter passa da 3,99 $ al mese a 9,99 $, SiteGround StartUp da 2,99 $ a 17,99 $, e Hostinger Premium da 2,99 $ a 10,99 $. Ecco perché due host con prezzi di iscrizione quasi identici possono costare importi molto diversi in tre anni — un host con un basso prezzo di rinnovo pubblicato è di gran lunga più economico a lungo termine di uno che rinnova a 14–18 $ al mese.",
+        "L'eccezione conferma la regola. InterServer rinnova a 7 $ al mese a ogni termine, e HostingGuider osserva che il piano Budget di AccuWeb mantiene il suo prezzo di 1,99 $ al rinnovo — nessun salto. I provider VPS e cloud come Hetzner, DigitalOcean e Cloudways per lo più saltano del tutto la promozione: il prezzo che vedi è il prezzo che mantieni. Prima di pagare, controlla il prezzo di rinnovo sulla scheda del piano o nei dettagli del checkout, e confronta i primi periodi più lunghi — molti host ti permettono di mantenere il prezzo introduttivo per 24 o 36 mesi se paghi in anticipo per quel periodo."
+      ],
+      "table": {
+        "caption": "Prezzo introduttivo vs prezzo di rinnovo su piani nominati (HostingConnector, verificato maggio 2026; HostingGuider, ottobre 2026)",
+        "headers": ["Piano", "Prezzo introduttivo", "Prezzo di rinnovo", "Il salto"],
+        "rows": [
+          ["Bluehost Starter", "3,99 $ al mese", "9,99 $ al mese", "Circa 2,5×"],
+          ["SiteGround StartUp", "2,99 $ al mese", "17,99 $ al mese", "Circa 6×"],
+          ["Hostinger Premium", "2,99 $ al mese", "10,99 $ al mese", "Circa 3,7×"],
+          ["InterServer Standard", "1 $ per 3 mesi", "7 $ al mese, a ogni termine", "Nessun salto"],
+          ["AccuWeb Budget", "1,99 $ al mese", "1,99 $ al mese", "Nessun salto"],
+          ["Namecheap Stellar", "27,36 $ all'anno", "55,88 $ all'anno", "Circa 2×"]
+        ]
+      }
+    },
+    {
+      "heading": "Costo dell'hosting condiviso",
+      "paragraphs": [
+        "L'hosting condiviso è l'opzione a pagamento più economica e il punto di partenza giusto per la maggior parte dei siti. Con l'hosting condiviso condividi le risorse di un server — spazio di archiviazione, larghezza di banda e potenza di elaborazione — con centinaia o migliaia di altri siti web, ed è per questo che è economico e non richiede competenze tecniche. SiteGround lo prezza a 2–15 $ al mese per il primo periodo, poi 10–45 $ al mese al rinnovo; la fascia di SERP Mentor è più bassa, circa 1–4 $ al mese con le offerte introduttive e 4–18 $ al rinnovo; HostingConnector colloca la fascia realistica a 1–10 $ al mese; e HostingGuider, leggendo le pagine ufficiali dei prezzi, trova 1,89–5,99 $ all'introduzione e 1,99–17,99 $ al rinnovo, con la maggior parte dei piani base che parte tra 2 $ e 4 $ e si rinnova tra 8 $ e 14 $.",
+        "Le guide non sono d'accordo sulla fascia di rinnovo esatta perché misurano cose diverse — la fascia di SiteGround copre anche i livelli superiori oltre ai piani base, mentre SERP Mentor e HostingGuider si concentrano sui piani base — ma sono d'accordo sulla forma: pochi dollari al mese per iniziare, un rinnovo da due a sei volte superiore, e un primo anno di circa 23–72 $ (HostingGuider) contro 24–180 $ sulla fascia più ampia di SiteGround. L'hosting condiviso è adatto a un blog, un portfolio o un sito di una piccola impresa con poche migliaia di visitatori al mese. Il suo limite è basso: se il sito di un vicino viene attaccato o diventa trafficato, anche il tuo ne risente, e il supporto è generalmente lento. La nostra guida sul [costo di manutenzione di un sito web](/blog/website-maintenance-cost) copre quanto costa mantenere quel sito in funzione oltre all'hosting.",
+        "Due dettagli contano più del prezzo in evidenza. Primo, la durata: le tariffe introduttive più basse di solito richiedono un pagamento anticipato di 36 o 48 mesi, quindi il prezzo «mensile» è in realtà un impegno pluriennale pagato in anticipo. Secondo, ciò che è incluso: i piani condivisi di SiteGround includono un certificato SSL, un account email aziendale e backup giornalieri senza costi aggiuntivi, mentre altri host economici vendono gli stessi elementi come componenti aggiuntivi."
+      ]
+    },
+    {
+      "heading": "Costo dell'hosting WordPress gestito e WooCommerce",
+      "paragraphs": [
+        "L'hosting WordPress gestito è hosting condiviso ottimizzato per WordPress, con l'host che gestisce aggiornamenti, caching, sicurezza e backup — la manutenzione che un sito WordPress altrimenti salta. SERP Mentor lo prezza a circa 20–35 $ al mese e oltre; HostingConnector a 15–40 $; Troiana a 20–100 $; e HostingGuider, leggendo le pagine ufficiali dei prezzi, a 14,99–35 $ al mese all'introduzione e 17,99–35 $ al rinnovo, ovvero 180–350 $ all'anno. I piani nominati mostrano la dispersione: DreamPress 1 a 14,99 $ al mese nel primo anno, poi 19,99 $; WPX Starter a 17,99 $ al mese; Pressable S1 a 25 $ al mese; Rocket.net Starter a 30 $ al mese senza aumento di rinnovo promesso; e Kinsta Single 35k a 35 $ al mese.",
+        "L'hosting WordPress economico è un prodotto diverso e non va confuso con esso: i piani condivisi ottimizzati per WordPress, non quelli gestiti, costano circa 3–4 $ al mese all'introduzione e 5,74–10,99 $ al rinnovo (HostingGuider). Il premio rispetto all'hosting condiviso compra la manutenzione: aggiornamenti applicati, un firewall attivo, caching gestito, backup eseguiti e supporto specifico per WordPress che risponde ai ticket. La regola di Troiana è che l'hosting WordPress gestito vale la pena per qualsiasi sito WordPress che conta, e la sua guida prezza i siti WordPress aziendali critici a 20–50 $ al mese.",
+        "L'hosting WooCommerce si colloca un po' più in alto, perché un negozio ha bisogno di più risorse del server rispetto a un blog. SiteGround lo prezza a circa 3–15 $ al mese per il primo periodo e 15–45 $ al rinnovo, con i negozi più grandi che pagano di più, e la sua tabella annuale colloca un negozio online a 36–180 $ nel primo anno e 180–540 $ all'anno dopo il rinnovo. Carrelli e checkout non possono essere memorizzati nella cache, quindi i negozi hanno bisogno di più CPU e memoria di un sito vetrina — ed è per questo che un negozio supera l'hosting condiviso prima di un blog. La nostra guida sul [costo di un sito ecommerce](/blog/ecommerce-website-cost) prezza la realizzazione del negozio stesso, e la nostra guida sul [costo di sviluppo WooCommerce](/blog/woocommerce-development-cost) copre in dettaglio la realizzazione WooCommerce."
+      ]
+    },
+    {
+      "heading": "Costo dell'hosting VPS",
+      "paragraphs": [
+        "Un VPS — un server privato virtuale — è una fetta di server riservata a te, con più controllo e più responsabilità rispetto all'hosting condiviso. Un VPS non gestito è il modo più economico per ottenere risorse dedicate: SERP Mentor lo prezza da circa 5,50 €–7 $ al mese per iniziare, HostingGuider a 5–15 $ al mese una volta terminate le offerte introduttive, HostingConnector a 6–60 $, e Troiana a 5–80 $. I piani nominati mostrano quanto è basso il minimo: il Droplet da 1 GiB di DigitalOcean a 6 $ al mese, il piano da 1 GB di Vultr a 5 $, IONOS VPS+ S+ a 2 $ al mese per tre mesi poi 6 $, e il VPS da 2 GB di GoDaddy a 8,99 $ al mese con un contratto di tre anni, poi 14,99 $.",
+        "Il divario di prezzo tra non gestito e gestito è il senso stesso di un VPS. Un VPS gestito, dove l'host gestisce aggiornamenti e sicurezza, si rinnova a 54,95–76,95 $ al mese (HostingGuider): ScalaHosting Build #1 parte da 29,95 $ al mese con un contratto di 36 mesi e si rinnova a 54,95 $, Web Shuttle di HostArmada costa 29,95 $ per il primo mese poi 59,90 $, e FastComet Cloud 2 costa 53,87 $ poi 76,95 $. La fascia più ampia di SiteGround per i VPS a tariffe normali è 20–100 $ al mese.",
+        "Troiana esprime il compromesso chiaramente: un VPS è un ottimo rapporto qualità-prezzo per un team con qualcuno che sa amministrare Linux, applicare patch, monitorarlo e ripristinarlo, e una responsabilità per un team senza di lui — perché il costo non è la tariffa mensile, sono le ore. SERP Mentor è d'accordo: l'hosting non gestito è più economico in denaro e più costoso in ore. Se nessuno nel tuo team sa gestire un server, il VPS da 5 $ è l'opzione più costosa in questa pagina."
+      ]
+    },
+    {
+      "heading": "Costo dell'hosting cloud e dedicato",
+      "paragraphs": [
+        "L'hosting cloud è un passo avanti rispetto al VPS sia in risorse che in prezzo: più server collegati in rete, con migliore scalabilità, affidabilità e uptime. L'hosting cloud base costa circa 8–11 $ al mese all'introduzione e 11–26 $ una volta terminato un eventuale periodo introduttivo (HostingGuider); SERP Mentor prezza il cloud gestito da circa 11 $ al mese; Troiana prezza il cloud gestito o l'hosting di piattaforma a 50–500 $+ al mese per applicazioni reali; e la fascia di SiteGround va da 10–100 $ al mese sui piani base fino a 400 $ al mese per configurazioni gestite con più risorse. Piani nominati: Cloudways fattura a ore senza contratto — il suo server DigitalOcean da 1 GB costa 11 $ al mese e il server da 2 GB 24 $ — mentre Hostinger Cloud Startup è 7,99 $ al mese con un contratto di 48 mesi e si rinnova a 25,99 $.",
+        "Un server dedicato è l'opzione più costosa: affitti un intero server fisico per i tuoi siti. SiteGround lo prezza da circa 80 $ al mese, arrivando comunemente a 500 $; HostingConnector prezza l'hosting dedicato a 59–300 $+ al mese; e HostingGuider, leggendo le pagine ufficiali, trova server dedicati base a 49,99–154 $ al mese a tariffe normali, ovvero circa 600–1.848 $ all'anno. Server base nominati: InMotion Aspire a 35 $ al mese, con rinnovo a 49,99 $; OVHcloud RISE-1 a 60,30 $ al mese per il primo anno, poi 67 $; InMotion Essential a 99,99 $ al mese senza sconto introduttivo; e lo Xeon E-2134 di Liquid Web a 77 $ al mese per due mesi, poi 154 $.",
+        "La gestione spiega gran parte della dispersione: Liquid Web vende i suoi server completamente gestiti, mentre InMotion addebita 90 $ al mese in più per la sua versione gestita Premier Care. L'hosting dedicato vale la pena solo per grandi negozi o siti con molte risorse, e la tabella annuale di SiteGround colloca un grande negozio su hosting dedicato a 960–6.000 $ nel primo anno e 960–8.400 $ all'anno dopo. Per la maggior parte dei siti, l'hosting cloud è il tetto — il dedicato è per carichi di lavoro che hanno davvero bisogno di un'intera macchina."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Fai il budget sul secondo anno, non sul primo. Un blog personale costa circa 71 $ all'anno, un sito di piccola impresa circa 74 $, e un negozio online 180–540 $ — e in ogni caso il prezzo di rinnovo, non il prezzo introduttivo, è il numero che appartiene al business plan. Se un piano è ancora adatto alla sua tariffa di rinnovo, è della dimensione giusta; se è adatto solo alla tariffa introduttiva, è un piano di un anno con una sorpresa allegata.",
+        "title": "Il punto essenziale"
+      },
+      "heading": "Budget annuali calcolati: blog personale, sito di piccola impresa, negozio online",
+      "paragraphs": [
+        "Le fasce diventano utili quando vengono prezzate su un sito reale. La tabella qui sotto prezza tre siti usando solo le cifre pubblicate in questa guida, e ogni riga è un nostro calcolo su tariffe pubblicate. Lo schema è lo stesso in tutti e tre: il primo anno è la promozione, il secondo anno è il prezzo — quindi fai il budget sul secondo anno, non sul primo.",
+        "Il blog personale è il caso onesto più economico. SERP Mentor prezza un blog personale a circa 71 $ nel secondo anno: Namecheap Stellar a circa 56 $ all'anno al rinnovo, più un dominio a circa 15 $, con l'email inclusa. Nel primo anno lo stesso sito costa circa 23–72 $ di hosting sulla fascia introduttiva di HostingGuider, con il dominio di solito gratuito — quindi il blog raddoppia circa il costo dal primo al secondo anno, e resta sotto i 100 $ all'anno in entrambi i casi.",
+        "Il sito di piccola impresa usa l'esempio calcolato di HostingGuider, costruito solo da prezzi pubblicati: hosting Namecheap Stellar a 27,36 $ nel primo anno e 55,88 $ nel secondo, un dominio .com a 11,48 $ poi 18,48 $, con 30 caselle email e backup settimanali inclusi a 0 $ — un totale di 38,84 $ nel primo anno e 74,36 $ all'anno dopo. Il negozio online è il salto: un negozio WooCommerce costa 36–180 $ nel primo anno sulla fascia introduttiva di SiteGround, poi 180–540 $ all'anno al rinnovo, mentre l'esempio di negozio su cloud gestito di SERP Mentor — Cloudways a 11–30 $ al mese, un dominio a circa 15 $ e una casella a circa 84 $ all'anno — arriva a circa 230–460 $ all'anno dal secondo anno."
+      ],
+      "table": {
+        "caption": "Tre budget annuali di hosting, anno 1 vs anno 2+ (nostri calcoli su cifre pubblicate nel 2026)",
+        "headers": ["Sito", "Totale anno 1", "Anno 2 e successivi", "Cosa è incluso"],
+        "rows": [
+          [
+            "Blog personale",
+            "Circa 23–72 $",
+            "Circa 71 $ all'anno",
+            "Hosting condiviso (Namecheap Stellar ~56 $/anno al rinnovo) + dominio ~15 $; email inclusa"
+          ],
+          [
+            "Sito di piccola impresa",
+            "38,84 $",
+            "74,36 $ all'anno",
+            "Namecheap Stellar + dominio .com; 30 caselle e backup settimanali inclusi"
+          ],
+          [
+            "Negozio online",
+            "Circa 36–180 $",
+            "Circa 180–540 $ all'anno",
+            "Hosting WooCommerce al rinnovo; negozio su cloud gestito ~230–460 $ all'anno"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Nome di dominio: 10–30 $ all'anno per un .com, spesso gratuito nel primo anno e poi rinnovato alla tariffa normale (SiteGround; SERP Mentor; HostingGuider).",
+        "Privacy del dominio: 10–15 $ all'anno, talvolta preselezionata al checkout — deselezionala se non ti serve (HostingConnector).",
+        "Email aziendale: 1–7 $ per utente al mese (Zoho, Google Workspace, Microsoft 365) o 5–10 $ per casella al mese; tre dipendenti su Google Workspace sono circa 252 $ all'anno (SERP Mentor; Troiana).",
+        "Backup: inclusi giornalmente su alcuni piani, un componente aggiuntivo su altri; DigitalOcean addebita il 20% del prezzo del Droplet per i backup settimanali, il 30% per quelli giornalieri (HostingGuider).",
+        "Certificato SSL: gratuito su quasi tutti gli host affidabili tramite Let's Encrypt; i certificati a pagamento costano 10–1.000 $ all'anno, e alcuni piani economici includono l'SSL gratuito solo per un anno (Troiana; SERP Mentor; SiteGround; HostingGuider).",
+        "Migrazione a pagamento: 99–149 $ presso alcuni host, gratuita presso altri — controlla prima di firmare, perché è anche il costo di andarsene (HostingConnector).",
+        "Eccedenze di larghezza di banda e database: la maggior parte dei livelli include una generosa franchigia e addebita le eccedenze, e un picco virale, lo scraping o immagini di grandi dimensioni possono produrre una fattura molto superiore al prezzo del piano (Troiana)."
+      ],
+      "heading": "Costi nascosti: privacy del dominio, backup, email, SSL e migrazione",
+      "paragraphs": [
+        "Il prezzo del piano è raramente l'intera fattura. Gli extra qui sotto sono le voci che sorprendono le persone, e la maggior parte di essi viene decisa al checkout — ed è per questo che tutte le guide dicono la stessa cosa: leggi la fattura riga per riga prima di pagare.",
+        "Un nome di dominio è il primo extra. Un .com costa tipicamente 10–20 $ all'anno (SERP Mentor; Troiana), 10–30 $ per le estensioni comuni (SiteGround) o 10–17 $ (HostingConnector); molti host ne includono uno gratuito per il primo anno, poi si rinnova alla tariffa normale — Namecheap rinnova un .com a 18,48 $ all'anno e GoDaddy a 22,99 $ (HostingGuider). La privacy del dominio, che nasconde i tuoi dati personali dal record WHOIS pubblico, è spesso 10–15 $ all'anno e talvolta preselezionata al checkout (HostingConnector). L'email è la voce successiva: le caselle di base spesso sono incluse con l'hosting condiviso, ma l'email aziendale dedicata costa circa 1–7 $ per utente al mese per Zoho Mail Lite, Google Workspace o Microsoft 365 (SERP Mentor), o 5–10 $ per casella al mese (Troiana) — e tre dipendenti su Google Workspace costano circa 252 $ all'anno nel budget calcolato di SERP Mentor."
+      ]
+    },
+    {
+      "bullets": [
+        "Un prezzo di rinnovo nascosto fino al checkout, o un piano il cui rinnovo è da due a sei volte il prezzo introduttivo senza avviso.",
+        "SSL, backup o CDN venduti come componenti aggiuntivi a pagamento quando host affidabili li includono gratuitamente.",
+        "Una tariffa di migrazione a pagamento di 99–149 $ — è anche il prezzo di andarsene (HostingConnector).",
+        "Nessun backup giornaliero, o backup che risultano non esistere quando servono (Troiana).",
+        "Supporto che richiede tre giorni, o un account sospeso per aver superato un limite di risorse (Troiana).",
+        "Un sito che rallenta fino a fermarsi quando esce una newsletter — l'hosting è sottodimensionato (Troiana).",
+        "Un sito di marketing statico su un piano gestito da 40 $, o un'istanza cloud inattiva al due percento di CPU — si paga per una capacità di cui il sito non ha bisogno (Troiana)."
+      ],
+      "heading": "Segnali d'allarme nelle offerte di hosting economico — e quando passare a un livello superiore",
+      "paragraphs": [
+        "L'hosting economico non è il problema; l'economico inspiegato lo è. Un piano condiviso da 2 $ con un rinnovo da 2 $ è un prodotto onesto quando venduto come tale (AccuWeb Budget mantiene il suo prezzo di 1,99 $). I segnali d'allarme compaiono quando un preventivo prezza l'hosting completo molto al di sotto delle fasce pubblicate senza spiegare cosa è escluso — qualcosa nel servizio è stato silenziosamente rimosso. Le fasce pubblicate in questa guida ti danno il minimo per ogni tipo; un prezzo molto al di sotto di esse è una domanda, non un affare.",
+        "Il secondo schema è il salto di rinnovo nascosto fino al checkout: un piano che costa 36 $ nel primo anno e 200 $ nel secondo non è un piano da 3 $ al mese. Il terzo è il lock-in: le piattaforme builder raggruppano l'hosting con il sito e non possono essere lasciate senza ricostruire, e un host che addebita 99–149 $ per la migrazione ha prezzato la tua uscita. La regola di Troiana è che uscire è un costo pagato dopo, una volta — ed è di solito la voce più costosa dell'intera fattura.",
+        "Quando passare a un livello superiore è una domanda diversa da quanto pagare. I segnali di Troiana che un sito è sul livello sbagliato sono concreti: il sito rallenta fino a fermarsi quando esce una newsletter, un ticket di supporto richiede tre giorni, l'host sospende l'account per aver superato un limite di risorse, o i backup risultano non esistere quando servono. Se uno di questi è accaduto nell'ultimo anno, l'hosting è sottodimensionato — e la soluzione è di solito un passo avanti di 20–50 $ al mese piuttosto che una migrazione verso qualcosa di esotico. Anche l'altra direzione conta: un sito di marketing statico su un piano gestito da 40 $, o un'applicazione su una grande istanza cloud ferma al due percento di CPU, sta pagando per una capacità di cui non ha bisogno."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Prezzo di rinnovo: a quanto si rinnova esattamente questo piano, con quale durata, e il prezzo di rinnovo è pubblicato o mostrato solo al checkout?",
+            "Incluso o aggiuntivo: SSL, backup giornalieri, CDN ed email sono inclusi, o addebitati separatamente — e per quanto tempo ciascuno è gratuito?",
+            "Migrazione: spostarsi dentro è gratuito, e quanto costa spostarsi fuori?",
+            "Limiti: cosa succede quando il sito supera il limite di larghezza di banda, spazio di archiviazione o visite — throttling, sospensione, o un addebito per eccedenza?",
+            "Supporto: qual è il tempo di risposta reale, e l'aiuto specifico per WordPress è incluso in un piano gestito?",
+            "Uscita: il dominio è registrato a nome della tua azienda, e puoi esportare il sito e andartene senza ricostruirlo?"
+          ],
+          "heading": "Domande da porre prima di acquistare",
+          "paragraphs": [
+            "Invia a ogni host le stesse domande e confronta le risposte riga per riga invece di confrontare i prezzi in evidenza."
+          ]
+        },
+        {
+          "heading": "Il nostro approccio a Pixel2Tech",
+          "paragraphs": [
+            "Siamo uno studio di Lahore che serve clienti negli Stati Uniti, in Europa e nel Golfo da remoto, e non pubblichiamo i nostri prezzi — una cifra fissa per una realizzazione arriva dopo una chiamata di scoping, con il sito, il tipo di hosting e i costi correnti indicati per iscritto. Preventiviamo in questo modo: il dominio a nome della tua azienda, l'hosting scelto sul suo prezzo di rinnovo piuttosto che sul suo badge introduttivo, SSL e backup giornalieri inclusi piuttosto che venduti come extra, e il tuo sito e i tuoi dati tuoi da portare via se te ne vai. Verifica qualsiasi preventivo di hosting — il nostro incluso — con i sei controlli sopra e le fasce pubblicate in questa guida."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Come scegliere l'hosting giusto per il tuo sito",
+      "paragraphs": [
+        "Abbina il tipo a ciò che è il sito, non al budget. Le regole decisionali di Troiana sono la versione più chiara: nessun login e nessun database, con contenuti che cambiano occasionalmente, significa hosting statico — gratuito. Un sito WordPress con un proprietario non tecnico significa WordPress gestito a 20–50 $ al mese. Un'applicazione personalizzata con un team tecnico significa un VPS o cloud gestito, a seconda che il team voglia gestire i server. Un'applicazione con un team non tecnico significa cloud gestito, con un budget per qualcuno che lo configuri.",
+        "L'errore comune va in entrambe le direzioni: pagare per una capacità di cui il sito non ha bisogno, o — più dannoso — risparmiare 20 $ al mese mettendo un'applicazione che guadagna su un hosting che non riesce a mantenerla in piedi. Il modo legittimo più economico per ospitare un sito è un piano condiviso con un prezzo di rinnovo onesto, o un host statico gratuito più un dominio per un sito che cambia raramente. Qualunque tipo tu scelga, metti le date di rinnovo di hosting, dominio ed email in un unico calendario, così nulla si rinnova senza una decisione — e rivedi ogni componente aggiuntivo prima del rinnovo, rimuovendo ciò che non usi. Se stai confrontando un negozio ospitato con una realizzazione su piattaforma, la nostra guida sul [costo di sviluppo Shopify](/blog/shopify-development-cost) prezza la via della piattaforma."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.siteground.com/academy/website-hosting-cost",
+      "label": "SiteGround Academy: The Complete Guide to Website Hosting Costs in 2026 (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://serpmentor.com/hosting/guides/how-much-does-web-hosting-cost",
+      "label": "SERP Mentor: How Much Does Web Hosting Cost? Monthly & Yearly Prices (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://troiana.net/insights/how-much-does-hosting-cost/",
+      "label": "Troiana: How Much Does Website Hosting Cost? (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://hostingconnector.com/how-much-does-web-hosting-cost/",
+      "label": "HostingConnector: How Much Does Web Hosting Really Cost in 2026? (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://hostingguider.com/blog/web-hosting-cost/",
+      "label": "HostingGuider: How much does web hosting cost in 2026? (letto il 9 dicembre 2026)"
+    }
+  ],
+  "title": "Costo dell'hosting di un sito web: quanto costa l'hosting nel 2026, per tipo (2026)",
+  "translatedAt": "2026-12-09",
+  "translationMethod": "machine"
+}

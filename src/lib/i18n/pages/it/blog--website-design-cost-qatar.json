@@ -1,0 +1,436 @@
+{
+  "cta": {
+    "body": "Inviateci il preventivo e un breve brief. Vi diremo come si confronta con le fasce pubblicate in QAR in questa guida — per tipo di sito, lingua e percorso — e cosa dovrebbe comprare lo stesso budget, che lavoriate con noi o no. Per un nuovo progetto, diamo un preventivo fisso dopo una breve chiamata di definizione dell'ambito, con account e contenuti intestati alla vostra azienda.",
+    "title": "Volete un secondo parere su un preventivo per un sito web in Qatar?"
+  },
+  "description": "La progettazione di un sito web in Qatar costa 3.000–8.000 QAR per un sito aziendale di base nel 2026; l'intero mercato va da 300 a oltre 200.000 QAR. Prezzi per tipo di sito, costi bilingui e costi di gestione.",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo a Lahore, in Pakistan, che serve clienti in Qatar e in tutto il Golfo da remoto. Non abbiamo un ufficio in Qatar e non pubblichiamo i nostri prezzi, quindi ogni cifra in questa guida è una cifra di mercato letta su una guida pubblicata di un'agenzia del Qatar, con fonte e data di lettura indicate. Le guide che citiamo sono in disaccordo tra loro in alcuni punti — a volte di un fattore dieci per lo stesso tipo di sito — e segnaliamo dove sono in disaccordo invece di presentare un unico numero come il prezzo. Nessuna delle cinque fonti dichiara se i suoi prezzi includono l'IVA o un'altra imposta, quindi questa guida non prende alcuna posizione sull'IVA in Qatar; chiedete quale imposta, se presente, è inclusa in qualsiasi preventivo riceviate.",
+  "faqs": [
+    {
+      "a": "Un sito web aziendale di base in Qatar costa 3.000–8.000 QAR nel 2026, e un sito aziendale standard 8.000–20.000 QAR (Creative Web Design Qatar). L'intero mercato pubblicato va da una landing page a 300 QAR (Toripa Tech) a oltre 200.000 QAR per una piattaforma aziendale personalizzata (sitemap.qa, via CoreThree).",
+      "q": "Quanto costa la progettazione di un sito web in Qatar?"
+    },
+    {
+      "a": "Le fasce pubblicate per il 2026 collocano un negozio online a 10.000–20.000 QAR e oltre (sitemap.qa, via CoreThree), con WooCommerce a 15.000–40.000 QAR, OpenCart o PrestaShop a 20.000–50.000 QAR, Magento da 50.000 QAR in su e una piattaforma e-commerce personalizzata da 80.000 QAR in su (Creative Web Design Qatar). I pacchetti pubblicati partono più in basso — Digital Forge elenca l'e-commerce da 5.500 QAR, PaPaYaQatar da 5.000 QAR e BIGBANG ITS a 7.276,36 QAR — ma solo il livello Enterprise da 30.000 QAR di PaPaYaQatar include l'arabo. Aggiungete le commissioni del gateway: SADAD addebita il 2,5% per transazione online.",
+      "q": "Quanto costa un sito e-commerce in Qatar?"
+    },
+    {
+      "a": "Nessuna guida del Qatar pubblica un aumento percentuale, ma CoreThree pubblica un prezzo bilingue fisso: da 8.000 QAR per un sito progettato in entrambe le lingue fin dall'inizio, o da 15.000 QAR con tracciamento delle richieste e pipeline di vendita integrata. Le tabelle dei pacchetti mostrano lo stesso divario in pratica: i negozi di PaPaYaQatar da 5.000 e 10.000 QAR sono solo in inglese, e solo il livello Enterprise da 30.000 QAR elenca inglese e arabo. L'aumento copre copywriting nativo in arabo, design e layout da destra a sinistra, tipografia araba e ricerca di parole chiave in arabo separata.",
+      "q": "Quanto aggiunge l'arabo a un sito web in Qatar?"
+    },
+    {
+      "a": "Mettete in conto un dominio .qa a 59–60 QAR all'anno (QHost; Unitech), hosting a 300–4.000+ QAR all'anno (sitemap.qa, via CoreThree), manutenzione da 100 QAR al mese per cure leggere (Toripa Tech) a 600–1.500 QAR al mese per manutenzione standard (Creative Web Design Qatar), ed email aziendale a 200–800 QAR all'anno. Per un negozio, aggiungete la commissione del gateway: SADAD addebita il 2,5% per transazione online. Un sito bilingue per PMI con un costo di costruzione di 8.000–15.000 QAR costa in genere 17.559–47.060 QAR tutto compreso nel primo anno.",
+      "q": "Quanto costa un sito web all'anno in Qatar dopo il lancio?"
+    },
+    {
+      "a": "No. Il Qatar non è nella lista dei paesi supportati da Shopify, quindi un negozio in Qatar ha bisogno di un gateway di terze parti come SADAD o Dibsy (UltoLabs). SADAD addebita il 2,5% per transazione online, Dibsy indica il 2,5% più 1 QAR per transazione, e Shopify Basic aggiunge una commissione del 2% per i gateway di terze parti. Lo stesso Shopify Basic costa 29 USD al mese con fatturazione annuale, ovvero 105,56 QAR al cambio fisso di 3,64.",
+      "q": "Posso usare Shopify Payments in Qatar?"
+    },
+    {
+      "a": "QHost elenca .qa a 59 QAR all'anno e Unitech a 60 QAR, entrambi registrar accreditati (UltoLabs, verificato il 5 dicembre 2026). BIGBANG ITS elenca .qa a 120,12 QAR all'anno, con i nuovi ordini in attesa mentre viene finalizzato il nuovo processo di verifica del registro. Un dominio .qa richiede una registrazione commerciale del Qatar per un'azienda, o un documento d'identità o un permesso di soggiorno del Qatar per un privato; un sito .com.qa deve essere ospitato localmente in Qatar (Gandi, via UltoLabs).",
+      "q": "Quanto costa un dominio .qa?"
+    },
+    {
+      "a": "Perché la parola sito web copre prodotti molto diversi — una landing page da 300 QAR, un sito aziendale bilingue da 8.000 QAR, un negozio da 30.000 QAR con arabo e app, e una piattaforma personalizzata da 200.000 QAR — e perché le guide stesse misurano fornitori diversi: Toripa Tech elenca un sito personalizzato da 1.500 QAR, mentre Creative Web Design Qatar fissa un sito aziendale standard a 8.000–20.000 QAR. Confrontate i preventivi per pagine, lingue, integrazioni e costi di gestione, non per il totale in evidenza, e chiedete quale imposta, se presente, è inclusa: nessuna delle cinque fonti prende posizione sull'IVA in Qatar.",
+      "q": "Perché i preventivi per siti web in Qatar variano così tanto?"
+    }
+  ],
+  "heading": "Costo della progettazione di un sito web in Qatar: prezzi 2026 in QAR per tipo di sito",
+  "internalLinks": [
+    { "label": "Servizi di sviluppo web", "to": "/services/website-development" },
+    {
+      "label": "Costo della progettazione di un sito web a Dubai",
+      "to": "/blog/website-design-cost-dubai"
+    },
+    {
+      "label": "Costo della progettazione di un sito web in Arabia Saudita",
+      "to": "/blog/website-design-cost-saudi-arabia"
+    },
+    {
+      "label": "SEO locale a Dubai e in Qatar",
+      "to": "/blog/local-seo-service-businesses-dubai-qatar"
+    },
+    {
+      "label": "Vendere ad acquirenti di Dubai e del Qatar",
+      "to": "/blog/selling-dubai-qatar-website-gulf-buyers"
+    }
+  ],
+  "intro": "La progettazione di un sito web in Qatar costa 3.000–8.000 QAR per un sito aziendale di base nel 2026; l'intero mercato va da 300 a oltre 200.000 QAR. Prezzi per tipo di sito, costi bilingui e costi di gestione.",
+  "keyTakeaways": [
+    "Un sito web aziendale di base in Qatar costa 3.000–8.000 QAR nel 2026, e un sito aziendale standard 8.000–20.000 QAR (Creative Web Design Qatar), mentre l'intero mercato pubblicato va da una landing page a 300 QAR (Toripa Tech) a oltre 200.000 QAR per una piattaforma aziendale personalizzata.",
+    "Il tipo di sito fissa il minimo: una landing page costa 2.000–6.000 QAR presso un'agenzia affermata di Doha, ma da 300 QAR presso Toripa Tech; un sito aziendale, 4.000–15.000 QAR; e un negozio online, 10.000–20.000 QAR e oltre, prima delle commissioni del gateway di pagamento.",
+    "I siti del Qatar hanno bisogno di arabo e inglese: un sito bilingue progettato in entrambe le lingue fin dall'inizio costa da 8.000 QAR presso CoreThree, e solo il livello superiore dei pacchetti negozio di PaPaYaQatar elenca inglese e arabo — i livelli più economici sono solo in inglese.",
+    "Il prezzo di costruzione non è il prezzo intero: un dominio .qa costa 59–60 QAR all'anno, l'hosting 300–4.000+ QAR all'anno, la manutenzione da 100 QAR al mese, e un gateway locale come SADAD addebita il 2,5% per transazione online.",
+    "Chi costruisce il sito muove il prezzo quanto ciò che viene costruito: cinque agenzie del Qatar pubblicano prezzi in QAR sulle proprie pagine, dal sito statico di Sitemap a 1.500 QAR alla costruzione completamente personalizzata di Digital Forge da 12.000 QAR."
+  ],
+  "keywords": [
+    "costo sito web Qatar",
+    "quanto costa un sito web in Qatar",
+    "prezzi web design Qatar",
+    "creazione sito web Doha costo",
+    "costo e-commerce Qatar",
+    "costo rifacimento sito web Qatar"
+  ],
+  "kind": "article",
+  "nav": "Costo della progettazione di un sito web in Qatar: prezzi 2026 in QAR per tipo di sito",
+  "path": "/blog/website-design-cost-qatar",
+  "sections": [
+    {
+      "definition": "La progettazione di un sito web in Qatar costa 3.000–8.000 QAR per un sito aziendale di base e 8.000–20.000 QAR per un sito aziendale standard nel 2026. Per tutti i tipi di sito, il mercato pubblicato va da circa 300 QAR per una singola landing page a 200.000 QAR o più per una piattaforma aziendale personalizzata: un sito aziendale costa 4.000–15.000 QAR, un negozio online 10.000–20.000 QAR e oltre, e un sito bilingue arabo-inglese parte da 8.000 QAR.",
+      "heading": "Quanto costa la progettazione di un sito web in Qatar nel 2026?",
+      "paragraphs": [
+        "Ogni cifra in questa guida è stata letta su una guida pubblicata del Qatar il 9 dicembre 2026: la guida ai prezzi di UltoLabs per il Qatar (prezzi propri di cinque agenzie riverificati il 5 dicembre 2026), la guida 2026 di Creative Web Design Qatar, la guida di CoreThree di settembre 2026, l'elenco dei pacchetti di BIGBANG ITS del 23 ottobre 2026 e la guida di Toripa Tech di agosto 2026. Quando una cifra è un nostro calcolo su una tariffa pubblicata, lo diciamo. Il riyal è ancorato al dollaro USA a 3,64 QAR per 1 USD, quindi ogni conversione in USD qui usa quel tasso.",
+        "La risposta onesta è una fascia, non un numero. A un estremo, le agenzie di Doha pubblicano pacchetti a prezzo fisso da 1.500 QAR, e una elenca una landing page da 300 QAR; all'altro, le agenzie affermate fissano i prezzi per lavoro aziendale, bilingue ed e-commerce per aziende che vendono in Qatar e nel Golfo. Un preventivo ha senso solo quando si sa quale mercato lo ha prodotto e quale tipo di sito copre. Se state ancora decidendo che tipo di sito vi serve, la nostra pagina dei [servizi di sviluppo web](/services/website-development) presenta le opzioni prima dei numeri."
+      ],
+      "table": {
+        "caption": "Costo della progettazione di un sito web in Qatar in sintesi (fasce pubblicate in QAR, lette il 9 dicembre 2026)",
+        "headers": ["Tipo di sito", "Fascia pubblicata (QAR)", "Fonte"],
+        "rows": [
+          ["Landing page", "Da 300", "Toripa Tech"],
+          ["Landing page (fascia di agenzia)", "2.000–6.000", "Creative Web Design Qatar"],
+          ["Sito statico o vetrina", "Da 1.500", "Sitemap, via UltoLabs"],
+          ["Sito aziendale di base", "1.500–3.000", "sitemap.qa, via CoreThree"],
+          [
+            "Sito aziendale di base (fascia di agenzia)",
+            "3.000–8.000",
+            "Creative Web Design Qatar"
+          ],
+          ["Sito aziendale standard", "8.000–20.000", "Creative Web Design Qatar"],
+          ["Sito aziendale", "4.000–15.000", "sitemap.qa, via CoreThree"],
+          ["Sito WordPress aziendale", "5.000–12.000", "Creative Web Design Qatar"],
+          ["Sito bilingue arabo-inglese", "Da 8.000", "CoreThree"],
+          ["Sito e-commerce", "10.000–20.000+", "sitemap.qa, via CoreThree"],
+          ["Negozio WooCommerce", "15.000–40.000", "Creative Web Design Qatar"],
+          ["Applicazione web personalizzata", "20.000–50.000+", "sitemap.qa, via CoreThree"],
+          [
+            "Applicazione web personalizzata (fascia più ampia)",
+            "30.000–200.000+",
+            "Creative Web Design Qatar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Perché i preventivi in Qatar vanno da 300 a oltre 200.000 QAR",
+      "paragraphs": [
+        "Chiedete a cinque fornitori di Doha un sito web e potete ricevere preventivi da 300 a oltre 200.000 QAR per quello che sembra lo stesso lavoro. La differenza è soprattutto di ambito, non di disonestà: la parola sito web copre una campagna di una pagina, un sito aziendale bilingue con sistema di gestione dei contenuti, un negozio con gateway di pagamento locali e checkout in arabo, e una piattaforma personalizzata con login e integrazioni — quattro prodotti diversi con un solo nome.",
+        "Tre fattori spiegano la maggior parte dell'allargamento: la profondità del design — un template con il vostro logo è lavoro di giorni, mentre design originale e motion sono settimane; la funzionalità — ogni integrazione (motore di prenotazione, CRM, gateway di pagamento, sistema di consegna) è prezzata separatamente, e in Qatar il gateway è una decisione locale, perché Shopify Payments non è disponibile e i negozi devono usare un gateway di terze parti come SADAD o Dibsy; e la lingua — un sito che vende in inglese e in arabo non è un sito con un interruttore.",
+        "Anche il mercato pubblicato è in disaccordo con se stesso. Toripa Tech elenca una landing page da 300 QAR e un sito web personalizzato da 1.500 QAR, mentre Creative Web Design Qatar fissa una landing page progettata professionalmente a 2.000–6.000 QAR e mette in guardia contro prezzi di agenzia significativamente inferiori a 3.000 QAR per un sito di base, dicendo che sono quasi certamente installazioni di template con personalizzazione minima. Entrambe le cifre sono pubblicate: 300 QAR è un prezzo iniziale per un progetto mirato di una pagina, e 2.000–6.000 QAR è per una pagina ottimizzata per la conversione con modulo di contatto e SEO di base."
+      ]
+    },
+    {
+      "heading": "Prezzi dei siti web in Qatar per tipo di sito",
+      "paragraphs": [
+        "Il tipo di sito è il modo più utile per fare budget, perché corrisponde al lavoro effettivamente coinvolto. Le fasce di mercato pubblicate da sitemap.qa e raccolte da CoreThree a settembre 2026 danno la scala più chiara: un sito aziendale di base a 1.500–3.000 QAR, un sito aziendale a 4.000–15.000 QAR, un negozio online a 10.000–20.000 QAR e oltre, e un'applicazione web personalizzata a 20.000–50.000 QAR e oltre. Le fasce di Creative Web Design Qatar sono più alte: un sito di base a 3.000–8.000 QAR e un sito aziendale standard a 8.000–20.000 QAR.",
+        "WordPress merita una riga propria: è la piattaforma dominante per i siti web aziendali in Qatar. Creative Web Design Qatar fissa un sito WordPress aziendale standard a 5.000–12.000 QAR e un sito WordPress ricco di funzionalità, con plugin personalizzati, funzionalità avanzate o WooCommerce, a 12.000–25.000 QAR. La stessa guida avverte che un sito WordPress personalizzato costruito correttamente e un'installazione economica di template sono cose molto diverse: lo sviluppo personalizzato significa codice originale e template su misura ottimizzati per prestazioni e SEO, mentre un'installazione di template è riempire di contenuti un design già fatto. La nostra guida globale sul [costo di sviluppo web](/blog/website-development-cost) copre la stessa scala fuori dal Golfo, e la nostra guida sul [costo di un sito e-commerce](/blog/ecommerce-website-cost) dettaglia le righe dei negozi."
+      ],
+      "subsections": [
+        {
+          "heading": "I restyling sono prezzati come un lavoro a parte",
+          "paragraphs": [
+            "Molte aziende del Qatar non partono da zero. Creative Web Design Qatar fissa i restyling in tre fasce: un aggiornamento minore a 3.000–8.000 QAR, un restyling moderato sulla stessa piattaforma con migrazione dei contenuti a 8.000–20.000 QAR, e una ricostruzione completa su una nuova piattaforma a 15.000–50.000+ QAR. Toripa Tech elenca restyling da 1.500 QAR. Per un sito di più di tre o quattro anni, una ricostruzione completa è di solito più conveniente che rattoppare un vecchio codice — e un restyling è anche il momento per sistemare i layout in arabo e la visibilità sui motori di ricerca invece di portare i vecchi problemi nel nuovo design."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Prezzi dei siti web in Qatar per tipo di sito (fasce pubblicate, lette il 9 dicembre 2026)",
+        "headers": ["Tipo di sito", "Fascia pubblicata (QAR)", "Base o fonte"],
+        "rows": [
+          ["Landing page", "Da 300", "Toripa Tech, prezzo iniziale"],
+          ["Landing page", "2.000–6.000", "Creative Web Design Qatar"],
+          ["Sito aziendale di base", "1.500–3.000", "sitemap.qa, via CoreThree"],
+          ["Sito aziendale di base", "3.000–8.000", "Creative Web Design Qatar"],
+          ["Sito aziendale standard", "8.000–20.000", "Creative Web Design Qatar"],
+          ["Sito WordPress aziendale", "5.000–12.000", "Creative Web Design Qatar"],
+          [
+            "WordPress ricco di funzionalità / WooCommerce",
+            "12.000–25.000",
+            "Creative Web Design Qatar"
+          ],
+          ["Sito aziendale", "4.000–15.000", "sitemap.qa, via CoreThree"],
+          ["Sito bilingue arabo-inglese", "Da 8.000", "CoreThree, prezzo fisso"],
+          ["Sito e-commerce", "10.000–20.000+", "sitemap.qa, via CoreThree"],
+          ["Negozio WooCommerce", "15.000–40.000", "Creative Web Design Qatar"],
+          ["Negozio OpenCart / PrestaShop", "20.000–50.000", "Creative Web Design Qatar"],
+          ["Negozio Magento / aziendale", "50.000+", "Creative Web Design Qatar"],
+          ["Piattaforma e-commerce personalizzata", "80.000+", "Creative Web Design Qatar"],
+          ["Applicazione web personalizzata", "20.000–50.000+", "sitemap.qa, via CoreThree"],
+          [
+            "Applicazione web / portale personalizzato",
+            "30.000–80.000",
+            "Creative Web Design Qatar"
+          ],
+          ["Piattaforma aziendale", "80.000–200.000+", "Creative Web Design Qatar"]
+        ]
+      }
+    },
+    {
+      "heading": "Prezzi dei pacchetti pubblicati: cinque agenzie del Qatar, fianco a fianco",
+      "paragraphs": [
+        "Il Qatar è insolito tra i mercati del Golfo per quanti prezzi pubblicano le sue agenzie. UltoLabs ha riverificato le pagine proprie di cinque agenzie il 5 dicembre 2026 e ha raccolto le cifre in una tabella: il controllo incrociato più utile in questa guida. La tabella seguente riporta ogni cifra; i titoli sono il sito statico di Sitemap da 1.500 QAR, i cinque livelli di Digital Forge da 1.999 a 12.000 QAR, Expert Web Design Qatar a 3.000 e 5.000 QAR, Unitech a 3.000, 5.000 e 10.000 QAR, e i negozi di PaPaYaQatar a 5.000, 10.000 e 30.000 QAR.",
+        "BIGBANG ITS pubblica l'elenco più preciso di tutti, perché i suoi prezzi non sono cifre tonde: il 23 ottobre 2026 i suoi pacchetti WordPress partivano da 1.088,36 QAR per le landing page, 1.634,36 QAR per un sito personale, 2.544,36 QAR per un sito aziendale iniziale, 4.364,36 QAR per un'azienda di medie dimensioni e 5.820,36 QAR per una grande azienda, con un pacchetto e-commerce a negozio singolo a 7.276,36 QAR. Leggete quelle cifre precise insieme alle guide delle fasce: il prezzo di un pacchetto è il minimo per l'ambito indicato, e ogni agenzia descrive le sue cifre come prezzi iniziali, quindi il preventivo finale varia con numero di pagine, lingue e integrazioni. La tabella di Toripa Tech ne aggiunge altri due: Fairdeal Digital elenca una landing page statica a 599 QAR e un sito statico multipagina a 899 QAR, e PowerWeb elenca un sito aziendale di base da 900 QAR."
+      ],
+      "table": {
+        "caption": "Prezzi dei pacchetti pubblicati delle agenzie del Qatar (pagine proprie delle agenzie, verificati il 5 dicembre 2026 salvo indicazione)",
+        "headers": [
+          "Agenzia e piano",
+          "Prezzo pubblicato (QAR)",
+          "Cosa dice la pagina che include"
+        ],
+        "rows": [
+          ["Sitemap, sito statico", "Da 1.500", "Nulla dettagliato"],
+          ["Digital Forge, Static", "Da 1.999", "Non indicato"],
+          ["Digital Forge, Business", "Da 3.500", "Non indicato"],
+          ["Digital Forge, CMS", "Da 3.999", "Non indicato"],
+          ["Digital Forge, eCommerce", "Da 5.500", "I gateway possono essere integrati"],
+          ["Digital Forge, Fully Custom", "Da 12.000", "Non indicato"],
+          [
+            "Expert Web Design Qatar, Startup",
+            "3.000",
+            "5 pagine, pagina blog, SEO di base, dominio e hosting gratuiti, 1 settimana"
+          ],
+          [
+            "Expert Web Design Qatar, Pro",
+            "5.000",
+            "Pagine illimitate, SEO avanzato, Google Analytics, dominio e hosting gratuiti, 2 settimane"
+          ],
+          [
+            "Unitech, Startup",
+            "3.000",
+            "Fino a 10 pagine, 1 anno di dominio, 1 anno di hosting di base, 10 email"
+          ],
+          [
+            "Unitech, Small Business",
+            "5.000",
+            "Fino a 20 pagine, 1 anno di dominio e hosting, Microsoft 365 per 4 utenti"
+          ],
+          [
+            "Unitech, eCommerce",
+            "10.000",
+            "Negozio WooCommerce, Shopify o Laravel, gateway locale, 1 anno di hosting"
+          ],
+          [
+            "PaPaYaQatar, siti web aziendali",
+            "Da 3.000",
+            "Il preventivo finale dipende da pagine, lingue e funzioni"
+          ],
+          [
+            "PaPaYaQatar, eCommerce Starter",
+            "5.000",
+            "Negozio solo in inglese, PWA mobile, hosting, dominio, 1 anno di supporto"
+          ],
+          [
+            "PaPaYaQatar, eCommerce Business",
+            "10.000",
+            "Starter più app mobili, app del proprietario e POS, solo in inglese"
+          ],
+          [
+            "PaPaYaQatar, eCommerce Enterprise",
+            "30.000",
+            "POS, ERP e app di consegna, inglese e arabo"
+          ],
+          ["BIGBANG ITS, landing page", "1.088,36", "Pacchetto WordPress, 23 ottobre 2026"],
+          ["BIGBANG ITS, startup", "2.544,36", "Pacchetto WordPress, 23 ottobre 2026"],
+          ["BIGBANG ITS, azienda media", "4.364,36", "Pacchetto WordPress, 23 ottobre 2026"],
+          ["BIGBANG ITS, grande azienda", "5.820,36", "Pacchetto WordPress, 23 ottobre 2026"],
+          [
+            "BIGBANG ITS, e-commerce",
+            "7.276,36",
+            "Pacchetto WordPress a negozio singolo, 23 ottobre 2026"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Prezzi per percorso: pacchetto, agenzia di Doha, team remoto o piattaforma fai-da-te",
+      "paragraphs": [
+        "Lo stesso sito aziendale può essere costruito in quattro modi in Qatar, e il percorso cambia il prezzo quanto la specifica. Un pacchetto pubblicato è il percorso di agenzia più economico e più fisso: un prezzo con nome per un ambito con nome, con il primo anno di dominio e hosting spesso incluso — Expert Web Design Qatar, Unitech e PaPaYaQatar elencano tutti hosting gratuito o del primo anno — ma con i prezzi di rinnovo non pubblicati, quindi chiedete quanto costa il secondo anno prima di firmare. Una costruzione personalizzata di un'agenzia di Doha è la più costosa e la più strutturata: un team, un processo e un ufficio locale, con prezzi nella fascia standard di 8.000–20.000 QAR e fino a 200.000 QAR per piattaforme aziendali (Creative Web Design Qatar).",
+        "Un team remoto o offshore — in Pakistan, India, Filippine o Europa dell'Est — si colloca sotto la fascia delle agenzie di Doha, e le guide sui costi del Golfo lo trattano come un'opzione standard. La nostra guida su [vendere ad acquirenti di Dubai e del Qatar](/blog/selling-dubai-qatar-website-gulf-buyers) descrive come gli acquirenti del Golfo valutano i fornitori remoti: una lista di controllo equa per giudicare qualsiasi preventivo remoto, incluso il nostro. Il quarto percorso è il fai-da-te su una piattaforma: WordPress.com Personal costa 4 USD al mese con fatturazione annuale, ovvero 14,56 QAR al cambio fisso di 3,64; Squarespace Basic, 19 USD al mese (69,16 QAR); e Shopify Basic, 29 USD al mese (105,56 QAR) (UltoLabs, verificato il 4–5 dicembre 2026). Sono prezzi di abbonamento, non di costruzione: un template che compilate da soli, senza design personalizzato, senza lavoro di layout in arabo e senza configurazione di gateway locale."
+      ],
+      "table": {
+        "caption": "I quattro percorsi verso un sito web in Qatar, a confronto (inquadramento delle guide pubblicate, letto il 9 dicembre 2026)",
+        "headers": ["Percorso", "Cosa compra il prezzo", "Rischio principale da verificare"],
+        "rows": [
+          [
+            "Pacchetto pubblicato",
+            "Un prezzo con nome per un ambito con nome; siti aziendali da 1.500–3.000 QAR (Sitemap; Digital Forge)",
+            "Ambito: tutto ciò che esce da quanto incluso è un extra; prezzi di rinnovo non pubblicati"
+          ],
+          [
+            "Agenzia di Doha, costruzione personalizzata",
+            "Team, processo e ufficio locale; siti aziendali standard 8.000–20.000 QAR, piattaforme personalizzate fino a oltre 200.000 QAR (Creative Web Design Qatar)",
+            "Pagare una struttura che le dimensioni del vostro sito non richiedono"
+          ],
+          [
+            "Team remoto / offshore",
+            "Team stile agenzia senza i costi di Doha; il modello che le guide del Golfo citano come percorso standard",
+            "Comunicazione e responsabilità: esigete ambito scritto, pagamenti a fasi e account a vostro nome"
+          ],
+          [
+            "Piattaforma fai-da-te",
+            "WordPress.com da 14,56 QAR al mese, Squarespace da 69,16 QAR, Shopify Basic 105,56 QAR al mese (fatturazione annuale, a 3,64)",
+            "Nessun design personalizzato, nessun lavoro di layout in arabo, nessuna configurazione di gateway locale; il vostro tempo invece di una tariffa"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Il fattore arabo: cosa aggiunge un sito web bilingue",
+      "paragraphs": [
+        "Il Qatar vende in due lingue: i vostri clienti cercano in inglese e in arabo, gli acquirenti governativi e aziendali si aspettano l'arabo, e un sito solo in inglese esclude silenziosamente gran parte del mercato. Solo una guida pubblica un prezzo bilingue specifico del Qatar: CoreThree addebita da 8.000 QAR per un sito bilingue arabo-inglese progettato in entrambe le lingue fin dal primo layout, o da 15.000 QAR con tracciamento delle richieste e pipeline di vendita integrata. Quegli 8.000 QAR si trovano dentro la fascia aziendale del mercato, di 4.000–15.000 QAR: un sito bilingue non è un secondo sito sopra il primo.",
+        "Le tabelle dei pacchetti dimostrano lo stesso punto dall'altra direzione. Solo il livello superiore di negozio di PaPaYaQatar, il pacchetto Enterprise da 30.000 QAR, elenca inglese e arabo; i suoi negozi Starter da 5.000 QAR e Business da 10.000 QAR sono solo in inglese. La maggior parte delle altre pagine dei pacchetti non dichiara affatto le lingue, il che significa che un acquirente che confronta i pacchetti solo in base al prezzo sta di solito confrontando un prezzo solo in inglese con un prezzo bilingue senza saperlo.",
+        "L'arabo corretto non è una traduzione incollata nello stesso layout. L'arabo si legge da destra a sinistra, quindi navigazione, slider, moduli e flussi di checkout si specchiano; la tipografia araba ha bisogno di scelte proprie di font e interlinee; e il testo in arabo ha bisogno di un redattore madrelingua, non di un passaggio automatico. BIGBANG ITS lo esprime allo stesso modo: un layout da destra a sinistra progettato, non solo specchiato, menu, moduli, messaggi di errore ed email in entrambe le lingue, e indirizzi di pagina separati per ogni lingua in modo che Google possa indicizzarle entrambe; e la scrittura nativa in arabo è spesso la voce più sottovalutata in un budget per un sito web in Qatar. La ricerca aggiunge un secondo livello: le pagine in arabo hanno bisogno di una propria ricerca di parole chiave, perché gli acquirenti del Golfo cercano con frasi in arabo che non sono traduzioni di quelle inglesi. La nostra guida alla [SEO locale a Dubai e in Qatar](/blog/local-seo-service-businesses-dubai-qatar) spiega come funziona in pratica quel comportamento di ricerca bilingue."
+      ]
+    },
+    {
+      "bullets": [
+        "Dominio .qa: 59 QAR all'anno presso QHost e 60 QAR presso Unitech, entrambi registrar accreditati (UltoLabs, verificato il 5 dicembre 2026), contro 150–500 QAR all'anno nella fascia più ampia di Creative Web Design Qatar, che copre tutte le estensioni. Un dominio .qa richiede una registrazione commerciale del Qatar per un'azienda, o un documento d'identità o un permesso di soggiorno del Qatar per un privato. BIGBANG ITS elenca .qa a 120,12 QAR all'anno, con i nuovi ordini in attesa mentre viene finalizzato il nuovo processo di verifica del registro. Un dominio .com costa 49,14 QAR il primo anno e 63,70 QAR al rinnovo presso BIGBANG ITS, e 57,50 QAR all'anno presso QHost (UltoLabs).",
+        "Hosting: 300–4.000+ QAR all'anno in tutto il mercato (sitemap.qa, via CoreThree); 500–3.000 QAR all'anno nelle fasce di Creative Web Design Qatar. Unitech elenca hosting Basic a 200 QAR all'anno, Standard a 330 QAR e Premium a 450 QAR; QHost elenca Startup, Growth e Pro a 29, 59 e 89 QAR al mese; BIGBANG ITS elenca hosting condiviso da circa 218 QAR all'anno e hosting WordPress gestito da circa 262 QAR all'anno.",
+        "Gateway di pagamento: SADAD pubblica 99, 149 o 199 QAR al mese per tipo di integrazione, senza tariffa di configurazione, registrazione o manutenzione, e una tariffa online del 2,5% su NAPS locale, Visa, Mastercard e wallet, del 3% sulle carte internazionali, con un minimo di 2,5 QAR per transazione (pagina dei prezzi di SADAD, 23 aprile 2026). Dibsy elenca il 2,5% più 1 QAR per transazione. Shopify Payments non è disponibile in Qatar, quindi un negozio deve usare un gateway di terze parti, e Shopify Basic aggiunge una commissione del 2% per i gateway di terze parti.",
+        "Manutenzione: 300–600 QAR al mese per base, 600–1.500 QAR per standard e 1.500–3.000 QAR per completa (Creative Web Design Qatar); Toripa Tech elenca cure web da 100 QAR al mese per un sito semplice.",
+        "Contenuti: fotografia, copywriting e traduzione non sono quasi mai inclusi salvo accordo espresso: mettete in conto 2.000–10.000 QAR a seconda di dimensioni e qualità (Creative Web Design Qatar).",
+        "Email aziendale: 200–800 QAR all'anno, separata dall'hosting web (Creative Web Design Qatar).",
+        "Imposte: nessuna delle cinque fonti dichiara se i suoi prezzi includono l'IVA o un'altra imposta. Non date per scontato che un preventivo includa le imposte; chiedete quale imposta, se presente, è inclusa, e fatelo mettere per iscritto."
+      ],
+      "heading": "Costi di gestione che i preventivi del Qatar tralasciano",
+      "paragraphs": [
+        "Il preventivo di costruzione è l'inizio della fattura, non tutta la fattura. Diverse agenzie includono dominio e hosting per il primo anno, il che fa sembrare completa la prima fattura, ma le loro pagine dei pacchetti non dicono quanto costa il rinnovo dopo (UltoLabs). Nessuna delle voci seguenti è una tariffa a sorpresa, ma mancano di routine nelle proposte che gli acquirenti confrontano, il che fa sembrare il preventivo di costruzione più economico più economico di quanto sia."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Fate budget per l'anno, non per la costruzione. Un sito aziendale bilingue del Qatar preventivato a 8.000–15.000 QAR costerà in genere 17.559–47.060 QAR tutto compreso nel primo anno una volta contati contenuti, dominio, hosting e manutenzione, e un negozio che ha bisogno dell'arabo parte dal livello Enterprise da 30.000 QAR, non dal prezzo Starter da 5.000 QAR. Il preventivo è la voce più grande, mai l'unica.",
+        "title": "In sintesi"
+      },
+      "heading": "Budget calcolati in QAR: una piccola impresa, una PMI bilingue e un negozio online",
+      "paragraphs": [
+        "Le fasce diventano utili quando sono calcolate per un'azienda reale. La tabella seguente fissa il prezzo di tre aziende del Qatar usando solo le cifre pubblicate in questa guida: le fasce per tipo di sito di Creative Web Design Qatar, il prezzo iniziale bilingue di 8.000 QAR di CoreThree, i livelli di negozio di PaPaYaQatar, la tariffa del gateway del 2,5% di SADAD e le fasce pubblicate di dominio e hosting. Ogni riga è un nostro calcolo su tariffe pubblicate.",
+        "La lezione è nella seconda riga. Il sito bilingue per PMI è il brief reale più comune in Qatar, e il suo prezzo di costruzione di 8.000–15.000 QAR è solo l'inizio: aggiungete contenuti a 2.000–10.000 QAR, un dominio .qa, hosting e un anno di manutenzione standard, e il totale del primo anno raggiunge 17.559–47.060 QAR. La riga del negozio mostra l'altra trappola: il negozio Starter da 5.000 QAR è solo in inglese, quindi un negozio che vende a clienti arabi parte dal livello Enterprise da 30.000 QAR, e poi paga il 2,5% di ogni ordine al gateway."
+      ],
+      "table": {
+        "caption": "Tre siti web del Qatar con prezzo per il primo anno, dicembre 2026 (nostro calcolo su tariffe pubblicate)",
+        "headers": ["Voce", "Sito di piccola impresa", "Sito bilingue per PMI", "Negozio online"],
+        "rows": [
+          [
+            "Costruzione",
+            "3.000–8.000 QAR (sito di base, Creative Web Design Qatar)",
+            "8.000–15.000 QAR (sito bilingue / sito + sistema di CoreThree)",
+            "5.000 QAR Starter, solo in inglese (PaPaYaQatar)"
+          ],
+          [
+            "Bilingue arabo-inglese",
+            "Non incluso",
+            "Incluso nel prezzo di costruzione sopra",
+            "Livello Enterprise da 30.000 QAR per l'arabo (PaPaYaQatar)"
+          ],
+          [
+            "Contenuti (copywriting, traduzione)",
+            "2.000–10.000 QAR (Creative Web Design Qatar)",
+            "2.000–10.000 QAR",
+            "2.000–10.000 QAR"
+          ],
+          ["Dominio .qa, primo anno", "59–60 QAR (QHost; Unitech)", "59–60 QAR", "59–60 QAR"],
+          [
+            "Hosting, primo anno",
+            "300–4.000 QAR (fascia di mercato, sitemap.qa)",
+            "300–4.000 QAR",
+            "300–4.000 QAR"
+          ],
+          [
+            "Manutenzione, primo anno",
+            "1.200 QAR (cure Toripa da 100 QAR al mese)",
+            "7.200–18.000 QAR (standard, 600–1.500 QAR al mese)",
+            "7.200–18.000 QAR (standard)"
+          ],
+          [
+            "Gateway di pagamento",
+            "—",
+            "—",
+            "2,5% per transazione (SADAD); più 2% di commissione per gateway di terze parti su Shopify Basic"
+          ],
+          [
+            "Totale primo anno (costruzione + costi di gestione)",
+            "6.559–23.260 QAR",
+            "17.559–47.060 QAR",
+            "39.559–62.060 QAR (livello Enterprise, prima delle commissioni del gateway)"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Un sito bilingue personalizzato preventivato sotto il prezzo iniziale bilingue di 8.000 QAR di CoreThree senza spiegazione di ciò che è escluso.",
+        "Una landing page da 300 QAR venduta come un sito aziendale completo: i 300 QAR di Toripa Tech sono un prezzo iniziale per un progetto mirato di una pagina, non per un sito multipagina.",
+        "Nessuna voce per arabo, copywriting o contenuti: i soli contenuti costano 2.000–10.000 QAR (Creative Web Design Qatar), e la scrittura nativa in arabo è la voce più sottovalutata in un budget in Qatar (BIGBANG ITS).",
+        "«Arabo incluso», non definito: chiedete se il layout è progettato da destra a sinistra e chi scrive l'arabo (CoreThree). Un layout inglese specchiato, con testo tradotto versato dentro, è la versione che finisce per essere ricostruita.",
+        "Prezzi quotati senza dire se includono un'imposta: nessuna delle cinque fonti prende posizione sull'IVA in Qatar.",
+        "Il dominio, l'hosting o l'account del negozio registrato a nome dello sviluppatore anziché della vostra azienda, incluso il dominio .qa, che richiede la vostra registrazione commerciale.",
+        "Temi o plugin premium piratati che non possono essere aggiornati in sicurezza, nessun accesso admin per voi e nessun backup (BIGBANG ITS).",
+        "Una prima pagina garantita su Google: nessuno onesto può prometterla, perché Google non vende posizioni (CoreThree).",
+        "Nessun accordo di manutenzione: il sito viene consegnato e aggiornamenti, backup e sicurezza diventano un vostro problema dal primo giorno.",
+        "Un totale fisso dato prima di qualsiasi conversazione di definizione dell'ambito: il fornitore ha prezzato un'ipotesi, e l'ipotesi verrà corretta al rialzo in seguito."
+      ],
+      "heading": "Segnali di allarme nei preventivi economici per siti web in Qatar",
+      "paragraphs": [
+        "L'economico non è il problema; l'economico senza spiegazione lo è. Un pacchetto template a 1.500–3.000 QAR è un prodotto onesto quando viene venduto come tale. I segnali di allarme compaiono quando un preventivo fissa lavoro personalizzato, bilingue e integrato a prezzo di template: qualcosa nell'ambito è stato rimosso in silenzio, e di solito scoprirete cos'era dopo il lancio. Le fasce pubblicate vi danno il minimo per ogni tipo di sito; un preventivo molto al di sotto è una domanda, non un affare.",
+        "Il secondo schema è la proprietà. Gli acquirenti scoprono al momento del rinnovo che il dominio è intestato allo sviluppatore, che l'hosting non può essere spostato o che il sito è stato costruito su un account di piattaforma che non controllano. L'avvertimento di CoreThree è concreto: quando ha rilevato il sito web di un appaltatore di Doha a giugno 2026, dominio, codice, Search Console e Analytics erano tutti negli account dello sviluppatore precedente. Le correzioni non costano nulla all'inizio: dominio a nome della vostra azienda, account di hosting e piattaforma aperti con la vostra email, e file e contenuti del sito esportabili se ve ne andate."
+      ],
+      "subsections": [
+        {
+          "heading": "Un preventivo economico può costare più di uno equo",
+          "paragraphs": [
+            "Un sito comprato a poco prezzo e ricostruito correttamente entro tre anni costa la ricostruzione più tutto ciò che è stato speso per tenere in vita il primo sito. L'esempio di CoreThree lo dimostra: a una farmacia a cui era stato preventivato 30.000–50.000 QAR per una costruzione e-commerce completa è stato sconsigliato del tutto il carrello e sono state date invece pagine di catalogo con ordini via WhatsApp, producendo 475 richieste di pazienti in 60 giorni. Pagare una volta la fascia giusta, per l'ambito giusto, è più economico che pagare due volte la fascia dei pacchetti."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Ambito: esattamente quali pagine, in quali lingue, con quali integrazioni — e copywriting e traduzione sono dentro il prezzo o fatturati separatamente?",
+        "Arabo: è una costruzione nativa scritta da destra a sinistra, e il preventivo è pari o superiore al prezzo iniziale bilingue pubblicato di 8.000 QAR (CoreThree)?",
+        "Imposte ed extra: il totale include un'imposta, e quanto costano in più il dominio .qa, l'hosting e il primo anno di manutenzione?",
+        "Pagamenti: quale gateway locale — SADAD al 2,5% per transazione, Dibsy al 2,5% più 1 QAR — e la piattaforma aggiunge una propria commissione per gateway di terze parti, come fa Shopify Basic con il 2%?",
+        "Proprietà: dominio, hosting, piattaforma e account di analisi saranno aperti a nome della vostra azienda, con tutto esportabile se ve ne andate?",
+        "Dopo il lancio: chi aggiorna, esegue backup e protegge il sito, quanto costa all'anno — da 100 QAR al mese per cure leggere (Toripa Tech) a 600–1.500 QAR al mese per manutenzione standard?",
+        "Prove: il fornitore può mostrare siti web dal vivo costruiti per aziende come la vostra — idealmente in Qatar — e potete parlare con uno di quei clienti?"
+      ],
+      "heading": "Domande da fare prima di firmare un preventivo per un sito web in Qatar",
+      "paragraphs": [
+        "Inviate a ogni fornitore lo stesso brief — le vostre pagine, le vostre lingue, le vostre integrazioni, il vostro obiettivo — e confrontate le risposte riga per riga invece di confrontare i totali. Un preventivo che nomina ambito, esclusioni e costi di gestione è confrontabile; uno che nomina solo un prezzo non lo è."
+      ],
+      "subsections": [
+        {
+          "heading": "Il nostro approccio in Pixel2Tech",
+          "paragraphs": [
+            "Siamo uno studio di Lahore che serve clienti del Golfo da remoto e non abbiamo un ufficio in Qatar: se poter entrare nell'ufficio di un fornitore è importante per voi, un'agenzia di Doha è la strada giusta e le fasce di agenzia di questa guida sono i prezzi da aspettarsi. Diamo un prezzo fisso dopo una chiamata di definizione dell'ambito, con pagine, lingue, integrazioni ed esclusioni nominate per iscritto, e dominio, hosting e account aperti a nome della vostra azienda. Mettete alla prova qualsiasi preventivo — incluso il nostro — con le verifiche sopra e le fasce pubblicate in QAR in questa guida."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.ultolabs.com/all-blogs/website-design-cost-qatar",
+      "label": "UltoLabs: Website Design Cost Qatar: QAR Packages and Fees (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://webdesign.qa/blog/how-much-does-website-cost-qatar-2026/",
+      "label": "Creative Web Design Qatar: How Much Does a Website Cost in Qatar? 2026 Pricing Guide for Small Businesses (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://corethreeweb.com/blog/website-cost-qatar",
+      "label": "CoreThree: Website Cost in Qatar: 2026 Prices Explained (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://www.its.qa/blog/website-cost-qatar/",
+      "label": "BIGBANG ITS: How Much Does a Website Cost in Qatar? (QAR, 2026) (letto il 9 dicembre 2026)"
+    },
+    {
+      "href": "https://toripa-tech.com/en-QA/blogs/website-development-cost-qatar",
+      "label": "Toripa Tech: Website Development Cost in Qatar 2026 | Pricing Guide (letto il 9 dicembre 2026)"
+    }
+  ],
+  "title": "Costo della progettazione di un sito web in Qatar: prezzi 2026 in QAR per tipo di sito",
+  "translatedAt": "2026-12-09",
+  "translationMethod": "machine"
+}
