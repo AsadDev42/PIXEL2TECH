@@ -12,7 +12,8 @@
     "Según el BLS, los editores de cine y vídeo de EE. UU. ganaban una mediana de 75.420 $ al año en mayo de 2025, así que compara los presupuestos externos con el coste total de una contratación.",
     "Mantén la carpeta del material, la herramienta de revisión y las licencias de música a nombre de tu empresa, para conservarlo todo cuando termine la colaboración.",
     "Un equipo que va varias horas por delante puede devolver un montaje durante la noche a clientes de EE. UU. y revisiones en el mismo día a clientes del Reino Unido y Europa, si el plazo está escrito en tu zona horaria.",
-    "Incluye en el contrato una cláusula de obra por encargo (work made for hire) y una cesión de derechos de autor, y paga una edición de prueba con tu material real antes de firmar una cuota mensual."
+    "Incluye en el contrato una cláusula de obra por encargo (work made for hire) y una cesión de derechos de autor, y paga una edición de prueba con tu material real antes de firmar una cuota mensual.",
+    "Medianas de diciembre de 2026 (Rizen Media, 79 precios publicados leídos el 30 de octubre de 2026): un vídeo largo cuesta una mediana de 80 $ con un freelance, 175 $ con una suscripción y 338 $ con una agencia; úsalas como referencia para cualquier presupuesto."
   ],
   "sections": [
     {
@@ -49,11 +50,12 @@
       "heading": "Cuánto cuesta externalizar la edición de vídeo frente a contratar",
       "definition": "La edición de vídeo externalizada se cobra por vídeo, por hora o con una cuota mensual, y la comparación útil es con el coste total de una contratación, no solo con la tarifa por hora.",
       "paragraphs": [
-        "La tabla recoge referencias publicadas. Los salarios no incluyen cotizaciones, beneficios, software ni equipo. Las tarifas de agencia incluyen la gestión y los gastos generales. Las tarifas de Clutch son medias declaradas por las propias empresas que cambian cuando actualizan sus perfiles, así que tómalas como una foto de septiembre de 2026.",
+        "La tabla recoge referencias publicadas, actualizadas a diciembre de 2026. Los salarios no incluyen cotizaciones, beneficios, software ni equipo. Las tarifas de agencia incluyen la gestión y los gastos generales. Las tarifas de Clutch son medias declaradas por las propias empresas que cambian cuando actualizan sus perfiles, así que toma esa fila como una foto de septiembre de 2026; las medianas de Rizen que siguen son la actualización de diciembre de 2026, leída el 30 de octubre de 2026.",
+        "Las medianas de diciembre proceden de una única recogida leída en un solo día. [Rizen Media](https://rizen.media/video-editing-rates-2026/) leyó 79 precios publicados el 30 de octubre de 2026, actualizado el 27 de noviembre de 2026: la mediana de un vídeo largo es de 80 $ con un freelance, 175 $ con una suscripción y 338 $ con una agencia; la de un vídeo corto, 25 $, 30 $ y 94 $; y la de un episodio de pódcast, 84 $, 490 $ y 430 $. Lee la cifra de freelance con cuidado: es el nivel más barato del catálogo de proyectos de Upwork, no el precio de un paquete completo de YouTube con intro, B-roll, miniatura y subtítulos. [Idyll Creative](https://idyllcreative.com/blog/youtube-editor-cost/) sitúa la alternativa interna en una mediana de 68.070 $ al año (Salary.com, datos de abril de 2026), antes de las horas que nadie cuenta: briefing, revisión y gestión.",
         "El tiempo de edición marca el precio más que la duración del vídeo final. Un anuncio de 30 segundos con tres ganchos puede llevar más tiempo que una entrevista de 10 minutos. Pide a cada editor que presupueste el mismo trabajo de muestra, como un anuncio vertical de 60 segundos con subtítulos, tres ganchos y dos rondas de revisión. Pregunta qué cuenta como revisión y qué cuenta como un encargo nuevo."
       ],
       "table": {
-        "caption": "Referencias de coste de la edición de vídeo, a septiembre de 2026",
+        "caption": "Referencias de coste de la edición de vídeo, a diciembre de 2026",
         "headers": ["Opción", "Cifra publicada", "Notas"],
         "rows": [
           [
@@ -75,6 +77,16 @@
             "Freelancers y estudios offshore",
             "Presupuesto por vídeo, por minuto final o por hora",
             "Demasiado variado para resumirlo, así que compara presupuestos con un mismo briefing de muestra"
+          ],
+          [
+            "Medianas de diciembre de 2026, vídeo largo",
+            "80 $ freelance / 175 $ suscripción / 338 $ agencia",
+            "Rizen Media, 79 precios leídos el 30 de octubre de 2026, actualizado el 27 de noviembre de 2026"
+          ],
+          [
+            "Editor de YouTube en plantilla en EE. UU.",
+            "Mediana de 68.070 $ al año",
+            "Salary.com, datos de abril de 2026, vía Idyll Creative"
           ]
         ]
       },
@@ -86,6 +98,25 @@
         "Cada formato de pantalla, gancho o duración adicional es trabajo extra.",
         "Las entregas urgentes cuestan más porque bloquean el día del editor."
       ]
+    },
+    {
+      "heading": "Cuánto cuesta el mismo trabajo en euros",
+      "paragraphs": [
+        "Los compradores alemanes ven precios en euros, y dos fuentes alemanas los publican. [Digen AI](https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/) compara la edición con IA y la edición humana en euros: editores humanos de 50 a 120 euros la hora, un vídeo de 10 minutos de 75 a 200 euros, frente a la edición con IA de 15 a 30 euros la hora y de 18 a 35 euros por los mismos 10 minutos. Digen AI vende edición con IA, así que lee su comparación como las cifras de un proveedor, no como una encuesta neutral; pero es la única comparación alemana en euros publicada, y su rango para editores humanos coincide con los rangos de freelance anteriores.",
+        "[BeFreelancr](https://befreelancr.com/de/tools/videobearbeitungssoftware) recoge precios típicos de proyectos en Alemania: un vídeo de YouTube o corporativo de 50 a 300 euros, el formato corto de 20 a 100 euros y un vídeo publicitario elaborado de 300 a 2.000 euros, con 20 a 100 euros más por cada formato adicional. Usa las cifras en euros igual que las de dólares: como referencias publicadas para un mismo briefing de muestra, no como un presupuesto."
+      ],
+      "table": {
+        "caption": "Precios de edición de vídeo en euros, fuentes alemanas",
+        "headers": ["Trabajo", "Cifra publicada", "Fuente"],
+        "rows": [
+          ["Editor humano, por hora", "De 50 a 120 €", "Digen AI, julio de 2026"],
+          ["Vídeo de 10 minutos, edición humana", "De 75 a 200 €", "Digen AI, julio de 2026"],
+          ["Vídeo de 10 minutos, edición con IA", "De 18 a 35 €", "Digen AI, julio de 2026"],
+          ["Vídeo de YouTube o corporativo", "De 50 a 300 €", "BeFreelancr"],
+          ["Vídeo de formato corto", "De 20 a 100 €", "BeFreelancr"],
+          ["Vídeo publicitario elaborado", "De 300 a 2.000 €", "BeFreelancr"]
+        ]
+      }
     },
     {
       "heading": "Por vídeo, cuota mensual o editor dedicado",
@@ -166,7 +197,12 @@
       ],
       "table": {
         "caption": "Horas que un equipo en UTC+5 va por delante de cada ciudad",
-        "headers": ["Tu ciudad", "Horario de verano", "Horario de invierno", "El material enviado a las 17:00 llega"],
+        "headers": [
+          "Tu ciudad",
+          "Horario de verano",
+          "Horario de invierno",
+          "El material enviado a las 17:00 llega"
+        ],
         "rows": [
           ["Nueva York", "9 horas", "10 horas", "A las 2:00 o las 3:00 para el equipo"],
           ["Los Ángeles", "12 horas", "13 horas", "A las 5:00 o las 6:00 para el equipo"],
@@ -263,15 +299,30 @@
     }
   ],
   "internalLinks": [
-    { "label": "Servicios de edición de vídeo externalizada", "to": "/outsource-video-editing" },
+    {
+      "label": "Servicios de edición de vídeo externalizada",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "Cómo preparar el briefing para un editor de vídeo",
       "to": "/blog/how-to-brief-a-video-editor-first-cut"
     },
-    { "label": "Lista de comprobación para la entrega de la edición de vídeo", "to": "/blog/video-editing-handover-checklist" },
-    { "label": "Creatividades white label para agencias", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "Servicio de edición de vídeo y anuncios", "to": "/services/video-editing-and-ads" },
-    { "label": "Precios", "to": "/pricing" }
+    {
+      "label": "Lista de comprobación para la entrega de la edición de vídeo",
+      "to": "/blog/video-editing-handover-checklist"
+    },
+    {
+      "label": "Creatividades white label para agencias",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Servicio de edición de vídeo y anuncios",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Precios",
+      "to": "/pricing"
+    }
   ],
   "sources": [
     {
@@ -301,11 +352,27 @@
     {
       "label": "Ayuda de Google Drive: archivos que puedes guardar en Google Drive",
       "href": "https://support.google.com/drive/answer/37603"
+    },
+    {
+      "label": "Rizen Media: Video Editing Rates 2026 — 79 precios publicados (precios leídos el 30 de octubre de 2026; actualizado el 27 de noviembre de 2026)",
+      "href": "https://rizen.media/video-editing-rates-2026/"
+    },
+    {
+      "label": "Idyll Creative: How much does a YouTube editor cost? (publicado el 29 de noviembre de 2026)",
+      "href": "https://idyllcreative.com/blog/youtube-editor-cost/"
+    },
+    {
+      "label": "Digen AI: KI vs. Mensch: Videobearbeitungskosten 2026 im Vergleich (actualizado en julio de 2026)",
+      "href": "https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/"
+    },
+    {
+      "label": "BeFreelancr: Videobearbeitungssoftware (guía alemana de precios por proyecto)",
+      "href": "https://befreelancr.com/de/tools/videobearbeitungssoftware"
     }
   ],
   "cta": {
     "title": "Prueba a un editor externo con tu propio material",
     "body": "Envíanos el material en bruto de un vídeo y tu kit de marca. Te presupuestaremos una edición de prueba pagada, acordaremos de antemano los plazos en tu zona horaria y las rondas de revisión, y te devolveremos el archivo de proyecto junto con el montaje terminado."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-09"
 }

@@ -21,6 +21,7 @@ const post: PostBody = {
     "Keep the footage folder, the review tool and the music licenses in your company's name, so you keep everything when the engagement ends.",
     "A team several hours ahead can return a cut overnight for US clients and same-day revisions for UK and European clients, if the deadline is written in your time zone.",
     "Put work-made-for-hire language and a copyright assignment in the contract, and pay for a test edit on your real footage before you sign a retainer.",
+    "December 2026 medians (Rizen Media, 79 published prices read 30 October 2026): a long-form video costs a median $80 from a freelancer, $175 on a subscription and $338 from an agency — use them as the benchmark for any quote.",
   ],
   content: [
     {
@@ -59,11 +60,12 @@ const post: PostBody = {
       definition:
         "Outsourced video editing is priced per video, per hour or as a monthly retainer, and the useful comparison is the full cost of a hire, not the hourly rate alone.",
       body: [
-        "The table gives published reference points. Salaries are before payroll taxes, benefits, software and hardware. Agency rates include management and overhead. Clutch rates are self-reported averages that change as firms update their profiles, so read them as a September 2026 snapshot.",
+        "The table gives published reference points, refreshed to December 2026. Salaries are before payroll taxes, benefits, software and hardware. Agency rates include management and overhead. Clutch rates are self-reported averages that change as firms update their profiles, so read that row as a September 2026 snapshot; the Rizen medians below are the December 2026 update, read on 30 October 2026.",
+        "The December medians come from one harvest read on a single day. [Rizen Media](https://rizen.media/video-editing-rates-2026/) read 79 published prices on 30 October 2026, updated 27 November 2026: a long-form video's median is $80 from a freelancer, $175 on a subscription and $338 from an agency; a short's is $25, $30 and $94; a podcast episode's is $84, $490 and $430. Read the freelancer figure carefully — it is the cheapest tier on Upwork's project catalogue, not the price of a full YouTube package with intro, B-roll, thumbnail and captions. [Idyll Creative](https://idyllcreative.com/blog/youtube-editor-cost/) puts the in-house alternative at a $68,070-a-year median (Salary.com, April 2026 data), before the hours nobody counts: briefing, review and management.",
         "Editing time drives the price more than the length of the finished video. A 30-second ad with three hooks can take longer than a 10-minute interview. Ask every editor to price the same sample job, such as one 60-second vertical ad with captions, three hooks and two revision rounds. Ask what counts as a revision and what counts as a new request.",
       ],
       table: {
-        caption: "Video editing cost reference points, as of September 2026",
+        caption: "Video editing cost reference points, as of December 2026",
         headers: ["Option", "Published figure", "Notes"],
         rows: [
           [
@@ -86,6 +88,16 @@ const post: PostBody = {
             "Quoted per video, per finished minute or per hour",
             "Too varied to summarize, so compare quotes against one sample brief",
           ],
+          [
+            "December 2026 medians, long-form video",
+            "$80 freelancer / $175 subscription / $338 agency",
+            "Rizen Media, 79 prices read 30 October 2026, updated 27 November 2026",
+          ],
+          [
+            "US in-house YouTube editor",
+            "$68,070 a year median",
+            "Salary.com, April 2026 data, via Idyll Creative",
+          ],
         ],
       },
       bullets: [
@@ -96,6 +108,25 @@ const post: PostBody = {
         "Each extra aspect ratio, hook or length is extra work.",
         "Rush delivery costs more because it blocks the editor's day.",
       ],
+    },
+    {
+      heading: "What the same work costs in euros",
+      body: [
+        "German buyers see euro prices, and two German sources publish them. [Digen AI](https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/) compares AI editing with human editing in euros: human editors at 50 to 120 euros an hour, a 10-minute video at 75 to 200 euros, against AI editing at 15 to 30 euros an hour and 18 to 35 euros for the same 10 minutes. Digen AI sells AI editing, so read its comparison as a vendor's numbers, not a neutral survey — but it is the only native German euro comparison published, and its human-editor range lines up with the freelance ranges above.",
+        "[BeFreelancr](https://befreelancr.com/de/tools/videobearbeitungssoftware) lists typical German project prices: a YouTube or corporate video at 50 to 300 euros, short-form at 20 to 100 euros, and an elaborate advertising video at 300 to 2,000 euros, with 20 to 100 euros more per extra format. Use the euro figures the same way as the dollar ones: as published reference points for one sample brief, not as a quote.",
+      ],
+      table: {
+        caption: "Video editing prices in euros, German sources",
+        headers: ["Job", "Published figure", "Source"],
+        rows: [
+          ["Human editor, per hour", "€50 to €120", "Digen AI, July 2026"],
+          ["10-minute video, human edit", "€75 to €200", "Digen AI, July 2026"],
+          ["10-minute video, AI edit", "€18 to €35", "Digen AI, July 2026"],
+          ["YouTube or corporate video", "€50 to €300", "BeFreelancr"],
+          ["Short-form video", "€20 to €100", "BeFreelancr"],
+          ["Elaborate advertising video", "€300 to €2,000", "BeFreelancr"],
+        ],
+      },
     },
     {
       heading: "Per video, retainer or dedicated editor",
@@ -301,6 +332,24 @@ const post: PostBody = {
     {
       label: "Google Drive Help: Files you can store in Google Drive",
       href: "https://support.google.com/drive/answer/37603",
+    },
+    {
+      label:
+        "Rizen Media: Video Editing Rates 2026 — 79 published prices (prices read 30 October 2026; updated 27 November 2026)",
+      href: "https://rizen.media/video-editing-rates-2026/",
+    },
+    {
+      label: "Idyll Creative: How much does a YouTube editor cost? (published 29 November 2026)",
+      href: "https://idyllcreative.com/blog/youtube-editor-cost/",
+    },
+    {
+      label:
+        "Digen AI: KI vs. Mensch: Videobearbeitungskosten 2026 im Vergleich (updated July 2026)",
+      href: "https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/",
+    },
+    {
+      label: "BeFreelancr: Videobearbeitungssoftware (German project price guide)",
+      href: "https://befreelancr.com/de/tools/videobearbeitungssoftware",
     },
   ],
   internalLinks: [

@@ -12,7 +12,8 @@
     "Film- en video-editors in de VS verdienden in mei 2025 volgens de BLS een mediaan van $75.420 per jaar. Vergelijk externe offertes dus met de volledige kosten van een eigen medewerker.",
     "Houd de map met beeldmateriaal, de reviewtool en de muzieklicenties op naam van je bedrijf, zodat je alles behoudt als de samenwerking stopt.",
     "Een team dat een aantal uur voorloopt, kan voor Amerikaanse klanten 's nachts een montage terugsturen en voor Britse en Europese klanten revisies op dezelfde dag leveren, als de deadline in jouw tijdzone op papier staat.",
-    "Neem 'work made for hire'-bepalingen en een overdracht van auteursrecht op in het contract, en betaal voor een testedit op je echte beeldmateriaal voordat je een vast maandcontract tekent."
+    "Neem 'work made for hire'-bepalingen en een overdracht van auteursrecht op in het contract, en betaal voor een testedit op je echte beeldmateriaal voordat je een vast maandcontract tekent.",
+    "Medianen van december 2026 (Rizen Media, 79 gepubliceerde prijzen gelezen op 30 oktober 2026): een lange video kost mediaan $80 via een freelancer, $175 via een abonnement en $338 via een bureau — gebruik ze als ijkpunt voor elke offerte."
   ],
   "sections": [
     {
@@ -49,11 +50,12 @@
       "heading": "Wat uitbestede videomontage kost vergeleken met een eigen medewerker",
       "definition": "Uitbestede videomontage wordt geprijsd per video, per uur of als vast maandbedrag, en de zinvolle vergelijking is met de volledige kosten van een eigen medewerker, niet alleen met het uurtarief.",
       "paragraphs": [
-        "De tabel geeft gepubliceerde referentiepunten. Salarissen zijn vóór werkgeverslasten, secundaire voorwaarden, software en hardware. Bureautarieven bevatten management en overhead. De tarieven van Clutch zijn zelf opgegeven gemiddelden die veranderen als bedrijven hun profiel bijwerken, dus lees ze als momentopname van september 2026.",
+        "De tabel geeft gepubliceerde referentiepunten, bijgewerkt tot december 2026. Salarissen zijn vóór werkgeverslasten, secundaire voorwaarden, software en hardware. Bureautarieven bevatten management en overhead. De tarieven van Clutch zijn zelf opgegeven gemiddelden die veranderen als bedrijven hun profiel bijwerken, dus lees die rij als momentopname van september 2026; de Rizen-medianen hieronder zijn de update van december 2026, gelezen op 30 oktober 2026.",
+        "De decembermedianen komen uit één oogst die op één dag is gelezen. [Rizen Media](https://rizen.media/video-editing-rates-2026/) las 79 gepubliceerde prijzen op 30 oktober 2026, bijgewerkt op 27 november 2026: de mediaan van een lange video is $80 via een freelancer, $175 via een abonnement en $338 via een bureau; die van een korte video $25, $30 en $94; die van een podcastaflevering $84, $490 en $430. Lees het freelancerbedrag zorgvuldig — het is het goedkoopste niveau uit de projectcatalogus van Upwork, niet de prijs van een compleet YouTube-pakket met intro, B-roll, thumbnail en ondertiteling. [Idyll Creative](https://idyllcreative.com/blog/youtube-editor-cost/) zet het alternatief in loondienst op een mediaan van $68.070 per jaar (Salary.com, gegevens van april 2026), vóór de uren die niemand telt: briefing, review en management.",
         "De montagetijd bepaalt de prijs meer dan de lengte van de eindvideo. Een advertentie van 30 seconden met drie hooks kan langer duren dan een interview van 10 minuten. Vraag elke editor dezelfde voorbeeldopdracht te prijzen, zoals één verticale advertentie van 60 seconden met ondertiteling, drie hooks en twee revisierondes. Vraag wat telt als revisie en wat als nieuw verzoek."
       ],
       "table": {
-        "caption": "Referentiepunten voor de kosten van videomontage, per september 2026",
+        "caption": "Referentiepunten voor de kosten van videomontage, per december 2026",
         "headers": ["Optie", "Gepubliceerd bedrag", "Opmerkingen"],
         "rows": [
           [
@@ -75,6 +77,16 @@
             "Freelancers en offshore studio's",
             "Geprijsd per video, per afgeronde minuut of per uur",
             "Te divers om samen te vatten, dus vergelijk offertes aan de hand van één voorbeeldbriefing"
+          ],
+          [
+            "Medianen december 2026, lange video",
+            "$80 freelancer / $175 abonnement / $338 bureau",
+            "Rizen Media, 79 prijzen gelezen op 30 oktober 2026, bijgewerkt op 27 november 2026"
+          ],
+          [
+            "YouTube-editor in loondienst in de VS",
+            "Mediaan $68.070 per jaar",
+            "Salary.com, gegevens van april 2026, via Idyll Creative"
           ]
         ]
       },
@@ -86,6 +98,25 @@
         "Elke extra beeldverhouding, hook of lengte is extra werk.",
         "Spoedlevering kost meer, omdat die de dag van de editor blokkeert."
       ]
+    },
+    {
+      "heading": "Wat hetzelfde werk kost in euro's",
+      "paragraphs": [
+        "Duitse kopers zien prijzen in euro's, en twee Duitse bronnen publiceren ze. [Digen AI](https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/) vergelijkt AI-montage met menselijke montage in euro's: menselijke editors €50 tot €120 per uur, een video van 10 minuten €75 tot €200, tegenover AI-montage €15 tot €30 per uur en €18 tot €35 voor dezelfde 10 minuten. Digen AI verkoopt AI-montage, dus lees de vergelijking als de cijfers van een leverancier, niet als een neutraal onderzoek — maar het is de enige gepubliceerde Duitse eurovergelijking, en de bandbreedte voor menselijke editors komt overeen met de freelancebandbreedtes hierboven.",
+        "[BeFreelancr](https://befreelancr.com/de/tools/videobearbeitungssoftware) geeft typische Duitse projectprijzen: een YouTube- of bedrijfsvideo €50 tot €300, korte video's €20 tot €100 en een uitgebreide advertentievideo €300 tot €2.000, plus €20 tot €100 per extra format. Gebruik de eurobedragen net als de dollarbedragen: als gepubliceerde referentiepunten voor één voorbeeldbriefing, niet als offerte."
+      ],
+      "table": {
+        "caption": "Prijzen voor videomontage in euro's, Duitse bronnen",
+        "headers": ["Klus", "Gepubliceerd bedrag", "Bron"],
+        "rows": [
+          ["Menselijke editor, per uur", "€50 tot €120", "Digen AI, juli 2026"],
+          ["Video van 10 minuten, menselijke montage", "€75 tot €200", "Digen AI, juli 2026"],
+          ["Video van 10 minuten, AI-montage", "€18 tot €35", "Digen AI, juli 2026"],
+          ["YouTube- of bedrijfsvideo", "€50 tot €300", "BeFreelancr"],
+          ["Korte video", "€20 tot €100", "BeFreelancr"],
+          ["Uitgebreide advertentievideo", "€300 tot €2.000", "BeFreelancr"]
+        ]
+      }
     },
     {
       "heading": "Per video, vast maandbedrag of een vaste editor",
@@ -166,7 +197,12 @@
       ],
       "table": {
         "caption": "Aantal uur dat een team op UTC+5 voorloopt op elke stad",
-        "headers": ["Jouw stad", "Zomertijd", "Wintertijd", "Materiaal verstuurd om 17:00 komt aan om"],
+        "headers": [
+          "Jouw stad",
+          "Zomertijd",
+          "Wintertijd",
+          "Materiaal verstuurd om 17:00 komt aan om"
+        ],
         "rows": [
           ["New York", "9 uur", "10 uur", "02:00 of 03:00 voor het team"],
           ["Los Angeles", "12 uur", "13 uur", "05:00 of 06:00 voor het team"],
@@ -263,15 +299,30 @@
     }
   ],
   "internalLinks": [
-    { "label": "Videomontage uitbesteden", "to": "/outsource-video-editing" },
+    {
+      "label": "Videomontage uitbesteden",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "Een video-editor briefen",
       "to": "/blog/how-to-brief-a-video-editor-first-cut"
     },
-    { "label": "Checklist voor de overdracht van videomontage", "to": "/blog/video-editing-handover-checklist" },
-    { "label": "White-label creatief werk voor bureaus", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "Dienst videomontage & advertenties", "to": "/services/video-editing-and-ads" },
-    { "label": "Prijzen", "to": "/pricing" }
+    {
+      "label": "Checklist voor de overdracht van videomontage",
+      "to": "/blog/video-editing-handover-checklist"
+    },
+    {
+      "label": "White-label creatief werk voor bureaus",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Dienst videomontage & advertenties",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Prijzen",
+      "to": "/pricing"
+    }
   ],
   "sources": [
     {
@@ -301,11 +352,27 @@
     {
       "label": "Google Drive Help: Files you can store in Google Drive",
       "href": "https://support.google.com/drive/answer/37603"
+    },
+    {
+      "label": "Rizen Media: Video Editing Rates 2026 — 79 gepubliceerde prijzen (prijzen gelezen op 30 oktober 2026; bijgewerkt op 27 november 2026)",
+      "href": "https://rizen.media/video-editing-rates-2026/"
+    },
+    {
+      "label": "Idyll Creative: How much does a YouTube editor cost? (gepubliceerd op 29 november 2026)",
+      "href": "https://idyllcreative.com/blog/youtube-editor-cost/"
+    },
+    {
+      "label": "Digen AI: KI vs. Mensch: Videobearbeitungskosten 2026 im Vergleich (bijgewerkt in juli 2026)",
+      "href": "https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/"
+    },
+    {
+      "label": "BeFreelancr: Videobearbeitungssoftware (Duitse gids voor projectprijzen)",
+      "href": "https://befreelancr.com/de/tools/videobearbeitungssoftware"
     }
   ],
   "cta": {
     "title": "Test een externe editor op je eigen beeldmateriaal",
     "body": "Stuur ons het ruwe materiaal van één video en je brandkit. We maken een offerte voor een betaalde testedit, spreken vooraf de levertijd in jouw tijdzone en de revisierondes af, en leveren het projectbestand samen met de afgewerkte montage."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-09"
 }

@@ -12,7 +12,8 @@
     "Secondo il BLS, a maggio 2025 i montatori cinematografici e video negli USA guadagnavano una mediana di 75.420 $ l'anno, quindi confronta i preventivi esterni con il costo pieno di un'assunzione.",
     "Tieni la cartella del girato, lo strumento di revisione e le licenze musicali a nome della tua azienda, così conservi tutto quando la collaborazione finisce.",
     "Un team avanti di diverse ore può restituire un montaggio durante la notte ai clienti USA e revisioni in giornata ai clienti britannici ed europei, se la scadenza è scritta nel tuo fuso orario.",
-    "Inserisci nel contratto una clausola work made for hire e una cessione del copyright, e paga un montaggio di prova sul tuo girato reale prima di firmare un canone mensile."
+    "Inserisci nel contratto una clausola work made for hire e una cessione del copyright, e paga un montaggio di prova sul tuo girato reale prima di firmare un canone mensile.",
+    "Mediane di dicembre 2026 (Rizen Media, 79 prezzi pubblicati letti il 30 ottobre 2026): un video lungo costa una mediana di 80 $ con un freelance, 175 $ con un abbonamento e 338 $ con un'agenzia; usale come riferimento per qualsiasi preventivo."
   ],
   "sections": [
     {
@@ -49,11 +50,12 @@
       "heading": "Quanto costa il montaggio video in outsourcing rispetto a un'assunzione",
       "definition": "Il montaggio video in outsourcing si paga a video, a ore o con un canone mensile, e il confronto utile è con il costo pieno di un'assunzione, non con la sola tariffa oraria.",
       "paragraphs": [
-        "La tabella riporta riferimenti pubblicati. Gli stipendi sono al lordo di contributi, benefit, software e hardware. Le tariffe delle agenzie includono gestione e costi generali. Le tariffe di Clutch sono medie dichiarate dalle aziende che cambiano quando queste aggiornano i loro profili, quindi leggile come una fotografia di settembre 2026.",
+        "La tabella riporta riferimenti pubblicati, aggiornati a dicembre 2026. Gli stipendi sono al lordo di contributi, benefit, software e hardware. Le tariffe delle agenzie includono gestione e costi generali. Le tariffe di Clutch sono medie dichiarate dalle aziende che cambiano quando queste aggiornano i loro profili, quindi leggi quella riga come una fotografia di settembre 2026; le mediane Rizen qui sotto sono l'aggiornamento di dicembre 2026, letto il 30 ottobre 2026.",
+        "Le mediane di dicembre provengono da un'unica raccolta letta in un solo giorno. [Rizen Media](https://rizen.media/video-editing-rates-2026/) ha letto 79 prezzi pubblicati il 30 ottobre 2026, aggiornato il 27 novembre 2026: la mediana di un video lungo è di 80 $ con un freelance, 175 $ con un abbonamento e 338 $ con un'agenzia; quella di un video corto è di 25 $, 30 $ e 94 $; quella di un episodio podcast è di 84 $, 490 $ e 430 $. Leggi la cifra freelance con attenzione: è il livello più economico del catalogo progetti di Upwork, non il prezzo di un pacchetto YouTube completo con intro, B-roll, miniatura e sottotitoli. [Idyll Creative](https://idyllcreative.com/blog/youtube-editor-cost/) valuta l'alternativa interna a una mediana di 68.070 $ l'anno (Salary.com, dati di aprile 2026), prima delle ore che nessuno conta: brief, revisione e gestione.",
         "Il tempo di montaggio incide sul prezzo più della durata del video finito. Un annuncio di 30 secondi con tre hook può richiedere più tempo di un'intervista di 10 minuti. Chiedi a ogni montatore di quotare lo stesso lavoro di esempio, come un annuncio verticale di 60 secondi con sottotitoli, tre hook e due round di revisione. Chiedi cosa conta come revisione e cosa come nuova richiesta."
       ],
       "table": {
-        "caption": "Riferimenti di costo per il montaggio video, a settembre 2026",
+        "caption": "Riferimenti di costo per il montaggio video, a dicembre 2026",
         "headers": ["Opzione", "Cifra pubblicata", "Note"],
         "rows": [
           [
@@ -75,6 +77,16 @@
             "Freelance e studi offshore",
             "Quotati a video, a minuto finito o a ora",
             "Troppo vari per una sintesi, quindi confronta i preventivi su un unico brief di esempio"
+          ],
+          [
+            "Mediane di dicembre 2026, video lungo",
+            "80 $ freelance / 175 $ abbonamento / 338 $ agenzia",
+            "Rizen Media, 79 prezzi letti il 30 ottobre 2026, aggiornato il 27 novembre 2026"
+          ],
+          [
+            "Montatore YouTube interno negli USA",
+            "Mediana di 68.070 $ l'anno",
+            "Salary.com, dati di aprile 2026, via Idyll Creative"
           ]
         ]
       },
@@ -86,6 +98,25 @@
         "Ogni formato, hook o durata in più è lavoro in più.",
         "La consegna urgente costa di più perché blocca la giornata del montatore."
       ]
+    },
+    {
+      "heading": "Quanto costa lo stesso lavoro in euro",
+      "paragraphs": [
+        "Gli acquirenti tedeschi vedono prezzi in euro, e due fonti tedesche li pubblicano. [Digen AI](https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/) confronta il montaggio con IA e quello umano in euro: montatori umani da 50 a 120 euro l'ora, un video di 10 minuti da 75 a 200 euro, contro il montaggio con IA da 15 a 30 euro l'ora e da 18 a 35 euro per gli stessi 10 minuti. Digen AI vende montaggio con IA, quindi leggi il suo confronto come i numeri di un fornitore, non come un'indagine neutra; ma è l'unico confronto tedesco in euro pubblicato, e la sua fascia per i montatori umani coincide con le fasce freelance sopra.",
+        "[BeFreelancr](https://befreelancr.com/de/tools/videobearbeitungssoftware) elenca i prezzi tipici dei progetti in Germania: un video YouTube o aziendale da 50 a 300 euro, il formato corto da 20 a 100 euro e un video pubblicitario elaborato da 300 a 2.000 euro, con 20 a 100 euro in più per ogni formato aggiuntivo. Usa le cifre in euro come quelle in dollari: riferimenti pubblicati per uno stesso brief di esempio, non un preventivo."
+      ],
+      "table": {
+        "caption": "Prezzi del montaggio video in euro, fonti tedesche",
+        "headers": ["Lavoro", "Cifra pubblicata", "Fonte"],
+        "rows": [
+          ["Montatore umano, all'ora", "Da 50 a 120 €", "Digen AI, luglio 2026"],
+          ["Video di 10 minuti, montaggio umano", "Da 75 a 200 €", "Digen AI, luglio 2026"],
+          ["Video di 10 minuti, montaggio con IA", "Da 18 a 35 €", "Digen AI, luglio 2026"],
+          ["Video YouTube o aziendale", "Da 50 a 300 €", "BeFreelancr"],
+          ["Video in formato corto", "Da 20 a 100 €", "BeFreelancr"],
+          ["Video pubblicitario elaborato", "Da 300 a 2.000 €", "BeFreelancr"]
+        ]
+      }
     },
     {
       "heading": "A video, a canone o con un montatore dedicato",
@@ -166,7 +197,12 @@
       ],
       "table": {
         "caption": "Ore di anticipo di un team in UTC+5 rispetto a ogni città",
-        "headers": ["La tua città", "Ora legale", "Ora solare", "Il girato inviato alle 17:00 arriva"],
+        "headers": [
+          "La tua città",
+          "Ora legale",
+          "Ora solare",
+          "Il girato inviato alle 17:00 arriva"
+        ],
         "rows": [
           ["New York", "9 ore", "10 ore", "Alle 2:00 o alle 3:00 per il team"],
           ["Los Angeles", "12 ore", "13 ore", "Alle 5:00 o alle 6:00 per il team"],
@@ -263,15 +299,30 @@
     }
   ],
   "internalLinks": [
-    { "label": "Montaggio video in outsourcing", "to": "/outsource-video-editing" },
+    {
+      "label": "Montaggio video in outsourcing",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "Come scrivere il brief per un montatore video",
       "to": "/blog/how-to-brief-a-video-editor-first-cut"
     },
-    { "label": "Checklist per la consegna del montaggio video", "to": "/blog/video-editing-handover-checklist" },
-    { "label": "Creatività white label per le agenzie", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "Servizio di montaggio video e ads", "to": "/services/video-editing-and-ads" },
-    { "label": "Prezzi", "to": "/pricing" }
+    {
+      "label": "Checklist per la consegna del montaggio video",
+      "to": "/blog/video-editing-handover-checklist"
+    },
+    {
+      "label": "Creatività white label per le agenzie",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Servizio di montaggio video e ads",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Prezzi",
+      "to": "/pricing"
+    }
   ],
   "sources": [
     {
@@ -301,11 +352,27 @@
     {
       "label": "Google Drive Help: Files you can store in Google Drive",
       "href": "https://support.google.com/drive/answer/37603"
+    },
+    {
+      "label": "Rizen Media: Video Editing Rates 2026 — 79 prezzi pubblicati (prezzi letti il 30 ottobre 2026; aggiornato il 27 novembre 2026)",
+      "href": "https://rizen.media/video-editing-rates-2026/"
+    },
+    {
+      "label": "Idyll Creative: How much does a YouTube editor cost? (pubblicato il 29 novembre 2026)",
+      "href": "https://idyllcreative.com/blog/youtube-editor-cost/"
+    },
+    {
+      "label": "Digen AI: KI vs. Mensch: Videobearbeitungskosten 2026 im Vergleich (aggiornato a luglio 2026)",
+      "href": "https://resource.digen.ai/ki-vs-mensch-videobearbeitungskosten-2026-vergleich/"
+    },
+    {
+      "label": "BeFreelancr: Videobearbeitungssoftware (guida tedesca ai prezzi per progetto)",
+      "href": "https://befreelancr.com/de/tools/videobearbeitungssoftware"
     }
   ],
   "cta": {
     "title": "Metti alla prova un montatore esterno sul tuo girato",
     "body": "Inviaci il girato grezzo di un video e il tuo brand kit. Ti faremo un preventivo per un montaggio di prova pagato, concorderemo in anticipo i tempi di consegna nel tuo fuso orario e i round di revisione, e ti restituiremo il file di progetto insieme al montaggio finito."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-09"
 }
