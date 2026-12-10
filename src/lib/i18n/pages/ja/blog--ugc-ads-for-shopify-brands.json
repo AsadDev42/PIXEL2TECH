@@ -73,7 +73,11 @@
         "caption": "UGC動画を広告として配信する前に書面で合意すべき使用権の条件",
         "headers": ["条件", "明記する内容", "重要な理由"],
         "rows": [
-          ["使用の種類", "オーガニックでの再投稿、有料広告、またはその両方", "有料での使用は通常、料金が高くなる"],
+          [
+            "使用の種類",
+            "オーガニックでの再投稿、有料広告、またはその両方",
+            "有料での使用は通常、料金が高くなる"
+          ],
           [
             "プラットフォーム",
             "Meta、TikTok、YouTube、メール、商品ページ",
@@ -131,13 +135,13 @@
         "caption": "1人のクリエイターの撮影から作る、最初の編集マトリクス（例）",
         "headers": ["フック", "本編", "行動喚起", "用途"],
         "rows": [
-          ["結果から見せる（効果がわかるカット）", "短いデモ", "商品を購入する", "コールドオーディエンス"],
           [
-            "課題を問いかける",
-            "デモと信じられる理由",
+            "結果から見せる（効果がわかるカット）",
+            "短いデモ",
             "商品を購入する",
             "コールドオーディエンス"
           ],
+          ["課題を問いかける", "デモと信じられる理由", "商品を購入する", "コールドオーディエンス"],
           [
             "「これは予想外」というリアクション",
             "開封と初めての使用",
@@ -219,10 +223,38 @@
       "label": "少額予算でのMeta広告クリエイティブテスト",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "美容ブランドの広告クリエイティブ", "to": "/blog/beauty-brand-ad-creative" },
-    { "label": "Shopifyの商品動画ガイド", "to": "/blog/shopify-product-video-guide" },
-    { "label": "代理店向けホワイトラベルクリエイティブ", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "動画編集・広告", "to": "/services/video-editing-and-ads" }
+    {
+      "label": "美容ブランドの広告クリエイティブ",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    {
+      "label": "Shopifyの商品動画ガイド",
+      "to": "/blog/shopify-product-video-guide"
+    },
+    {
+      "label": "代理店向けホワイトラベルクリエイティブ",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "動画編集・広告",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "動画: NO PRO — creator product unboxing",
+      "to": "/watch/ugc-video-ads/v-1kphtsk"
+    },
+    {
+      "label": "動画: Biotin gummies — close-up product demonstration",
+      "to": "/watch/ugc-video-ads/v-zpzksy"
+    },
+    {
+      "label": "動画: Puotrata — product and lifestyle close-ups",
+      "to": "/watch/ugc-video-ads/v-1cx5ztt"
+    },
+    {
+      "label": "動画: Vital Proteins — packaging-led product reel",
+      "to": "/watch/ugc-video-ads/v-162g898"
+    }
   ],
   "sources": [
     {
@@ -254,5 +286,5 @@
     "title": "使っていないクリエイターの撮影素材が眠っていませんか？",
     "body": "その素材をお送りください。フックリールと、テストにすぐ使える最初の広告セットに編集します。リール、ストーリーズ、TikTokのサイズに合わせ、字幕とセーフゾーンにも対応します。"
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

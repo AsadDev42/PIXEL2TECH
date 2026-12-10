@@ -6,19 +6,14 @@
   "description": "ヨーロッパのブランド向け動画編集会社8社を比較します。各社の所在地、ウェブサイトに記載されているサービス内容、対象顧客、そして最初に尋ねるべき質問事項をまとめています。",
   "heading": "欧州ブランド向け動画編集会社：8社を比較（2026年版）",
   "intro": "ヨーロッパのブランド向けに動画編集サービスを提供している8社を紹介します。各社の所在地、ウェブサイトに記載されているサービス内容、そしてどのような顧客層に適しているかを説明します。",
-  "translatedAt": "2026-12-04",
+  "translatedAt": "2026-12-10",
   "sections": [
     {
       "heading": "ヨーロッパのどの動画編集会社に注目すべきでしょうか？",
       "definition": "動画編集会社は、あなたの撮影した映像を完成した動画に仕上げてくれます。中には、カラーグレーディング、音声編集、モーショングラフィックス、視覚効果なども手掛ける会社もあります。",
       "table": {
         "caption": "2026年11月時点の動画編集会社8社の概要",
-        "headers": [
-          "会社",
-          "拠点は",
-          "そのサイトが言っていること",
-          "スーツ"
-        ],
+        "headers": ["会社", "拠点は", "そのサイトが言っていること", "スーツ"],
         "rows": [
           [
             "Pixel2Tech（弊社）",
@@ -173,11 +168,7 @@
       "heading": "編集会社、ポストプロダクションスタジオ、それともリモートチーム？",
       "table": {
         "caption": "どのタイプの編集パートナーがどの仕事に適しているか",
-        "headers": [
-          "タイプ",
-          "典型的な仕事",
-          "彼らとどのように協力するか"
-        ],
+        "headers": ["タイプ", "典型的な仕事", "彼らとどのように協力するか"],
         "rows": [
           [
             "編集部",
@@ -298,6 +289,18 @@
     {
       "label": "価格設定",
       "to": "/pricing"
+    },
+    {
+      "label": "動画: Couple walk at sunset",
+      "to": "/watch/wedding-video-and-reel-editing/v-ree5rn"
+    },
+    {
+      "label": "動画: Couple portraits in the garden",
+      "to": "/watch/wedding-video-and-reel-editing/v-wn78bo"
+    },
+    {
+      "label": "動画: Wedding party portraits",
+      "to": "/watch/wedding-video-and-reel-editing/v-8ra9uh"
     }
   ],
   "sources": [

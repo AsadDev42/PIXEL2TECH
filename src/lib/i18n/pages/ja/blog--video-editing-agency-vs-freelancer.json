@@ -34,41 +34,21 @@
         "caption": "フリーランスの動画編集者と動画編集会社の比較",
         "headers": ["項目", "フリーランス", "制作会社"],
         "rows": [
-          [
-            "編集する人",
-            "依頼した本人",
-            "月ごとに編集者が変わる可能性があるため確認が必要"
-          ],
+          ["編集する人", "依頼した本人", "月ごとに編集者が変わる可能性があるため確認が必要"],
           [
             "対応できる量",
             "一人の作業時間を他のクライアントと分け合う",
             "編集者が複数いるため本数を増やせる"
           ],
-          [
-            "休暇や病欠",
-            "代わりを手配していなければ作業が止まる",
-            "通常は別の編集者が引き継げる"
-          ],
-          [
-            "スキル",
-            "1〜2分野に強い",
-            "編集、モーショングラフィックス、カラー、音響を一か所で"
-          ],
+          ["休暇や病欠", "代わりを手配していなければ作業が止まる", "通常は別の編集者が引き継げる"],
+          ["スキル", "1〜2分野に強い", "編集、モーショングラフィックス、カラー、音響を一か所で"],
           [
             "自社の管理時間",
             "多い（動画ごとにブリーフとチェックが必要）",
             "少ない（プロデューサーがスケジュールとレビューを管理）"
           ],
-          [
-            "動画1本あたりの料金",
-            "通常は安い",
-            "通常は高い（管理とチェックの費用を含むため）"
-          ],
-          [
-            "進め方",
-            "人によって異なる",
-            "文書化された手順、テンプレート、納品前のダブルチェック"
-          ]
+          ["動画1本あたりの料金", "通常は安い", "通常は高い（管理とチェックの費用を含むため）"],
+          ["進め方", "人によって異なる", "文書化された手順、テンプレート、納品前のダブルチェック"]
         ]
       }
     },
@@ -218,12 +198,46 @@
     }
   ],
   "internalLinks": [
-    { "label": "動画編集の外注", "to": "/outsource-video-editing" },
-    { "label": "動画編集・広告サービス", "to": "/services/video-editing-and-ads" },
-    { "label": "動画編集を外注する方法", "to": "/blog/how-to-outsource-video-editing" },
-    { "label": "動画編集者へのブリーフの書き方", "to": "/blog/how-to-brief-a-video-editor-first-cut" },
-    { "label": "動画編集の納品チェックリスト", "to": "/blog/video-editing-handover-checklist" },
-    { "label": "料金", "to": "/pricing" }
+    {
+      "label": "動画編集の外注",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "動画編集・広告サービス",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "動画編集を外注する方法",
+      "to": "/blog/how-to-outsource-video-editing"
+    },
+    {
+      "label": "動画編集者へのブリーフの書き方",
+      "to": "/blog/how-to-brief-a-video-editor-first-cut"
+    },
+    {
+      "label": "動画編集の納品チェックリスト",
+      "to": "/blog/video-editing-handover-checklist"
+    },
+    {
+      "label": "料金",
+      "to": "/pricing"
+    },
+    {
+      "label": "動画: Couple portraits on the terrace",
+      "to": "/watch/wedding-video-and-reel-editing/v-dx1m0a"
+    },
+    {
+      "label": "動画: Couple film among the trees",
+      "to": "/watch/wedding-video-and-reel-editing/v-r9km5r"
+    },
+    {
+      "label": "動画: Finance icons and cash-flow graphics",
+      "to": "/watch/cash-cow-youtube-videos/v-14ipkso"
+    },
+    {
+      "label": "動画: Documentary-style case narration",
+      "to": "/watch/cash-cow-youtube-videos/v-17lucni"
+    }
   ],
   "sources": [
     {
@@ -239,5 +253,5 @@
     "title": "同じブリーフで、今のフリーランスと当社を比べてください",
     "body": "動画1本分の素材とブリーフをお送りください。有料のテスト編集のお見積もりをお出しし、担当する編集者の名前をお伝えしたうえで、作業開始前に納期と修正回数を合意します。"
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

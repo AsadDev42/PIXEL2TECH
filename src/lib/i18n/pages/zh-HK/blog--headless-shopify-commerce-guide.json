@@ -204,6 +204,14 @@
     {
       "label": "聯絡",
       "to": "/contact"
+    },
+    {
+      "label": "觀看：The one question — caption-led talking head",
+      "to": "/watch/vip-talking-head-videos/v-119decc"
+    },
+    {
+      "label": "觀看：Studio microphone conversation highlight",
+      "to": "/watch/vip-talking-head-videos/v-1tx8se2"
     }
   ],
   "sources": [
@@ -226,6 +234,6 @@
   },
   "kind": "article",
   "path": "/blog/headless-shopify-commerce-guide",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

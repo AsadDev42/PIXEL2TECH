@@ -38,7 +38,11 @@
           ["產能", "一個人的工時，並與其他客戶分享", "有多位剪接師，數量可以增加"],
           ["假期及病假", "除非對方安排替工，否則工作會暫停", "通常有另一位剪接師可以頂上"],
           ["技能", "專精一兩個範疇", "剪接、動態圖像、調色和音效集中一處"],
-          ["你的管理時間", "較多，因為每條影片都由你寫簡報和檢查", "較少，因為由製作統籌處理時間表和審閱"],
+          [
+            "你的管理時間",
+            "較多，因為每條影片都由你寫簡報和檢查",
+            "較少，因為由製作統籌處理時間表和審閱"
+          ],
           ["每條影片價錢", "通常較低", "通常較高，因為包括管理和檢查"],
           ["流程", "視乎個人", "有書面流程、範本，並在交付前再檢查一次"]
         ]
@@ -111,9 +115,7 @@
       "subsections": [
         {
           "heading": "問 Freelancer 的問題",
-          "paragraphs": [
-            "這些問題用來檢查一個人能否應付你的工作量，以及對方做不到時會怎樣。"
-          ],
+          "paragraphs": ["這些問題用來檢查一個人能否應付你的工作量，以及對方做不到時會怎樣。"],
           "bullets": [
             "你每星期可以給我們多少小時？在繁忙月份會否改變？",
             "你生病或放假時，誰會接手你的工作？",
@@ -123,9 +125,7 @@
         },
         {
           "heading": "問剪接公司的問題",
-          "paragraphs": [
-            "這些問題用來檢查由誰做這份工作，以及團隊如何保障品質。"
-          ],
+          "paragraphs": ["這些問題用來檢查由誰做這份工作，以及團隊如何保障品質。"],
           "bullets": [
             "誰會剪我們的影片？每個月都是同一位剪接師嗎？",
             "你們有沒有使用外部剪接師？他們有沒有把權利轉讓給你們？",
@@ -190,12 +190,46 @@
     }
   ],
   "internalLinks": [
-    { "label": "外判影片剪接服務", "to": "/outsource-video-editing" },
-    { "label": "影片剪接及廣告服務", "to": "/services/video-editing-and-ads" },
-    { "label": "如何外判影片剪接", "to": "/blog/how-to-outsource-video-editing" },
-    { "label": "如何向剪接師寫簡報", "to": "/blog/how-to-brief-a-video-editor-first-cut" },
-    { "label": "影片剪接交接清單", "to": "/blog/video-editing-handover-checklist" },
-    { "label": "收費", "to": "/pricing" }
+    {
+      "label": "外判影片剪接服務",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "影片剪接及廣告服務",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "如何外判影片剪接",
+      "to": "/blog/how-to-outsource-video-editing"
+    },
+    {
+      "label": "如何向剪接師寫簡報",
+      "to": "/blog/how-to-brief-a-video-editor-first-cut"
+    },
+    {
+      "label": "影片剪接交接清單",
+      "to": "/blog/video-editing-handover-checklist"
+    },
+    {
+      "label": "收費",
+      "to": "/pricing"
+    },
+    {
+      "label": "觀看：Couple portraits on the terrace",
+      "to": "/watch/wedding-video-and-reel-editing/v-dx1m0a"
+    },
+    {
+      "label": "觀看：Couple film among the trees",
+      "to": "/watch/wedding-video-and-reel-editing/v-r9km5r"
+    },
+    {
+      "label": "觀看：Finance icons and cash-flow graphics",
+      "to": "/watch/cash-cow-youtube-videos/v-14ipkso"
+    },
+    {
+      "label": "觀看：Documentary-style case narration",
+      "to": "/watch/cash-cow-youtube-videos/v-17lucni"
+    }
   ],
   "sources": [
     {
@@ -211,5 +245,5 @@
     "title": "用同一份簡報，比較我們和你的 Freelancer",
     "body": "把一條影片的素材和你的簡報發給我們。開始前，我們會為付費試剪報價，說明由哪位剪接師負責，並議定交付時間和修改輪數。"
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

@@ -192,8 +192,14 @@
     }
   ],
   "internalLinks": [
-    { "label": "影片剪接及廣告服務", "to": "/services/video-editing-and-ads" },
-    { "label": "外判影片剪接服務", "to": "/outsource-video-editing" },
+    {
+      "label": "影片剪接及廣告服務",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "外判影片剪接服務",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "廣告字幕指南",
       "to": "/blog/subtitles-captions-ads-watch-time"
@@ -202,8 +208,34 @@
       "label": "如何向剪接師寫簡報",
       "to": "/blog/how-to-brief-a-video-editor-first-cut"
     },
-    { "label": "如何外判影片剪接", "to": "/blog/how-to-outsource-video-editing" },
-    { "label": "收費", "to": "/pricing" }
+    {
+      "label": "如何外判影片剪接",
+      "to": "/blog/how-to-outsource-video-editing"
+    },
+    {
+      "label": "收費",
+      "to": "/pricing"
+    },
+    {
+      "label": "觀看：YouTube strategy with illustrated presenter",
+      "to": "/watch/cash-cow-youtube-videos/v-rm35ct"
+    },
+    {
+      "label": "觀看：New-channel launch motion graphics",
+      "to": "/watch/cash-cow-youtube-videos/v-1dyb03s"
+    },
+    {
+      "label": "觀看：Strategy-led kinetic typography explainer",
+      "to": "/watch/cash-cow-youtube-videos/v-19gkqs7"
+    },
+    {
+      "label": "觀看：Narrated book and research montage",
+      "to": "/watch/cash-cow-youtube-videos/v-138y3p6"
+    },
+    {
+      "label": "觀看：Finance narration with supporting B-roll",
+      "to": "/watch/cash-cow-youtube-videos/v-yvgjzd"
+    }
   ],
   "sources": [
     {
@@ -239,5 +271,5 @@
     "title": "一條影片，準備好每個平台的版本",
     "body": "把素材和已審批的中英文字幕表發給我們。我們會為剪接報價，以香港時間議定各平台版本和限期，並交付按平台和語言命名的每個輸出檔案。"
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

@@ -135,8 +135,14 @@
     }
   ],
   "internalLinks": [
-    { "label": "動画編集・広告", "to": "/services/video-editing-and-ads" },
-    { "label": "広告クリエイティブのデザイン", "to": "/services/ad-creative-design" },
+    {
+      "label": "動画編集・広告",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "広告クリエイティブのデザイン",
+      "to": "/services/ad-creative-design"
+    },
     {
       "label": "ショート動画のフック：最初の3秒を超えて注目を保つ方法",
       "to": "/blog/short-form-video-hooks-first-three-seconds"
@@ -148,6 +154,22 @@
     {
       "label": "1本の動画を複数フォーマットに：納品物ブリーフ",
       "to": "/blog/video-deliverables-aspect-ratio-brief"
+    },
+    {
+      "label": "動画: Konnected Minds — captioned podcast highlight",
+      "to": "/watch/short-form-social-media-videos/v-1g834b5"
+    },
+    {
+      "label": "動画: Seated presenter with highlighted captions",
+      "to": "/watch/short-form-social-media-videos/v-14g9dq4"
+    },
+    {
+      "label": "動画: Leadership and development interview clip",
+      "to": "/watch/short-form-social-media-videos/v-zai1kb"
+    },
+    {
+      "label": "動画: Healthcare career interview highlight",
+      "to": "/watch/short-form-social-media-videos/v-q6e8t2"
     }
   ],
   "sources": [
@@ -164,5 +186,5 @@
     "title": "次のショート動画広告の台本、編集、書き出しはPixel2Techにお任せください",
     "body": "オファー、ターゲット、お手元の素材をお送りください。動画編集・広告チームが台本とバリエーションを計画し、字幕をセーフゾーン内に収めた縦型のマスターを編集して、出稿する配置面ごとに名前を付けて確認したすべてのバージョンを納品します。"
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

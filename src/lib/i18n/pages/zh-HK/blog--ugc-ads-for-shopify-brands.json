@@ -74,31 +74,15 @@
         "headers": ["條款", "要列明的內容", "為何重要"],
         "rows": [
           ["使用類型", "自然轉發、付費廣告，或兩者皆有", "付費使用的收費通常較高"],
-          [
-            "平台",
-            "Meta、TikTok、YouTube、電郵、產品頁面",
-            "每個平台都是獨立的用途"
-          ],
-          [
-            "期限",
-            "指定月數，或永久",
-            "效果持續的廣告不應在投放中途被迫下架"
-          ],
-          [
-            "編輯",
-            "你是否可以剪接、加字幕、調動次序和加入文字",
-            "UGC 廣告幾乎一定需要剪接"
-          ],
+          ["平台", "Meta、TikTok、YouTube、電郵、產品頁面", "每個平台都是獨立的用途"],
+          ["期限", "指定月數，或永久", "效果持續的廣告不應在投放中途被迫下架"],
+          ["編輯", "你是否可以剪接、加字幕、調動次序和加入文字", "UGC 廣告幾乎一定需要剪接"],
           [
             "創作者帳號",
             "廣告是否可以從創作者的帳號投放",
             "Meta 合作夥伴廣告和 TikTok 創作者廣告需要這項授權"
           ],
-          [
-            "原始檔案",
-            "你是否會收到未經剪接的素材",
-            "有原始片段，日後才可以製作新的開場鈎子"
-          ]
+          ["原始檔案", "你是否會收到未經剪接的素材", "有原始片段，日後才可以製作新的開場鈎子"]
         ]
       }
     },
@@ -132,24 +116,9 @@
         "headers": ["開場鈎子", "主體", "行動呼籲", "用途"],
         "rows": [
           ["先展示成果（效果鏡頭）", "簡短示範", "選購產品", "新受眾"],
-          [
-            "問題式開場",
-            "示範加一個值得相信的理由",
-            "選購產品",
-            "新受眾"
-          ],
-          [
-            "「估不到會這樣」反應",
-            "開箱及首次使用",
-            "限時優惠",
-            "已有互動的受眾"
-          ],
-          [
-            "相同開場鈎子，15 至 20 秒版本",
-            "只有示範",
-            "選購產品",
-            "Stories 及快速瀏覽的版位"
-          ]
+          ["問題式開場", "示範加一個值得相信的理由", "選購產品", "新受眾"],
+          ["「估不到會這樣」反應", "開箱及首次使用", "限時優惠", "已有互動的受眾"],
+          ["相同開場鈎子，15 至 20 秒版本", "只有示範", "選購產品", "Stories 及快速瀏覽的版位"]
         ]
       },
       "callout": {
@@ -219,10 +188,38 @@
       "label": "小預算 Meta 廣告素材測試",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "美容品牌廣告素材", "to": "/blog/beauty-brand-ad-creative" },
-    { "label": "Shopify 產品影片指南", "to": "/blog/shopify-product-video-guide" },
-    { "label": "代理公司白牌創意製作", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "影片剪接及廣告", "to": "/services/video-editing-and-ads" }
+    {
+      "label": "美容品牌廣告素材",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    {
+      "label": "Shopify 產品影片指南",
+      "to": "/blog/shopify-product-video-guide"
+    },
+    {
+      "label": "代理公司白牌創意製作",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "影片剪接及廣告",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "觀看：NO PRO — creator product unboxing",
+      "to": "/watch/ugc-video-ads/v-1kphtsk"
+    },
+    {
+      "label": "觀看：Biotin gummies — close-up product demonstration",
+      "to": "/watch/ugc-video-ads/v-zpzksy"
+    },
+    {
+      "label": "觀看：Puotrata — product and lifestyle close-ups",
+      "to": "/watch/ugc-video-ads/v-1cx5ztt"
+    },
+    {
+      "label": "觀看：Vital Proteins — packaging-led product reel",
+      "to": "/watch/ugc-video-ads/v-162g898"
+    }
   ],
   "sources": [
     {
@@ -254,5 +251,5 @@
     "title": "手上有未用過的創作者原始素材？",
     "body": "把素材發給我們。我們會把它剪成一條開場鈎子合輯和第一批可直接測試的廣告，按 Reels、Stories 和 TikTok 的尺寸製作，字幕和安全區域都會處理好。"
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }
