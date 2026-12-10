@@ -1,0 +1,409 @@
+{
+  "cta": {
+    "body": "Inviaci il preventivo e un breve briefing. Ti diremo come si confronta con le fasce KWD pubblicate in questa guida — per tipo di sito, lingua e percorso — e che cosa dovrebbe offrire lo stesso budget, che tu lavori con noi o meno. Per un nuovo progetto, forniamo un preventivo fisso dopo una breve chiamata di definizione dell'ambito, con account e contenuti intestati alla tua azienda.",
+    "title": "Vuoi un secondo parere su un preventivo per un sito web in Kuwait?"
+  },
+  "description": "Un sito web in Kuwait costa 300–800 KWD per un sito aziendale di base nel 2026; i siti bilingui su misura costano 800–3.000 KWD e i negozi 1.500–5.000 KWD. Prezzi per tipo di sito, commissioni KNET e costi di gestione.",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo a Lahore, in Pakistan, che serve da remoto clienti in Kuwait e in tutto il Golfo. Non abbiamo una sede in Kuwait e non pubblichiamo i nostri prezzi, quindi ogni cifra qui è una cifra di mercato letta su una guida o pagina prezzi pubblicata da un'agenzia kuwaitiana, con la fonte e la data di lettura indicate. Le guide non sono d'accordo in alcuni punti — a volte con un fattore dieci per lo stesso tipo di sito — e segnaliamo dove discordano invece di presentare un numero come il prezzo. Filweb afferma che il Kuwait non ha introdotto l'IVA e che essa è assente dal piano fiscale 2026–2030; anche così, chiedi quale imposta, se presente, include un preventivo, perché alcuni prezzi pubblicati sono indicati prima dell'IVA.",
+  "faqs": [
+    {
+      "a": "Un sito aziendale di base costa 300–800 KWD nel 2026 e un sito bilingue su misura 800–3.000 KWD (Alta-Tech). Il mercato pubblicato va da un sito iniziale di una pagina da 30 KWD (UltraTech, tramite UltoLabs) a oltre 20.000 KWD per una piattaforma su misura, con pacchetti aziendali fissi a 450–950 KWD (DATA) e un sito aziendale su misura con CMS a circa 400–1.800 KWD (Rukn).",
+      "q": "Quanto costa progettare un sito web in Kuwait?"
+    },
+    {
+      "a": "Le fasce pubblicate pongono un negozio a 1.500–5.000 KWD (Alta-Tech), 600–5.000+ KWD (AlKayanNova) e 1.500–10.000 KWD nella fascia più ampia di Filweb. I pacchetti partono da meno — UltraTech da 180 KWD, lo Starter Store di Chrisans 850 KWD, Filweb da 1.380 KWD — e KuwaitDev prezza un negozio bilingue a 470–1.200 KWD. Aggiungi le commissioni KNET: 1% più 100 fils per transazione tramite Tap.",
+      "q": "Quanto costa un sito e-commerce in Kuwait?"
+    },
+    {
+      "a": "KuwaitDev aggiunge il 15% per arabo e inglese insieme, che sale al 30–50% di ore in più sui siti pesanti per design o contenuti. Rukn ha trovato livelli in arabo a 800–2.700 KWD contro 650–1.800 KWD senza arabo, e la fascia bilingue di Alta-Tech è 800–3.000 KWD contro 300–800 KWD per un sito di base. Copre copywriting madrelingua, design da destra a sinistra, tipografia araba e ricerca di parole chiave separata.",
+      "q": "Quanto aggiunge l'arabo a un sito web in Kuwait?"
+    },
+    {
+      "a": "Metti in budget un dominio .kw a 15 KWD l'anno (CITRA, tramite UltoLabs), hosting e SSL a 50–150 KWD l'anno (Alta-Tech) e manutenzione da circa 30 KWD al mese per la cura leggera a 70 KWD per la manutenzione standard (KuwaitDev). I negozi aggiungono KNET all'1% più 100 fils per transazione. Un sito PMI bilingue costa in genere 1.705–4.005 KWD tutto incluso nel primo anno.",
+      "q": "Quanto costa un sito web all'anno in Kuwait dopo il lancio?"
+    },
+    {
+      "a": "Per un negozio, in pratica sì: Tap Payments dice che KNET gestisce oltre l'85% delle transazioni online in Kuwait, con circa sei volte più carte KNET che carte di credito (tramite UltoLabs). MyFatoorah e Tap combinano KNET, carte e Apple Pay in un unico checkout; Tap elenca KNET all'1% più 100 fils, con fino a 25 KWD al mese o configurazione fino a 500 KWD. Avvia la richiesta presto.",
+      "q": "Mi serve KNET sul mio sito web in Kuwait?"
+    },
+    {
+      "a": "Il registro elenca .kw a 15 KWD l'anno tramite un registrar accreditato CITRA (UltoLabs); i registrar applicano i propri prezzi, con le guide di Rukn che pongono .com a 10–20 KWD e .kw a 20–40 KWD. Un .com.kw è riservato alle entità commerciali registrate e richiede una licenza del Ministero del Commercio (Filweb), quindi la maggior parte delle aziende kuwaitiane usa un .com.",
+      "q": "Quanto costa un dominio .kw?"
+    },
+    {
+      "a": "Perché una parola copre prodotti molto diversi — una pagina iniziale da 30 KWD, un pacchetto fisso da 450 KWD, un sito bilingue da 800–3.000 KWD e una piattaforma da 20.000 KWD — e le guide misurano fornitori diversi, dal sito aziendale da 90 KWD di UltraTech alla fascia di base 300–800 KWD di Alta-Tech. Confronta pagine, lingue, integrazioni e costi di gestione, non i totali in evidenza.",
+      "q": "Perché i preventivi per siti web in Kuwait variano così tanto?"
+    }
+  ],
+  "heading": "Costo di un sito web in Kuwait: prezzi 2026 in KWD per tipo di sito",
+  "internalLinks": [
+    {
+      "label": "Servizi di sviluppo siti web",
+      "to": "/services/website-development"
+    },
+    {
+      "label": "Costo di un sito web a Dubai",
+      "to": "/blog/website-design-cost-dubai"
+    },
+    {
+      "label": "Costo di un sito web in Arabia Saudita",
+      "to": "/blog/website-design-cost-saudi-arabia"
+    },
+    {
+      "label": "Costo di un sito web in Qatar",
+      "to": "/blog/website-design-cost-qatar"
+    },
+    {
+      "label": "Costo di sviluppo di un sito web",
+      "to": "/blog/website-development-cost"
+    }
+  ],
+  "intro": "Un sito web in Kuwait costa 300–800 KWD per un sito aziendale di base nel 2026; i siti bilingui su misura costano 800–3.000 KWD e i negozi 1.500–5.000 KWD. Prezzi per tipo di sito, commissioni KNET e costi di gestione.",
+  "keyTakeaways": [
+    "Un sito web aziendale di base in Kuwait costa 300–800 KWD nel 2026 e un sito bilingue arabo-inglese su misura 800–3.000 KWD (Alta-Tech), mentre i pacchetti pubblicati partono da 30 KWD per un sito di una pagina (UltraTech, tramite UltoLabs) e i pacchetti aziendali fissi vanno da 450 a 950 KWD da DATA.",
+    "Il tipo di sito fissa il minimo: una landing page è 250–800 KWD a livello di agenzia, un sito aziendale con CMS circa 400–1.800 KWD (Rukn) e un negozio online 1.500–5.000 KWD prima delle commissioni del gateway di pagamento.",
+    "Arabo e inglese insieme aggiungono il 15% nel calcolatore di KuwaitDev e il 30–50% di ore in più sui siti pesanti per design o contenuti; una guida kuwaitiana prezza i livelli in arabo a 800–2.700 KWD contro 650–1.800 KWD senza arabo (Rukn).",
+    "I costi di gestione si sommano alla realizzazione: un dominio .kw è 15 KWD l'anno presso il registro (CITRA, tramite UltoLabs), hosting e SSL in genere 50–150 KWD l'anno (Alta-Tech), manutenzione da circa 30–40 KWD al mese e KNET tramite Tap 1% più 100 fils per transazione.",
+    "KNET non è facoltativo per un negozio in Kuwait: Tap Payments dice che gestisce oltre l'85% delle transazioni online in Kuwait (tramite UltoLabs), quindi metti in budget la configurazione del gateway e la sua commissione per transazione insieme alla realizzazione, non dopo."
+  ],
+  "keywords": [
+    "costo di un sito web in Kuwait",
+    "costo sito web Kuwait",
+    "quanto costa un sito web in Kuwait",
+    "prezzi web design Kuwait",
+    "costo e-commerce Kuwait",
+    "costo sviluppo sito web Kuwait",
+    "prezzo progettazione siti web Kuwait"
+  ],
+  "kind": "article",
+  "nav": "Costo di un sito web in Kuwait: prezzi 2026 in KWD per tipo di sito",
+  "path": "/blog/website-design-cost-kuwait",
+  "sections": [
+    {
+      "definition": "Un sito web in Kuwait costa 300–800 KWD per un sito aziendale di base e 800–3.000 KWD per un sito bilingue arabo-inglese su misura nel 2026. Tra tutti i tipi di sito, il mercato pubblicato va da 30 KWD per un sito iniziale di una pagina a 20.000 KWD o più per una piattaforma su misura: una landing page è 250–800 KWD a livello di agenzia, un sito aziendale con CMS circa 400–1.800 KWD e un negozio online 1.500–5.000 KWD e oltre.",
+      "heading": "Quanto costa progettare un sito web in Kuwait nel 2026?",
+      "paragraphs": [
+        "Ogni cifra qui è stata letta su una guida kuwaitiana pubblicata il 10 dicembre 2026: la guida ai prezzi per il Kuwait di UltoLabs (prezzi propri di cinque agenzie verificati il 5 dicembre 2026), la guida 2026 di KuwaitDev (aggiornata il 20 settembre 2026), il confronto di Rukn di tre listini di agenzie kuwaitiane (verificato il 27 settembre 2026), la guida 2026 di AlKayanNova, la guida ai prezzi 2026 di Alta-Tech (23 settembre 2026) e la guida ai costi in Kuwait di Filweb (aggiornata il 5 dicembre 2026). Dove una cifra è un nostro calcolo su una tariffa pubblicata, lo diciamo. Il dinaro è forte — UltoLabs converte a 1 USD = 0,31126943 KWD (xe.com, 5 dicembre 2026) — quindi le cifre in KWD sembrano piccole accanto alle cifre in dollari o riyal per lo stesso lavoro.",
+        "La risposta onesta è una fascia, non un numero: i pacchetti fissi partono da 30 KWD, mentre gli studi prezzano il lavoro bilingue ed e-commerce su misura molto più in alto. Un preventivo ha senso solo una volta che sai quale mercato lo ha prodotto e quale tipo di sito copre. Se stai ancora decidendo di che tipo di sito hai bisogno, la nostra pagina sui [servizi di sviluppo siti web](/services/website-development) presenta le opzioni prima dei numeri."
+      ],
+      "table": {
+        "caption": "Costo di un sito web in Kuwait in sintesi (fasce KWD pubblicate, lette il 10 dicembre 2026)",
+        "headers": ["Tipo di sito", "Fascia pubblicata (KWD)", "Fonte"],
+        "rows": [
+          ["Sito iniziale di una pagina", "Da 30", "UltraTech, tramite UltoLabs"],
+          ["Landing page (fascia agenzia)", "250–800", "Alta-Tech; Filweb"],
+          ["Sito aziendale di base", "300–800", "Alta-Tech"],
+          ["Pacchetti aziendali fissi, 5–20 pagine", "450 / 650 / 950", "DATA, tramite UltoLabs"],
+          ["Sito web aziendale", "450–1.500", "Filweb"],
+          ["Sito aziendale su misura con CMS", "400–1.800", "Rukn, tre guide di agenzie"],
+          ["Sito bilingue arabo-inglese su misura", "800–3.000", "Alta-Tech"],
+          ["Negozio e-commerce", "1.500–5.000", "Alta-Tech"],
+          ["Negozio online (fascia più ampia)", "1.500–10.000", "Filweb"],
+          ["Piattaforma di prenotazione o clinica", "600–1.470", "KuwaitDev, a 10 KWD/ora"],
+          ["Piattaforma su misura o web app", "5.000–20.000+", "Alta-Tech"]
+        ]
+      }
+    },
+    {
+      "heading": "Perché i preventivi in Kuwait vanno da 30 KWD a 20.000 KWD e oltre",
+      "paragraphs": [
+        "Chiedi un sito web a cinque fornitori in Kuwait e puoi ricevere preventivi da 30 KWD a oltre 20.000 KWD per quello che sembra lo stesso lavoro. La differenza è per lo più l'ambito, non la disonestà: la parola sito web copre una campagna di una pagina, un sito aziendale bilingue con un sistema di gestione dei contenuti, un negozio con checkout KNET e zone di consegna e una piattaforma su misura con login e integrazioni — quattro prodotti diversi che condividono un nome. La guida di Alta-Tech inquadra la stessa differenza come da 250 KWD a 10.000+ KWD, e la sola fascia negozi di Filweb va da 1.500 a 10.000 KWD, quindi anche un solo tipo di sito può coprire la maggior parte di un ordine di grandezza prima che inizi qualsiasi lavoro su piattaforma su misura.",
+        "Tre cose fanno la maggior parte dell'allargamento: profondità del design, funzionalità e lingua. KuwaitDev, che pubblica una tariffa di 10 KWD all'ora, ne prezza due: il design su misura invece di un tema aggiunge il 15%, e arabo e inglese insieme aggiungono il 15% nel suo calcolatore, salendo al 30–50% di ore in più sui siti pesanti per design o contenuti. Ogni integrazione — prenotazioni, CRM, gateway di pagamento, consegna — è prezzata separatamente, e in Kuwait il gateway è una decisione locale perché KNET è il modo in cui la maggior parte dei kuwaitiani paga online.",
+        "Anche il mercato pubblicato è in disaccordo con se stesso. UltraTech elenca un sito aziendale da 90 KWD e l'e-commerce da 180 KWD, mentre Alta-Tech prezza un sito aziendale di base a 300–800 KWD e un negozio a 1.500–5.000 KWD. Entrambi sono pubblicati: la prima coppia sono prezzi di partenza che salgono con pagine, lingue e integrazioni, e la seconda descrive una realizzazione definita nell'ambito. Confronta un prezzo di partenza con un prezzo di partenza, o il confronto non ti dice nulla. La stessa cautela vale per i tempi: Alta-Tech pone una landing page a 1–2 settimane, un sito bilingue su misura a 4–8 settimane e un negozio a 6–12 settimane, quindi un preventivo che promette un negozio bilingue in pochi giorni descrive un lavoro più piccolo della fascia in cui si trova."
+      ]
+    },
+    {
+      "heading": "Prezzi dei siti web in Kuwait per tipo di sito",
+      "paragraphs": [
+        "Il tipo di sito è il modo più utile per fare un budget, perché corrisponde al lavoro coinvolto. Rukn ha confrontato tre guide di agenzie kuwaitiane e ha trovato la scala più pulita: un sito iniziale o da modello a circa 150–500 KWD, un sito aziendale su misura con CMS a 400–1.800 KWD, realizzazioni completamente su misura che partono tra 1.750 e 3.000 KWD e un negozio da circa 700 KWD a 5.000 KWD e oltre. Le guide concordano sulla forma del mercato ma non sui numeri, perché ciascuna definisce base, standard e premium in modo diverso. Il riepilogo di mercato di AlKayanNova si colloca nella stessa forma: un builder o modello a 60–250 KWD l'anno, un freelance a 150–500 KWD, un sito su misura di studio a 300–2.000 KWD, un negozio su misura a 600–5.000+ KWD e una web app o portale da 2.500 KWD.",
+        "KuwaitDev prezza la stessa scala a ore: una landing page a 200–330 KWD, un sito aziendale di 5–15 pagine a 330–850 KWD, un negozio bilingue a 470–1.200 KWD e un'applicazione web su misura a 930–2.130 KWD, con un minimo di 20 ore (200 KWD) perché nulla di più piccolo può essere progettato, realizzato, tradotto e testato correttamente. La nostra guida al [costo di sviluppo di un sito web](/blog/website-development-cost) copre questa scala fuori dal Golfo, e [costo di un sito web a Dubai](/blog/website-design-cost-dubai), [costo di un sito web in Arabia Saudita](/blog/website-design-cost-saudi-arabia) e [costo di un sito web in Qatar](/blog/website-design-cost-qatar) prezzano gli stessi tipi in AED, SAR e QAR."
+      ],
+      "subsections": [
+        {
+          "heading": "I redesign sono prezzati come un lavoro separato",
+          "paragraphs": [
+            "AlKayanNova prezza un redesign corretto circa come un sito nuovo della stessa dimensione, perché viene ricostruito invece che rattoppato: 300 KWD per fino a 5 pagine, 450 KWD per fino a 10, o da 600 KWD per negozi e sistemi di prenotazione, con contenuti spostati e vecchi link reindirizzati. Un redesign è anche il momento per correggere i layout in arabo e spostare dominio e hosting a tuo nome."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Prezzi dei siti web in Kuwait per tipo di sito (fasce pubblicate, lette il 10 dicembre 2026)",
+        "headers": ["Tipo di sito", "Fascia pubblicata (KWD)", "Base o fonte"],
+        "rows": [
+          ["Landing page", "150–500", "AlKayanNova"],
+          ["Landing page (fascia agenzia)", "250–800", "Alta-Tech; Filweb"],
+          ["Sito iniziale o da modello", "150–500", "Rukn, tre guide di agenzie"],
+          ["Sito aziendale di base", "300–800", "Alta-Tech"],
+          ["Sito web aziendale, 5–15 pagine", "330–850", "KuwaitDev, a 10 KWD/ora"],
+          ["Sito web aziendale", "450–1.500", "Filweb"],
+          ["Sito aziendale su misura con CMS", "400–1.800", "Rukn, tre guide di agenzie"],
+          ["Sito bilingue su misura", "800–3.000", "Alta-Tech"],
+          ["Livelli in arabo, fascia media", "800–2.700", "Guida kuwaitiana, tramite Rukn"],
+          ["Negozio online bilingue", "470–1.200", "KuwaitDev, a 10 KWD/ora"],
+          ["Negozio e-commerce", "600–5.000+", "AlKayanNova"],
+          ["Negozio e-commerce", "1.500–5.000", "Alta-Tech"],
+          ["Negozio online (fascia più ampia)", "1.500–10.000", "Filweb"],
+          ["Piattaforma di prenotazione o clinica", "600–1.470", "KuwaitDev, a 10 KWD/ora"],
+          ["Applicazione web su misura", "930–2.130", "KuwaitDev, a 10 KWD/ora"],
+          ["Web app o portale", "Da 2.500", "AlKayanNova"],
+          ["Piattaforma su misura", "5.000–20.000+", "Alta-Tech"]
+        ]
+      }
+    },
+    {
+      "heading": "Prezzi dei pacchetti pubblicati: agenzie in Kuwait, fianco a fianco",
+      "paragraphs": [
+        "Le agenzie in Kuwait pubblicano più prezzi della maggior parte dei mercati del Golfo. UltoLabs ha verificato le pagine proprie di cinque agenzie il 5 dicembre 2026: i prezzi di partenza di UltraTech di 30 KWD, 90 KWD e 180 KWD per tipo di sito, 199 KWD, 299 KWD e da 499 KWD di NetSoft, Essential di Chrisans a 300–500 KWD ed Enhanced a 650–1.800 KWD, i pacchetti bilingui di Filweb da 395 KWD e la scala di DATA di 450 KWD, 650 KWD e 950 KWD per 5, 10 e 20 pagine, con arabo e inglese, layout da destra a sinistra e hosting del primo anno dal livello Basic in su.",
+        "Anche due studi pubblicano le proprie scale: AlKayanNova elenca 300 KWD, 450 KWD e da 600 KWD, ciascuno con design su misura in arabo e inglese e hosting del primo anno, e i siti web di Rukn partono da 799 KWD. Leggi ogni prezzo di pacchetto come il minimo per l'ambito elencato — UltoLabs avverte che la maggior parte delle cifre pubblicate sono minimi, che quelle di Filweb escludono l'IVA e sono convertite da USD, e che Chrisans pubblica due serie di fasce su una pagina. Nota cosa includono i pacchetti: i periodi di supporto vanno da 1 mese a NetSoft Starter a 12 mesi a Enterprise, lo Starter Store di Chrisans nomina KNET esplicitamente, e DATA e AlKayanNova includono l'hosting del primo anno — tre inclusioni che spostano il prezzo reale tanto quanto la cifra in evidenza."
+      ],
+      "table": {
+        "caption": "Prezzi dei pacchetti pubblicati delle agenzie in Kuwait (pagine proprie delle agenzie, verificate il 5 dicembre 2026 salvo diversa indicazione)",
+        "headers": [
+          "Agenzia e piano",
+          "Prezzo pubblicato (KWD)",
+          "Cosa dice la pagina che include"
+        ],
+        "rows": [
+          [
+            "UltraTech, sito iniziale o landing",
+            "Da 30",
+            "Una pagina, mobile first, pulsanti WhatsApp, modulo di contatto"
+          ],
+          [
+            "UltraTech, sito aziendale",
+            "Da 90",
+            "Arabo e inglese, email sul tuo dominio, Google Maps"
+          ],
+          [
+            "UltraTech, e-commerce",
+            "Da 180",
+            "Catalogo, checkout, KNET, Tap o MyFatoorah, zone di consegna"
+          ],
+          ["NetSoft, Starter", "199", "5 pagine, SEO di base, 1 mese di supporto"],
+          ["NetSoft, Professional", "299", "10 pagine, bilingue, 3 mesi di supporto"],
+          [
+            "NetSoft, Enterprise",
+            "Da 499",
+            "Pagine illimitate, CRM su misura, 12 mesi di supporto"
+          ],
+          [
+            "Chrisans, Essential",
+            "300–500",
+            "Modelli di base, quattro pagine principali, hosting condiviso"
+          ],
+          ["Chrisans, Enhanced", "650–1.800", "Design su misura, SEO e analytics, CMS"],
+          ["Chrisans, Starter Store", "850", "Fino a 100 prodotti, KNET e un altro gateway"],
+          ["Chrisans, Enterprise", "Da 3.500", "Realizzazioni su misura o headless"],
+          [
+            "Filweb, Starter",
+            "Da 395",
+            "Fino a 5 pagine bilingui, hosting del primo anno, dominio a tuo nome"
+          ],
+          ["Filweb, Business", "Da 825", "Fino a 15 pagine bilingui"],
+          ["Filweb, negozio online", "Da 1.380", "Fino a 100 prodotti"],
+          [
+            "DATA, Basic / Premium / Professional",
+            "450 / 650 / 950",
+            "Fino a 5 / 10 / 20 pagine, arabo e inglese, hosting del primo anno"
+          ],
+          [
+            "AlKayanNova, Starter / Professional / Advanced",
+            "300 / 450 / 600+",
+            "Fino a 5 / 10 / 20 pagine, arabo e inglese, hosting del primo anno"
+          ],
+          [
+            "Rukn, sito web di marketing",
+            "Da 799",
+            "Realizzazione bilingue, basi SEO, analytics, consegna"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Prezzi per percorso: pacchetto, studio in Kuwait, team remoto o piattaforma fai-da-te",
+      "paragraphs": [
+        "Lo stesso sito può essere realizzato in quattro modi, e il percorso sposta il prezzo tanto quanto la specifica. Un pacchetto pubblicato è il percorso di agenzia più economico e il più fisso, con l'hosting del primo anno spesso incluso ma i prezzi di rinnovo per lo più non pubblicati — AlKayanNova è un'eccezione, pubblicando hosting e manutenzione del secondo anno a 150 KWD, 250 KWD o 400 KWD per pacchetto. Un freelance costa 150–500 KWD per un sito web (AlKayanNova) o 800–3.000 KWD per un negozio (Filweb), con una persona come singolo punto di guasto per il supporto e i contenuti di solito esclusi.",
+        "Uno studio in Kuwait è il percorso più strutturato, a 300–2.000 KWD per un sito su misura di studio (AlKayanNova) e 800–3.000 KWD per un sito bilingue su misura con CMS (Alta-Tech). Un team remoto si colloca sotto quella fascia — Filweb stesso serve il Kuwait da Istanbul, con pacchetti bilingui da 395 KWD. Le piattaforme fai-da-te sono abbonamenti, non realizzazioni: WordPress.com Personal si converte in circa 1,25 KWD al mese e Shopify Basic in circa 9,03 KWD con fatturazione annuale (UltoLabs, verificato il 4–5 dicembre 2026), senza design su misura, lavoro sul layout arabo o configurazione KNET inclusi. UltoLabs prezza anche il percorso piattaforma per i negozi: Shopify Basic in tre anni arriva a circa 370 KWD incluso un dominio .kw, contro 895 KWD per lo Starter Store di Chrisans, e la differenza di 525 KWD compra una realizzazione su misura con KNET, SEO e schema."
+      ],
+      "table": {
+        "caption": "I quattro percorsi verso un sito web in Kuwait a confronto (inquadramento delle guide pubblicate, letto il 10 dicembre 2026)",
+        "headers": ["Percorso", "Cosa compra il prezzo", "Rischio principale da verificare"],
+        "rows": [
+          [
+            "Pacchetto pubblicato",
+            "Un prezzo nominato per un ambito nominato; siti aziendali di ingresso da 30–450 KWD (UltraTech; DATA)",
+            "Qualsiasi cosa fuori dalle inclusioni è un extra; rinnovi spesso non pubblicati"
+          ],
+          [
+            "Freelance",
+            "150–500 KWD per un sito web (AlKayanNova); 800–3.000 KWD per un negozio (Filweb)",
+            "Un punto di guasto per il supporto; contenuti di solito esclusi"
+          ],
+          [
+            "Studio in Kuwait, realizzazione su misura",
+            "300–2.000 KWD su misura di studio (AlKayanNova); 800–3.000 KWD bilingue su misura (Alta-Tech)",
+            "Pagare costi generali di cui il tuo sito non ha bisogno"
+          ],
+          [
+            "Team remoto / offshore",
+            "Team in stile agenzia senza costi generali del Kuwait; Filweb serve il Kuwait da 395 KWD",
+            "Ambito scritto, pagamenti a fasi, account a tuo nome, esperienza KNET"
+          ],
+          [
+            "Piattaforma fai-da-te",
+            "WordPress.com da circa 1,25 KWD al mese; Shopify Basic circa 9,03 KWD al mese",
+            "Nessun design su misura, layout arabo o configurazione KNET; il tuo tempo invece di una tariffa"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Il fattore arabo: cosa aggiunge un sito web bilingue",
+      "paragraphs": [
+        "Il Kuwait vende in due lingue, e un sito solo in inglese esclude in silenzio una grande parte del mercato. Le guide prezzano l'aumento in tre modi: KuwaitDev aggiunge il 15% per arabo e inglese insieme, salendo al 30–50% di ore in più sui siti pesanti per design o contenuti; Rukn ha trovato livelli in arabo a 800–2.700 KWD contro 650–1.800 KWD senza arabo, e siti bilingui a 750 KWD fino a diverse migliaia; e la fascia bilingue su misura di Alta-Tech di 800–3.000 KWD si colloca ben sopra la sua fascia di base di 300–800 KWD.",
+        "I pacchetti mostrano la stessa differenza: DATA include arabo e inglese dal suo livello Basic da 450 KWD, il livello bilingue di NetSoft è il piano Professional da 299 KWD invece dello Starter da 199 KWD, e Filweb è bilingue da 395 KWD. Confrontare i pacchetti solo sul prezzo spesso significa confrontare un prezzo solo inglese con uno bilingue senza saperlo.",
+        "L'arabo corretto non è una traduzione incollata nello stesso layout. Si legge da destra a sinistra, quindi navigazione, moduli e checkout si specchiano; il testo arabo ha bisogno dei propri font e altezze di riga; la copia ha bisogno di un autore madrelingua; e la ricerca ha bisogno di titoli, descrizioni e tag lingua separati per versione (Rukn). Il test di KuwaitDev è pratico: chiedi di vedere una pagina araba dal vivo, perché l'inglese specchiato è ovvio per un lettore kuwaitiano in circa tre secondi. Il contenuto è l'altra metà del premio: KuwaitDev nota che realizzare le pagine è la metà più piccola di un tipico sito aziendale di 40 ore, e che il testo arabo e il contenuto prodotto mancanti sono il motivo più comune per cui tale progetto finisce invece a 55 ore."
+      ]
+    },
+    {
+      "bullets": [
+        "Dominio .kw: 15 KWD l'anno presso il registro tramite un registrar accreditato CITRA (UltoLabs); le guide di Rukn pongono .com a 10–20 KWD e .kw a 20–40 KWD tramite registrar, e .com.kw è riservato alle entità commerciali registrate.",
+        "Hosting e SSL: in genere 50–150 KWD l'anno per un sito aziendale standard (Alta-Tech); le guide di Rukn elencano hosting condiviso a 30–80 KWD e cloud a 80–200 KWD l'anno.",
+        "Gateway di pagamento: Tap elenca fino a 25 KWD al mese o configurazione fino a 500 KWD, KNET all'1% più 100 fils, carte locali al 2,75% più 100 fils (UltoLabs). KuwaitDev pone una transazione KNET a circa 0,250 KWD tramite MyFatoorah o Tap, o 0,100 KWD diretta tramite la tua banca; il lavoro di integrazione KNET è circa 8 ore, 80 KWD alla sua tariffa.",
+        "Manutenzione: circa 30 KWD al mese per correzioni e modifiche, 70 KWD con piccole funzionalità e monitoraggio, 170 KWD per miglioramento continuo (KuwaitDev); Alta-Tech pone i piani da circa 40 KWD al mese; Filweb elenca cura e hosting a 25 KWD al mese per progetti su misura.",
+        "Contenuti: copywriting, traduzione araba e fotografia sono raramente inclusi. Filweb pone il contenuto prodotto del negozio in arabo e inglese a 200–2.000 KWD, e KuwaitDev chiama il contenuto mancante il motivo più comune per cui un progetto di 40 ore finisce a 55 ore.",
+        "Abbonamenti piattaforma: Shopify Basic è circa 9,03 KWD al mese convertiti e Salla Plus circa 8,22 KWD (UltoLabs). Salla supporta i negozi in Kuwait, ma i pagamenti online richiedono Plus o superiore; il piano gratuito è solo contrassegno.",
+        "Imposte: Filweb afferma che il Kuwait non ha introdotto l'IVA ed è assente dal piano fiscale 2026–2030, eppure i suoi prezzi sono pubblicati prima dell'IVA — verifica cosa si applica alla tua fattura."
+      ],
+      "heading": "Costi di gestione che i preventivi in Kuwait lasciano fuori",
+      "paragraphs": [
+        "Diverse agenzie includono l'hosting del primo anno, il che fa sembrare completa la prima fattura, ma la maggior parte non pubblica i prezzi di rinnovo (UltoLabs). Le voci sotto sono di routine assenti dalle proposte che gli acquirenti confrontano, il che fa sembrare il preventivo di realizzazione più economico più economico di quanto sia."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Metti in budget l'anno, non la realizzazione. Un sito bilingue preventivato a 800–3.000 KWD costa in genere 1.705–4.005 KWD tutto incluso nel primo anno, e la realizzazione di un negozio da 1.500–5.000 KWD paga poi le commissioni KNET su ogni ordine. Il preventivo è la voce più grande, mai l'unica.",
+        "title": "In sintesi"
+      },
+      "heading": "Budget calcolati in KWD: una piccola impresa, una PMI bilingue e un negozio online",
+      "paragraphs": [
+        "La tabella prezza tre aziende in Kuwait solo da cifre pubblicate: le fasce per tipo di sito di Alta-Tech, la tariffa .kw di 15 KWD, la sua fascia hosting 50–150 KWD e la manutenzione di KuwaitDev a 30 KWD e 70 KWD al mese. Ogni totale è un nostro calcolo su tariffe pubblicate.",
+        "La PMI bilingue è il briefing reale più comune, e la sua realizzazione da 800–3.000 KWD raggiunge 1.705–4.005 KWD nel primo anno una volta contati dominio, hosting e manutenzione. La realizzazione del negozio da 1.500–5.000 KWD paga poi le commissioni KNET su ogni ordine, quindi quella voce cresce con le vendite mentre la tariffa di realizzazione no. Metti in budget l'anno, non la fattura di lancio."
+      ],
+      "table": {
+        "caption": "Tre siti web in Kuwait prezzati per il primo anno, dicembre 2026 (nostro calcolo su tariffe pubblicate)",
+        "headers": ["Voce", "Sito di piccola impresa", "Sito PMI bilingue", "Negozio online"],
+        "rows": [
+          [
+            "Realizzazione",
+            "300–800 KWD (base, Alta-Tech)",
+            "800–3.000 KWD (bilingue su misura, Alta-Tech)",
+            "1.500–5.000 KWD (e-commerce, Alta-Tech)"
+          ],
+          [
+            "Arabo e inglese",
+            "Livello modello; verifica le inclusioni",
+            "Incluso nel prezzo di realizzazione",
+            "Checkout arabo in una realizzazione corretta; verifica il preventivo"
+          ],
+          ["Dominio .kw, primo anno", "15 KWD (registro, tramite UltoLabs)", "15 KWD", "15 KWD"],
+          [
+            "Hosting e SSL, primo anno",
+            "50–150 KWD (Alta-Tech)",
+            "50–150 KWD",
+            "50–150 KWD, di più per traffico elevato"
+          ],
+          [
+            "Manutenzione, primo anno",
+            "360 KWD (30 KWD/mese, KuwaitDev)",
+            "840 KWD (70 KWD/mese, KuwaitDev)",
+            "840 KWD (70 KWD/mese)"
+          ],
+          ["Gateway di pagamento", "—", "—", "KNET 1% + 100 fils per transazione (Tap)"],
+          [
+            "Totale primo anno",
+            "725–1.325 KWD",
+            "1.705–4.005 KWD",
+            "2.405–6.005 KWD, prima delle commissioni gateway"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Un sito bilingue su misura dentro la fascia modello 150–500 KWD senza spiegazione — Alta-Tech prezza quel lavoro a 800–3.000 KWD.",
+        "Una landing page da 30 KWD venduta come sito aziendale completo; è un prezzo di partenza per una pagina.",
+        "Nessuna voce per arabo o contenuti — il solo contenuto prodotto del negozio va da 200 a 2.000 KWD (Filweb).",
+        "«Arabo incluso», non definito — chiedi se il layout è progettato da destra a sinistra e chi scrive l'arabo; traduzione automatica e RTL rotto costano fiducia (Alta-Tech).",
+        "Un preventivo negozio senza voce KNET — KNET gestisce oltre l'85% delle transazioni online in Kuwait (Tap, tramite UltoLabs), e aggiungerlo dopo è un processo di richiesta e test (Filweb).",
+        "Nessuna dichiarazione su imposte, proprietà di dominio o hosting, e nessun CMS, accesso admin o backup.",
+        "Una prima pagina garantita su Google, o un totale fisso dato prima di qualsiasi conversazione di definizione dell'ambito."
+      ],
+      "heading": "Segnali d'allarme nei preventivi economici per siti web in Kuwait",
+      "paragraphs": [
+        "Economico non è il problema; economico inspiegato lo è. Un pacchetto modello a 150–500 KWD e un sito iniziale di una pagina da 30 KWD sono prodotti onesti quando venduti come tali. I segnali d'allarme compaiono quando lavoro su misura, bilingue e integrato è prezzato a denaro da modello — qualcosa è stato in silenzio rimosso dall'ambito, e di solito scopri cosa dopo il lancio. Alta-Tech elenca cosa nascondono in genere le realizzazioni economiche: nessun CMS, quindi le modifiche diventano richieste a pagamento; arabo tradotto a macchina con layout da destra a sinistra rotti; modelli pesanti che caricano lentamente e si posizionano male; e una ricostruzione entro due anni. Ognuno è una voce di ambito rimossa per raggiungere il prezzo, non un risparmio.",
+        "Il secondo schema è la proprietà: il dominio a nome dello sviluppatore, hosting che non può spostarsi o un sito sull'account proprio dell'agenzia, quindi andarsene significa ricominciare (Alta-Tech; Rukn). Le correzioni non costano nulla all'inizio — dominio a nome della tua azienda, account aperti con la tua email, file e contenuti esportabili se te ne vai."
+      ],
+      "subsections": [
+        {
+          "heading": "Un preventivo economico può costare più di uno equo",
+          "paragraphs": [
+            "Un sito ricostruito correttamente entro due anni costa la ricostruzione più tutto ciò speso per tenere in vita il primo sito — incluso rifare il layout arabo e la configurazione KNET che la prima realizzazione ha saltato. L'avvertimento di AlKayanNova è diretto: un sito che deve essere ricostruito un anno dopo ti costa due volte. Pagare la fascia giusta una volta è più economico che pagare la fascia pacchetto due volte."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Ambito: quali pagine e layout, in quali lingue, con quali integrazioni — e il copywriting è dentro il prezzo?",
+        "Arabo: una realizzazione scritta da madrelingua, da destra a sinistra, con i propri URL indicizzabili, dentro la fascia bilingue pubblicata 800–3.000 KWD?",
+        "Pagamenti: quale gateway, quale costo di configurazione, e la richiesta KNET è avviata presto (Filweb)?",
+        "Costi di gestione: dominio, hosting, SSL e manutenzione in più — e cosa pagherai nel secondo anno (AlKayanNova)?",
+        "Proprietà: dominio, hosting, piattaforma e analytics a nome della tua azienda, esportabili se te ne vai?",
+        "Dopo il lancio: chi aggiorna, fa backup e protegge il sito, a 25–40 KWD al mese per cura leggera o 70 KWD per manutenzione standard?",
+        "Prove: siti dal vivo per aziende come la tua, idealmente in Kuwait e in arabo — e puoi parlare con un cliente?"
+      ],
+      "heading": "Domande da porre prima di firmare un preventivo per un sito web in Kuwait",
+      "paragraphs": [
+        "Invia a ogni fornitore lo stesso briefing — pagine, lingue, integrazioni, obiettivo — e confronta le risposte voce per voce invece di confrontare i totali. Un preventivo che nomina ambito, esclusioni e costi di gestione è confrontabile; uno che nomina solo un prezzo non lo è. La versione di KuwaitDev dello stesso test è chiedere quante ore ci sono dietro il numero e a quale tariffa — la sua tariffa è pubblicata a 10 KWD all'ora — perché un prezzo fisso senza ore dietro è un'ipotesi travestita da preventivo."
+      ],
+      "subsections": [
+        {
+          "heading": "Il nostro approccio a Pixel2Tech",
+          "paragraphs": [
+            "Siamo uno studio di Lahore che serve clienti del Golfo da remoto, senza sede in Kuwait — se per te conta entrare nell'ufficio di un fornitore, uno studio in Kuwait è il percorso giusto e le fasce studio di questa guida sono i prezzi da aspettarsi. Preventiviamo un prezzo fisso dopo una chiamata di definizione dell'ambito, con pagine, lingue, integrazioni ed esclusioni per iscritto, account a nome della tua azienda e i tuoi contenuti tuoi da portare via se te ne vai. Metti alla prova qualsiasi preventivo — incluso il nostro — contro i controlli sopra e le fasce KWD pubblicate."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://ultolabsai.com/all-blogs/website-design-cost-kuwait",
+      "label": "UltoLabs: Website Design Cost Kuwait: KWD Packages and Fees (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://kuwaitdev.com/en/insights/website-cost-kuwait/",
+      "label": "KuwaitDev: How Much Does a Website Cost in Kuwait? Complete 2026 Guide (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://www.byrukn.com/en/learn/website-development-cost-kuwait",
+      "label": "Rukn: Website Development Cost in Kuwait: 2026 Prices in KD (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://www.alkayannova.com/insights/website-cost-kuwait",
+      "label": "AlKayanNova: How Much Does a Website Cost in Kuwait? 2026 Price Guide (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://www.altacodes.com/blogs/website-design-cost-kuwait",
+      "label": "Alta-Tech: How Much Does a Website Cost in Kuwait? A 2026 Pricing Guide (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://filweb.org/website-cost-kuwait/",
+      "label": "Filweb: Website Cost in Kuwait: 2026 Price Guide in KWD (letto il 10 dicembre 2026)"
+    }
+  ],
+  "title": "Costo di un sito web in Kuwait: prezzi 2026 in KWD per tipo di sito",
+  "translatedAt": "2026-12-10",
+  "translationMethod": "machine"
+}

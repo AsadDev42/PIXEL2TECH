@@ -30,6 +30,97 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "digital-marketing-cost",
+    title: "Digital Marketing Cost: Monthly Budgets, Retainers & Channel Prices (2026)",
+    excerpt:
+      "Digital marketing costs $1,500–$10,000 a month for most small businesses in 2026, plus ad spend. Retainers, hourly rates, % of ad spend and channel prices by source.",
+    tag: "Marketing",
+    date: "December 10, 2026",
+    time: "1:20 pm",
+    author: "Asad Farooq",
+    img: stock("1432888622747-4eb9a8efeb07"),
+    imgAlt:
+      "A laptop showing marketing analytics charts and graphs, illustrating digital marketing cost and monthly budgets",
+    related: [
+      "seo-cost",
+      "google-ads-management-cost",
+      "facebook-ads-management-cost",
+      "social-media-management-cost",
+    ],
+  },
+  {
+    slug: "tiktok-ads-cost",
+    title: "TikTok Ads Cost: CPC, CPM & Cost Per Result Benchmarks (2026)",
+    excerpt:
+      "TikTok ads cost about $4–$5 per 1,000 impressions for e-commerce brands and $0.30–$1.50 per click in 2026. Benchmarks by source and objective, what $1,500, $3,000 and $6,000 a month buys, and the $50-a-day campaign floor.",
+    tag: "Marketing",
+    date: "December 10, 2026",
+    time: "1:00 pm",
+    author: "Asad Farooq",
+    img: stock("1611162617213-7d7a39e9b1d7"),
+    imgAlt: "A person holding a smartphone with short-form video apps on the screen",
+    related: [
+      "facebook-ads-management-cost",
+      "linkedin-ads-cost",
+      "google-ads-management-cost",
+      "social-media-management-cost",
+    ],
+  },
+  {
+    slug: "website-design-cost-kuwait",
+    title: "Website Design Cost in Kuwait: 2026 Prices in KWD by Site Type",
+    excerpt:
+      "Website design in Kuwait costs KWD 300–800 for a basic business site in 2026; custom bilingual sites run KWD 800–3,000 and stores KWD 1,500–5,000. Prices by site type, KNET fees and running costs.",
+    tag: "Web Design",
+    date: "December 10, 2026",
+    time: "12:40 pm",
+    author: "Asad Farooq",
+    img: stock("1545235617-9465d2a55698"),
+    imgAlt: "A designer sketching website wireframes and layout plans on paper",
+    related: [
+      "website-design-cost-dubai",
+      "website-design-cost-saudi-arabia",
+      "website-design-cost-qatar",
+      "website-development-cost",
+    ],
+  },
+  {
+    slug: "wordpress-development-cost",
+    title: "WordPress Development Cost: Custom Theme, Plugin & Headless Prices (2026)",
+    excerpt:
+      "Custom WordPress development costs $2,000–$60,000+ by scope in 2026. Custom theme, plugin, headless and rebuild prices, hourly rates by region, and running costs.",
+    tag: "Web Development",
+    date: "December 10, 2026",
+    time: "12:20 pm",
+    author: "Asad Farooq",
+    img: stock("1555066931-4365d14bab8c"),
+    imgAlt: "Custom WordPress code on a developer's screen",
+    related: [
+      "woocommerce-development-cost",
+      "website-development-cost",
+      "website-maintenance-cost",
+      "wordpress-vs-webflow-vs-squarespace-service-business",
+    ],
+  },
+  {
+    slug: "graphic-design-cost",
+    title: "Graphic Design Cost: Hourly Rates, Project Prices & Subscriptions (2026)",
+    excerpt:
+      "Graphic design costs $25–$150 an hour from a freelancer and $699+ a month on subscription in 2026. Prices by deliverable, region, retainer and volume, and the break-even point for each model.",
+    tag: "Design",
+    date: "December 10, 2026",
+    time: "12:00 pm",
+    author: "Asad Farooq",
+    img: stock("1626785774573-4b799315345d"),
+    imgAlt: "A graphic designer working on colourful brand artwork at a desk",
+    related: [
+      "branding-cost",
+      "logo-design-cost",
+      "ui-ux-design-cost",
+      "social-media-management-cost",
+    ],
+  },
+  {
     slug: "zapier-vs-make-vs-n8n",
     title: "Zapier vs Make vs n8n: Which Automation Platform Fits Your Business in 2026?",
     excerpt:

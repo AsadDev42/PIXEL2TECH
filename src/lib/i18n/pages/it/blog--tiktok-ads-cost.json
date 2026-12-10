@@ -1,0 +1,437 @@
+{
+  "cta": {
+    "body": "Inviaci la proposta e un breve brief. Ti diremo come si confronta con gli intervalli pubblicati per il 2026 in questa guida — per obiettivo, volume di creatività, ambito di gestione e ciò che è incluso — e che cosa lo stesso budget dovrebbe comprare, che tu lavori con noi o meno. Per un nuovo progetto, forniamo un preventivo fisso dopo una breve chiamata di definizione dell'ambito, con account e spesa mantenuti a nome della tua azienda.",
+    "title": "Vuoi un secondo parere su un preventivo per la pubblicità su TikTok?"
+  },
+  "description": "La pubblicità su TikTok costa circa $4–$5 per 1.000 impression per i marchi e-commerce e $0.30–$1.50 per clic nel 2026. Benchmark di CPC, CPM e costo per risultato, budget minimi e budget mensili calcolati.",
+  "disclosure": "Pixel2Tech è uno studio di design e sviluppo a Lahore, in Pakistan, che serve da remoto clienti negli Stati Uniti, in Europa e nel Golfo. Non pubblichiamo i nostri prezzi, quindi ogni cifra in questa guida è una cifra di mercato letta in un rapporto di benchmark o in una guida ai prezzi pubblicati nel 2026, con la fonte e la data di lettura indicate. Le fonti che citiamo sono in disaccordo tra loro in alcuni punti — uno studio pone 1.000 impression a $0.38 e un altro a $4.08 — e segnaliamo dove sono in disaccordo invece di presentare un unico numero come il prezzo.",
+  "faqs": [
+    {
+      "a": "L'intervallo 2026 di WordStream è $0.30–$1.50 per clic. Dividendo le mediane CPM dell'e-commerce ($4.08 Triple Whale, $4.80 Lebesgue) per i loro tassi di clic dello 0.61% si ottengono circa $0.67–$0.79 a clic, e Affect Group pone i clic statunitensi verso la landing page a circa $0.40–$1.20 nelle categorie consumer. Lo studio di Metricool ha una media di $0.03, ma il suo campione mescola obiettivi e paesi, quindi controlla quale clic conta un benchmark.",
+      "q": "Quanto costa la pubblicità su TikTok per clic nel 2026?"
+    },
+    {
+      "a": "Un budget giornaliero deve superare $50 per campagna e $20 per gruppo di annunci, secondo la documentazione sui budget di TikTok aggiornata a luglio 2026. Un budget totale per un gruppo di annunci deve coprire $20 per ogni giorno di attività, quindi 31 giorni richiedono almeno $620. TikTok raccomanda di più: $30 al giorno per gruppo di annunci in Nord America ed EMEA, e 10 volte il costo per vendita per le campagne di acquisto, oppure $200 al giorno senza uno storico di vendite.",
+      "q": "Qual è il budget minimo per la pubblicità su TikTok?"
+    },
+    {
+      "a": "Il rapporto 2026 di Triple Whale pone il costo mediano per vendita a $17.07 su oltre 5.900 marchi e-commerce, da $5.46 per gli animali domestici a $28.90 per l'elettronica. Per i lead, la suddivisione di Birch di aprile 2026 pone il costo per lead a $5–$45 con una mediana di $18, mentre lo studio di Metricool ha una media di $2.69 a lead. I campioni e le definizioni di lead differiscono, quindi calcola il budget dalla cifra più vicina alla tua categoria e al tuo obiettivo.",
+      "q": "Quanto costa una vendita o un lead su TikTok?"
+    },
+    {
+      "a": "Per impression, di solito sì: Triple Whale pone il CPM di TikTok a $4.08 contro la mediana di $15.06 di Meta, e Metricool rileva che TikTok è circa il 22% più economico per 1.000 impression nel suo studio. Per cliente, non necessariamente — il traffico di TikTok è più freddo, il suo tasso di conversione nel rapporto di Triple Whale è sceso all'1.56% e Meta ha offerto un miglior valore per il coinvolgimento nei dati di Metricool. Confronta sul costo per vendita, non sul CPM.",
+      "q": "La pubblicità su TikTok è più economica della pubblicità su Facebook?"
+    },
+    {
+      "a": "The Remarkable pianifica $2.000–$5.000 al mese di media di test iniziale, e la linea guida di WordStream è $50–$150 al giorno per testare e $200–$500 al giorno per scalare. Alle mediane di Triple Whale, $3.000 al mese comprano circa 735.000 impression e circa 176 vendite; $1.500 ne compra circa la metà. Aggiungi creatività e gestione prima di giudicare il totale, perché la creatività è la spesa che cresce più rapidamente su TikTok.",
+      "q": "Quanto dovrebbe spendere un'azienda per la pubblicità su TikTok al mese?"
+    },
+    {
+      "a": "Sono acquistati nella stessa asta con gli stessi minimi. WordStream elenca sia gli Spark Ads sia gli annunci In-Feed a un CPM di $4–$8, mentre i dati statunitensi di Affect Group pongono gli Spark Ads vicino a un CPM di $11–$12 contro $7–$9 per gli In-Feed. Il costo extra è fuori dalla piattaforma: i diritti di utilizzo del creator possono trasformare un video da $200 in un video da $300–$500. In cambio, il coinvolgimento resta sul post originale.",
+      "q": "Gli Spark Ads costano più dei normali annunci TikTok?"
+    },
+    {
+      "a": "Le tariffe pubblicate vanno dai prezzi di partenza di $30–$350 per le configurazioni sui marketplace (Fiverr, contati il 4 novembre 2026) a circa $1.000–$3.000 al mese o al 10–20% della spesa per la gestione della pubblicità a pagamento (guida WebFX). L'intervallo di pianificazione 2026 di The Remarkable è $2.500–$5.000 al mese per la sola gestione e $7.000–$14.000 con la produzione creativa, più $1.500–$4.000 per un audit una tantum.",
+      "q": "Quanto costa assumere qualcuno per gestire la pubblicità su TikTok?"
+    }
+  ],
+  "heading": "Costo della pubblicità su TikTok: benchmark CPC, CPM e costo per risultato (2026)",
+  "internalLinks": [
+    {
+      "label": "Servizi di social media ed email",
+      "to": "/services/social-media-and-email"
+    },
+    {
+      "label": "Costo di gestione della pubblicità su Facebook",
+      "to": "/blog/facebook-ads-management-cost"
+    },
+    {
+      "label": "Costo della pubblicità su LinkedIn",
+      "to": "/blog/linkedin-ads-cost"
+    },
+    {
+      "label": "Costo di gestione di Google Ads",
+      "to": "/blog/google-ads-management-cost"
+    },
+    {
+      "label": "Costo di gestione dei social media",
+      "to": "/blog/social-media-management-cost"
+    }
+  ],
+  "intro": "La pubblicità su TikTok costa circa $4–$5 per 1.000 impression per i marchi e-commerce e $0.30–$1.50 per clic nel 2026. Benchmark di CPC, CPM e costo per risultato, budget minimi e budget mensili calcolati.",
+  "keyTakeaways": [
+    "Il minimo di TikTok è un budget giornaliero superiore a $50 per campagna e superiore a $20 per gruppo di annunci (documentazione sui budget di TikTok, aggiornata a luglio 2026) — nota l'ordine: $50 è la cifra della campagna e $20 è la cifra del gruppo di annunci, e alcune guide le scambiano.",
+    "I benchmark e-commerce pongono il CPM mediano a $4.08 (Triple Whale, oltre 5.900 marchi, da agosto 2025 a luglio 2026) e $4.80 (Lebesgue, 2026), mentre le campagne statunitensi costano $7–$11 per la copertura e $20–$32 per la generazione di lead (Affect Group, Q2 2026).",
+    "I clic costano $0.30–$1.50 nell'intervallo 2026 di WordStream, e dividendo le mediane CPM dell'e-commerce per i loro tassi di clic si ottengono circa $0.67–$0.79 a clic — la nostra aritmetica sulle mediane pubblicate, non una cifra di TikTok.",
+    "Una vendita è costata in mediana $17.07 tra gli oltre 5.900 marchi e-commerce di Triple Whale, da $5.46 per gli animali domestici a $28.90 per l'elettronica, e lo studio separato di Metricool pone un lead a $2.69 — campioni diversi, quindi non mescolare i due.",
+    "La spesa pubblicitaria è solo una di tre spese: la creatività è la voce che cresce più rapidamente su TikTok, e la gestione da parte di agenzie pubblicata va da circa $1.000–$3.000 al mese (WebFX, tramite Mark Studios) a $2.500–$14.000 (l'intervallo di pianificazione 2026 di The Remarkable)."
+  ],
+  "keywords": [
+    "costo della pubblicità su TikTok",
+    "costo degli annunci TikTok",
+    "quanto costa la pubblicità su TikTok",
+    "CPC annunci TikTok",
+    "CPM annunci TikTok",
+    "budget minimo annunci TikTok",
+    "prezzi pubblicità TikTok 2026"
+  ],
+  "kind": "article",
+  "nav": "Costo della pubblicità su TikTok: benchmark CPC, CPM e costo per risultato (2026)",
+  "path": "/blog/tiktok-ads-cost",
+  "sections": [
+    {
+      "definition": "La pubblicità su TikTok costa circa $4–$5 per 1.000 impression per i marchi e-commerce nei benchmark del 2026, $0.30–$1.50 per clic e $7–$32 per 1.000 impression per le campagne statunitensi a seconda dell'obiettivo. Il minimo di TikTok è un budget giornaliero superiore a $50 per campagna e superiore a $20 per gruppo di annunci. Non esiste un listino prezzi: ogni annuncio in-feed è acquistato in un'asta, quindi il prezzo dipende dal tuo obiettivo, dal pubblico, dal paese e dalla creatività.",
+      "heading": "Quanto costa la pubblicità su TikTok nel 2026?",
+      "paragraphs": [
+        "Ogni cifra qui è stata letta in una fonte pubblicata nel 2026 il 10 dicembre 2026: la guida al costo della pubblicità su TikTok di Metricool (pubblicata il 17 novembre 2026), la guida al costo della pubblicità su TikTok di WordStream (2026), la guida al costo della pubblicità su TikTok di Parah Group (pubblicata il 6 ottobre 2026, aggiornata il 12 ottobre 2026), la guida al costo della pubblicità su TikTok di Mark Studios (cifre lette il 4 novembre 2026) e la guida al costo di un'agenzia per la pubblicità su TikTok di The Remarkable (2026). Dove una cifra è la nostra aritmetica su un tasso pubblicato, lo diciamo.",
+        "TikTok è di solito la più economica delle grandi piattaforme social per impression, ed è per questo che i marchi la testano per la copertura e la scoperta dei prodotti. Impression economiche non sono però la stessa cosa di clienti economici: il traffico arriva freddo, a metà scorrimento, e la creatività deve guadagnarsi il clic nei primi secondi. Se stai valutando TikTok rispetto al resto della tua presenza social, la nostra pagina sui [servizi di social media ed email](/services/social-media-and-email) illustra come la pubblicità social a pagamento si inserisce nel lavoro organico intorno a essa."
+      ],
+      "table": {
+        "caption": "Il costo della pubblicità su TikTok in sintesi (cifre pubblicate nel 2026, lette il 10 dicembre 2026)",
+        "headers": ["Costo", "Cifra pubblicata", "Fonte"],
+        "rows": [
+          [
+            "Costo per 1.000 impression, e-commerce",
+            "$4.08–$4.80 mediana",
+            "Triple Whale; Lebesgue"
+          ],
+          ["Costo per 1.000 impression, USA per obiettivo", "$7–$32", "Affect Group Q2 2026"],
+          ["Costo per clic", "$0.30–$1.50", "WordStream"],
+          ["Costo per visualizzazione", "$0.01–$0.07", "WordStream"],
+          ["Costo per vendita, mediana e-commerce", "$17.07", "Triple Whale"],
+          [
+            "Costo per lead",
+            "$2.69 media; intervallo $5–$45",
+            "Metricool; Birch tramite Parah Group"
+          ],
+          [
+            "Budget giornaliero minimo",
+            "Superiore a $50 campagna; superiore a $20 gruppo di annunci",
+            "TikTok"
+          ],
+          ["Budget media di test realistico", "$2.000–$5.000 al mese", "The Remarkable"]
+        ]
+      }
+    },
+    {
+      "heading": "Perché i prezzi pubblicati sono così in disaccordo",
+      "paragraphs": [
+        "Il più grande disaccordo in questa guida è tra Metricool e tutti gli altri. Il Social Ads Study 2026 di Metricool — quasi 630.000 campagne di più di 44.000 inserzionisti su TikTok e Meta — pone TikTok a $0.38 per 1.000 impression, $0.03 per clic e $2.69 per lead. I benchmark e-commerce pongono il CPM a $4.08–$4.80, circa dieci volte di più, e l'intervallo dei clic di WordStream parte da $0.30, dieci volte il clic medio di Metricool. Entrambi non possono descrivere la stessa campagna, e nessuno dei due è necessariamente sbagliato: misurano inserzionisti, paesi, obiettivi e definizioni di clic diversi.",
+        "Questa è la lezione da portare in qualsiasi preventivo. Un benchmark è utile solo quando il suo campione assomiglia al tuo account: le campagne di conversione e-commerce negli Stati Uniti non hanno lo stesso prezzo di un mix globale che include campagne di copertura e coinvolgimento, e un clic che resta dentro TikTok non è una visita alla landing page. WordStream nota che per gli annunci a pagamento TikTok conta un clic quando qualcuno tocca il pulsante di call to action, la foto del profilo, il nickname o il link Scopri di più — quindi anche la parola clic va controllata prima di confrontare due cifre.",
+        "I numeri stessi di Metricool mostrano la forma del suo campione: la campagna TikTok media nello studio ha speso $1.309, le campagne di copertura in media $853 e la generazione di lead $1.546, e il 58% dei budget è andato a obiettivi di fondo del funnel. Il campione di Triple Whale è di oltre 5.900 marchi e-commerce da agosto 2025 a luglio 2026, e gli intervalli di Affect Group sono account statunitensi nel Q2 2026, il 90% dei quali suoi clienti. Leggi ogni cifra con il suo campione allegato, e calcola il budget dalla riga che corrisponde al tuo mercato e al tuo obiettivo."
+      ],
+      "table": {
+        "caption": "Cifre CPM e CPC pubblicate per TikTok e che cosa copre ciascuna (lette il 10 dicembre 2026)",
+        "headers": ["Fonte", "CPM", "CPC", "Che cosa copre"],
+        "rows": [
+          [
+            "Metricool Social Ads Study 2026",
+            "$0.38 media",
+            "$0.03 media",
+            "Quasi 630.000 campagne TikTok e Meta, oltre 44.000 inserzionisti"
+          ],
+          [
+            "Triple Whale 2026",
+            "$4.08 mediana",
+            "Circa $0.67 implicito",
+            "Oltre 5.900 marchi e-commerce, ago 2025–lug 2026"
+          ],
+          [
+            "Lebesgue 2026",
+            "$4.80 media",
+            "Circa $0.79 implicito",
+            "Campagne di conversione e-commerce"
+          ],
+          [
+            "WordStream 2026",
+            "Intervallo $4–$10",
+            "Intervallo $0.30–$1.50",
+            "Account gestiti più grandi studi"
+          ],
+          [
+            "Affect Group Q2 2026",
+            "$7–$32 per obiettivo",
+            "$0.40–$1.20 clic alla landing page",
+            "Account USA, 90% suoi clienti"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Benchmark CPC, CPM e costo per risultato per fonte",
+      "paragraphs": [
+        "Tre insiemi di benchmark danno il quadro più completo. Triple Whale riporta un CPM mediano di $4.08, un tasso di clic dello 0.61%, un tasso di conversione dell'1.56% e un costo mediano per vendita di $17.07 su oltre 5.900 marchi e-commerce. Lebesgue riporta un CPM medio di $4.80 per le campagne di conversione, lo stesso tasso di clic dello 0.61% e un tasso di conversione dell'1.92%. Gli intervalli statunitensi di Affect Group sono più alti e divisi per obiettivo: $7–$11 per 1.000 impression per la copertura, $9–$14 per il traffico, $14–$22 per le vendite e $20–$32 per la generazione di lead. Il solo obiettivo può triplicare il prezzo della stessa impression.",
+        "TikTok non pubblica un costo medio per clic, quindi i prezzi dei clic sono o intervalli da account gestiti o aritmetica. WordStream pone i clic a $0.30–$1.50 e le visualizzazioni a $0.01–$0.07. Dividendo i CPM di Triple Whale e Lebesgue per i loro tassi di clic dello 0.61% si ottengono circa $0.67–$0.79 a clic, cosa che Mark Studios segnala come aritmetica approssimativa sulle mediane. Affect Group pone un clic alla landing page a circa $0.40–$1.20 nelle categorie consumer, e più in alto nel B2B e nella finanza. Il riassunto di Parah Group degli intervalli di terzi concorda sulla forma: CPM di circa $4–$12 e clic di $0.30–$1.50.",
+        "Ciò che vendi sposta il costo di un risultato tanto quanto la piattaforma. Il costo mediano per vendita di Triple Whale è stato $5.46 per gli animali domestici, $10.32 per la bellezza, $12.44 per cibo e bevande e $28.90 per l'elettronica. Per i lead, la suddivisione di Birch di aprile 2026, citata da Parah Group, pone il costo per lead a $5–$45 con una mediana di $18, mentre lo studio di Metricool ha una media di $2.69 a lead — di nuovo, campioni diversi che misurano definizioni di lead diverse. Calcola il budget dalla categoria e dall'obiettivo più vicini ai tuoi, non dalla media della piattaforma."
+      ],
+      "table": {
+        "caption": "Benchmark TikTok per fonte (riassunti di Mark Studios e Parah Group, letti il 10 dicembre 2026)",
+        "headers": ["Fonte", "CPM", "CTR", "Costo per risultato", "Campione"],
+        "rows": [
+          [
+            "Triple Whale 2026",
+            "$4.08 mediana",
+            "0.61%",
+            "$17.07 per vendita",
+            "Oltre 5.900 marchi e-commerce, ago 2025–lug 2026"
+          ],
+          [
+            "Lebesgue 2026",
+            "$4.80 media",
+            "0.61%",
+            "Tasso di conversione 1.92%",
+            "Campagne di conversione e-commerce"
+          ],
+          [
+            "Affect Group Q2 2026",
+            "$7–$32 per obiettivo",
+            "Non riportato",
+            "Non riportato",
+            "Account USA, 90% suoi clienti"
+          ],
+          [
+            "WordStream 2026",
+            "$4–$10",
+            "Non riportato",
+            "$0.30–$1.50 per clic",
+            "Account gestiti più grandi studi"
+          ],
+          [
+            "Metricool 2026",
+            "$0.38 media",
+            "0.75% sulle campagne lead",
+            "$2.69 per lead",
+            "Quasi 630.000 campagne, TikTok e Meta"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Che cosa determina il tuo prezzo: obiettivo, formato, pubblico e offerta",
+      "paragraphs": [
+        "L'obiettivo che scegli cambia sia l'unità per cui paghi sia a chi TikTok mostra l'annuncio. La suddivisione di Birch di aprile 2026, citata da Parah Group, pone la copertura a un CPM di $4.20–$9.00, le visualizzazioni video a $0.01–$0.07 per visualizzazione, il traffico a $0.17–$1.00 per clic, la generazione di lead a $5–$45 per lead e le conversioni sul sito web a un costo per acquisizione di $10–$40+, con Stackmatix che pone le conversioni e-commerce a $20–$60. La trappola è l'obiettivo traffico: il clic è economico perché TikTok trova persone che cliccano su qualsiasi cosa, quindi una campagna di conversioni di solito vince nonostante il prezzo del clic più alto.",
+        "Il formato stabilisce il livello successivo di prezzo. WordStream pone gli annunci standard In-Feed e gli Spark Ads entrambi a un CPM di $4–$8, gli Search Ads a $0.10–$0.30 per clic, e i formati premium in una categoria completamente diversa: TopView a circa $50.000 al giorno, una Branded Hashtag Challenge a $150.000 o più per sei giorni, e i Branded Effects a partire da circa $45.000. I dati statunitensi di Affect Group sono in disaccordo sugli Spark Ads, ponendoli vicino a un CPM di $11–$12 contro $7–$9 per gli In-Feed e $14 e oltre per TopView — account di clienti statunitensi contro un intervallo più ampio, quindi tratta la differenza come indicativa.",
+        "Pubblico, paese e stagione spostano da lì il prezzo dell'asta. Pubblici più ristretti e più competitivi costano di più, il targeting negli Stati Uniti costa più delle regioni a minore concorrenza, e i costi salgono nel Q4 e intorno a eventi di shopping come il Black Friday (WordStream; Metricool). L'offerta decide per che cosa ti viene addebitato: CPM per la copertura, CPC per il traffico, CPM ottimizzato per le conversioni e costo per visualizzazione per le visualizzazioni video, con Maximum Delivery che spende il budget per il massimo dei risultati e Cost Cap che mantiene un costo medio per risultato (Parah Group; Mark Studios). Un annuncio pertinente, dall'aspetto nativo, può vincere l'asta con un'offerta più bassa, ed è per questo che la qualità creativa è una leva di prezzo, non solo una scelta di branding."
+      ],
+      "subsections": [
+        {
+          "heading": "Spark Ads: stessa asta, spesa extra per i diritti",
+          "paragraphs": [
+            "Gli Spark Ads promuovono un post organico esistente — tuo o di un creator, con la sua autorizzazione — dentro una campagna ordinaria, così i mi piace, i commenti e i follower restano sul post originale. Sono acquistati nella stessa asta con gli stessi minimi degli annunci In-Feed; il costo che differisce è fuori dalla piattaforma, perché i diritti di utilizzo del creator per 30, 60 o 90 giorni sono una voce contrattuale che può trasformare un video da $200 in un video da $300–$500 (Parah Group). I test interni di TikTok del 2022 sostengono tassi di completamento e conversione molto più alti per gli Spark Ads, ma quelli sono i numeri del fornitore — trattali come un'indicazione, non una promessa."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Costo TikTok per obiettivo (Birch aprile 2026 tramite Parah Group, letto il 10 dicembre 2026)",
+        "headers": ["Obiettivo", "Per che cosa paghi", "Intervallo pubblicato"],
+        "rows": [
+          ["Copertura / notorietà", "CPM", "$4.20–$9.00"],
+          ["Visualizzazioni video", "Costo per visualizzazione", "$0.01–$0.07"],
+          ["Traffico", "CPC", "$0.17–$1.00"],
+          ["Generazione di lead", "Costo per lead", "$5–$45, mediana $18"],
+          ["Conversioni sul sito web", "Costo per acquisizione", "$10–$40+; Stackmatix $20–$60"],
+          ["Search Ads", "CPC", "$0.10–$0.30 (WordStream)"]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Budget giornaliero minimo: superiore a $50 per campagna e superiore a $20 per gruppo di annunci (documentazione sui budget di TikTok, aggiornata a luglio 2026).",
+        "Budget totale minimo: superiore a $50 per campagna; $20 moltiplicato per i giorni programmati per gruppo di annunci — $620 per 31 giorni.",
+        "Budget giornaliero per gruppo di annunci raccomandato da TikTok: $30 in Nord America ed EMEA, $20 nell'APAC, per le campagne di conversione web.",
+        "Campagne di acquisto: 10 volte l'attuale costo per vendita al giorno, oppure $200 al giorno senza uno storico di vendite (buone pratiche TikTok tramite Mark Studios).",
+        "Fase di apprendimento: i risultati di solito si stabilizzano dopo circa 25 risultati o sette giorni — circa $61 al giorno con un costo per vendita di $17.07.",
+        "Linea guida per i test: $50–$150 al giorno per testare, $200–$500 al giorno per scalare (WordStream); $2.000–$5.000 al mese di media di test (The Remarkable)."
+      ],
+      "heading": "Budget minimi e che cosa compra davvero un mese",
+      "paragraphs": [
+        "La documentazione sui budget di TikTok (aggiornata a luglio 2026) stabilisce i minimi: un budget giornaliero deve superare $50 a livello di campagna e $20 a livello di gruppo di annunci. Un budget totale di campagna deve superare $50, e un budget totale di gruppo di annunci deve coprire $20 per ogni giorno di attività, quindi un gruppo di annunci di 31 giorni richiede almeno $620. Alcune guide citano ancora un minimo totale di $500; Mark Studios nota che l'articolo di TikTok non ne contiene uno. Non puoi nemmeno passare da budget giornalieri a budget totali una volta che un gruppo di annunci è attivo (Parah Group).",
+        "Il minimo non è il budget che TikTok raccomanda. Le sue indicazioni sul budget suggeriscono un budget giornaliero minimo per gruppo di annunci di $30 per le campagne di conversione web in Nord America ed EMEA e $20 per l'APAC, e la sua guida alle buone pratiche per l'asta va oltre: un budget giornaliero per gruppo di annunci da 10 a 50 volte il tuo costo target per acquisizione. Mark Studios riassume lo stesso consiglio come 10 volte l'attuale costo per vendita per le campagne di acquisto, oppure $200 al giorno senza ancora uno storico di vendite. Con un costo target di acquisizione di $40, la regola da 10 a 50 volte significa $400–$2.000 al giorno per gruppo di annunci (Parah Group).",
+        "La ragione è la fase di apprendimento: TikTok dice che i risultati di solito si stabilizzano dopo circa 25 risultati o sette giorni. Al costo mediano per vendita di $17.07 di Triple Whale, 25 vendite in una settimana richiedono circa $61 al giorno per gruppo di annunci; al minimo di $20 richiedono circa tre settimane (Mark Studios). La linea guida di WordStream è $50–$150 al giorno nella fase di test e $200–$500 al giorno per scalare, e The Remarkable pianifica $2.000–$5.000 al mese di media di test iniziale. Anche gli aumenti di budget sono limitati: non più del 40% alla volta durante l'apprendimento e del 30% dopo, al massimo ogni due giorni."
+      ]
+    },
+    {
+      "heading": "TikTok contro Meta",
+      "paragraphs": [
+        "Per impression, TikTok è di solito più economico di Meta, ma la dimensione della differenza dipende dallo studio. Triple Whale pone il CPM complessivo di TikTok a $4.08 contro la mediana di $15.06 di Meta — circa un quarto del prezzo. Lo studio di Metricool ha entrambe le piattaforme molto più basse in termini assoluti, $0.38 contro $0.48, con TikTok circa il 22% più economico, e anche le sue cifre per clic e lead favoriscono TikTok: $0.03 contro $0.07 per clic e $2.69 contro $6.00 per lead. Il confronto 2026 di Darkroom, citato da Parah Group, si colloca tra i due: TikTok a un CPM di $5–$12 contro $8–$14 per Facebook e $8–$15 per Instagram.",
+        "Impression più economiche non garantiscono clienti più economici. Il tasso di conversione di TikTok nel rapporto di Triple Whale è sceso all'1.56%, Metricool ha rilevato che Meta offre un miglior valore per il coinvolgimento (circa 10.8 interazioni per dollaro contro 8.2), e Parah Group avverte che il traffico di TikTok è più freddo e converte meno su una pagina costruita per il retargeting caldo di Meta. Confronta le piattaforme sul costo per vendita o per lead qualificato nel tuo account, non sul CPM. La nostra guida al [costo di gestione della pubblicità su Facebook](/blog/facebook-ads-management-cost) stabilisce il prezzo del lato Meta dello stesso budget, la nostra guida al [costo della pubblicità su LinkedIn](/blog/linkedin-ads-cost) stabilisce il prezzo del lato B2B, e la nostra guida al [costo di gestione dei social media](/blog/social-media-management-cost) stabilisce il prezzo della gestione mensile intorno a entrambi."
+      ],
+      "table": {
+        "caption": "TikTok contro Meta in tre confronti del 2026 (letti il 10 dicembre 2026)",
+        "headers": ["Confronto", "CPM TikTok", "CPM Meta", "Campione"],
+        "rows": [
+          [
+            "Triple Whale 2026",
+            "$4.08 mediana",
+            "$15.06 mediana",
+            "Oltre 5.900 marchi e-commerce, ago 2025–lug 2026"
+          ],
+          [
+            "Metricool 2026",
+            "$0.38 media",
+            "$0.48 media",
+            "Quasi 630.000 campagne, oltre 44.000 inserzionisti"
+          ],
+          [
+            "Darkroom 2026 tramite Parah Group",
+            "$5–$12",
+            "Facebook $8–$14; Instagram $8–$15",
+            "Intervalli di confronto di agenzie"
+          ],
+          ["Costo per lead Metricool", "$2.69", "$6.00", "Campagne lead nello stesso studio"]
+        ]
+      }
+    },
+    {
+      "callout": {
+        "body": "Con $50 al giorno — il minimo di campagna di TikTok — un mese compra circa 368.000 impression e, alle mediane e-commerce, circa 88 vendite. È abbastanza per capire se un'angolazione funziona, non abbastanza per eseguire diversi test contemporaneamente. Qualunque sia il budget, aggiungi le spese di creatività e gestione prima di giudicare il canale, e giudicalo sul costo per vendita o per lead qualificato, non sul CPM — una vendita mediana di $17.07 ripaga solo se l'ordine dietro di essa vale di più.",
+        "title": "In sintesi"
+      },
+      "heading": "Budget mensili calcolati: $1.500, $3.000 e $6.000 di spesa pubblicitaria",
+      "paragraphs": [
+        "Gli intervalli diventano utili quando sono calcolati rispetto a un account reale. La tabella qui sotto calcola tre budget mensili usando solo le cifre pubblicate in questa guida: le mediane di Triple Whale di $4.08 per 1.000 impression e $17.07 per vendita, con budget giornalieri di $50, $100 e $200 su 30 giorni. Ogni riga è aritmetica sulle mediane pubblicate — Mark Studios pubblica la stessa tabella — non una previsione, e un nuovo account raramente compra alla mediana nelle sue prime settimane. Ogni colonna usa la propria mediana, quindi impression e vendite non si divideranno esattamente l'una nell'altra.",
+        "La lezione è nella struttura intorno alla spesa. Con $3.000 al mese Parah Group pianifica una campagna con uno o due gruppi di annunci e 6–8 nuovi video, con $500–$1.000 di creatività in più; con $10.000 al mese, 12–16 video e $1.200–$3.500 di creatività. Con $3.000 la creatività può rivaleggiare con la media, perché ti serve comunque un numero minimo di concetti per imparare qualcosa. I clic raccontano la stessa storia: con il clic implicito di $0.67–$0.79, $3.000 comprano circa 3.800–4.500 clic (la nostra aritmetica), che è molto traffico e vale comunque solo quanto la pagina su cui atterra."
+      ],
+      "table": {
+        "caption": "Tre budget mensili TikTok calcolati per intero, dicembre 2026 (aritmetica sulle mediane di Triple Whale)",
+        "headers": [
+          "Budget giornaliero",
+          "30 giorni di spesa pubblicitaria",
+          "Impression a un CPM di $4.08",
+          "Vendite a $17.07 ciascuna"
+        ],
+        "rows": [
+          ["$50 al giorno", "$1.500", "Circa 368.000", "Circa 88"],
+          ["$100 al giorno", "$3.000", "Circa 735.000", "Circa 176"],
+          ["$200 al giorno", "$6.000", "Circa 1.47 milioni", "Circa 351"]
+        ]
+      }
+    },
+    {
+      "heading": "Quanto costano gestione e creatività oltre alla spesa pubblicitaria",
+      "paragraphs": [
+        "La spesa pubblicitaria è una di tre spese. Paghi anche per realizzare gli annunci e, a meno che tu gestisca la campagna da solo, qualcuno per gestirla. TikTok fattura la prima; le altre due vanno a chi fa il lavoro. Le tariffe di gestione pubblicate variano molto perché l'ambito varia molto: la guida ai prezzi PPC di WebFX pone la gestione della pubblicità a pagamento al 10–20% della spesa pubblicitaria, ovvero circa $1.000–$3.000 al mese su tutte le piattaforme (tramite Mark Studios), mentre l'intervallo di pianificazione 2026 di The Remarkable è $2.500–$5.000 al mese per la sola gestione e $7.000–$14.000 con la produzione creativa inclusa, dalle sue revisioni di proposte piuttosto che da un'indagine di mercato.",
+        "All'estremità piccola, Mark Studios ha contato 21 servizi Fiverr in prima pagina che configurano o gestiscono campagne TikTok il 4 novembre 2026, con prezzi di partenza di $30–$350 e una mediana di $50 — per lo più configurazioni una tantum, quindi leggi che cosa copre ogni pacchetto. Un audit autonomo di un'agenzia costa $1.500–$4.000 nell'intervallo di The Remarkable. La spesa creativa è dove TikTok differisce da Meta: gli account con una spesa significativa ruotano la creatività ogni sette-dieci giorni (Affect Group tramite Mark Studios), e alcuni annunci vincenti svaniscono entro tre-sette giorni (The Remarkable), quindi il compenso finanzia le sostituzioni tanto quanto l'acquisto media.",
+        "Per video, un confronto di gennaio 2026 di sei marketplace UGC ha rilevato prezzi da circa $68 acquistati in blocco a $250–$300, con una media tra i marketplace di $212 (tramite Parah Group), mentre Influee pone i video dei creator a $200–$2.000 ciascuno e gli annunci prodotti in studio a $2.000–$10.000+ per video (tramite Mark Studios). Metti insieme i pezzi e un test realistico con un'agenzia è una decisione a cinque cifre: $3.000 di media, $2.500 di compenso per la sola gestione e $500–$1.000 di creatività fanno circa $6.000–$6.500 per il primo mese — la nostra aritmetica sugli intervalli pubblicati. La nostra guida al [costo di gestione dei social media](/blog/social-media-management-cost) stabilisce il prezzo della gestione mensile sui canali social allo stesso modo."
+      ],
+      "table": {
+        "caption": "Tariffe pubblicate di gestione e creatività TikTok, 2026 (lette il 10 dicembre 2026)",
+        "headers": ["Fornitore o percorso", "Tariffa pubblicata", "Termini"],
+        "rows": [
+          [
+            "Servizi Fiverr (conteggio Mark Studios)",
+            "Prezzo di partenza $30–$350, mediana $50",
+            "21 servizi, 4 nov 2026; per lo più configurazioni una tantum"
+          ],
+          [
+            "Guida PPC WebFX",
+            "10–20% della spesa, circa $1.000–$3.000 al mese",
+            "Gestione della pubblicità a pagamento su tutte le piattaforme"
+          ],
+          [
+            "The Remarkable, sola gestione",
+            "$2.500–$5.000 al mese",
+            "Fornisci tu creatività nativa in volume"
+          ],
+          [
+            "The Remarkable, gestione più creatività",
+            "$7.000–$14.000 al mese",
+            "L'agenzia gestisce il motore di produzione"
+          ],
+          ["Audit The Remarkable", "$1.500–$4.000 una tantum", "Diagnosi prima di impegnarsi"],
+          [
+            "Video da marketplace UGC",
+            "Circa $68–$300 per video, media $212",
+            "Sei marketplace, gennaio 2026"
+          ],
+          [
+            "Video di creator e studio (Influee)",
+            "$200–$2.000 creator; $2.000–$10.000+ studio",
+            "Per video"
+          ]
+        ]
+      }
+    },
+    {
+      "bullets": [
+        "Un costo per clic di $0.03 o un CPM di $0.38 citati come il tuo prezzo atteso, senza alcun campione nominato — i benchmark e-commerce e statunitensi sono molto più alti.",
+        "Vendite, lead o costo per risultato garantiti — TikTok gestisce un'asta, e nessuna agenzia può garantirne l'esito.",
+        "Gestione completa più creatività settimanale preventivati molto al di sotto dei minimi pubblicati di $1.000–$2.500 al mese, senza alcuna spiegazione di ciò che è escluso.",
+        "Nessuna voce per il volume creativo o la cadenza di aggiornamento — gli annunci vincenti possono svanire in tre-sette giorni, quindi le sostituzioni arrivano dopo come extra se non nominate.",
+        "Una tariffa percentuale senza scaglioni e creatività fatturata separatamente senza un ambito — la tariffa cresce ogni volta che alzi il budget.",
+        "Nessun report che colleghi gli annunci a vendite o lead qualificati — il CPM senza costo per risultato è il tabellone sbagliato.",
+        "L'account pubblicitario, le autorizzazioni Spark Ads o il tracciamento configurati a nome dell'agenzia invece che della tua azienda."
+      ],
+      "heading": "Segnali di allarme nelle offerte economiche di pubblicità su TikTok",
+      "paragraphs": [
+        "Economico non è il problema; economico senza spiegazione lo è. Una configurazione da marketplace da $50 è un prodotto onesto quando venduta come tale. I segnali di allarme appaiono quando un preventivo promette gestione completa e un flusso di video nativi molto al di sotto dei minimi pubblicati senza alcuna spiegazione di ciò che è escluso — su TikTok la voce esclusa è di solito il volume creativo, e un account che esegue quattro annunci vecchi è il modo in cui i budget muoiono in silenzio, come dice The Remarkable. Le tariffe pubblicate ti danno il minimo per ogni percorso; un preventivo molto al di sotto è una domanda, non un affare.",
+        "Il secondo schema è il numero garantito: vendite, lead o costo per risultato garantiti. TikTok gestisce un'asta, e nessuna agenzia può garantirne l'esito. Il terzo schema è il benchmark scelto ad arte: un clic da $0.03 o un CPM da $0.38 citati senza il loro campione, quando i benchmark e-commerce e statunitensi sono dieci volte più alti. Il quarto schema è la proprietà: se l'account pubblicitario, le autorizzazioni Spark Ads o il tracciamento sono a nome dell'agenzia invece che tuo, andarsene significa ricominciare da capo — e il codice di autorizzazione di un creator è esattamente la risorsa che non puoi ricreare rapidamente. Le soluzioni non costano nulla all'inizio: account aperti con la tua email, spesa pagata dai tuoi account, e tutto esportabile se te ne vai."
+      ],
+      "subsections": [
+        {
+          "bullets": [
+            "Tariffa e minimo: fissa, percentuale o ibrida — e qual è la tariffa minima, e quanto costa la configurazione?",
+            "Creatività: quanti nuovi video al mese, chi li filma e li monta, e con che rapidità vengono sostituiti gli annunci che svaniscono?",
+            "Benchmark: su quali cifre pubblicate è costruito il piano, e quel campione corrisponde al tuo paese, alla tua categoria e al tuo obiettivo?",
+            "Definizione del risultato: i risultati sono contati dalla piattaforma, dal sito web o dal CRM — e quanto costa un lead qualificato o una vendita?",
+            "Struttura del budget: quante campagne e gruppi di annunci, con quale budget giornaliero ciascuno, rispetto alle indicazioni di TikTok di 10 volte il costo per vendita?",
+            "Proprietà: l'account pubblicitario, le autorizzazioni Spark Ads e il tracciamento saranno aperti a nome della tua azienda, e puoi esportare tutto se te ne vai?",
+            "Prove: l'agenzia può mostrare account attivi nella tua categoria, con il costo per risultato prima e dopo — e puoi parlare con un cliente?"
+          ],
+          "heading": "Domande da porre prima di firmare",
+          "paragraphs": [
+            "Invia a ogni agenzia lo stesso brief e confronta le risposte riga per riga invece di confrontare i totali."
+          ]
+        },
+        {
+          "heading": "Il nostro approccio in Pixel2Tech",
+          "paragraphs": [
+            "Siamo uno studio di Lahore che serve da remoto clienti negli Stati Uniti, in Europa e nel Golfo, e non pubblichiamo i nostri prezzi — una cifra mensile fissa arriva dopo una chiamata di definizione dell'ambito, con fascia di spesa, canali, volume creativo, ambito ed esclusioni nominati per iscritto. Preventiviamo in questo modo: spesa pubblicitaria pagata dai tuoi account, il tuo tracciamento e le tue autorizzazioni a nome della tua azienda, e le tue campagne e i tuoi dati tuoi da portare via se te ne vai. Metti alla prova qualsiasi preventivo — incluso il nostro — rispetto ai controlli qui sopra e agli intervalli pubblicati in questa guida."
+          ]
+        }
+      ]
+    },
+    {
+      "bullets": [
+        "Realizza prima creatività nativa: verticale, con audio attivo, persone reali, gancio nei primi secondi — la pertinenza abbassa il prezzo dell'asta.",
+        "Testa da tre a cinque creatività per gruppo di annunci e aggiorna ogni una-due settimane; i vincenti possono svanire in tre-sette giorni.",
+        "Scegli l'obiettivo che corrisponde al risultato che vuoi — i clic di traffico sono economici perché raramente comprano.",
+        "Assegna a ogni gruppo di annunci un budget vicino a 10 volte il tuo costo per vendita così che possa superare la fase di apprendimento di 25 risultati.",
+        "Potenzia con Spark i post organici che hanno già funzionato, e rigira il gancio vincente prima di comprare nuovi concetti.",
+        "Correggi la landing page prima di aumentare la spesa: un aumento di conversione del 30% riduce il costo per ordine di circa il 23% allo stesso prezzo del clic.",
+        "Giudica ogni campagna sul costo per vendita o per lead qualificato, non sul CPM o sul costo per clic."
+      ],
+      "heading": "Come ridurre il costo della tua pubblicità su TikTok",
+      "paragraphs": [
+        "La leva più economica è la creatività stessa. Gli annunci che sembrano nativi di TikTok — verticali, con audio attivo, persone reali, un gancio nel primo secondo o due — guadagnano un posizionamento migliore con un'offerta più bassa, perché l'asta classifica la pertinenza accanto al denaro (WordStream; Metricool). Testa diversi ganci per la stessa offerta prima di alzare il budget, mantieni i vincenti e aggiorna prima che le prestazioni calino: le indicazioni di TikTok chiedono da tre a cinque creatività per gruppo di annunci, e Parah Group nota che un video che sostiene un gruppo di annunci di solito svanisce entro due-quattro settimane, più rapidamente con una spesa più alta.",
+        "La seconda leva è l'obiettivo. Non eseguire una campagna di traffico sperando in lead: i clic economici di persone che non comprano mai sono il traffico più costoso di tutti. Se il tuo pixel e l'Events API trasmettono gli eventi di acquisto, esegui le conversioni dal primo giorno, dai a ogni gruppo di annunci un budget vicino alle indicazioni di TikTok di 10 volte il costo per vendita così che possa superare la fase di apprendimento, e alza i budget a passi di non più del 30–40% ogni due giorni. Potenzia con Spark il post organico che ha già superato gli altri, e rigira il suo gancio in tre modi prima di pagare per un nuovo concetto (Parah Group).",
+        "La terza leva è la landing page, che stabilisce il tasso di cambio tra un clic e un cliente. L'aritmetica di Parah Group chiarisce il punto: con un clic da $0.80 e il tasso di conversione dell'1.92% di Lebesgue, una vendita costa $41.67; porta la pagina a un tasso di conversione del 2.5% e gli stessi clic costano $32 a ordine, senza alcun cambiamento all'offerta. Il traffico di TikTok arriva più freddo del traffico di retargeting di Meta e non leggerà una homepage, quindi la prima schermata dovrebbe ripetere il gancio dell'annuncio, caricarsi rapidamente e contenere un'offerta e un pulsante. E se vuoi attenzione senza una spesa per clic, la nostra guida al [costo di gestione di Google Ads](/blog/google-ads-management-cost) stabilisce il prezzo del lato ricerca dello stesso budget."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://metricool.com/tiktok-ads-cost/",
+      "label": "Metricool: Il costo della pubblicità su TikTok nel 2026: benchmark CPC, CPM e budget (pubblicato il 17 novembre 2026) (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://www.wordstream.com/blog/tiktok-ads-cost",
+      "label": "WordStream: Quanto costa la pubblicità su TikTok nel 2026? (2026) (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://parahgroup.com/blogs/tiktok-ads-cost/",
+      "label": "Parah Group: Il costo della pubblicità su TikTok nel 2026: CPM, CPC, minimi e tariffe delle agenzie (pubblicato il 6 ottobre 2026, aggiornato il 12 ottobre 2026) (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://www.markstudios.com/blog/tiktok-ads-cost",
+      "label": "Mark Studios: Il costo della pubblicità su TikTok 2026: CPM, CPC e budget minimo (cifre lette il 4 novembre 2026) (letto il 10 dicembre 2026)"
+    },
+    {
+      "href": "https://theremarkableagency.com/blog/tiktok-ads-agency-cost-2026/",
+      "label": "The Remarkable: Il costo di un'agenzia per la pubblicità su TikTok: tariffe nel 2026 (2026) (letto il 10 dicembre 2026)"
+    }
+  ],
+  "title": "Costo della pubblicità su TikTok: benchmark CPC, CPM e costo per risultato (2026)",
+  "translatedAt": "2026-12-10",
+  "translationMethod": "machine"
+}
