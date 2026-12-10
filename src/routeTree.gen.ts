@@ -53,6 +53,7 @@ import { Route as UsamaFarooqRouteImport } from './routes/usama-farooq'
 import { Route as WebsiteRedesignServicesRouteImport } from './routes/website-redesign-services'
 import { Route as WeddingVideoEditingServicesRouteImport } from './routes/wedding-video-editing-services'
 import { Route as WhatsNewRouteImport } from './routes/whats-new'
+import { Route as WhiteLabelVideoEditingRouteImport } from './routes/white-label-video-editing'
 import { Route as WhiteLabelWebDevelopmentRouteImport } from './routes/white-label-web-development'
 import { Route as WpSitemapDotxmlRouteImport } from './routes/wp-sitemap[.]xml'
 import { Route as DotwellKnownAiDottxtRouteImport } from './routes/[.]well-known/ai[.]txt'
@@ -290,6 +291,11 @@ const WhatsNewRoute = WhatsNewRouteImport.update({
   path: '/whats-new',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WhiteLabelVideoEditingRoute = WhiteLabelVideoEditingRouteImport.update({
+  id: '/white-label-video-editing',
+  path: '/white-label-video-editing',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WhiteLabelWebDevelopmentRoute =
   WhiteLabelWebDevelopmentRouteImport.update({
     id: '/white-label-web-development',
@@ -408,6 +414,7 @@ export interface FileRoutesByFullPath {
   '/website-redesign-services': typeof WebsiteRedesignServicesRoute
   '/wedding-video-editing-services': typeof WeddingVideoEditingServicesRoute
   '/whats-new': typeof WhatsNewRoute
+  '/white-label-video-editing': typeof WhiteLabelVideoEditingRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
   '/.well-known/ai.txt': typeof DotwellKnownAiDottxtRoute
@@ -468,6 +475,7 @@ export interface FileRoutesByTo {
   '/website-redesign-services': typeof WebsiteRedesignServicesRoute
   '/wedding-video-editing-services': typeof WeddingVideoEditingServicesRoute
   '/whats-new': typeof WhatsNewRoute
+  '/white-label-video-editing': typeof WhiteLabelVideoEditingRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
   '/.well-known/ai.txt': typeof DotwellKnownAiDottxtRoute
@@ -529,6 +537,7 @@ export interface FileRoutesById {
   '/website-redesign-services': typeof WebsiteRedesignServicesRoute
   '/wedding-video-editing-services': typeof WeddingVideoEditingServicesRoute
   '/whats-new': typeof WhatsNewRoute
+  '/white-label-video-editing': typeof WhiteLabelVideoEditingRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
   '/.well-known/ai.txt': typeof DotwellKnownAiDottxtRoute
@@ -591,6 +600,7 @@ export interface FileRouteTypes {
     | '/website-redesign-services'
     | '/wedding-video-editing-services'
     | '/whats-new'
+    | '/white-label-video-editing'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
     | '/.well-known/ai.txt'
@@ -651,6 +661,7 @@ export interface FileRouteTypes {
     | '/website-redesign-services'
     | '/wedding-video-editing-services'
     | '/whats-new'
+    | '/white-label-video-editing'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
     | '/.well-known/ai.txt'
@@ -711,6 +722,7 @@ export interface FileRouteTypes {
     | '/website-redesign-services'
     | '/wedding-video-editing-services'
     | '/whats-new'
+    | '/white-label-video-editing'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
     | '/.well-known/ai.txt'
@@ -772,6 +784,7 @@ export interface RootRouteChildren {
   WebsiteRedesignServicesRoute: typeof WebsiteRedesignServicesRoute
   WeddingVideoEditingServicesRoute: typeof WeddingVideoEditingServicesRoute
   WhatsNewRoute: typeof WhatsNewRoute
+  WhiteLabelVideoEditingRoute: typeof WhiteLabelVideoEditingRoute
   WhiteLabelWebDevelopmentRoute: typeof WhiteLabelWebDevelopmentRoute
   WpSitemapDotxmlRoute: typeof WpSitemapDotxmlRoute
   DotwellKnownAiDottxtRoute: typeof DotwellKnownAiDottxtRoute
@@ -1098,6 +1111,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WhatsNewRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/white-label-video-editing': {
+      id: '/white-label-video-editing'
+      path: '/white-label-video-editing'
+      fullPath: '/white-label-video-editing'
+      preLoaderRoute: typeof WhiteLabelVideoEditingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/white-label-web-development': {
       id: '/white-label-web-development'
       path: '/white-label-web-development'
@@ -1244,6 +1264,7 @@ const rootRouteChildren: RootRouteChildren = {
   WebsiteRedesignServicesRoute: WebsiteRedesignServicesRoute,
   WeddingVideoEditingServicesRoute: WeddingVideoEditingServicesRoute,
   WhatsNewRoute: WhatsNewRoute,
+  WhiteLabelVideoEditingRoute: WhiteLabelVideoEditingRoute,
   WhiteLabelWebDevelopmentRoute: WhiteLabelWebDevelopmentRoute,
   WpSitemapDotxmlRoute: WpSitemapDotxmlRoute,
   DotwellKnownAiDottxtRoute: DotwellKnownAiDottxtRoute,

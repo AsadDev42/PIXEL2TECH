@@ -119,6 +119,13 @@ export function pageEntries(): SitemapEntry[] {
         priority: "0.8",
       },
       {
+        // New white-label video editing landing (G-5c), live 2026-12-10.
+        path: "/white-label-video-editing",
+        lastmod: "2026-12-10",
+        changefreq: "monthly",
+        priority: "0.8",
+      },
+      {
         path: "/outsource-video-editing",
         // AEO upgrade (quick-answer block, price table, FAQs) live 2026-12-06 (T-02).
         lastmod: "2026-12-06",

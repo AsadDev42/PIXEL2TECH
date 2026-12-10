@@ -30,6 +30,98 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "zapier-vs-make-vs-n8n",
+    title: "Zapier vs Make vs n8n: Which Automation Platform Fits Your Business in 2026?",
+    excerpt:
+      "Zapier charges per task, Make per operation, n8n per execution: an honest comparison of pricing models, hosting, complexity, AI and data control, with a verdict by business type.",
+    tag: "Automation",
+    date: "December 10, 2026",
+    time: "11:40 am",
+    author: "Asad Farooq",
+    img: "/blog/covers/zapier-vs-make-vs-n8n.svg",
+    imgAlt:
+      "Cover card comparing Zapier, Make and n8n, showing Zapier priced per task, Make per operation, and n8n per run with self-hosting and code control",
+    related: ["n8n-automation-cost", "n8n-automation-services", "hire-n8n-expert"],
+  },
+  {
+    slug: "hire-shopify-developer",
+    title: "How to Hire a Shopify Developer in 2026: Costs, Vetting and Where to Look",
+    excerpt:
+      "Hiring a Shopify developer in 2026: a global median of $35 an hour, $57–$74 for senior North American hires, the four hiring routes, and the paid test project that vets properly.",
+    tag: "Shopify",
+    date: "December 10, 2026",
+    time: "11:20 am",
+    author: "Asad Farooq",
+    img: "/blog/covers/hire-shopify-developer.svg",
+    imgAlt:
+      "Cover card for the guide to hiring a Shopify developer, showing a global median rate of $35 an hour, senior North American rates of $57 to $74 an hour, and four hiring routes",
+    related: ["shopify-development-cost", "hire-web-designer", "white-label-web-development-cost"],
+  },
+  {
+    slug: "hire-web-designer",
+    title: "How to Hire a Web Designer in 2026: Routes, Costs and Vetting",
+    excerpt:
+      "Hiring a web designer in 2026: designer versus developer, the freelance, agency and in-house routes, what a good brief contains, and the paid test page that shows how a designer really works.",
+    tag: "Web Development",
+    date: "December 10, 2026",
+    time: "11:00 am",
+    author: "Asad Farooq",
+    img: "/blog/covers/hire-web-designer.svg",
+    imgAlt:
+      "Cover card for the guide to hiring a web designer, showing three hiring routes, a one-page paid test, and the two distinct roles of design and development",
+    related: [
+      "website-design-cost-dubai",
+      "hire-shopify-developer",
+      "white-label-web-development-cost",
+    ],
+  },
+  {
+    slug: "hire-video-editor",
+    title: "How to Hire a Video Editor in 2026: Costs, Routes and the Test Edit",
+    excerpt:
+      "Hiring a video editor in 2026: subscription editors from $849 a month, per-package pricing, in-house costs, the four hiring routes, and the raw-footage test edit that vets properly.",
+    tag: "Video Editing",
+    date: "December 10, 2026",
+    time: "10:40 am",
+    author: "Asad Farooq",
+    img: "/blog/covers/hire-video-editor.svg",
+    imgAlt:
+      "Cover card for the guide to hiring a video editor, showing subscription editing from $849 a month, a $495 four-video package, and a $68,070 US in-house median salary",
+    related: [
+      "video-editing-cost",
+      "how-to-outsource-video-editing",
+      "video-editing-agency-vs-freelancer",
+    ],
+  },
+  {
+    slug: "hire-n8n-expert",
+    title: "How to Hire an n8n Expert in 2026: Partners, Costs and Vetting",
+    excerpt:
+      "Hiring an n8n expert in 2026: certified partners, marketplace gigs from $80, partner project pricing, and how to vet workflow skills — security, documentation and handover — before you sign.",
+    tag: "Automation",
+    date: "December 10, 2026",
+    time: "10:20 am",
+    author: "Asad Farooq",
+    img: "/blog/covers/hire-n8n-expert.svg",
+    imgAlt:
+      "Cover card for the guide to hiring an n8n expert, showing marketplace gigs from $80 to $450, partner project pricing of $6,000 to $24,000, and two certified partner agencies",
+    related: ["n8n-automation-cost", "n8n-automation-services", "hire-shopify-developer"],
+  },
+  {
+    slug: "n8n-automation-services",
+    title: "n8n Automation Services: What an n8n Agency Builds and How Engagements Run",
+    excerpt:
+      "n8n automation services explained: CRM sync and lead routing, workflow audits, builds, hosting and maintenance — what an n8n agency actually delivers, how engagements are structured, and the questions to ask first.",
+    tag: "Automation",
+    date: "December 10, 2026",
+    time: "10:00 am",
+    author: "Asad Farooq",
+    img: "/blog/covers/n8n-automation-services.svg",
+    imgAlt:
+      "Cover card for the guide to n8n automation services, showing CRM sync as the most-built workflow, three engagement models, and two hosting options",
+    related: ["n8n-automation-cost", "hire-n8n-expert", "hire-web-designer"],
+  },
+  {
     slug: "linkedin-ads-cost",
     title: "LinkedIn Ads Cost: CPC, CPM & Cost Per Lead Benchmarks (2026)",
     excerpt:
