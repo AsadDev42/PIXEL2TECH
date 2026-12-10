@@ -39,7 +39,8 @@ const POSTS = [
     time: "11:20 am",
     author: "Asad Farooq",
     img: stock("1553877522-43269d4ea984"),
-    imgAlt: "A team meeting with sticky notes on a whiteboard",
+    imgAlt:
+      "A marketing team planning LinkedIn ads budgets around a whiteboard covered in sticky notes",
     related: [
       "google-ads-management-cost",
       "facebook-ads-management-cost",
@@ -57,7 +58,8 @@ const POSTS = [
     time: "11:00 am",
     author: "Asad Farooq",
     img: stock("1497366216548-37526070297c"),
-    imgAlt: "A bright modern office workspace with desks and plants",
+    imgAlt:
+      "A bright modern office workspace with desks and plants, where content marketing is planned",
     related: ["seo-cost", "social-media-management-cost", "email-marketing-cost", "branding-cost"],
   },
   {
@@ -70,7 +72,8 @@ const POSTS = [
     time: "10:40 am",
     author: "Asad Farooq",
     img: stock("1556761175-b413da4baf72"),
-    imgAlt: "Colleagues in a meeting around a table with laptops",
+    imgAlt:
+      "Colleagues in a meeting around a table with laptops, discussing website design costs in Qatar",
     related: [
       "website-design-cost-dubai",
       "website-design-cost-saudi-arabia",
@@ -88,7 +91,8 @@ const POSTS = [
     time: "10:20 am",
     author: "Asad Farooq",
     img: stock("1461749280684-dccba630e2f6"),
-    imgAlt: "Lines of code on a laptop screen in a dark workspace",
+    imgAlt:
+      "Lines of code on a laptop screen in a dark workspace, from our guide to website hosting costs",
     related: [
       "website-maintenance-cost",
       "ecommerce-website-cost",
@@ -106,7 +110,8 @@ const POSTS = [
     time: "10:00 am",
     author: "Asad Farooq",
     img: stock("1519389950473-47ba0277781c"),
-    imgAlt: "A team of people working together at a table with laptops",
+    imgAlt:
+      "A team of people working together at a table with laptops on a Facebook ads management campaign",
     related: [
       "google-ads-management-cost",
       "social-media-management-cost",
@@ -124,7 +129,7 @@ const POSTS = [
     time: "10:20 am",
     author: "Asad Farooq",
     img: stock("1477959858617-67f85cf4f1df"),
-    imgAlt: "Modern city skyline with high-rise towers at sunset",
+    imgAlt: "Website design in Saudi Arabia: a modern skyline of high-rise towers at sunset",
     related: [
       "website-design-cost-dubai",
       "selling-dubai-qatar-website-gulf-buyers",
@@ -162,7 +167,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: stock("1563986768609-322da13575f3"),
     imgAlt:
-      "Person working on a laptop showing a team chat app while holding a smartphone in a café",
+      "Person working on a laptop showing a team chat app while holding a smartphone in a café, planning an email marketing campaign",
     related: [
       "social-media-management-cost",
       "seo-cost",
@@ -181,7 +186,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: stock("1557804506-669a67965ba0"),
     imgAlt:
-      "A team planning session in a brick-walled office, with one person presenting at a whiteboard covered in sticky notes while three colleagues with laptops listen",
+      "A corporate video production planning session in a brick-walled office, with one person presenting at a whiteboard covered in sticky notes while three colleagues with laptops listen",
     related: [
       "explainer-video-cost",
       "video-editing-cost",
@@ -199,7 +204,8 @@ const POSTS = [
     time: "9:00 am",
     author: "Asad Farooq",
     img: stock("1522202176988-66273c2fd55f"),
-    imgAlt: "Three colleagues laughing and working together at a table with laptops and notebooks",
+    imgAlt:
+      "Three colleagues laughing and working together at a table with laptops and notebooks on a Google Ads management account",
     related: [
       "seo-cost",
       "google-ads-landing-page-service-business",
@@ -236,7 +242,8 @@ const POSTS = [
     time: "10:00 am",
     author: "Asad Farooq",
     img: stock("1478737270239-2f02b77fc618"),
-    imgAlt: "Professional studio condenser microphone with a pop filter in a dark recording studio",
+    imgAlt:
+      "Professional studio condenser microphone with a pop filter in a dark recording studio, set up for podcast editing",
     related: [
       "podcast-to-short-form-video-workflow",
       "video-editing-cost",
@@ -255,7 +262,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: stock("1586717791821-3f44a563fa4c"),
     imgAlt:
-      "Designer sketching website wireframes with a stylus on a tablet, next to a keyboard and mouse",
+      "Designer sketching website wireframes with a stylus on a tablet, next to a keyboard and mouse — early UI/UX design work",
     related: [
       "design-systems-for-small-teams",
       "homepage-above-the-fold-service-website",
@@ -311,7 +318,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: stock("1543286386-713bdd548da4"),
     imgAlt:
-      "Hand-drawn line chart rising over time on a notepad, with a metal ruler and two pens on a wooden desk",
+      "Hand-drawn line chart rising over time on a notepad, with a metal ruler and two pens on a wooden desk — charting what SEO costs over time",
     related: [
       "how-to-choose-an-seo-agency",
       "seo-services-small-business-monthly-package",
@@ -329,7 +336,8 @@ const POSTS = [
     time: "5:00 pm",
     author: "Asad Farooq",
     img: stock("1485846234645-a62644f84728"),
-    imgAlt: "A film clapperboard held up on a desert film set, with a digital timecode display",
+    imgAlt:
+      "A film clapperboard held up on a desert film set, with a digital timecode display, from our explainer video cost guide",
     related: [
       "animated-explainer-video-production-process",
       "law-firm-explainer-video-cost",
@@ -347,7 +355,8 @@ const POSTS = [
     time: "4:40 pm",
     author: "Asad Farooq",
     img: stock("1460925895917-afdab827c52f"),
-    imgAlt: "Laptop on a desk showing website traffic and conversion charts on its screen",
+    imgAlt:
+      "Laptop on a desk showing the website traffic and conversion charts a landing page design is judged by",
     related: [
       "homepage-above-the-fold-service-website",
       "google-ads-landing-page-service-business",
@@ -365,7 +374,8 @@ const POSTS = [
     time: "4:20 pm",
     author: "Asad Farooq",
     img: stock("1498050108023-c5249f4df085"),
-    imgAlt: "Laptop showing code on its screen on a white desk, with a second monitor behind it",
+    imgAlt:
+      "Laptop showing code on its screen on a white desk, with a second monitor behind it, during a WooCommerce development build",
     related: [
       "woocommerce-vs-shopify-service-businesses",
       "shopify-development-cost",
@@ -383,7 +393,7 @@ const POSTS = [
     time: "4:00 pm",
     author: "Asad Farooq",
     img: stock("1483985988355-763728e1935b"),
-    imgAlt: "A shopper carrying paper shopping bags",
+    imgAlt: "A shopper carrying paper shopping bags, from our guide to ecommerce website costs",
     related: [
       "shopify-store-cost",
       "shopify-development-cost",
@@ -421,7 +431,8 @@ const POSTS = [
     time: "3:00 pm",
     author: "Asad Farooq",
     img: stock("1558494949-ef010cbdcc31"),
-    imgAlt: "Server racks with network cables and indicator lights in a data centre",
+    imgAlt:
+      "Server racks with network cables and indicator lights in a data centre, the infrastructure website maintenance keeps running",
     related: [
       "website-development-cost",
       "wordpress-monthly-maintenance-tasks",
@@ -440,7 +451,8 @@ const POSTS = [
     updated: "December 7, 2026",
     author: "Asad Farooq",
     img: stock("1441986300917-64674bd600d8"),
-    imgAlt: "Clothing and accessories on display inside a retail store",
+    imgAlt:
+      "Clothing and accessories on display inside a retail store — the kind of shop Shopify development produces",
     related: [
       "shopify-store-cost",
       "shopify-developer-rates",
@@ -476,7 +488,8 @@ const POSTS = [
     time: "1:30 pm",
     author: "Asad Farooq",
     img: stock("1522542550221-31fd19575a2d"),
-    imgAlt: "Hand-drawn website wireframe sketches on paper",
+    imgAlt:
+      "Hand-drawn website wireframe sketches on paper for a white-label web development project",
     related: [
       "white-label-web-design-reseller",
       "white-label-shopify-development-for-agencies",
@@ -494,7 +507,8 @@ const POSTS = [
     time: "1:00 pm",
     author: "Asad Farooq",
     img: stock("1600880292203-757bb62b4baf"),
-    imgAlt: "Two colleagues high-fiving over a closed deal at a desk with a laptop",
+    imgAlt:
+      "Two colleagues high-fiving over a closed deal at a desk with a laptop — the win a small-business CRM setup is meant to repeat",
     related: [
       "n8n-automation-cost",
       "ai-chatbot-cost-small-business",
@@ -530,7 +544,8 @@ const POSTS = [
     time: "2:50 pm",
     author: "Asad Farooq",
     img: "/blog/covers/best-branding-agencies-europe.jpg",
-    imgAlt: "A fan deck of colorful paper swatches arranged in a spectrum",
+    imgAlt:
+      "A fan deck of colorful paper swatches arranged in a spectrum, the palette work of branding agencies in Europe",
     related: [
       "how-to-name-service-business-memorable",
       "brand-identity-process-for-startups",
@@ -548,7 +563,8 @@ const POSTS = [
     time: "2:45 pm",
     author: "Asad Farooq",
     img: "/blog/covers/wedding-video-editing-outsourcing-europe.jpg",
-    imgAlt: "Photographer filming a couple in a narrow Venetian alleyway",
+    imgAlt:
+      "Photographer filming a couple in a narrow Venetian alleyway, the kind of footage European wedding videographers outsource for editing",
     related: [
       "subtitles-captions-ads-watch-time",
       "how-to-outsource-video-editing",
@@ -584,7 +600,8 @@ const POSTS = [
     time: "2:35 pm",
     author: "Asad Farooq",
     img: "/blog/covers/shopify-european-accessibility-act.jpg",
-    imgAlt: "Person shopping online on a laptop while holding a payment card",
+    imgAlt:
+      "Person shopping online on a laptop while holding a payment card — a Shopify checkout the European Accessibility Act covers",
     related: [
       "shopify-ada-compliance-checklist",
       "european-accessibility-act-website-checklist",
@@ -636,7 +653,8 @@ const POSTS = [
     time: "2:20 pm",
     author: "Asad Farooq",
     img: "/blog/covers/best-shopify-agencies-europe.jpg",
-    imgAlt: "Clothing shop interior with shirts on rails and shoes on wooden shelves",
+    imgAlt:
+      "Clothing shop interior with shirts on rails and shoes on wooden shelves — retail of the kind Europe's Shopify agencies build for",
     related: [
       "shopify-store-cost",
       "sell-internationally-on-shopify",
@@ -700,7 +718,8 @@ const POSTS = [
     time: "2:00 pm",
     author: "Asad Farooq",
     img: "/blog/covers/shopify-multilingual-store-europe-japan.jpg",
-    imgAlt: "Thank you written in several European languages",
+    imgAlt:
+      "Thank you written in several European languages — the everyday work of a multilingual Shopify store",
     related: [
       "sell-internationally-on-shopify",
       "shopify-duplicate-content-collection-urls",
@@ -717,7 +736,8 @@ const POSTS = [
     time: "1:55 pm",
     author: "Asad Farooq",
     img: "/blog/covers/web-design-agency-vs-freelancer.jpg",
-    imgAlt: "A man and a woman working on a laptop at a cafe table",
+    imgAlt:
+      "A man and a woman working on a laptop at a cafe table — the freelancer side of the web design agency vs freelancer choice",
     related: [
       "selling-dubai-qatar-website-gulf-buyers",
       "compare-website-development-quotes",
@@ -735,7 +755,8 @@ const POSTS = [
     time: "1:50 pm",
     author: "Asad Farooq",
     img: "/blog/covers/branding-agency-vs-freelancer.jpg",
-    imgAlt: "Four colleagues gathered around a laptop at a table in a bright studio",
+    imgAlt:
+      "Four colleagues gathered around a laptop at a table in a bright studio, weighing a branding agency against a freelance designer",
     related: [
       "how-to-name-service-business-memorable",
       "brand-identity-process-for-startups",
@@ -753,7 +774,8 @@ const POSTS = [
     time: "1:45 pm",
     author: "Asad Farooq",
     img: "/blog/covers/best-web-design-agencies-europe.jpg",
-    imgAlt: "Tablet on a wooden desk showing a website with image cards",
+    imgAlt:
+      "Tablet on a wooden desk showing a website with image cards, of the kind European web design agencies produce",
     related: [
       "selling-dubai-qatar-website-gulf-buyers",
       "website-redesign-cost-small-business",
@@ -788,7 +810,8 @@ const POSTS = [
     time: "1:35 pm",
     author: "Asad Farooq",
     img: "/blog/covers/japanese-corporate-video-global-audiences.jpg",
-    imgAlt: "Glass-walled high-rise office building against the sky",
+    imgAlt:
+      "Glass-walled high-rise office building against the sky in Japan, where corporate videos are filmed for global audiences",
     related: [
       "video-deliverables-aspect-ratio-brief",
       "how-to-brief-a-video-editor-first-cut",
@@ -805,7 +828,8 @@ const POSTS = [
     time: "1:30 pm",
     author: "Asad Farooq",
     img: "/blog/covers/shopify-store-japan-launch.jpg",
-    imgAlt: "Tokyo Tower lit up at dusk above the Tokyo skyline",
+    imgAlt:
+      "Tokyo Tower lit up at dusk above the Tokyo skyline, the market a Shopify Japan launch targets",
     related: [
       "sell-internationally-on-shopify",
       "shopify-checkout-questions-before-buy",
@@ -840,7 +864,8 @@ const POSTS = [
     time: "1:20 pm",
     author: "Asad Farooq",
     img: "/blog/covers/website-design-german-market.jpg",
-    imgAlt: "Brick buildings beside a river under a white sky",
+    imgAlt:
+      "Brick buildings beside a river under a white sky in Germany, the market our website design guide covers",
     related: [
       "selling-new-jersey-website",
       "selling-spain-italy-website",
@@ -858,7 +883,8 @@ const POSTS = [
     time: "1:15 pm",
     author: "Asad Farooq",
     img: "/blog/covers/brand-guidelines-multi-country.jpg",
-    imgAlt: "Colour swatch book beside logo sketches on a tablet",
+    imgAlt:
+      "Colour swatch book beside logo sketches on a tablet — brand guidelines being prepared for several countries",
     related: [
       "how-to-name-service-business-memorable",
       "brand-guidelines-for-small-business",
@@ -893,7 +919,8 @@ const POSTS = [
     time: "1:05 pm",
     author: "Asad Farooq",
     img: "/blog/covers/shopify-gdpr-cookie-consent-eu.jpg",
-    imgAlt: "Red padlock resting on a black computer keyboard",
+    imgAlt:
+      "Red padlock resting on a black computer keyboard — the data protection a Shopify GDPR checklist covers",
     related: [
       "shopify-additional-scripts-removed-tracking-fix",
       "remove-leftover-shopify-app-code",
@@ -910,7 +937,8 @@ const POSTS = [
     time: "1:00 pm",
     author: "Asad Farooq",
     img: "/blog/covers/website-design-japanese-customers.jpg",
-    imgAlt: "Narrow street in Tokyo seen from stone stairs under cherry blossoms",
+    imgAlt:
+      "Narrow street in Tokyo seen from stone stairs under cherry blossoms, in our guide to website design for Japanese customers",
     related: [
       "selling-new-jersey-website",
       "website-project-brief-for-service-business",
@@ -928,7 +956,8 @@ const POSTS = [
     time: "12:55 pm",
     author: "Asad Farooq",
     img: "/blog/covers/branding-japanese-market.jpg",
-    imgAlt: "Person writing kanji calligraphy with a brush",
+    imgAlt:
+      "Person writing kanji calligraphy with a brush — branding for the Japanese market begins with the script",
     related: [
       "brand-identity-process-for-startups",
       "brand-guidelines-for-small-business",
@@ -945,7 +974,8 @@ const POSTS = [
     time: "12:50 pm",
     author: "Asad Farooq",
     img: "/blog/covers/packaging-design-europe-rules.jpg",
-    imgAlt: "Plain white cosmetic tubes and their unbranded boxes on a yellow background",
+    imgAlt:
+      "Plain white cosmetic tubes and their unbranded boxes on a yellow background, awaiting packaging design that meets Europe's labelling rules",
     related: [
       "colour-type-choices-small-brand-look-established",
       "sell-internationally-on-shopify",
@@ -962,7 +992,8 @@ const POSTS = [
     time: "12:45 pm",
     author: "Asad Farooq",
     img: "/blog/covers/multilingual-video-ads-europe.jpg",
-    imgAlt: "Paper cards printed with English and French words on a black background",
+    imgAlt:
+      "Paper cards printed with English and French words on a black background — the language choices behind multilingual video ads for Europe",
     related: [
       "subtitles-captions-ads-watch-time",
       "ad-creative-testing-small-budgets",
@@ -979,7 +1010,8 @@ const POSTS = [
     time: "12:40 pm",
     author: "Asad Farooq",
     img: "/blog/covers/shopify-theme-development-agency-guide.jpg",
-    imgAlt: "Two developers working on code at monitors in a bright office",
+    imgAlt:
+      "Two developers working on code at monitors in a bright office, building a Shopify theme",
     related: [
       "shopify-theme-customization-vs-custom-theme",
       "shopify-developer-rates",
@@ -996,7 +1028,8 @@ const POSTS = [
     time: "12:35 pm",
     author: "Asad Farooq",
     img: "/blog/covers/european-accessibility-act-website-checklist.jpg",
-    imgAlt: "Person using a braille writer",
+    imgAlt:
+      "Person using a braille writer — the accessibility the European Accessibility Act requires of websites",
     related: [
       "web-design-and-seo-company",
       "ada-website-compliance-small-business",
@@ -1031,7 +1064,8 @@ const POSTS = [
     time: "11:05 am",
     author: "Asad Farooq",
     img: "/blog/covers/how-to-outsource-web-development.jpg",
-    imgAlt: "Developer team reviewing a website build on two screens",
+    imgAlt:
+      "Developer team reviewing a website build on two screens — the delivery side of outsourcing web development",
     related: [
       "compare-website-development-quotes",
       "website-development-cost",
@@ -1048,7 +1082,7 @@ const POSTS = [
     time: "10:50 am",
     author: "Asad Farooq",
     img: "/blog/covers/how-to-outsource-graphic-design.jpg",
-    imgAlt: "Designer working on brand layouts at a desk",
+    imgAlt: "Designer working on brand layouts at a desk — outsourced graphic design in progress",
     related: [
       "brand-guidelines-for-small-business",
       "logo-design-cost",
@@ -1082,7 +1116,8 @@ const POSTS = [
     time: "10:20 am",
     author: "Asad Farooq",
     img: "/blog/covers/how-to-outsource-seo.jpg",
-    imgAlt: "Marketer reviewing search performance charts on a laptop",
+    imgAlt:
+      "Marketer reviewing search performance charts on a laptop — the reporting to expect when you outsource SEO",
     related: [
       "how-to-choose-an-seo-agency",
       "monthly-seo-audit-service-websites",
@@ -1237,7 +1272,8 @@ const POSTS = [
     time: "12:50 pm",
     author: "Asad Farooq",
     img: "/blog/covers/linkedin-prospecting-tools-data-accuracy.jpg",
-    imgAlt: "LinkedIn app open on a smartphone screen",
+    imgAlt:
+      "LinkedIn app open on a smartphone screen, used to test a LinkedIn prospecting tool's data accuracy",
     related: [
       "best-linkedin-outreach-platforms",
       "outtricks-vs-instantly-vs-apollo",
@@ -1550,7 +1586,8 @@ const POSTS = [
     time: "2:53 pm",
     author: "Asad Farooq",
     img: "/blog/covers/write-meta-descriptions-customers-click.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with hands typing on a laptop",
+    imgAlt:
+      "Branded cover with hands typing on a laptop — writing meta descriptions customers actually click",
   },
   {
     slug: "ai-image-tools-service-business-marketing",
@@ -1562,7 +1599,8 @@ const POSTS = [
     time: "12:47 pm",
     author: "Asad Farooq",
     img: "/blog/covers/ai-image-tools-service-business-marketing.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with a person using a laptop touchpad",
+    imgAlt:
+      "Branded cover with a person using a laptop touchpad, testing AI image tools for service business marketing",
     related: ["ai-lead-qualification-before-first-call"],
   },
   {
@@ -1587,7 +1625,8 @@ const POSTS = [
     time: "7:36 pm",
     author: "Asad Farooq",
     img: "/blog/covers/service-page-copy-that-sells.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with a notebook, pen, laptop and phone on a wooden desk",
+    imgAlt:
+      "Branded cover with a notebook, pen, laptop and phone on a wooden desk — drafting service page copy that sells",
   },
   {
     slug: "email-subject-lines-get-opened-service-businesses",
@@ -1599,7 +1638,8 @@ const POSTS = [
     time: "5:11 pm",
     author: "Asad Farooq",
     img: "/blog/covers/email-subject-lines-get-opened-service-businesses.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with a person pointing at a laptop screen",
+    imgAlt:
+      "Branded cover with a person pointing at a laptop screen, choosing email subject lines that get opened",
     related: ["monthly-email-newsletter-service-businesses"],
   },
   {
@@ -1612,7 +1652,8 @@ const POSTS = [
     time: "2:57 pm",
     author: "Asad Farooq",
     img: "/blog/covers/internal-knowledge-base-stop-repeat-questions.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with colleagues working together on laptops",
+    imgAlt:
+      "Branded cover with colleagues working together on laptops, building an internal knowledge base",
     related: ["customer-portal-customers-actually-use"],
   },
   {
@@ -1625,7 +1666,8 @@ const POSTS = [
     time: "12:44 pm",
     author: "Asad Farooq",
     img: "/blog/covers/choose-wordpress-theme-not-slow-site.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with a laptop displaying code on a white desk",
+    imgAlt:
+      "Branded cover with a laptop displaying code on a white desk — choosing a WordPress theme that will not slow your site",
     related: ["speed-up-slow-wordpress-site-checklist"],
   },
   {
@@ -1638,7 +1680,8 @@ const POSTS = [
     time: "10:52 am",
     author: "Asad Farooq",
     img: "/blog/covers/portfolio-pieces-win-clients-show-leave-out.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with a hand writing in a notebook",
+    imgAlt:
+      "Branded cover with a hand writing in a notebook, selecting the portfolio pieces that win clients",
   },
   {
     slug: "selling-new-york-website",
@@ -1674,7 +1717,7 @@ const POSTS = [
     time: "2:58 pm",
     author: "Asad Farooq",
     img: "/blog/covers/monthly-seo-audit-service-websites.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with a laptop displaying analytics charts",
+    imgAlt: "Branded cover with a laptop displaying analytics charts for a monthly SEO audit",
   },
   {
     slug: "ai-content-review-human-checklist",
@@ -1686,7 +1729,8 @@ const POSTS = [
     time: "12:36 pm",
     author: "Asad Farooq",
     img: "/blog/covers/ai-content-review-human-checklist.jpg?v=20261113-reference",
-    imgAlt: "Branded cover with people reviewing paperwork beside laptops",
+    imgAlt:
+      "Branded cover with people reviewing paperwork beside laptops — the human check in an AI content review",
   },
   {
     slug: "automate-client-onboarding-same-day-start",
@@ -1710,7 +1754,8 @@ const POSTS = [
     time: "7:33 pm",
     author: "Asad Farooq",
     img: "/blog/covers/re-engagement-emails-win-back-subscribers.jpg?v=3",
-    imgAlt: "A pile of blank paper envelopes",
+    imgAlt:
+      "A pile of blank paper envelopes, ready for the re-engagement emails that win back subscribers",
   },
   {
     slug: "how-to-scope-custom-web-app-first-version",
@@ -1735,7 +1780,8 @@ const POSTS = [
     time: "2:58 pm",
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-security-basics-business-owners.jpg?v=3",
-    imgAlt: "A padlock resting on a laptop keyboard",
+    imgAlt:
+      "A padlock resting on a laptop keyboard — WordPress security basics for business owners",
     related: ["speed-up-slow-wordpress-site-checklist"],
   },
 
@@ -1785,7 +1831,8 @@ const POSTS = [
     time: "5:12 pm",
     author: "Asad Farooq",
     img: "/blog/covers/ai-quoting-proposals-faster-estimates.jpg?v=3",
-    imgAlt: "A person reviewing an AI drafted quote on a laptop",
+    imgAlt:
+      "A person reviewing an AI-drafted quote on a laptop, preparing a faster proposal estimate",
   },
   {
     slug: "google-business-profile-posts-local-enquiries",
@@ -1809,7 +1856,8 @@ const POSTS = [
     time: "12:38 pm",
     author: "Asad Farooq",
     img: "/blog/covers/speed-up-slow-wordpress-site-checklist.jpg?v=3",
-    imgAlt: "A laptop showing a website loading with a stopwatch beside it",
+    imgAlt:
+      "A laptop showing a website loading with a stopwatch beside it — timing a slow WordPress site before speeding it up",
     related: ["wordpress-plugin-updates-safe-routine"],
   },
   {
@@ -1870,7 +1918,8 @@ const POSTS = [
     time: "12:33 pm",
     author: "Asad Farooq",
     img: "/blog/covers/automate-handover-sales-to-delivery.jpg?v=3",
-    imgAlt: "One colleague handing a folder to another in an office",
+    imgAlt:
+      "One colleague handing a folder to another in an office — the sales-to-delivery handover, ready to automate",
   },
   {
     slug: "internal-tools-team-actually-use",
@@ -1895,7 +1944,8 @@ const POSTS = [
     time: "7:36 pm",
     author: "Asad Farooq",
     img: "/blog/covers/selling-dubai-qatar-website-gulf-buyers.jpg?v=3",
-    imgAlt: "The Dubai skyline at dusk with modern towers",
+    imgAlt:
+      "The Dubai skyline at dusk with modern towers, home to the Gulf buyers a website must convince",
   },
   {
     slug: "ai-lead-qualification-before-first-call",
@@ -2035,7 +2085,8 @@ const POSTS = [
     time: "7:23 pm",
     author: "Asad Farooq",
     img: "/blog/covers/ai-tools-small-business-content-time-rework.jpg?v=3",
-    imgAlt: "Abstract 3D letters spelling AI over a digital network background",
+    imgAlt:
+      "Abstract 3D letters spelling AI over a digital network background — AI tools for small business content",
   },
   {
     slug: "welcome-email-series-subscribers-enquiries",
@@ -2071,7 +2122,7 @@ const POSTS = [
     time: "12:19 pm",
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-plugin-updates-safe-routine.jpg?v=3",
-    imgAlt: "WordPress PHP code on a dark screen",
+    imgAlt: "WordPress PHP code on a dark screen, the code a safe plugin update routine protects",
     related: ["speed-up-slow-wordpress-site-checklist"],
   },
   {
@@ -2084,7 +2135,8 @@ const POSTS = [
     time: "10:38 am",
     author: "Asad Farooq",
     img: "/blog/covers/brand-photography-brief-consistent-channels.jpg?v=3",
-    imgAlt: "Camera lenses arranged on a dark surface",
+    imgAlt:
+      "Camera lenses arranged on a dark surface, ready for the shoot a brand photography brief describes",
   },
   {
     slug: "weekly-social-media-routine-service-businesses",
@@ -2121,7 +2173,7 @@ const POSTS = [
     time: "2:27 pm",
     author: "Asad Farooq",
     img: "/blog/covers/shopify-checkout-questions-before-buy.jpg?v=3",
-    imgAlt: "A shopper holding a payment card while using a laptop",
+    imgAlt: "A shopper holding a payment card while using a laptop at a Shopify checkout",
   },
   {
     slug: "customer-portal-customers-actually-use",
@@ -2133,7 +2185,7 @@ const POSTS = [
     time: "10:41 am",
     author: "Asad Farooq",
     img: "/blog/covers/customer-portal-customers-actually-use.jpg?v=3",
-    imgAlt: "Analytics dashboard on a laptop screen",
+    imgAlt: "Analytics dashboard on a laptop screen, of the kind a customer portal shows its users",
     related: [
       "internal-tools-team-actually-use",
       "custom-booking-platform-vs-off-the-shelf-software",
@@ -2179,7 +2231,8 @@ const POSTS = [
     time: "4:48 pm",
     author: "Asad Farooq",
     img: "/blog/covers/ad-creative-testing-small-budgets.jpg?v=3",
-    imgAlt: "Laptop showing advertising performance charts",
+    imgAlt:
+      "Laptop showing advertising performance charts from ad creative testing on a small budget",
     related: ["meta-ads-creative-testing-small-budget", "ugc-ads-for-shopify-brands"],
   },
   {
@@ -2193,7 +2246,7 @@ const POSTS = [
     time: "7:26 pm",
     author: "Asad Farooq",
     img: "/blog/covers/selling-spain-italy-website.jpg?v=3",
-    imgAlt: "The Colosseum in Rome, Italy",
+    imgAlt: "The Colosseum in Rome, Italy, in our guide to selling to customers in Spain and Italy",
     related: ["selling-singapore-malaysia-website", "selling-to-us-customers-website-trust"],
   },
   {
@@ -2230,7 +2283,8 @@ const POSTS = [
     time: "8:59 pm",
     author: "Asad Farooq",
     img: "/blog/covers/film-client-testimonial-video-one-afternoon.jpg?v=3",
-    imgAlt: "Two people seated in front of a camera for an interview shoot",
+    imgAlt:
+      "Two people seated in front of a camera for an interview shoot — filming a client testimonial video",
   },
   {
     slug: "how-to-brief-a-video-editor-first-cut",
@@ -2255,7 +2309,8 @@ const POSTS = [
     time: "6:01 pm",
     author: "Asad Farooq",
     img: "/blog/covers/internal-linking-service-websites.jpg?v=3",
-    imgAlt: "A hand-drawn website wireframe on paper",
+    imgAlt:
+      "A hand-drawn website wireframe on paper, mapping the internal linking of a service website",
   },
   {
     slug: "wordpress-monthly-maintenance-tasks",
@@ -2267,7 +2322,7 @@ const POSTS = [
     time: "5:32 pm",
     author: "Asad Farooq",
     img: "/blog/covers/wordpress-monthly-maintenance-tasks.jpg?v=3",
-    imgAlt: "The WordPress plugin installation screen",
+    imgAlt: "The WordPress plugin installation screen, part of monthly WordPress maintenance",
     related: ["wordpress-plugin-updates-safe-routine"],
   },
   {
@@ -2281,7 +2336,7 @@ const POSTS = [
     time: "5:08 pm",
     author: "Asad Farooq",
     img: "/blog/covers/email-list-growth-without-discounts-service-businesses.jpg?v=3",
-    imgAlt: "Letter tiles spelling the word mail",
+    imgAlt: "Letter tiles spelling the word mail — email list growth without discounts",
   },
   {
     slug: "ai-chat-support-automate-vs-keep-human",
@@ -2305,7 +2360,7 @@ const POSTS = [
     time: "12:34 pm",
     author: "Asad Farooq",
     img: "/blog/covers/missed-calls-after-hours-callback-automation.jpg?v=3",
-    imgAlt: "An office desk phone",
+    imgAlt: "An office desk phone, where missed after-hours calls wait for a callback automation",
   },
   {
     slug: "selling-to-us-customers-website-trust",
@@ -2318,7 +2373,8 @@ const POSTS = [
     time: "12:00 pm",
     author: "Asad Farooq",
     img: "/blog/covers/selling-to-us-customers-website-trust.jpg?v=3",
-    imgAlt: "The Manhattan skyline in New York",
+    imgAlt:
+      "The Manhattan skyline in New York — selling to US customers starts with earning their trust",
   },
   {
     slug: "custom-booking-platform-vs-off-the-shelf-software",
@@ -2331,6 +2387,8 @@ const POSTS = [
     time: "11:27 am",
     author: "Asad Farooq",
     img: "/blog/covers/custom-booking-platform-vs-off-the-shelf-software.jpg?v=3",
+    imgAlt:
+      "A laptop displaying a booking platform calendar with scheduled appointments, from our comparison of custom booking platforms and off-the-shelf software",
     related: [
       "custom-web-app-development-cost",
       "custom-shopify-app-vs-public-app",
@@ -2347,7 +2405,7 @@ const POSTS = [
     time: "9:00 am",
     author: "Asad Farooq",
     img: "/blog/covers/how-to-find-your-brand-voice.jpg?v=3",
-    imgAlt: "An orange megaphone against an orange wall",
+    imgAlt: "An orange megaphone against an orange wall — finding your brand voice",
     related: [
       "branding-beyond-the-logo",
       "brand-guidelines-for-small-business",
@@ -2364,7 +2422,8 @@ const POSTS = [
     time: "9:10 am",
     author: "Asad Farooq",
     img: "/blog/covers/ai-risks-digital-marketing-brand-protection.jpg?v=3",
-    imgAlt: "An illustration of a brain made of circuit lines",
+    imgAlt:
+      "An illustration of a brain made of circuit lines, representing the AI risks in digital marketing",
     related: ["github-repositories-to-learn-ai", "can-ai-replace-developers"],
   },
   {
@@ -2377,7 +2436,7 @@ const POSTS = [
     time: "9:00 am",
     author: "Asad Farooq",
     img: "/blog/covers/github-repositories-to-learn-ai.jpg?v=3",
-    imgAlt: "A white cube printed with the GitHub logo",
+    imgAlt: "A white cube printed with the GitHub logo — the GitHub repositories to learn AI from",
     related: [
       "ai-risks-digital-marketing-brand-protection",
       "can-ai-replace-developers",
@@ -2407,7 +2466,7 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/ai-logo-problems-before-you-launch.jpg?v=3",
-    imgAlt: "A designer drawing a logo on a tablet",
+    imgAlt: "A designer drawing a logo on a tablet, fixing AI logo problems before launch",
     related: ["brand-guidelines-for-small-business"],
   },
   {
@@ -2420,7 +2479,8 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/can-ai-replace-developers.jpg?v=3",
-    imgAlt: "A laptop screen displaying colourful code",
+    imgAlt:
+      "A laptop screen displaying colourful code, in our look at whether AI can replace developers",
     related: ["ai-built-app-launch-checklist"],
   },
   {
@@ -2433,7 +2493,8 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/why-designers-struggle-with-creativity.jpg?v=3",
-    imgAlt: "Handwritten design sketches and notes spread across a desk",
+    imgAlt:
+      "Handwritten design sketches and notes spread across a desk — a designer's creativity, mid-reset",
     related: ["brand-identity-process-for-startups"],
   },
   {
@@ -2446,7 +2507,7 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/branding-beyond-the-logo.jpg?v=3",
-    imgAlt: "Branded coffee bags and a cup held in someone's arms",
+    imgAlt: "Branded coffee bags and a cup held in someone's arms — branding beyond the logo",
     related: ["brand-design-and-brand-building", "brand-guidelines-for-small-business"],
   },
   {
@@ -2459,7 +2520,8 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/after-effects-skills-for-better-reels.jpg?v=3",
-    imgAlt: "Abstract purple and pink gradient waves",
+    imgAlt:
+      "Abstract purple and pink gradient waves, the motion style behind After Effects skills for reels",
     related: ["video-editing-handover-checklist"],
   },
   {
@@ -2473,7 +2535,7 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/short-form-content-strategy-for-brands.jpg?v=3",
-    imgAlt: "A person filming with a phone",
+    imgAlt: "A person filming with a phone — short-form content strategy in action",
     related: ["reels-vs-long-form-video", "ugc-ads-for-shopify-brands"],
   },
   {
@@ -2486,7 +2548,8 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/reels-vs-long-form-video.jpg?v=3",
-    imgAlt: "A camera, monitor and microphone set up for recording",
+    imgAlt:
+      "A camera, monitor and microphone set up for recording — the setup behind the reels vs long-form video choice",
     related: ["short-form-content-strategy-for-brands", "podcast-to-short-form-video-workflow"],
   },
   {
@@ -2512,7 +2575,8 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/sonnet-5-vs-gpt-6-astra-vs-gemini-4-argon.jpg?v=3",
-    imgAlt: "Small white robot figures sitting at laptops",
+    imgAlt:
+      "Small white robot figures sitting at laptops, standing in for the AI models Sonnet 5, GPT-6 Astra and Gemini 4 Argon",
     related: ["can-ai-replace-developers"],
   },
   {
@@ -2525,7 +2589,8 @@ const POSTS = [
     time: "7:03 pm",
     author: "Asad Farooq",
     img: "/blog/covers/10x-brand-growth-automation-creative-ideas.jpg?v=3",
-    imgAlt: "A green bar chart with an upward trending arrow",
+    imgAlt:
+      "A green bar chart with an upward trending arrow — the growth an automation and creative testing plan aims for",
     related: ["why-proper-business-systems-matter"],
   },
   {
@@ -2585,7 +2650,8 @@ const POSTS = [
     time: "12:01 am",
     author: "Asad Farooq",
     img: "/blog/covers/video-deliverables-aspect-ratio-brief.jpg",
-    imgAlt: "Camera rig with a field monitor and an editing screen",
+    imgAlt:
+      "Camera rig with a field monitor and an editing screen, delivering one video in multiple formats",
     related: [
       "video-editing-handover-checklist",
       "saas-product-demo-video-brief",
@@ -2602,7 +2668,8 @@ const POSTS = [
     time: "8:00 am",
     author: "Usama Farooq",
     img: "/blog/covers/shopify-product-page-redesign-brief.jpg",
-    imgAlt: "Shopper holding a phone and shopping bags",
+    imgAlt:
+      "Shopper holding a phone and shopping bags — the customer a Shopify product page redesign must persuade",
     related: [
       "shopify-theme-customization-vs-custom-theme",
       "shopify-product-video-guide",
@@ -2619,7 +2686,7 @@ const POSTS = [
     time: "7:59 am",
     author: "Usama Farooq",
     img: "/blog/covers/website-project-brief-for-service-business.jpg",
-    imgAlt: "Hand-drawn website wireframe sketches on paper",
+    imgAlt: "Hand-drawn website wireframe sketches on paper for a website project brief",
     related: [
       "compare-website-development-quotes",
       "website-ownership-checklist",
@@ -2636,7 +2703,8 @@ const POSTS = [
     time: "7:58 am",
     author: "Asad Farooq",
     img: "/blog/covers/saas-product-demo-video-brief.jpg",
-    imgAlt: "Analytics dashboard with charts on a laptop screen",
+    imgAlt:
+      "Analytics dashboard with charts on a laptop screen, the product view a SaaS demo video walks through",
     related: [
       "podcast-to-short-form-video-workflow",
       "how-to-outsource-video-editing",
@@ -2653,7 +2721,7 @@ const POSTS = [
     time: "7:57 am",
     author: "Asad Farooq",
     img: "/blog/covers/podcast-to-short-form-video-workflow.jpg",
-    imgAlt: "Studio microphone in a dark podcast studio",
+    imgAlt: "Studio microphone in a dark podcast studio, where a podcast becomes short-form video",
     related: [
       "video-editing-retainer-for-coaches",
       "how-to-outsource-video-editing",
@@ -2671,7 +2739,8 @@ const POSTS = [
     time: "7:56 am",
     author: "Usama Farooq",
     img: "/blog/covers/contact-form-crm-integration-brief.jpg",
-    imgAlt: "Laptop and phone on a desk by a window",
+    imgAlt:
+      "Laptop and phone on a desk by a window, where a contact form meets its CRM integration",
     related: [
       "automate-lead-follow-up",
       "automations-failing-silently-audit",
@@ -2707,7 +2776,8 @@ const POSTS = [
     time: "10:00 am",
     author: "Pixel2Tech Team",
     img: "/blog/covers/ai-built-app-launch-checklist.jpg",
-    imgAlt: "Combination padlock resting on a white computer keyboard",
+    imgAlt:
+      "Combination padlock resting on a white computer keyboard — the security check an AI-built app needs before launch",
     related: [
       "website-ownership-checklist",
       "custom-web-app-development-cost",
@@ -2724,7 +2794,8 @@ const POSTS = [
     time: "11:00 am",
     author: "Pixel2Tech Team",
     img: "/blog/covers/automations-failing-silently-audit.jpg",
-    imgAlt: "Close-up of a black power plug pulled out of a white wall outlet",
+    imgAlt:
+      "Close-up of a black power plug pulled out of a white wall outlet — an automation failing silently",
     related: ["automate-lead-follow-up", "n8n-automation-cost", "website-ownership-checklist"],
   },
   {
@@ -2737,6 +2808,8 @@ const POSTS = [
     time: "11:00 am",
     author: "Pixel2Tech Team",
     img: shopifyIssuesBlogHero.url,
+    imgAlt:
+      "Top 10 Shopify issues: cards for low sales, SEO problems, abandoned carts and inventory issues",
   },
   {
     slug: "ai-design-systems-future",
@@ -2910,7 +2983,8 @@ const POSTS = [
     updated: "August 7, 2026",
     author: "Pixel2Tech Team",
     img: "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1600&q=70",
-    imgAlt: "Marketer reviewing website search analytics and traffic charts on a laptop screen",
+    imgAlt:
+      "Marketer reviewing website search analytics and traffic charts on a laptop screen, hunting the biggest SEO mistakes businesses make",
     related: [
       "ai-seo-mistakes",
       "why-digital-marketing-agencies-lose-clients",
@@ -3012,7 +3086,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: stock("1556742049-0cfed4f6a45d"),
     imgAlt:
-      "Merchant reviewing an online store dashboard on a laptop while packing customer orders",
+      "Merchant reviewing an online store dashboard on a laptop while packing customer orders — headless Shopify in daily use",
     related: [
       "why-every-business-needs-a-modern-website-in-2026",
       "why-businesses-need-better-systems",
@@ -3031,6 +3105,8 @@ const POSTS = [
     time: "11:00 am",
     author: "Pixel2Tech Team",
     img: stock("1616469829581-73993eb86b02"),
+    imgAlt:
+      "The LinkedIn app page on a tablet, from our comparison of the best LinkedIn outreach platforms",
     related: [
       "why-businesses-need-better-systems",
       "why-modern-brands-need-an-ai-ops-layer",
@@ -3049,6 +3125,8 @@ const POSTS = [
     time: "09:00 am",
     author: "Pixel2Tech Team",
     img: stock("1526628953301-3e589a6a8b74"),
+    imgAlt:
+      "A marketing analytics dashboard showing CTR and quality score tiles — the metrics AI SEO mistakes put at risk",
     related: [
       "why-modern-brands-need-an-ai-ops-layer",
       "why-businesses-need-better-systems",
@@ -3066,6 +3144,8 @@ const POSTS = [
     time: "10:00 am",
     author: "Pixel2Tech Team",
     img: stock("1522071820081-009f0129c71c"),
+    imgAlt:
+      "A team meeting around a table with laptops, the kind of meeting an AI meeting assistant records and summarises",
     related: [
       "is-ai-worth-the-investment",
       "why-modern-brands-need-an-ai-ops-layer",
@@ -3084,6 +3164,8 @@ const POSTS = [
     time: "9:00 am",
     author: "Pixel2Tech Team",
     img: stock("1559526324-4b87b5e36e44"),
+    imgAlt:
+      "A laptop showing a revenue-growth marketing page, from our guide to the signs it is time to replace your digital marketing agency",
     related: ["digital-product-is-more-than-software"],
   },
   {
@@ -3096,6 +3178,7 @@ const POSTS = [
     time: "10:00 am",
     author: "Pixel2Tech Editorial Team",
     img: stock("1574717024653-61fd2cf4d44d"),
+    imgAlt: "A video editing timeline close-up, from our guide to the Kling O1 AI video model",
   },
   {
     slug: "startup-investor-ready-guide",
@@ -3107,6 +3190,8 @@ const POSTS = [
     time: "9:00 am",
     author: "Pixel2Tech Editorial Team",
     img: stock("1542744173-8e7e53415bb0"),
+    imgAlt:
+      "A founder presenting to a room of investors with laptops, from our startup investor-ready guide",
     related: ["digital-product-is-more-than-software"],
   },
   {
@@ -3120,6 +3205,8 @@ const POSTS = [
     time: "9:00 am",
     author: "Pixel2Tech Editorial Team",
     img: stock("1526374965328-7f61d4dc18c5"),
+    imgAlt:
+      "Green code characters falling on a black screen, illustrating the bot traffic behind website security risks",
   },
   {
     slug: "is-ai-worth-the-investment",
@@ -3132,6 +3219,8 @@ const POSTS = [
     time: "9:00 am",
     author: "Asad Farooq",
     img: stock("1551288049-bebda4e38f71"),
+    imgAlt:
+      "A website analytics dashboard with bounce rate and session charts, for weighing whether AI is worth the investment",
   },
   {
     slug: "why-most-freelancers-fail-on-upwork",
@@ -3143,6 +3232,8 @@ const POSTS = [
     time: "11:00 am",
     author: "Asad Farooq",
     img: stock("1556155092-490a1ba16284"),
+    imgAlt:
+      "A freelancer reviewing revenue figures on a laptop, from our guide to why most freelancers fail on Upwork",
   },
   {
     slug: "better-systems-not-more-software",
@@ -3154,6 +3245,8 @@ const POSTS = [
     time: "10:00 am",
     author: "Asad Farooq",
     img: stock("1454165804606-c3d57bc86b40"),
+    imgAlt:
+      "Two people sketching a business system diagram on paper between laptops — better systems, not more software",
   },
   {
     slug: "how-ai-is-changing-modern-branding",
@@ -3164,6 +3257,8 @@ const POSTS = [
     time: "10:15 am",
     author: "Asad Farooq",
     img: stock("1550751827-4bd374c3f58b"),
+    imgAlt:
+      "A glowing circuit board pattern, from our article on how AI is changing modern branding",
   },
   {
     slug: "why-every-business-needs-a-modern-website-in-2026",
@@ -3174,6 +3269,8 @@ const POSTS = [
     time: "9:12 am",
     author: "Asad Farooq",
     img: stock("1499951360447-b19be8fe80f5"),
+    imgAlt:
+      "A desk with a laptop and a monitor showing websites, illustrating why every business needs a modern website",
   },
   {
     slug: "rebrand-vs-refresh-a-founders-decision-framework",
@@ -3184,6 +3281,8 @@ const POSTS = [
     time: "2:40 pm",
     author: "Asad Farooq",
     img: stock("1533750349088-cd871a92f312"),
+    imgAlt:
+      "A desk with a marketing strategy note, branding books and markers, from our rebrand vs refresh decision framework",
   },
   {
     slug: "the-power-of-good-branding-for-business-growth",
@@ -3194,6 +3293,8 @@ const POSTS = [
     time: "9:36 pm",
     author: "Asad Farooq",
     img: stock("1552664730-d307ca884978"),
+    imgAlt:
+      "A branding workshop with sticky notes arranged on a wall, illustrating the power of good branding for business growth",
   },
   {
     slug: "why-modern-brands-need-an-ai-ops-layer",
@@ -3204,6 +3305,8 @@ const POSTS = [
     time: "11:20 am",
     author: "Asad Farooq",
     img: stock("1531403009284-440f080d1e12"),
+    imgAlt:
+      "A hand pinning connected app screens on a workflow board, illustrating the AI ops layer modern brands need",
   },
   {
     slug: "design-systems-for-small-teams",
@@ -3215,6 +3318,8 @@ const POSTS = [
     time: "4:05 pm",
     author: "Asad Farooq",
     img: stock("1581291518857-4e27b48ff24e"),
+    imgAlt:
+      "A hand sketching a website wireframe on paper, from our guide to design systems for small teams",
     related: [
       "why-businesses-need-better-systems",
       "how-ai-is-changing-modern-branding",
@@ -3287,7 +3392,8 @@ const POSTS = [
     updated: "September 27, 2026",
     author: "Pixel2Tech Team",
     img: "/blog/covers/custom-web-app-development-cost.jpg?v=3",
-    imgAlt: "Code editor open on a laptop screen in a dim room",
+    imgAlt:
+      "Code editor open on a laptop screen in a dim room, where a custom web app is being developed",
     related: [
       "website-development-cost",
       "compare-website-development-quotes",
@@ -3305,7 +3411,7 @@ const POSTS = [
     updated: "December 7, 2026",
     author: "Pixel2Tech Team",
     img: "/blog/covers/shopify-store-cost.jpg?v=3",
-    imgAlt: "Person holding a bank card while using a laptop",
+    imgAlt: "Person holding a bank card while using a laptop — paying the costs of a Shopify store",
     related: [
       "shopify-developer-rates",
       "shopify-payment-gateways-us-uk-eu",
@@ -3414,7 +3520,7 @@ const POSTS = [
     updated: "September 27, 2026",
     author: "Pixel2Tech Team",
     img: "/blog/covers/sell-internationally-on-shopify.jpg?v=3",
-    imgAlt: "Container ship loaded with cargo at sea",
+    imgAlt: "Container ship loaded with cargo at sea — selling internationally on Shopify",
     related: [
       "shopify-payment-gateways-us-uk-eu",
       "reduce-shopify-chargebacks-and-fraud",
@@ -3465,7 +3571,8 @@ const POSTS = [
     updated: "September 27, 2026",
     author: "Pixel2Tech Team",
     img: "/blog/covers/reduce-shopify-chargebacks-and-fraud.jpg?v=3",
-    imgAlt: "Person holding a bank card while paying on a laptop",
+    imgAlt:
+      "Person holding a bank card while paying on a laptop — the payments behind Shopify chargebacks and fraud",
     related: [
       "shopify-payment-gateways-us-uk-eu",
       "sell-internationally-on-shopify",
@@ -3537,7 +3644,7 @@ const POSTS = [
     updated: "September 27, 2026",
     author: "Pixel2Tech Team",
     img: "/blog/covers/logo-design-cost.jpg?v=3",
-    imgAlt: "Colored pencils lined up on a white desk",
+    imgAlt: "Colored pencils lined up on a white desk — the sketching stage behind a logo design",
     related: [
       "brand-identity-process-for-startups",
       "brand-guidelines-for-small-business",
@@ -3572,7 +3679,8 @@ const POSTS = [
     time: "1:00 pm",
     author: "Pixel2Tech Team",
     img: "/blog/covers/ugc-ads-for-shopify-brands.jpg?v=2",
-    imgAlt: "Creator filming a product demo on a smartphone mounted on a small tripod",
+    imgAlt:
+      "Creator filming a product demo on a smartphone mounted on a small tripod — a UGC ad for a Shopify brand",
     related: [
       "ad-creative-testing-small-budgets",
       "meta-ads-creative-testing-small-budget",
@@ -3590,7 +3698,8 @@ const POSTS = [
     time: "6:00 pm",
     author: "Pixel2Tech Team",
     img: "/blog/covers/beauty-brand-ad-creative.jpg?v=2",
-    imgAlt: "Close-up of a brow product being applied, framed for a vertical social ad",
+    imgAlt:
+      "Close-up of a brow product being applied, framed for a vertical social ad for a beauty brand",
     related: [
       "ad-creative-testing-small-budgets",
       "meta-ads-creative-testing-small-budget",
@@ -3966,7 +4075,8 @@ const POSTS = [
     updated: "September 27, 2026",
     author: "Pixel2Tech Team",
     img: "/blog/covers/brand-identity-process-for-startups.jpg?v=2",
-    imgAlt: "Logo sketches, color swatches and type samples laid out on a studio desk",
+    imgAlt:
+      "Logo sketches, color swatches and type samples laid out on a studio desk — the brand identity process for a startup",
     related: [
       "brand-guidelines-for-small-business",
       "rebrand-vs-refresh-a-founders-decision-framework",
@@ -4150,7 +4260,8 @@ const POSTS = [
     time: "11:00 am",
     author: "Pixel2Tech Team",
     img: "/blog/covers/gpt-6-vs-claude-opus-5-5-for-business.jpg?v=2",
-    imgAlt: "Small-business owner comparing AI model costs on a laptop dashboard",
+    imgAlt:
+      "Small-business owner comparing AI model costs on a laptop dashboard — GPT-6 vs Claude Opus 5.5",
     related: [
       "ai-chatbot-cost-small-business",
       "is-ai-worth-the-investment",
@@ -4168,7 +4279,7 @@ const POSTS = [
     author: "Pixel2Tech Team",
     img: "/blog/covers/demand-gen-shorts-image-ads-holiday.jpg?v=2",
     imgAlt:
-      "Smartphone held upright showing a full-screen vertical product ad in a short-video feed",
+      "Smartphone held upright showing a full-screen vertical product ad in a short-video feed — a holiday Demand Gen Shorts image ad",
     related: [
       "ugc-ads-for-shopify-brands",
       "shopify-product-video-guide",
@@ -4252,7 +4363,7 @@ assertValidIndex(POSTS);
 // the headless guide already carries Asad's authored biography.
 export const POST_INDEX: readonly PostMeta[] = POSTS.map((post) => ({
   ...post,
-  imgAlt: "imgAlt" in post ? post.imgAlt : `${post.title} - article cover`,
+  imgAlt: post.imgAlt,
   author: post.author.startsWith("Pixel2Tech")
     ? post.slug === "headless-shopify-commerce-guide"
       ? "Asad Farooq"

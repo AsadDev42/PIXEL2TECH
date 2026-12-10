@@ -63,7 +63,7 @@ export function AboutWhySection() {
                 >
                   <MediaImage
                     src={person.img}
-                    alt={person.name}
+                    alt={`Portrait of ${person.name}, ${person.role} at Pixel2Tech`}
                     width={600}
                     height={450}
                     loading="lazy"

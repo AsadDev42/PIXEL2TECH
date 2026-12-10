@@ -520,7 +520,11 @@ function Approach() {
               sizes="(max-width: 640px) 90vw, 520px"
               width={540}
               height={707}
-              alt={portraitPerson ? `Portrait of ${portraitPerson.name}` : ""}
+              alt={
+                portraitPerson
+                  ? `Portrait of ${portraitPerson.name}, ${portraitPerson.role} at Pixel2Tech`
+                  : ""
+              }
               className="h-full w-full object-contain"
             />
           </div>

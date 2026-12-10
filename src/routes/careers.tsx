@@ -110,7 +110,7 @@ function CareersPage() {
                 <li key={person.name} className="min-w-0">
                   <MediaImage
                     src={person.img}
-                    alt={person.name}
+                    alt={`Portrait of ${person.name}, ${person.role} at Pixel2Tech`}
                     loading="lazy"
                     className="aspect-square w-full rounded-2xl bg-muted object-cover object-top"
                   />
