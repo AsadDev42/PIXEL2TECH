@@ -305,6 +305,10 @@ const post: PostBody = {
     { label: "Shopify INP and Core Web Vitals", to: "/blog/shopify-inp-core-web-vitals" },
     { label: "Shopify ADA compliance checklist", to: "/blog/shopify-ada-compliance-checklist" },
     { label: "Video editing and ads", to: "/services/video-editing-and-ads" },
+    { label: "Watch: Creatine — fitness creator routine", to: "/watch/ugc-video-ads/v-1bqsinv" },
+    { label: "Watch: Beauty products and mirror-shot reel", to: "/watch/ugc-video-ads/v-bcmcyu" },
+    { label: "Watch: Travel luggage creator showcase", to: "/watch/ugc-video-ads/v-xft80l" },
+    { label: "Watch: Skincare product demonstration", to: "/watch/ugc-video-ads/v-1afch7k" },
   ],
   cta: {
     title: "Planning a product shoot for your Shopify store?",

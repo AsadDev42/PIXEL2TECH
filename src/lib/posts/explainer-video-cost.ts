@@ -324,6 +324,30 @@ const post: PostBody = {
     { label: "Video editing cost", to: "/blog/video-editing-cost" },
     { label: "Outsource video editing", to: "/outsource-video-editing" },
     { label: "Video editing and ads service", to: "/services/video-editing-and-ads" },
+    {
+      label: "Watch: Chapter-style typography animation",
+      to: "/watch/animated-explainer-videos/v-1cyt3rn",
+    },
+    {
+      label: "Watch: AI workflow and custom-code explainer",
+      to: "/watch/animated-explainer-videos/v-tch70q",
+    },
+    {
+      label: "Watch: Technical product layout animation",
+      to: "/watch/animated-explainer-videos/v-o6puux",
+    },
+    {
+      label: "Watch: AuntyJi — animated title reveal",
+      to: "/watch/animated-explainer-videos/v-mtlkm0",
+    },
+    {
+      label: "Watch: Interactive language-quiz animation",
+      to: "/watch/animated-explainer-videos/v-g8zarw",
+    },
+    {
+      label: "Watch: Digital video and messaging animation",
+      to: "/watch/animated-explainer-videos/v-lxbl6j",
+    },
   ],
   cta: {
     title: "Want a second opinion on an explainer video quote?",

@@ -315,6 +315,22 @@ const post: PostBody = {
     },
     { label: "Explainer video cost", to: "/blog/explainer-video-cost" },
     { label: "How to brief a video editor", to: "/blog/how-to-brief-a-video-editor-first-cut" },
+    {
+      label: "Watch: Travel and protection presenter explainer",
+      to: "/watch/long-form-video-and-podcast-production/v-m2s2ie",
+    },
+    {
+      label: "Watch: Lifestyle portrait and interview film",
+      to: "/watch/long-form-video-and-podcast-production/v-18cmen3",
+    },
+    {
+      label: "Watch: RaisiBase — founder conversation",
+      to: "/watch/long-form-video-and-podcast-production/v-xsaay8",
+    },
+    {
+      label: "Watch: Creative workflow interview",
+      to: "/watch/long-form-video-and-podcast-production/v-17lmmq1",
+    },
   ],
   cta: {
     title: "Want a second opinion on a podcast editing quote?",

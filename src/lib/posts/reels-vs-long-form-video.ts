@@ -119,6 +119,22 @@ const post = {
       label: "Podcast-to-short-form workflow",
       to: "/blog/podcast-to-short-form-video-workflow",
     },
+    {
+      label: "Watch: dnate — logo-led introduction",
+      to: "/watch/long-form-video-and-podcast-production/v-1ag32qq",
+    },
+    {
+      label: "Watch: Presenter-led interview in a home setting",
+      to: "/watch/long-form-video-and-podcast-production/v-od5dhn",
+    },
+    {
+      label: "Watch: Social-feed storytelling edit",
+      to: "/watch/long-form-video-and-podcast-production/v-tiwpng",
+    },
+    {
+      label: "Watch: Event and venue highlight film",
+      to: "/watch/long-form-video-and-podcast-production/v-qi4t7p",
+    },
   ],
   cta: {
     title: "Plan short and long videos as one useful series",

@@ -362,6 +362,22 @@ const post: PostBody = {
     { label: "White-label creative for agencies", to: "/blog/white-label-creative-for-agencies" },
     { label: "Video editing and ads service", to: "/services/video-editing-and-ads" },
     { label: "Pricing", to: "/pricing" },
+    {
+      label: "Watch: Which brow shape is your favourite?",
+      to: "/watch/madluvv-social-media-meta-ads/v-66pwh3",
+    },
+    {
+      label: "Watch: Bride on the grand staircase",
+      to: "/watch/wedding-video-and-reel-editing/v-1ro3wem",
+    },
+    {
+      label: "Watch: Bridal gown walk in the garden",
+      to: "/watch/wedding-video-and-reel-editing/v-1tiuajb",
+    },
+    {
+      label: "Watch: Bridal portrait film in window light",
+      to: "/watch/wedding-video-and-reel-editing/v-1qb616w",
+    },
   ],
   cta: {
     title: "Test an outside editor on your own footage",

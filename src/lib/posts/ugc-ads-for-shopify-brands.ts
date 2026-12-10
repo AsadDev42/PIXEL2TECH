@@ -260,6 +260,19 @@ const post: PostBody = {
     { label: "Shopify product video guide", to: "/blog/shopify-product-video-guide" },
     { label: "White label creative for agencies", to: "/blog/white-label-creative-for-agencies" },
     { label: "Video editing and ads", to: "/services/video-editing-and-ads" },
+    { label: "Watch: NO PRO — creator product unboxing", to: "/watch/ugc-video-ads/v-1kphtsk" },
+    {
+      label: "Watch: Biotin gummies — close-up product demonstration",
+      to: "/watch/ugc-video-ads/v-zpzksy",
+    },
+    {
+      label: "Watch: Puotrata — product and lifestyle close-ups",
+      to: "/watch/ugc-video-ads/v-1cx5ztt",
+    },
+    {
+      label: "Watch: Vital Proteins — packaging-led product reel",
+      to: "/watch/ugc-video-ads/v-162g898",
+    },
   ],
   cta: {
     title: "Sitting on raw creator footage you haven't used?",

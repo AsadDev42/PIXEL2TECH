@@ -56,6 +56,27 @@ const post = {
       label: "One Video, Multiple Formats: A Deliverables Brief",
       to: "/blog/video-deliverables-aspect-ratio-brief",
     },
+    {
+      label: "Watch: Couple portraits by a white colonnade",
+      to: "/watch/wedding-video-and-reel-editing/v-zy68zm",
+    },
+    {
+      label: "Watch: Mehndi and wedding day highlights",
+      to: "/watch/wedding-video-and-reel-editing/v-11mk49d",
+    },
+    {
+      label: "Watch: Couple portraits under hall lights",
+      to: "/watch/wedding-video-and-reel-editing/v-114tkgg",
+    },
+    {
+      label: "Watch: Couple walk through the park",
+      to: "/watch/wedding-video-and-reel-editing/v-yjgpof",
+    },
+    { label: "Watch: Church wedding film", to: "/watch/wedding-video-and-reel-editing/v-bkv8ra" },
+    {
+      label: "Watch: Bridal portraits at a heritage palace",
+      to: "/watch/wedding-video-and-reel-editing/v-mtyh8l",
+    },
   ],
   cta: {
     title: "Get fewer rounds on your next video",

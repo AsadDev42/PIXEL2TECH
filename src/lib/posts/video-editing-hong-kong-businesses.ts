@@ -264,6 +264,26 @@ const post: PostBody = {
     },
     { label: "How to outsource video editing", to: "/blog/how-to-outsource-video-editing" },
     { label: "Pricing", to: "/pricing" },
+    {
+      label: "Watch: YouTube strategy with illustrated presenter",
+      to: "/watch/cash-cow-youtube-videos/v-rm35ct",
+    },
+    {
+      label: "Watch: New-channel launch motion graphics",
+      to: "/watch/cash-cow-youtube-videos/v-1dyb03s",
+    },
+    {
+      label: "Watch: Strategy-led kinetic typography explainer",
+      to: "/watch/cash-cow-youtube-videos/v-19gkqs7",
+    },
+    {
+      label: "Watch: Narrated book and research montage",
+      to: "/watch/cash-cow-youtube-videos/v-138y3p6",
+    },
+    {
+      label: "Watch: Finance narration with supporting B-roll",
+      to: "/watch/cash-cow-youtube-videos/v-yvgjzd",
+    },
   ],
   cta: {
     title: "Get one video ready for every platform",

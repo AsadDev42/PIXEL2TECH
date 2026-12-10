@@ -49,6 +49,19 @@ const post = {
       label: "Before and After Videos: A Simple Format That Sells Service Work",
       to: "/blog/before-after-videos-sell-service-work",
     },
+    {
+      label: "Watch: Fashion collection reel with desktop-folder graphics",
+      to: "/watch/ugc-video-ads/v-2hvbks",
+    },
+    {
+      label: "Watch: Fashion storefront and creator composite",
+      to: "/watch/ugc-video-ads/v-e9p25t",
+    },
+    { label: "Watch: Yellow-blazer outfit showcase", to: "/watch/ugc-video-ads/v-jf1oo2" },
+    {
+      label: "Watch: Save the Date — event announcement reel",
+      to: "/watch/ugc-video-ads/v-hbl0kf",
+    },
   ],
   cta: {
     title: "Film the video your next customer needs first",

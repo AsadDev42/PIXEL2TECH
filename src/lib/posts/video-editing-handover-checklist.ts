@@ -116,6 +116,30 @@ const post: PostBody = {
       label: "Long-form and podcast work",
       to: "/portfolio/long-form-video-and-podcast-production",
     },
+    {
+      label: "Watch: Interior and property walkthrough",
+      to: "/watch/long-form-video-editing/v-1w1pwnl",
+    },
+    {
+      label: "Watch: Mureka AI — product-led video edit",
+      to: "/watch/long-form-video-editing/v-1udc1du",
+    },
+    {
+      label: "Watch: Home-studio presenter explainer",
+      to: "/watch/long-form-video-editing/v-1symi2n",
+    },
+    {
+      label: "Watch: Portrait-led biographical edit",
+      to: "/watch/long-form-video-editing/v-1vjzcuo",
+    },
+    {
+      label: "Watch: Document-led commentary with text highlights",
+      to: "/watch/long-form-video-editing/v-1h949mt",
+    },
+    {
+      label: "Watch: Workplace montage with kinetic typography",
+      to: "/watch/animated-explainer-videos/v-1hbc6w7",
+    },
   ],
   cta: {
     title: "Finish with files your team can use.",

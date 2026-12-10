@@ -41,13 +41,38 @@
       "label": "Servicios de redes sociales y correo electrónico",
       "to": "/services/social-media-and-email"
     },
-    { "label": "Costo de gestión de Google Ads", "to": "/blog/google-ads-management-cost" },
+    {
+      "label": "Costo de gestión de Google Ads",
+      "to": "/blog/google-ads-management-cost"
+    },
     {
       "label": "Costo de gestión de anuncios de Facebook",
       "to": "/blog/facebook-ads-management-cost"
     },
-    { "label": "Costo de gestión de redes sociales", "to": "/blog/social-media-management-cost" },
-    { "label": "Costo de SEO", "to": "/blog/seo-cost" }
+    {
+      "label": "Costo de gestión de redes sociales",
+      "to": "/blog/social-media-management-cost"
+    },
+    {
+      "label": "Costo de SEO",
+      "to": "/blog/seo-cost"
+    },
+    {
+      "label": "Ver: Creator-led lifestyle ad with bold captions",
+      "to": "/watch/performance-marketing-video-ads/v-11hfp1y"
+    },
+    {
+      "label": "Ver: Photo-editing app demonstration",
+      "to": "/watch/performance-marketing-video-ads/v-1og15z3"
+    },
+    {
+      "label": "Ver: Footwear creator product review",
+      "to": "/watch/performance-marketing-video-ads/v-1r1e0r4"
+    },
+    {
+      "label": "Ver: Infinity — fitness creator demonstration",
+      "to": "/watch/performance-marketing-video-ads/v-1rj4kk1"
+    }
   ],
   "intro": "Los anuncios de LinkedIn cuestan unos 9–14 $ por clic y más de 200 $ por cliente potencial en 2026. Referencias de CPC, CPM y coste por cliente potencial por fuente, audiencia y objetivo, además de presupuestos mensuales calculados.",
   "keyTakeaways": [
@@ -424,6 +449,6 @@
     }
   ],
   "title": "Costo de los anuncios de LinkedIn: referencias de CPC, CPM y coste por cliente potencial (2026)",
-  "translatedAt": "2026-12-09",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

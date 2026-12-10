@@ -50,6 +50,13 @@ const post = {
       label: "How to Brief a Video Editor So the First Cut Is Close to Final",
       to: "/blog/how-to-brief-a-video-editor-first-cut",
     },
+    { label: "Watch: Magazine-led creator reveal", to: "/watch/ugc-video-ads/v-6r8wvk" },
+    { label: "Watch: Outdoor drink creator story", to: "/watch/ugc-video-ads/v-1yi7h45" },
+    {
+      label: "Watch: Skincare routine with floating product graphics",
+      to: "/watch/ugc-video-ads/v-1u2uqeu",
+    },
+    { label: "Watch: Skincare lineup creator reel", to: "/watch/ugc-video-ads/v-1fk57ab" },
   ],
   cta: {
     title: "Turn one afternoon into a testimonial that sells",

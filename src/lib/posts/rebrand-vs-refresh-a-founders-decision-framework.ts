@@ -44,6 +44,27 @@ const post: PostBody = {
       body: ["Choose the smallest change that unlocks the next stage of growth."],
     },
   ],
+  internalLinks: [
+    { label: "Branding and design", to: "/services/branding-and-design" },
+    { label: "See our work", to: "/portfolio" },
+    { label: "Discuss your project", to: "/contact" },
+    {
+      label: "Watch: Thinking Out Loud — kinetic typography opening",
+      to: "/watch/vip-talking-head-videos/v-kfvul0",
+    },
+    {
+      label: "Watch: Personal introduction with word-by-word captions",
+      to: "/watch/vip-talking-head-videos/v-1fc3bex",
+    },
+    {
+      label: "Watch: The algorithm — creator talking-head edit",
+      to: "/watch/vip-talking-head-videos/v-1la28ey",
+    },
+    {
+      label: "Watch: Warm studio presenter with subtitles",
+      to: "/watch/vip-talking-head-videos/v-1kgx2ev",
+    },
+  ],
 };
 
 export default post;

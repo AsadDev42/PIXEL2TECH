@@ -103,6 +103,30 @@ const post: PostBody = {
   internalLinks: [
     { label: "Animated explainer examples", to: "/portfolio/animated-explainer-videos" },
     { label: "Video editing and ads", to: "/services/video-editing-and-ads" },
+    {
+      label: "Watch: Couple portraits at a painted palace",
+      to: "/watch/wedding-video-and-reel-editing/v-987xmc",
+    },
+    {
+      label: "Watch: Wedding night celebration reel",
+      to: "/watch/wedding-video-and-reel-editing/v-3vw7er",
+    },
+    {
+      label: "Watch: Baraat arrival with petals",
+      to: "/watch/wedding-video-and-reel-editing/v-11vwlvr",
+    },
+    {
+      label: "Watch: Couple portraits in a red courtyard",
+      to: "/watch/wedding-video-and-reel-editing/v-196mm0",
+    },
+    {
+      label: "Watch: Nikah and couple moments film",
+      to: "/watch/wedding-video-and-reel-editing/v-1vpb6ml",
+    },
+    {
+      label: "Watch: Couple shoot at a sandstone fort",
+      to: "/watch/wedding-video-and-reel-editing/v-p72l6m",
+    },
   ],
   cta: {
     title: "Make the idea easier to understand.",

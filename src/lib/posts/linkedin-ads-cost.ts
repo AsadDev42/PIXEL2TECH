@@ -396,6 +396,22 @@ const post: PostBody = {
     { label: "Facebook ads management cost", to: "/blog/facebook-ads-management-cost" },
     { label: "Social media management cost", to: "/blog/social-media-management-cost" },
     { label: "SEO cost", to: "/blog/seo-cost" },
+    {
+      label: "Watch: Creator-led lifestyle ad with bold captions",
+      to: "/watch/performance-marketing-video-ads/v-11hfp1y",
+    },
+    {
+      label: "Watch: Photo-editing app demonstration",
+      to: "/watch/performance-marketing-video-ads/v-1og15z3",
+    },
+    {
+      label: "Watch: Footwear creator product review",
+      to: "/watch/performance-marketing-video-ads/v-1r1e0r4",
+    },
+    {
+      label: "Watch: Infinity — fitness creator demonstration",
+      to: "/watch/performance-marketing-video-ads/v-1rj4kk1",
+    },
   ],
   cta: {
     title: "Want a second opinion on a LinkedIn ads quote?",

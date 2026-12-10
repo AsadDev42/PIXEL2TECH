@@ -136,6 +136,22 @@ const post = {
       label: "UGC advertising workflow",
       to: "/blog/ugc-ads-for-shopify-brands",
     },
+    {
+      label: "Watch: Social housing interview excerpt",
+      to: "/watch/short-form-social-media-videos/v-11fhhad",
+    },
+    {
+      label: "Watch: Insurance-agent talking-head clip",
+      to: "/watch/short-form-social-media-videos/v-1fqcki8",
+    },
+    {
+      label: "Watch: Surgery discussion podcast excerpt",
+      to: "/watch/short-form-social-media-videos/v-1d4zpq7",
+    },
+    {
+      label: "Watch: ShipNetwork — presenter-led social clip",
+      to: "/watch/short-form-social-media-videos/v-1ns730a",
+    },
   ],
   cta: {
     title: "Plan a useful short-form content series",

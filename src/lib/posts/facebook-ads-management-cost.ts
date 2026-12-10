@@ -373,6 +373,19 @@ const post: PostBody = {
     { label: "Social media management cost", to: "/blog/social-media-management-cost" },
     { label: "Landing page design cost", to: "/blog/landing-page-design-cost" },
     { label: "SEO cost (global guide)", to: "/blog/seo-cost" },
+    {
+      label: "Watch: Creator review: new favourite eyebrow product",
+      to: "/watch/madluvv-social-media-meta-ads/v-1cxuhg8",
+    },
+    { label: "Watch: Mother&apos;s Day PSA", to: "/watch/madluvv-social-media-meta-ads/v-1oqgmow" },
+    {
+      label: "Watch: Beach day approved: waterproof brows",
+      to: "/watch/madluvv-social-media-meta-ads/v-12sit4m",
+    },
+    {
+      label: "Watch: Brow Stamp Kit: easier than you expect",
+      to: "/watch/madluvv-social-media-meta-ads/v-q7xa6r",
+    },
   ],
   cta: {
     title: "Want a second opinion on a Facebook ads quote?",

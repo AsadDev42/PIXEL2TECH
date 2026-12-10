@@ -252,6 +252,23 @@ const post: PostBody = {
     },
     { label: "Pricing", to: "/pricing" },
     { label: "Contact", to: "/contact" },
+    {
+      label: "Watch: Faceless automation — narrated motion edit",
+      to: "/watch/cash-cow-youtube-videos/v-ss7rdc",
+    },
+    {
+      label: "Watch: Business commentary with kinetic captions",
+      to: "/watch/cash-cow-youtube-videos/v-ehco5h",
+    },
+    {
+      label: "Watch: Marketing problem — illustrated vertical edit",
+      to: "/watch/cash-cow-youtube-videos/v-389fo6",
+    },
+    { label: "Watch: Money-themed finance montage", to: "/watch/cash-cow-youtube-videos/v-ccd8ff" },
+    {
+      label: "Watch: Evening event and gathering film",
+      to: "/watch/long-form-video-editing/v-1k9w62k",
+    },
   ],
   cta: {
     title: "Price one YouTube video and its Shorts",

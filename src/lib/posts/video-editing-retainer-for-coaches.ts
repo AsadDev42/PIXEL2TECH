@@ -290,6 +290,30 @@ const post: PostBody = {
     },
     { label: "Video editing and ads", to: "/services/video-editing-and-ads" },
     { label: "Social media and email", to: "/services/social-media-and-email" },
+    {
+      label: "Watch: Handheld-microphone presenter clip",
+      to: "/watch/vip-talking-head-videos/v-1uexrjc",
+    },
+    {
+      label: "Watch: Communicating your value — business interview",
+      to: "/watch/vip-talking-head-videos/v-18rh1kt",
+    },
+    {
+      label: "Watch: ChatGPT mistakes — presenter-led explainer",
+      to: "/watch/vip-talking-head-videos/v-1vrvmr2",
+    },
+    {
+      label: "Watch: Desk-side presenter conversation",
+      to: "/watch/vip-talking-head-videos/v-w3m26j",
+    },
+    {
+      label: "Watch: Chat-themed gradient typography",
+      to: "/watch/animated-explainer-videos/v-xlusbi",
+    },
+    {
+      label: "Watch: Character-led illustrated explainer",
+      to: "/watch/animated-explainer-videos/v-i8oa99",
+    },
   ],
   cta: {
     title: "Comparing editing retainer quotes?",

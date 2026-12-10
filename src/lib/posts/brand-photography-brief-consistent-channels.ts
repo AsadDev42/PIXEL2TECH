@@ -53,6 +53,22 @@ const post = {
       label: "Colour and Type Choices That Make a Small Brand Look Established",
       to: "/blog/colour-type-choices-small-brand-look-established",
     },
+    {
+      label: "Watch: Revenue graphics and animated figures",
+      to: "/watch/cash-cow-youtube-videos/v-hi4kl8",
+    },
+    {
+      label: "Watch: Online-business commentary and screen montage",
+      to: "/watch/cash-cow-youtube-videos/v-t9yb69",
+    },
+    {
+      label: "Watch: YouTube channel research walkthrough",
+      to: "/watch/cash-cow-youtube-videos/v-rlkfwi",
+    },
+    {
+      label: "Watch: Tube Grow — illustrated presenter animation",
+      to: "/watch/cash-cow-youtube-videos/v-17qdu53",
+    },
   ],
   cta: {
     title: "Make every channel look like one business",

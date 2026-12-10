@@ -283,6 +283,15 @@ const post: PostBody = {
     { label: "How to brief a video editor", to: "/blog/how-to-brief-a-video-editor-first-cut" },
     { label: "Video editing handover checklist", to: "/blog/video-editing-handover-checklist" },
     { label: "Pricing", to: "/pricing" },
+    { label: "Watch: Couple walk at sunset", to: "/watch/wedding-video-and-reel-editing/v-ree5rn" },
+    {
+      label: "Watch: Couple portraits in the garden",
+      to: "/watch/wedding-video-and-reel-editing/v-wn78bo",
+    },
+    {
+      label: "Watch: Wedding party portraits",
+      to: "/watch/wedding-video-and-reel-editing/v-8ra9uh",
+    },
   ],
   cta: {
     title: "Need steady edits for your brand?",

@@ -73,7 +73,11 @@
         "caption": "Bedingungen für Nutzungsrechte, die Sie schriftlich vereinbaren sollten, bevor ein UGC-Video als Anzeige läuft",
         "headers": ["Bedingung", "Was Sie festlegen", "Warum es wichtig ist"],
         "rows": [
-          ["Art der Nutzung", "Organische Reposts, bezahlte Anzeigen oder beides", "Bezahlte Nutzung kostet meist mehr"],
+          [
+            "Art der Nutzung",
+            "Organische Reposts, bezahlte Anzeigen oder beides",
+            "Bezahlte Nutzung kostet meist mehr"
+          ],
           [
             "Plattformen",
             "Meta, TikTok, YouTube, E-Mail, Produktseiten",
@@ -131,7 +135,12 @@
         "caption": "Eine Start-Matrix für den Schnitt aus einem Creator-Dreh (zur Veranschaulichung)",
         "headers": ["Hook", "Hauptteil", "Call to Action", "Einsatz"],
         "rows": [
-          ["Ergebnis zuerst (die Einstellung mit dem Ergebnis)", "Kurze Demo", "Zum Produkt", "Kalte Zielgruppen"],
+          [
+            "Ergebnis zuerst (die Einstellung mit dem Ergebnis)",
+            "Kurze Demo",
+            "Zum Produkt",
+            "Kalte Zielgruppen"
+          ],
           [
             "Frage nach dem Problem",
             "Demo plus ein Grund, es zu glauben",
@@ -219,10 +228,38 @@
       "label": "Werbemittel testen mit kleinem Budget",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "Werbemittel für Beauty-Marken", "to": "/blog/beauty-brand-ad-creative" },
-    { "label": "Leitfaden zu Produktvideos in Shopify", "to": "/blog/shopify-product-video-guide" },
-    { "label": "White-Label-Kreativarbeit für Agenturen", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "Videoschnitt & Anzeigen", "to": "/services/video-editing-and-ads" }
+    {
+      "label": "Werbemittel für Beauty-Marken",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    {
+      "label": "Leitfaden zu Produktvideos in Shopify",
+      "to": "/blog/shopify-product-video-guide"
+    },
+    {
+      "label": "White-Label-Kreativarbeit für Agenturen",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Videoschnitt & Anzeigen",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Ansehen: NO PRO — creator product unboxing",
+      "to": "/watch/ugc-video-ads/v-1kphtsk"
+    },
+    {
+      "label": "Ansehen: Biotin gummies — close-up product demonstration",
+      "to": "/watch/ugc-video-ads/v-zpzksy"
+    },
+    {
+      "label": "Ansehen: Puotrata — product and lifestyle close-ups",
+      "to": "/watch/ugc-video-ads/v-1cx5ztt"
+    },
+    {
+      "label": "Ansehen: Vital Proteins — packaging-led product reel",
+      "to": "/watch/ugc-video-ads/v-162g898"
+    }
   ],
   "sources": [
     {
@@ -254,5 +291,5 @@
     "title": "Sie haben ungenutztes Rohmaterial von Creatorn?",
     "body": "Schicken Sie es uns. Wir schneiden daraus eine Hook-Rolle und ein erstes Paket testfertiger Anzeigen, passend für Reels, Stories und TikTok, mit Untertiteln und berücksichtigten Safe Zones."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

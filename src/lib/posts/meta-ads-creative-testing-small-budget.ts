@@ -297,6 +297,19 @@ const post: PostBody = {
     { label: "Shopify product video guide", to: "/blog/shopify-product-video-guide" },
     { label: "White label creative for agencies", to: "/blog/white-label-creative-for-agencies" },
     { label: "Video editing and ads", to: "/services/video-editing-and-ads" },
+    { label: "Watch: Brow Stamp ASMR moment", to: "/watch/madluvv-social-media-meta-ads/v-ffhau6" },
+    {
+      label: "Watch: Celebrating Social Media Day with the community",
+      to: "/watch/madluvv-social-media-meta-ads/v-1qrv97m",
+    },
+    {
+      label: "Watch: The life-changing eyeliner hack",
+      to: "/watch/madluvv-social-media-meta-ads/v-13gja32",
+    },
+    {
+      label: "Watch: How to actually romanticise your life",
+      to: "/watch/madluvv-social-media-meta-ads/v-rlrmai",
+    },
   ],
   cta: {
     title: "Want a second pair of eyes on your ad tests?",

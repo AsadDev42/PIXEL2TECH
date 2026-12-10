@@ -224,6 +224,14 @@ const post: PostBody = {
     { label: "Video editing handover checklist", to: "/blog/video-editing-handover-checklist" },
     { label: "Pricing", to: "/pricing" },
     { label: "Contact", to: "/contact" },
+    {
+      label: "Watch: Graph and data-interface motion sequence",
+      to: "/watch/cash-cow-youtube-videos/v-3ak5ys",
+    },
+    {
+      label: "Watch: Currency montage with finance narration",
+      to: "/watch/cash-cow-youtube-videos/v-4yvtmr",
+    },
   ],
   sources: [
     {

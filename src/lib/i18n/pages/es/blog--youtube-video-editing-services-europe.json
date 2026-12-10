@@ -186,8 +186,14 @@
     }
   ],
   "internalLinks": [
-    { "label": "Servicios de edición de vídeo externalizada", "to": "/outsource-video-editing" },
-    { "label": "Servicio de edición de vídeo y anuncios", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "Servicios de edición de vídeo externalizada",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "Servicio de edición de vídeo y anuncios",
+      "to": "/services/video-editing-and-ads"
+    },
     {
       "label": "Del pódcast a los vídeos cortos: flujo de trabajo",
       "to": "/blog/podcast-to-short-form-video-workflow"
@@ -196,8 +202,34 @@
       "label": "Cómo elegir música para vídeos de servicios",
       "to": "/blog/choose-music-service-video-copyright"
     },
-    { "label": "Precios", "to": "/pricing" },
-    { "label": "Contacto", "to": "/contact" }
+    {
+      "label": "Precios",
+      "to": "/pricing"
+    },
+    {
+      "label": "Contacto",
+      "to": "/contact"
+    },
+    {
+      "label": "Ver: Faceless automation — narrated motion edit",
+      "to": "/watch/cash-cow-youtube-videos/v-ss7rdc"
+    },
+    {
+      "label": "Ver: Business commentary with kinetic captions",
+      "to": "/watch/cash-cow-youtube-videos/v-ehco5h"
+    },
+    {
+      "label": "Ver: Marketing problem — illustrated vertical edit",
+      "to": "/watch/cash-cow-youtube-videos/v-389fo6"
+    },
+    {
+      "label": "Ver: Money-themed finance montage",
+      "to": "/watch/cash-cow-youtube-videos/v-ccd8ff"
+    },
+    {
+      "label": "Ver: Evening event and gathering film",
+      "to": "/watch/long-form-video-editing/v-1k9w62k"
+    }
   ],
   "sources": [
     {
@@ -245,5 +277,5 @@
     "title": "Pide presupuesto para un vídeo de YouTube y sus Shorts",
     "body": "Envíanos una grabación en bruto y dinos qué archivos quieres recibir. Te presupuestaremos la edición del vídeo largo, los Shorts, la miniatura, los capítulos y los archivos de subtítulos, y acordaremos el plazo de entrega en tu zona horaria antes de empezar."
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

@@ -208,6 +208,14 @@ const post: PostBody = {
       to: "/blog/meta-ads-creative-testing-small-budget",
     },
     { label: "Pricing", to: "/pricing" },
+    {
+      label: "Watch: Shower-routine creator product story",
+      to: "/watch/performance-marketing-video-ads/v-53pnf2",
+    },
+    {
+      label: "Watch: KUDA — illustrated brand storytelling",
+      to: "/watch/performance-marketing-video-ads/v-gjsa5s",
+    },
   ],
   cta: {
     title: "Plan one ad master for every European market",

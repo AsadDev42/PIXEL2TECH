@@ -33,7 +33,10 @@
       "label": "Service für Videobearbeitung und Werbung",
       "to": "/services/video-editing-and-ads"
     },
-    { "label": "Videobearbeitung auslagern – Dienstleistungen", "to": "/outsource-video-editing" },
+    {
+      "label": "Videobearbeitung auslagern – Dienstleistungen",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "Untertitel und Captions für Werbung",
       "to": "/blog/subtitles-captions-ads-watch-time"
@@ -42,8 +45,34 @@
       "label": "Wie man einen Video-Editor brieft",
       "to": "/blog/how-to-brief-a-video-editor-first-cut"
     },
-    { "label": "Wie man Videobearbeitung auslagert", "to": "/blog/how-to-outsource-video-editing" },
-    { "label": "Preise", "to": "/pricing" }
+    {
+      "label": "Wie man Videobearbeitung auslagert",
+      "to": "/blog/how-to-outsource-video-editing"
+    },
+    {
+      "label": "Preise",
+      "to": "/pricing"
+    },
+    {
+      "label": "Ansehen: YouTube strategy with illustrated presenter",
+      "to": "/watch/cash-cow-youtube-videos/v-rm35ct"
+    },
+    {
+      "label": "Ansehen: New-channel launch motion graphics",
+      "to": "/watch/cash-cow-youtube-videos/v-1dyb03s"
+    },
+    {
+      "label": "Ansehen: Strategy-led kinetic typography explainer",
+      "to": "/watch/cash-cow-youtube-videos/v-19gkqs7"
+    },
+    {
+      "label": "Ansehen: Narrated book and research montage",
+      "to": "/watch/cash-cow-youtube-videos/v-138y3p6"
+    },
+    {
+      "label": "Ansehen: Finance narration with supporting B-roll",
+      "to": "/watch/cash-cow-youtube-videos/v-yvgjzd"
+    }
   ],
   "intro": "Wie Unternehmen in Hongkong die Untertitelsprache wählen, chinesische und englische Zeilen anordnen und Reels-, Shorts- und LinkedIn-Versionen exportieren.",
   "keyTakeaways": [
@@ -268,6 +297,6 @@
     }
   ],
   "title": "Videobearbeitung Hongkong: Zweisprachige Untertitel und Formate",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

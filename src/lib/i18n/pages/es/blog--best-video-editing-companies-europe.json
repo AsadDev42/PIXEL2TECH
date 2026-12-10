@@ -265,8 +265,14 @@
     }
   ],
   "internalLinks": [
-    { "label": "Servicios de edición de vídeo externalizada", "to": "/outsource-video-editing" },
-    { "label": "Servicio de edición de vídeo y anuncios", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "Servicios de edición de vídeo externalizada",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "Servicio de edición de vídeo y anuncios",
+      "to": "/services/video-editing-and-ads"
+    },
     {
       "label": "Cómo externalizar la edición de vídeo",
       "to": "/blog/how-to-outsource-video-editing"
@@ -279,19 +285,52 @@
       "label": "Lista de comprobación para la entrega de la edición de vídeo",
       "to": "/blog/video-editing-handover-checklist"
     },
-    { "label": "Precios", "to": "/pricing" }
+    {
+      "label": "Precios",
+      "to": "/pricing"
+    },
+    {
+      "label": "Ver: Couple walk at sunset",
+      "to": "/watch/wedding-video-and-reel-editing/v-ree5rn"
+    },
+    {
+      "label": "Ver: Couple portraits in the garden",
+      "to": "/watch/wedding-video-and-reel-editing/v-wn78bo"
+    },
+    {
+      "label": "Ver: Wedding party portraits",
+      "to": "/watch/wedding-video-and-reel-editing/v-8ra9uh"
+    }
   ],
   "sources": [
-    { "label": "Final Cut: web oficial", "href": "https://www.finalcut-edit.com/" },
-    { "label": "Trim Editing: página de contacto", "href": "https://www.trimediting.com/contact" },
+    {
+      "label": "Final Cut: web oficial",
+      "href": "https://www.finalcut-edit.com/"
+    },
+    {
+      "label": "Trim Editing: página de contacto",
+      "href": "https://www.trimediting.com/contact"
+    },
     {
       "label": "Stitch Editing: página de contacto",
       "href": "https://www.stitchediting.tv/contact"
     },
-    { "label": "Screen Scene: página de contacto", "href": "https://www.screenscene.ie/contact" },
-    { "label": "Chimney: página de contacto", "href": "https://www.chimney.se/contact" },
-    { "label": "Ambassadors: página de presentación", "href": "https://www.ambassadors.com/about" },
-    { "label": "Pirates 'n Paradise: web oficial", "href": "https://www.piratesnparadise.de/" },
+    {
+      "label": "Screen Scene: página de contacto",
+      "href": "https://www.screenscene.ie/contact"
+    },
+    {
+      "label": "Chimney: página de contacto",
+      "href": "https://www.chimney.se/contact"
+    },
+    {
+      "label": "Ambassadors: página de presentación",
+      "href": "https://www.ambassadors.com/about"
+    },
+    {
+      "label": "Pirates 'n Paradise: web oficial",
+      "href": "https://www.piratesnparadise.de/"
+    },
     {
       "label": "UK Intellectual Property Office: Ownership of copyright works",
       "href": "https://www.gov.uk/guidance/ownership-of-copyright-works"
@@ -301,5 +340,5 @@
     "title": "¿Necesitas ediciones constantes para tu marca?",
     "body": "Envíanos el material de un vídeo y tu manual de marca. Te presupuestaremos una edición de prueba de pago, acordaremos las rondas de revisión y el plazo de entrega en tu zona horaria, y te devolveremos el archivo del proyecto junto con el montaje terminado."
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

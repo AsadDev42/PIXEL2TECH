@@ -109,6 +109,18 @@ const post: PostBody = {
     { label: "Explore video editing work", to: "/portfolio?category=video-editing" },
     { label: "Creative production services", to: "/services" },
     { label: "Discuss your podcast footage", to: "/contact" },
+    {
+      label: "Watch: Presenter update with supporting graphics",
+      to: "/watch/short-form-social-media-videos/v-1jenbop",
+    },
+    {
+      label: "Watch: Outdoor community storytelling reel",
+      to: "/watch/short-form-social-media-videos/v-1mr9t7d",
+    },
+    {
+      label: "Watch: Studio presenter conversation",
+      to: "/watch/long-form-video-and-podcast-production/v-1djljq2",
+    },
   ],
   sources: [
     {

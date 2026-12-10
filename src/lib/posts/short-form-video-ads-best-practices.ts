@@ -60,6 +60,22 @@ const post = {
       label: "One Video, Multiple Formats: A Deliverables Brief",
       to: "/blog/video-deliverables-aspect-ratio-brief",
     },
+    {
+      label: "Watch: Konnected Minds — captioned podcast highlight",
+      to: "/watch/short-form-social-media-videos/v-1g834b5",
+    },
+    {
+      label: "Watch: Seated presenter with highlighted captions",
+      to: "/watch/short-form-social-media-videos/v-14g9dq4",
+    },
+    {
+      label: "Watch: Leadership and development interview clip",
+      to: "/watch/short-form-social-media-videos/v-zai1kb",
+    },
+    {
+      label: "Watch: Healthcare career interview highlight",
+      to: "/watch/short-form-social-media-videos/v-q6e8t2",
+    },
   ],
   sources: [
     {

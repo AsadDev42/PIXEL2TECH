@@ -32,6 +32,14 @@ const post: PostBody = {
     { label: "SEO and search growth", to: "/services/seo-and-search-growth" },
     { label: "Our Work", to: "/portfolio" },
     { label: "Contact", to: "/contact" },
+    {
+      label: "Watch: The one question — caption-led talking head",
+      to: "/watch/vip-talking-head-videos/v-119decc",
+    },
+    {
+      label: "Watch: Studio microphone conversation highlight",
+      to: "/watch/vip-talking-head-videos/v-1tx8se2",
+    },
   ],
   metaTitle: "Headless Shopify Development: Costs, SEO and Migration",
   metaDescription:

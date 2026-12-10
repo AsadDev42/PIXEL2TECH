@@ -237,6 +237,11 @@ const post: PostBody = {
     },
     { label: "How to outsource video editing", to: "/blog/how-to-outsource-video-editing" },
     { label: "Contact", to: "/contact" },
+    {
+      label: "Watch: Portable blender creator demonstration",
+      to: "/watch/ugc-video-ads/v-1wih4nj",
+    },
+    { label: "Watch: Power tool product demonstration", to: "/watch/ugc-video-ads/v-1j5y4i2" },
   ],
   cta: {
     title: "Turn one Japanese corporate video into a global set",

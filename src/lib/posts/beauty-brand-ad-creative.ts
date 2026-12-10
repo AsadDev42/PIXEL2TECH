@@ -267,6 +267,22 @@ const post: PostBody = {
       to: "/blog/klaviyo-flows-not-triggering-shopify",
     },
     { label: "Video editing and ads", to: "/services/video-editing-and-ads" },
+    {
+      label: "Watch: Simple brow routine with Laminate Me gel",
+      to: "/watch/madluvv-social-media-meta-ads/v-w4e2zm",
+    },
+    {
+      label: "Watch: Set Me Setting Spray for melting makeup",
+      to: "/watch/madluvv-social-media-meta-ads/v-109zujh",
+    },
+    {
+      label: "Watch: The science behind perfectly shaped brows",
+      to: "/watch/madluvv-social-media-meta-ads/v-w81a9l",
+    },
+    {
+      label: "Watch: Clean stencil, clean brows",
+      to: "/watch/madluvv-social-media-meta-ads/v-160jlml",
+    },
   ],
   cta: {
     title: "Not sure your beauty ads would pass review?",

@@ -244,6 +244,22 @@ const post: PostBody = {
     },
     { label: "Video editing handover checklist", to: "/blog/video-editing-handover-checklist" },
     { label: "Pricing", to: "/pricing" },
+    {
+      label: "Watch: Couple portraits on the terrace",
+      to: "/watch/wedding-video-and-reel-editing/v-dx1m0a",
+    },
+    {
+      label: "Watch: Couple film among the trees",
+      to: "/watch/wedding-video-and-reel-editing/v-r9km5r",
+    },
+    {
+      label: "Watch: Finance icons and cash-flow graphics",
+      to: "/watch/cash-cow-youtube-videos/v-14ipkso",
+    },
+    {
+      label: "Watch: Documentary-style case narration",
+      to: "/watch/cash-cow-youtube-videos/v-17lucni",
+    },
   ],
   cta: {
     title: "Compare us with your freelancer on the same brief",

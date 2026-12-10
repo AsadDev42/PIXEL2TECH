@@ -352,6 +352,22 @@ const post: PostBody = {
     { label: "Video editing cost", to: "/blog/video-editing-cost" },
     { label: "Podcast editing cost", to: "/blog/podcast-editing-cost" },
     { label: "SaaS product demo video brief", to: "/blog/saas-product-demo-video-brief" },
+    {
+      label: "Watch: Bridal makeup and jewellery reel",
+      to: "/watch/wedding-video-and-reel-editing/v-1f2erkh",
+    },
+    {
+      label: "Watch: Couple film at a red heritage building",
+      to: "/watch/wedding-video-and-reel-editing/v-1de0waq",
+    },
+    {
+      label: "Watch: Bride in a heritage interior",
+      to: "/watch/wedding-video-and-reel-editing/v-puqdoc",
+    },
+    {
+      label: "Watch: Evening wedding exit film",
+      to: "/watch/wedding-video-and-reel-editing/v-koz1ij",
+    },
   ],
   cta: {
     title: "Already have the footage? Get the edit quoted separately",

@@ -214,6 +214,19 @@ const post: PostBody = {
       to: "/blog/choose-music-service-video-copyright",
     },
     { label: "Pricing", to: "/pricing" },
+    {
+      label: "Watch: Bridal portrait reel in a pink lehenga",
+      to: "/watch/wedding-video-and-reel-editing/v-1mmiq9m",
+    },
+    {
+      label: "Watch: Couple shoot on a boat at the lake",
+      to: "/watch/wedding-video-and-reel-editing/v-hbqupv",
+    },
+    {
+      label: "Watch: Bridal portrait reel in silver and white",
+      to: "/watch/wedding-video-and-reel-editing/v-mo2kxg",
+    },
+    { label: "Watch: Bridal close-up reel", to: "/watch/wedding-video-and-reel-editing/v-14nn3ml" },
   ],
   cta: {
     title: "Test an outside editor on one of your past weddings",

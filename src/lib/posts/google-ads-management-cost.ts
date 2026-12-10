@@ -358,6 +358,22 @@ const post: PostBody = {
     },
     { label: "Local SEO for small business", to: "/blog/local-seo-for-small-business" },
     { label: "Landing page design cost", to: "/blog/landing-page-design-cost" },
+    {
+      label: "Watch: Mobile app promotion with animated branding",
+      to: "/watch/performance-marketing-video-ads/v-1puqpaa",
+    },
+    {
+      label: "Watch: Phone-led creator lifestyle promotion",
+      to: "/watch/performance-marketing-video-ads/v-1aljht7",
+    },
+    {
+      label: "Watch: Late-night spreadsheet workflow ad",
+      to: "/watch/performance-marketing-video-ads/v-1fratz0",
+    },
+    {
+      label: "Watch: Outdoor creator action sequence",
+      to: "/watch/performance-marketing-video-ads/v-1h4cwm5",
+    },
   ],
   cta: {
     title: "Want a second opinion on a Google Ads quote?",

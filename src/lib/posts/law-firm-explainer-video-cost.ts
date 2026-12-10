@@ -308,6 +308,22 @@ const post: PostBody = {
       to: "/blog/google-ads-landing-page-service-business",
     },
     { label: "Video editing and ads", to: "/services/video-editing-and-ads" },
+    {
+      label: "Watch: He accepted the first offer and couldn&apos;t go back",
+      to: "/watch/affinity-law-social-media-ad-creatives/v-1hmze9e",
+    },
+    {
+      label: "Watch: Partly at fault? You may still have a claim",
+      to: "/watch/affinity-law-social-media-ad-creatives/v-1bgdbf7",
+    },
+    {
+      label: "Watch: Insurance companies check your social media",
+      to: "/watch/affinity-law-social-media-ad-creatives/v-pf6e3a",
+    },
+    {
+      label: "Watch: What to expect after hiring a lawyer",
+      to: "/watch/affinity-law-social-media-ad-creatives/v-fr4kvq",
+    },
   ],
   cta: {
     title: "Want a second opinion on a law firm video quote?",
