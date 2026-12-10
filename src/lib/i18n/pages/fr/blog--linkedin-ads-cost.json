@@ -41,13 +41,38 @@
       "label": "Services de réseaux sociaux et d'e-mail",
       "to": "/services/social-media-and-email"
     },
-    { "label": "Coût de gestion de Google Ads", "to": "/blog/google-ads-management-cost" },
+    {
+      "label": "Coût de gestion de Google Ads",
+      "to": "/blog/google-ads-management-cost"
+    },
     {
       "label": "Coût de gestion des publicités Facebook",
       "to": "/blog/facebook-ads-management-cost"
     },
-    { "label": "Coût de gestion des réseaux sociaux", "to": "/blog/social-media-management-cost" },
-    { "label": "Coût du SEO", "to": "/blog/seo-cost" }
+    {
+      "label": "Coût de gestion des réseaux sociaux",
+      "to": "/blog/social-media-management-cost"
+    },
+    {
+      "label": "Coût du SEO",
+      "to": "/blog/seo-cost"
+    },
+    {
+      "label": "Regarder : Creator-led lifestyle ad with bold captions",
+      "to": "/watch/performance-marketing-video-ads/v-11hfp1y"
+    },
+    {
+      "label": "Regarder : Photo-editing app demonstration",
+      "to": "/watch/performance-marketing-video-ads/v-1og15z3"
+    },
+    {
+      "label": "Regarder : Footwear creator product review",
+      "to": "/watch/performance-marketing-video-ads/v-1r1e0r4"
+    },
+    {
+      "label": "Regarder : Infinity — fitness creator demonstration",
+      "to": "/watch/performance-marketing-video-ads/v-1rj4kk1"
+    }
   ],
   "intro": "Les publicités LinkedIn coûtent environ 9–14 $ par clic et plus de 200 $ par lead en 2026. Références de CPC, CPM et coût par lead par source, audience et objectif, plus des budgets mensuels calculés.",
   "keyTakeaways": [
@@ -416,6 +441,6 @@
     }
   ],
   "title": "Coût des publicités LinkedIn : références CPC, CPM et coût par lead (2026)",
-  "translatedAt": "2026-12-09",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

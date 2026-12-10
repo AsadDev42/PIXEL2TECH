@@ -28,10 +28,37 @@
   ],
   "heading": "Checklist di consegna del montaggio video: i file di cui ha bisogno il tuo team",
   "internalLinks": [
-    { "label": "Servizi di montaggio video", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "Servizi di montaggio video",
+      "to": "/services/video-editing-and-ads"
+    },
     {
       "label": "Lavoro long-form e podcast",
       "to": "/portfolio/long-form-video-and-podcast-production"
+    },
+    {
+      "label": "Guarda: Interior and property walkthrough",
+      "to": "/watch/long-form-video-editing/v-1w1pwnl"
+    },
+    {
+      "label": "Guarda: Mureka AI — product-led video edit",
+      "to": "/watch/long-form-video-editing/v-1udc1du"
+    },
+    {
+      "label": "Guarda: Home-studio presenter explainer",
+      "to": "/watch/long-form-video-editing/v-1symi2n"
+    },
+    {
+      "label": "Guarda: Portrait-led biographical edit",
+      "to": "/watch/long-form-video-editing/v-1vjzcuo"
+    },
+    {
+      "label": "Guarda: Document-led commentary with text highlights",
+      "to": "/watch/long-form-video-editing/v-1h949mt"
+    },
+    {
+      "label": "Guarda: Workplace montage with kinetic typography",
+      "to": "/watch/animated-explainer-videos/v-1hbc6w7"
     }
   ],
   "intro": "Pianifica una consegna del montaggio video chiara: master approvati, sottotitoli, progetti sorgente, media collegati, licenze musicali e un archivio organizzato per gli aggiornamenti futuri.",
@@ -124,13 +151,16 @@
     }
   ],
   "sources": [
-    { "href": "https://www.w3.org/WAI/media/av/", "label": "W3C: audio e video accessibili" },
+    {
+      "href": "https://www.w3.org/WAI/media/av/",
+      "label": "W3C: audio e video accessibili"
+    },
     {
       "href": "https://support.google.com/youtube/answer/1722171?hl=en",
       "label": "YouTube: impostazioni di codifica consigliate per il caricamento"
     }
   ],
   "title": "Checklist di consegna del montaggio video: i file di cui ha bisogno il tuo team",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

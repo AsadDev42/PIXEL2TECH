@@ -73,7 +73,11 @@
         "caption": "Afspraken over gebruiksrechten die je schriftelijk vastlegt voordat een UGC-video als advertentie draait",
         "headers": ["Afspraak", "Wat je vastlegt", "Waarom het ertoe doet"],
         "rows": [
-          ["Type gebruik", "Organisch reposten, betaalde advertenties of allebei", "Betaald gebruik is meestal duurder"],
+          [
+            "Type gebruik",
+            "Organisch reposten, betaalde advertenties of allebei",
+            "Betaald gebruik is meestal duurder"
+          ],
           [
             "Platforms",
             "Meta, TikTok, YouTube, e-mail, productpagina's",
@@ -131,7 +135,12 @@
         "caption": "Een eerste montagematrix uit één shoot met een creator (ter illustratie)",
         "headers": ["Hook", "Middenstuk", "Call-to-action", "Gebruik"],
         "rows": [
-          ["Resultaat eerst (het resultaatshot)", "Korte demo", "Shop het product", "Koude doelgroepen"],
+          [
+            "Resultaat eerst (het resultaatshot)",
+            "Korte demo",
+            "Shop het product",
+            "Koude doelgroepen"
+          ],
           [
             "Vraag over het probleem",
             "Demo plus een reden om het te geloven",
@@ -219,10 +228,38 @@
       "label": "Creatives testen in Meta Ads met een klein budget",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "Advertentiecreatives voor beautymerken", "to": "/blog/beauty-brand-ad-creative" },
-    { "label": "Gids voor productvideo's in Shopify", "to": "/blog/shopify-product-video-guide" },
-    { "label": "White-label creatief werk voor bureaus", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "Videomontage & advertenties", "to": "/services/video-editing-and-ads" }
+    {
+      "label": "Advertentiecreatives voor beautymerken",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    {
+      "label": "Gids voor productvideo's in Shopify",
+      "to": "/blog/shopify-product-video-guide"
+    },
+    {
+      "label": "White-label creatief werk voor bureaus",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Videomontage & advertenties",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Bekijk: NO PRO — creator product unboxing",
+      "to": "/watch/ugc-video-ads/v-1kphtsk"
+    },
+    {
+      "label": "Bekijk: Biotin gummies — close-up product demonstration",
+      "to": "/watch/ugc-video-ads/v-zpzksy"
+    },
+    {
+      "label": "Bekijk: Puotrata — product and lifestyle close-ups",
+      "to": "/watch/ugc-video-ads/v-1cx5ztt"
+    },
+    {
+      "label": "Bekijk: Vital Proteins — packaging-led product reel",
+      "to": "/watch/ugc-video-ads/v-162g898"
+    }
   ],
   "sources": [
     {
@@ -254,5 +291,5 @@
     "title": "Heb je ruwe beelden van creators liggen die je nog niet hebt gebruikt?",
     "body": "Stuur ze op. We monteren ze tot een hookreel en een eerste batch advertenties die klaar zijn om te testen, in de formaten voor Reels, Stories en TikTok, met ondertiteling en safe zones geregeld."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

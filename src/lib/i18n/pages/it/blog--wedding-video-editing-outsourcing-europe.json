@@ -174,7 +174,10 @@
       "label": "Servizi di montaggio video di matrimonio",
       "to": "/wedding-video-editing-services"
     },
-    { "label": "Servizi di video editing in outsourcing", "to": "/outsource-video-editing" },
+    {
+      "label": "Servizi di video editing in outsourcing",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "Come affidare il video editing in outsourcing",
       "to": "/blog/how-to-outsource-video-editing"
@@ -187,7 +190,26 @@
       "label": "Scegliere la musica per i video di servizi",
       "to": "/blog/choose-music-service-video-copyright"
     },
-    { "label": "Prezzi", "to": "/pricing" }
+    {
+      "label": "Prezzi",
+      "to": "/pricing"
+    },
+    {
+      "label": "Guarda: Bridal portrait reel in a pink lehenga",
+      "to": "/watch/wedding-video-and-reel-editing/v-1mmiq9m"
+    },
+    {
+      "label": "Guarda: Couple shoot on a boat at the lake",
+      "to": "/watch/wedding-video-and-reel-editing/v-hbqupv"
+    },
+    {
+      "label": "Guarda: Bridal portrait reel in silver and white",
+      "to": "/watch/wedding-video-and-reel-editing/v-mo2kxg"
+    },
+    {
+      "label": "Guarda: Bridal close-up reel",
+      "to": "/watch/wedding-video-and-reel-editing/v-14nn3ml"
+    }
   ],
   "sources": [
     {
@@ -215,5 +237,5 @@
     "title": "Metti alla prova un montatore esterno su uno dei tuoi matrimoni passati",
     "body": "Inviaci il girato di un matrimonio che hai già consegnato, insieme alla tua guida di stile. Ti faremo un preventivo per un montaggio di prova a pagamento, concorderemo per iscritto tempi di consegna e giri di revisione, e ti restituiremo il montaggio e il file di progetto così potrai confrontarlo con il tuo film."
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

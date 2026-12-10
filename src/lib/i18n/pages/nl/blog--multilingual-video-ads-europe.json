@@ -167,8 +167,14 @@
     }
   ],
   "internalLinks": [
-    { "label": "Dienst videobewerking en advertenties", "to": "/services/video-editing-and-ads" },
-    { "label": "Videobewerking uitbesteden", "to": "/outsource-video-editing" },
+    {
+      "label": "Dienst videobewerking en advertenties",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Videobewerking uitbesteden",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "Ondertitels en captions voor advertenties",
       "to": "/blog/subtitles-captions-ads-watch-time"
@@ -181,7 +187,18 @@
       "label": "Creaties testen in Meta-advertenties",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "Prijzen", "to": "/pricing" }
+    {
+      "label": "Prijzen",
+      "to": "/pricing"
+    },
+    {
+      "label": "Bekijk: Shower-routine creator product story",
+      "to": "/watch/performance-marketing-video-ads/v-53pnf2"
+    },
+    {
+      "label": "Bekijk: KUDA — illustrated brand storytelling",
+      "to": "/watch/performance-marketing-video-ads/v-gjsa5s"
+    }
   ],
   "sources": [
     {
@@ -201,5 +218,5 @@
     "title": "Plan één advertentiemaster voor elke Europese markt",
     "body": "Stuur ons je advertentiebeelden en de markten die je wilt bereiken. We bouwen een master met schone stems en een versie zonder tekst, en maken daarna een offerte voor de ondertitelde, ingesproken en lokale versies die elke markt nodig heeft."
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

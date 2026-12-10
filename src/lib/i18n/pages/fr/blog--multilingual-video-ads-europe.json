@@ -167,9 +167,18 @@
     }
   ],
   "internalLinks": [
-    { "label": "Service de montage vidéo et publicités", "to": "/services/video-editing-and-ads" },
-    { "label": "Externalisation du montage vidéo", "to": "/outsource-video-editing" },
-    { "label": "Sous-titres dans les publicités", "to": "/blog/subtitles-captions-ads-watch-time" },
+    {
+      "label": "Service de montage vidéo et publicités",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Externalisation du montage vidéo",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "Sous-titres dans les publicités",
+      "to": "/blog/subtitles-captions-ads-watch-time"
+    },
     {
       "label": "Tester ses créations publicitaires avec un petit budget",
       "to": "/blog/ad-creative-testing-small-budgets"
@@ -178,7 +187,18 @@
       "label": "Tests de créations sur Meta Ads",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "Tarifs", "to": "/pricing" }
+    {
+      "label": "Tarifs",
+      "to": "/pricing"
+    },
+    {
+      "label": "Regarder : Shower-routine creator product story",
+      "to": "/watch/performance-marketing-video-ads/v-53pnf2"
+    },
+    {
+      "label": "Regarder : KUDA — illustrated brand storytelling",
+      "to": "/watch/performance-marketing-video-ads/v-gjsa5s"
+    }
   ],
   "sources": [
     {
@@ -198,5 +218,5 @@
     "title": "Préparez un master publicitaire pour chaque marché européen",
     "body": "Envoyez-nous les images de votre publicité et les marchés que vous voulez toucher. Nous construisons un master avec des stems propres et une version sans texte, puis nous chiffrons les versions sous-titrées, doublées et locales dont chaque marché a besoin."
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

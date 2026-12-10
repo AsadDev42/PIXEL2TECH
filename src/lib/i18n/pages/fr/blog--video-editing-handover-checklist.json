@@ -28,10 +28,37 @@
   ],
   "heading": "Liste de contrôle du transfert de montage vidéo : les fichiers dont votre équipe a besoin",
   "internalLinks": [
-    { "label": "Services de montage vidéo", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "Services de montage vidéo",
+      "to": "/services/video-editing-and-ads"
+    },
     {
       "label": "Travaux long format et podcast",
       "to": "/portfolio/long-form-video-and-podcast-production"
+    },
+    {
+      "label": "Regarder : Interior and property walkthrough",
+      "to": "/watch/long-form-video-editing/v-1w1pwnl"
+    },
+    {
+      "label": "Regarder : Mureka AI — product-led video edit",
+      "to": "/watch/long-form-video-editing/v-1udc1du"
+    },
+    {
+      "label": "Regarder : Home-studio presenter explainer",
+      "to": "/watch/long-form-video-editing/v-1symi2n"
+    },
+    {
+      "label": "Regarder : Portrait-led biographical edit",
+      "to": "/watch/long-form-video-editing/v-1vjzcuo"
+    },
+    {
+      "label": "Regarder : Document-led commentary with text highlights",
+      "to": "/watch/long-form-video-editing/v-1h949mt"
+    },
+    {
+      "label": "Regarder : Workplace montage with kinetic typography",
+      "to": "/watch/animated-explainer-videos/v-1hbc6w7"
     }
   ],
   "intro": "Planifiez un transfert de montage vidéo clair : masters approuvés, sous-titres, projets sources, médias liés, licences musicales et une archive organisée pour les mises à jour futures.",
@@ -128,13 +155,16 @@
     }
   ],
   "sources": [
-    { "href": "https://www.w3.org/WAI/media/av/", "label": "W3C : audio et vidéo accessibles" },
+    {
+      "href": "https://www.w3.org/WAI/media/av/",
+      "label": "W3C : audio et vidéo accessibles"
+    },
     {
       "href": "https://support.google.com/youtube/answer/1722171?hl=en",
       "label": "YouTube : paramètres d'encodage recommandés pour le téléversement"
     }
   ],
   "title": "Liste de contrôle du transfert de montage vidéo : les fichiers dont votre équipe a besoin",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

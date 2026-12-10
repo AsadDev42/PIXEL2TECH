@@ -41,10 +41,38 @@
       "label": "Service de montage vidéo et de publicités",
       "to": "/services/video-editing-and-ads"
     },
-    { "label": "Coût d'une vidéo explicative", "to": "/blog/explainer-video-cost" },
-    { "label": "Coût du montage vidéo", "to": "/blog/video-editing-cost" },
-    { "label": "Coût du montage de podcast", "to": "/blog/podcast-editing-cost" },
-    { "label": "Brief de vidéo de démo produit SaaS", "to": "/blog/saas-product-demo-video-brief" }
+    {
+      "label": "Coût d'une vidéo explicative",
+      "to": "/blog/explainer-video-cost"
+    },
+    {
+      "label": "Coût du montage vidéo",
+      "to": "/blog/video-editing-cost"
+    },
+    {
+      "label": "Coût du montage de podcast",
+      "to": "/blog/podcast-editing-cost"
+    },
+    {
+      "label": "Brief de vidéo de démo produit SaaS",
+      "to": "/blog/saas-product-demo-video-brief"
+    },
+    {
+      "label": "Regarder : Bridal makeup and jewellery reel",
+      "to": "/watch/wedding-video-and-reel-editing/v-1f2erkh"
+    },
+    {
+      "label": "Regarder : Couple film at a red heritage building",
+      "to": "/watch/wedding-video-and-reel-editing/v-1de0waq"
+    },
+    {
+      "label": "Regarder : Bride in a heritage interior",
+      "to": "/watch/wedding-video-and-reel-editing/v-puqdoc"
+    },
+    {
+      "label": "Regarder : Evening wedding exit film",
+      "to": "/watch/wedding-video-and-reel-editing/v-koz1ij"
+    }
   ],
   "intro": "La production de vidéo corporate coûte 1 000–5 000 $ par minute finalisée en 2026. Tarifs par type de vidéo, par niveau de production et par poste budgétaire, d'après des guides publiés.",
   "keyTakeaways": [
@@ -383,6 +411,6 @@
     }
   ],
   "title": "Coût de production d'une vidéo corporate : prix par minute selon le type de vidéo (2026)",
-  "translatedAt": "2026-12-08",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

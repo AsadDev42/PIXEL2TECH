@@ -265,9 +265,18 @@
     }
   ],
   "internalLinks": [
-    { "label": "Videobewerking uitbesteden", "to": "/outsource-video-editing" },
-    { "label": "Dienst videobewerking en advertenties", "to": "/services/video-editing-and-ads" },
-    { "label": "Zo besteed je videobewerking uit", "to": "/blog/how-to-outsource-video-editing" },
+    {
+      "label": "Videobewerking uitbesteden",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "Dienst videobewerking en advertenties",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Zo besteed je videobewerking uit",
+      "to": "/blog/how-to-outsource-video-editing"
+    },
     {
       "label": "Zo brief je een video-editor",
       "to": "/blog/how-to-brief-a-video-editor-first-cut"
@@ -276,15 +285,48 @@
       "label": "Checklist voor de overdracht van videomontage",
       "to": "/blog/video-editing-handover-checklist"
     },
-    { "label": "Prijzen", "to": "/pricing" }
+    {
+      "label": "Prijzen",
+      "to": "/pricing"
+    },
+    {
+      "label": "Bekijk: Couple walk at sunset",
+      "to": "/watch/wedding-video-and-reel-editing/v-ree5rn"
+    },
+    {
+      "label": "Bekijk: Couple portraits in the garden",
+      "to": "/watch/wedding-video-and-reel-editing/v-wn78bo"
+    },
+    {
+      "label": "Bekijk: Wedding party portraits",
+      "to": "/watch/wedding-video-and-reel-editing/v-8ra9uh"
+    }
   ],
   "sources": [
-    { "label": "Final Cut: officiële website", "href": "https://www.finalcut-edit.com/" },
-    { "label": "Trim Editing: contactpagina", "href": "https://www.trimediting.com/contact" },
-    { "label": "Stitch Editing: contactpagina", "href": "https://www.stitchediting.tv/contact" },
-    { "label": "Screen Scene: contactpagina", "href": "https://www.screenscene.ie/contact" },
-    { "label": "Chimney: contactpagina", "href": "https://www.chimney.se/contact" },
-    { "label": "Ambassadors: about-pagina", "href": "https://www.ambassadors.com/about" },
+    {
+      "label": "Final Cut: officiële website",
+      "href": "https://www.finalcut-edit.com/"
+    },
+    {
+      "label": "Trim Editing: contactpagina",
+      "href": "https://www.trimediting.com/contact"
+    },
+    {
+      "label": "Stitch Editing: contactpagina",
+      "href": "https://www.stitchediting.tv/contact"
+    },
+    {
+      "label": "Screen Scene: contactpagina",
+      "href": "https://www.screenscene.ie/contact"
+    },
+    {
+      "label": "Chimney: contactpagina",
+      "href": "https://www.chimney.se/contact"
+    },
+    {
+      "label": "Ambassadors: about-pagina",
+      "href": "https://www.ambassadors.com/about"
+    },
     {
       "label": "Pirates 'n Paradise: officiële website",
       "href": "https://www.piratesnparadise.de/"
@@ -298,5 +340,5 @@
     "title": "Heb je vaste montages nodig voor je merk?",
     "body": "Stuur ons het beeldmateriaal voor één video en je huisstijl. We maken een offerte voor een betaalde testmontage, spreken revisierondes en doorlooptijd in jouw tijdzone af, en leveren het projectbestand mee met de afgewerkte montage."
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

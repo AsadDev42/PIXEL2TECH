@@ -73,7 +73,11 @@
         "caption": "Conditions d'utilisation à fixer par écrit avant de diffuser une vidéo UGC en publicité",
         "headers": ["Condition", "Ce qu'il faut préciser", "Pourquoi c'est important"],
         "rows": [
-          ["Type d'usage", "Republications organiques, publicités payantes, ou les deux", "L'usage payant est en général facturé plus cher"],
+          [
+            "Type d'usage",
+            "Republications organiques, publicités payantes, ou les deux",
+            "L'usage payant est en général facturé plus cher"
+          ],
           [
             "Plateformes",
             "Meta, TikTok, YouTube, e-mail, pages produit",
@@ -131,7 +135,12 @@
         "caption": "Une matrice de montage de départ à partir d'un tournage de créateur (exemple)",
         "headers": ["Hook", "Corps", "Appel à l'action", "Usage"],
         "rows": [
-          ["Le résultat d'abord (le plan du résultat)", "Courte démonstration", "Acheter le produit", "Audiences froides"],
+          [
+            "Le résultat d'abord (le plan du résultat)",
+            "Courte démonstration",
+            "Acheter le produit",
+            "Audiences froides"
+          ],
           [
             "Question sur le problème",
             "Démonstration plus une raison d'y croire",
@@ -215,11 +224,42 @@
     }
   ],
   "internalLinks": [
-    { "label": "Tester ses créations Meta Ads avec un petit budget", "to": "/blog/meta-ads-creative-testing-small-budget" },
-    { "label": "Créas publicitaires pour les marques beauté", "to": "/blog/beauty-brand-ad-creative" },
-    { "label": "Guide des vidéos produit Shopify", "to": "/blog/shopify-product-video-guide" },
-    { "label": "Création en marque blanche pour les agences", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "Montage vidéo et publicités", "to": "/services/video-editing-and-ads" }
+    {
+      "label": "Tester ses créations Meta Ads avec un petit budget",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "Créas publicitaires pour les marques beauté",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    {
+      "label": "Guide des vidéos produit Shopify",
+      "to": "/blog/shopify-product-video-guide"
+    },
+    {
+      "label": "Création en marque blanche pour les agences",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "Montage vidéo et publicités",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Regarder : NO PRO — creator product unboxing",
+      "to": "/watch/ugc-video-ads/v-1kphtsk"
+    },
+    {
+      "label": "Regarder : Biotin gummies — close-up product demonstration",
+      "to": "/watch/ugc-video-ads/v-zpzksy"
+    },
+    {
+      "label": "Regarder : Puotrata — product and lifestyle close-ups",
+      "to": "/watch/ugc-video-ads/v-1cx5ztt"
+    },
+    {
+      "label": "Regarder : Vital Proteins — packaging-led product reel",
+      "to": "/watch/ugc-video-ads/v-162g898"
+    }
   ],
   "sources": [
     {
@@ -251,5 +291,5 @@
     "title": "Vous avez des rushs de créateurs que vous n'avez jamais utilisés ?",
     "body": "Envoyez-les-nous. Nous les transformerons en bobine de hooks et en un premier lot de publicités prêtes à tester, aux formats Reels, Stories et TikTok, avec les sous-titres et les zones de sécurité gérés."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

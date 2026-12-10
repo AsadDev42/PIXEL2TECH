@@ -265,8 +265,14 @@
     }
   ],
   "internalLinks": [
-    { "label": "Servizi di video editing in outsourcing", "to": "/outsource-video-editing" },
-    { "label": "Servizio di video editing e ads", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "Servizi di video editing in outsourcing",
+      "to": "/outsource-video-editing"
+    },
+    {
+      "label": "Servizio di video editing e ads",
+      "to": "/services/video-editing-and-ads"
+    },
     {
       "label": "Come affidare il video editing in outsourcing",
       "to": "/blog/how-to-outsource-video-editing"
@@ -279,16 +285,52 @@
       "label": "Checklist di consegna del video editing",
       "to": "/blog/video-editing-handover-checklist"
     },
-    { "label": "Prezzi", "to": "/pricing" }
+    {
+      "label": "Prezzi",
+      "to": "/pricing"
+    },
+    {
+      "label": "Guarda: Couple walk at sunset",
+      "to": "/watch/wedding-video-and-reel-editing/v-ree5rn"
+    },
+    {
+      "label": "Guarda: Couple portraits in the garden",
+      "to": "/watch/wedding-video-and-reel-editing/v-wn78bo"
+    },
+    {
+      "label": "Guarda: Wedding party portraits",
+      "to": "/watch/wedding-video-and-reel-editing/v-8ra9uh"
+    }
   ],
   "sources": [
-    { "label": "Final Cut: sito ufficiale", "href": "https://www.finalcut-edit.com/" },
-    { "label": "Trim Editing: pagina contatti", "href": "https://www.trimediting.com/contact" },
-    { "label": "Stitch Editing: pagina contatti", "href": "https://www.stitchediting.tv/contact" },
-    { "label": "Screen Scene: pagina contatti", "href": "https://www.screenscene.ie/contact" },
-    { "label": "Chimney: pagina contatti", "href": "https://www.chimney.se/contact" },
-    { "label": "Ambassadors: pagina about", "href": "https://www.ambassadors.com/about" },
-    { "label": "Pirates 'n Paradise: sito ufficiale", "href": "https://www.piratesnparadise.de/" },
+    {
+      "label": "Final Cut: sito ufficiale",
+      "href": "https://www.finalcut-edit.com/"
+    },
+    {
+      "label": "Trim Editing: pagina contatti",
+      "href": "https://www.trimediting.com/contact"
+    },
+    {
+      "label": "Stitch Editing: pagina contatti",
+      "href": "https://www.stitchediting.tv/contact"
+    },
+    {
+      "label": "Screen Scene: pagina contatti",
+      "href": "https://www.screenscene.ie/contact"
+    },
+    {
+      "label": "Chimney: pagina contatti",
+      "href": "https://www.chimney.se/contact"
+    },
+    {
+      "label": "Ambassadors: pagina about",
+      "href": "https://www.ambassadors.com/about"
+    },
+    {
+      "label": "Pirates 'n Paradise: sito ufficiale",
+      "href": "https://www.piratesnparadise.de/"
+    },
     {
       "label": "UK Intellectual Property Office: Ownership of copyright works",
       "href": "https://www.gov.uk/guidance/ownership-of-copyright-works"
@@ -298,5 +340,5 @@
     "title": "Ti servono montaggi costanti per il tuo brand?",
     "body": "Inviaci il girato di un video e il tuo brand kit. Ti faremo un preventivo per un montaggio di prova a pagamento, concorderemo giri di revisione e tempi di consegna nel tuo fuso orario, e ti restituiremo il file di progetto insieme al montaggio finito."
   },
-  "translatedAt": "2026-11-29"
+  "translatedAt": "2026-12-10"
 }

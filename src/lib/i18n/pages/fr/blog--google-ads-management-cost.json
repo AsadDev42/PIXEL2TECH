@@ -41,7 +41,10 @@
       "label": "Services SEO et croissance dans la recherche",
       "to": "/services/seo-and-search-growth"
     },
-    { "label": "Coût du SEO (guide mondial)", "to": "/blog/seo-cost" },
+    {
+      "label": "Coût du SEO (guide mondial)",
+      "to": "/blog/seo-cost"
+    },
     {
       "label": "Pages de destination Google Ads pour les entreprises de services",
       "to": "/blog/google-ads-landing-page-service-business"
@@ -53,6 +56,22 @@
     {
       "label": "Coût de conception d'une page de destination",
       "to": "/blog/landing-page-design-cost"
+    },
+    {
+      "label": "Regarder : Mobile app promotion with animated branding",
+      "to": "/watch/performance-marketing-video-ads/v-1puqpaa"
+    },
+    {
+      "label": "Regarder : Phone-led creator lifestyle promotion",
+      "to": "/watch/performance-marketing-video-ads/v-1aljht7"
+    },
+    {
+      "label": "Regarder : Late-night spreadsheet workflow ad",
+      "to": "/watch/performance-marketing-video-ads/v-1fratz0"
+    },
+    {
+      "label": "Regarder : Outdoor creator action sequence",
+      "to": "/watch/performance-marketing-video-ads/v-1h4cwm5"
     }
   ],
   "intro": "La gestion Google Ads coûte de 750 à 15 000 $ par mois en 2026, en plus des dépenses publicitaires. Tarifs par tranche de dépenses, références de CPC et budgets mensuels calculés.",
@@ -391,6 +410,6 @@
     }
   ],
   "title": "Coût de gestion Google Ads : tarifs d'agence, références CPC & budgets mensuels (2026)",
-  "translatedAt": "2026-12-08",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }
