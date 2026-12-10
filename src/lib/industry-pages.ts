@@ -2,6 +2,9 @@ export const INDUSTRIES = [
   {
     slug: "beauty-and-ecommerce",
     title: "Beauty & DTC ecommerce",
+    metaTitle: "Shopify Agency for Beauty & DTC Brands",
+    metaDescription:
+      "Shopify agency for beauty and DTC brands: store development, product creative and video ad content, with examples from Pixel2Tech's portfolio.",
     heading: "Shopify stores, product creative and ads for beauty and DTC brands.",
     description:
       "Shopify development, product creative and content for beauty and direct-to-consumer brands, with examples from Pixel2Tech's portfolio.",
@@ -34,6 +37,9 @@ export const INDUSTRIES = [
   {
     slug: "professional-services",
     title: "Professional services",
+    metaTitle: "Web Design for Professional Services Firms",
+    metaDescription:
+      "Web design, content and workflow automation for professional services firms — websites that explain expertise clearly, with real Pixel2Tech examples.",
     heading: "Make expertise easier to understand—and enquire about.",
     description:
       "Websites, content and workflow automation for professional services, supported by real Pixel2Tech project examples.",
@@ -66,6 +72,9 @@ export const INDUSTRIES = [
   {
     slug: "healthcare",
     title: "Healthcare & medical services",
+    metaTitle: "Web Design for Healthcare & Medical Services",
+    metaDescription:
+      "Healthcare web design and creative services: medical service websites, accessible forms and ad creative, from Pixel2Tech's healthcare portfolio.",
     heading: "Websites and visual content for medical and healthcare services.",
     description:
       "Healthcare website and creative work from Pixel2Tech, including medical courier websites and healthcare ad collections.",
@@ -98,6 +107,9 @@ export const INDUSTRIES = [
   {
     slug: "food-and-hospitality",
     title: "Food & hospitality",
+    metaTitle: "Branding & Menu Design for Food & Hospitality Brands",
+    metaDescription:
+      "Branding, menu design, social content and campaign creative for food and hospitality businesses, supported by real Pixel2Tech project examples.",
     heading: "Menus, branding and campaign content for food and hospitality brands.",
     description:
       "Branding, menus, social content and digital creative for food and hospitality businesses, supported by real Pixel2Tech project examples.",
@@ -126,6 +138,9 @@ export const INDUSTRIES = [
   {
     slug: "home-and-local-services",
     title: "Home & local services",
+    metaTitle: "Web Design for Home & Local Service Businesses",
+    metaDescription:
+      "Web design, service pages and campaign creative for home and local service businesses, with relevant examples from the Pixel2Tech portfolio.",
     heading: "Help local customers understand the service and take the next step.",
     description:
       "Websites, service information and campaign creative for home and local service businesses, with relevant Pixel2Tech project examples.",

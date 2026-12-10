@@ -1,8 +1,17 @@
 import type { PostBody } from "@/lib/blog-types";
 
 const post: PostBody = {
+  metaTitle: "Good Branding for Business Growth: Why Strong Brands Win",
   metaDescription:
     "Branding is more than a logo. How consistent visuals, tone and experience build recognition and trust, and why a brand system makes marketing work harder.",
+  keywords: [
+    "branding for business growth",
+    "importance of branding",
+    "benefits of branding",
+    "strong brand identity",
+    "how branding helps businesses grow",
+    "brand consistency",
+  ],
   faqs: [
     {
       q: "Is good branding just a logo?",

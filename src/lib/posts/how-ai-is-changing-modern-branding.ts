@@ -1,8 +1,17 @@
 import type { PostBody } from "@/lib/blog-types";
 
 const post: PostBody = {
+  metaTitle: "How AI Is Changing Modern Branding (And What Still Matters)",
   metaDescription:
     "Where AI actually helps in branding work, from moodboards and copy variations to asset resizing, and why strategy and human taste still decide the result.",
+  keywords: [
+    "AI in branding",
+    "how AI is changing branding",
+    "AI branding",
+    "modern branding",
+    "AI brand strategy",
+    "brand consistency",
+  ],
   faqs: [
     {
       q: "How is AI changing modern branding?",

@@ -1,8 +1,17 @@
 import type { PostBody } from "@/lib/blog-types";
 
 const post: PostBody = {
+  metaTitle: "Why Modern Brands Need an AI Ops Layer in 2026",
   metaDescription:
     "What an AI ops layer is and where to start: content workflows, support triage and reporting, the high-volume, low-risk work where small automations add up.",
+  keywords: [
+    "AI ops layer",
+    "AI operations for brands",
+    "AI-native workflows",
+    "brand operations automation",
+    "AI workflow layer",
+    "modern brand operations",
+  ],
   faqs: [
     {
       q: "What is an AI ops layer?",

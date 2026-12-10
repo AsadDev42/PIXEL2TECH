@@ -28,7 +28,11 @@ export const Route = createFileRoute("/industries/$slug")({
   },
   head: ({ loaderData }) =>
     loaderData
-      ? businessHead(`/industries/${loaderData.slug}`, loaderData.title, loaderData.description)
+      ? businessHead(
+          `/industries/${loaderData.slug}`,
+          loaderData.metaTitle,
+          loaderData.metaDescription,
+        )
       : {
           meta: [
             { title: "Industry not found | Pixel2Tech" },
