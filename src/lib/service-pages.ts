@@ -1024,6 +1024,16 @@ const COPY: Record<ServiceTitle, ServicePageCopy> = {
         title: "UGC ads for Shopify brands",
         desc: "Brief, film, edit and test creator-style ads.",
       },
+      {
+        slug: "facebook-ads-management-cost",
+        title: "Facebook ads management cost",
+        desc: "Agency fees, creative costs and worked monthly budgets for 2026.",
+      },
+      {
+        slug: "linkedin-ads-cost",
+        title: "LinkedIn ads cost",
+        desc: "CPC, CPM and cost-per-lead benchmarks for B2B campaigns in 2026.",
+      },
     ],
     faqs: [
       {
