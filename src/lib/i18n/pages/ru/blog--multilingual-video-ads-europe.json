@@ -167,8 +167,14 @@
     }
   ],
   "internalLinks": [
-    { "label": "Видеомонтаж и реклама", "to": "/services/video-editing-and-ads" },
-    { "label": "Аутсорсинг видеомонтажа", "to": "/outsource-video-editing" },
+    {
+      "label": "Видеомонтаж и реклама",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Аутсорсинг видеомонтажа",
+      "to": "/outsource-video-editing"
+    },
     {
       "label": "Субтитры и титры для рекламы",
       "to": "/blog/subtitles-captions-ads-watch-time"
@@ -181,7 +187,18 @@
       "label": "Тестирование креативов в рекламе Meta",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "Цены", "to": "/pricing" }
+    {
+      "label": "Цены",
+      "to": "/pricing"
+    },
+    {
+      "label": "Смотреть: Shower-routine creator product story",
+      "to": "/watch/performance-marketing-video-ads/v-53pnf2"
+    },
+    {
+      "label": "Смотреть: KUDA — illustrated brand storytelling",
+      "to": "/watch/performance-marketing-video-ads/v-gjsa5s"
+    }
   ],
   "sources": [
     {
@@ -201,5 +218,5 @@
     "title": "Спланируйте одну мастер-версию рекламы для всех европейских рынков",
     "body": "Пришлите нам исходники рекламы и рынки, на которые вы хотите выйти. Мы соберём мастер-версию с чистыми стемами и версией без текста, а затем рассчитаем стоимость версий с субтитрами, озвучкой и местным монтажом для каждого рынка."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

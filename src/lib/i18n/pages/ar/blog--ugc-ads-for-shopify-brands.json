@@ -73,12 +73,36 @@
         "caption": "شروط حقوق الاستخدام التي يجب الاتفاق عليها كتابيًا قبل تشغيل فيديو UGC كإعلان",
         "headers": ["الشرط", "ما الذي تحدده", "لماذا يهم"],
         "rows": [
-          ["نوع الاستخدام", "إعادة نشر عضوية، أو إعلانات مدفوعة، أو كلاهما", "الاستخدام المدفوع يُسعَّر عادة بسعر أعلى"],
-          ["المنصات", "Meta وTikTok وYouTube والبريد الإلكتروني وصفحات المنتجات", "كل منصة استخدام منفصل"],
-          ["المدة", "عدد محدد من الأشهر، أو بشكل دائم", "الإعلانات التي تستمر في النجاح لا يجب إيقافها في منتصف الحملة"],
-          ["التعديلات", "هل يمكنك القص وإضافة الترجمة النصية وإعادة الترتيب وإضافة نصوص", "إعلانات UGC تحتاج إلى مونتاج في كل الحالات تقريبًا"],
-          ["حساب صانع المحتوى", "هل يمكن تشغيل الإعلانات من حساب صانع المحتوى", "مطلوب لإعلانات الشراكة في Meta وإعلانات صناع المحتوى في TikTok"],
-          ["الملفات الخام", "هل تستلم اللقطات غير المحررة", "اللقطات الخام هي ما يتيح صنع افتتاحيات جديدة لاحقًا"]
+          [
+            "نوع الاستخدام",
+            "إعادة نشر عضوية، أو إعلانات مدفوعة، أو كلاهما",
+            "الاستخدام المدفوع يُسعَّر عادة بسعر أعلى"
+          ],
+          [
+            "المنصات",
+            "Meta وTikTok وYouTube والبريد الإلكتروني وصفحات المنتجات",
+            "كل منصة استخدام منفصل"
+          ],
+          [
+            "المدة",
+            "عدد محدد من الأشهر، أو بشكل دائم",
+            "الإعلانات التي تستمر في النجاح لا يجب إيقافها في منتصف الحملة"
+          ],
+          [
+            "التعديلات",
+            "هل يمكنك القص وإضافة الترجمة النصية وإعادة الترتيب وإضافة نصوص",
+            "إعلانات UGC تحتاج إلى مونتاج في كل الحالات تقريبًا"
+          ],
+          [
+            "حساب صانع المحتوى",
+            "هل يمكن تشغيل الإعلانات من حساب صانع المحتوى",
+            "مطلوب لإعلانات الشراكة في Meta وإعلانات صناع المحتوى في TikTok"
+          ],
+          [
+            "الملفات الخام",
+            "هل تستلم اللقطات غير المحررة",
+            "اللقطات الخام هي ما يتيح صنع افتتاحيات جديدة لاحقًا"
+          ]
         ]
       }
     },
@@ -113,8 +137,18 @@
         "rows": [
           ["النتيجة أولًا (لقطة الحصيلة)", "عرض توضيحي قصير", "تسوّق المنتج", "الجماهير الباردة"],
           ["سؤال عن المشكلة", "عرض توضيحي مع سبب للتصديق", "تسوّق المنتج", "الجماهير الباردة"],
-          ["ردة فعل «لم أتوقع هذا»", "فتح العبوة وأول استخدام", "عرض لفترة محدودة", "الجماهير الدافئة"],
-          ["الافتتاحيات نفسها، نسخة من 15 إلى 20 ثانية", "عرض توضيحي فقط", "تسوّق المنتج", "Stories ومواضع العرض السريعة"]
+          [
+            "ردة فعل «لم أتوقع هذا»",
+            "فتح العبوة وأول استخدام",
+            "عرض لفترة محدودة",
+            "الجماهير الدافئة"
+          ],
+          [
+            "الافتتاحيات نفسها، نسخة من 15 إلى 20 ثانية",
+            "عرض توضيحي فقط",
+            "تسوّق المنتج",
+            "Stories ومواضع العرض السريعة"
+          ]
         ]
       },
       "subsections": [
@@ -180,23 +214,72 @@
     }
   ],
   "internalLinks": [
-    { "label": "اختبار تصاميم إعلانات Meta بميزانية صغيرة", "to": "/blog/meta-ads-creative-testing-small-budget" },
-    { "label": "تصاميم إعلانات علامات التجميل", "to": "/blog/beauty-brand-ad-creative" },
-    { "label": "دليل فيديو منتجات Shopify", "to": "/blog/shopify-product-video-guide" },
-    { "label": "تصاميم بعلامة بيضاء للوكالات", "to": "/blog/white-label-creative-for-agencies" },
-    { "label": "مونتاج الفيديو والإعلانات", "to": "/services/video-editing-and-ads" }
+    {
+      "label": "اختبار تصاميم إعلانات Meta بميزانية صغيرة",
+      "to": "/blog/meta-ads-creative-testing-small-budget"
+    },
+    {
+      "label": "تصاميم إعلانات علامات التجميل",
+      "to": "/blog/beauty-brand-ad-creative"
+    },
+    {
+      "label": "دليل فيديو منتجات Shopify",
+      "to": "/blog/shopify-product-video-guide"
+    },
+    {
+      "label": "تصاميم بعلامة بيضاء للوكالات",
+      "to": "/blog/white-label-creative-for-agencies"
+    },
+    {
+      "label": "مونتاج الفيديو والإعلانات",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "شاهد: NO PRO — creator product unboxing",
+      "to": "/watch/ugc-video-ads/v-1kphtsk"
+    },
+    {
+      "label": "شاهد: Biotin gummies — close-up product demonstration",
+      "to": "/watch/ugc-video-ads/v-zpzksy"
+    },
+    {
+      "label": "شاهد: Puotrata — product and lifestyle close-ups",
+      "to": "/watch/ugc-video-ads/v-1cx5ztt"
+    },
+    {
+      "label": "شاهد: Vital Proteins — packaging-led product reel",
+      "to": "/watch/ugc-video-ads/v-162g898"
+    }
   ],
   "sources": [
-    { "label": "Shopify: 4 types of UGC ads and how to collaborate on them (July 2026)", "href": "https://www.shopify.com/blog/ugc-ads" },
-    { "label": "FTC: Endorsement Guides, what people are asking", "href": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking" },
-    { "label": "TikTok Ads: Creative best practices for performance ads", "href": "https://ads.tiktok.com/help/article/creative-best-practices" },
-    { "label": "Meta Ads Guide: Instagram Reels video ad specifications", "href": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels" },
-    { "label": "TikTok Advertising Policies: Misleading and false content (AIGC)", "href": "https://ads.tiktok.com/help/article/tiktok-ads-policy-misleading-and-false-content" },
-    { "label": "Meta Business Help Center: AI info on ads created with generative AI", "href": "https://www.facebook.com/business/help/1010479435004531" }
+    {
+      "label": "Shopify: 4 types of UGC ads and how to collaborate on them (July 2026)",
+      "href": "https://www.shopify.com/blog/ugc-ads"
+    },
+    {
+      "label": "FTC: Endorsement Guides, what people are asking",
+      "href": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+    },
+    {
+      "label": "TikTok Ads: Creative best practices for performance ads",
+      "href": "https://ads.tiktok.com/help/article/creative-best-practices"
+    },
+    {
+      "label": "Meta Ads Guide: Instagram Reels video ad specifications",
+      "href": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels"
+    },
+    {
+      "label": "TikTok Advertising Policies: Misleading and false content (AIGC)",
+      "href": "https://ads.tiktok.com/help/article/tiktok-ads-policy-misleading-and-false-content"
+    },
+    {
+      "label": "Meta Business Help Center: AI info on ads created with generative AI",
+      "href": "https://www.facebook.com/business/help/1010479435004531"
+    }
   ],
   "cta": {
     "title": "لديك لقطات خام من صناع محتوى لم تستخدمها بعد؟",
     "body": "أرسلها إلينا. سنحولها إلى مقطع مجمّع للافتتاحيات ودفعة أولى من الإعلانات الجاهزة للاختبار، بمقاسات Reels وStories وTikTok، مع الترجمة النصية والمناطق الآمنة."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

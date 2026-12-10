@@ -41,7 +41,10 @@
       "label": "خدمات تحسين محركات البحث والنمو في البحث",
       "to": "/services/seo-and-search-growth"
     },
-    { "label": "تكلفة تحسين محركات البحث (دليل عالمي)", "to": "/blog/seo-cost" },
+    {
+      "label": "تكلفة تحسين محركات البحث (دليل عالمي)",
+      "to": "/blog/seo-cost"
+    },
     {
       "label": "صفحات الهبوط في إعلانات جوجل لشركات الخدمات",
       "to": "/blog/google-ads-landing-page-service-business"
@@ -50,7 +53,26 @@
       "label": "تحسين محركات البحث المحلي للشركات الصغيرة",
       "to": "/blog/local-seo-for-small-business"
     },
-    { "label": "تكلفة تصميم صفحة الهبوط", "to": "/blog/landing-page-design-cost" }
+    {
+      "label": "تكلفة تصميم صفحة الهبوط",
+      "to": "/blog/landing-page-design-cost"
+    },
+    {
+      "label": "شاهد: Mobile app promotion with animated branding",
+      "to": "/watch/performance-marketing-video-ads/v-1puqpaa"
+    },
+    {
+      "label": "شاهد: Phone-led creator lifestyle promotion",
+      "to": "/watch/performance-marketing-video-ads/v-1aljht7"
+    },
+    {
+      "label": "شاهد: Late-night spreadsheet workflow ad",
+      "to": "/watch/performance-marketing-video-ads/v-1fratz0"
+    },
+    {
+      "label": "شاهد: Outdoor creator action sequence",
+      "to": "/watch/performance-marketing-video-ads/v-1h4cwm5"
+    }
   ],
   "intro": "تكلفة إدارة إعلانات جوجل تتراوح بين 750 و15,000 دولار شهريًا في عام 2026، بالإضافة إلى الإنفاق الإعلاني. الرسوم حسب نطاق الإنفاق، ومعايير تكلفة النقرة، وميزانيات شهرية محسوبة.",
   "keyTakeaways": [
@@ -381,6 +403,6 @@
     }
   ],
   "title": "تكلفة إدارة إعلانات جوجل: رسوم الوكالات ومعايير تكلفة النقرة والميزانيات الشهرية (2026)",
-  "translatedAt": "2026-12-08",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

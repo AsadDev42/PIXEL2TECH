@@ -28,10 +28,37 @@
   ],
   "heading": "قائمة تحقق تسليم تحرير الفيديو: الملفات التي يحتاجها فريقك",
   "internalLinks": [
-    { "label": "خدمات تحرير الفيديو", "to": "/services/video-editing-and-ads" },
+    {
+      "label": "خدمات تحرير الفيديو",
+      "to": "/services/video-editing-and-ads"
+    },
     {
       "label": "أعمال المحتوى الطويل والبودكاست",
       "to": "/portfolio/long-form-video-and-podcast-production"
+    },
+    {
+      "label": "شاهد: Interior and property walkthrough",
+      "to": "/watch/long-form-video-editing/v-1w1pwnl"
+    },
+    {
+      "label": "شاهد: Mureka AI — product-led video edit",
+      "to": "/watch/long-form-video-editing/v-1udc1du"
+    },
+    {
+      "label": "شاهد: Home-studio presenter explainer",
+      "to": "/watch/long-form-video-editing/v-1symi2n"
+    },
+    {
+      "label": "شاهد: Portrait-led biographical edit",
+      "to": "/watch/long-form-video-editing/v-1vjzcuo"
+    },
+    {
+      "label": "شاهد: Document-led commentary with text highlights",
+      "to": "/watch/long-form-video-editing/v-1h949mt"
+    },
+    {
+      "label": "شاهد: Workplace montage with kinetic typography",
+      "to": "/watch/animated-explainer-videos/v-1hbc6w7"
     }
   ],
   "intro": "خطط لتسليم واضح لتحرير الفيديو: نسخ رئيسية معتمدة وتسميات توضيحية ومشاريع مصدر ووسائط مرتبطة وتراخيص موسيقى وأرشيف منظم للتحديثات المستقبلية.",
@@ -112,13 +139,16 @@
     }
   ],
   "sources": [
-    { "href": "https://www.w3.org/WAI/media/av/", "label": "W3C: الصوت والفيديو الميسّر" },
+    {
+      "href": "https://www.w3.org/WAI/media/av/",
+      "label": "W3C: الصوت والفيديو الميسّر"
+    },
     {
       "href": "https://support.google.com/youtube/answer/1722171?hl=en",
       "label": "YouTube: إعدادات ترميز الرفع الموصى بها"
     }
   ],
   "title": "قائمة تحقق تسليم تحرير الفيديو: الملفات التي يحتاجها فريقك",
-  "translatedAt": "2026-12-06",
+  "translatedAt": "2026-12-10",
   "translationMethod": "machine"
 }

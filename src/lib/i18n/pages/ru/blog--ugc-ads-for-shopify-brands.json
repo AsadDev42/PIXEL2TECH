@@ -71,11 +71,7 @@
       ],
       "table": {
         "caption": "Условия прав на использование, которые нужно письменно согласовать до запуска UGC-видео как рекламы",
-        "headers": [
-          "Условие",
-          "Что указать",
-          "Почему это важно"
-        ],
+        "headers": ["Условие", "Что указать", "Почему это важно"],
         "rows": [
           [
             "Тип использования",
@@ -137,12 +133,7 @@
       ],
       "table": {
         "caption": "Стартовая матрица монтажа из одной съёмки автора (пример)",
-        "headers": [
-          "Хук",
-          "Основная часть",
-          "Призыв к действию",
-          "Для чего"
-        ],
+        "headers": ["Хук", "Основная часть", "Призыв к действию", "Для чего"],
         "rows": [
           [
             "Сначала результат (кадр с итогом)",
@@ -252,6 +243,22 @@
     {
       "label": "Видеомонтаж и реклама",
       "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Смотреть: NO PRO — creator product unboxing",
+      "to": "/watch/ugc-video-ads/v-1kphtsk"
+    },
+    {
+      "label": "Смотреть: Biotin gummies — close-up product demonstration",
+      "to": "/watch/ugc-video-ads/v-zpzksy"
+    },
+    {
+      "label": "Смотреть: Puotrata — product and lifestyle close-ups",
+      "to": "/watch/ugc-video-ads/v-1cx5ztt"
+    },
+    {
+      "label": "Смотреть: Vital Proteins — packaging-led product reel",
+      "to": "/watch/ugc-video-ads/v-162g898"
     }
   ],
   "sources": [
@@ -284,5 +291,5 @@
     "title": "У вас лежат неиспользованные исходники от авторов?",
     "body": "Пришлите их нам. Мы смонтируем ролик из хуков и первый набор рекламы, готовой к тестам, в форматах для Reels, Stories и TikTok, с субтитрами и с учётом безопасных зон."
   },
-  "translatedAt": "2026-11-30"
+  "translatedAt": "2026-12-10"
 }

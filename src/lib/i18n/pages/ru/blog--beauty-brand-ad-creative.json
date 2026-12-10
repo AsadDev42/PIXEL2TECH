@@ -32,7 +32,10 @@
       "label": "Тестирование креативов Meta ads при малом бюджете",
       "to": "/blog/meta-ads-creative-testing-small-budget"
     },
-    { "label": "UGC-реклама для брендов Shopify", "to": "/blog/ugc-ads-for-shopify-brands" },
+    {
+      "label": "UGC-реклама для брендов Shopify",
+      "to": "/blog/ugc-ads-for-shopify-brands"
+    },
     {
       "label": "Руководство по видео продуктов Shopify",
       "to": "/blog/shopify-product-video-guide"
@@ -41,7 +44,26 @@
       "label": "Потоки Klaviyo не срабатывают на Shopify",
       "to": "/blog/klaviyo-flows-not-triggering-shopify"
     },
-    { "label": "Видеомонтаж и реклама", "to": "/services/video-editing-and-ads" }
+    {
+      "label": "Видеомонтаж и реклама",
+      "to": "/services/video-editing-and-ads"
+    },
+    {
+      "label": "Смотреть: Simple brow routine with Laminate Me gel",
+      "to": "/watch/madluvv-social-media-meta-ads/v-w4e2zm"
+    },
+    {
+      "label": "Смотреть: Set Me Setting Spray for melting makeup",
+      "to": "/watch/madluvv-social-media-meta-ads/v-109zujh"
+    },
+    {
+      "label": "Смотреть: The science behind perfectly shaped brows",
+      "to": "/watch/madluvv-social-media-meta-ads/v-w81a9l"
+    },
+    {
+      "label": "Смотреть: Clean stencil, clean brows",
+      "to": "/watch/madluvv-social-media-meta-ads/v-160jlml"
+    }
   ],
   "intro": "Хуки, ориентированные на доказательство, уроки, видео создателей и правила до и после и заявлений, которые решают, пройдёт ли реклама красоты на Meta и TikTok.",
   "keyTakeaways": [
@@ -273,5 +295,5 @@
     }
   ],
   "title": "Креативы для брендов красоты: форматы для Meta и TikTok",
-  "translatedAt": "2026-12-06"
+  "translatedAt": "2026-12-10"
 }
