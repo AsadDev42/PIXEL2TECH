@@ -24,7 +24,8 @@
     "verify:media": "node scripts/verify-media-metadata.mjs",
     "media:variants": "node scripts/generate-media-variants.mjs",
     "media:previews": "python3 scripts/create-video-previews.py",
-    "calendar:connect": "node scripts/connect-google-calendar.mjs"
+    "calendar:connect": "node scripts/connect-google-calendar.mjs",
+    "seo:indexnow": "node scripts/submit-indexnow.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

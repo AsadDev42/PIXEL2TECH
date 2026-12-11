@@ -37,6 +37,8 @@ const RESERVED_PREFIXES = [
 /** Real files served from /public or by a dedicated route. */
 const RESERVED_EXACT = new Set([
   "robots.txt",
+  // IndexNow ownership key file (public/<key>.txt).
+  "012ab93d47c55b27b1cf15e74a51ff49.txt",
   "llms.txt",
   "llms-full.txt",
   "sitemap.xml",
@@ -360,6 +362,13 @@ const REDIRECT_MAP: Record<string, string> = {
   "blog/top-marketing-agencies-in-pakistan": "/blog/compare-digital-marketing-agency-proposals",
   "blog/google-pakistan-office-30-billion-it-export-future":
     "/blog/how-to-outsource-web-development",
+
+  // Dead watch-page IDs from a retired poster naming (video IDs hash the
+  // poster path); Google discovered them from an old sitemap and they 404ed
+  // live (Search Console, Dec 2026). Send them to the live collection page
+  // that holds the same wedding videos.
+  "watch/wedding-video-and-reel-editing/v-0u1b6q": "/portfolio/wedding-video-and-reel-editing",
+  "watch/wedding-video-and-reel-editing/v-3g5m7o": "/portfolio/wedding-video-and-reel-editing",
 
   // --- Renamed portfolio slugs (the only place these are defined) ---
   "portfolio/creative-social-media-madluvv-social-and-meta-ads":

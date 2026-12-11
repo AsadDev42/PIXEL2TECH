@@ -318,6 +318,7 @@ const POSTS = [
       "selling-dubai-qatar-website-gulf-buyers",
       "local-seo-service-businesses-dubai-qatar",
       "ecommerce-website-cost",
+      "salla-vs-zid-vs-shopify",
     ],
   },
   {
@@ -582,6 +583,7 @@ const POSTS = [
       "shopify-development-cost",
       "website-development-cost",
       "website-maintenance-cost",
+      "salla-vs-zid-vs-shopify",
     ],
   },
   {
@@ -2226,7 +2228,7 @@ const POSTS = [
     author: "Asad Farooq",
     img: "/blog/covers/custom-quote-calculator-service-websites.jpg?v=3",
     imgAlt: "A small business owner reviewing a price quote on a laptop",
-    related: ["internal-tools-team-actually-use"],
+    related: ["internal-tools-team-actually-use", "salla-vs-zid-vs-shopify"],
   },
   {
     slug: "selling-peru-website-latin-american-buyers",

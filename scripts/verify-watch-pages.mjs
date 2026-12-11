@@ -56,6 +56,16 @@ const legacy = [
   ["/home/", 301, "/"],
   ["/portfolio/creative-social-media-product-launch-campaign", 301, "/portfolio"],
   ["/portfolio/branding/", 301, "/portfolio"],
+  [
+    "/watch/wedding-video-and-reel-editing/v-0u1b6q",
+    301,
+    "/portfolio/wedding-video-and-reel-editing",
+  ],
+  [
+    "/watch/wedding-video-and-reel-editing/v-3g5m7o",
+    301,
+    "/portfolio/wedding-video-and-reel-editing",
+  ],
   ["/your-brand-for-impact-with-deep-market-insights/", 301, "/services"],
   ["/wp-content/plugins/*", 410],
   ["/home-3-onepage/", 410],
