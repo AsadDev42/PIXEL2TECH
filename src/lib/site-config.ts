@@ -7,9 +7,9 @@ export const SITE = {
   name: "Pixel2Tech",
   url: "https://pixel2tech.com",
   /** One positioning line, used word for word in titles, footer and schema. */
-  positioning: "Branding, web design, video and automation studio for businesses worldwide",
+  positioning: "Growth agency to design, develop and grow businesses worldwide",
   shortDescription:
-    "Pixel2Tech is a creative and web studio based in Lahore, Pakistan, working with businesses worldwide, including the United States, United Kingdom, Canada and Europe. We design brands, build websites and apps, produce video and automate busywork.",
+    "Pixel2Tech is a growth agency based in Lahore, Pakistan, working with businesses in the United States, United Kingdom, Canada and Europe. We design brands, build websites and apps, produce video, automate busywork and help businesses grow.",
   email: "sales@pixel2tech.com",
   phoneDisplay: "+92 317 7475212",
   phoneE164: "+923177475212",
@@ -34,8 +34,6 @@ export const SITE = {
     "United Kingdom",
     "Spain",
     "Italy",
-    "United Arab Emirates",
-    "Qatar",
     "Singapore",
     "Malaysia",
     "Peru",
