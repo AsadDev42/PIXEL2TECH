@@ -4592,6 +4592,14 @@ export function getPostSummaries(): PostSummary[] {
   return POST_INDEX.map(toPostSummary);
 }
 
+/** Specific posts as card data, in the order of `slugs`. Unknown slugs are skipped. */
+export function getPostSummariesBySlugs(slugs: readonly string[]): PostSummary[] {
+  return slugs.flatMap((slug) => {
+    const post = BY_SLUG.get(slug);
+    return post ? [toPostSummary(post)] : [];
+  });
+}
+
 /** The `n` newest posts as card data. Does not load any article body. */
 export function getLatestPostSummaries(n: number): PostSummary[] {
   return POST_INDEX.slice(0, Math.max(0, n)).map(toPostSummary);

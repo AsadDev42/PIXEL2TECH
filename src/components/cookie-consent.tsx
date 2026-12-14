@@ -60,9 +60,12 @@ export function CookieConsent() {
           className="fixed inset-x-3 bottom-3 z-40 max-h-[calc(100vh-1.5rem)] overflow-y-auto rounded-2xl bg-slate-950 p-5 text-white shadow-2xl ring-1 ring-white/10 sm:bottom-6 sm:left-6 sm:right-24 lg:right-auto lg:flex lg:w-[min(60rem,calc(100%-8rem))] lg:items-center lg:gap-8 lg:p-6"
         >
           <div className="min-w-0 flex-1">
-            <h2 id="cookie-banner-title" className="text-base font-semibold tracking-tight">
+            <p
+              id="cookie-banner-title"
+              className="font-heading text-base font-semibold tracking-tight text-balance"
+            >
               Can we measure your visit?
-            </h2>
+            </p>
             <p className="mt-1 text-sm leading-relaxed text-slate-300">
               Essential cookies keep the site working. With your OK, Google Analytics and Microsoft
               Clarity show us which pages help and where visitors get stuck. No ads, no retargeting.{" "}
@@ -105,9 +108,12 @@ export function CookieConsent() {
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">
             Cookie settings
           </p>
-          <h2 id="cookie-settings-title" className="mt-2 text-2xl font-bold tracking-tight">
+          <p
+            id="cookie-settings-title"
+            className="mt-2 font-heading text-2xl font-bold tracking-tight text-balance"
+          >
             Choose what we can use
-          </h2>
+          </p>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
             Switch on only what you are comfortable with. You can change your mind any time from
             Cookie settings at the bottom of every page.

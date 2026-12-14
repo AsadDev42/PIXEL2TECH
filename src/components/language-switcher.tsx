@@ -65,7 +65,7 @@ export function LanguageSwitcher() {
         }}
       >
         <div className="language-dialog-heading">
-          <h2 id="language-title">{ui.language}</h2>
+          <p id="language-title">{ui.language}</p>
           <button type="button" aria-label={ui.close} onClick={() => dialog.current?.close()}>
             <X size={20} aria-hidden="true" />
           </button>

@@ -230,17 +230,6 @@
     "ru": "О компании",
     "ar": "عنّا"
   },
-  "Inside the studio": {
-    "es": "Dentro del estudio",
-    "de": "Einblick ins Studio",
-    "fr": "Dans les coulisses du studio",
-    "it": "Dentro lo studio",
-    "nl": "Kijk binnen in de studio",
-    "ja": "スタジオの裏側",
-    "zh-HK": "走進工作室",
-    "ru": "Студия изнутри",
-    "ar": "داخل الاستوديو"
-  },
   "About us": {
     "es": "Sobre nosotros",
     "de": "Über uns",
@@ -251,17 +240,6 @@
     "zh-HK": "關於我們",
     "ru": "О нас",
     "ar": "من نحن"
-  },
-  "Our studio, team and way of working": {
-    "es": "Nuestro estudio, equipo y forma de trabajar",
-    "de": "Unser Studio, Team und unsere Arbeitsweise",
-    "fr": "Notre studio, notre équipe et notre méthode",
-    "it": "Il nostro studio, il team e il nostro metodo",
-    "nl": "Onze studio, ons team en onze werkwijze",
-    "ja": "スタジオ、チーム、仕事の進め方",
-    "zh-HK": "我們的工作室、團隊及工作方式",
-    "ru": "Наша студия, команда и подход к работе",
-    "ar": "الاستوديو والفريق وأسلوب عملنا"
   },
   "Our people": {
     "es": "Nuestro equipo",
@@ -361,17 +339,6 @@
     "zh-HK": "新聞及傳媒資料",
     "ru": "Пресса и медиакит",
     "ar": "الصحافة والملف الإعلامي"
-  },
-  "Studio overview and media contact": {
-    "es": "Resumen del estudio y contacto de prensa",
-    "de": "Studioprofil und Pressekontakt",
-    "fr": "Présentation du studio et contact presse",
-    "it": "Profilo dello studio e contatti stampa",
-    "nl": "Studio-overzicht en perscontact",
-    "ja": "スタジオ概要と取材窓口",
-    "zh-HK": "工作室簡介及傳媒聯絡",
-    "ru": "Информация о студии и контакты для СМИ",
-    "ar": "نبذة عن الاستوديو وجهة التواصل الإعلامي"
   },
   "Services": {
     "es": "Servicios",
@@ -735,17 +702,6 @@
     "zh-HK": "Shopify 檢查清單",
     "ru": "Чек-лист для Shopify",
     "ar": "قائمة تحقق Shopify"
-  },
-  "Studio facts": {
-    "es": "Datos del estudio",
-    "de": "Fakten zum Studio",
-    "fr": "Le studio en bref",
-    "it": "Lo studio in breve",
-    "nl": "Feiten over de studio",
-    "ja": "スタジオ概要",
-    "zh-HK": "工作室資料",
-    "ru": "Факты о студии",
-    "ar": "حقائق عن الاستوديو"
   },
   "Solutions": {
     "es": "Soluciones",
@@ -2924,5 +2880,49 @@
     "zh-HK": "設計、網站開發、影片及自動化。",
     "ru": "Дизайн, веб-разработка, видео и автоматизация.",
     "ar": "التصميم وتطوير المواقع والفيديو والأتمتة."
+  },
+  "Inside Pixel2Tech": {
+    "es": "Por dentro de Pixel2Tech",
+    "de": "Einblick in Pixel2Tech",
+    "fr": "Dans les coulisses de Pixel2Tech",
+    "it": "Dentro Pixel2Tech",
+    "nl": "Binnenkijken bij Pixel2Tech",
+    "ja": "Pixel2Techの内側",
+    "zh-HK": "走進 Pixel2Tech",
+    "ru": "Внутри Pixel2Tech",
+    "ar": "داخل Pixel2Tech"
+  },
+  "Our team and way of working": {
+    "es": "Nuestro equipo y forma de trabajar",
+    "de": "Unser Team und unsere Arbeitsweise",
+    "fr": "Notre équipe et notre façon de travailler",
+    "it": "Il nostro team e il nostro modo di lavorare",
+    "nl": "Ons team en onze manier van werken",
+    "ja": "チームと働き方",
+    "zh-HK": "我們的團隊及工作方式",
+    "ru": "Наша команда и способ работы",
+    "ar": "فريقنا وطريقة عملنا"
+  },
+  "Company overview and media contact": {
+    "es": "Resumen de la empresa y contacto de prensa",
+    "de": "Unternehmensüberblick und Medienkontakt",
+    "fr": "Présentation de l'entreprise et contact presse",
+    "it": "Panoramica aziendale e contatto stampa",
+    "nl": "Bedrijfsoverzicht en mediacontact",
+    "ja": "会社概要と報道関係のお問い合わせ",
+    "zh-HK": "公司概覽及媒體聯絡",
+    "ru": "Обзор компании и контакт для СМИ",
+    "ar": "نبذة عن الشركة وجهة الاتصال الإعلامي"
+  },
+  "Company facts": {
+    "es": "Datos de la empresa",
+    "de": "Fakten zum Unternehmen",
+    "fr": "L'entreprise en bref",
+    "it": "Dati sull'azienda",
+    "nl": "Bedrijfsfeiten",
+    "ja": "会社概要データ",
+    "zh-HK": "公司資料",
+    "ru": "Факты о компании",
+    "ar": "حقائق عن الشركة"
   }
 }

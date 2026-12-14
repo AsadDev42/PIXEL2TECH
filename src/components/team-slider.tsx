@@ -32,7 +32,9 @@ export function TeamCard({ member, clone = false }: { member: TeamMember; clone?
           loading="lazy"
           decoding="async"
           src={member.img}
-          alt={clone ? "" : `Portrait of ${member.name}, ${member.role} at Pixel2Tech`}
+          width={600}
+          height={800}
+          alt={clone ? "" : member.photoAlt}
           draggable={false}
           className="pointer-events-none h-full w-full object-cover transition duration-500 [@media(hover:hover)]:grayscale [@media(hover:hover)]:group-hover:grayscale-0"
         />

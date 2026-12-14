@@ -1,7 +1,13 @@
 import { ArrowUpRight, ClipboardCheck, PackageCheck, Route, Users } from "lucide-react";
 import { BookCallButton } from "@/components/book-call-button";
+import { LinkedText, type InlineLink } from "@/components/linked-text";
 
-const commitments = [
+const commitments: {
+  icon: typeof Users;
+  title: string;
+  text: string;
+  links?: readonly InlineLink[];
+}[] = [
   {
     icon: Users,
     title: "You know who's doing the work",
@@ -11,11 +17,12 @@ const commitments = [
     icon: ClipboardCheck,
     title: "The scope is in writing",
     text: "Deliverables, milestones and a written quote before production begins.",
+    links: [{ text: "written quote", to: "/pricing" }],
   },
   {
     icon: Route,
-    title: "One direction across the work",
-    text: "Brand, website, video and automation follow the same plan.",
+    title: "One plan to help your company grow",
+    text: "Brand, website, video and automation all follow the same direction.",
   },
   {
     icon: PackageCheck,
@@ -33,12 +40,12 @@ export function StudioCommitments() {
             id="home-commitments-title"
             className="text-4xl font-bold leading-[1.05] tracking-tight md:text-6xl lg:col-span-7"
           >
-            What you can expect from us
+            What you can expect from your growth partner
           </h2>
           <div className="min-w-0 lg:col-span-5">
             <p className="text-lg leading-relaxed text-muted-foreground">
-              From the first conversation to the final handover, you work with the people doing the
-              work.
+              A true partner in growth stays close. From the first conversation to the final
+              handover, you work with the people doing the work.
             </p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
               <BookCallButton
@@ -57,7 +64,9 @@ export function StudioCommitments() {
             <li key={item.title} className="min-w-0 border-t border-border pt-8">
               <item.icon size={28} strokeWidth={1.5} className="text-primary" aria-hidden="true" />
               <h3 className="mt-6 text-xl font-bold leading-snug tracking-tight">{item.title}</h3>
-              <p className="mt-3 leading-relaxed text-muted-foreground">{item.text}</p>
+              <p className="mt-3 leading-relaxed text-muted-foreground">
+                {item.links ? <LinkedText text={item.text} links={item.links} /> : item.text}
+              </p>
             </li>
           ))}
         </ul>

@@ -212,14 +212,14 @@ const NAV: readonly NavItem[] = [
   {
     label: "About",
     to: "/about",
-    feature: { title: "Inside the studio", cards: ABOUT_CARDS },
+    feature: { title: "Inside Pixel2Tech", cards: ABOUT_CARDS },
     children: [
       {
         kind: "page",
         label: "About us",
         to: "/about",
         icon: Users,
-        description: "Our studio, team and way of working",
+        description: "Our team and way of working",
       },
       {
         kind: "page",
@@ -254,7 +254,7 @@ const NAV: readonly NavItem[] = [
         label: "Press and media kit",
         to: "/press",
         icon: Newspaper,
-        description: "Studio overview and media contact",
+        description: "Company overview and media contact",
       },
     ],
   },
@@ -844,7 +844,7 @@ export function SiteNav() {
               width={411}
               height={98}
               src={logoAsset.url}
-              alt="Pixel2Tech"
+              alt="Pixel2Tech growth agency logo"
               className="block h-9 w-auto sm:h-10 dark:hidden"
             />
             <MediaImage
@@ -852,7 +852,7 @@ export function SiteNav() {
               width={411}
               height={98}
               src={logoDarkAsset.url}
-              alt="Pixel2Tech"
+              alt="Pixel2Tech growth agency logo"
               // Lazy: a display:none image never loads, so light-mode visitors skip it.
               loading="lazy"
               className="hidden h-9 w-auto sm:h-10 dark:block"
@@ -1157,7 +1157,7 @@ const FOOTER_NAV: { title: string; links: FooterLink[] }[] = [
       { label: "Shopify checklist", to: "/resources/shopify-store-checklist" },
       { label: "Help center", to: "/help-center" },
       { label: "Trust center", to: "/trust-center" },
-      { label: "Studio facts", to: "/llm-info" },
+      { label: "Company facts", to: "/llm-info" },
     ],
   },
   {
@@ -1226,11 +1226,11 @@ export function SiteFooter() {
                 id="footer-cta-title"
                 className="mt-4 max-w-lg text-3xl font-semibold leading-tight tracking-tight text-foreground text-balance sm:text-4xl"
               >
-                Bring us your next brief
+                Ready to grow? Bring us your next brief
               </h2>
               <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-                A brand, website, video or workflow. Tell us what needs to happen and who it needs
-                to reach.
+                A brand, website, video or workflow. Tell us where you want to go, and our business
+                growth solutions will help you get there.
               </p>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <BookCallButton
@@ -1288,12 +1288,12 @@ export function SiteFooter() {
                   width={411}
                   height={98}
                   src={logoDarkAsset.url}
-                  alt="Pixel2Tech"
+                  alt="Pixel2Tech growth agency logo"
                   className="h-10 w-auto"
                 />
               </Link>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Branding, websites, video and automation.
+                Design, Develop &amp; Grow.
               </p>
             </div>
             <div>

@@ -16,7 +16,8 @@ import { TeamSlider } from "@/components/team-slider";
 import { StudioCommitments } from "@/components/studio-commitments";
 import { VideoTestimonials } from "@/components/video-testimonials";
 import { trackEvent } from "@/lib/analytics";
-import { getLatestPostSummaries } from "@/lib/blog-index";
+import { getPostSummariesBySlugs } from "@/lib/blog-index";
+import { LinkedText } from "@/components/linked-text";
 import {
   heroColumns,
   heroLcpImage,
@@ -63,9 +64,19 @@ const BTN_SECONDARY = `${BTN} border border-border bg-background text-foreground
 /* ------------------------------------------------------------------------ */
 
 const OG_IMAGE = "https://pixel2tech.com/media/3498a579-8ac4-4a89-a464-1e37e768b3d0/og-image.jpg";
-const TITLE = "Pixel2Tech | Web Design, Branding & Video for US & UK";
+const TITLE = "Growth Agency to Design, Develop & Grow | Pixel2Tech";
 const DESCRIPTION =
-  "Branding, website design, video editing and SEO for US and UK businesses. Work directly with our Lahore studio, with a clear scope and fixed written quote.";
+  "Pixel2Tech is your growth partner. One full service agency for branding, websites, video, SEO and AI, working with businesses worldwide. Get a fixed quote.";
+const SOCIAL_TITLE = "Your Growth Partner to Design, Develop & Grow";
+const SOCIAL_DESCRIPTION =
+  "Branding, websites, video, SEO and AI from one growth agency. One team and the complete package for businesses worldwide.";
+
+/** Latest insights: US and Europe guides, in display order. */
+const INSIGHT_SLUGS = [
+  "best-branding-agencies-europe",
+  "selling-to-us-customers-website-trust",
+  "best-web-design-agencies-europe",
+] as const;
 
 const HERO_TILE_SIZES = "(max-width: 479px) 30vw, (max-width: 767px) 144px, 170px";
 
@@ -78,18 +89,15 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },
-      { property: "og:title", content: TITLE },
-      {
-        property: "og:description",
-        content:
-          "Explore real Shopify stores, websites, video and automation from our in-house Lahore studio. Meet the team and plan your next project.",
-      },
+      { name: "robots", content: "index, follow, max-image-preview:large" },
+      { property: "og:title", content: SOCIAL_TITLE },
+      { property: "og:description", content: SOCIAL_DESCRIPTION },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE.url}/` },
       { property: "og:image", content: OG_IMAGE },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: TITLE },
-      { name: "twitter:description", content: DESCRIPTION },
+      { name: "twitter:title", content: SOCIAL_TITLE },
+      { name: "twitter:description", content: SOCIAL_DESCRIPTION },
       { name: "twitter:image", content: OG_IMAGE },
     ],
     links: [
@@ -123,16 +131,6 @@ export const Route = createFileRoute("/")({
           about: { "@id": `${SITE.url}/#organization` },
         }),
       },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-          ],
-        }),
-      },
     ],
   }),
 });
@@ -150,6 +148,8 @@ function HeroTile({ media, paused }: { media: HeroMedia; paused: boolean }) {
         src={media.src}
         poster={media.poster}
         paused={paused}
+        width={384}
+        height={683}
         className={box}
       />
     );
@@ -184,11 +184,12 @@ function Hero() {
             id="home-hero-title"
             className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-4xl lg:text-5xl xl:text-6xl"
           >
-            Helping Your Business <span className="block text-primary">Move Forward.</span>
+            Your Growth Partner to{" "}
+            <span className="block text-primary">Design, Develop &amp; Grow.</span>
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:mt-6 sm:text-lg">
-            Branding, websites, video and SEO from one team. We help US and UK businesses move
-            forward, turning a clear plan into work that&apos;s ready to launch.
+            Pixel2Tech is a growth agency that brings branding, websites, video, SEO and AI together
+            in one team, so your business gets the complete package in one place.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <BookCallButton source="home_hero" className={`${BTN_PRIMARY} w-full sm:w-auto`} />
@@ -295,8 +296,8 @@ function Brands() {
           Brands we&apos;ve worked with
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-sm text-muted-foreground sm:text-[15px]">
-          From startups to established businesses in e-commerce, beauty, fashion and professional
-          services.
+          A digital partner to startups and established businesses in e-commerce, beauty, fashion
+          and professional services.
         </p>
       </div>
       <LoopSlider
@@ -314,6 +315,8 @@ function Brands() {
               decoding="async"
               src={b.src}
               alt={b.name}
+              width={112}
+              height={32}
               draggable={false}
               className={`pointer-events-none max-w-full object-contain opacity-80 transition hover:opacity-100 ${b.imageClassName ?? `h-6 sm:h-8 ${b.darkSrc ? "dark:hidden" : "dark:invert"}`}`}
             />
@@ -323,6 +326,8 @@ function Brands() {
                 decoding="async"
                 src={b.darkSrc}
                 alt={b.name}
+                width={112}
+                height={32}
                 draggable={false}
                 className="pointer-events-none hidden h-6 max-w-full object-contain opacity-80 transition hover:opacity-100 sm:h-8 dark:block"
               />
@@ -338,6 +343,19 @@ function Brands() {
 /* What we make (the nine canonical services)                                */
 /* ------------------------------------------------------------------------ */
 
+/** Alt text of each service card (the card's visible title is the link text). */
+const SERVICE_ALT: Record<(typeof workItems)[number]["title"], string> = {
+  "Website Development": "Website design and development by Pixel2Tech",
+  "Branding & Design": "Branding and design by Pixel2Tech",
+  "WordPress & Shopify": "WordPress and Shopify stores by Pixel2Tech",
+  "Custom Platforms & Apps": "Custom platforms and apps by Pixel2Tech",
+  "Automation & CRM": "Automation and CRM by Pixel2Tech",
+  "AI Solutions": "AI solutions by Pixel2Tech",
+  "SEO & Search Growth": "SEO and search growth by Pixel2Tech",
+  "Social Media & Email": "Social media and email by Pixel2Tech",
+  "Video Editing & Ads": "Video editing and ads by Pixel2Tech",
+};
+
 function WhatWeMake() {
   const navigate = useNavigate();
   return (
@@ -346,11 +364,20 @@ function WhatWeMake() {
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">
             <h2 id="home-services-title" className={H2}>
-              What we <span className="text-primary">make</span>
+              Everything your business needs to <span className="text-primary">grow</span>
             </h2>
             <p className={LEAD}>
-              Branding, websites and stores, apps, automation, search, social and video, all done
-              in-house. Drag to explore.
+              <LinkedText
+                text="Our business growth services cover branding, website design and development, apps, automation, SEO, social and video, all done in-house. Drag to explore."
+                links={[
+                  { text: "business growth services", to: "/services" },
+                  {
+                    text: "website design and development",
+                    to: "/services/$slug",
+                    params: { slug: "website-development" },
+                  },
+                ]}
+              />
             </p>
           </div>
           <Link to="/services" className={`${BTN_SECONDARY} shrink-0 self-start sm:self-auto`}>
@@ -366,7 +393,7 @@ function WhatWeMake() {
         speed={40}
         gapClassName="gap-4 sm:gap-5"
         className="mt-8 sm:mt-10"
-        ariaLabel="What we make"
+        ariaLabel="Everything your business needs to grow"
         onItemClick={(w) =>
           navigate({ to: "/services/$slug", params: { slug: serviceAnchor(w.title) } })
         }
@@ -378,8 +405,10 @@ function WhatWeMake() {
             {w.video ? (
               <AutoVideo
                 src={w.img}
-                title={`${w.title} — service showcase`}
+                title={SERVICE_ALT[w.title]}
                 poster={w.poster}
+                width={640}
+                height={853}
                 className="pointer-events-none h-full w-full opacity-90 transition duration-700 group-hover:scale-110"
               />
             ) : (
@@ -389,7 +418,7 @@ function WhatWeMake() {
                 src={w.img}
                 width={640}
                 height={853}
-                alt={`${w.title} — service showcase`}
+                alt={SERVICE_ALT[w.title]}
                 draggable={false}
                 className="pointer-events-none h-full w-full object-cover opacity-90 transition duration-700 group-hover:scale-110"
               />
@@ -487,11 +516,12 @@ function Approach() {
             id="home-approach-title"
             className="text-3xl font-bold leading-[1.05] tracking-tight sm:text-4xl lg:text-5xl"
           >
-            Brand, website and video from <span className="text-[#4DA3FF]">one studio</span>
+            A full service agency, from first design to{" "}
+            <span className="text-[#4DA3FF]">growth</span>
           </h2>
           <p className="mt-6 max-w-md text-base leading-relaxed text-white/80 dark:text-muted-foreground">
-            One brief for your brand, website and video. Our designers, developers and editors work
-            together, so the identity carries through to launch.
+            One brief covers your brand, website and video. Our designers, developers and editors
+            work as one growth agency, so your identity carries through to launch and beyond.
           </p>
           {portraitPerson ? (
             <p className="mt-8 text-sm text-white/70 dark:text-muted-foreground">
@@ -522,7 +552,7 @@ function Approach() {
               height={707}
               alt={
                 portraitPerson
-                  ? `Portrait of ${portraitPerson.name}, ${portraitPerson.role} at Pixel2Tech`
+                  ? `${portraitPerson.name}, Co-Founder and COO of growth agency Pixel2Tech`
                   : ""
               }
               className="h-full w-full object-contain"
@@ -559,7 +589,12 @@ function Team() {
           <h2 id="home-team-title" className={H2}>
             Meet the people behind the work
           </h2>
-          <p className={LEAD}>Designers, developers and video editors, all in-house.</p>
+          <p className={LEAD}>
+            <LinkedText
+              text="The designers, developers and video editors behind your growth, all in-house."
+              links={[{ text: "designers, developers and video editors", to: "/our-people" }]}
+            />
+          </p>
         </div>
         <Link to="/about" className={`${BTN_SECONDARY} shrink-0 self-start sm:self-auto`}>
           About the team
@@ -583,7 +618,7 @@ function Studio() {
         <figure>
           <MediaImage
             src={officeStudioAsset.url}
-            alt="Pixel2Tech designers and developers working at their desks"
+            alt="Pixel2Tech growth agency team at work in Lahore"
             width={800}
             height={600}
             loading="lazy"
@@ -591,17 +626,19 @@ function Studio() {
             className="aspect-[4/3] w-full rounded-3xl object-cover"
           />
           <figcaption className="mt-3 text-sm text-muted-foreground">
-            Our studio in {SITE.location}
+            Our team in {SITE.location}
           </figcaption>
         </figure>
 
         <div className="min-w-0">
           <h2 id="home-studio-title" className={H2}>
-            One studio. One team. {STATS.projects} projects.
+            One team. One growth partner. {STATS.projects} projects.
           </h2>
           <p className={LEAD}>
-            Our team works side by side in Lahore. Clients work with us through email, WhatsApp and
-            Google Meet.
+            <LinkedText
+              text="Our team works side by side in Lahore as a business growth agency for clients across the US, UK and Europe. We work with you through email, WhatsApp and Google Meet."
+              links={[{ text: "Our team", to: "/about" }]}
+            />
           </p>
           <dl className="mt-8 grid grid-cols-2 gap-3 sm:gap-4">
             {STUDIO_FACTS.map((f) => (
@@ -626,7 +663,7 @@ function Studio() {
 /* ------------------------------------------------------------------------ */
 
 function Insights() {
-  const posts = getLatestPostSummaries(3);
+  const posts = getPostSummariesBySlugs(INSIGHT_SLUGS);
   return (
     <section aria-labelledby="home-insights-title" className={`bg-background ${SECTION_Y}`}>
       <div className={CONTAINER}>
@@ -636,7 +673,8 @@ function Insights() {
               Latest insights
             </h2>
             <p className={LEAD}>
-              Notes from our work on branding, websites, search and automation.
+              Practical ideas to help grow your business, from our work on branding, websites,
+              search and automation.
             </p>
           </div>
           <Link to="/blog" className={`${BTN_SECONDARY} shrink-0 self-start sm:self-auto`}>
@@ -702,7 +740,7 @@ function HomeFaq() {
           </h2>
           <p className={LEAD}>Timelines, pricing and how a project starts.</p>
         </div>
-        <Faq items={HOME_FAQS} />
+        <Faq items={HOME_FAQS} headings />
       </div>
     </section>
   );

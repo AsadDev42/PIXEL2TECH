@@ -126,7 +126,7 @@ export function HomeSelectedWork() {
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-primary">
-              The work, across disciplines
+              Design. Develop. Grow.
             </p>
             <h2 id="home-work-title" className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
               One team. A whole range of work.
@@ -161,7 +161,9 @@ export function HomeSelectedWork() {
               <MediaImage
                 src={work.image}
                 alt={`${work.name} project preview`}
-                loading={abs <= 1 ? "eager" : "lazy"}
+                width={1280}
+                height={Math.round(1280 / work.ratio)}
+                loading="lazy"
                 decoding="async"
                 draggable={false}
                 className="h-full w-full object-cover"

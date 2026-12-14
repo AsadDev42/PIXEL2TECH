@@ -9,6 +9,8 @@ export type TeamMember = {
   name: string;
   role: string;
   img: string;
+  /** Alt text for the portrait. */
+  photoAlt: string;
   /** Internal profile page, when the person has one. */
   profile?: "/usama-farooq" | "/asad-farooq" | "/saad";
   linkedin?: string;
@@ -27,6 +29,7 @@ export const ALL_TEAM: TeamMember[] = [
     name: "Usama Farooq",
     role: "CEO & Founder",
     img: teamUsama.url,
+    photoAlt: "Usama Farooq, CEO and Founder of Pixel2Tech",
     profile: "/usama-farooq",
     founder: true,
     linkedin: "https://www.linkedin.com/in/osama-farooq-manj/",
@@ -35,6 +38,7 @@ export const ALL_TEAM: TeamMember[] = [
     name: "Asad Farooq",
     role: "Co-Founder & COO",
     img: teamAsad.url,
+    photoAlt: "Asad Farooq, Co-Founder and COO of Pixel2Tech",
     profile: "/asad-farooq",
     founder: true,
     linkedin: "https://www.linkedin.com/in/designerasad/",
@@ -43,12 +47,28 @@ export const ALL_TEAM: TeamMember[] = [
     name: "Saad",
     role: "Creative Video Editor",
     img: teamSaad.url,
+    photoAlt: "Saad, Video Editor at Pixel2Tech",
     profile: "/saad",
     linkedin: "https://www.linkedin.com/in/designersaadpk/",
   },
-  { name: "Gul E Zahra", role: "Creative Brand Designer", img: teamGul.url },
-  { name: "Ahsan Mushtaq", role: "Website Developer", img: teamAhsan.url },
-  { name: "Noman Ahmed", role: "Video Editor", img: teamNoman.url },
+  {
+    name: "Gul E Zahra",
+    role: "Creative Brand Designer",
+    img: teamGul.url,
+    photoAlt: "Gul E Zahra, Brand Designer at Pixel2Tech",
+  },
+  {
+    name: "Ahsan Mushtaq",
+    role: "Website Developer",
+    img: teamAhsan.url,
+    photoAlt: "Ahsan Mushtaq, Website Developer at Pixel2Tech",
+  },
+  {
+    name: "Noman Ahmed",
+    role: "Video Editor",
+    img: teamNoman.url,
+    photoAlt: "Noman Ahmed, Video Editor at Pixel2Tech",
+  },
 ];
 
 /** The in-house team shown on the site. Shown on Home and About. */

@@ -873,8 +873,13 @@ svg {
   background: var(--background);
   border-bottom: 1px solid var(--border);
 }
-.language-dialog-heading h2 {
+/* A plain paragraph (not an H2, so no heading precedes the page's H1) styled as the old heading. */
+.language-dialog-heading #language-title {
+  font-family: var(--font-heading);
   font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  text-wrap: balance;
 }
 .language-dialog-heading button {
   display: grid;

@@ -10,6 +10,9 @@ type Props = {
   poster?: string;
   /** Stops playback, e.g. from a "Pause motion" button. */
   paused?: boolean;
+  /** Intrinsic size of the poster, so the browser reserves its space before it loads. */
+  width?: number;
+  height?: number;
 };
 
 type NetworkInformationLike = { saveData?: boolean; effectiveType?: string };
@@ -50,7 +53,15 @@ function afterPageLoad(cb: () => void): () => void {
  * prefers reduced motion or is on Data Saver / a 2G-3G connection: the poster
  * stays instead. Off-screen, hidden-tab and paused clips stop decoding.
  */
-function AutoVideoImpl({ title, src, className = "", poster, paused = false }: Props) {
+function AutoVideoImpl({
+  title,
+  src,
+  className = "",
+  poster,
+  paused = false,
+  width,
+  height,
+}: Props) {
   const wrapperRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   // The <video> element (and its download) only exists once playback is wanted.
@@ -113,7 +124,9 @@ function AutoVideoImpl({ title, src, className = "", poster, paused = false }: P
       {poster ? (
         <MediaImage
           src={poster}
-          alt={`${title} — preview frame`}
+          alt={title}
+          width={width}
+          height={height}
           loading="lazy"
           decoding="async"
           draggable={false}

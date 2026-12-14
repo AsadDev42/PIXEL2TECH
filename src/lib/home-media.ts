@@ -102,7 +102,7 @@ const TALKING_HEAD = "vip-talking-head-videos";
 /** Three vertical hero columns (md and up), each looping independently. */
 export const heroColumns: HeroMedia[][] = [
   [
-    vid(heroSpiral, heroSpiralPoster, "Animated brand and motion-design study"),
+    vid(heroSpiral, heroSpiralPoster, "Brand and motion design animation"),
     portfolioVideo(SHORT_FORM, 1, "Short-form social video from our portfolio"),
     socialPost(5, "Iced latte social media design"),
     vid(heroSticky, heroStickyPoster, "Graphic design layout animation"),
@@ -116,7 +116,7 @@ export const heroColumns: HeroMedia[][] = [
     socialPost(2, "T-shirt brand social media design", "post"),
     img(heroLovebites384, heroLovebites576, "Lovebites snack packaging design"),
     portfolioVideo(TALKING_HEAD, 2, "Talking-head video from our portfolio"),
-    vid(heroDesk, heroDeskPoster, "Creative production workspace"),
+    vid(heroDesk, heroDeskPoster, "Growth agency team workspace at Pixel2Tech"),
     portfolioVideo(TALKING_HEAD, 3, "Talking-head video from our portfolio"),
   ],
   [
@@ -157,7 +157,7 @@ export const heroMobileTiles: { src: string; srcSet?: string; alt: string }[] = 
     src: heroArmpearl384.url,
     srcSet: srcSet(heroArmpearl384, heroArmpearl576),
   },
-  { alt: "Animated brand and motion-design preview", src: heroSpiralPoster.url },
+  { alt: "Brand and motion design animation", src: heroSpiralPoster.url },
 ];
 
 export type ServiceName = (typeof SERVICES)[number];
