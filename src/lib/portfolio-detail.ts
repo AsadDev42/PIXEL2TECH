@@ -140,6 +140,22 @@ const POST = {
   },
 } satisfies Record<string, RelatedLink>;
 
+// This collection answers wedding-specific buying and handoff questions.
+const WEDDING_READING: RelatedLink[] = [
+  {
+    slug: "wedding-video-editing-outsourcing-europe",
+    label: "Outsourcing wedding video editing in Europe",
+  },
+  {
+    slug: "how-to-brief-a-video-editor-first-cut",
+    label: "How to brief a video editor for the first cut",
+  },
+  {
+    slug: "video-deliverables-aspect-ratio-brief",
+    label: "Plan video deliverables and aspect ratios",
+  },
+];
+
 const BANKS: Record<string, DetailBank> = {
   "Social Media": {
     process: [
@@ -1768,6 +1784,8 @@ export function getProjectDetail(item: PortfolioItem): ProjectDetail {
   const bank = BANKS[item.subcategory] ?? FALLBACK;
   return {
     ...bank,
+    relatedReading:
+      item.slug === "wedding-video-and-reel-editing" ? WEDDING_READING : bank.relatedReading,
     whyItMatters: pickFromBank(bank.whyItMatters, slugHash(item.slug)),
   };
 }
