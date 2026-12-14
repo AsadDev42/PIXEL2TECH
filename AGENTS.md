@@ -5,7 +5,7 @@ Guidance for AI coding agents working in this repository.
 ## Project
 
 Pixel2Tech agency website (pixel2tech.com). TanStack Start (file-based routes), React 19,
-Tailwind CSS v4, Vite 8, Nitro 3. Hosted on Prisma Compute; data lives in Prisma Postgres
+Tailwind CSS v4, Vite 8, Nitro 3. Hosted on a Google Cloud VM; data lives in PostgreSQL on that VM
 (Prisma ORM). Source of truth is GitHub: `AsadDev42/PIXEL2TECH`, branch `main`.
 
 ## Commands
@@ -22,9 +22,24 @@ Tailwind CSS v4, Vite 8, Nitro 3. Hosted on Prisma Compute; data lives in Prisma
 
 ## Deployment
 
-A push to `main` triggers `.github/workflows/prisma-deploy.yml`, which builds the site and deploys
-it to Prisma Compute from `deploy/prisma`. Anything merged to `main` goes live, so keep `main`
-building. Do not force-push or rewrite published history. Details are in `DEPLOY.md`.
+Production is a Google Cloud VM (GCE), not Prisma Compute. Every push to `main` goes live: the VM
+checks `main` every 5 minutes, builds it (`npm run build` with `NITRO_PRESET=node-server`), applies
+migrations from `deploy/prisma/migrations`, health-checks the new build and only then switches to
+it. If the build or health check fails, the VM keeps serving the previous version and rolls back by
+itself. There is no staging: `main` is production, so keep `main` building. Do not force-push or
+rewrite published history.
+
+- The database is PostgreSQL on the VM. `deploy/prisma/` (contract, migrations, `service.ts`) is
+  still the app's data layer; do not delete or restructure it.
+- Secrets and env vars (Resend, Google Calendar, database URL) live in `/etc/pixel2tech/web.env` on
+  the VM. Never commit them. If a change needs a new variable, ask the maintainer to add it before
+  pushing the change that depends on it.
+- The `prisma-deploy` GitHub workflow is disabled on purpose. Do not re-enable it, run
+  `prisma deploy`, or create anything in Prisma Cloud.
+- Videos stay on the existing GitHub release / jsDelivr pattern (`src/lib/portfolio-video-host.json`).
+  The build strips them from the server output, so 500s on `/media/*.mp4` are expected.
+
+Details are in `DEPLOY.md`.
 
 ## Documentation
 

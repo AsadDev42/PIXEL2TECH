@@ -1,26 +1,54 @@
 # Deploying pixel2tech.com
 
-This site no longer uses Lovable. Here is where each part lives now:
+## Current production setup
 
-| Part                         | Where it lives                                                                 |
-| ---------------------------- | ------------------------------------------------------------------------------ |
-| Code                         | GitHub: `AsadDev42/PIXEL2TECH`, branch `main`                                  |
-| Hosting (the running site)   | Prisma Compute, project `pixel2tech`, service `web`, region `us-west-1`        |
-| Database (contact form rows) | Prisma Postgres, created and migrated by the deploy (`deploy/prisma/`)         |
-| Emails (contact form)        | Resend (`RESEND_API_KEY`)                                                      |
-| Domain and DNS               | Cloudflare (zone `pixel2tech.com`)                                             |
-| Deploys                      | GitHub Actions: `.github/workflows/prisma-deploy.yml`, on every push to `main` |
+Production is a **Google Cloud VM (GCE)**. Nothing is hosted on Prisma any more.
 
-You do the one-time setup below once. After that, pushing to `main` is all it takes.
+| Part                       | Where it lives                                                              |
+| -------------------------- | --------------------------------------------------------------------------- |
+| Code                       | GitHub: `AsadDev42/PIXEL2TECH`, branch `main`                               |
+| Hosting (the running site) | Google Cloud VM, Node server built with `NITRO_PRESET=node-server`          |
+| Database                   | PostgreSQL on the same VM; schema and migrations in `deploy/prisma/`        |
+| Secrets and env vars       | `/etc/pixel2tech/web.env` on the VM (Resend, Google Calendar, database URL) |
+| Domain and DNS             | Cloudflare (zone `pixel2tech.com`)                                          |
+| Deploys                    | Automatic from `main`, see below                                            |
 
-All commands are for **PowerShell** on Windows. Run them from the `deploy\prisma` folder:
+### How deploys happen
 
-```powershell
-cd C:\Users\ASAD\Documents\Pixel2Tech-Website\PIXEL2TECH\deploy\prisma
-npm ci
-```
+Every push to `main` goes live. The VM checks `main` every 5 minutes, then:
 
-You need Node.js 22.18 or newer (`node --version`).
+1. Builds it with `npm run build` (`NITRO_PRESET=node-server`).
+2. Applies migrations from `deploy/prisma/migrations`.
+3. Health-checks the new build.
+4. Switches to the new build only if the health check passes. If the build or the health check
+   fails, the VM keeps serving the previous version and rolls back by itself.
+
+There is **no staging**: `main` is production. Check the GitHub `quality-checks` run for your commit,
+then confirm the change on https://pixel2tech.com after up to 10 minutes. To undo a bad change, push
+a `git revert` commit to `main` (never force-push).
+
+### Secrets and env vars
+
+They are set on the VM in `/etc/pixel2tech/web.env`, not in the repository and not through any
+Prisma CLI. Only the maintainer can edit that file. If a change needs a new variable, say which
+name and what it is for, and do not push the dependent change until it is set. The names used today
+include `RESEND_API_KEY`, `EMAIL_FROM`, `CONTACT_OWNER_EMAIL`, the database URL and the Google
+Calendar variables listed in `docs/google-calendar-booking.md`.
+
+### Prisma is retired
+
+The `prisma-deploy` GitHub workflow is **disabled on purpose**. Do not re-enable it, run
+`prisma deploy`, or create or change anything in Prisma Cloud. The `deploy/prisma/` folder is still
+the app's data layer (contract, migrations, `service.ts`) and must stay.
+
+### Server memory
+
+The web server's memory grows slowly over hours (a known leak in the app). The VM restarts it every
+12 hours, so it is not urgent.
+
+> **Everything below this line is historical.** It describes the earlier Prisma Compute setup and
+> the move away from Lovable. Do not follow its commands for production. It is kept for reference
+> only.
 
 ---
 

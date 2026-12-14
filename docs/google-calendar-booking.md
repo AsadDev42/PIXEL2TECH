@@ -18,9 +18,10 @@ Saturday 10:00–16:00; Sunday closed. Slot labels use the visitor's local timez
    sales@pixel2tech.com and review/approve the Calendar permissions yourself.
    The local callback verifies the owner and Google Meet support before saving
    credentials in ignored `.env.local` and `.env.google.local` files.
-4. Import only `.env.google.local` to production using the pinned CLI, from
-   deploy/prisma: `node node_modules/prisma/dist/prisma.js project env add
---project pixel2tech --file ../../.env.google.local --role production`. Redeploy the app to apply it.
+4. Production env vars are set on the production VM, not through the Prisma CLI. Ask the
+   maintainer to copy only the four variables below from `.env.google.local` into
+   `/etc/pixel2tech/web.env` on the VM and restart the web service. Never commit the file or
+   paste its contents in chat.
 5. Test real availability and one owner-approved booking. Verify the owner's
    event, visitor invitation and Google Meet link before announcing activation.
 
@@ -52,7 +53,7 @@ and upstream event details.
 ## Connection verified: 24 October 2026
 
 The sales@pixel2tech.com owner authorized the internal Pixel2Tech Bookings app.
-Google credentials were imported into the existing pixel2tech production project
-as server environment variables. A real owner-only test created a 30-minute event
+Google credentials were imported into production as server environment variables
+(at the time through the Prisma CLI; production now reads them from the VM). A real owner-only test created a 30-minute event
 and a successful Google Meet conference; the temporary event was then removed.
 No credential values are stored in this document or committed source files.
