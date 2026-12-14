@@ -143,6 +143,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         name: "google-site-verification",
         content: "S6ztcxzh9YNUQjvX1iYls3EVoH7JCdpqj684i-0I_rs",
       },
+      // Second Search Console property owner (added at the SEO team's request).
+      {
+        name: "google-site-verification",
+        content: "8j1rn0OOtOdJa6O_JjtNzxOG8WtDdtoMVw7r9mK-cqU",
+      },
       { property: "og:site_name", content: "Pixel2Tech" },
       { property: "og:locale", content: "en_US" },
       { name: "twitter:site", content: "@Pixel2tech" },
