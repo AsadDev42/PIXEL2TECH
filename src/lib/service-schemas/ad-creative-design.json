@@ -1,0 +1,210 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/ad-creative-design#webpage",
+      "url": "https://pixel2tech.com/services/ad-creative-design",
+      "name": "Ad Creative Design for Meta & Google Ads | Pixel2Tech",
+      "headline": "Ad Creative Design for Campaigns That Need New Ideas to Test",
+      "description": "Ad creative design for Meta, Google, LinkedIn and TikTok. Static, carousel and video ad designs in test variations, from one growth team. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/ad-creative-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/ad-creative-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/ad-creative-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Ad creative design",
+          "item": "https://pixel2tech.com/services/ad-creative-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/ad-creative-design#service",
+      "name": "Ad creative design services",
+      "serviceType": "Ad creative design",
+      "description": "Ad creative design for Meta, Google, LinkedIn and TikTok. Static, carousel and video ad designs built around one offer and one test, sized for every placement, with editable source files.",
+      "url": "https://pixel2tech.com/services/ad-creative-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Ad creative design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Static ad designs"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Carousel ads"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Creative video ads"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Test variations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Placement sizes for Meta, Google, LinkedIn and TikTok"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Banner ad design"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/ad-creative-design#faq",
+      "url": "https://pixel2tech.com/services/ad-creative-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/ad-creative-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is ad creative design?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ad creative design is the visual side of a paid ad: the image or video, the headline on it and the layout for each placement. Good ad creative gives the viewer one message and one action, and gives your media buyer one clear idea to test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do your ad creative services include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We design static, carousel and video ads, write or tighten the headline on the image if you need it, and export each design in the sizes your placements use. Most projects also include test variations. We agree the exact concepts, versions and sizes on the scoping call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ad platforms and sizes do you design for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We design for Meta, Google, LinkedIn and TikTok. That usually means 1:1 and 4:5 for feeds, 9:16 for stories and Reels, and the standard Google Display banner sizes. We lay out every design for its placement instead of stretching one file across all of them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many ad variations should we test?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enough to learn something without splitting a small budget too thin. A common start is a few hooks or images on the same offer, each in the sizes you run. When one wins, we design new variations around it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can you deliver ad designs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of concepts, variations and sizes. We set the timeline and review points in the proposal. For a monthly supply, new batches arrive on an agreed schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you design ads for agencies under their clients' brands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We work as extra design capacity for agencies, in each client's brand and to your deadlines, and you deliver the work under your own name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does ad creative design cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We don't publish a price list, because a single launch set and a weekly supply of ads for several platforms are different jobs. After a free scoping call we send a written proposal with a fixed price, the number of concepts and variations, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the ad files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Final deliverables transfer to you once the project is paid in full, as described in your proposal, including the editable source files where the proposal lists them."
+          }
+        }
+      ]
+    }
+  ]
+}

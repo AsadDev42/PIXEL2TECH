@@ -8,8 +8,12 @@ export const TEXT_LINK =
 
 /** A phrase inside a sentence that links to another page of the site. */
 export type InlineLink =
-  | { text: string; to: "/about" | "/contact" | "/our-people" | "/pricing" | "/services" }
-  | { text: string; to: "/services/$slug"; params: { slug: string } };
+  | {
+      text: string;
+      to: "/about" | "/contact" | "/for-agencies" | "/our-people" | "/pricing" | "/services";
+    }
+  | { text: string; to: "/services/$slug"; params: { slug: string } }
+  | { text: string; to: "/blog/$slug"; params: { slug: string } };
 
 /**
  * One sentence with some of its phrases turned into links.
@@ -32,6 +36,10 @@ export function LinkedText({ text, links }: { text: string; links: readonly Inli
     nodes.push(sentence.slice(cursor, at));
     nodes.push(
       link.to === "/services/$slug" ? (
+        <Link key={link.text} to={link.to} params={link.params} className={TEXT_LINK}>
+          {phrase}
+        </Link>
+      ) : link.to === "/blog/$slug" ? (
         <Link key={link.text} to={link.to} params={link.params} className={TEXT_LINK}>
           {phrase}
         </Link>

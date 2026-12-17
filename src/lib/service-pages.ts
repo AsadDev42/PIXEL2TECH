@@ -1,5 +1,6 @@
 import type { FaqItem } from "@/components/faq";
 import { SERVICES, serviceAnchor } from "@/lib/site-config";
+import { applyRefresh, type ServiceRefresh } from "@/lib/service-refresh";
 
 /**
  * Copy and data for the dedicated service pages at /services/<slug>, one per
@@ -71,6 +72,8 @@ export type ServicePageCopy = {
   /** 4 to 6 questions, answers of 40 to 80 words. */
   faqs: FaqItem[];
   ctaTitle: string;
+  /** Page-level copy and SEO supplied for the creative design pages (see service-refresh.ts). */
+  refresh?: ServiceRefresh;
 };
 
 export type ServicePage = ServicePageCopy & { title: ServiceTitle; slug: string };
@@ -1189,11 +1192,13 @@ const COPY: Record<ServiceTitle, ServicePageCopy> = {
 };
 
 /** Every service page, in the canonical /services order. */
-export const SERVICE_PAGES: ServicePage[] = SERVICES.map((title) => ({
-  ...COPY[title],
-  title,
-  slug: serviceAnchor(title),
-}));
+export const SERVICE_PAGES: ServicePage[] = SERVICES.map((title) =>
+  applyRefresh({
+    ...COPY[title],
+    title,
+    slug: serviceAnchor(title),
+  }),
+);
 
 export function getServicePage(slug: string): ServicePage | undefined {
   return SERVICE_PAGES.find((p) => p.slug === slug);

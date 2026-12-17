@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/illustration-design#webpage",
+      "url": "https://pixel2tech.com/services/illustration-design",
+      "name": "Illustration Services & Illustration Agency | Pixel2Tech",
+      "headline": "Illustration Services for Brands That Want One Recognisable Style",
+      "description": "Illustration services for brands, apps and publishers. Brand illustrations, icon sets, editorial and book art in one style, with full rights. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/illustration-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/illustration-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/illustration-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Illustration design",
+          "item": "https://pixel2tech.com/services/illustration-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/illustration-design#service",
+      "name": "Illustration services",
+      "serviceType": "Illustration design services",
+      "description": "Custom illustration services from an illustration agency that draws brand illustrations, icon sets, spot, editorial, book and packaging art in one consistent style, prepared for web, app and print, with full rights.",
+      "url": "https://pixel2tech.com/services/illustration-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Illustration services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Brand illustrations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom icon sets"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Spot illustrations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Editorial illustration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Book illustration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Packaging illustration"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/illustration-design#faq",
+      "url": "https://pixel2tech.com/services/illustration-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/illustration-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does an illustration agency do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An illustration agency plans, draws and delivers custom artwork for a brand, such as brand illustrations, icons, editorial art and book or packaging artwork. Unlike a single illustrator, it keeps one style across a full set and prepares files for web, app and print."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should an illustration cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of pieces, the level of detail and where you'll use them. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the number of illustrations, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you match our brand style across a full set?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We agree the style on one or two sample pieces first and write it into a short style sheet, so every new piece matches the last one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a custom illustration set take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how many pieces you need and how detailed they are. A small icon set moves faster than an illustrated book. We set the timeline and review points in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AI going to replace illustrators?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI can make quick images, but it can't keep a brand style consistent across a full set or explain your product clearly. Our illustrators create the final artwork, and we tell you if AI was used at the idea stage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you illustrate our book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We draw covers and inside pages for children's books, guides and branded books, and prepare the files for print and eBook."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the illustrations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Final artwork transfers to you once the project is paid in full, as described in your proposal, including the layered source files."
+          }
+        }
+      ]
+    }
+  ]
+}

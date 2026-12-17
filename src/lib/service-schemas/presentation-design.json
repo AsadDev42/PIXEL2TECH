@@ -1,0 +1,210 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/presentation-design#webpage",
+      "url": "https://pixel2tech.com/services/presentation-design",
+      "name": "Presentation Design Services & Pitch Decks | Pixel2Tech",
+      "headline": "Presentation Design Services That Make Your Point",
+      "description": "Presentation design services for pitch decks, sales decks and PowerPoint design. Editable PowerPoint, Google Slides and Keynote files. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/presentation-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/presentation-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/presentation-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Presentation design",
+          "item": "https://pixel2tech.com/services/presentation-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/presentation-design#service",
+      "name": "Presentation design services",
+      "serviceType": "Presentation design",
+      "description": "Presentation design services for pitch decks, sales decks and PowerPoint templates, built in PowerPoint, Google Slides, Keynote or Figma with editable master layouts and charts.",
+      "url": "https://pixel2tech.com/services/presentation-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Presentation design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pitch deck design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sales deck design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "PowerPoint presentation templates"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Infographics and data visualization"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deck redesign"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Editable source files"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/presentation-design#faq",
+      "url": "https://pixel2tech.com/services/presentation-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/presentation-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are presentation design services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Presentation design services turn your notes, data and old slides into a deck that makes one clear point per slide. The work covers the story order, slide layouts, charts and an editable template your team can reuse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do presentation designers charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the slide count, how ready your content is and whether you need a template. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the slide count, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which tools do you design in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PowerPoint, Google Slides, Keynote and Figma. PowerPoint design suits most companies, Google Slides suits teams that edit together online, Keynote suits Mac teams, and Figma suits teams that present from a PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a pitch deck design take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of slides, how ready your content is and how many charts we need to build. A redesign usually moves faster than a new deck with a template. We set the timeline and review points in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you redesign our existing deck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We keep your content, cut text down so each slide makes one point, and rebuild the layout in a cleaner style."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will we get an editable PowerPoint template?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if it is in the scope. Templates come with master layouts, type styles and chart styles, so your team can build new decks in the same style."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the 5/5/5 rule in presentations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a simple guide for readable slides: no more than five words per line, five lines of text per slide, and five text-heavy slides in a row. We use the same idea to keep each slide to one point."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the deck and template files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Final deliverables transfer to you once the project is paid in full, as described in your proposal, including the editable source files."
+          }
+        }
+      ]
+    }
+  ]
+}

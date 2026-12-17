@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/ebook-and-report-design#webpage",
+      "url": "https://pixel2tech.com/services/ebook-and-report-design",
+      "name": "Annual Report Design & eBook Design Services | Pixel2Tech",
+      "headline": "Annual Report and eBook Design People Actually Read",
+      "description": "Annual report design, ebook design and report design people actually read. Clear layouts, simple charts, print and digital files and a template. Get a quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/ebook-and-report-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/ebook-and-report-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/ebook-and-report-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "eBooks & report design",
+          "item": "https://pixel2tech.com/services/ebook-and-report-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/ebook-and-report-design#service",
+      "name": "Annual report and ebook design services",
+      "serviceType": "Report and ebook design",
+      "description": "Annual report design, ebook design and report design for companies, nonprofits and marketing teams: covers, page layouts, charts and infographics, print ready PDF, interactive PDF and EPUB, plus an editable template for the next edition.",
+      "url": "https://pixel2tech.com/services/ebook-and-report-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Annual report and ebook design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Annual and impact report design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "eBook and lead magnet design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Whitepaper and business report design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Charts and infographics"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Book cover and interior design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Editable report templates"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/ebook-and-report-design#faq",
+      "url": "https://pixel2tech.com/services/ebook-and-report-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/ebook-and-report-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is annual report design?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Annual report design turns a company's yearly results, story and data into a clear, on brand document. Good annual report design puts the key numbers first, uses simple charts and makes every section easy to find."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to design an annual report?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the page count, the number of charts and the formats you need. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the page count, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to create an ebook?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the length, the number of images and whether you need only a cover or the full layout. We agree the exact scope on the call and put a fixed price in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you design an annual report?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree the story and audience first, design the cover and sample pages, then lay out the full report with charts and proof it with you at set review points."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you design lead magnet eBooks and whitepapers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We design lead magnet eBooks, guides and whitepapers with clear calls to action, so readers come back to your site or book a call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which file formats do you deliver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A print ready PDF, an interactive PDF with working links and, where needed, an EPUB. You also get the editable source files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we get a template for the next edition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if it's in the scope. Your editable template keeps the same layouts and styles, so next year's report starts from a ready design."
+          }
+        }
+      ]
+    }
+  ]
+}

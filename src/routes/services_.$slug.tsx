@@ -25,6 +25,7 @@ import {
 import { StudioPage as PageShell } from "@/components/studio-page";
 import { BookCallButton } from "@/components/book-call-button";
 import { Faq, faqJsonLd } from "@/components/faq";
+import { LinkedText, type InlineLink } from "@/components/linked-text";
 import { getItemBySlug, imageSrcSet, warnOnUnknownSlugs } from "@/lib/portfolio-data";
 import {
   AUDIENCE_LABELS,
@@ -103,13 +104,13 @@ function getServiceView(slug: string): ServiceView | undefined {
     return {
       ...page,
       icon: SERVICE_ICONS[page.title],
-      bestFor: SERVICE_PRESENTATION[page.title].bestFor,
+      bestFor: page.refresh?.fit ?? SERVICE_PRESENTATION[page.title].bestFor,
       parent: page.title,
       core: true,
       firstPhase: CORE_FIRST_PHASE[page.title === "SEO & Search Growth" ? "search" : "platform"],
     };
   }
-  return { ...found.page, core: false };
+  return { ...found.page, bestFor: found.page.refresh?.fit ?? found.page.bestFor, core: false };
 }
 
 /** Same icons as the service cards on /services. */
@@ -147,6 +148,30 @@ export const Route = createFileRoute("/services_/$slug")({
       };
     }
     const url = pageUrl(page);
+    const refresh = page.refresh;
+    if (refresh) {
+      // Supplied SEO set: one JSON-LD graph (WebPage, BreadcrumbList, Service, FAQPage).
+      return {
+        meta: [
+          { title: refresh.metaTitle },
+          { name: "description", content: refresh.metaDescription },
+          { name: "robots", content: "index, follow, max-image-preview:large" },
+          { property: "og:title", content: refresh.ogTitle },
+          { property: "og:description", content: refresh.ogDescription },
+          { property: "og:type", content: "website" },
+          { property: "og:url", content: url },
+          { property: "og:image", content: OG_IMAGE },
+          { property: "og:image:alt", content: refresh.ogImageAlt },
+          { name: "twitter:card", content: "summary_large_image" },
+          { name: "twitter:image", content: OG_IMAGE },
+          { name: "twitter:image:alt", content: refresh.ogImageAlt },
+          { name: "twitter:title", content: refresh.ogTitle },
+          { name: "twitter:description", content: refresh.ogDescription },
+        ],
+        links: [{ rel: "canonical", href: url }],
+        scripts: [{ type: "application/ld+json", children: JSON.stringify(refresh.schema) }],
+      };
+    }
     const group = groupOf(page.slug);
     const crumbs = [
       { name: "Home", item: `${SITE.url}/` },
@@ -238,6 +263,8 @@ export const Route = createFileRoute("/services_/$slug")({
 const EYEBROW = "text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground";
 const H2 =
   "text-3xl font-semibold leading-tight tracking-tight text-balance text-foreground sm:text-4xl lg:text-5xl";
+const H2_SIDE =
+  "text-3xl font-semibold leading-tight tracking-tight text-balance text-foreground lg:text-4xl";
 const LEAD = "mt-4 text-base leading-relaxed text-muted-foreground";
 const BODY = "text-[15px] leading-relaxed text-muted-foreground";
 const FOCUS_RING =
@@ -258,6 +285,7 @@ function ServiceLandingPage() {
     return item ? [{ ...w, item }] : [];
   });
   const group = groupOf(page.slug);
+  const r = page.refresh;
   const example = SERVICE_EXAMPLES[page.slug];
   const story = SERVICE_STORIES[page.slug];
   // These keys already exist in all nine non-English dictionaries. Keep the
@@ -280,12 +308,18 @@ function ServiceLandingPage() {
         })
     : page.articles;
   const intro =
-    page.slug === "seo-and-search-growth" || page.slug === "custom-platforms-and-apps"
+    r?.intro ??
+    (page.slug === "seo-and-search-growth" || page.slug === "custom-platforms-and-apps"
       ? page.answer
-      : (hero?.intro ?? page.answer);
+      : (hero?.intro ?? page.answer));
   const process =
+    r?.process.steps ??
     story?.process ??
     (page.slug === "video-editing-and-ads" ? VIDEO_EDITING_PROCESS : SERVICE_PROCESS);
+  const whenHelps = r ? r.what.whenHelps : story?.problem;
+  // The hero shows a different image of the first project than its card does.
+  const heroItem = work[0]?.item;
+  const heroSrc = r && heroItem?.images?.[1] ? heroItem.images[1] : heroItem?.img;
   // Related services from the same family first, so the next click stays on topic.
   const otherServices = (group?.items ?? [])
     .filter((i) => i.slug !== page.slug)
@@ -297,6 +331,12 @@ function ServiceLandingPage() {
   const id = (name: string) => `svc-${name}`;
   const sections = [
     { id: id("deliverables"), label: "What you get" },
+    ...(r
+      ? [
+          { id: id("why"), label: "Why Pixel2Tech" },
+          { id: id("compared"), label: "Compared" },
+        ]
+      : []),
     {
       id: id("work"),
       label:
@@ -354,7 +394,7 @@ function ServiceLandingPage() {
                 </>
               )}
               <li aria-current="page" className="font-medium text-foreground">
-                {page.title}
+                {r?.crumb ?? page.title}
               </li>
             </ol>
           </nav>
@@ -365,11 +405,16 @@ function ServiceLandingPage() {
                 id={id("title")}
                 className="text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl xl:text-6xl"
               >
-                {hero?.title ?? `${page.h1} ${page.h1Highlight}`}
+                {r?.h1 ?? hero?.title ?? `${page.h1} ${page.h1Highlight}`}
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
                 {intro}
               </p>
+              {r && (
+                <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+                  <LinkedText text={r.quick.text} links={r.quick.links ?? []} />
+                </p>
+              )}
               <div className="mt-6 border-t border-border pt-4">
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   <span className="font-medium text-foreground">A good fit for: </span>
@@ -416,10 +461,10 @@ function ServiceLandingPage() {
                   >
                     <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                       <MediaImage
-                        src={work[0]!.item.img}
-                        srcSet={imageSrcSet(work[0]!.item.img)}
+                        src={heroSrc ?? work[0]!.item.img}
+                        srcSet={imageSrcSet(heroSrc ?? work[0]!.item.img)}
                         sizes="(min-width: 1024px) 480px, 100vw"
-                        alt={`${work[0]!.item.title} project preview`}
+                        alt={r?.alts?.hero ?? `${work[0]!.item.title} project preview`}
                         width={960}
                         height={600}
                         loading="eager"
@@ -474,18 +519,27 @@ function ServiceLandingPage() {
         <div className={`${CONTAINER} grid gap-10 lg:grid-cols-12 lg:gap-16`}>
           <div className="lg:sticky lg:top-40 lg:col-span-4 lg:self-start">
             <p className={EYEBROW}>Deliverables</p>
-            <h2 id={id("deliverables-title")} className={`mt-4 ${H2}`}>
-              What you get
+            <h2 id={id("deliverables-title")} className={`mt-4 ${r ? H2_SIDE : H2}`}>
+              {r?.what.heading ?? "What you get"}
             </h2>
             <p className={LEAD}>
-              {story?.approach ?? "Your proposal lists the deliverables included in your scope."}
+              {r
+                ? r.what.intro
+                : (story?.approach ??
+                  "Your proposal lists the deliverables included in your scope.")}
             </p>
-            {story && (
+            {whenHelps && (
               <details className="mt-4 border-t border-border pt-4">
                 <summary className="cursor-pointer text-sm font-medium text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-                  When this service helps
+                  {r ? (
+                    <h3 className="inline [font:inherit] [letter-spacing:inherit]">
+                      When this service helps
+                    </h3>
+                  ) : (
+                    "When this service helps"
+                  )}
                 </summary>
-                <p className={`mt-3 ${BODY}`}>{story.problem}</p>
+                <p className={`mt-3 ${BODY}`}>{whenHelps}</p>
               </details>
             )}
           </div>
@@ -498,12 +552,115 @@ function ServiceLandingPage() {
                 <h3 className="mt-3 text-xl font-semibold leading-snug tracking-tight">
                   {d.title}
                 </h3>
-                <p className={`mt-2 ${BODY}`}>{d.desc}</p>
+                <p className={`mt-2 ${BODY}`}>
+                  {r?.what.cards[i]?.links ? (
+                    <LinkedText text={d.desc} links={r.what.cards[i]!.links!} />
+                  ) : (
+                    d.desc
+                  )}
+                </p>
               </li>
             ))}
           </ol>
         </div>
       </section>
+
+      {/* Signs: a plain bullet list after the service cards */}
+      {r?.signs && (
+        <section
+          id={id("signs")}
+          aria-labelledby={id("signs-title")}
+          className={`border-t border-border ${SECTION}`}
+        >
+          <div className={`${CONTAINER} grid gap-8 lg:grid-cols-12 lg:gap-16`}>
+            <h2 id={id("signs-title")} className={`${H2_SIDE} lg:col-span-5`}>
+              {r.signs.heading}
+            </h2>
+            <ul className="list-disc space-y-3 pl-5 text-base leading-relaxed text-muted-foreground marker:text-primary lg:col-span-7">
+              {r.signs.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* Why Pixel2Tech */}
+      {r && (
+        <section
+          id={id("why")}
+          aria-labelledby={id("why-title")}
+          className={`border-y border-border bg-muted/30 ${SECTION}`}
+        >
+          <div className={CONTAINER}>
+            <div className="max-w-2xl">
+              <p className={EYEBROW}>Why Pixel2Tech</p>
+              <h2 id={id("why-title")} className={`mt-4 ${H2}`}>
+                {r.why.heading}
+              </h2>
+              <p className={LEAD}>{r.why.intro}</p>
+            </div>
+            <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {r.why.cards.map((card, i) => (
+                <li
+                  key={card.title}
+                  className="min-w-0 rounded-xl border border-border bg-background p-6"
+                >
+                  <div className="flex items-baseline gap-3">
+                    <span
+                      aria-hidden="true"
+                      className="studio-step text-xs tabular-nums text-primary"
+                    >
+                      0{i + 1}
+                    </span>
+                    <h3 className="text-base text-foreground">{card.title}</h3>
+                  </div>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    {card.links ? <LinkedText text={card.desc} links={card.links} /> : card.desc}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* How Pixel2Tech compares with the usual alternatives */}
+      {r && (
+        <section id={id("compared")} aria-labelledby={id("compared-title")} className={SECTION}>
+          <div className={CONTAINER}>
+            <div className="max-w-2xl">
+              <p className={EYEBROW}>Compared</p>
+              <h2 id={id("compared-title")} className={`mt-4 ${H2}`}>
+                {r.compared.heading}
+              </h2>
+              <p className={LEAD}>{r.compared.intro}</p>
+            </div>
+            <ul
+              className={`mt-10 grid gap-4 sm:grid-cols-2 ${
+                r.compared.cards.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"
+              }`}
+            >
+              {r.compared.cards.map((card, i, all) => {
+                const own = i === all.length - 1;
+                return (
+                  <li
+                    key={card.title}
+                    className={`min-w-0 rounded-xl border p-6 ${
+                      own ? "border-primary bg-primary/5" : "border-border bg-background"
+                    }`}
+                  >
+                    <h3 className="text-base font-semibold text-foreground">{card.title}</h3>
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {card.links ? <LinkedText text={card.desc} links={card.links} /> : card.desc}
+                    </p>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {page.slug === "custom-platforms-and-apps" && <PlatformShowcase />}
 
@@ -524,11 +681,12 @@ function ServiceLandingPage() {
                     : "Sample & brief"}
               </p>
               <h2 id={id("work-title")} className={`mt-4 ${H2}`}>
-                {work.length > 0
-                  ? "Relevant project work"
-                  : page.evidence
-                    ? "See the implementation for yourself"
-                    : "See what the work includes"}
+                {r?.workHeading ??
+                  (work.length > 0
+                    ? "Relevant project work"
+                    : page.evidence
+                      ? "See the implementation for yourself"
+                      : "See what the work includes")}
               </h2>
             </div>
             <Link
@@ -604,7 +762,11 @@ function ServiceLandingPage() {
                               ? "(min-width: 1024px) 600px, 100vw"
                               : "(min-width: 1024px) 300px, (min-width: 640px) 40vw, 100vw"
                           }
-                          alt={`${item.title} — selected project preview`}
+                          alt={
+                            r?.alts?.cards[item.slug] ?? `${item.title} — selected project preview`
+                          }
+                          width={800}
+                          height={600}
                           loading="lazy"
                           decoding="async"
                           className={`h-full w-full transition duration-500 group-hover:scale-[1.03] ${
@@ -726,7 +888,7 @@ function ServiceLandingPage() {
               id={id("audience-title")}
               className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-balance sm:text-4xl lg:text-5xl"
             >
-              A good fit for your next step
+              {r?.who.heading ?? "A good fit for your next step"}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
               Start with your situation. We&apos;ll agree the scope around it.
@@ -746,7 +908,14 @@ function ServiceLandingPage() {
                     <h3 className="text-base text-foreground">{AUDIENCE_LABELS[key]}</h3>
                   </div>
                   <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                    {page.audiences[key]}
+                    {r?.who.links?.[key] ? (
+                      <LinkedText
+                        text={page.audiences[key]}
+                        links={r.who.links[key] as readonly InlineLink[]}
+                      />
+                    ) : (
+                      page.audiences[key]
+                    )}
                   </p>
                 </li>
               );
@@ -761,10 +930,12 @@ function ServiceLandingPage() {
           <div className="max-w-2xl">
             <p className={EYEBROW}>Process</p>
             <h2 id={id("process-title")} className={`mt-4 ${H2}`}>
-              How a project runs
+              {r?.process.heading ?? "How a project runs"}
             </h2>
             <p className={LEAD}>
-              {story?.handover ?? "From your first brief to the agreed handover."}
+              {r
+                ? (r.process.intro ?? "From your first brief to the agreed handover.")
+                : (story?.handover ?? "From your first brief to the agreed handover.")}
             </p>
           </div>
           <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
@@ -799,11 +970,11 @@ function ServiceLandingPage() {
           <div className="min-w-0 lg:col-span-7">
             <p className={EYEBROW}>Engagement and pricing</p>
             <h2 id={id("pricing-title")} className={`mt-4 ${H2}`}>
-              How pricing works
+              {r?.pricing.heading ?? "How pricing works"}
             </h2>
             <p className={LEAD}>
-              We don&apos;t publish a price list, because scope varies too much from one project to
-              the next. You get a fixed quote in writing before any work starts.
+              {r?.pricing.intro ??
+                "We don't publish a price list, because scope varies too much from one project to the next. You get a fixed quote in writing before any work starts."}
             </p>
             <ul className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2">
               {PRICING_POINTS.map((point, i) => {
@@ -869,9 +1040,9 @@ function ServiceLandingPage() {
         <div className={`${CONTAINER} grid gap-12 lg:grid-cols-12 lg:gap-16`}>
           <div className="min-w-0 lg:col-span-8">
             <h2 id={id("faq-title")} className={H2}>
-              Common questions
+              {r?.faqHeading ?? "Common questions"}
             </h2>
-            <Faq items={page.faqs} className="mt-8" />
+            <Faq items={page.faqs} className="mt-8" headings={Boolean(r)} />
           </div>
           <aside
             aria-labelledby={id("articles")}
@@ -914,7 +1085,9 @@ function ServiceLandingPage() {
           <ClosingCta
             id={id("cta")}
             title={page.ctaTitle}
-            body="Share your brief. We'll agree the scope, delivery and a written quote."
+            body={
+              r?.ctaBody ?? "Share your brief. We'll agree the scope, delivery and a written quote."
+            }
             source={`service_${page.slug}_cta`}
           />
 

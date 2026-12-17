@@ -125,7 +125,7 @@ export function ServiceScopePreview({
       className="rounded-2xl border border-border bg-muted/40 p-6 sm:p-8"
     >
       <p className="text-xs font-medium text-muted-foreground">Scope outline</p>
-      <h2 className="mt-2 text-2xl font-medium leading-snug">{title}</h2>
+      <p className="mt-2 text-2xl font-medium leading-snug">{title}</p>
       <p className="mt-4 text-sm font-medium">What we can prepare</p>
       <ul className="mt-3 divide-y divide-border border-y border-border">
         {outputs.slice(0, 3).map((output, index) => (

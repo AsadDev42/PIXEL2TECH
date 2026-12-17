@@ -58,7 +58,7 @@ export function ClosingCta({
               <li key={m.name}>
                 <MediaImage
                   src={m.img}
-                  alt={m.name}
+                  alt={m.photoAlt}
                   title={`${m.name}, ${m.role}`}
                   width={56}
                   height={56}

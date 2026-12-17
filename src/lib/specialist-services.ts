@@ -9,6 +9,7 @@ import { CREATIVE_SERVICES_A } from "@/lib/specialist-services/creative-a";
 import { CREATIVE_SERVICES_B } from "@/lib/specialist-services/creative-b";
 import { PRODUCTION_SERVICES } from "@/lib/specialist-services/production";
 import { AI_MARKETING_SERVICES } from "@/lib/specialist-services/ai-marketing";
+import { applyRefresh } from "@/lib/service-refresh";
 
 /**
  * Specialist service pages at /services/<slug>. They use the same page template
@@ -34,7 +35,7 @@ export const SPECIALIST_PAGES: SpecialistServiceCopy[] = [
   ...CREATIVE_SERVICES_B,
   ...PRODUCTION_SERVICES,
   ...AI_MARKETING_SERVICES,
-];
+].map(applyRefresh);
 
 export type AnyServicePage =
   | { kind: "core"; page: ServicePage }

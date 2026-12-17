@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/branding-and-design#webpage",
+      "url": "https://pixel2tech.com/services/branding-and-design",
+      "name": "Brand Identity Design Services & Branding | Pixel2Tech",
+      "headline": "Brand Identity Design Services for Startups and Growing Businesses",
+      "description": "Brand identity design services for startups and growing businesses. Logo, colours, typography, brand guidelines and templates in one system. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/branding-and-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/branding-and-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/branding-and-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Branding services",
+          "item": "https://pixel2tech.com/services/branding-and-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/branding-and-design#service",
+      "name": "Brand identity design services",
+      "serviceType": "Brand identity design",
+      "description": "Branding services that create a full brand identity: logo and wordmark, colour palette, typography, brand guidelines, social and ad templates, print artwork and UI design, tested on real materials before sign off.",
+      "url": "https://pixel2tech.com/services/branding-and-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Brand identity design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Logo and wordmark design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Colour palette and typography"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Brand guidelines"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social media and ad templates"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Print artwork"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "UI/UX design in the new brand"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/branding-and-design#faq",
+      "url": "https://pixel2tech.com/services/branding-and-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/branding-and-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a brand identity service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A brand identity service creates the visual system that makes a business recognisable: the logo, colours, typography, image style and the rules for using them. It usually ends with brand guidelines your team can follow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a full brand identity cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on whether you need a new brand or a refresh, how many assets you need and how detailed the guidelines are. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the deliverables, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is included in a brand identity package?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our brand identity package usually includes the logo in all versions, a colour palette, typography, brand guidelines and a set of templates. We list the exact items in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a brand identity designer do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A brand identity designer turns your business goals into a visual system. They design the logo, choose colours and fonts, and write the rules so the brand looks the same everywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does brand identity design take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Branding usually takes 2 to 3 weeks. Larger identities or rebrands can take longer. We set the timeline and review points in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is rebranding risky?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be if you throw away what customers already know. We audit your current brand first and keep the parts that still work, so the change feels like an upgrade, not a stranger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the logo and brand files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Final files transfer to you once the project is paid in full, as described in your proposal, including the source files."
+          }
+        }
+      ]
+    }
+  ]
+}
