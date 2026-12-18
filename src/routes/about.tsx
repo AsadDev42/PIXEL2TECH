@@ -5,18 +5,19 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { PageShell } from "@/components/site-chrome";
 import { BookCallButton } from "@/components/book-call-button";
-import { Faq, faqJsonLd, type FaqItem } from "@/components/faq";
+import { Faq } from "@/components/faq";
 import { TeamSlider } from "@/components/team-slider";
 import { AboutWhySection } from "@/components/about-why-section";
-import { SITE, STATS } from "@/lib/site-config";
+import { STATS } from "@/lib/site-config";
 import { TEAM } from "@/lib/team";
+import { faqsFromPageSchema, refreshedHead, type PageSchema } from "@/lib/page-refresh";
+import aboutSchema from "@/lib/page-schemas/about.json";
 import officeImg from "@/assets/office.webp.asset.json";
 
-const OG_IMAGE = "https://pixel2tech.com/media/3498a579-8ac4-4a89-a464-1e37e768b3d0/og-image.jpg";
-const PAGE_URL = `${SITE.url}/about`;
-const ORG_REF = { "@id": `${SITE.url}/#organization` };
-const TITLE = "About Pixel2Tech | Lahore Team for US, UK & EU Brands";
-const DESCRIPTION = `Meet the in-house team behind Pixel2Tech: designers, developers and video editors in Lahore, Pakistan, working with clients worldwide.`;
+const SCHEMA = aboutSchema as PageSchema;
+const TITLE = "Design and Development Agency in Lahore | About Pixel2Tech";
+const DESCRIPTION =
+  "Pixel2Tech is a design and development agency in Lahore. One in house team for brand, web, video and automation, working with clients worldwide.";
 
 /** People with a profile page are the founders (same rule as the root Organization schema). */
 const FOUNDERS = TEAM.filter((m) => m.founder);
@@ -29,7 +30,7 @@ const HERO_COLUMNS: Photo[][] = [0, 1].map((column) =>
     .filter((_, index) => index % 2 === column)
     .map((member, index) => ({
       src: member.img,
-      alt: `${member.name}, ${member.role} at Pixel2Tech`,
+      alt: member.photoAlt,
       aspect: index === column ? "aspect-[3/4]" : "aspect-square",
     })),
 );
@@ -39,87 +40,45 @@ const HERO_STATS = [
   { value: STATS.clients, label: "Clients" },
 ];
 
-const ABOUT_FAQS: FaqItem[] = [
-  {
-    q: "Who will work on my project?",
-    a: "People from the team on this page. Brand design, web development, video editing and automation are all done in-house by Pixel2Tech staff.",
-  },
-  {
-    q: "Do you outsource or subcontract work?",
-    a: "No. Design, development, content and deployment all happen in-house, so your project isn't passed between outside vendors.",
-  },
-  {
-    q: "Where is the team based?",
-    a: `In ${SITE.location}. We work with clients abroad over email, WhatsApp and Google Meet.`,
-  },
-  {
-    q: "When was Pixel2Tech founded?",
-    a: `${FOUNDERS.map((m) => m.name).join(" and ")} founded Pixel2Tech in ${STATS.foundingYear}. Since then the team has delivered ${STATS.projects} projects for ${STATS.clients} clients.`,
-  },
-];
-
-const absoluteUrl = (path: string) => (path.startsWith("http") ? path : `${SITE.url}${path}`);
+const ABOUT_FAQS = faqsFromPageSchema(SCHEMA);
 
 export const Route = createFileRoute("/about")({
   component: AboutPage,
-  head: () => ({
-    meta: [
-      { title: TITLE },
-      { name: "description", content: DESCRIPTION },
-      { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESCRIPTION },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: PAGE_URL },
-      { property: "og:image", content: OG_IMAGE },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: OG_IMAGE },
-      { name: "twitter:title", content: TITLE },
-      { name: "twitter:description", content: DESCRIPTION },
-    ],
-    links: [{ rel: "canonical", href: PAGE_URL }],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "AboutPage",
-          name: "About Pixel2Tech",
-          url: PAGE_URL,
-          mainEntity: ORG_REF,
-        }),
-      },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@graph": TEAM.map((m) => ({
-            "@type": "Person",
-            ...(m.profile
-              ? { "@id": `${SITE.url}${m.profile}#person`, url: `${SITE.url}${m.profile}` }
-              : {}),
-            name: m.name,
-            jobTitle: m.role,
-            image: absoluteUrl(m.img),
-            ...(m.linkedin ? { sameAs: [m.linkedin] } : {}),
-            worksFor: ORG_REF,
-          })),
-        }),
-      },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-            { "@type": "ListItem", position: 2, name: "About", item: PAGE_URL },
-          ],
-        }),
-      },
-      faqJsonLd(ABOUT_FAQS),
-    ],
-  }),
+  head: () =>
+    refreshedHead({
+      path: "/about",
+      title: TITLE,
+      description: DESCRIPTION,
+      ogTitle: "About Pixel2Tech: Design and Development Agency in Lahore",
+      ogDescription:
+        "One in house team for brand, web, video and automation. 140+ projects for clients in the US, UK, Canada and Europe since 2023.",
+      ogImageAlt: "Pixel2Tech design and development agency team in Lahore",
+      schema: SCHEMA,
+    }),
 });
+
+const PROOF = [
+  {
+    to: "/reviews",
+    title: "Client reviews",
+    body: "Watch client video testimonials and read what clients say about working with us.",
+  },
+  {
+    to: "/our-people",
+    title: "Our people",
+    body: "See who designs, builds and edits your project, and how the team works together.",
+  },
+  {
+    to: "/trust-center",
+    title: "Trust center",
+    body: "Read how we handle file ownership, confidentiality, client data and payments.",
+  },
+  {
+    to: "/portfolio",
+    title: "Portfolio",
+    body: "Browse published projects across branding, web, video and automation.",
+  },
+] as const;
 
 const EYEBROW = "text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground";
 const H2 =
@@ -141,8 +100,8 @@ function AboutPage() {
               id="about-title"
               className="mt-4 text-3xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-4xl lg:text-5xl xl:text-[56px]"
             >
-              A small studio for <span className="text-primary">brand, web, video</span> and
-              automation work
+              A design and development agency for{" "}
+              <span className="text-primary">brand, web, video</span> and automation
             </h1>
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted-foreground sm:text-base">
               Designers, developers, video editors and an automation lead, working from Lahore with
@@ -161,7 +120,13 @@ function AboutPage() {
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
-            <dl className="mt-10 grid max-w-xs grid-cols-2 gap-4 border-t border-border pt-6 sm:gap-6">
+            <p className="mt-6 text-sm text-muted-foreground">
+              Rated{" "}
+              <Link to="/reviews" className={INLINE_LINK}>
+                {STATS.rating} by clients
+              </Link>
+            </p>
+            <dl className="mt-6 grid max-w-xs grid-cols-2 gap-4 border-t border-border pt-6 sm:gap-6">
               {HERO_STATS.map((s) => (
                 <div key={s.label} className="flex min-w-0 flex-col-reverse">
                   <dt className="mt-1 text-xs text-muted-foreground sm:text-sm">{s.label}</dt>
@@ -216,7 +181,7 @@ function AboutPage() {
           <div className="min-w-0">
             <p className={EYEBROW}>Who we are</p>
             <h2 id="about-story-title" className={`mt-4 ${H2}`}>
-              Designers, developers and editors in one Lahore studio
+              Designers, developers and editors on one in house team
             </h2>
             <p className="mt-6 text-[15px] leading-relaxed text-muted-foreground sm:text-base">
               {FOUNDERS.map((m, i) => (
@@ -231,7 +196,7 @@ function AboutPage() {
                   )}
                 </Fragment>
               ))}{" "}
-              started Pixel2Tech in {STATS.foundingYear}. Today the studio designs brands, builds
+              started Pixel2Tech in {STATS.foundingYear}. Today the team designs brands, builds
               websites and apps, edits video and automates the busywork behind them.
             </p>
             <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground sm:text-base">
@@ -252,8 +217,12 @@ function AboutPage() {
               Meet the people you&apos;ll work with
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground sm:text-base">
-              Everyone is in-house, and each person focuses on one craft, from brand design and web
-              development to video editing and automation.
+              Everyone is on the in house team, and each person focuses on one craft, from brand
+              design and web development to video editing and automation.{" "}
+              <Link to="/our-people" className={INLINE_LINK}>
+                See who does what on your project
+              </Link>
+              .
             </p>
           </div>
         </div>
@@ -262,13 +231,42 @@ function AboutPage() {
 
       <AboutWhySection />
 
+      {/* Proof: where to check the work before hiring */}
+      <section aria-labelledby="about-proof-title" className="bg-background py-16 md:py-24">
+        <div className="mx-auto max-w-7xl px-5 md:px-10">
+          <div className="max-w-2xl">
+            <p className={EYEBROW}>Proof</p>
+            <h2 id="about-proof-title" className={`mt-4 ${H2}`}>
+              See the proof before you hire us
+            </h2>
+          </div>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {PROOF.map(({ to, title, body }) => (
+              <li key={to} className="min-w-0">
+                <Link
+                  to={to}
+                  className={`group flex h-full flex-col rounded-3xl border border-border bg-background p-6 transition hover:border-primary ${FOCUS_RING}`}
+                >
+                  <h3 className="text-xl font-semibold leading-snug tracking-tight">{title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{body}</p>
+                  <ArrowUpRight
+                    className="mt-auto h-5 w-5 pt-6 text-muted-foreground transition group-hover:text-primary"
+                    aria-hidden="true"
+                  />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* FAQ: team and company questions only (buyer questions live on Home, scope on Services) */}
       <section aria-labelledby="about-faq-title" className="bg-background py-16 md:py-24">
         <div className="mx-auto max-w-3xl px-5 md:px-10">
           <h2 id="about-faq-title" className={`text-center ${H2}`}>
-            Questions about the team
+            Questions about Pixel2Tech
           </h2>
-          <Faq items={ABOUT_FAQS} className="mt-8 sm:mt-10" />
+          <Faq items={ABOUT_FAQS} headings className="mt-8 sm:mt-10" />
         </div>
       </section>
 

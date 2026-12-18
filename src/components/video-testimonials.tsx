@@ -9,7 +9,14 @@ const CARD_WIDTH = "w-[72vw] max-w-[296px] sm:w-[296px] lg:w-[320px] lg:max-w-[3
 const CARD_SIZES = "(min-width: 1024px) 320px, (min-width: 640px) 296px, 72vw";
 
 /** The clicked card becomes the player; its rendered copy stays in the same position. */
-export function VideoTestimonials({ className = "bg-background" }: { className?: string }) {
+export function VideoTestimonials({
+  className = "bg-background",
+  title = "What clients say",
+}: {
+  className?: string;
+  /** The section heading; pages can name it for their own topic. */
+  title?: string;
+}) {
   const headingId = useId();
   const [active, setActive] = useState<number | null>(null);
   const activeRef = useRef<number | null>(null);
@@ -36,7 +43,7 @@ export function VideoTestimonials({ className = "bg-background" }: { className?:
             id={headingId}
             className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
           >
-            What clients say
+            {title}
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">
             Drag to browse. Select a video to watch it here with sound and English captions.

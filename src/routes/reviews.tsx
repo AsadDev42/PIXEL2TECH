@@ -19,9 +19,10 @@ import {
 import { PageShell } from "@/components/site-chrome";
 import { BookCallButton } from "@/components/book-call-button";
 import { ClosingCta } from "@/components/closing-cta";
-import { Faq, faqJsonLd, type FaqItem } from "@/components/faq";
+import { Faq } from "@/components/faq";
 import { VideoTestimonials } from "@/components/video-testimonials";
-import { businessHead } from "@/lib/page-seo";
+import { faqsFromPageSchema, refreshedHead, type PageSchema } from "@/lib/page-refresh";
+import reviewsSchema from "@/lib/page-schemas/reviews.json";
 import { PRICING_POINTS } from "@/lib/service-pages";
 import { STATS } from "@/lib/site-config";
 import { TESTIMONIAL_VIDEOS } from "@/lib/testimonial-videos";
@@ -54,41 +55,21 @@ const CHECKS = [
   {
     to: "/our-people",
     title: "The team",
-    body: "The in-house people who do the work, with their roles, profile pages and LinkedIn links.",
+    body: "The in house people who do the work, with their roles, profile pages and LinkedIn links.",
     Icon: Users,
   },
   {
     to: "/press",
     title: "Company facts",
-    body: "When the studio was founded, where it is based, who founded it and how to contact it.",
+    body: "When the company was founded, where it is based, who founded it and how to contact it.",
     Icon: Newspaper,
   },
 ] as const;
 
 const PRICING_ICONS: LucideIcon[] = [MessagesSquare, FileText, FilePen, Receipt];
 
-const FAQS: FaqItem[] = [
-  {
-    q: "Where can I see Pixel2Tech reviews?",
-    a: "This page collects our client video testimonials, and each one plays in the page with sound and English captions. For the work behind them, the results page walks through named website and Shopify case studies, and the portfolio lists our published projects by category, with a page for each one.",
-  },
-  {
-    q: "How can I check your work before hiring you?",
-    a: "Start with the portfolio and the results page, then open the projects closest to yours. On the free 30-minute strategy call you can ask about any project, how it was scoped and which roles worked on it. The team page lists everyone in-house with their role, and the founders have profile pages and LinkedIn links.",
-  },
-  {
-    q: "Do your case studies show revenue or conversion numbers?",
-    a: "No. The results page describes changes you can see on each site, such as what customers can now do, instead of revenue or conversion lifts. Those numbers only mean something with a measured baseline, so we do not publish them without one. Project pages also label agency partner work as white-label, so you can see whose project it was.",
-  },
-  {
-    q: "Do the testimonial videos have captions?",
-    a: "Yes. Every video has English captions, and they are on when the video starts. Select a video to watch it inside the page with sound, then use the player controls to pause, seek, change the speed or go full screen. Only one video plays at a time, so starting a second video pauses the first one.",
-  },
-  {
-    q: "What happens after I get in touch?",
-    a: "We reply within one business day. If you book a strategy call, it is a free 30-minute Google Meet about your goals, audience and deadline. After the call we send a proposal with the scope, price, milestones and timeline. Work starts once you accept it and any agreed deposit is paid.",
-  },
-];
+const SCHEMA = reviewsSchema as PageSchema;
+const FAQS = faqsFromPageSchema(SCHEMA);
 
 const RELATED = [
   { to: "/results", label: "Project outcomes", desc: "Named case studies", Icon: TrendingUp },
@@ -98,14 +79,16 @@ const RELATED = [
 ] as const;
 
 export const Route = createFileRoute("/reviews")({
-  head: () => {
-    const head = businessHead(
-      PATH,
-      "Agency reviews and client video testimonials",
-      `Watch Pixel2Tech agency reviews and client video testimonials in ${VIDEO_COUNT} captioned videos, then see the named case studies, the portfolio and the team.`,
-    );
-    return { ...head, scripts: [...head.scripts, faqJsonLd(FAQS)] };
-  },
+  head: () =>
+    refreshedHead({
+      path: PATH,
+      title: "Client Testimonials and Agency Reviews | Pixel2Tech",
+      description: `Watch ${VIDEO_COUNT} video testimonials and read client reviews of Pixel2Tech, then check the case studies, portfolio and team behind the work. ${STATS.rating} client rating.`,
+      ogTitle: "Pixel2Tech Client Testimonials and Reviews",
+      ogDescription: `${VIDEO_COUNT} video testimonials with English captions, plus the case studies and portfolio behind them.`,
+      ogImageAlt: "Pixel2Tech client video testimonials",
+      schema: SCHEMA,
+    }),
   component: ReviewsPage,
 });
 
@@ -157,7 +140,7 @@ function ReviewsPage() {
                 className="text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl xl:text-6xl"
               >
                 Pixel2Tech agency reviews{" "}
-                <span className="text-primary">from clients, on video</span>
+                <span className="text-primary">and client testimonials</span>
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
                 Pixel2Tech client reviews are collected here as {VIDEO_COUNT} short video
@@ -202,7 +185,7 @@ function ReviewsPage() {
 
       {/* Video testimonials: the same player as the home page */}
       <div id="videos" className="scroll-mt-32">
-        <VideoTestimonials className="bg-muted" />
+        <VideoTestimonials className="bg-muted" title="Video testimonials from our clients" />
       </div>
 
       {/* Check the work */}
@@ -283,6 +266,13 @@ function ReviewsPage() {
                 >
                   terms and conditions
                 </Link>
+                . To discuss a project,{" "}
+                <Link
+                  to="/contact"
+                  className="font-medium text-white underline decoration-sky-300/60 underline-offset-4 transition hover:decoration-sky-300"
+                >
+                  contact us
+                </Link>
                 .
               </p>
             </div>
@@ -300,7 +290,7 @@ function ReviewsPage() {
           <h2 id="faq-title" className={`text-center ${H2}`}>
             Questions about our reviews
           </h2>
-          <Faq items={FAQS} className="mt-8 sm:mt-10" />
+          <Faq items={FAQS} headings className="mt-8 sm:mt-10" />
         </div>
       </section>
 

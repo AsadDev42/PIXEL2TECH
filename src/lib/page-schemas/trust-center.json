@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/trust-center",
+      "url": "https://pixel2tech.com/trust-center",
+      "name": "Trust Center: Client Data Protection | Pixel2Tech",
+      "headline": "Trust center for client data protection, files and payments",
+      "description": "How Pixel2Tech protects client data: website ownership after payment, client confidentiality, NDAs, logins and a data processing agreement on request.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "publisher": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/trust-center#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://pixel2tech.com/media/3498a579-8ac4-4a89-a464-1e37e768b3d0/og-image.jpg"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "significantLink": [
+        "https://pixel2tech.com/terms-and-conditions",
+        "https://pixel2tech.com/privacy-policy"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/trust-center#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Trust center",
+          "item": "https://pixel2tech.com/trust-center"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/trust-center#faq",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/trust-center"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I own the files and code you create for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, once the project is paid in full. We then assign you our rights in the final, approved deliverables made for you, including the code written for your project. We keep our own existing tools and templates, and you get a license to use the parts built into your work. Fonts, themes, plugins and stock media stay under their own licenses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we sign an NDA before sharing files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Ask us before you send anything sensitive. Our terms already require both sides to keep confidential information private and use it only for the project, for two years after the agreement ends. If we sign an NDA with you, it takes priority over that section of our terms. You can also ask us in writing not to show your project in our portfolio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle our account logins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use the login details you share only to do the agreed work, and our terms treat them as confidential information. Please don't send passwords through our website forms. We agree a suitable way to share access with you instead. Keep accounts in your own name where possible, use strong and unique passwords, and change any password you shared when the project ends."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sign a data processing agreement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a data processing agreement is available on request. When we handle personal data about your customers, users or staff, you're the controller and we act as your processor. We process that data only to provide the services and in line with your documented instructions. Where we sign a data processing agreement with you, it governs that processing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which cookies does pixel2tech.com use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Until you choose, the site uses only what it needs to work, such as a cookie that remembers your cookie choice. Google Analytics and Microsoft Clarity load only if you accept analytics cookies. We don't use advertising, retargeting or social media tracking cookies. You can change your choice at any time from the Cookie settings link at the bottom of every page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you guarantee results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We do the work with reasonable care and skill, but search engines, ad platforms, your market and your budget all affect outcomes. We don't guarantee rankings, traffic, leads, sales or ad performance. Timelines in proposals are good faith estimates, and they move if content, feedback or approvals arrive late."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,9 @@ import { ArrowRight, Clapperboard, Code, Palette } from "lucide-react";
 import { MediaImage } from "@/components/media-image";
 import { PageShell } from "@/components/site-chrome";
 import { ContactForm } from "@/components/contact-form";
-import { businessHead } from "@/lib/page-seo";
+import { Faq } from "@/components/faq";
+import { faqsFromPageSchema, refreshedHead, type PageSchema } from "@/lib/page-refresh";
+import careersSchema from "@/lib/page-schemas/careers.json";
 import { SITE } from "@/lib/site-config";
 import { TEAM } from "@/lib/team";
 
@@ -39,7 +41,7 @@ const INTRODUCTION = [
   },
   {
     title: "Your details",
-    body: "Tell us your discipline, experience, location, time zone and availability, plus whether you are asking about a studio role or project collaboration. Attach a CV if it helps explain your background.",
+    body: "Tell us your discipline, experience, location, time zone and availability, plus whether you are asking about an in house role or project collaboration. Attach a CV if it helps explain your background.",
   },
 ];
 
@@ -52,13 +54,22 @@ const NEXT_STEPS = [
 const FOCUS_RING =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
+const SCHEMA = careersSchema as PageSchema;
+const FAQS = faqsFromPageSchema(SCHEMA);
+
 export const Route = createFileRoute("/careers")({
   head: () =>
-    businessHead(
-      "/careers",
-      "Careers and creative roles",
-      "Explore careers at Pixel2Tech and send an application with your discipline, experience and portfolio. Applications go directly to our team.",
-    ),
+    refreshedHead({
+      path: "/careers",
+      title: "Careers in Lahore: Designer and Developer Jobs | Pixel2Tech",
+      description:
+        "Graphic designer, web developer and video editor jobs in Lahore. Send your portfolio to the Pixel2Tech in house team through our open application form.",
+      ogTitle: "Careers at Pixel2Tech in Lahore",
+      ogDescription:
+        "Designers, developers and video editors: show us what you make, and how you think.",
+      ogImageAlt: "Careers at Pixel2Tech in Lahore",
+      schema: SCHEMA,
+    }),
   component: CareersPage,
 });
 
@@ -70,12 +81,13 @@ function CareersPage() {
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-primary">Careers</p>
             <h1 className="mt-4 max-w-2xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-              Show us what you make, and how you think.
+              Careers at Pixel2Tech: show us what you make, and how you think
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-              Pixel2Tech is an in-house studio in Lahore. Our designers, developers and editors work
-              on connected brand, website, video and automation projects. If you want to work with a
-              team like ours, send a focused introduction with examples of your own contribution.
+              Pixel2Tech is a design and development agency in Lahore. Our designers, developers and
+              editors work on connected brand, website, video and automation projects. If you want
+              to work with a team like ours, send a focused introduction with examples of your own
+              contribution.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
@@ -96,10 +108,10 @@ function CareersPage() {
           <section aria-labelledby="team-heading">
             <div className="flex items-baseline justify-between gap-4">
               <h2 id="team-heading" className="text-sm font-semibold text-foreground">
-                The in-house team
+                The in house team
               </h2>
               <Link
-                to="/about"
+                to="/our-people"
                 className={`inline-flex min-h-11 items-center gap-1 rounded text-sm font-semibold text-primary hover:underline ${FOCUS_RING}`}
               >
                 Meet the team <ArrowRight size={14} aria-hidden="true" />
@@ -248,6 +260,16 @@ function CareersPage() {
               successMessage="Thanks for applying. Your application has been sent to our team."
             />
           </div>
+        </section>
+
+        <section aria-labelledby="careers-faq-title" className="mx-auto mt-16 max-w-3xl md:mt-24">
+          <h2
+            id="careers-faq-title"
+            className="text-center text-3xl font-bold tracking-tight sm:text-4xl"
+          >
+            Questions about careers at Pixel2Tech
+          </h2>
+          <Faq items={FAQS} headings className="mt-8 sm:mt-10" />
         </section>
       </div>
     </PageShell>

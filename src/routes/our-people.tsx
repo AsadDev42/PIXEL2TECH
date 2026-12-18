@@ -18,10 +18,11 @@ import {
 import { PageShell } from "@/components/site-chrome";
 import { BookCallButton } from "@/components/book-call-button";
 import { ClosingCta } from "@/components/closing-cta";
-import { Faq, faqJsonLd, type FaqItem } from "@/components/faq";
+import { Faq } from "@/components/faq";
 import { MediaImage } from "@/components/media-image";
 import { TeamCard } from "@/components/team-slider";
-import { businessHead } from "@/lib/page-seo";
+import { faqsFromPageSchema, refreshedHead, type PageSchema } from "@/lib/page-refresh";
+import peopleSchema from "@/lib/page-schemas/our-people.json";
 import { SERVICE_PROCESS } from "@/lib/service-pages";
 import { SITE, STATS } from "@/lib/site-config";
 import { TEAM } from "@/lib/team";
@@ -29,7 +30,7 @@ import { usePageEntrance } from "@/lib/use-anime";
 import officeStudioAsset from "@/assets/opt-office-studio-2-800.webp.asset.json";
 
 const PATH = "/our-people";
-const ORG_REF = { "@id": `${SITE.url}/#organization` };
+const SCHEMA = peopleSchema as PageSchema;
 
 const FOUNDERS = TEAM.filter((m) => m.founder);
 const CEO = TEAM.find((m) => m.profile === "/usama-farooq");
@@ -42,7 +43,7 @@ const COO = TEAM.find((m) => m.profile === "/asad-farooq");
  */
 const ROLE_WORK: Record<string, string> = {
   "CEO & Founder": "Sets company strategy and leads client partnerships and new business.",
-  "Co-Founder & COO": "Leads creative direction and mentors the studio's designers and editors.",
+  "Co-Founder & COO": "Leads creative direction and mentors the team's designers and editors.",
   "Creative Video Editor":
     "Edits vertical video for Instagram, TikTok and YouTube Shorts, plus longer brand and channel edits.",
   "Creative Brand Designer": "Designs brand identities and the brand assets that apply them.",
@@ -52,7 +53,7 @@ const ROLE_WORK: Record<string, string> = {
 
 /**
  * Disciplines for the roles section. Each group lists the role titles from
- * team.ts it holds; a role in no group lands under "Studio" so no one drops off.
+ * team.ts it holds; a role in no group lands under "Team" so no one drops off.
  */
 const ROLE_GROUPS = [
   {
@@ -83,7 +84,7 @@ function roleGroups() {
     members: TEAM.filter((m) => g.roles.includes(m.role)),
   }));
   const rest = TEAM.filter((m) => !ROLE_GROUPS.some((g) => g.roles.includes(m.role)));
-  if (rest.length) groups.push({ title: "Studio", covers: "", roles: [], members: rest });
+  if (rest.length) groups.push({ title: "Team", covers: "", roles: [], members: rest });
   return groups.filter((g) => g.members.length > 0);
 }
 
@@ -99,11 +100,11 @@ const WAYS_OF_WORKING = [
   },
   {
     title: "You review before launch",
-    body: "Our in-house team designs and builds the work, and you review it before anything goes live.",
+    body: "Our in house team designs and builds the work, and you review it before anything goes live.",
   },
   {
     title: "No outside vendors",
-    body: "Design, development, content and deployment stay in-house, so your project is not passed between subcontractors.",
+    body: "Design, development, content and deployment stay in house, so your project is not passed between subcontractors.",
   },
 ];
 
@@ -139,74 +140,28 @@ const CHANNELS: { title: string; body: string; detail: string; Icon: LucideIcon 
   },
 ];
 
-const FAQS: FaqItem[] = [
-  {
-    q: "Who is on the Pixel2Tech creative team?",
-    a: `The in-house team is ${TEAM.map((m) => `${m.name} (${m.role})`).join(", ")}. Brand design, web development, video editing and automation are all done inside the studio in ${SITE.location}, so the person who designs your work can talk directly to the person who builds it.`,
-  },
-  {
-    q: "Does Pixel2Tech outsource any work?",
-    a: "No. Design, development, content and deployment all happen in-house, so your project is not passed between outside vendors. The designers, developers and video editors on this page work from one brief, and designers and developers review layouts, interactions and content together before a build is handed over.",
-  },
-  {
-    q: "How do I talk to the team during a project?",
-    a: "Calls run over Google Meet, and day-to-day updates go over email or WhatsApp. The first call is a free 30-minute strategy call about your goals, audience and deadline. We reply to new messages within one business day. Agencies can name one person on their side, usually a project manager, and we work through that contact.",
-  },
-  ...(CEO && COO
-    ? [
-        {
-          q: "Can I work directly with the founders?",
-          a: `${CEO.name}, the ${CEO.role.replace("&", "and")}, leads client partnerships and new business. ${COO.name}, the ${COO.role.replace("&", "and")}, leads creative direction and mentors the studio's designers and editors. Both have profile pages with their background, and you can ask on the strategy call who will handle each part of your project.`,
-        },
-      ]
-    : []),
-  {
-    q: "Is Pixel2Tech hiring?",
-    a: "The careers page explains how to apply. Send your discipline, your experience and a link to your portfolio, and the application goes directly to our team. Designers, developers and editors here work on connected brand, website, video and automation projects, so show the work you did yourself and how you approached it.",
-  },
-];
+const FAQS = faqsFromPageSchema(SCHEMA);
 
 const RELATED = [
-  { to: "/about", label: "About Pixel2Tech", desc: "The studio and its story", Icon: Info },
+  { to: "/about", label: "About Pixel2Tech", desc: "The agency and its story", Icon: Info },
   { to: "/careers", label: "Careers", desc: "How to apply to the team", Icon: Briefcase },
   { to: "/portfolio", label: "Portfolio", desc: "Work the team has delivered", Icon: FolderOpen },
   { to: "/reviews", label: "Client reviews", desc: "Video testimonials", Icon: Star },
 ] as const;
 
-const absoluteUrl = (path: string) => (path.startsWith("http") ? path : `${SITE.url}${path}`);
-
 export const Route = createFileRoute("/our-people")({
-  head: () => {
-    const head = businessHead(
-      PATH,
-      "Meet the creative team in Lahore",
-      "Meet the Pixel2Tech creative team in Lahore. See each person's role, who does what on a project and how clients talk to the designers, developers and editors.",
-    );
-    return {
-      ...head,
-      scripts: [
-        ...head.scripts,
-        {
-          type: "application/ld+json",
-          children: JSON.stringify({
-            "@context": "https://schema.org",
-            "@graph": TEAM.map((m) => ({
-              "@type": "Person",
-              ...(m.profile
-                ? { "@id": `${SITE.url}${m.profile}#person`, url: `${SITE.url}${m.profile}` }
-                : {}),
-              name: m.name,
-              jobTitle: m.role,
-              image: absoluteUrl(m.img),
-              ...(m.linkedin ? { sameAs: [m.linkedin] } : {}),
-              worksFor: ORG_REF,
-            })),
-          }),
-        },
-        faqJsonLd(FAQS),
-      ],
-    };
-  },
+  head: () =>
+    refreshedHead({
+      path: PATH,
+      title: "In House Design Team in Lahore | Our People | Pixel2Tech",
+      description:
+        "Meet the in house creative team behind Pixel2Tech: designers, developers and video editors in Lahore who work on your brand, website and video projects.",
+      ogTitle: "Meet the In House Design Team Behind Pixel2Tech",
+      ogDescription:
+        "Six people, one office in Lahore. See who designs, builds and edits your project, and how the team works.",
+      ogImageAlt: "Pixel2Tech in house design team at the Lahore office",
+      schema: SCHEMA,
+    }),
   component: OurPeoplePage,
 });
 
@@ -273,12 +228,13 @@ function OurPeoplePage() {
                 id="people-title"
                 className="text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl xl:text-6xl"
               >
-                Meet the creative team <span className="text-primary">behind Pixel2Tech</span>
+                Meet the in house design team{" "}
+                <span className="text-primary">behind Pixel2Tech</span>
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-                Pixel2Tech is a studio in {SITE.location} where in-house designers, developers and
-                video editors work on brand, website, video and automation projects for clients
-                worldwide.
+                Pixel2Tech is a design and development agency in {SITE.location} where in house
+                designers, developers and video editors work on brand, website, video and automation
+                projects for clients worldwide.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <BookCallButton
@@ -309,7 +265,7 @@ function OurPeoplePage() {
             <figure data-enter className="min-w-0 lg:col-span-5">
               <MediaImage
                 src={officeStudioAsset.url}
-                alt="Pixel2Tech designers and developers working at their desks"
+                alt="Pixel2Tech designers and developers working at their desks in Lahore"
                 width={800}
                 height={600}
                 loading="eager"
@@ -317,7 +273,7 @@ function OurPeoplePage() {
                 className="aspect-[4/3] w-full rounded-3xl object-cover"
               />
               <figcaption className="mt-3 text-sm text-muted-foreground">
-                Our studio in {SITE.location}
+                Our office in {SITE.location}
               </figcaption>
             </figure>
           </div>
@@ -333,8 +289,8 @@ function OurPeoplePage() {
               Meet our design team
             </h2>
             <p className={LEAD}>
-              Everyone here is in-house, and each person focuses on one craft. Founders with a
-              profile page have more on their background and work.
+              Everyone here is on the in house team, and each person focuses on one craft. Founders
+              with a profile page have more on their background and work.
             </p>
           </div>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 md:gap-6 lg:grid-cols-3">
@@ -594,7 +550,7 @@ function OurPeoplePage() {
           <h2 id="faq-title" className={`text-center ${H2}`}>
             Questions about the team
           </h2>
-          <Faq items={FAQS} className="mt-8 sm:mt-10" />
+          <Faq items={FAQS} headings className="mt-8 sm:mt-10" />
         </div>
       </section>
 

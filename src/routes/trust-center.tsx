@@ -23,9 +23,10 @@ import {
 import { PageShell } from "@/components/site-chrome";
 import { BookCallButton } from "@/components/book-call-button";
 import { ClosingCta } from "@/components/closing-cta";
-import { Faq, faqJsonLd, type FaqItem } from "@/components/faq";
+import { Faq } from "@/components/faq";
 import { openCookieSettings } from "@/lib/consent";
-import { businessHead } from "@/lib/page-seo";
+import { faqsFromPageSchema, refreshedHead, type PageSchema } from "@/lib/page-refresh";
+import trustSchema from "@/lib/page-schemas/trust-center.json";
 import { SITE } from "@/lib/site-config";
 import { usePageEntrance } from "@/lib/use-anime";
 import officeStudioAsset from "@/assets/office-studio.webp.asset.json";
@@ -36,42 +37,22 @@ import officeStudioAsset from "@/assets/office-studio.webp.asset.json";
  * claims beyond the privacy policy, no response-time promises.
  */
 
-const TITLE = "Agency trust center and client data protection";
-const DESCRIPTION =
-  "How Pixel2Tech protects client data and logins, when you own the files, and how confidentiality, payments, cookies and privacy work under our terms.";
-
-const FAQS: FaqItem[] = [
-  {
-    q: "Do I own the files and code you create for me?",
-    a: "Yes, once the project is paid in full. We then assign you our rights in the final, approved deliverables made for you, including the code written for your project. We keep our own pre-existing tools and templates, and you get a license to use the parts built into your work. Fonts, themes, plugins and stock media stay under their own licenses.",
-  },
-  {
-    q: "Can we sign an NDA before sharing files?",
-    a: "Ask us before you send anything sensitive. Our terms already require both sides to keep confidential information private and use it only for the project, for two years after the agreement ends. If we sign an NDA with you, it takes priority over that section of our terms. You can also ask us in writing not to show your project in our portfolio.",
-  },
-  {
-    q: "How do you handle our account logins?",
-    a: "We use the login details you share only to do the agreed work, and our terms treat them as confidential information. Please don't send passwords through our website forms. We agree a suitable way to share access with you instead. Keep accounts in your own name where possible, use strong and unique passwords, and change any password you shared when the project ends.",
-  },
-  {
-    q: "Do you sign a data processing agreement?",
-    a: "Yes, a data processing agreement is available on request. When we handle personal data about your customers, users or staff, you are the controller and we act as your processor. We process that data only to provide the services and in line with your documented instructions. Where we sign a data processing agreement with you, it governs that processing.",
-  },
-  {
-    q: "Which cookies does pixel2tech.com use?",
-    a: "Until you choose, the site uses only what it needs to work, such as a cookie that remembers your cookie choice. Google Analytics and Microsoft Clarity load only if you accept analytics cookies. We do not use advertising, retargeting or social media tracking cookies. You can change your choice at any time from the Cookie settings link at the bottom of every page.",
-  },
-  {
-    q: "Do you guarantee results?",
-    a: "No. We do the work with reasonable care and skill, but search engines, ad platforms, your market and your budget all affect outcomes. We do not guarantee rankings, traffic, leads, sales or ad performance. Timelines in proposals are good-faith estimates, and they move if content, feedback or approvals arrive late.",
-  },
-];
+const SCHEMA = trustSchema as PageSchema;
+const FAQS = faqsFromPageSchema(SCHEMA);
 
 export const Route = createFileRoute("/trust-center")({
-  head: () => {
-    const head = businessHead("/trust-center", TITLE, DESCRIPTION);
-    return { ...head, scripts: [...head.scripts, faqJsonLd(FAQS)] };
-  },
+  head: () =>
+    refreshedHead({
+      path: "/trust-center",
+      title: "Trust Center: Client Data Protection | Pixel2Tech",
+      description:
+        "How Pixel2Tech protects client data: website ownership after payment, client confidentiality, NDAs, logins and a data processing agreement on request.",
+      ogTitle: "Pixel2Tech Trust Center: Your Files, Data and Payments",
+      ogDescription:
+        "Who owns the files and code, how NDAs work, how we handle logins and client data, and the rules for payments.",
+      ogImageAlt: "Pixel2Tech trust center for client data protection",
+      schema: SCHEMA,
+    }),
   component: TrustCenterPage,
 });
 
@@ -98,7 +79,7 @@ const SUMMARY = [
   { label: "NDA", value: "A signed NDA takes priority over our terms" },
   { label: "Client data", value: "A data processing agreement is available on request" },
   { label: "Cookies", value: "Analytics load only after you accept them" },
-  { label: "Studio", value: SITE.location },
+  { label: "Office", value: SITE.location },
 ];
 
 const OWNERSHIP = [
@@ -227,7 +208,7 @@ const SITE_PRIVACY = [
 const RELATED = [
   { to: "/services", label: "Services", desc: "Every service we offer" },
   { to: "/portfolio", label: "Portfolio", desc: "Real client projects" },
-  { to: "/about", label: "About", desc: "The in-house team" },
+  { to: "/about", label: "About", desc: "The in house team" },
   { to: "/privacy-policy", label: "Privacy policy", desc: "Personal data and cookies" },
   { to: "/terms-and-conditions", label: "Terms and conditions", desc: "The full agreement" },
   { to: "/pricing", label: "Pricing", desc: "How quotes work" },
@@ -306,7 +287,7 @@ function TrustCenterPage() {
     {
       title: "Where we are",
       Icon: MapPin,
-      body: `Our studio is in ${SITE.location}, and we work with clients worldwide. The laws of Pakistan govern our terms, and the courts of Lahore handle disputes.`,
+      body: `Our office is in ${SITE.location}, and we work with clients worldwide. The laws of Pakistan govern our terms, and the courts of Lahore handle disputes.`,
     },
     {
       title: "What we do not promise",
@@ -349,8 +330,8 @@ function TrustCenterPage() {
                 id={id("title")}
                 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl xl:text-6xl"
               >
-                Agency trust center{" "}
-                <span className="text-primary">for client data, files and payments</span>
+                Trust center{" "}
+                <span className="text-primary">for client data protection, files and payments</span>
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
                 Pixel2Tech keeps client information confidential, uses shared logins only to do the
@@ -375,7 +356,7 @@ function TrustCenterPage() {
             <figure data-enter className="relative min-w-0 lg:col-span-6">
               <img
                 src={officeStudioAsset.url}
-                alt="The Pixel2Tech team at work in the studio, with the logo on the back wall"
+                alt="The Pixel2Tech team at work in the Lahore office, with the logo on the back wall"
                 width={1600}
                 height={1074}
                 fetchPriority="high"
@@ -384,7 +365,7 @@ function TrustCenterPage() {
               />
               <figcaption className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-background/95 p-4 shadow-[var(--elev-2)] backdrop-blur sm:bottom-6 sm:left-6 sm:right-auto sm:p-5">
                 <span className="min-w-0">
-                  <span className="block text-sm text-muted-foreground">In-house studio</span>
+                  <span className="block text-sm text-muted-foreground">In house team</span>
                   <span className="mt-1 block font-semibold text-foreground">{SITE.location}</span>
                 </span>
               </figcaption>
@@ -441,7 +422,7 @@ function TrustCenterPage() {
           <div className="max-w-2xl">
             <p className={EYEBROW}>Files and IP</p>
             <h2 id={id("ownership-title")} className={`mt-4 ${H2}`}>
-              Who owns the files and code
+              Website ownership: who owns the files and code
             </h2>
             <p className={LEAD}>
               Ownership follows payment. These are the defaults in our terms, and your proposal says
@@ -713,7 +694,7 @@ function TrustCenterPage() {
             <h2 id={id("faq-title")} className={H2}>
               Common questions about trust and data
             </h2>
-            <Faq items={FAQS} className="mt-8" />
+            <Faq items={FAQS} headings className="mt-8" />
           </div>
           <aside
             aria-labelledby={id("documents")}

@@ -4,7 +4,9 @@ import { ArrowRight, ArrowUpRight, Check, ChevronRight, Copy, Mail } from "lucid
 import { MediaImage } from "@/components/media-image";
 import { PageShell } from "@/components/site-chrome";
 import { trackEvent } from "@/lib/analytics";
-import { businessHead } from "@/lib/page-seo";
+import { Faq } from "@/components/faq";
+import { faqsFromPageSchema, refreshedHead, type PageSchema } from "@/lib/page-refresh";
+import pressSchema from "@/lib/page-schemas/press.json";
 import { SERVICES, SITE, STATS } from "@/lib/site-config";
 import { TEAM } from "@/lib/team";
 import { usePageEntrance } from "@/lib/use-anime";
@@ -13,14 +15,14 @@ import officeStudioAsset from "@/assets/opt-office-studio-2-800.webp.asset.json"
 const FOUNDERS = TEAM.filter((person) => person.founder);
 
 const COMPANY_DESCRIPTION =
-  "Pixel2Tech is a creative and web studio based in Lahore, Pakistan, working with clients worldwide, including the United States, United Kingdom, Canada and Europe. Its in-house team covers branding, website and Shopify development, video production and automation. Projects connect the way a business looks, the way its website works and the content it publishes.";
+  "Pixel2Tech is a design and development agency based in Lahore, Pakistan, working with clients worldwide, including the United States, United Kingdom, Canada and Europe. Its in house team covers branding, website and Shopify development, video production and automation. Projects connect the way a business looks, the way its website works and the content it publishes.";
 
 const ENQUIRY_INCLUDES = ["The publication or event", "Your topic", "The format", "Your deadline"];
 const ENQUIRY_NEEDS = ["An interview", "Company facts", "Founder portraits", "Project imagery"];
 
 // Opens the visitor's email app with the details we ask for already laid out.
 const ENQUIRY_HREF = `mailto:${SITE.email}?subject=${encodeURIComponent(
-  "Media enquiry - Pixel2Tech",
+  "Media kit",
 )}&body=${encodeURIComponent(
   "Publication or event:\nTopic:\nFormat:\nDeadline:\nWhat you need (interview, company facts, founder portraits or project imagery):\n",
 )}`;
@@ -28,13 +30,21 @@ const ENQUIRY_HREF = `mailto:${SITE.email}?subject=${encodeURIComponent(
 const FOCUS_RING =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
+const SCHEMA = pressSchema as PageSchema;
+const FAQS = faqsFromPageSchema(SCHEMA);
+
 export const Route = createFileRoute("/press")({
   head: () =>
-    businessHead(
-      "/press",
-      "Press & studio information",
-      "A company overview, founder profiles, interview topics and the media enquiry process for Pixel2Tech, the creative and web studio in Lahore.",
-    ),
+    refreshedHead({
+      path: "/press",
+      title: "Press Kit and Media Kit | Pixel2Tech",
+      description:
+        "Pixel2Tech press kit: company fact sheet, founder profiles, logo and photo requests and a media contact for writers, podcasts and events.",
+      ogTitle: "Pixel2Tech Press Kit",
+      ogDescription: "Company facts, founders, logo files and a media contact in one place.",
+      ogImageAlt: "Pixel2Tech press kit and company facts",
+      schema: SCHEMA,
+    }),
   component: PressPage,
 });
 
@@ -85,7 +95,7 @@ const SECTION = "scroll-mt-32 py-16 md:py-24";
 const TOPICS = [
   {
     title: "Building a connected brand",
-    body: "How a studio carries visual identity and messaging into websites, social content and video, with examples from its project work.",
+    body: "How an agency carries visual identity and messaging into websites, social content and video, with examples from its project work.",
   },
   {
     title: "Website and store decisions",
@@ -93,7 +103,7 @@ const TOPICS = [
   },
   {
     title: "The production process",
-    body: "How an in-house team handles briefs, reviews, design-to-development handovers and agency production partnerships.",
+    body: "How an in house team handles briefs, reviews, design-to-development handovers and agency production partnerships.",
   },
 ];
 
@@ -158,12 +168,13 @@ function PressPage() {
 
           <div className="mt-6 grid gap-10 lg:mt-8 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div data-enter className="min-w-0 lg:col-span-6">
-              <p className={EYEBROW}>Press and studio information</p>
+              <p className={EYEBROW}>Press kit</p>
               <h1
                 id="press-title"
                 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl xl:text-6xl"
               >
-                Company facts, founders <span className="text-primary">and a media contact</span>
+                Pixel2Tech press kit: company facts,{" "}
+                <span className="text-primary">founders and a media contact</span>
               </h1>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
                 For writers, podcast hosts and event organisers who need company information or a
@@ -188,7 +199,7 @@ function PressPage() {
             <figure data-enter className="relative min-w-0 lg:col-span-6">
               <img
                 src={officeStudioAsset.url}
-                alt="Pixel2Tech designers and developers working at their desks"
+                alt="Pixel2Tech designers and developers working at their desks in Lahore"
                 width={800}
                 height={600}
                 fetchPriority="high"
@@ -196,7 +207,7 @@ function PressPage() {
                 className="aspect-[4/3] w-full rounded-3xl object-cover"
               />
               <figcaption className="absolute bottom-4 left-4 rounded-2xl bg-background/95 p-4 shadow-[var(--elev-2)] backdrop-blur sm:bottom-6 sm:left-6 sm:p-5">
-                <span className="block text-sm text-muted-foreground">The studio</span>
+                <span className="block text-sm text-muted-foreground">The office</span>
                 <span className="mt-1 block font-semibold text-foreground">{SITE.location}</span>
               </figcaption>
             </figure>
@@ -396,7 +407,7 @@ function PressPage() {
                 onClick={() => trackEvent("email_click", { location: "press" })}
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-6 text-sm font-medium text-slate-950 transition hover:bg-sky-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
               >
-                <Mail size={16} aria-hidden="true" /> Contact the studio
+                <Mail size={16} aria-hidden="true" /> Contact our team
               </a>
               <span className="break-all text-center text-sm text-slate-300 sm:text-left">
                 {SITE.email}
@@ -425,6 +436,16 @@ function PressPage() {
               Explore the project portfolio <ArrowRight size={14} aria-hidden="true" />
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* Press questions */}
+      <section id="press-faq" aria-labelledby="press-faq-title" className={SECTION}>
+        <div className="mx-auto max-w-3xl px-5 md:px-10">
+          <h2 id="press-faq-title" className={`text-center ${H2}`}>
+            Press questions
+          </h2>
+          <Faq items={FAQS} headings className="mt-8 sm:mt-10" />
         </div>
       </section>
     </PageShell>

@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/careers",
+      "url": "https://pixel2tech.com/careers",
+      "name": "Careers in Lahore: Designer and Developer Jobs | Pixel2Tech",
+      "headline": "Careers at Pixel2Tech: show us what you make, and how you think",
+      "description": "Graphic designer, web developer and video editor jobs in Lahore. Send your portfolio to the Pixel2Tech in house team through our open application form.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "publisher": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/careers#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://pixel2tech.com/media/3498a579-8ac4-4a89-a464-1e37e768b3d0/og-image.jpg"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/careers#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Careers",
+          "item": "https://pixel2tech.com/careers"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/careers#faq",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/careers"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Pixel2Tech hiring right now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We keep applications open all year. The form isn't a promise of a specific vacancy, but we review every application against our current and upcoming needs and get in touch if there's a match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which roles do you hire for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Designers, web developers, video editors and automation specialists. That covers brand and graphic design, website layouts, Shopify and WordPress development, short form and long form video, and connected workflows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the team based?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our in house team works from our office in Lahore, Pakistan. In your application, tell us your location and whether you're asking about an in house role or project collaboration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should my portfolio include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two or three projects that show your own contribution. For each one, explain the problem, your role and one decision you made. Links should open without a login."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after I apply?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your application goes to our team by email. We review it, and if there's a potential match we follow up about the role, working arrangements and next steps."
+          }
+        }
+      ]
+    }
+  ]
+}
