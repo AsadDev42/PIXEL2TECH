@@ -30,6 +30,42 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "ugc-video-cost",
+    title: "UGC Video Cost: Creator Rates, Usage Rights & Ad-Ready Prices (2026)",
+    excerpt:
+      "A UGC video costs $120–$200 from a creator hired directly (median $150), $58–$260 on a marketplace and $325–$440 through an agency in 2026, before usage rights.",
+    tag: "Marketing",
+    date: "December 19, 2026",
+    time: "12:20 pm",
+    author: "Asad Farooq",
+    img: stock("1492691527719-9d1e07e534b4"),
+    imgAlt: "A creator filming a short-form product video with a camera",
+    related: [
+      "ugc-ads-for-shopify-brands",
+      "video-editing-cost",
+      "facebook-ads-management-cost",
+      "tiktok-ads-cost",
+    ],
+  },
+  {
+    slug: "website-design-cost-bahrain",
+    title: "Website Design Cost in Bahrain: 2026 Prices in BHD by Site Type",
+    excerpt:
+      "Website design in Bahrain costs BHD 250–500 for a basic business site in 2026; published packages start at BHD 150–199 and online stores run BHD 400–3,000. Prices by site type, BenefitPay and running costs.",
+    tag: "Web Design",
+    date: "December 19, 2026",
+    time: "12:00 pm",
+    author: "Asad Farooq",
+    img: stock("1499951360107-5fef28a66643"),
+    imgAlt: "A laptop and notebook on a desk used for planning a business website",
+    related: [
+      "website-design-cost-kuwait",
+      "website-design-cost-dubai",
+      "website-design-cost-saudi-arabia",
+      "website-design-cost-qatar",
+    ],
+  },
+  {
     slug: "digital-marketing-cost",
     title: "Digital Marketing Cost: Monthly Budgets, Retainers & Channel Prices (2026)",
     excerpt:
