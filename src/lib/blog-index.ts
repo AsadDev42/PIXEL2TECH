@@ -56,7 +56,7 @@ const POSTS = [
     date: "December 19, 2026",
     time: "12:00 pm",
     author: "Asad Farooq",
-    img: stock("1499951360107-5fef28a66643"),
+    img: stock("1467232004584-a241de8bcf5d"),
     imgAlt: "A laptop and notebook on a desk used for planning a business website",
     related: [
       "website-design-cost-kuwait",
