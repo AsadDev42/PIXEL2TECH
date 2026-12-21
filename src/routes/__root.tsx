@@ -23,6 +23,7 @@ import { AnalyticsTracker } from "@/components/analytics-tracker";
 import { CookieConsent } from "@/components/cookie-consent";
 import { ContentProtection } from "@/components/content-protection";
 import { CursorFollower } from "@/components/cursor-follower";
+import { bookingHostFromLink } from "@/lib/booking-host";
 import { splitLocalePath } from "@/lib/i18n";
 import { I18nContext, loadStrings } from "@/lib/i18n/runtime";
 import { alternateLinks } from "@/lib/i18n/seo";
@@ -303,6 +304,11 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  // Remember a team booking link (?with=usama) before the visitor moves to another page.
+  useEffect(() => {
+    bookingHostFromLink();
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>

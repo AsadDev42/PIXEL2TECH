@@ -17,6 +17,7 @@ import { useFocusTrap } from "@/lib/use-focus-trap";
 import { trackEvent } from "@/lib/analytics";
 import { bookingAvailability, bookStrategyCall } from "@/lib/booking.functions";
 import { bookingDateRange, candidateSlots, HOST_TIMEZONE } from "@/lib/booking-slots";
+import { bookingHostFromLink } from "@/lib/booking-host";
 import { BookingCalendar } from "@/components/booking-calendar";
 
 const fieldClass =
@@ -70,6 +71,7 @@ export function BookingModal({ open, onClose }: { open: boolean; onClose: () => 
   const [confirmed, setConfirmed] = useState<{ meetUrl: string | null } | null>(null);
   const [bookingId] = useState(() => crypto.randomUUID());
   const [openedAt] = useState(Date.now);
+  const [host] = useState(bookingHostFromLink);
   const range = bookingDateRange();
   const step = confirmed ? 3 : selected ? 2 : 1;
   const visibleMonth = date.startsWith(month);
@@ -103,7 +105,7 @@ export function BookingModal({ open, onClose }: { open: boolean; onClose: () => 
     setLoading(true);
     setAvailabilityError("");
     setSlots([]);
-    bookingAvailability({ data: { date } })
+    bookingAvailability({ data: { date, host } })
       .then((result) => {
         if (current) {
           setConnected(result.connected);
@@ -120,7 +122,7 @@ export function BookingModal({ open, onClose }: { open: boolean; onClose: () => 
     return () => {
       current = false;
     };
-  }, [date, open, retry]);
+  }, [date, host, open, retry]);
 
   useEffect(() => {
     if (open && step > 1) stepHeading.current?.focus({ preventScroll: false });
@@ -157,6 +159,7 @@ export function BookingModal({ open, onClose }: { open: boolean; onClose: () => 
           website: String(form.get("website") || ""),
           timezone,
           bookingId,
+          host,
           elapsedMs: Date.now() - openedAt,
         },
       });

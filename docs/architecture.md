@@ -11,18 +11,18 @@ and the production Nitro plugins. The standalone server is built into `.output/`
 
 ## Where to make changes
 
-| Feature                            | Primary sources                                                                     | Presentation                                      |
-| ---------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------- |
-| Business facts and contact details | `src/lib/site-config.ts`, `src/lib/people.ts`, `src/lib/team.ts`                    | Shared chrome, contact and team components        |
-| Portfolio                          | `src/lib/portfolio-data.ts`, `portfolio-copy.ts`, `portfolio-detail.ts`             | `portfolio-*` components and portfolio routes     |
-| Stores and automation              | `src/content/stores/`, `src/content/automations/`, corresponding project registries | `store-showcase.tsx`, `automation-showcase.tsx`   |
-| Blog                               | `src/lib/posts/`, `blog-index.ts`, `blog-posts.ts`, `blog-seo.ts`                   | Blog routes, reading and content-block components |
-| Services and industries            | Service and industry registries in `src/lib/`                                       | Business landing and service components           |
-| Booking                            | `booking-slots.ts`, `booking.functions.ts`, `src/server/google-calendar.server.ts`  | Booking modal and calendar                        |
-| Contact and newsletter             | Contact schemas/functions and `src/server/db/`                                      | Contact and newsletter forms                      |
-| Email                              | `src/lib/email-templates/`                                                          | Rendered on the server                            |
-| SEO and URL compatibility          | Sitemap modules, page metadata and `legacy-urls.ts`                                 | Route head declarations and HTTP endpoints        |
-| Media                              | `src/assets/`, `public/media/`, `public/portfolio/`, media manifests                | `media-image.tsx`, video components               |
+| Feature                            | Primary sources                                                                                       | Presentation                                      |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| Business facts and contact details | `src/lib/site-config.ts`, `src/lib/people.ts`, `src/lib/team.ts`                                      | Shared chrome, contact and team components        |
+| Portfolio                          | `src/lib/portfolio-data.ts`, `portfolio-copy.ts`, `portfolio-detail.ts`                               | `portfolio-*` components and portfolio routes     |
+| Stores and automation              | `src/content/stores/`, `src/content/automations/`, corresponding project registries                   | `store-showcase.tsx`, `automation-showcase.tsx`   |
+| Blog                               | `src/lib/posts/`, `blog-index.ts`, `blog-posts.ts`, `blog-seo.ts`                                     | Blog routes, reading and content-block components |
+| Services and industries            | Service and industry registries in `src/lib/`                                                         | Business landing and service components           |
+| Booking                            | `booking-slots.ts`, `booking-host.ts`, `booking.functions.ts`, `src/server/google-calendar.server.ts` | Booking modal and calendar                        |
+| Contact and newsletter             | Contact schemas/functions and `src/server/db/`                                                        | Contact and newsletter forms                      |
+| Email                              | `src/lib/email-templates/`                                                                            | Rendered on the server                            |
+| SEO and URL compatibility          | Sitemap modules, page metadata and `legacy-urls.ts`                                                   | Route head declarations and HTTP endpoints        |
+| Media                              | `src/assets/`, `public/media/`, `public/portfolio/`, media manifests                                  | `media-image.tsx`, video components               |
 
 ## Dependency boundaries
 

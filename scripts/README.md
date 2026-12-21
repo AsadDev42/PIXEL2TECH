@@ -5,14 +5,14 @@ Scripts retain stable filenames; npm command namespaces provide a common entry p
 
 ## Development and quality
 
-| Command                | What it does                                                 | External side effects |
-| ---------------------- | ------------------------------------------------------------ | --------------------- |
-| `npm run typecheck`    | Check application TypeScript without emitting files          | None                  |
-| `npm run lint`         | Lint maintained source files                                 | None                  |
+| Command                | What it does                                                     | External side effects |
+| ---------------------- | ---------------------------------------------------------------- | --------------------- |
+| `npm run typecheck`    | Check application TypeScript without emitting files              | None                  |
+| `npm run lint`         | Lint maintained source files                                     | None                  |
 | `npm test`             | Run booking, Calendar and compression tests with mocked requests | None                  |
-| `npm run check`        | Run the three checks above                                   | None                  |
-| `npm run format:check` | Report formatting differences                                | None                  |
-| `npm run format`       | Format maintained files in place                             | Local writes          |
+| `npm run check`        | Run the three checks above                                       | None                  |
+| `npm run format:check` | Report formatting differences                                    | None                  |
+| `npm run format`       | Format maintained files in place                                 | Local writes          |
 
 ## HTTP verification
 
@@ -47,7 +47,7 @@ release-hosted videos from the deployment output, not the source media.
 
 `npm run calendar:connect -- C:/path/to/oauth-client.json` runs
 `connect-google-calendar.mjs`. It performs a real Google OAuth connection and writes
-local credentials. Follow [the booking guide](../docs/google-calendar-booking.md);
+local credentials. Add `usama` after the path to connect Usama's calendar instead of sales. Follow [the booking guide](../docs/google-calendar-booking.md);
 do not run it as part of linting or routine CI.
 
 ## Historical generator

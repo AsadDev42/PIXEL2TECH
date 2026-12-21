@@ -6,9 +6,19 @@ import {
   HOST_TIMEZONE,
   type BusyPeriod,
 } from "../lib/booking-slots.ts";
+import type { BookingHost } from "../lib/booking-host.ts";
 
 const API = "https://www.googleapis.com/calendar/v3";
-const OWNER = "sales@pixel2tech.com";
+const CONTACT = "sales@pixel2tech.com";
+const USAMA_CALENDAR = "usama.farooq@pixel2tech.com";
+// Google keeps reminders per user: these fire for the calendar owner only, never for the guest.
+const TEAM_REMINDERS = {
+  useDefault: false,
+  overrides: [
+    { method: "popup", minutes: 60 },
+    { method: "email", minutes: 60 },
+  ],
+};
 type CalendarEvent = {
   id: string;
   etag?: string;
@@ -23,6 +33,7 @@ export type BookingInput = {
   message: string;
   timezone: string;
   bookingId: string;
+  host?: BookingHost;
 };
 export function calendarReady() {
   return Boolean(
@@ -32,7 +43,21 @@ export function calendarReady() {
     process.env.GOOGLE_CALENDAR_ID,
   );
 }
-async function token() {
+/**
+ * The calendar a booking uses. `requested` comes from the team's link; without it
+ * BOOKING_DEFAULT_HOST decides. Sales is used until Usama's account is connected.
+ */
+function account(requested?: BookingHost) {
+  const host = requested ?? process.env.BOOKING_DEFAULT_HOST;
+  const usamaToken = process.env.GOOGLE_USAMA_REFRESH_TOKEN;
+  return host === "usama" && usamaToken
+    ? { calendarId: USAMA_CALENDAR, refreshToken: usamaToken }
+    : {
+        calendarId: process.env.GOOGLE_CALENDAR_ID!,
+        refreshToken: process.env.GOOGLE_REFRESH_TOKEN!,
+      };
+}
+async function token(refreshToken: string) {
   if (!calendarReady()) throw new Error("Calendar is not connected");
   const response = await fetch("https://oauth2.googleapis.com/token", {
     method: "POST",
@@ -40,7 +65,7 @@ async function token() {
     body: new URLSearchParams({
       client_id: process.env.GOOGLE_CLIENT_ID!,
       client_secret: process.env.GOOGLE_CLIENT_SECRET!,
-      refresh_token: process.env.GOOGLE_REFRESH_TOKEN!,
+      refresh_token: refreshToken,
       grant_type: "refresh_token",
     }),
   });
@@ -59,10 +84,9 @@ async function call(path: string, accessToken: string, init: RequestInit = {}) {
     },
   });
 }
-async function available(date: string, accessToken: string) {
+async function available(date: string, accessToken: string, id: string) {
   const slots = candidateSlots(date);
   if (!slots.length) return [];
-  const id = process.env.GOOGLE_CALENDAR_ID!;
   const response = await call("/freeBusy", accessToken, {
     method: "POST",
     body: JSON.stringify({
@@ -78,17 +102,18 @@ async function available(date: string, accessToken: string) {
     throw new Error("Calendar availability failed");
   return freeSlots(slots, calendar.busy);
 }
-export async function getAvailability(date: string) {
+export async function getAvailability(date: string, host?: BookingHost) {
   if (!calendarReady()) return { connected: false, slots: [] as string[] };
-  return { connected: true, slots: await available(date, await token()) };
+  const { calendarId, refreshToken } = account(host);
+  const slots = await available(date, await token(refreshToken), calendarId);
+  return { connected: true, slots };
 }
 export async function createBooking(input: BookingInput) {
-  const accessToken = await token();
-  const calendar = encodeURIComponent(process.env.GOOGLE_CALENDAR_ID!);
+  const { calendarId, refreshToken } = account(input.host);
+  const accessToken = await token(refreshToken);
+  const calendar = encodeURIComponent(calendarId);
   // Fixed slot IDs make competing inserts atomic across server instances.
-  const id = createHash("sha256")
-    .update(`${process.env.GOOGLE_CALENDAR_ID}:${input.start}`)
-    .digest("hex");
+  const id = createHash("sha256").update(`${calendarId}:${input.start}`).digest("hex");
   const path = `/calendars/${calendar}/events`;
   const existing = await call(`${path}/${id}`, accessToken);
   let cancelledEtag: string | undefined;
@@ -110,7 +135,7 @@ export async function createBooking(input: BookingInput) {
     month: "2-digit",
     day: "2-digit",
   }).format(new Date(input.start));
-  if (!(await available(date, accessToken)).includes(input.start))
+  if (!(await available(date, accessToken, calendarId)).includes(input.start))
     return { confirmed: false as const, reason: "taken" as const };
   const response = await call(
     `${path}${cancelledEtag ? `/${id}` : ""}?conferenceDataVersion=1&sendUpdates=all`,
@@ -122,7 +147,7 @@ export async function createBooking(input: BookingInput) {
         id,
         status: "confirmed",
         summary: "Pixel2Tech strategy call",
-        description: `Strategy call booked on pixel2tech.com.\nGuest: ${input.name}\nGuest timezone: ${input.timezone}\n\nProject notes:\n${input.message}\n\nFor changes, contact ${OWNER}.`,
+        description: `Strategy call booked on pixel2tech.com.\nGuest: ${input.name}\nGuest timezone: ${input.timezone}\n\nProject notes:\n${input.message}\n\nFor changes, contact ${CONTACT}.`,
         start: { dateTime: input.start, timeZone: HOST_TIMEZONE },
         end: {
           dateTime: new Date(Date.parse(input.start) + CALL_MINUTES * 60_000).toISOString(),
@@ -132,6 +157,7 @@ export async function createBooking(input: BookingInput) {
         guestsCanInviteOthers: false,
         guestsCanModify: false,
         guestsCanSeeOtherGuests: false,
+        reminders: TEAM_REMINDERS,
         extendedProperties: { private: { bookingId: input.bookingId } },
         conferenceData: {
           createRequest: {

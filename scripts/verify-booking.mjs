@@ -4,10 +4,15 @@ import { candidateSlots, freeSlots, bookingDateRange } from "../src/lib/booking-
 import { getAvailability, createBooking } from "../src/server/google-calendar.server.ts";
 
 const originalFetch = globalThis.fetch;
+const baseKeys = [
+  "GOOGLE_CLIENT_ID",
+  "GOOGLE_CLIENT_SECRET",
+  "GOOGLE_REFRESH_TOKEN",
+  "GOOGLE_CALENDAR_ID",
+];
+const usamaKeys = ["GOOGLE_USAMA_REFRESH_TOKEN", "BOOKING_DEFAULT_HOST"];
 const originalEnv = Object.fromEntries(
-  ["GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "GOOGLE_REFRESH_TOKEN", "GOOGLE_CALENDAR_ID"].map(
-    (key) => [key, process.env[key]],
-  ),
+  [...baseKeys, ...usamaKeys].map((key) => [key, process.env[key]]),
 );
 afterEach(() => {
   globalThis.fetch = originalFetch;
@@ -54,7 +59,8 @@ test("busy overlaps excluded while adjacent times remain available", () => {
   assert.throws(() => freeSlots(slots, [{ start: "invalid", end: "invalid" }]));
 });
 function configured() {
-  for (const key of Object.keys(originalEnv)) process.env[key] = "test-placeholder";
+  for (const key of baseKeys) process.env[key] = "test-placeholder";
+  for (const key of usamaKeys) delete process.env[key];
 }
 function json(value, status = 200) {
   return new Response(JSON.stringify(value), {
@@ -116,6 +122,13 @@ test("booking creates Google invite and Meet, same-slot competitors conflict", a
   assert.equal(written.attendees[0].email, "test@example.com");
   assert.equal(written.conferenceData.createRequest.conferenceSolutionKey.type, "hangoutsMeet");
   assert.equal(Date.parse(written.end.dateTime) - Date.parse(written.start.dateTime), 1800000);
+  assert.deepEqual(written.reminders, {
+    useDefault: false,
+    overrides: [
+      { method: "popup", minutes: 60 },
+      { method: "email", minutes: 60 },
+    ],
+  });
   conflict = true;
   assert.deepEqual(await createBooking(booking()), { confirmed: false, reason: "taken" });
 });
@@ -180,4 +193,42 @@ test("busy slot cannot create event; failed insert cannot claim success", async 
   assert.equal(inserts, 0);
   busy = false;
   await assert.rejects(createBooking(booking()));
+});
+test("the team link or default picks Usama's calendar; sales is used until it is connected", async () => {
+  const usama = "usama.farooq@pixel2tech.com";
+  let used;
+  globalThis.fetch = async (url, init) => {
+    if (String(url).includes("oauth2")) {
+      used = { token: init.body.get("refresh_token") };
+      return json({ access_token: "test" });
+    }
+    if (String(url).endsWith("freeBusy")) {
+      used.calendar = JSON.parse(init.body).items[0].id;
+      return json({ calendars: { [used.calendar]: { busy: [] } } });
+    }
+    if (init.method === "POST") {
+      used.url = String(url);
+      return json({ id: "new", hangoutLink: "https://meet.google.com/test" });
+    }
+    return json({}, 404);
+  };
+  const sales = { token: "test-placeholder", calendar: "test-placeholder" };
+  const second = { token: "usama-token", calendar: usama };
+  const picked = () => ({ token: used.token, calendar: used.calendar });
+  const { date } = futureSlot();
+
+  configured();
+  await getAvailability(date, "usama");
+  assert.deepEqual(picked(), sales);
+  process.env.GOOGLE_USAMA_REFRESH_TOKEN = "usama-token";
+  await getAvailability(date);
+  assert.deepEqual(picked(), sales);
+  await createBooking({ ...booking(), host: "usama" });
+  assert.deepEqual(picked(), second);
+  assert.ok(used.url.includes(`/calendars/${encodeURIComponent(usama)}/events`));
+  process.env.BOOKING_DEFAULT_HOST = "usama";
+  await getAvailability(date);
+  assert.deepEqual(picked(), second);
+  await getAvailability(date, "sales");
+  assert.deepEqual(picked(), sales);
 });

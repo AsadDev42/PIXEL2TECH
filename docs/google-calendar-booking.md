@@ -1,7 +1,7 @@
 # Native strategy call booking
 
 The booking modal is owned by the website. No Calendly embed or runtime remains.
-The calendar owner is sales@pixel2tech.com. Calls are 30 minutes, with two hours'
+Bookings go to the sales@pixel2tech.com calendar unless the team picks Usama's (see below). Calls are 30 minutes, with two hours'
 notice and a 30-day horizon. Hours use Asia/Karachi: Monday–Friday 09:00–18:00,
 Saturday 10:00–16:00; Sunday closed. Slot labels use the visitor's local timezone.
 
@@ -28,6 +28,37 @@ Saturday 10:00–16:00; Sunday closed. Slot labels use the visitor's local timez
 Required server variables: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET,
 GOOGLE_REFRESH_TOKEN and GOOGLE_CALENDAR_ID. The setup script refuses other
 calendar owners. Revoke the app from the owner's Google account to disconnect.
+
+## Usama's calendar
+
+usama.farooq@pixel2tech.com can host calls too. The team chooses, not the visitor's form:
+
+- Normal site visits book on sales.
+- A link with `?with=usama` on any page, for example `https://pixel2tech.com/?with=usama`,
+  books on Usama's calendar. The choice is remembered for that browser tab. `?with=sales`
+  switches back.
+- `BOOKING_DEFAULT_HOST=usama` in `web.env` makes Usama the default for visits without a link.
+
+Only the chosen calendar is checked for free time. Until `GOOGLE_USAMA_REFRESH_TOKEN` is set,
+every booking goes to sales, including `?with=usama` ones.
+
+To connect it, run the setup script with the **same OAuth client** as sales (the client ID must
+match production's `GOOGLE_CLIENT_ID`):
+
+```
+node scripts/connect-google-calendar.mjs /path/to/client.json usama
+```
+
+Sign in as usama.farooq@pixel2tech.com and approve access. Ask the maintainer to add only the
+`GOOGLE_USAMA_REFRESH_TOKEN` line from `.env.google.local` to `/etc/pixel2tech/web.env` and
+restart the web service.
+
+## Team reminders
+
+Every new booking sets a popup and an email reminder 60 minutes before the call. Google stores
+reminders per user, so they reach the calendar owner only: sales for sales calls, Usama for
+Usama's. The guest gets no reminder from us; their own calendar settings apply. Events booked
+before this change keep their old reminders.
 
 ## Failure and concurrency handling
 

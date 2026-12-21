@@ -1,7 +1,9 @@
 import { createServerFn } from "@tanstack/react-start";
 import { getRequestHeader, getRequestIP } from "@tanstack/react-start/server";
 import { z } from "zod";
+import { BOOKING_HOSTS } from "@/lib/booking-host";
 
+const host = z.enum(BOOKING_HOSTS).optional();
 const hits = new Map<string, number[]>();
 function throttle(limit: number, prefix: string) {
   const key = `${prefix}:${getRequestHeader("x-forwarded-for")?.split(",").at(-1)?.trim() || getRequestIP() || "unknown"}`;
@@ -14,12 +16,12 @@ function throttle(limit: number, prefix: string) {
   hits.set(key, [...recent, now]);
 }
 export const bookingAvailability = createServerFn({ method: "POST" })
-  .validator(z.object({ date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) }))
+  .validator(z.object({ date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), host }))
   .handler(async ({ data }) => {
     throttle(90, "availability");
     try {
       const { getAvailability } = await import("@/server/google-calendar.server");
-      return await getAvailability(data.date);
+      return await getAvailability(data.date, data.host);
     } catch {
       throw new Error(
         "We couldn't load the calendar. Please try again or contact sales@pixel2tech.com.",
@@ -45,6 +47,7 @@ export const bookStrategyCall = createServerFn({ method: "POST" })
           }
         }),
       bookingId: z.uuid(),
+      host,
       website: z.string().max(200),
       elapsedMs: z.number().min(2000).max(86_400_000),
     }),

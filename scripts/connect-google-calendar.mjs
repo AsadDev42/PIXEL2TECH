@@ -1,4 +1,4 @@
-// Run locally: node scripts/connect-google-calendar.mjs C:/path/to/oauth-client.json
+// Run locally: node scripts/connect-google-calendar.mjs C:/path/to/oauth-client.json [sales|usama]
 // Uses a Desktop OAuth client. Secrets never appear in stdout or Git.
 import { readFile, writeFile } from "node:fs/promises";
 import { createServer } from "node:http";
@@ -11,6 +11,10 @@ if (!clientFile)
 const client = JSON.parse(await readFile(clientFile, "utf8")).installed;
 if (!client?.client_id || !client?.client_secret)
   throw new Error("Use a Desktop OAuth client, with the Calendar API enabled.");
+const OWNERS = { sales: "sales@pixel2tech.com", usama: "usama.farooq@pixel2tech.com" };
+const account = process.argv[3] ?? "sales";
+const owner = OWNERS[account];
+if (!owner) throw new Error("The account must be sales or usama.");
 const state = randomBytes(32).toString("hex");
 const verifier = randomBytes(48).toString("base64url");
 const challenge = createHash("sha256").update(verifier).digest("base64url");
@@ -64,30 +68,37 @@ const server = createServer(async (request, response) => {
       },
     );
     const calendar = await calendarResponse.json();
-    if (!calendarResponse.ok || calendar.id?.toLowerCase() !== "sales@pixel2tech.com")
-      throw new Error("Sign in with sales@pixel2tech.com, the intended calendar owner.");
+    if (!calendarResponse.ok || calendar.id?.toLowerCase() !== owner)
+      throw new Error(`Sign in with ${owner}, the intended calendar owner.`);
     if (!calendar.conferenceProperties?.allowedConferenceSolutionTypes?.includes("hangoutsMeet"))
       throw new Error(
         "This calendar does not support Google Meet conferencing. Enable Meet on the owner account.",
       );
-    const values = {
-      GOOGLE_CLIENT_ID: client.client_id,
-      GOOGLE_CLIENT_SECRET: client.client_secret,
-      GOOGLE_REFRESH_TOKEN: token.refresh_token,
-      GOOGLE_CALENDAR_ID: calendar.id,
-    };
+    // Usama shares the sales OAuth client, so production only needs the extra refresh token.
+    const values =
+      account === "usama"
+        ? { GOOGLE_USAMA_REFRESH_TOKEN: token.refresh_token }
+        : {
+            GOOGLE_CLIENT_ID: client.client_id,
+            GOOGLE_CLIENT_SECRET: client.client_secret,
+            GOOGLE_REFRESH_TOKEN: token.refresh_token,
+            GOOGLE_CALENDAR_ID: calendar.id,
+          };
     const env =
       Object.entries(values)
         .map(([key, value]) => `${key}=${JSON.stringify(value)}`)
         .join("\n") + "\n";
     const root = resolve(import.meta.dirname, "..");
-    await writeFile(resolve(root, ".env.google.local"), env, { mode: 0o600 });
-    let local = await readFile(resolve(root, ".env.local"), "utf8").catch(() => "");
-    local = local
-      .split(/\r?\n/)
-      .filter((line) => !/^GOOGLE_(CLIENT_ID|CLIENT_SECRET|REFRESH_TOKEN|CALENDAR_ID)=/.test(line))
-      .join("\n");
-    await writeFile(resolve(root, ".env.local"), `${local.trimEnd()}\n${env}`, { mode: 0o600 });
+    // Replace only the keys written now, so connecting one account keeps the other.
+    for (const name of [".env.google.local", ".env.local"]) {
+      const path = resolve(root, name);
+      const kept = (await readFile(path, "utf8").catch(() => ""))
+        .split(/\r?\n/)
+        .filter((line) => !Object.hasOwn(values, line.split("=")[0]))
+        .join("\n")
+        .trimEnd();
+      await writeFile(path, kept ? `${kept}\n${env}` : env, { mode: 0o600 });
+    }
     response
       .writeHead(200, {
         "Content-Type": "text/html; charset=utf-8",
@@ -95,7 +106,7 @@ const server = createServer(async (request, response) => {
         "Content-Security-Policy": "default-src 'none'",
       })
       .end(
-        "<h1>Calendar connected</h1><p>sales@pixel2tech.com is connected locally. You can close this tab. Production configuration and verification are next.</p>",
+        `<h1>Calendar connected</h1><p>${owner} is connected locally. You can close this tab. Production configuration and verification are next.</p>`,
       );
     console.log(
       "Calendar verified. Credentials saved in ignored local env files. No secrets printed.",
@@ -121,12 +132,14 @@ auth.search = new URLSearchParams({
     "https://www.googleapis.com/auth/calendar.events.owned https://www.googleapis.com/auth/calendar.events.freebusy https://www.googleapis.com/auth/calendar.calendars.readonly",
   access_type: "offline",
   prompt: "consent",
-  login_hint: "sales@pixel2tech.com",
+  login_hint: owner,
   state,
   code_challenge: challenge,
   code_challenge_method: "S256",
 }).toString();
-console.log("Open this Google consent URL locally. Approve only the intended sales account:");
+if (account === "usama")
+  console.log("Use the same OAuth client as the sales connection, or the token will not work.");
+console.log(`Open this Google consent URL locally. Approve only ${owner}:`);
 console.log(auth.toString());
 setTimeout(
   () => {
