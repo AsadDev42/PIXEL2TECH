@@ -30,6 +30,42 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "local-seo-cost",
+    title: "Local SEO Cost: Monthly Packages, Per-Location Prices & What Each Tier Buys (2026)",
+    excerpt:
+      "Local SEO cost in 2026 runs $300–$1,500 per location a month for a managed package, $499–$1,999 at published plan prices, or $16–$65 a month for DIY tools.",
+    tag: "Marketing",
+    date: "December 21, 2026",
+    time: "4:00 pm",
+    author: "Asad Farooq",
+    img: stock("1569336415962-a4bd9f69cd83"),
+    imgAlt: "A detailed road map of towns and routes used to plan local search coverage",
+    related: [
+      "seo-cost",
+      "local-seo-for-small-business",
+      "google-business-profile-posts-local-enquiries",
+      "digital-marketing-cost",
+    ],
+  },
+  {
+    slug: "conversion-rate-optimization-cost",
+    title: "Conversion Rate Optimization Cost: Agency Retainers, Audits & Freelancer Rates (2026)",
+    excerpt:
+      "Conversion rate optimization cost in 2026 runs from a $1,000–$3,000 focused review or a $1,800-a-month entry retainer to $30,000 a month or more for an agency program, depending on traffic, scope and who builds the tests.",
+    tag: "Marketing",
+    date: "December 21, 2026",
+    time: "4:00 pm",
+    author: "Asad Farooq",
+    img: stock("1504868584819-f8e8b4b6d7e3"),
+    imgAlt: "A laptop showing website analytics charts used to plan conversion rate optimization",
+    related: [
+      "landing-page-design-cost",
+      "website-not-generating-leads",
+      "google-ads-landing-page-service-business",
+      "digital-marketing-cost",
+    ],
+  },
+  {
     slug: "ugc-video-cost",
     title: "UGC Video Cost: Creator Rates, Usage Rights & Ad-Ready Prices (2026)",
     excerpt:
