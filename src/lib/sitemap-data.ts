@@ -82,7 +82,7 @@ export function pageEntries(): SitemapEntry[] {
         path: `/services/${page.slug}`,
         changefreq: "monthly" as const,
         priority: "0.7",
-        lastmod: SERVICE_PAGES_LASTMOD,
+        lastmod: page.refresh?.updated ?? SERVICE_PAGES_LASTMOD,
       })),
       { path: "/pricing", lastmod: NEW_PAGES_LASTMOD, changefreq: "monthly", priority: "0.7" },
       { path: "/our-people", lastmod: NEW_PAGES_LASTMOD, changefreq: "monthly", priority: "0.6" },

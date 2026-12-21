@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/concept-creation#webpage",
+      "url": "https://pixel2tech.com/services/concept-creation",
+      "name": "Creative Concepts & Concept Development | Pixel2Tech",
+      "headline": "Creative Concept Development for Campaigns That Need One Clear Idea",
+      "description": "Creative concept development for campaigns and launches. Campaign concepts, moodboards, key visuals and ad scripts from one team. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/concept-creation#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/concept-creation#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/concept-creation#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Concept creation",
+          "item": "https://pixel2tech.com/services/concept-creation"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/concept-creation#service",
+      "name": "Concept creation services",
+      "serviceType": "Creative concept development",
+      "description": "Creative concept development for campaigns and launches: written campaign concepts, moodboards, key visual design, ad scripts and storyboards, launch ideas and sample formats, with the option to produce the full campaign.",
+      "url": "https://pixel2tech.com/services/concept-creation",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Concept creation services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Campaign concepts"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mood board design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Key visual design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ad scripts and storyboards"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Launch ideas"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sample formats"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/concept-creation#faq",
+      "url": "https://pixel2tech.com/services/concept-creation",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/concept-creation#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is creative concept development?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Creative concept development turns a campaign brief into a few clear ideas, each with a core message, a headline and a visual direction. You choose one, and it guides every ad, post and video in the campaign."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a creative concept?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A creative concept is the big idea behind a campaign. It links what your audience needs to what you offer, and gives every piece of the campaign the same message and look."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you share creative concept examples?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our portfolio shows how concepts become finished work, such as the creative direction and product visuals for Nayyer Carpets. On the scoping call we can walk you through examples close to your industry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does concept development cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how many concepts you want to see, whether you need finished key visuals, and how many video scripts are included. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the deliverables, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do we receive at the end of the concept stage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A concept deck with the chosen idea, headlines and moodboard, the approved key visual, and any scoped scripts, storyboards or sample formats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does concept development take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of concepts and deliverables. We set the timeline and review points in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the concept and the files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The approved concept and final files transfer to you once the project is paid in full, as described in your proposal. Reference images in moodboards belong to their owners and need replacing or licensing before use."
+          }
+        }
+      ]
+    }
+  ]
+}

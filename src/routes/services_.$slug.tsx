@@ -39,10 +39,12 @@ import {
 import {
   SPECIALIST_PAGES,
   getAnyServicePage,
+  getUnrefreshedSpecialistPage,
   groupOf,
   serviceLabel,
   type SpecialistServiceCopy,
 } from "@/lib/specialist-services";
+import { REFRESH_ENGLISH_ONLY } from "@/lib/service-refresh";
 import { SITE } from "@/lib/site-config";
 import { ServiceScopePreview, ServiceVisual } from "@/components/service-visual";
 import { SERVICE_PRESENTATION } from "@/lib/service-presentation";
@@ -51,7 +53,7 @@ import { SERVICE_STORIES } from "@/lib/service-stories";
 import { SERVICE_HERO_COPY } from "@/lib/service-hero-copy";
 import { PlatformShowcase } from "@/components/platform-showcase";
 import { usePageEntrance } from "@/lib/use-anime";
-import { useContext, useRef } from "react";
+import { useContext, useRef, type ReactNode } from "react";
 import { I18nContext } from "@/lib/i18n/runtime";
 
 const OG_IMAGE = "https://pixel2tech.com/media/3498a579-8ac4-4a89-a464-1e37e768b3d0/og-image.jpg";
@@ -96,7 +98,11 @@ const CORE_FIRST_PHASE: Record<"search" | "platform", ServiceView["firstPhase"]>
   },
 };
 
-function getServiceView(slug: string): ServiceView | undefined {
+/**
+ * `refreshed: false` returns a specialist page as it was before the SEO refresh.
+ * Translated URLs use it for pages whose new copy exists in English only.
+ */
+function getServiceView(slug: string, refreshed = true): ServiceView | undefined {
   const found = getAnyServicePage(slug);
   if (!found) return undefined;
   if (found.kind === "core") {
@@ -110,7 +116,8 @@ function getServiceView(slug: string): ServiceView | undefined {
       firstPhase: CORE_FIRST_PHASE[page.title === "SEO & Search Growth" ? "search" : "platform"],
     };
   }
-  return { ...found.page, bestFor: found.page.refresh?.fit ?? found.page.bestFor, core: false };
+  const page = (!refreshed && getUnrefreshedSpecialistPage(slug)) || found.page;
+  return { ...page, bestFor: page.refresh?.fit ?? page.bestFor, core: false };
 }
 
 /** Same icons as the service cards on /services. */
@@ -133,15 +140,17 @@ function pageUrl(page: ServiceView) {
 }
 
 export const Route = createFileRoute("/services_/$slug")({
-  loader: ({ params }) => {
+  loader: ({ params, context }) => {
     const page = getServiceView(params.slug);
     // An unknown slug is a real 404, not a redirect to /services (a soft 404).
     if (!page) throw notFound();
-    // Only the slug crosses to the client; the copy is bundled with the route.
-    return { slug: page.slug };
+    // Only the slug and the copy choice cross to the client; the copy is bundled with the route.
+    // Pages refreshed in English only keep their published translation on translated URLs.
+    const refreshed = context.locale === "en" || !REFRESH_ENGLISH_ONLY.has(page.slug);
+    return { slug: page.slug, refreshed };
   },
   head: ({ loaderData }) => {
-    const page = loaderData ? getServiceView(loaderData.slug) : undefined;
+    const page = loaderData ? getServiceView(loaderData.slug, loaderData.refreshed) : undefined;
     if (!page) {
       return {
         meta: [{ title: "Service not found | Pixel2Tech" }, { name: "robots", content: "noindex" }],
@@ -270,22 +279,29 @@ const BODY = "text-[15px] leading-relaxed text-muted-foreground";
 const FOCUS_RING =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 const CONTAINER = "mx-auto max-w-7xl px-5 md:px-10";
+const IMAGE_POSITION = {
+  top: "object-top",
+  center: "object-center",
+  bottom: "object-bottom",
+} as const;
 const SECTION = "scroll-mt-32 py-16 md:py-24";
 
 function ServiceLandingPage() {
-  const { slug } = Route.useLoaderData();
+  const { slug, refreshed } = Route.useLoaderData();
   const { code: locale } = useContext(I18nContext);
   const rootRef = useRef<HTMLDivElement>(null);
   usePageEntrance(rootRef);
-  const page = getServiceView(slug);
+  const page = getServiceView(slug, refreshed);
   if (!page) return null;
 
+  const r = page.refresh;
   const work = page.work.flatMap((w) => {
     const item = getItemBySlug(w.slug);
-    return item ? [{ ...w, item }] : [];
+    if (!item) return [];
+    const custom = r?.projects?.[w.slug];
+    return [{ ...w, note: custom?.note ?? w.note, item, custom }];
   });
   const group = groupOf(page.slug);
-  const r = page.refresh;
   const example = SERVICE_EXAMPLES[page.slug];
   const story = SERVICE_STORIES[page.slug];
   // These keys already exist in all nine non-English dictionaries. Keep the
@@ -317,9 +333,10 @@ function ServiceLandingPage() {
     story?.process ??
     (page.slug === "video-editing-and-ads" ? VIDEO_EDITING_PROCESS : SERVICE_PROCESS);
   const whenHelps = r ? r.what.whenHelps : story?.problem;
-  // The hero shows a different image of the first project than its card does.
-  const heroItem = work[0]?.item;
-  const heroSrc = r && heroItem?.images?.[1] ? heroItem.images[1] : heroItem?.img;
+  // The hero shows a different image of the first project than its card does,
+  // unless the refresh names a real image that matches the supplied alt text.
+  const heroItem = (r?.hero && getItemBySlug(r.hero.slug)) || work[0]?.item;
+  const heroSrc = r?.hero?.src ?? (r && heroItem?.images?.[1] ? heroItem.images[1] : heroItem?.img);
   // Related services from the same family first, so the next click stays on topic.
   const otherServices = (group?.items ?? [])
     .filter((i) => i.slug !== page.slug)
@@ -455,21 +472,21 @@ function ServiceLandingPage() {
                 <figure className="overflow-hidden rounded-2xl border border-border bg-background">
                   <Link
                     to="/portfolio/$slug"
-                    params={{ slug: work[0]!.item.slug }}
-                    aria-label={`See the ${work[0]!.item.title} project`}
+                    params={{ slug: heroItem!.slug }}
+                    aria-label={`See the ${heroItem!.title} project`}
                     className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary"
                   >
                     <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                       <MediaImage
-                        src={heroSrc ?? work[0]!.item.img}
-                        srcSet={imageSrcSet(heroSrc ?? work[0]!.item.img)}
+                        src={heroSrc ?? heroItem!.img}
+                        srcSet={imageSrcSet(heroSrc ?? heroItem!.img)}
                         sizes="(min-width: 1024px) 480px, 100vw"
-                        alt={r?.alts?.hero ?? `${work[0]!.item.title} project preview`}
+                        alt={r?.alts?.hero ?? `${heroItem!.title} project preview`}
                         width={960}
                         height={600}
                         loading="eager"
                         decoding="async"
-                        className="h-full w-full object-cover"
+                        className={`h-full w-full object-cover ${IMAGE_POSITION[r?.hero?.position ?? "center"]}`}
                       />
                       <span
                         aria-hidden="true"
@@ -480,7 +497,7 @@ function ServiceLandingPage() {
                     </div>
                   </Link>
                   <figcaption className="border-t border-border px-4 py-3 text-xs leading-relaxed text-muted-foreground">
-                    From our portfolio · {work[0]!.item.title}
+                    From our portfolio · {heroItem!.title}
                   </figcaption>
                 </figure>
               )}
@@ -734,68 +751,106 @@ function ServiceLandingPage() {
 
           {work.length > 0 ? (
             <ul className="mt-8 grid gap-4 sm:mt-10 lg:grid-cols-2 lg:gap-6">
-              {work.map(({ item, note }, index) => {
+              {work.map(({ item, note, custom }, index) => {
                 const feature = index === 0 && work.length === 3;
-                return (
-                  <li key={item.slug} className={`min-w-0 ${feature ? "lg:row-span-2" : ""}`}>
-                    <Link
-                      to="/portfolio/$slug"
-                      params={{ slug: item.slug }}
-                      className={`group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-card text-card-foreground transition hover:border-primary ${FOCUS_RING} ${
-                        !feature && work.length === 3 ? "sm:flex-row" : ""
+                const cardClass = `group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-card text-card-foreground transition hover:border-primary ${FOCUS_RING} ${
+                  !feature && work.length === 3 ? "sm:flex-row" : ""
+                }`;
+                const imageSrc = custom?.image?.src ?? item.store?.desktop[0] ?? item.img;
+                const card = (heading: ReactNode, readMore: ReactNode) => (
+                  <>
+                    <div
+                      className={`overflow-hidden bg-muted ${
+                        feature
+                          ? "aspect-[4/3] lg:flex-1"
+                          : work.length === 3
+                            ? "aspect-[4/3] sm:aspect-auto sm:w-2/5 sm:shrink-0"
+                            : "aspect-[4/3]"
                       }`}
                     >
-                      <div
-                        className={`overflow-hidden bg-muted ${
+                      <MediaImage
+                        src={imageSrc}
+                        srcSet={imageSrcSet(imageSrc)}
+                        sizes={
                           feature
-                            ? "aspect-[4/3] lg:flex-1"
-                            : work.length === 3
-                              ? "aspect-[4/3] sm:aspect-auto sm:w-2/5 sm:shrink-0"
-                              : "aspect-[4/3]"
+                            ? "(min-width: 1024px) 600px, 100vw"
+                            : "(min-width: 1024px) 300px, (min-width: 640px) 40vw, 100vw"
+                        }
+                        alt={
+                          r?.alts?.cards[item.slug] ?? `${item.title} — selected project preview`
+                        }
+                        width={800}
+                        height={600}
+                        loading="lazy"
+                        decoding="async"
+                        className={`h-full w-full transition duration-500 group-hover:scale-[1.03] ${
+                          item.automation || (item.store && (feature || work.length !== 3))
+                            ? "object-contain object-top p-3"
+                            : `object-cover ${IMAGE_POSITION[custom?.image?.position ?? "top"]}`
                         }`}
+                      />
+                    </div>
+                    <div className="flex flex-1 flex-col p-6">
+                      <p className={EYEBROW}>
+                        {item.client ?? item.subcategory}
+                        {item.whiteLabel ? " · Agency partner work" : ""}
+                      </p>
+                      <h3
+                        className={`mt-2 font-semibold leading-snug tracking-tight ${feature ? "text-2xl" : "text-lg"}`}
                       >
-                        <MediaImage
-                          src={item.store?.desktop[0] ?? item.img}
-                          srcSet={imageSrcSet(item.store?.desktop[0] ?? item.img)}
-                          sizes={
-                            feature
-                              ? "(min-width: 1024px) 600px, 100vw"
-                              : "(min-width: 1024px) 300px, (min-width: 640px) 40vw, 100vw"
-                          }
-                          alt={
-                            r?.alts?.cards[item.slug] ?? `${item.title} — selected project preview`
-                          }
-                          width={800}
-                          height={600}
-                          loading="lazy"
-                          decoding="async"
-                          className={`h-full w-full transition duration-500 group-hover:scale-[1.03] ${
-                            item.automation || (item.store && (feature || work.length !== 3))
-                              ? "object-contain object-top p-3"
-                              : "object-cover object-top"
-                          }`}
-                        />
+                        {heading}
+                      </h3>
+                      <p className={`mt-2 flex-1 ${BODY}`}>{note}</p>
+                      {readMore}
+                    </div>
+                  </>
+                );
+                const readMoreLabel = (
+                  <>
+                    Read the case study
+                    <ArrowRight
+                      className="h-4 w-4 transition group-hover:translate-x-1"
+                      aria-hidden="true"
+                    />
+                  </>
+                );
+                return (
+                  <li key={item.slug} className={`min-w-0 ${feature ? "lg:row-span-2" : ""}`}>
+                    {custom?.titleLink ? (
+                      // The heading links to a service page, so the whole card cannot be one link.
+                      // The case study link stretches over the card instead.
+                      <div className={`relative ${cardClass}`}>
+                        {card(
+                          <Link
+                            to="/services/$slug"
+                            params={{ slug: custom.titleLink.slug }}
+                            className={`relative z-10 rounded underline decoration-primary/50 underline-offset-4 transition hover:decoration-primary ${FOCUS_RING}`}
+                          >
+                            {custom.title ?? item.title}
+                          </Link>,
+                          <Link
+                            to="/portfolio/$slug"
+                            params={{ slug: item.slug }}
+                            className={`mt-4 inline-flex items-center gap-2 rounded text-sm font-medium text-foreground after:absolute after:inset-0 ${FOCUS_RING}`}
+                          >
+                            {readMoreLabel}
+                          </Link>,
+                        )}
                       </div>
-                      <div className="flex flex-1 flex-col p-6">
-                        <p className={EYEBROW}>
-                          {item.client ?? item.subcategory}
-                          {item.whiteLabel ? " · Agency partner work" : ""}
-                        </p>
-                        <h3
-                          className={`mt-2 font-semibold leading-snug tracking-tight ${feature ? "text-2xl" : "text-lg"}`}
-                        >
-                          {item.title}
-                        </h3>
-                        <p className={`mt-2 flex-1 ${BODY}`}>{note}</p>
-                        <span className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-foreground">
-                          Read the case study
-                          <ArrowRight
-                            className="h-4 w-4 transition group-hover:translate-x-1"
-                            aria-hidden="true"
-                          />
-                        </span>
-                      </div>
-                    </Link>
+                    ) : (
+                      <Link
+                        to="/portfolio/$slug"
+                        params={{ slug: item.slug }}
+                        className={cardClass}
+                      >
+                        {card(
+                          custom?.title ?? item.title,
+                          <span className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-foreground">
+                            {readMoreLabel}
+                          </span>,
+                        )}
+                      </Link>
+                    )}
                   </li>
                 );
               })}
@@ -977,7 +1032,12 @@ function ServiceLandingPage() {
                 "We don't publish a price list, because scope varies too much from one project to the next. You get a fixed quote in writing before any work starts."}
             </p>
             <ul className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2">
-              {PRICING_POINTS.map((point, i) => {
+              {PRICING_POINTS.map((shared, i) => {
+                // The last point is the third party costs one, which differs by service.
+                const point =
+                  i === PRICING_POINTS.length - 1 && r?.pricing.thirdParty
+                    ? r.pricing.thirdParty
+                    : shared;
                 const PointIcon = PRICING_ICONS[i] ?? Check;
                 return (
                   <li key={point.title} className="flex min-w-0 gap-4">

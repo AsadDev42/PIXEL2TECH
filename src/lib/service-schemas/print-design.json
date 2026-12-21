@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/print-design#webpage",
+      "url": "https://pixel2tech.com/services/print-design",
+      "name": "Print Design Services | Print Ready Files | Pixel2Tech",
+      "headline": "Print Design Services With Files Your Printer Can Use First Time",
+      "description": "Print design services for brochures, flyers, menus, catalogues, business cards and signage. Print ready files for any printer. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/print-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/print-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/print-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Print design",
+          "item": "https://pixel2tech.com/services/print-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/print-design#service",
+      "name": "Print design services",
+      "serviceType": "Print design services",
+      "description": "Print design services and graphic design for print: brochures, catalogues, flyers, leaflets, restaurant menus, business cards, stationery, signage and banners, delivered as press ready PDFs with bleed, crop marks and CMYK colour.",
+      "url": "https://pixel2tech.com/services/print-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Print design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Brochure and catalogue design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Flyer and leaflet design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Restaurant menu design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business card and stationery design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Signage and banner design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Print ready files"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/print-design#faq",
+      "url": "https://pixel2tech.com/services/print-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/print-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is print design?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Print design is the layout and artwork for anything printed, such as brochures, flyers, menus, business cards and signs. Good print design gets the message across and is set up with the right size, bleed and colour for printing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do your print design services include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We design the artwork, check it for print and deliver press ready PDFs with bleed and crop marks, plus the editable source files. We list the exact pieces, sizes and versions in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also print the designs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We focus on design and print ready files, so you can use any printer you like. If you don't have one yet, we'll tell you which specs to ask for."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does brochure design cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of pages, the amount of copy and images, and how many versions you need. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the page count, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does print design take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of pieces and pages. We set the timeline and review points in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which file formats do you deliver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Press ready PDFs with bleed and crop marks in CMYK, web versions for sharing online, and the editable source files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the print files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Final files transfer to you once the project is paid in full, as described in your proposal, including the source files."
+          }
+        }
+      ]
+    }
+  ]
+}

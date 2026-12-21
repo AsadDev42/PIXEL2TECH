@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/packaging-design#webpage",
+      "url": "https://pixel2tech.com/services/packaging-design",
+      "name": "Packaging Design Services & Packaging Agency | Pixel2Tech",
+      "headline": "Packaging Design Services From Dieline to Shelf Ready Artwork",
+      "description": "Packaging design services for product brands. Labels, boxes, dielines, mockups and merch, with production ready files for your manufacturer. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/packaging-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/packaging-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/packaging-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creative design services",
+          "item": "https://pixel2tech.com/services#creative-design-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Packaging & merchandise design",
+          "item": "https://pixel2tech.com/services/packaging-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/packaging-design#service",
+      "name": "Packaging design services",
+      "serviceType": "Product packaging design",
+      "description": "Packaging design services from a packaging design agency: product label design, box and bag design, dieline setup, packaging mockups, merchandise design and production files for every product and variant.",
+      "url": "https://pixel2tech.com/services/packaging-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Packaging design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Product label design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Box and bag design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Dieline setup"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Packaging mockups"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Merchandise design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Production files"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/packaging-design#faq",
+      "url": "https://pixel2tech.com/services/packaging-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/packaging-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a packaging design agency do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A packaging design agency designs the artwork for a product's boxes, labels and bags, sets it up on the manufacturer's dieline and prepares production files. It also keeps every product and variant in one consistent brand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does packaging design cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of products and variants, whether it's a new design or a refresh, and which items you need. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the deliverables, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a dieline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dieline is the flat template of a box or label that shows the cut lines, folds and glue areas. Your manufacturer usually provides it, and we place the artwork on it so the pack folds and prints correctly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you design packaging if we don't have a dieline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can draw a basic dieline from your product measurements. Your manufacturer then confirms it before we design the final artwork."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you design labels and merchandise too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We design product labels, mailer boxes, bags and branded merch such as t shirts, cups and tote bags, all in the same brand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you check label text and legal requirements?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We set out the text you approve and leave space for barcodes and required information. Ingredients, claims and regulatory wording must be checked and approved by you before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the packaging files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Final files transfer to you once the project is paid in full, as described in your proposal, including the source files."
+          }
+        }
+      ]
+    }
+  ]
+}

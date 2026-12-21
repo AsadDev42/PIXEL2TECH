@@ -30,12 +30,22 @@ export type SpecialistServiceCopy = ServicePageCopy & {
   firstPhase: { heading: string; body: string; inputs: [string, string, string] };
 };
 
-export const SPECIALIST_PAGES: SpecialistServiceCopy[] = [
+const BASE_SPECIALIST_PAGES: SpecialistServiceCopy[] = [
   ...CREATIVE_SERVICES_A,
   ...CREATIVE_SERVICES_B,
   ...PRODUCTION_SERVICES,
   ...AI_MARKETING_SERVICES,
-].map(applyRefresh);
+];
+
+export const SPECIALIST_PAGES: SpecialistServiceCopy[] = BASE_SPECIALIST_PAGES.map(applyRefresh);
+
+/**
+ * A specialist page as it was before its SEO refresh. Translated URLs show it
+ * while the refreshed copy exists in English only (see REFRESH_ENGLISH_ONLY).
+ */
+export function getUnrefreshedSpecialistPage(slug: string): SpecialistServiceCopy | undefined {
+  return BASE_SPECIALIST_PAGES.find((page) => page.slug === slug);
+}
 
 export type AnyServicePage =
   | { kind: "core"; page: ServicePage }

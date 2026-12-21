@@ -1,14 +1,18 @@
 import type { FaqItem } from "@/components/faq";
 import type { InlineLink } from "@/components/linked-text";
+import nayyerRoomMockup from "@/assets/nayyer-mockup-18.png.asset.json";
 import adCreativeSchema from "@/lib/service-schemas/ad-creative-design.json";
 import brandingSchema from "@/lib/service-schemas/branding-and-design.json";
+import conceptSchema from "@/lib/service-schemas/concept-creation.json";
 import ebookSchema from "@/lib/service-schemas/ebook-and-report-design.json";
 import illustrationSchema from "@/lib/service-schemas/illustration-design.json";
+import packagingSchema from "@/lib/service-schemas/packaging-design.json";
 import presentationSchema from "@/lib/service-schemas/presentation-design.json";
+import printSchema from "@/lib/service-schemas/print-design.json";
 import socialSchema from "@/lib/service-schemas/social-media-design.json";
 
 /**
- * December 2026 content and SEO refresh for six creative design pages: the
+ * December 2026 content and SEO refresh for nine creative design pages: the
  * page copy, meta tags and ready-made JSON-LD supplied by the SEO team.
  *
  * - Page copy keeps the existing template. The new sections ("signs", "why"
@@ -20,9 +24,37 @@ import socialSchema from "@/lib/service-schemas/social-media-design.json";
  *   the site-wide stats.
  */
 
+/**
+ * Refreshed pages whose copy is English only so far. Their translated URLs
+ * (/de/..., /fr/... and so on) keep rendering the previously published page,
+ * so a visitor never gets a half-English page. Remove a slug from this list
+ * once its new copy is translated.
+ */
+export const REFRESH_ENGLISH_ONLY: ReadonlySet<string> = new Set([
+  "concept-creation",
+  "print-design",
+  "packaging-design",
+]);
+
 type AudienceKey = "startups" | "smbs" | "dtc" | "agencies";
 
 export type RefreshCard = { title: string; desc: string; links?: readonly InlineLink[] };
+
+type ImagePosition = "top" | "center" | "bottom";
+
+/**
+ * A project card where the supplied copy differs from the portfolio entry.
+ * Images are real work from the same project, chosen so the supplied alt text
+ * describes what the picture shows.
+ */
+export type RefreshProject = {
+  /** Card heading, when the supplied wording differs from the portfolio title. */
+  title?: string;
+  note?: string;
+  image?: { src: string; position?: ImagePosition };
+  /** Turns the card heading into a link to a service page. */
+  titleLink?: { slug: string };
+};
 
 export type ServiceRefresh = {
   /** Last breadcrumb label (the schema breadcrumb uses the same wording). */
@@ -47,6 +79,12 @@ export type ServiceRefresh = {
   workHeading?: string;
   /** Alt text for the hero image and for each project card, keyed by portfolio slug. */
   alts?: { hero: string; cards: Record<string, string> };
+  /** A real portfolio image for the hero, when the default one does not match its alt text. */
+  hero?: { slug: string; src: string; position?: ImagePosition };
+  /** Project card overrides, keyed by portfolio slug. */
+  projects?: Record<string, RefreshProject>;
+  /** Date of the last content change (YYYY-MM-DD), used as the sitemap lastmod. */
+  updated?: string;
   who: {
     heading: string;
     audiences: Record<AudienceKey, string>;
@@ -57,7 +95,13 @@ export type ServiceRefresh = {
     intro?: string;
     steps: { title: string; desc: string }[];
   };
-  pricing: { heading: string; intro: string; drivers: string[] };
+  pricing: {
+    heading: string;
+    intro: string;
+    drivers: string[];
+    /** Replaces the shared "third party costs" point when the costs differ by service. */
+    thirdParty?: { title: string; desc: string };
+  };
   faqHeading: string;
   /** Links inside FAQ answers, by question index. */
   faqLinks?: Record<number, readonly InlineLink[]>;
@@ -1104,6 +1148,589 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
     ctaBody:
       "Tell us what you're launching or what needs to change. We'll reply within one business day with next steps.",
     schema: brandingSchema,
+  },
+
+  /* ---------------------------------------------------------------------- */
+  "concept-creation": {
+    crumb: "Concept creation",
+    metaTitle: "Creative Concepts & Concept Development | Pixel2Tech",
+    metaDescription:
+      "Creative concept development for campaigns and launches. Campaign concepts, moodboards, key visuals and ad scripts from one team. Get a fixed quote.",
+    ogTitle: "Creative Concept Development | Pixel2Tech",
+    ogDescription:
+      "Campaign concepts, moodboards, key visuals and ad scripts agreed before production. One team, one fixed quote.",
+    ogImageAlt: "Pixel2Tech creative concept development: campaign concept board and key visual",
+    h1: "Creative Concept Development for Campaigns That Need One Clear Idea",
+    intro:
+      "Campaign concepts, moodboards, key visuals and ad scripts, agreed before you spend money on production.",
+    quick: {
+      text: "Creative concept development turns a brief into a few campaign ideas, each with a message, a headline and a visual direction. Pixel2Tech develops the concepts, designs the key visual and scripts for the one you choose, and can produce the full campaign too, for a fixed quote.",
+    },
+    fit: "Startups, brands and agencies planning a launch or campaign that needs one clear idea before ads, video and posts are made.",
+    what: {
+      heading: "What our concept creation service includes",
+      intro:
+        "We start with your offer, your audience and the channels you'll use. Then we write distinct creative concepts, show how each one will look, and develop the one you pick into material your production team can use.",
+      cards: [
+        {
+          title: "Campaign concepts",
+          desc: "Written campaign concepts, each with a core idea, a headline and a note on how it answers your brief.",
+        },
+        {
+          title: "Moodboards",
+          desc: "Mood board design for each concept: colour, type, photography and references that show how it will look.",
+        },
+        {
+          title: "Key visual design",
+          desc: "A finished hero image or layout for the chosen concept, which your ads, posts and print pieces build on.",
+        },
+        {
+          title: "Ad scripts and storyboards",
+          desc: "Ad script writing and frame by frame storyboards for video ads, so editors and creators know what to shoot and cut.",
+        },
+        {
+          title: "Launch ideas",
+          desc: "A plan for how the campaign runs across your website, email, social posts and paid ads.",
+        },
+        {
+          title: "Sample formats",
+          desc: "The chosen concept shown in a few ad sizes, social posts or a page header, so you can judge it in real formats.",
+        },
+      ],
+    },
+    signs: {
+      heading: "Signs your campaign needs a creative concept",
+      items: [
+        "Your ads, posts and emails each say something different.",
+        "You keep testing new designs, but nothing beats the old ad.",
+        "Your team argues about the look because nobody agreed the idea.",
+        "You're about to pay for a video shoot without a script.",
+      ],
+    },
+    why: {
+      heading: "Why brands choose Pixel2Tech for creative concepts",
+      intro:
+        "A good idea only helps if your team can produce it. We develop concepts that are ready to make, not just nice to present.",
+      cards: [
+        {
+          title: "Different ideas, not three versions of one",
+          desc: "Each concept takes a different angle on your audience, so you choose between real options.",
+        },
+        {
+          title: "Tested in real formats",
+          desc: "You see the concept on ad sizes, posts and a page header before you approve it.",
+        },
+        {
+          title: "From concept to finished campaign, one team",
+          desc: "The same team can design your ads, social posts, videos and landing pages, so the idea doesn't get lost in handover.",
+          links: [
+            SERVICE_LINK("ads", "ad-creative-design"),
+            SERVICE_LINK("social posts", "social-media-design"),
+            SERVICE_LINK("videos", "video-editing-and-ads"),
+            SERVICE_LINK("landing pages", "website-development"),
+          ],
+        },
+        {
+          title: "Built for ad testing",
+          desc: "Concepts come with hooks and headlines your media buyer can test, not just a mood.",
+        },
+        {
+          title: "Clear rules on references",
+          desc: "Moodboards use reference images to show a direction. We tell you which assets must be replaced or licensed before anything goes live.",
+        },
+      ],
+    },
+    compared: {
+      heading: "Creative concept options compared",
+      intro:
+        "Most teams choose between in-house brainstorms, a freelance creative, a large ad agency or a team like ours. Here's how they differ.",
+      cards: [
+        {
+          title: "In-house brainstorms",
+          desc: "Fast and free. Ideas often repeat what was done last time, and nobody has time to develop them properly.",
+        },
+        {
+          title: "Freelance creatives",
+          desc: "Good for one idea or one deliverable. Moodboards, key visuals, scripts and the final ads usually need different people.",
+        },
+        {
+          title: "Large ad agencies",
+          desc: "Strong strategy and big ideas, with retainers and timelines built for large brands.",
+        },
+        {
+          title: "Pixel2Tech",
+          desc: "Concepts, key visual and scripts from one team that can also produce the full campaign. One fixed quote. 140+ projects shipped and a 4.9 client rating.",
+        },
+      ],
+    },
+    workHeading: "Relevant project work",
+    alts: {
+      hero: "Creative concept development board with headline, moodboard and key visual",
+      cards: {
+        "nayyer-carpets-creative-direction-mockups":
+          "Nayyer Carpets creative direction with room mockups",
+        "brand-identity-design-collection": "Brand identity boards with logo, palette and type",
+      },
+    },
+    hero: {
+      slug: "brand-identity-design-collection",
+      src: "/portfolio/brand-identity-design-collection/15.webp",
+      position: "top",
+    },
+    projects: {
+      "nayyer-carpets-creative-direction-mockups": {
+        title: "Nayyer Carpets creative direction and product visuals",
+        note: "Creative direction and realistic room mockups that gave the website and social posts one consistent look.",
+        image: { src: nayyerRoomMockup.url, position: "center" },
+      },
+      "brand-identity-design-collection": {
+        note: "Identity boards that show a logo, palette and type on cups, bags and apparel, so a direction can be judged on one page.",
+        image: { src: "/portfolio/brand-identity-design-collection/16.webp" },
+      },
+    },
+    updated: "2026-12-22",
+    who: {
+      heading: "Who our creative concept development is for",
+      audiences: {
+        startups:
+          "You're launching a product and need one clear campaign concept before you spend on ads and video.",
+        smbs: "Your ads and posts each look different, and you want one campaign idea that ties them together.",
+        dtc: "Your ads have stopped performing, and you need new angles and hooks to test.",
+        agencies:
+          "You need extra concept capacity for client pitches and campaigns, working to your process and deadlines.",
+      },
+    },
+    process: {
+      heading: "How our concept creation process works",
+      steps: [
+        {
+          title: "Define the campaign decision",
+          desc: "Share the offer, audience, channels and launch dates. We agree what the campaign must say and what proof it can use.",
+        },
+        {
+          title: "Compare distinct creative directions",
+          desc: "You review written concepts with headlines and moodboards, and choose one before any production starts.",
+        },
+        {
+          title: "Develop the chosen idea in context",
+          desc: "We turn the chosen direction into a key visual and sample formats or storyboards across your channels.",
+        },
+        {
+          title: "Prepare the production reference",
+          desc: "You get the concept deck, key visual, wording and scripts, organised for the team that produces the campaign.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How concept creation pricing works",
+      intro:
+        "We don't publish a price list, because one launch idea and a full campaign with video scripts are different jobs. You get a fixed quote in writing before any work starts.",
+      drivers: [
+        "How many concepts you want to see in the first round",
+        "Moodboards only, or finished key visuals as well",
+        "How many video ads need scripts and storyboards",
+        "How many sample formats we mock up",
+        "Whether we also produce the full campaign",
+      ],
+      thirdParty: {
+        title: "Third party costs listed",
+        desc: "Hosting, domains, apps, stock assets and paid tools are separate from our fee unless the proposal says they are included.",
+      },
+    },
+    faqHeading: "Creative concept development FAQs",
+    ctaTitle: "Get a fixed quote for your campaign concept",
+    ctaBody:
+      "Share your brief and launch date. We'll reply within one business day with next steps.",
+    schema: conceptSchema,
+  },
+
+  /* ---------------------------------------------------------------------- */
+  "print-design": {
+    crumb: "Print design",
+    metaTitle: "Print Design Services | Print Ready Files | Pixel2Tech",
+    metaDescription:
+      "Print design services for brochures, flyers, menus, catalogues, business cards and signage. Print ready files for any printer. Get a fixed quote.",
+    ogTitle: "Print Design Services | Pixel2Tech",
+    ogDescription:
+      "Brochures, menus, flyers, catalogues and signage designed on brand, with print ready files for any printer. Fixed quote.",
+    ogImageAlt: "Pixel2Tech print design: brochure, menu and business cards",
+    h1: "Print Design Services With Files Your Printer Can Use First Time",
+    intro:
+      "Brochures, flyers, menus, catalogues, business cards and signage, designed on brand and delivered as print ready files for any printer.",
+    quick: {
+      text: "Print design services cover the layout and artwork for printed marketing, from brochures and menus to banners and business cards. Pixel2Tech designs each piece and prepares print ready files with the right size, bleed and colour settings, so you can print with any supplier, for a fixed quote.",
+    },
+    fit: "Businesses that print often and want artwork that looks professional and goes to press without fixes.",
+    what: {
+      heading: "What our print design services include",
+      intro:
+        "We start with what each piece must do and where people will see it. Then we design it on brand and set up the files to your printer's specs.",
+      cards: [
+        {
+          title: "Brochures and catalogues",
+          desc: "Brochure design and catalog design with clear sections, product pages and room for prices that change.",
+        },
+        {
+          title: "Flyers and leaflets",
+          desc: "Flyer and leaflet design that gets one offer across fast, for doors, counters and events.",
+        },
+        {
+          title: "Restaurant menus",
+          desc: "Restaurant menu design with clear categories and price rows, for print and table use.",
+        },
+        {
+          title: "Business cards and stationery",
+          desc: "Business cards, letterheads and envelopes that match your logo and colours.",
+        },
+        {
+          title: "Signage and banners",
+          desc: "Shop signs, roll up banners and trade show banners that read from a distance.",
+        },
+        {
+          title: "Print ready files",
+          desc: "Press ready PDFs with bleed, crop marks and CMYK colour, plus editable source files.",
+        },
+      ],
+    },
+    signs: {
+      heading: "Signs your print artwork needs fixing",
+      items: [
+        "Your printer keeps sending files back for bleed, resolution or colour issues.",
+        "Colours look different on paper than on screen.",
+        "Each brochure, flyer and menu looks like it came from a different business.",
+        "You rebuild the same menu or flyer from scratch every time prices change.",
+      ],
+    },
+    why: {
+      heading: "Why businesses choose Pixel2Tech for print design",
+      intro:
+        "Online printers sell printing. We focus on the design and the files, so what comes off the press looks the way you approved it.",
+      cards: [
+        {
+          title: "Files set up for your printer",
+          desc: "We work to your supplier's size, bleed and colour specs, so files go to press without fixes.",
+        },
+        {
+          title: "Works with any printer",
+          desc: "You're not tied to one print shop. Use your local printer or an online one.",
+        },
+        {
+          title: "On brand across every piece",
+          desc: "Brochures, menus, cards and signs follow one brand, and the same team can design your branding and website.",
+          links: [
+            SERVICE_LINK("branding", "branding-and-design"),
+            SERVICE_LINK("website", "website-development"),
+          ],
+        },
+        {
+          title: "Easy to update",
+          desc: "Editable source files and templates make price changes and reprints quick.",
+        },
+        {
+          title: "One fixed quote",
+          desc: "The price, revision rounds and timeline are agreed in writing before work starts.",
+        },
+      ],
+    },
+    compared: {
+      heading: "Print design options compared",
+      intro:
+        "Most businesses choose between printer templates, DIY design tools, a freelance designer or a team like ours. Here's how they differ.",
+      cards: [
+        {
+          title: "Online printer templates",
+          desc: "Cheap and quick. Your brochure looks like thousands of others, and there's little help with layout or wording.",
+        },
+        {
+          title: "DIY design tools",
+          desc: "Fine for a one-off flyer. Bleed, CMYK colour and print settings are easy to get wrong.",
+        },
+        {
+          title: "Freelance designers",
+          desc: "Good for single pieces. Keeping a menu, a catalogue and signage consistent over time depends on one person being free.",
+        },
+        {
+          title: "Pixel2Tech",
+          desc: "Print ready artwork for every piece, in one brand, from a team that also designs your branding, packaging and website. One fixed quote. 140+ projects shipped and a 4.9 client rating.",
+          links: [SERVICE_LINK("packaging", "packaging-design")],
+        },
+      ],
+    },
+    workHeading: "Recent print design projects",
+    alts: {
+      hero: "Print design services: brochure, menu, flyer and business cards by Pixel2Tech",
+      cards: {
+        "sweet-temptation-logo-menu-design": "Sweet Temptation dessert menu and logo design",
+        "book-cover-design-portfolio": "Book cover designs on shelf and as thumbnails",
+        "brand-identity-design-collection": "Brand identity applied to business cards and signage",
+      },
+    },
+    hero: {
+      slug: "sweet-temptation-logo-menu-design",
+      src: "/portfolio/sweet-temptation-logo-menu-design/brand-presentation-mockup.webp",
+    },
+    projects: {
+      "sweet-temptation-logo-menu-design": {
+        title: "Sweet Temptation logo, menus and launch creatives",
+        note: "Dessert menu layouts with clear categories and price rows, designed alongside the logo for a UK client.",
+        image: { src: "/portfolio/sweet-temptation-logo-menu-design/menu-cover-card.webp" },
+      },
+      "book-cover-design-portfolio": {
+        note: "Book covers with high contrast type that stays readable on a shelf and as a small online thumbnail.",
+        image: { src: "/portfolio/book-cover-design-portfolio/covers-card.webp" },
+        titleLink: { slug: "ebook-and-report-design" },
+      },
+      "brand-identity-design-collection": {
+        note: "Identity boards with each brand applied to business cards, signage and other printed items.",
+        image: { src: "/portfolio/brand-identity-design-collection/13.webp" },
+      },
+    },
+    updated: "2026-12-22",
+    who: {
+      heading: "Who our print design services are for",
+      audiences: {
+        startups:
+          "You need business cards, a one page leave behind and an event banner before a launch or trade show.",
+        smbs: "You reorder flyers, menus or brochures often and want artwork your printer can use without fixes.",
+        dtc: "You need inserts, thank you cards and pop up stand signage that match your online store.",
+        agencies:
+          "You need print design for client accounts, prepared to each printer's specs and to your deadlines.",
+      },
+    },
+    process: {
+      heading: "How our print design process works",
+      steps: [
+        {
+          title: "Share the piece and printer specs",
+          desc: "Tell us what you need printed, the size, the quantity and your printer. We agree the content and specs.",
+        },
+        {
+          title: "Review the first layout",
+          desc: "We design the layout with your text and images, and you review it on screen and as a printable proof.",
+        },
+        {
+          title: "Refine and check for print",
+          desc: "We make your changes and check bleed, fonts, image resolution and colour.",
+        },
+        {
+          title: "Get print ready files",
+          desc: "You get press ready PDFs, editable source files and a note of the print settings for your printer.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How print design pricing works",
+      intro:
+        "We don't publish a price list, because a business card and a 24 page catalogue are different jobs. You get a fixed quote in writing before any work starts.",
+      drivers: [
+        "Number of pieces and pages",
+        "Your own text, or copy written for you",
+        "Custom illustrations or photos",
+        "Number of sizes and versions",
+        "Templates for later updates",
+      ],
+      thirdParty: {
+        title: "Third party costs listed",
+        desc: "Printing, stock photos, fonts and paid tools are separate from our fee unless the proposal says they are included.",
+      },
+    },
+    faqHeading: "Print design services FAQs",
+    ctaTitle: "Get a fixed quote for your print design",
+    ctaBody:
+      "Tell us what you need printed and your deadline. We'll reply within one business day with next steps.",
+    schema: printSchema,
+  },
+
+  /* ---------------------------------------------------------------------- */
+  "packaging-design": {
+    crumb: "Packaging & merchandise design",
+    metaTitle: "Packaging Design Services & Packaging Agency | Pixel2Tech",
+    metaDescription:
+      "Packaging design services for product brands. Labels, boxes, dielines, mockups and merch, with production ready files for your manufacturer. Get a fixed quote.",
+    ogTitle: "Packaging Design Services | Pixel2Tech",
+    ogDescription:
+      "Product packaging, labels, boxes and merch designed on your dieline, with mockups and production files. Fixed quote.",
+    ogImageAlt: "Pixel2Tech product packaging design: labels and boxes in mockups",
+    h1: "Packaging Design Services From Dieline to Shelf Ready Artwork",
+    intro:
+      "Product packaging design, labels, boxes and branded merch, set up on your manufacturer's dielines and shown in realistic mockups before you print.",
+    quick: {
+      text: "Packaging design services cover the template, artwork and print files for your product's boxes, labels and bags. Pixel2Tech is a packaging design agency that works on your manufacturer's dieline, shows the design in mockups and delivers production ready files, for a fixed quote.",
+    },
+    fit: "Product brands launching or refreshing packaging, and online stores that want boxes and labels to match their brand.",
+    what: {
+      heading: "What our packaging design services include",
+      intro:
+        "We start with your product, where people first see it and your manufacturer's templates. Then we design the artwork and prepare every variant for production.",
+      cards: [
+        {
+          title: "Product label design",
+          desc: "Labels for bottles, jars, pouches and tubes, with room for ingredients, barcodes and required text.",
+        },
+        {
+          title: "Box and bag design",
+          desc: "Box design, mailer boxes, carrier bags and sleeves that look right on a shelf and at the door.",
+        },
+        {
+          title: "Dieline setup",
+          desc: "Artwork placed on your manufacturer's dieline. If you only have measurements, we draw a basic dieline for them to confirm.",
+        },
+        {
+          title: "Packaging mockups",
+          desc: "Realistic product and shelf mockups for approval, your website and pre launch ads.",
+        },
+        {
+          title: "Merchandise design",
+          desc: "Merch design for t shirts, tote bags, cups and stickers that match your packaging.",
+        },
+        {
+          title: "Production files",
+          desc: "Print files for each product and variant, organised and named for your supplier.",
+        },
+      ],
+    },
+    signs: {
+      heading: "Signs your packaging needs a redesign",
+      items: [
+        "Your product looks cheaper than it is next to competitors.",
+        "Your manufacturer keeps rejecting files or asking for fixes.",
+        "Each flavour, size or product line looks like a different brand.",
+        "Your packaging doesn't match your website, ads or unboxing.",
+      ],
+    },
+    why: {
+      heading: "Why brands choose Pixel2Tech for packaging design",
+      intro:
+        "Good packaging has to sell on a shelf or a screen and still pass your manufacturer's checks.",
+      cards: [
+        {
+          title: "Built on your manufacturer's dieline",
+          desc: "Artwork fits the real structure, folds and glue areas, so there are no surprises at proof stage.",
+        },
+        {
+          title: "See it before you print",
+          desc: "Mockups show the pack on a shelf, in a hand and on your website before you pay for a print run.",
+        },
+        {
+          title: "One system for every variant",
+          desc: "Flavours, sizes and new products follow one layout, so the whole range looks like one brand.",
+        },
+        {
+          title: "Packaging, brand and store from one team",
+          desc: "The same team can design your branding, ads and online store, so everything a customer sees matches.",
+          links: [
+            SERVICE_LINK("branding", "branding-and-design"),
+            SERVICE_LINK("ads", "ad-creative-design"),
+            SERVICE_LINK("online store", "website-development"),
+          ],
+        },
+        {
+          title: "One fixed quote",
+          desc: "The price, revision rounds and timeline are agreed in writing before work starts.",
+        },
+      ],
+    },
+    compared: {
+      heading: "Packaging design options compared",
+      intro:
+        "Most brands choose between a freelance marketplace, the manufacturer's in-house designer, a large packaging agency or a team like ours. Here's how they differ.",
+      cards: [
+        {
+          title: "Freelance marketplaces",
+          desc: "Quick to hire and cheap to start. Quality varies, and dielines, variants and print checks are often left to you.",
+        },
+        {
+          title: "Manufacturer's in-house designers",
+          desc: "Files fit their machines, but the design is usually basic and tied to that one supplier.",
+        },
+        {
+          title: "Large packaging agencies",
+          desc: "Deep research and strategy, with budgets built for national retail brands.",
+        },
+        {
+          title: "Pixel2Tech",
+          desc: "Packaging, labels and merch designed on your dieline, with mockups and production files, from a team that can also do your branding and store. One fixed quote. 140+ projects shipped and a 4.9 client rating.",
+        },
+      ],
+    },
+    workHeading: "Recent packaging and merchandise projects",
+    alts: {
+      hero: "Product packaging design with labels, boxes and bags by Pixel2Tech",
+      cards: {
+        "brand-identity-design-collection": "Brand identity applied to packaging, cups and bags",
+        "sweet-temptation-logo-menu-design": "Sweet Temptation dessert bag and packaging mockups",
+      },
+    },
+    hero: {
+      slug: "brand-identity-design-collection",
+      src: "/portfolio/brand-identity-design-collection/28.webp",
+      position: "center",
+    },
+    projects: {
+      "brand-identity-design-collection": {
+        note: "Identity boards that apply each brand to packaging, cups, bags and apparel mockups.",
+        image: { src: "/portfolio/brand-identity-design-collection/19.webp", position: "bottom" },
+      },
+      "sweet-temptation-logo-menu-design": {
+        title: "Sweet Temptation logo, menus and launch creatives",
+        note: "Logo and menu identity for a UK dessert brand, with bag, packaging and stationery mockups in the gallery.",
+        image: { src: "/portfolio/sweet-temptation-logo-menu-design/dark-bag-mockup.webp" },
+      },
+    },
+    updated: "2026-12-22",
+    who: {
+      heading: "Who our packaging design services are for",
+      audiences: {
+        startups:
+          "You're launching a physical product and need packaging and store mockups before the first production run.",
+        smbs: "Your products sit on a shelf next to competitors, and the labels no longer match your current brand.",
+        dtc: "You ship direct to customers and want mailer boxes, inserts and labels that match your website and ads.",
+        agencies:
+          "You need packaging or merch artwork for a client, prepared on the supplier's templates and to your deadlines.",
+      },
+    },
+    process: {
+      heading: "How our packaging design process works",
+      steps: [
+        {
+          title: "Confirm the product and supplier template",
+          desc: "Share your product variants, your manufacturer's dielines and approved label text. If a basic dieline must be drawn from measurements, your manufacturer confirms it before we design.",
+        },
+        {
+          title: "Choose a design direction",
+          desc: "You review design directions in mockups and pick one to develop.",
+        },
+        {
+          title: "Apply it to every variant",
+          desc: "We roll the design out across sizes, flavours and products, and check text, barcodes and print areas.",
+        },
+        {
+          title: "Prepare production files",
+          desc: "You get print files and mockups organised by product and variant. Your manufacturer confirms the proof before production.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How packaging design pricing works",
+      intro:
+        "We don't publish a price list, because one label and a full product range are different jobs. You get a fixed quote in writing before any work starts.",
+      drivers: [
+        "Number of products and variants",
+        "A new design, or a refresh of existing packaging",
+        "Labels only, or boxes and bags too",
+        "Drawing a dieline from measurements",
+        "Mockups and merch items",
+      ],
+      thirdParty: {
+        title: "Third party costs listed",
+        desc: "Printing, samples, stock assets and paid tools are separate from our fee unless the proposal says they are included.",
+      },
+    },
+    faqHeading: "Packaging design services FAQs",
+    ctaTitle: "Get a fixed quote for your packaging",
+    ctaBody:
+      "Tell us about your product, the number of variants and your manufacturer. We'll reply within one business day with next steps.",
+    schema: packagingSchema,
   },
 };
 
