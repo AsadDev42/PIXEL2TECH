@@ -4,7 +4,6 @@ import contextualAdvertisingCoverUploaded from "@/assets/contextual-advertising-
 import mobileAppDesignProcessCover from "@/assets/mobile-app-design-process-cover.jpg";
 import outtricksComparisonOpt from "@/assets/outtricks-comparison-opt.jpg.asset.json";
 import shopifyIssuesBlogHero from "@/assets/shopify-issues-blog-hero.jpg.asset.json";
-import verifiedWholesaleSourcingCover from "@/assets/verified-wholesale-sourcing-cover.jpg";
 import whyAgenciesLoseClientsCover from "@/assets/why-agencies-lose-clients-cover.png.asset.json";
 import {
   publishedAt,
@@ -3071,11 +3070,7 @@ const POSTS = [
     img: "/blog/covers/ai-built-app-launch-checklist.jpg",
     imgAlt:
       "Combination padlock resting on a white computer keyboard — the security check an AI-built app needs before launch",
-    related: [
-      "website-ownership-checklist",
-      "custom-web-app-development-cost",
-      "bots-outnumber-humans-online-2026-website-security",
-    ],
+    related: ["website-ownership-checklist", "custom-web-app-development-cost"],
   },
   {
     slug: "automations-failing-silently-audit",
@@ -3306,26 +3301,6 @@ const POSTS = [
     ],
   },
   {
-    slug: "verified-wholesale-sourcing-vs-auctions-liquidation",
-    title: "Why Verified Wholesale Sourcing Beats Auctions and Liquidation Marketplaces",
-    excerpt:
-      "Cheap inventory is rarely the cheapest inventory. Here is why verified suppliers, escrow payments, managed logistics, and fixed wholesale pricing protect margins better than auctions and liquidation marketplaces.",
-    tag: "E-commerce",
-    date: "August 4, 2026",
-    time: "11:00 am",
-    updated: "August 4, 2026",
-    author: "Pixel2Tech Team",
-    img: verifiedWholesaleSourcingCover,
-    imgAlt:
-      "Warehouse manager reviewing verified wholesale inventory and shipment details on a tablet beside stacked pallets",
-    related: [
-      "headless-shopify-commerce-guide",
-      "why-modern-brands-need-an-ai-ops-layer",
-      "why-businesses-need-better-systems",
-      "why-every-business-needs-a-modern-website-in-2026",
-    ],
-  },
-  {
     slug: "advanced-contextual-advertising-privacy-first-marketing",
     title: "Advanced Contextual Advertising: The Future of Privacy-First Marketing",
     excerpt:
@@ -3342,7 +3317,6 @@ const POSTS = [
       "ai-seo-mistakes",
       "how-ai-is-changing-modern-branding",
       "why-modern-brands-need-an-ai-ops-layer",
-      "is-ai-worth-the-investment",
       "why-every-business-needs-a-modern-website-in-2026",
     ],
   },
@@ -3403,7 +3377,6 @@ const POSTS = [
     related: [
       "why-businesses-need-better-systems",
       "why-modern-brands-need-an-ai-ops-layer",
-      "is-ai-worth-the-investment",
       "ai-seo-mistakes",
       "ai-meeting-assistants-business-guide",
     ],
@@ -3423,7 +3396,6 @@ const POSTS = [
     related: [
       "why-modern-brands-need-an-ai-ops-layer",
       "why-businesses-need-better-systems",
-      "is-ai-worth-the-investment",
       "how-ai-is-changing-modern-branding",
     ],
   },
@@ -3440,7 +3412,6 @@ const POSTS = [
     imgAlt:
       "A team meeting around a table with laptops, the kind of meeting an AI meeting assistant records and summarises",
     related: [
-      "is-ai-worth-the-investment",
       "why-modern-brands-need-an-ai-ops-layer",
       "why-businesses-need-better-systems",
       "how-ai-is-changing-modern-branding",
@@ -3462,18 +3433,6 @@ const POSTS = [
     related: ["digital-product-is-more-than-software"],
   },
   {
-    slug: "kling-o1-guide",
-    title: "Kling O1 Explained: Features, Use Cases & Business Benefits (2026 Guide)",
-    excerpt:
-      "Discover what Kling O1 is, how it works, its key features, business use cases, and how AI video can transform marketing and content creation.",
-    tag: "AI",
-    date: "July 30, 2026",
-    time: "10:00 am",
-    author: "Pixel2Tech Editorial Team",
-    img: stock("1574717024653-61fd2cf4d44d"),
-    imgAlt: "A video editing timeline close-up, from our guide to the Kling O1 AI video model",
-  },
-  {
     slug: "startup-investor-ready-guide",
     title: "Before You Raise Funding, Make Sure Your Startup Looks Investable",
     excerpt:
@@ -3486,47 +3445,6 @@ const POSTS = [
     imgAlt:
       "A founder presenting to a room of investors with laptops, from our startup investor-ready guide",
     related: ["digital-product-is-more-than-software"],
-  },
-  {
-    slug: "bots-outnumber-humans-online-2026-website-security",
-    title:
-      "Bots Have Officially Taken Over the Internet - Here's What It Means for Your Website in 2026",
-    excerpt:
-      "Bot traffic has officially surpassed human traffic in 2026. Learn how this affects your website, analytics, and security - and how Pixel2Tech can help.",
-    tag: "Web Development",
-    date: "July 29, 2026",
-    time: "9:00 am",
-    author: "Pixel2Tech Editorial Team",
-    img: stock("1526374965328-7f61d4dc18c5"),
-    imgAlt:
-      "Green code characters falling on a black screen, illustrating the bot traffic behind website security risks",
-  },
-  {
-    slug: "is-ai-worth-the-investment",
-    title:
-      "Is AI Worth the Investment? A Business Owner's Guide to Understanding the Real Value of AI",
-    excerpt:
-      "Learn when AI is worth investing in, where businesses waste money on AI, and how to implement AI strategically for real business growth.",
-    tag: "AI",
-    date: "July 28, 2026",
-    time: "9:00 am",
-    author: "Asad Farooq",
-    img: stock("1551288049-bebda4e38f71"),
-    imgAlt:
-      "A website analytics dashboard with bounce rate and session charts, for weighing whether AI is worth the investment",
-  },
-  {
-    slug: "why-most-freelancers-fail-on-upwork",
-    title: "Why Most Freelancers Fail on Upwork (And What Clients Actually Want)",
-    excerpt:
-      "Most freelancers lose Upwork projects for the same reason: they focus on getting hired while clients focus on getting results.",
-    tag: "Business",
-    date: "July 27, 2026",
-    time: "11:00 am",
-    author: "Asad Farooq",
-    img: stock("1556155092-490a1ba16284"),
-    imgAlt:
-      "A freelancer reviewing revenue figures on a laptop, from our guide to why most freelancers fail on Upwork",
   },
   {
     slug: "better-systems-not-more-software",
@@ -3617,7 +3535,6 @@ const POSTS = [
       "why-businesses-need-better-systems",
       "how-ai-is-changing-modern-branding",
       "ai-meeting-assistants-business-guide",
-      "is-ai-worth-the-investment",
     ],
   },
   {
@@ -4351,11 +4268,7 @@ const POSTS = [
     img: "/blog/covers/video-editing-retainer-for-coaches.jpg?v=2",
     imgAlt:
       "Coach's talking-head video on an editing timeline with vertical short-form clips cut from it alongside",
-    related: [
-      "how-to-outsource-video-editing",
-      "why-most-freelancers-fail-on-upwork",
-      "meta-ads-creative-testing-small-budget",
-    ],
+    related: ["how-to-outsource-video-editing", "meta-ads-creative-testing-small-budget"],
   },
   {
     slug: "brand-identity-process-for-startups",
@@ -4477,7 +4390,6 @@ const POSTS = [
       "Business owner checking a WordPress dashboard on a laptop for the 7.1.2 security update",
     related: [
       "website-ownership-checklist",
-      "bots-outnumber-humans-online-2026-website-security",
       "wordpress-vs-webflow-vs-squarespace-service-business",
     ],
   },
@@ -4555,11 +4467,7 @@ const POSTS = [
     img: "/blog/covers/gpt-6-vs-claude-opus-5-5-for-business.jpg?v=2",
     imgAlt:
       "Small-business owner comparing AI model costs on a laptop dashboard — GPT-6 vs Claude Opus 5.5",
-    related: [
-      "ai-chatbot-cost-small-business",
-      "is-ai-worth-the-investment",
-      "n8n-automation-cost",
-    ],
+    related: ["ai-chatbot-cost-small-business", "n8n-automation-cost"],
   },
   {
     slug: "demand-gen-shorts-image-ads-holiday",

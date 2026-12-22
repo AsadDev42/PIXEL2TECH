@@ -17,6 +17,8 @@
  */
 
 import { getPostMeta } from "@/lib/blog-index";
+import { getLocale } from "@/lib/i18n";
+import { RETIRED_LOCALE_SEGMENTS } from "@/lib/i18n/policy";
 import { SERVICES, SITE, serviceAnchor } from "@/lib/site-config";
 import { SPECIALIST_PAGES } from "@/lib/specialist-services";
 
@@ -370,6 +372,13 @@ const REDIRECT_MAP: Record<string, string> = {
   "watch/wedding-video-and-reel-editing/v-0u1b6q": "/portfolio/wedding-video-and-reel-editing",
   "watch/wedding-video-and-reel-editing/v-3g5m7o": "/portfolio/wedding-video-and-reel-editing",
 
+  // Off-topic posts removed in the Dec 2026 indexing clean-up.
+  "blog/kling-o1-guide": "/blog",
+  "blog/bots-outnumber-humans-online-2026-website-security": "/blog",
+  "blog/why-most-freelancers-fail-on-upwork": "/blog",
+  "blog/verified-wholesale-sourcing-vs-auctions-liquidation": "/blog",
+  "blog/is-ai-worth-the-investment": "/blog",
+
   // --- Renamed portfolio slugs (the only place these are defined) ---
   "portfolio/creative-social-media-madluvv-social-and-meta-ads":
     "/portfolio/madluvv-social-media-meta-ads",
@@ -512,6 +521,26 @@ function classifyNormalized(path: string, first: string): LegacyVerdict | null {
   }
 
   return null;
+}
+
+/**
+ * English address of a translated URL removed in the December 2026 indexing
+ * clean-up: any page of a retired language, and video pages under any language
+ * folder (those go to their portfolio project). Null for every other path;
+ * other missing translations are handled by the request middleware.
+ */
+export function removedTranslationTarget(pathname: string): string | null {
+  const [, first = "", ...rest] = pathname.split("/");
+  const segment = first.toLowerCase();
+  const retired = RETIRED_LOCALE_SEGMENTS.includes(segment);
+  if (!retired && (segment === "en" || !getLocale(segment))) return null;
+  // Exactly one leading slash: the target must never be protocol-relative.
+  const path = rest.join("/").replace(/^\/+|\/+$/g, "");
+  const video = /^watch\/([^/]+)/i.exec(path);
+  if (!video && !retired) return null;
+  const english = video ? `/portfolio/${video[1]!.toLowerCase()}` : `/${path}`;
+  const verdict = classifyLegacyPath(english);
+  return verdict?.type === "redirect" ? verdict.target : english;
 }
 
 /**

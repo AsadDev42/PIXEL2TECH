@@ -1,23 +1,26 @@
 import assert from "node:assert/strict";
+import { fileURLToPath } from "node:url";
+import { createServer } from "vite";
 
 const base = process.env.VERIFY_BASE_URL || "http://localhost:4173";
-let sitemap = "";
-for (let attempt = 0; attempt < 12; attempt++) {
-  const response = await fetch(`${base}/portfolio-sitemap.xml`);
-  sitemap = await response.text();
-  if (response.ok && sitemap.includes("<video:video>")) break;
-  if (attempt < 11) await new Promise((resolve) => setTimeout(resolve, 5000));
-}
-const blocks = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)]
-  .map((match) => match[1])
-  .filter((block) => block.includes("<video:video>"));
-assert(blocks.length > 0, "Watch pages are discoverable through the video sitemap");
-const urls = blocks.map((block) => block.match(/<loc>([^<]+)<\/loc>/)?.[1]);
-assert(urls.every(Boolean), "Every video sitemap item has a watch URL");
+const sitemap = await (await fetch(`${base}/portfolio-sitemap.xml`)).text();
+assert(!sitemap.includes("/watch/"), "Watch pages are not listed in the sitemap");
+
+// The sitemap no longer lists them, so take the watch URLs from the source data.
+const server = await createServer({
+  root: fileURLToPath(new URL("../", import.meta.url)),
+  configFile: false,
+  server: { middlewareMode: true, hmr: false, watch: null, ws: false },
+  resolve: { alias: { "@": fileURLToPath(new URL("../src", import.meta.url)) } },
+  logLevel: "error",
+});
+const { WATCH_VIDEOS } = await server.ssrLoadModule("/src/lib/watch-videos.ts");
+await server.close();
+const urls = WATCH_VIDEOS.map((video) => video.path);
+assert(urls.length > 0, "Watch pages exist");
 assert.equal(new Set(urls).size, urls.length, "Watch URLs are unique");
 const collections = new Map();
-for (const url of urls) {
-  const path = new URL(url).pathname;
+for (const path of urls) {
   assert.match(path, /^\/watch\/[^/]+\/v-[a-z0-9]+$/);
   collections.set(path.split("/")[2], path);
 }
@@ -29,6 +32,7 @@ for (let offset = 0; offset < samples.length; offset += 6) {
       assert.equal(response.status, 200, `${path}: watch page returns 200`);
       const html = await response.text();
       assert(html.includes(`href="https://pixel2tech.com${path}"`), `${path}: self canonical`);
+      assert(/<meta name="robots" content="noindex"/.test(html), `${path}: noindex`);
       assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, `${path}: one H1`);
       assert.equal(
         (html.match(/<(?:video|iframe)\b/g) ?? []).length,
@@ -81,5 +85,5 @@ for (const [path, status, target] of legacy) {
   if (target) assert.equal(new URL(response.headers.get("location"), base).pathname, target);
 }
 console.log(
-  `Verified ${blocks.length} sitemap videos, ${samples.length} watch pages and ${legacy.length} legacy URLs.`,
+  `Verified ${urls.length} videos, ${samples.length} watch pages and ${legacy.length} legacy URLs.`,
 );

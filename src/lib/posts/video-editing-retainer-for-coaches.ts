@@ -195,7 +195,7 @@ const post: PostBody = {
     {
       heading: "Red flags in retainer proposals",
       body: [
-        "Most of these are easy to spot once you know to look, and several show up often on freelance marketplaces, which we wrote about in [why most freelancers fail on Upwork](/blog/why-most-freelancers-fail-on-upwork).",
+        "Most of these are easy to spot once you know to look, and several show up often on freelance marketplaces.",
       ],
       bullets: [
         "No written turnaround, or one clock for every deliverable",
@@ -279,10 +279,6 @@ const post: PostBody = {
     {
       label: "Outsourcing video editing to Pakistan",
       to: "/blog/how-to-outsource-video-editing",
-    },
-    {
-      label: "Why most freelancers fail on Upwork",
-      to: "/blog/why-most-freelancers-fail-on-upwork",
     },
     {
       label: "Meta ads creative testing on a small budget",

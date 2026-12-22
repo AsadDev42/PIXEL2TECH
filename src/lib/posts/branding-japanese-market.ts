@@ -250,6 +250,11 @@ const post: PostBody = {
     },
     { label: "How to find your brand voice", to: "/blog/how-to-find-your-brand-voice" },
     { label: "Contact", to: "/contact" },
+    {
+      label: "Brand identity for Hong Kong startups",
+      to: "/blog/brand-identity-hong-kong-startups",
+    },
+    { label: "Shopify Japan launch guide", to: "/blog/shopify-store-japan-launch" },
   ],
   cta: {
     title: "Prepare your brand for a Japanese launch",

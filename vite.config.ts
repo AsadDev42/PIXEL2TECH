@@ -87,6 +87,10 @@ export default defineConfig(({ command, mode }): UserConfig => {
           "/llms.txt": { headers: { "cache-control": "public, max-age=3600" } },
           "/llms-full.txt": { headers: { "cache-control": "public, max-age=3600" } },
           "/robots.txt": { headers: { "cache-control": "public, max-age=3600" } },
+          // The downloadable checklist duplicates its HTML page; keep it out of search.
+          "/resources/shopify-store-review-checklist.md": {
+            headers: { "x-robots-tag": "noindex" },
+          },
         },
       }),
     );

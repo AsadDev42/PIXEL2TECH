@@ -184,7 +184,7 @@ const post: PostBody = {
           body: [
             "Under Settings > Payments > Payment capture method you can switch to manual capture. Shopify's [payment capture guide](https://help.shopify.com/en/manual/payments/payment-authorization) explains that orders then sit as Authorized until you capture them, which gives you time to review before you're paid. The catch for BFCM: Shopify Payments gives you a 7-day authorization period, and capturing after that adds a 1.75% charge on top of standard card fees. Don't switch to manual capture unless someone will clear the queue every day through Cyber Monday.",
             "Shopify Flow makes that queue manageable. Its [trigger list](https://help.shopify.com/en/manual/shopify-flow/reference/triggers) includes 'Order risk analyzed' and 'Customer created', and its [actions](https://help.shopify.com/en/manual/shopify-flow/reference/actions) include 'Capture payment', 'Add order tags', 'Hold fulfillment order', 'Add customer tags' and 'Delete customer'. For example, you could capture low-risk orders automatically and tag the rest for review, or tag new customers whose first and last names match. Review tagged customers before deleting anything; deleting doesn't stop a bot from coming back.",
-            "Chargebacks, AVS and CVV checks, 3-D Secure and fraud apps are covered in our guide to [reducing Shopify chargebacks and fraud](/blog/reduce-shopify-chargebacks-and-fraud). For the wider picture on automated traffic, see [why bots now outnumber humans online](/blog/bots-outnumber-humans-online-2026-website-security).",
+            "Chargebacks, AVS and CVV checks, 3-D Secure and fraud apps are covered in our guide to [reducing Shopify chargebacks and fraud](/blog/reduce-shopify-chargebacks-and-fraud).",
           ],
         },
       ],
@@ -368,10 +368,6 @@ const post: PostBody = {
     },
     { label: "Klaviyo flows not triggering", to: "/blog/klaviyo-flows-not-triggering-shopify" },
     { label: "Shopify INP and Core Web Vitals", to: "/blog/shopify-inp-core-web-vitals" },
-    {
-      label: "Bots outnumber humans online",
-      to: "/blog/bots-outnumber-humans-online-2026-website-security",
-    },
     { label: "WordPress & Shopify services", to: "/services/wordpress-and-shopify" },
     { label: "Social Media & Email services", to: "/services/social-media-and-email" },
   ],

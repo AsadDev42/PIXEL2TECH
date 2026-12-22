@@ -244,6 +244,8 @@ const post: PostBody = {
     },
     { label: "Website ownership checklist", to: "/blog/website-ownership-checklist" },
     { label: "Pricing", to: "/pricing" },
+    { label: "Branding agency vs freelance designer", to: "/blog/branding-agency-vs-freelancer" },
+    { label: "All services", to: "/services" },
   ],
   cta: {
     title: "Get a quote you can compare line by line",

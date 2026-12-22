@@ -9,8 +9,8 @@ const get = (path) =>
 const cases = [
   ["/de/branding-design", "/de/services/branding-and-design", "de"],
   ["/ar/brand-development", "/ar/services/branding-and-design", "ar"],
-  ["/ja/web-development", "/ja/services/website-development", "ja"],
-  ["/zh-hk/animation-video-editing", "/zh-hk/services/video-editing-and-ads", "zh-HK"],
+  ["/ru/web-development", "/ru/services/website-development", "ru"],
+  ["/es/animation-video-editing", "/es/services/video-editing-and-ads", "es"],
 ];
 await Promise.all(
   cases.map(async ([before, after, lang]) => {

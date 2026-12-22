@@ -260,6 +260,8 @@ const post: PostBody = {
       label: "Watch: Documentary-style case narration",
       to: "/watch/cash-cow-youtube-videos/v-17lucni",
     },
+    { label: "Branding agency vs freelance designer", to: "/blog/branding-agency-vs-freelancer" },
+    { label: "All services", to: "/services" },
   ],
   cta: {
     title: "Compare us with your freelancer on the same brief",

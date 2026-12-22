@@ -243,6 +243,7 @@ const post: PostBody = {
       to: "/blog/shopify-theme-customization-vs-custom-theme",
     },
     { label: "Contact", to: "/contact" },
+    { label: "Shopify Japan launch guide", to: "/blog/shopify-store-japan-launch" },
   ],
   cta: {
     title: "Add your next language without breaking the theme",

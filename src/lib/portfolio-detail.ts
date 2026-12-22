@@ -72,11 +72,11 @@ const SYSTEMS_READING: RelatedLink[] = [
     slug: "why-modern-brands-need-an-ai-ops-layer",
     label: "Why Modern Brands Need an AI Ops Layer",
   },
-  { slug: "is-ai-worth-the-investment", label: "Is AI Worth the Investment?" },
+  { slug: "ai-automation-business-operations", label: "AI and Automation in Business Operations" },
 ];
 
 const VIDEO_READING: RelatedLink[] = [
-  { slug: "kling-o1-guide", label: "Kling O1 Explained: Features, Use Cases & Business Benefits" },
+  { slug: "how-to-outsource-video-editing", label: "How to Outsource Video Editing" },
   { slug: "how-ai-is-changing-modern-branding", label: "How AI Is Changing Modern Branding" },
   {
     slug: "replace-digital-marketing-agency",

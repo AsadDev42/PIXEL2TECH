@@ -194,7 +194,7 @@ const post: PostBody = {
         {
           heading: "How to read the answers",
           body: [
-            "A good provider answers with dates and version numbers. A vague reply, a promise to check, or silence tells you the plan exists on an invoice and nowhere else. That's worth knowing now rather than after a customer tells you your site redirects to a casino. If you're curious how much automated traffic is probing sites like yours, our piece on [bots outnumbering humans online](/blog/bots-outnumber-humans-online-2026-website-security) covers the wider picture.",
+            "A good provider answers with dates and version numbers. A vague reply, a promise to check, or silence tells you the plan exists on an invoice and nowhere else. That's worth knowing now rather than after a customer tells you your site redirects to a casino.",
           ],
         },
       ],
@@ -262,10 +262,6 @@ const post: PostBody = {
     { label: "Website development services", to: "/services/website-development" },
     { label: "WordPress and Shopify services", to: "/services/wordpress-and-shopify" },
     { label: "Website ownership checklist", to: "/blog/website-ownership-checklist" },
-    {
-      label: "Bots outnumber humans online: what it means for website security",
-      to: "/blog/bots-outnumber-humans-online-2026-website-security",
-    },
     {
       label: "WordPress vs Webflow vs Squarespace for service businesses",
       to: "/blog/wordpress-vs-webflow-vs-squarespace-service-business",

@@ -218,7 +218,7 @@ const post: PostBody = {
         {
           heading: "If it looks done, it's ready to launch",
           body: [
-            "A finished design says nothing about backups, account ownership, crawlability or whether user A can see user B's invoices. Those parts are invisible until something goes wrong. Automated traffic will find a public app quickly; our piece on [bots outnumbering humans online](/blog/bots-outnumber-humans-online-2026-website-security) explains why an obscure address isn't protection.",
+            "A finished design says nothing about backups, account ownership, crawlability or whether user A can see user B's invoices. Those parts are invisible until something goes wrong. Automated traffic will find a public app quickly, so an obscure address isn't protection.",
           ],
         },
       ],
@@ -336,10 +336,6 @@ const post: PostBody = {
     { label: "Website development services", to: "/services/website-development" },
     { label: "Website ownership checklist", to: "/blog/website-ownership-checklist" },
     { label: "Custom web app development cost", to: "/blog/custom-web-app-development-cost" },
-    {
-      label: "Bots outnumber humans online: what it means for website security",
-      to: "/blog/bots-outnumber-humans-online-2026-website-security",
-    },
     {
       label: "ADA website compliance for small businesses",
       to: "/blog/ada-website-compliance-small-business",

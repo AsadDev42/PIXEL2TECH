@@ -251,6 +251,7 @@ const post: PostBody = {
     },
     { label: "Shopify B2B without Shopify Plus", to: "/blog/shopify-b2b-without-shopify-plus" },
     { label: "Headless Shopify guide", to: "/blog/headless-shopify-commerce-guide" },
+    { label: "Shopify Japan launch guide", to: "/blog/shopify-store-japan-launch" },
   ],
   cta: {
     title: "Opening your first overseas market?",

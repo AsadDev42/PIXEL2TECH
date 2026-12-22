@@ -141,7 +141,7 @@ const post: PostBody = {
       definition:
         "A project pays back when the hours it saves are worth more than the build, the running cost and the time spent reviewing its output.",
       body: [
-        "These are the projects where the new prices change the answer. The general payback math is in [is AI worth the investment](/blog/is-ai-worth-the-investment). Below, we apply it to specific jobs.",
+        "These are the projects where the new prices change the answer. Below, we apply the payback math to specific jobs.",
       ],
       bullets: [
         "Intake summaries. Law firms, dental practices and home-service companies can turn calls and web forms into a structured summary with urgency flags before anyone opens the file. Luna or Sol cover this at cents per hundred.",
@@ -263,7 +263,6 @@ const post: PostBody = {
     { label: "AI solutions", to: "/services/ai-solutions" },
     { label: "Custom platforms and apps", to: "/services/custom-platforms-and-apps" },
     { label: "AI chatbot cost for small businesses", to: "/blog/ai-chatbot-cost-small-business" },
-    { label: "Is AI worth the investment?", to: "/blog/is-ai-worth-the-investment" },
     { label: "n8n automation cost", to: "/blog/n8n-automation-cost" },
   ],
   cta: {

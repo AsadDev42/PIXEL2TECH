@@ -218,6 +218,10 @@ const post: PostBody = {
     },
     { label: "Website development cost", to: "/blog/website-development-cost" },
     { label: "Contact", to: "/contact" },
+    {
+      label: "Brand identity for Hong Kong startups",
+      to: "/blog/brand-identity-hong-kong-startups",
+    },
   ],
   cta: {
     title: "Plan your English and Chinese site together",

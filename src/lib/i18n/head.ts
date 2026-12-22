@@ -5,11 +5,7 @@ import { loadStrings } from "./runtime";
 const OG_LOCALES: Record<string, string> = {
   es: "es_ES",
   de: "de_DE",
-  fr: "fr_FR",
-  it: "it_IT",
   nl: "nl_NL",
-  ja: "ja_JP",
-  "zh-HK": "zh_HK",
   ru: "ru_RU",
   ar: "ar_AR",
 };

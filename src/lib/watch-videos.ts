@@ -133,7 +133,7 @@ export function watchPageHead(video: WatchVideo) {
     meta: [
       { title },
       { name: "description", content: description },
-      { name: "robots", content: "index, follow, max-video-preview:-1" },
+      { name: "robots", content: "noindex" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:url", content: url },

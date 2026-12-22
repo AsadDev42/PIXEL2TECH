@@ -50,13 +50,12 @@ export async function prepareI18n() {
   try {
     const sitemap = await server.ssrLoadModule("/src/lib/sitemap-data.ts");
     const i18n = await server.ssrLoadModule("/src/lib/i18n/index.ts");
+    const policy = await server.ssrLoadModule("/src/lib/i18n/policy.ts");
     const source = await sourceDigest();
     const pages = [
       ...sitemap.pageEntries().map((page) => ({ path: page.path, kind: "page" })),
       ...sitemap.blogEntries().map((page) => ({ path: page.path, kind: "article" })),
-      ...sitemap
-        .portfolioEntries()
-        .map((page) => ({ path: page.path, kind: page.video ? "watch" : "project" })),
+      ...sitemap.portfolioEntries().map((page) => ({ path: page.path, kind: "project" })),
     ].sort((a, b) => a.path.localeCompare(b.path));
     if (new Set(pages.map((page) => page.path)).size !== pages.length)
       throw new Error("Duplicate source URLs");
@@ -67,12 +66,15 @@ export async function prepareI18n() {
     const pagesDir = path.join(directory, "pages");
     const codes = await readdir(pagesDir).catch(() => []);
     for (const code of codes) {
+      // Retired languages may still receive files from the blog pipeline.
+      if (policy.RETIRED_LOCALE_SEGMENTS.includes(code.toLowerCase())) continue;
       const locale = i18n.LOCALES.find((item) => item.code === code && item.code !== "en");
       if (!locale) throw new Error(`Unknown translation locale folder: ${code}`);
       for (const file of await readdir(path.join(pagesDir, code))) {
         if (!file.endsWith(".json")) continue;
         const document = JSON.parse(await readFile(path.join(pagesDir, code, file), "utf8"));
         const key = file.slice(0, -5);
+        if (!policy.isPublishedTranslation(code, document.path ?? "")) continue;
         if (i18n.pageKey(document.path ?? "") !== key)
           throw new Error(`Path and filename disagree: ${code}/${file}`);
         if (!pages.some((entry) => entry.path === document.path))
@@ -200,6 +202,7 @@ export async function prepareI18n() {
       const lookup = (english) => core[english] ?? extra[english];
       await mkdir(path.join(stringsDir, "pages", locale.code), { recursive: true });
       for (const [sourcePath, page] of Object.entries(pageKeys)) {
+        if (!policy.isPublishedTranslation(locale.code, sourcePath)) continue;
         const title = lookup(page.title);
         const description = lookup(page.description);
         if (!title || !description || !page.keys.every((key) => lookup(key))) continue;

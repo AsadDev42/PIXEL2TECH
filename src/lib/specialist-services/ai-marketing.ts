@@ -196,9 +196,9 @@ export const AI_MARKETING_SERVICES: SpecialistServiceCopy[] = [
     },
     articles: [
       {
-        slug: "kling-o1-guide",
-        title: "Kling O1 explained",
-        desc: "What the AI video model does and where it fits in marketing work.",
+        slug: "how-ai-is-changing-modern-branding",
+        title: "How AI is changing modern branding",
+        desc: "Where AI helps with brand work and where people still decide.",
       },
       {
         slug: "ad-creative-testing-small-budgets",
@@ -318,9 +318,9 @@ export const AI_MARKETING_SERVICES: SpecialistServiceCopy[] = [
     },
     articles: [
       {
-        slug: "is-ai-worth-the-investment",
-        title: "Is AI worth the investment?",
-        desc: "Where AI pays off for a business and where money gets wasted.",
+        slug: "ai-chatbot-cost-small-business",
+        title: "AI chatbot cost for small businesses",
+        desc: "What buying and building a chatbot each involve.",
       },
       {
         slug: "ai-automation-business-operations",

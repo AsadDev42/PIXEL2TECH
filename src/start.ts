@@ -5,6 +5,7 @@ import {
   classifyLegacyPath,
   exactLegacyRedirectTarget,
   legacyAssetTarget,
+  removedTranslationTarget,
   renderGonePage,
 } from "./lib/legacy-urls";
 import { getLocale, hasLocalizedPage, localizedPath, splitLocalePath } from "./lib/i18n";
@@ -47,9 +48,12 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
     // slug or trailing slash redirects twice before reaching its final page.
     const asset = legacyAssetTarget(url.pathname);
     const legacy = classifyLegacyPath(url.pathname);
+    const removed = removedTranslationTarget(url.pathname);
     if (asset) {
       url.pathname = asset;
       url.search = "";
+    } else if (removed) {
+      url.pathname = removed;
     } else if (legacy?.type === "redirect") {
       url.pathname = legacy.target;
     } else if (!legacy && url.pathname !== "/" && url.pathname.endsWith("/")) {
@@ -71,6 +75,14 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
       headers: { location: assetTarget, "cache-control": "public, max-age=31536000" },
     });
   }
+  // Removed translations 301 straight to their English page.
+  const removed = removedTranslationTarget(url.pathname);
+  if (removed) {
+    return new Response(null, {
+      status: 301,
+      headers: { location: removed + url.search, "cache-control": "public, max-age=86400" },
+    });
+  }
   // English retains its established unprefixed URLs. Language choices never
   // depend on browser settings, cookies, IP addresses or Accept-Language.
   const firstSegment = url.pathname.split("/")[1] ?? "";
@@ -89,10 +101,13 @@ const securityMiddleware = createMiddleware().server(async ({ request, next }) =
       // Keep the requested language when a known legacy alias has a translated
       // equivalent. Don't apply broad legacy guesses to translated URLs.
       const equivalent = exactLegacyRedirectTarget(rest);
-      const target =
-        equivalent && hasLocalizedPage(locale, equivalent)
+      // One hop: straight to the alias target. Removed posts and projects always
+      // go to English; other aliases keep the language when it is translated.
+      const target = !equivalent
+        ? rest
+        : !/^\/(blog|portfolio)\//i.test(rest) && hasLocalizedPage(locale, equivalent)
           ? localizedPath(locale, equivalent)
-          : rest;
+          : equivalent;
       return new Response(null, {
         status: 301,
         headers: { location: target + url.search, "cache-control": "public, max-age=3600" },

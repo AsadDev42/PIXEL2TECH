@@ -243,6 +243,10 @@ const post: PostBody = {
       to: "/blog/reduce-shopify-chargebacks-and-fraud",
     },
     { label: "Contact", to: "/contact" },
+    {
+      label: "Brand identity for Hong Kong startups",
+      to: "/blog/brand-identity-hong-kong-startups",
+    },
   ],
   cta: {
     title: "Get your Hong Kong store ready to sell abroad",

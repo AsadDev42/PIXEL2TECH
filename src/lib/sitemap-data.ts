@@ -3,7 +3,6 @@ import { POST_INDEX } from "@/lib/blog-index";
 import { PRIVACY_UPDATED, TERMS_UPDATED } from "@/lib/legal-dates";
 import { toISODate, type PostMeta } from "@/lib/blog-types";
 import { ALL_ITEMS } from "@/lib/portfolio-data";
-import { WATCH_VIDEOS, type WatchVideo } from "@/lib/watch-videos";
 import { SERVICES, SITE, serviceAnchor } from "@/lib/site-config";
 import { SPECIALIST_PAGES } from "@/lib/specialist-services";
 import { LOCALES, approvedLocalizedPages, localizedPath, pageAlternates } from "@/lib/i18n";
@@ -18,7 +17,6 @@ export interface SitemapEntry {
   changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: string;
   images?: string[];
-  video?: WatchVideo;
 }
 
 /**
@@ -188,22 +186,14 @@ export function blogEntries(): SitemapEntry[] {
   }));
 }
 
+/** Project pages only: the /watch/ video pages are noindex, so they are not listed. */
 export function portfolioEntries(): SitemapEntry[] {
-  return [
-    ...ALL_ITEMS.map((item) => ({
-      path: `/portfolio/${item.slug}`,
-      lastmod: STATIC_LASTMOD["/portfolio"],
-      changefreq: "monthly" as const,
-      priority: "0.5",
-    })),
-    ...WATCH_VIDEOS.map((video) => ({
-      path: video.path,
-      lastmod: "2026-11-09",
-      changefreq: "monthly" as const,
-      priority: "0.6",
-      video,
-    })),
-  ];
+  return ALL_ITEMS.map((item) => ({
+    path: `/portfolio/${item.slug}`,
+    lastmod: STATIC_LASTMOD["/portfolio"],
+    changefreq: "monthly",
+    priority: "0.5",
+  }));
 }
 
 export function localizedEntries(): SitemapEntry[] {
@@ -271,20 +261,6 @@ export function buildUrlset(entries: SitemapEntry[], withImages = false): string
       e.lastmod ? `    <lastmod>${e.lastmod}</lastmod>` : null,
       e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
       e.priority ? `    <priority>${e.priority}</priority>` : null,
-      ...(e.video
-        ? [
-            "    <video:video>",
-            `      <video:thumbnail_loc>${escapeXml(e.video.thumbnail)}</video:thumbnail_loc>`,
-            `      <video:title>${escapeXml(e.video.title)}</video:title>`,
-            `      <video:description>${escapeXml(e.video.description)}</video:description>`,
-            e.video.embed
-              ? `      <video:player_loc>${escapeXml(e.video.embed)}</video:player_loc>`
-              : `      <video:content_loc>${escapeXml(absolute(e.video.src) ?? "")}</video:content_loc>`,
-            e.video.seconds ? `      <video:duration>${e.video.seconds}</video:duration>` : null,
-            `      <video:publication_date>${escapeXml(e.video.uploadDate)}</video:publication_date>`,
-            "    </video:video>",
-          ]
-        : []),
       ...(withImages && e.images
         ? e.images.map(
             (src) =>
@@ -297,10 +273,7 @@ export function buildUrlset(entries: SitemapEntry[], withImages = false): string
   const imageNamespace = withImages
     ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"'
     : "";
-  const videoNamespace = entries.some((entry) => entry.video)
-    ? ' xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"'
-    : "";
-  const open = `<urlset xmlns="${SITEMAP_NS}" xmlns:xhtml="http://www.w3.org/1999/xhtml"${imageNamespace}${videoNamespace}>`;
+  const open = `<urlset xmlns="${SITEMAP_NS}" xmlns:xhtml="http://www.w3.org/1999/xhtml"${imageNamespace}>`;
 
   return [XML_DECLARATION, open, ...urls, `</urlset>`].join("\n");
 }

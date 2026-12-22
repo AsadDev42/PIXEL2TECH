@@ -326,6 +326,8 @@ const post: PostBody = {
     { label: "Logo design cost", to: "/blog/logo-design-cost" },
     { label: "Design systems for small teams", to: "/blog/design-systems-for-small-teams" },
     { label: "Branding and design", to: "/services/branding-and-design" },
+    { label: "Branding agency vs freelance designer", to: "/blog/branding-agency-vs-freelancer" },
+    { label: "All services", to: "/services" },
   ],
   cta: {
     title: "Naming and branding a new startup?",

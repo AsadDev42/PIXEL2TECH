@@ -17,13 +17,15 @@ after(() => server.close());
 const i18n = await server.ssrLoadModule("/src/lib/i18n/index.ts");
 const seo = await server.ssrLoadModule("/src/lib/i18n/seo.ts");
 const sitemap = await server.ssrLoadModule("/src/lib/sitemap-data.ts");
+const policy = await server.ssrLoadModule("/src/lib/i18n/policy.ts");
+const legacy = await server.ssrLoadModule("/src/lib/legacy-urls.ts");
 const inventory = JSON.parse(
   await readFile(new URL("../src/lib/i18n/inventory.json", import.meta.url)),
 );
 
 test("locales are valid, unique and only the served markets", () => {
   const codes = i18n.LOCALES.map((locale) => locale.code);
-  assert.deepEqual(codes, ["en", "es", "de", "fr", "it", "nl", "ja", "zh-HK", "ru", "ar"]);
+  assert.deepEqual(codes, ["en", "es", "de", "nl", "ru", "ar"]);
   assert.equal(new Set(i18n.LOCALES.map((locale) => locale.segment)).size, codes.length);
   for (const locale of i18n.LOCALES) {
     assert.equal(Intl.getCanonicalLocales(locale.code)[0], locale.code);
@@ -102,13 +104,44 @@ test("sitemaps list every published translation with hreflang", () => {
   assert.ok(xml.includes('hreflang="x-default"'));
 });
 
+const sourceOf = (file) => `/${file.slice(0, -5).replaceAll("--", "/")}`;
+
+test("removed translations stay unpublished and point to English", () => {
+  for (const entry of i18n.TRANSLATIONS)
+    assert.ok(policy.isPublishedTranslation(entry.locale, entry.path), entry.path);
+  const cases = {
+    "/fr/blog/seo-cost": "/blog/seo-cost",
+    "/ja/services/copywriting": "/services/copywriting",
+    "/zh-hk": "/",
+    "/ZH-HK/about/": "/about",
+    "/it/blog/kling-o1-guide": "/blog",
+    "/fr//evil.com": "/evil.com",
+    "/de/watch/wedding-video-and-reel-editing/v-wn78bo":
+      "/portfolio/wedding-video-and-reel-editing",
+    "/ja/watch/wedding-video-and-reel-editing/v-wn78bo":
+      "/portfolio/wedding-video-and-reel-editing",
+  };
+  for (const [from, to] of Object.entries(cases))
+    assert.equal(legacy.removedTranslationTarget(from), to, from);
+  for (const path of ["/blog/seo-cost", "/de/services", "/en/watch/x/y", "/watch/x/y"])
+    assert.equal(legacy.removedTranslationTarget(path), null, path);
+});
+
+test("video pages are noindex and not in any sitemap", async () => {
+  const videos = await server.ssrLoadModule("/src/lib/watch-videos.ts");
+  const head = videos.watchPageHead(videos.WATCH_VIDEOS[0]);
+  assert.equal(head.meta.find((tag) => tag.name === "robots").content, "noindex");
+  assert.ok(!sitemap.buildUrlset(sitemap.portfolioEntries()).includes("/watch/"));
+});
+
 test("manifest.json lists exactly the translation files on disk", async () => {
   const { readdir } = await import("node:fs/promises");
   const dir = new URL("../src/lib/i18n/pages/", import.meta.url);
   const onDisk = [];
   for (const code of await readdir(dir))
     for (const file of await readdir(new URL(`${code}/`, dir)))
-      if (file.endsWith(".json")) onDisk.push(`${code}/${file.slice(0, -5)}`);
+      if (file.endsWith(".json") && policy.isPublishedTranslation(code, sourceOf(file)))
+        onDisk.push(`${code}/${file.slice(0, -5)}`);
   // String-table pages (strings/pages/<code>/<key>.json) are listed too.
   const tables = new URL("../src/lib/i18n/strings/pages/", import.meta.url);
   for (const code of await readdir(tables).catch(() => []))
@@ -240,9 +273,9 @@ test("localized route heads keep the route's own canonical state", async () => {
   // A stateless route head keeps the plain localized canonical.
   const plain = await head.localizeHead(
     { meta: [], links: [{ rel: "canonical", href: "https://pixel2tech.com/about" }] },
-    { match: { pathname: "/about", context: { locale: "fr" } } },
+    { match: { pathname: "/about", context: { locale: "es" } } },
   );
-  assert.equal(plain.links[0].href, "https://pixel2tech.com/fr/about");
+  assert.equal(plain.links[0].href, "https://pixel2tech.com/es/about");
   // English heads pass through untouched.
   const english = {
     meta: [],
