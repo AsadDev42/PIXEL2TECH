@@ -30,6 +30,42 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "amazon-ads-cost",
+    title: "Amazon Ads Cost: CPC, ACoS & Management Fees by Ad Type (2026)",
+    excerpt:
+      "Amazon ads cost in 2026 averages $1.22 a click at a 29.6% ACoS, with Sponsored Products typically $0.80–$1.30 a click and agency management adding 10–20% of ad spend.",
+    tag: "Marketing",
+    date: "December 22, 2026",
+    time: "4:00 pm",
+    author: "Asad Farooq",
+    img: stock("1566576721346-d4a3b4eaeb55"),
+    imgAlt: "Courier carrying cardboard delivery boxes for online orders",
+    related: [
+      "ecommerce-website-cost",
+      "google-ads-management-cost",
+      "facebook-ads-management-cost",
+      "digital-marketing-cost",
+    ],
+  },
+  {
+    slug: "pinterest-ads-cost",
+    title: "Pinterest Ads Cost: CPC, CPM & Cost Per Sale Benchmarks (2026)",
+    excerpt:
+      "Pinterest ads cost in 2026 typically runs $0.50–$1.50 per click (about $0.83 on average), $2–$10 per 1,000 impressions, and about $7–$10 per sale for many online stores.",
+    tag: "Marketing",
+    date: "December 22, 2026",
+    time: "4:00 pm",
+    author: "Asad Farooq",
+    img: stock("1611926653458-682f115fbc65"),
+    imgAlt: "Pinterest app open on a smartphone for visual shopping",
+    related: [
+      "facebook-ads-management-cost",
+      "tiktok-ads-cost",
+      "social-media-management-cost",
+      "digital-marketing-cost",
+    ],
+  },
+  {
     slug: "local-seo-cost",
     title: "Local SEO Cost: Monthly Packages, Per-Location Prices & What Each Tier Buys (2026)",
     excerpt:
