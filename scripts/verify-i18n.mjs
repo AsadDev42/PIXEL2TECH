@@ -25,7 +25,7 @@ const inventory = JSON.parse(
 
 test("locales are valid, unique and only the served markets", () => {
   const codes = i18n.LOCALES.map((locale) => locale.code);
-  assert.deepEqual(codes, ["en", "es", "de", "nl", "ru", "ar"]);
+  assert.deepEqual(codes, ["en", "es", "de", "fr", "it", "nl", "ja", "zh-HK", "ru", "ar"]);
   assert.equal(new Set(i18n.LOCALES.map((locale) => locale.segment)).size, codes.length);
   for (const locale of i18n.LOCALES) {
     assert.equal(Intl.getCanonicalLocales(locale.code)[0], locale.code);
@@ -123,7 +123,17 @@ test("removed translations stay unpublished and point to English", () => {
   };
   for (const [from, to] of Object.entries(cases))
     assert.equal(legacy.removedTranslationTarget(from), to, from);
-  for (const path of ["/blog/seo-cost", "/de/services", "/en/watch/x/y", "/watch/x/y"])
+  for (const path of [
+    "/blog/seo-cost",
+    "/de/services",
+    "/en/watch/x/y",
+    "/watch/x/y",
+    // Kept posts in retired languages are live (owner decision 2026-12-23).
+    "/fr/blog/snapchat-ads-cost",
+    "/ja/blog/reddit-ads-cost",
+    "/zh-hk/blog/snapchat-ads-cost",
+    "/it/blog/reddit-ads-cost",
+  ])
     assert.equal(legacy.removedTranslationTarget(path), null, path);
 });
 
