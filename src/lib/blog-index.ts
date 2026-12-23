@@ -29,6 +29,42 @@ import { isHiddenProfile } from "@/lib/team";
  */
 const POSTS = [
   {
+    slug: "snapchat-ads-cost",
+    title: "Snapchat Ads Cost: CPC, CPM & Cost Per Result Benchmarks (2026)",
+    excerpt:
+      "Snapchat ads cost in 2026 starts at $5 a day, with median CPMs of $5.84 for awareness and $27.10 for conversions, a median $0.84 cost per click, and about $23.40 per first purchase for many direct-to-consumer stores.",
+    tag: "Marketing",
+    date: "December 23, 2026",
+    time: "4:00 pm",
+    author: "Asad Farooq",
+    img: stock("1511707171634-5f897ff02aa9"),
+    imgAlt: "Smartphone in hand showing a social app feed",
+    related: [
+      "tiktok-ads-cost",
+      "pinterest-ads-cost",
+      "facebook-ads-management-cost",
+      "social-media-management-cost",
+    ],
+  },
+  {
+    slug: "reddit-ads-cost",
+    title: "Reddit Ads Cost: CPC, CPM & Cost Per Lead Benchmarks (2026)",
+    excerpt:
+      "Reddit ads cost in 2026 typically runs $0.50–$3.50 per click (median about $1.25), $3–$12 per 1,000 impressions (median about $6.50), and about $15–$150 per lead.",
+    tag: "Marketing",
+    date: "December 23, 2026",
+    time: "4:00 pm",
+    author: "Asad Farooq",
+    img: stock("1551650975-87deedd944c3"),
+    imgAlt: "Mobile app screens on a desk for planning a social ads campaign",
+    related: [
+      "linkedin-ads-cost",
+      "facebook-ads-management-cost",
+      "tiktok-ads-cost",
+      "social-media-management-cost",
+    ],
+  },
+  {
     slug: "amazon-ads-cost",
     title: "Amazon Ads Cost: CPC, ACoS & Management Fees by Ad Type (2026)",
     excerpt:
