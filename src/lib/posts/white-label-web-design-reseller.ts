@@ -47,7 +47,7 @@ const post = {
   ],
   internalLinks: [
     { label: "White label web development for agencies", to: "/white-label-web-development" },
-    { label: "Everything we do for agencies", to: "/for-agencies" },
+    { label: "Everything we do for agencies", to: "/white-label-agency" },
     { label: "Website development services", to: "/services/website-development" },
     {
       label: "White-Label Shopify Development: A Guide for Agencies",
@@ -214,7 +214,7 @@ const post = {
       body: [
         "Pixel2Tech is a creative and web studio based in Lahore, Pakistan, working with clients worldwide, including the US, UK, Canada and EU. Through our [white label web development service](/white-label-web-development), we build Shopify stores, WordPress and WooCommerce sites, and custom and Next.js builds for agencies, and most agency projects start from an approved design, such as Figma files. Each project gets a fixed quote in writing after we review the brief, designs and functionality, and changes outside the agreed scope are quoted before we start them.",
         "By default, your team runs client calls and approvals, and we work through your project manager on the update schedule you set. If you need an NDA before sharing files, send it with the brief. Our portfolio labels agency partner projects as agency partner work, so it never suggests the brand hired us directly.",
-        "For more on how we work with agency teams, see [everything we do for agencies](/for-agencies). If you resell Shopify builds, read [White-Label Shopify Development: A Guide for Agencies](/blog/white-label-shopify-development-for-agencies), and for design, social and video capacity, read [White Label Ad Creative for Agencies: How to Outsource Safely](/blog/white-label-creative-for-agencies). When you have a project ready, [send us the brief](/contact).",
+        "For more on how we work with agency teams, see [everything we do for agencies](/white-label-agency). If you resell Shopify builds, read [White-Label Shopify Development: A Guide for Agencies](/blog/white-label-shopify-development-for-agencies), and for design, social and video capacity, read [White Label Ad Creative for Agencies: How to Outsource Safely](/blog/white-label-creative-for-agencies). When you have a project ready, [send us the brief](/contact).",
       ],
     },
   ],

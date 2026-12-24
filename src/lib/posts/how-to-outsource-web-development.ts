@@ -234,7 +234,7 @@ const post: PostBody = {
     {
       heading: "Where Pixel2Tech fits",
       body: [
-        "We are an in-house studio that builds marketing sites, Shopify and WordPress stores and custom platforms for clients in the US, UK, Canada and the EU. We send a fixed written quote after a free scoping call, agree overlap hours upfront, and set every account up in your name. See our [website development service](/services/website-development) and [how our quotes work](/pricing). Agencies can read about white-label production on our [page for agencies](/for-agencies). The checklists above work on any vendor, including us.",
+        "We are an in-house studio that builds marketing sites, Shopify and WordPress stores and custom platforms for clients in the US, UK, Canada and the EU. We send a fixed written quote after a free scoping call, agree overlap hours upfront, and set every account up in your name. See our [website development service](/services/website-development) and [how our quotes work](/pricing). Agencies can read about white-label production on our [page for agencies](/white-label-agency). The checklists above work on any vendor, including us.",
       ],
     },
   ],
@@ -302,7 +302,7 @@ const post: PostBody = {
     { label: "Website ownership checklist", to: "/blog/website-ownership-checklist" },
     { label: "Website development service", to: "/services/website-development" },
     { label: "White-label web development", to: "/white-label-web-development" },
-    { label: "Pixel2Tech for agencies", to: "/for-agencies" },
+    { label: "Pixel2Tech for agencies", to: "/white-label-agency" },
   ],
   cta: {
     title: "Get a development quote you can compare line by line",

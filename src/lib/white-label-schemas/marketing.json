@@ -1,0 +1,209 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/white-label-marketing#webpage",
+      "url": "https://pixel2tech.com/white-label-marketing",
+      "name": "White Label Marketing Agency for Agencies | Pixel2Tech",
+      "headline": "White Label Marketing Partner for Agencies",
+      "description": "White label marketing services for agencies: social media, PPC, Meta ads, email and content, with reports under your brand. NDA first. Get a quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/white-label-marketing#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/white-label-marketing#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/white-label-marketing#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "White Label Agency",
+          "item": "https://pixel2tech.com/white-label-agency"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "White Label Marketing",
+          "item": "https://pixel2tech.com/white-label-marketing"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/white-label-marketing#service",
+      "name": "White label marketing services",
+      "serviceType": "White label marketing services",
+      "description": "White label marketing services for agencies: social media management, PPC and Google Ads management, Facebook and Instagram ads, email marketing, content marketing and SEO, with white label reports under the agency's brand.",
+      "url": "https://pixel2tech.com/white-label-marketing",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Digital, design and marketing agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "White label marketing services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label social media management"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label PPC and Google Ads management"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label Facebook ads"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label email marketing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label content marketing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label SEO",
+              "url": "https://pixel2tech.com/white-label-seo"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/white-label-marketing#faq",
+      "url": "https://pixel2tech.com/white-label-marketing",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/white-label-marketing#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a white label marketing agency do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A white label marketing agency runs marketing work, such as social media, ads, email or SEO, that another agency sells to clients under its own brand. The client only deals with the agency they hired."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does white label marketing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the channels, the number of clients and the monthly deliverables. We send a fixed monthly quote at partner rates, and ad spend stays separate from our fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide white label reports?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every month you get a report on your agency's letterhead, ready to send to your client."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you talk to our clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We work only through your team. If you want us on a client call, we join as part of your agency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ad platforms do you manage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Ads and Meta ads for Facebook and Instagram, plus email platforms such as Klaviyo, Mailchimp and MailerLite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sign an NDA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We sign your NDA, or send ours, before you share client details or account access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the ad accounts and data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You or your client do. We work inside your accounts, so access and data stay with you if the partnership ends."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with one client account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Most agencies start with one client, then move more accounts across once they're happy with the results and reporting."
+          }
+        }
+      ]
+    }
+  ]
+}

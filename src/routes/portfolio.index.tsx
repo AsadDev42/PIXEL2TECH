@@ -25,11 +25,17 @@ const TITLE = "Portfolio and case studies | Pixel2Tech";
 const DESCRIPTION =
   "Client work from Pixel2Tech: brand identities, websites, social media creative, video and custom platforms, with case studies for each project.";
 
-/** `?category=design` filters the grid; anything else shows every project. */
-type PortfolioSearch = { category?: CategorySlug };
+/**
+ * `?category=design` filters the grid and `?work=agency-partner` shows the
+ * white label projects; anything else shows every project.
+ */
+type PortfolioSearch = { category?: CategorySlug; work?: "agency-partner" };
+
+const PARTNER_ITEMS = ALL_ITEMS.filter((item) => item.whiteLabel);
 
 export const Route = createFileRoute("/portfolio/")({
   validateSearch: (search: Record<string, unknown>): PortfolioSearch => {
+    if (search.work === "agency-partner") return { work: "agency-partner" };
     const category = categoryFromSlug(search.category);
     return category ? { category: categorySlug(category) } : {};
   },
@@ -168,9 +174,46 @@ const TRUST_STATS = [
   { value: STATS.years, label: `Years in business, since ${STATS.foundingYear}` },
 ];
 
+function PartnerProjects() {
+  return (
+    <ul className="mt-6 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+      {PARTNER_ITEMS.map((item, index) => (
+        <li key={item.slug} className="min-w-0">
+          <Link
+            to="/portfolio/$slug"
+            params={{ slug: item.slug }}
+            onClick={() =>
+              trackEvent("portfolio_project_opened", { slug: item.slug, title: item.title })
+            }
+            className="group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-background transition hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          >
+            <div className="aspect-[4/3] overflow-hidden bg-muted">
+              <MediaImage
+                src={item.store?.desktop[0] ?? item.img}
+                alt={`${item.title}, agency partner work`}
+                loading={index < 3 ? "eager" : "lazy"}
+                decoding="async"
+                className="h-full w-full object-cover object-top"
+              />
+            </div>
+            <div className="p-6">
+              <p className="text-xs uppercase tracking-widest text-muted-foreground">
+                {item.subcategory}
+              </p>
+              <h3 className="mt-2 text-lg font-semibold leading-snug">{item.title}</h3>
+            </div>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function PortfolioPage() {
-  const { category } = Route.useSearch();
+  const { category, work } = Route.useSearch();
+  const partner = work === "agency-partner";
   const active = categoryFromSlug(category);
+  const everything = !active && !partner;
   const shown = active ? ALL_ITEMS.filter((i) => i.category === active).length : ALL_ITEMS.length;
 
   return (
@@ -202,7 +245,7 @@ function PortfolioPage() {
           <nav aria-label="Filter projects by practice">
             <ul className="flex flex-wrap gap-2">
               {FILTERS.map((f) => {
-                const isActive = f.slug === category;
+                const isActive = !partner && f.slug === category;
                 return (
                   <li key={f.label}>
                     <Link
@@ -226,31 +269,48 @@ function PortfolioPage() {
                   </li>
                 );
               })}
+              {partner && (
+                <li>
+                  <span
+                    aria-current="page"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-full border border-foreground bg-foreground px-4 text-sm font-semibold text-background"
+                  >
+                    Agency partner work
+                    <span className="text-xs font-medium tabular-nums opacity-70">
+                      {PARTNER_ITEMS.length}
+                    </span>
+                  </span>
+                </li>
+              )}
             </ul>
           </nav>
           <p aria-live="polite" className="mt-4 text-sm text-muted-foreground">
-            {active === "Video Editing"
-              ? `Explore all ${shown} video collections`
-              : active
-                ? `Showing ${shown} ${active} projects`
-                : `Showing all ${shown} projects`}
+            {partner
+              ? `Showing ${PARTNER_ITEMS.length} agency partner projects`
+              : active === "Video Editing"
+                ? `Explore all ${shown} video collections`
+                : active
+                  ? `Showing ${shown} ${active} projects`
+                  : `Showing all ${shown} projects`}
           </p>
 
-          {(!active || active === "Video Editing") && (
+          {partner && <PartnerProjects />}
+
+          {(everything || active === "Video Editing") && (
             <PortfolioVideoCollections featuredOnly={!active} />
           )}
 
-          {(!active || active === "Websites") && <PortfolioWebsites featuredOnly={!active} />}
+          {(everything || active === "Websites") && <PortfolioWebsites featuredOnly={!active} />}
 
-          {(!active || active === "Ecom Stores") && (
+          {(everything || active === "Ecom Stores") && (
             <PortfolioWebsites kind="ecom-stores" featuredOnly={!active} />
           )}
 
-          {(!active || active === "Social Media & Ads") && (
+          {(everything || active === "Social Media & Ads") && (
             <PortfolioSocialCreatives featuredOnly={!active} />
           )}
 
-          {!active && (
+          {everything && (
             <h2 className="mt-16 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
               More of our work
             </h2>
@@ -262,6 +322,7 @@ function PortfolioPage() {
                 : "mt-6 grid items-start gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3"
             }
             hidden={
+              partner ||
               active === "Video Editing" ||
               active === "Websites" ||
               active === "Ecom Stores" ||
@@ -331,7 +392,7 @@ function PortfolioPage() {
         </div>
       </section>
 
-      {!active && <ProjectIndex />}
+      {everything && <ProjectIndex />}
 
       {/* Numbers */}
       <section

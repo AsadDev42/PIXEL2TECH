@@ -599,7 +599,7 @@ function ServicesPage() {
             ))}
           </ul>
           <Link
-            to="/for-agencies"
+            to="/white-label-agency"
             className="mt-6 inline-flex min-h-11 items-center gap-2 rounded text-sm font-medium text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             Bringing an agency brief? <ArrowRight size={16} aria-hidden="true" />

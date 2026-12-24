@@ -167,7 +167,7 @@ function WhiteLabelVideoEditing() {
               desc: "Shopify, WordPress and custom builds under your agency name.",
             },
             {
-              href: "/for-agencies",
+              href: "/white-label-agency",
               title: "Everything we do for agencies",
               desc: "Website, store, design and video production for agency teams.",
             },

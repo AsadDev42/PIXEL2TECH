@@ -84,7 +84,7 @@ const post: PostBody = {
       heading: "Which engagement model fits your design workload?",
       body: [
         "Choose the model based on how much work you have each month and how much art direction you can give. The model affects the result more than the vendor's location does.",
-        "Agencies that resell design under their own brand usually want a studio with backup designers, because a missed deadline lands on their client relationship. Our guide to [white-label creative for agencies](/blog/white-label-creative-for-agencies) covers that setup, and our [page for agencies](/for-agencies) explains how we work as a production partner.",
+        "Agencies that resell design under their own brand usually want a studio with backup designers, because a missed deadline lands on their client relationship. Our guide to [white-label creative for agencies](/blog/white-label-creative-for-agencies) covers that setup, and our [page for agencies](/white-label-agency) explains how we work as a production partner.",
       ],
       table: {
         caption: "Design outsourcing models compared",
@@ -352,7 +352,7 @@ const post: PostBody = {
     },
     { label: "White-label creative for agencies", to: "/blog/white-label-creative-for-agencies" },
     { label: "Branding and design service", to: "/services/branding-and-design" },
-    { label: "Pixel2Tech for agencies", to: "/for-agencies" },
+    { label: "Pixel2Tech for agencies", to: "/white-label-agency" },
   ],
   cta: {
     title: "Test an outsourced design team on one real brief",

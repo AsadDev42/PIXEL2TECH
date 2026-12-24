@@ -43,7 +43,7 @@ assert(
 
 const paths = [
   "/portfolio?category=video-editing",
-  "/for-agencies",
+  "/white-label-agency",
   "/industries",
   "/industries/beauty-and-ecommerce",
   "/industries/professional-services",

@@ -1,0 +1,209 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/white-label-design#webpage",
+      "url": "https://pixel2tech.com/white-label-design",
+      "name": "White Label Design Partner: Graphics & Video | Pixel2Tech",
+      "headline": "White Label Design Partner for Agencies: Graphics, Branding and Video",
+      "description": "White label design for agencies: social and ad creatives, branding, presentations, print and video editing, made to your client's brand. NDA first.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/white-label-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/white-label-design#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/white-label-design#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "White Label Agency",
+          "item": "https://pixel2tech.com/white-label-agency"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "White Label Design",
+          "item": "https://pixel2tech.com/white-label-design"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/white-label-design#service",
+      "name": "White label design services",
+      "serviceType": "White label graphic design",
+      "description": "White label design services for agencies: social media and ad creatives, branding and logo design, presentations and reports, print and packaging, illustration, and video editing and motion, delivered under the agency's brand with layered source files.",
+      "url": "https://pixel2tech.com/white-label-design",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Digital, design and marketing agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "White label design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social media and ad creatives"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Branding and logo design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Presentations and reports"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Print and packaging"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Illustration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label video editing and motion",
+              "url": "https://pixel2tech.com/white-label-video-editing"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/white-label-design#faq",
+      "url": "https://pixel2tech.com/white-label-design",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/white-label-design#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is white label graphic design?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "White label graphic design is when a partner creates designs that your agency delivers to clients under its own brand. Your client only sees your agency, while the partner does the design work in the background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does white label design work for agencies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You send the brief and brand files, we design to your client's guidelines, and you present the finished work as your own. We never contact your client."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sign an NDA before we share client details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We sign your NDA, or send ours, before you share client names or brand files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you follow our client's brand guidelines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We design from the guidelines you send and keep colours, fonts and layouts consistent across every piece."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this better than an unlimited design subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your work. Subscriptions suit small, simple requests. We suit agencies that need branding, presentations and video as well, from a team that knows their clients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which files do we get?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You get exports in every agreed size plus the layered source files, so your team can make edits without us."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you also handle video editing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our editors cut reels, ads, YouTube videos and motion graphics under your agency's name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which time zones do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We work with agencies in the US, UK and Europe, and agree update times and call windows that suit your time zone before the project starts."
+          }
+        }
+      ]
+    }
+  ]
+}

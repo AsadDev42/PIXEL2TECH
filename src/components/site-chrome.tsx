@@ -69,9 +69,12 @@ type StaticTo =
   | "/press"
   | "/pricing"
   | "/services"
-  | "/for-agencies"
+  | "/white-label-agency"
   | "/shopify-development-agency"
   | "/white-label-web-development"
+  | "/white-label-design"
+  | "/white-label-marketing"
+  | "/white-label-seo"
   | "/outsource-video-editing"
   | "/wedding-video-editing-services"
   | "/website-redesign-services"
@@ -192,10 +195,10 @@ const SERVICE_RAIL: readonly NavChild[] = [
   },
   {
     kind: "page",
-    label: "For agencies",
-    to: "/for-agencies",
+    label: "White label agency",
+    to: "/white-label-agency",
     icon: Handshake,
-    description: "White-label design, web and video",
+    description: "Design, web, marketing and SEO for agencies",
   },
   {
     kind: "page",
@@ -263,6 +266,47 @@ const NAV: readonly NavItem[] = [
     to: "/services",
     mega: true,
     children: [...SERVICE_MENU_GROUPS.flatMap((g) => g.entries), ...SERVICE_RAIL],
+  },
+  {
+    label: "White label",
+    to: "/white-label-agency",
+    children: [
+      {
+        kind: "page",
+        label: "White label agency",
+        to: "/white-label-agency",
+        icon: Handshake,
+        description: "Everything we deliver under your name",
+      },
+      {
+        kind: "page",
+        label: "White label web development",
+        to: "/white-label-web-development",
+        icon: Globe,
+        description: "Shopify, WordPress and custom builds",
+      },
+      {
+        kind: "page",
+        label: "White label design",
+        to: "/white-label-design",
+        icon: Palette,
+        description: "Graphics, branding and video",
+      },
+      {
+        kind: "page",
+        label: "White label marketing",
+        to: "/white-label-marketing",
+        icon: Megaphone,
+        description: "Social, paid ads, email and content",
+      },
+      {
+        kind: "page",
+        label: "White label SEO",
+        to: "/white-label-seo",
+        icon: Search,
+        description: "Part of white label marketing",
+      },
+    ],
   },
   {
     label: "Portfolio",
@@ -795,7 +839,13 @@ export function SiteNav() {
   const [open, setOpen] = useState(false);
   const [bookingOpen, setBookingOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
-  const activeGroup = NAV.find((n) => n.children && isGroupActive(pathname, n))?.label ?? null;
+  // A menu's own page wins over a menu that only lists it (the Services rail
+  // also links to the white label agency page).
+  const activeGroup =
+    (
+      NAV.find((n) => n.children && n.to === pathname) ??
+      NAV.find((n) => n.children && isGroupActive(pathname, n))
+    )?.label ?? null;
   const [mobileGroup, setMobileGroup] = useState<string | null>(activeGroup);
 
   // Close menu on route change; keep the current page's group expanded in the drawer.
@@ -1163,9 +1213,12 @@ const FOOTER_NAV: { title: string; links: FooterLink[] }[] = [
   {
     title: "Solutions",
     links: [
-      { label: "For agencies", to: "/for-agencies" },
+      { label: "White label agency", to: "/white-label-agency" },
+      { label: "White label web development", to: "/white-label-web-development" },
+      { label: "White label design", to: "/white-label-design" },
+      { label: "White label marketing", to: "/white-label-marketing" },
+      { label: "White label SEO", to: "/white-label-seo" },
       { label: "Shopify development", to: "/shopify-development-agency" },
-      { label: "White label development", to: "/white-label-web-development" },
       { label: "Outsource video editing", to: "/outsource-video-editing" },
       { label: "Wedding video editing", to: "/wedding-video-editing-services" },
       { label: "Website redesign", to: "/website-redesign-services" },

@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/white-label-agency#webpage",
+      "url": "https://pixel2tech.com/white-label-agency",
+      "name": "White Label Agency in Pakistan for Agencies | Pixel2Tech",
+      "headline": "White Label Agency in Pakistan for Agencies in the US, UK and Europe",
+      "description": "White label agency in Pakistan for US, UK and European agencies. Design, development, marketing and SEO under your name, with an NDA first. Get a quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/white-label-agency#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/white-label-agency#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/white-label-agency#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "White Label Agency",
+          "item": "https://pixel2tech.com/white-label-agency"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/white-label-agency#service",
+      "name": "White label agency services",
+      "serviceType": "White label agency services",
+      "description": "White label agency in Pakistan delivering web development, design, marketing and SEO that agencies in the US, UK and Europe sell under their own brand, with an NDA, unbranded files and one point of contact.",
+      "url": "https://pixel2tech.com/white-label-agency",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Digital, design and marketing agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "White label agency services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label web development",
+              "url": "https://pixel2tech.com/white-label-web-development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label design",
+              "url": "https://pixel2tech.com/white-label-design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label marketing",
+              "url": "https://pixel2tech.com/white-label-marketing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label SEO",
+              "url": "https://pixel2tech.com/white-label-seo"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/white-label-agency#faq",
+      "url": "https://pixel2tech.com/white-label-agency",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/white-label-agency#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a white label agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A white label agency does design, development or marketing work that another agency sells to its own clients under its own brand. The client only ever sees the agency they hired."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does white label mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "White label means one company makes a product or service and another company sells it under its own name. In agency work, it means we do the work and you deliver it as yours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between white label and private label?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "White label is a ready service or product that several sellers can rebrand. Private label is made only for one seller. In agency work, white label services are produced to your brief and delivered only under your brand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sign an NDA before we share client details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We sign your NDA, or send ours, before you share client names, files or logins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will our clients know you are involved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Files, links and reports carry your brand, and we never contact your clients unless you ask us to join a call as part of your team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a small project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Most agencies start with one scoped project, then move to regular work once they've seen our quality and process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which time zones do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We work with agencies in the US, UK and Europe, and agree update times and call windows that suit your time zone before the project starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you price white label work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every project gets a fixed quote at partner rates after we review the brief, or a monthly plan for regular work. You know the cost before you quote your client."
+          }
+        }
+      ]
+    }
+  ]
+}

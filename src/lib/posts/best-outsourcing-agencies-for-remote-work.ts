@@ -136,7 +136,7 @@ const post = {
         {
           heading: "Pixel2Tech (this is us)",
           body: [
-            "[Pixel2Tech](/about) is a design and development studio in Lahore, Pakistan, working with clients in the US, UK, Gulf and Europe. Our in-house team handles [branding, websites, Shopify and WordPress stores, video editing and automation](/services). We quote a fixed price in writing after a free scoping call, and we also work white-label [for agencies](/for-agencies).",
+            "[Pixel2Tech](/about) is a design and development studio in Lahore, Pakistan, working with clients in the US, UK, Gulf and Europe. Our in-house team handles [branding, websites, Shopify and WordPress stores, video editing and automation](/services). We quote a fixed price in writing after a free scoping call, and we also work white-label [for agencies](/white-label-agency).",
             "We are a small studio, so we are the wrong choice if you need a large staffed team or round-the-clock support. For those, look at the larger companies above.",
           ],
         },

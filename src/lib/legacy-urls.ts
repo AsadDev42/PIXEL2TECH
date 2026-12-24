@@ -142,6 +142,9 @@ export const LEGACY_SITEMAPS = {
 const REDIRECT_MAP: Record<string, string> = {
   ...LEGACY_SITEMAPS,
 
+  // /for-agencies became /white-label-agency (December 2026).
+  "for-agencies": "/white-label-agency",
+
   // --- Home / retired theme demo pages ---
   home: "/",
   career: "/careers",
@@ -406,7 +409,11 @@ const LIVE_EXACT = new Set([
   "blog",
   "contact",
   "careers",
-  "for-agencies",
+  "white-label-agency",
+  "white-label-web-development",
+  "white-label-design",
+  "white-label-marketing",
+  "white-label-seo",
   "industries",
   "results",
   "press",

@@ -296,7 +296,7 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
     },
     faqHeading: "Ad creative design FAQs",
     faqLinks: {
-      5: [{ text: "extra design capacity for agencies", to: "/for-agencies" }],
+      5: [{ text: "extra design capacity for agencies", to: "/white-label-agency" }],
       6: [{ text: "free scoping call", to: "/contact" }],
     },
     ctaTitle: "Get a fixed quote for your ad creative design",
@@ -431,7 +431,7 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
         agencies: [
           {
             text: "a design team to produce social media design for client accounts",
-            to: "/for-agencies",
+            to: "/white-label-agency",
           },
         ],
       },
@@ -604,7 +604,7 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
           },
         ],
         agencies: [
-          { text: "presentation designers who can build client decks", to: "/for-agencies" },
+          { text: "presentation designers who can build client decks", to: "/white-label-agency" },
         ],
       },
     },

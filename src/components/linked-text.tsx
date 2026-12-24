@@ -10,7 +10,20 @@ export const TEXT_LINK =
 export type InlineLink =
   | {
       text: string;
-      to: "/about" | "/contact" | "/for-agencies" | "/our-people" | "/pricing" | "/services";
+      to:
+        | "/about"
+        | "/contact"
+        | "/our-people"
+        | "/pricing"
+        | "/services"
+        | "/shopify-development-agency"
+        | "/terms-and-conditions"
+        | "/white-label-agency"
+        | "/white-label-web-development"
+        | "/white-label-design"
+        | "/white-label-marketing"
+        | "/white-label-seo"
+        | "/white-label-video-editing";
     }
   | { text: string; to: "/services/$slug"; params: { slug: string } }
   | { text: string; to: "/blog/$slug"; params: { slug: string } };

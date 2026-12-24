@@ -1,0 +1,214 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/white-label-seo#webpage",
+      "url": "https://pixel2tech.com/white-label-seo",
+      "name": "White Label SEO Services & Agency in Pakistan | Pixel2Tech",
+      "headline": "White Label SEO Services for Agencies in the US, UK and Europe",
+      "description": "White label SEO services for agencies: audits, technical SEO, content, link building and local SEO, with reports under your logo. NDA first. Get a quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/white-label-seo#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/white-label-seo#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/white-label-seo#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "White Label Agency",
+          "item": "https://pixel2tech.com/white-label-agency"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "White Label Marketing",
+          "item": "https://pixel2tech.com/white-label-marketing"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "White Label SEO",
+          "item": "https://pixel2tech.com/white-label-seo"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/white-label-seo#service",
+      "name": "White label SEO services",
+      "serviceType": "White label SEO services",
+      "description": "White label SEO services for agencies: SEO audits, on page and technical SEO, SEO content, white label link building, local SEO and monthly white label SEO reports under the agency's brand.",
+      "url": "https://pixel2tech.com/white-label-seo",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Digital, design and marketing agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "White label SEO services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label SEO audit"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "On page and technical SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "SEO content"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label link building"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label local SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label SEO reports"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/white-label-seo#faq",
+      "url": "https://pixel2tech.com/white-label-seo",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/white-label-seo#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is white label SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "White label SEO is SEO work done by a partner that your agency sells to clients under its own brand. The partner does the audits, fixes, content and links, and you deliver the results and reports as your own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does white label SEO work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You sell SEO to your client and share the site details with us. We do the monthly work and send you reports on your letterhead, and your client deals only with your agency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does white label SEO cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the size of the website, the competition and the monthly deliverables. We send a fixed monthly quote per client at partner rates, so you can add your margin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide white label SEO reports?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every month you get a report on your agency's letterhead with rankings, traffic, work done and next steps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you build backlinks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use outreach to relevant websites and list every link in your report. We don't use private blog networks or paid link schemes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sign an NDA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We sign your NDA, or send ours, before you share client details or account access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we resell your SEO under our brand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. That's how white label SEO works. You set your own price, and your client never sees our name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon do SEO results show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most websites start to show movement within three to six months, depending on competition and the site's history. We report progress every month, so your client sees the work from the start."
+          }
+        }
+      ]
+    }
+  ]
+}

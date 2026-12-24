@@ -1,8 +1,15 @@
 import { ChevronDown } from "lucide-react";
-import { LinkedText, type InlineLink } from "@/components/linked-text";
+import { LinkedText, TEXT_LINK, type InlineLink } from "@/components/linked-text";
+import { Link } from "@tanstack/react-router";
 
 /** `links` turn phrases of the answer into internal links; the plain `a` text stays the schema text. */
-export type FaqItem = { q: string; a: string; links?: readonly InlineLink[] };
+export type FaqItem = {
+  q: string;
+  a: string;
+  links?: readonly InlineLink[];
+  /** A further link under the answer, outside the schema text. */
+  more?: { label: string; to: string };
+};
 
 /**
  * Accessible FAQ list built on native <details>/<summary>: keyboard and screen
@@ -39,6 +46,13 @@ export function Faq({
           <p className="pb-5 pr-8 text-[15px] leading-relaxed text-muted-foreground">
             {item.links ? <LinkedText text={item.a} links={item.links} /> : item.a}
           </p>
+          {item.more && (
+            <p className="pb-5 text-[15px]">
+              <Link to={item.more.to} className={TEXT_LINK}>
+                {item.more.label}
+              </Link>
+            </p>
+          )}
         </details>
       ))}
     </div>

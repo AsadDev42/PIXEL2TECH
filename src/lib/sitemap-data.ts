@@ -101,8 +101,18 @@ export function pageEntries(): SitemapEntry[] {
         priority: "0.7",
         lastmod: latestLastmod(blogEntries()),
       },
-      // /for-agencies copy changed 2026-12-07 (wording cycle 1, live).
-      { path: "/for-agencies", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+      // The white label pages (copy in src/lib/white-label-pages.ts).
+      ...[
+        "/white-label-agency",
+        "/white-label-design",
+        "/white-label-marketing",
+        "/white-label-seo",
+      ].map((path) => ({
+        path,
+        lastmod: "2026-12-24",
+        changefreq: "monthly" as const,
+        priority: "0.8",
+      })),
       {
         path: "/shopify-development-agency",
         // Cluster links added 2026-12-07 (T-04 interlinking, live).
@@ -112,7 +122,7 @@ export function pageEntries(): SitemapEntry[] {
       },
       {
         path: "/white-label-web-development",
-        lastmod: "2026-11-21",
+        lastmod: "2026-12-24",
         changefreq: "monthly",
         priority: "0.8",
       },

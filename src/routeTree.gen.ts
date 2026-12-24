@@ -18,7 +18,6 @@ import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaviconDoticoRouteImport } from './routes/favicon[.]ico'
 import { Route as FeedDotxmlRouteImport } from './routes/feed[.]xml'
-import { Route as ForAgenciesRouteImport } from './routes/for-agencies'
 import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as HelpCenterRouteImport } from './routes/help-center'
 import { Route as ImagesSitemapDotxmlRouteImport } from './routes/images-sitemap[.]xml'
@@ -53,6 +52,10 @@ import { Route as UsamaFarooqRouteImport } from './routes/usama-farooq'
 import { Route as WebsiteRedesignServicesRouteImport } from './routes/website-redesign-services'
 import { Route as WeddingVideoEditingServicesRouteImport } from './routes/wedding-video-editing-services'
 import { Route as WhatsNewRouteImport } from './routes/whats-new'
+import { Route as WhiteLabelAgencyRouteImport } from './routes/white-label-agency'
+import { Route as WhiteLabelDesignRouteImport } from './routes/white-label-design'
+import { Route as WhiteLabelMarketingRouteImport } from './routes/white-label-marketing'
+import { Route as WhiteLabelSeoRouteImport } from './routes/white-label-seo'
 import { Route as WhiteLabelVideoEditingRouteImport } from './routes/white-label-video-editing'
 import { Route as WhiteLabelWebDevelopmentRouteImport } from './routes/white-label-web-development'
 import { Route as WpSitemapDotxmlRouteImport } from './routes/wp-sitemap[.]xml'
@@ -112,11 +115,6 @@ const FaviconDoticoRoute = FaviconDoticoRouteImport.update({
 const FeedDotxmlRoute = FeedDotxmlRouteImport.update({
   id: '/feed.xml',
   path: '/feed.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ForAgenciesRoute = ForAgenciesRouteImport.update({
-  id: '/for-agencies',
-  path: '/for-agencies',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GuidesRoute = GuidesRouteImport.update({
@@ -291,6 +289,26 @@ const WhatsNewRoute = WhatsNewRouteImport.update({
   path: '/whats-new',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WhiteLabelAgencyRoute = WhiteLabelAgencyRouteImport.update({
+  id: '/white-label-agency',
+  path: '/white-label-agency',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhiteLabelDesignRoute = WhiteLabelDesignRouteImport.update({
+  id: '/white-label-design',
+  path: '/white-label-design',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhiteLabelMarketingRoute = WhiteLabelMarketingRouteImport.update({
+  id: '/white-label-marketing',
+  path: '/white-label-marketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhiteLabelSeoRoute = WhiteLabelSeoRouteImport.update({
+  id: '/white-label-seo',
+  path: '/white-label-seo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WhiteLabelVideoEditingRoute = WhiteLabelVideoEditingRouteImport.update({
   id: '/white-label-video-editing',
   path: '/white-label-video-editing',
@@ -379,7 +397,6 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/favicon.ico': typeof FaviconDoticoRoute
   '/feed.xml': typeof FeedDotxmlRoute
-  '/for-agencies': typeof ForAgenciesRoute
   '/guides': typeof GuidesRoute
   '/help-center': typeof HelpCenterRoute
   '/images-sitemap.xml': typeof ImagesSitemapDotxmlRoute
@@ -414,6 +431,10 @@ export interface FileRoutesByFullPath {
   '/website-redesign-services': typeof WebsiteRedesignServicesRoute
   '/wedding-video-editing-services': typeof WeddingVideoEditingServicesRoute
   '/whats-new': typeof WhatsNewRoute
+  '/white-label-agency': typeof WhiteLabelAgencyRoute
+  '/white-label-design': typeof WhiteLabelDesignRoute
+  '/white-label-marketing': typeof WhiteLabelMarketingRoute
+  '/white-label-seo': typeof WhiteLabelSeoRoute
   '/white-label-video-editing': typeof WhiteLabelVideoEditingRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
@@ -440,7 +461,6 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/favicon.ico': typeof FaviconDoticoRoute
   '/feed.xml': typeof FeedDotxmlRoute
-  '/for-agencies': typeof ForAgenciesRoute
   '/guides': typeof GuidesRoute
   '/help-center': typeof HelpCenterRoute
   '/images-sitemap.xml': typeof ImagesSitemapDotxmlRoute
@@ -475,6 +495,10 @@ export interface FileRoutesByTo {
   '/website-redesign-services': typeof WebsiteRedesignServicesRoute
   '/wedding-video-editing-services': typeof WeddingVideoEditingServicesRoute
   '/whats-new': typeof WhatsNewRoute
+  '/white-label-agency': typeof WhiteLabelAgencyRoute
+  '/white-label-design': typeof WhiteLabelDesignRoute
+  '/white-label-marketing': typeof WhiteLabelMarketingRoute
+  '/white-label-seo': typeof WhiteLabelSeoRoute
   '/white-label-video-editing': typeof WhiteLabelVideoEditingRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
@@ -502,7 +526,6 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/favicon.ico': typeof FaviconDoticoRoute
   '/feed.xml': typeof FeedDotxmlRoute
-  '/for-agencies': typeof ForAgenciesRoute
   '/guides': typeof GuidesRoute
   '/help-center': typeof HelpCenterRoute
   '/images-sitemap.xml': typeof ImagesSitemapDotxmlRoute
@@ -537,6 +560,10 @@ export interface FileRoutesById {
   '/website-redesign-services': typeof WebsiteRedesignServicesRoute
   '/wedding-video-editing-services': typeof WeddingVideoEditingServicesRoute
   '/whats-new': typeof WhatsNewRoute
+  '/white-label-agency': typeof WhiteLabelAgencyRoute
+  '/white-label-design': typeof WhiteLabelDesignRoute
+  '/white-label-marketing': typeof WhiteLabelMarketingRoute
+  '/white-label-seo': typeof WhiteLabelSeoRoute
   '/white-label-video-editing': typeof WhiteLabelVideoEditingRoute
   '/white-label-web-development': typeof WhiteLabelWebDevelopmentRoute
   '/wp-sitemap.xml': typeof WpSitemapDotxmlRoute
@@ -565,7 +592,6 @@ export interface FileRouteTypes {
     | '/contact'
     | '/favicon.ico'
     | '/feed.xml'
-    | '/for-agencies'
     | '/guides'
     | '/help-center'
     | '/images-sitemap.xml'
@@ -600,6 +626,10 @@ export interface FileRouteTypes {
     | '/website-redesign-services'
     | '/wedding-video-editing-services'
     | '/whats-new'
+    | '/white-label-agency'
+    | '/white-label-design'
+    | '/white-label-marketing'
+    | '/white-label-seo'
     | '/white-label-video-editing'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
@@ -626,7 +656,6 @@ export interface FileRouteTypes {
     | '/contact'
     | '/favicon.ico'
     | '/feed.xml'
-    | '/for-agencies'
     | '/guides'
     | '/help-center'
     | '/images-sitemap.xml'
@@ -661,6 +690,10 @@ export interface FileRouteTypes {
     | '/website-redesign-services'
     | '/wedding-video-editing-services'
     | '/whats-new'
+    | '/white-label-agency'
+    | '/white-label-design'
+    | '/white-label-marketing'
+    | '/white-label-seo'
     | '/white-label-video-editing'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
@@ -687,7 +720,6 @@ export interface FileRouteTypes {
     | '/contact'
     | '/favicon.ico'
     | '/feed.xml'
-    | '/for-agencies'
     | '/guides'
     | '/help-center'
     | '/images-sitemap.xml'
@@ -722,6 +754,10 @@ export interface FileRouteTypes {
     | '/website-redesign-services'
     | '/wedding-video-editing-services'
     | '/whats-new'
+    | '/white-label-agency'
+    | '/white-label-design'
+    | '/white-label-marketing'
+    | '/white-label-seo'
     | '/white-label-video-editing'
     | '/white-label-web-development'
     | '/wp-sitemap.xml'
@@ -749,7 +785,6 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   FaviconDoticoRoute: typeof FaviconDoticoRoute
   FeedDotxmlRoute: typeof FeedDotxmlRoute
-  ForAgenciesRoute: typeof ForAgenciesRoute
   GuidesRoute: typeof GuidesRoute
   HelpCenterRoute: typeof HelpCenterRoute
   ImagesSitemapDotxmlRoute: typeof ImagesSitemapDotxmlRoute
@@ -784,6 +819,10 @@ export interface RootRouteChildren {
   WebsiteRedesignServicesRoute: typeof WebsiteRedesignServicesRoute
   WeddingVideoEditingServicesRoute: typeof WeddingVideoEditingServicesRoute
   WhatsNewRoute: typeof WhatsNewRoute
+  WhiteLabelAgencyRoute: typeof WhiteLabelAgencyRoute
+  WhiteLabelDesignRoute: typeof WhiteLabelDesignRoute
+  WhiteLabelMarketingRoute: typeof WhiteLabelMarketingRoute
+  WhiteLabelSeoRoute: typeof WhiteLabelSeoRoute
   WhiteLabelVideoEditingRoute: typeof WhiteLabelVideoEditingRoute
   WhiteLabelWebDevelopmentRoute: typeof WhiteLabelWebDevelopmentRoute
   WpSitemapDotxmlRoute: typeof WpSitemapDotxmlRoute
@@ -864,13 +903,6 @@ declare module '@tanstack/react-router' {
       path: '/feed.xml'
       fullPath: '/feed.xml'
       preLoaderRoute: typeof FeedDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/for-agencies': {
-      id: '/for-agencies'
-      path: '/for-agencies'
-      fullPath: '/for-agencies'
-      preLoaderRoute: typeof ForAgenciesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/guides': {
@@ -1111,6 +1143,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WhatsNewRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/white-label-agency': {
+      id: '/white-label-agency'
+      path: '/white-label-agency'
+      fullPath: '/white-label-agency'
+      preLoaderRoute: typeof WhiteLabelAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/white-label-design': {
+      id: '/white-label-design'
+      path: '/white-label-design'
+      fullPath: '/white-label-design'
+      preLoaderRoute: typeof WhiteLabelDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/white-label-marketing': {
+      id: '/white-label-marketing'
+      path: '/white-label-marketing'
+      fullPath: '/white-label-marketing'
+      preLoaderRoute: typeof WhiteLabelMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/white-label-seo': {
+      id: '/white-label-seo'
+      path: '/white-label-seo'
+      fullPath: '/white-label-seo'
+      preLoaderRoute: typeof WhiteLabelSeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/white-label-video-editing': {
       id: '/white-label-video-editing'
       path: '/white-label-video-editing'
@@ -1229,7 +1289,6 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   FaviconDoticoRoute: FaviconDoticoRoute,
   FeedDotxmlRoute: FeedDotxmlRoute,
-  ForAgenciesRoute: ForAgenciesRoute,
   GuidesRoute: GuidesRoute,
   HelpCenterRoute: HelpCenterRoute,
   ImagesSitemapDotxmlRoute: ImagesSitemapDotxmlRoute,
@@ -1264,6 +1323,10 @@ const rootRouteChildren: RootRouteChildren = {
   WebsiteRedesignServicesRoute: WebsiteRedesignServicesRoute,
   WeddingVideoEditingServicesRoute: WeddingVideoEditingServicesRoute,
   WhatsNewRoute: WhatsNewRoute,
+  WhiteLabelAgencyRoute: WhiteLabelAgencyRoute,
+  WhiteLabelDesignRoute: WhiteLabelDesignRoute,
+  WhiteLabelMarketingRoute: WhiteLabelMarketingRoute,
+  WhiteLabelSeoRoute: WhiteLabelSeoRoute,
   WhiteLabelVideoEditingRoute: WhiteLabelVideoEditingRoute,
   WhiteLabelWebDevelopmentRoute: WhiteLabelWebDevelopmentRoute,
   WpSitemapDotxmlRoute: WpSitemapDotxmlRoute,

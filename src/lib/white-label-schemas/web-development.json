@@ -1,0 +1,208 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/white-label-web-development#webpage",
+      "url": "https://pixel2tech.com/white-label-web-development",
+      "name": "White Label Web Development Agency in Pakistan | Pixel2Tech",
+      "headline": "White Label Web Development Partner for Agencies",
+      "description": "White label web development for agencies: Shopify, WordPress and custom builds from your designs, under your name. NDA first, 39 agency projects delivered.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/white-label-web-development#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/white-label-web-development#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/white-label-web-development#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "White Label Agency",
+          "item": "https://pixel2tech.com/white-label-agency"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "White Label Web Development",
+          "item": "https://pixel2tech.com/white-label-web-development"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/white-label-web-development#service",
+      "name": "White label web development",
+      "serviceType": "White label web development",
+      "description": "White label web development for agencies: Shopify stores, WordPress and WooCommerce sites, Figma to WordPress and Figma to Shopify builds, custom and Next.js websites, web apps and care plans, delivered under the agency's brand.",
+      "url": "https://pixel2tech.com/white-label-web-development",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Digital, design and marketing agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "White label web development",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label Shopify development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label WordPress development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Figma to WordPress and Figma to Shopify"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom and Next.js builds"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "White label web app development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Care plans and updates"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/white-label-web-development#faq",
+      "url": "https://pixel2tech.com/white-label-web-development",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/white-label-web-development#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is white label web development?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "White label web development is when a partner builds websites that your agency delivers to clients under its own brand. Your client deals only with you, while the partner handles the build in the background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does white label web development cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the platform, the number of page templates and the features. We send a fixed quote at partner rates after reviewing the brief, so you can add your margin before quoting your client."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sign an NDA before we share client details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We sign your NDA, or send ours, before you share designs, logins or client names."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build from our Figma designs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We build from approved Figma files and check every page against them on mobile and desktop before handover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which platforms do you build on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shopify, WordPress and WooCommerce, plus custom and Next.js builds when a project needs more than a theme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will we own the code and files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Code, files and access transfer to you once the project is paid in full, as described in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you contact our clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We work only through your team. If you want us on a client call, we join as part of your agency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we see work you have done for other agencies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our portfolio labels agency partner work, including Shopify stores for RSVLTS, NEOM Wellbeing, Bombas and New Era UK."
+          }
+        }
+      ]
+    }
+  ]
+}

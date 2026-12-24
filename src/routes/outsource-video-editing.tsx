@@ -207,7 +207,7 @@ function OutsourceVideoEditing() {
               desc: "Adding creative capacity under your agency's name.",
             },
             {
-              href: "/for-agencies",
+              href: "/white-label-agency",
               title: "Everything we do for agencies",
               desc: "Website, store, design and video production for agency teams.",
             },
