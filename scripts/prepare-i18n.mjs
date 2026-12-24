@@ -66,8 +66,8 @@ export async function prepareI18n() {
     const pagesDir = path.join(directory, "pages");
     const codes = await readdir(pagesDir).catch(() => []);
     for (const code of codes) {
-      // Retired languages publish kept posts only; the per-file policy check
-      // below filters everything else the blog pipeline adds.
+      // Retired languages may still receive files from the blog pipeline.
+      if (policy.RETIRED_LOCALE_SEGMENTS.includes(code.toLowerCase())) continue;
       const locale = i18n.LOCALES.find((item) => item.code === code && item.code !== "en");
       if (!locale) throw new Error(`Unknown translation locale folder: ${code}`);
       for (const file of await readdir(path.join(pagesDir, code))) {

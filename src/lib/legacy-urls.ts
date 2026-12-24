@@ -18,7 +18,7 @@
 
 import { getPostMeta } from "@/lib/blog-index";
 import { getLocale } from "@/lib/i18n";
-import { isPublishedTranslation, RETIRED_LOCALE_SEGMENTS } from "@/lib/i18n/policy";
+import { RETIRED_LOCALE_SEGMENTS } from "@/lib/i18n/policy";
 import { SERVICES, SITE, serviceAnchor } from "@/lib/site-config";
 import { SPECIALIST_PAGES } from "@/lib/specialist-services";
 
@@ -536,10 +536,6 @@ export function removedTranslationTarget(pathname: string): string | null {
   if (!retired && (segment === "en" || !getLocale(segment))) return null;
   // Exactly one leading slash: the target must never be protocol-relative.
   const path = rest.join("/").replace(/^\/+|\/+$/g, "");
-  // Kept posts in a retired language are live again (owner, 2026-12-23).
-  const locale = getLocale(segment);
-  if (retired && locale && isPublishedTranslation(locale.code, `/${path.toLowerCase()}`))
-    return null;
   const video = /^watch\/([^/]+)/i.exec(path);
   if (!video && !retired) return null;
   const english = video ? `/portfolio/${video[1]!.toLowerCase()}` : `/${path}`;

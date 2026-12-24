@@ -5,14 +5,11 @@
  * translation this file rejects, so a file the blog pipeline still adds never
  * goes live. The removed URLs 301 to English (src/start.ts).
  *
- * Owner decision 2026-12-23: new blog posts are published in every language
- * again ("jo English mein hai, uski baaki languages bhi kar do"), each with
- * its own per-language keyword research. That restores French, Italian,
- * Japanese and Chinese for those posts only; the clean-up's removal of the
- * old translated copies stays in force for everything else.
+ * Owner request 2026-12-24: French, Italian, Japanese and Chinese stay retired
+ * for new blog posts too. Do not add them back to locales.json.
  */
 
-/** Languages removed except for explicitly kept posts, as URL folder. */
+/** Languages removed completely, as their URL folder (lowercase). */
 export const RETIRED_LOCALE_SEGMENTS: readonly string[] = ["fr", "it", "ja", "zh-hk"];
 
 /** Translated blog posts that stay published, as "<locale code>/blog/<slug>". */
@@ -28,8 +25,8 @@ const KEPT_TRANSLATED_POSTS = new Set([
   "ru/blog/best-video-editing-companies-europe",
   "nl/blog/eu-trademark-check-before-logo",
   "es/blog/design-systems-for-small-teams",
-  // 2026-12-23 posts, published in all nine languages by owner decision.
-  ...["es", "de", "fr", "it", "nl", "ja", "zh-HK", "ru", "ar"].flatMap((code) => [
+  // 2026-12-23 posts. French, Italian, Japanese and Chinese stay retired.
+  ...["es", "de", "nl", "ru", "ar"].flatMap((code) => [
     `${code}/blog/snapchat-ads-cost`,
     `${code}/blog/reddit-ads-cost`,
   ]),
@@ -37,12 +34,11 @@ const KEPT_TRANSLATED_POSTS = new Set([
 
 /**
  * Video pages and portfolio projects are English only; blog posts are English
- * only except the kept list. Retired languages publish kept posts only.
- * Everything else may be translated.
+ * only except the kept list. Everything else may be translated.
  */
 export function isPublishedTranslation(code: string, sourcePath: string): boolean {
-  if (sourcePath.startsWith("/blog/")) return KEPT_TRANSLATED_POSTS.has(`${code}${sourcePath}`);
   if (RETIRED_LOCALE_SEGMENTS.includes(code.toLowerCase())) return false;
   if (sourcePath.startsWith("/watch/") || sourcePath.startsWith("/portfolio/")) return false;
+  if (sourcePath.startsWith("/blog/")) return KEPT_TRANSLATED_POSTS.has(`${code}${sourcePath}`);
   return true;
 }
