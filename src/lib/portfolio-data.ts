@@ -20,6 +20,7 @@ import { swishtagAssets } from "@/assets/swishtag-assets";
 import { bookCoverAssets } from "@/assets/book-cover-assets";
 import { SITE } from "@/lib/site-config";
 import videoHost from "@/lib/portfolio-video-host.json";
+import { BRAND_PROJECTS, type BrandProject } from "@/lib/brand-projects";
 
 export type VideoOrientation = "vertical" | "landscape";
 
@@ -63,6 +64,8 @@ export type PortfolioItem = {
    * instead of the subcategory mockup (used for large design collections).
    */
   showAllImages?: boolean;
+  /** Alt text for each of `images`, in the same order. */
+  imageAlts?: string[];
   /** Preserve landscape artwork in collection galleries. */
   galleryAspect?: "landscape";
   /** Self-hosted videos, shown as a video wall on the detail page. */
@@ -308,6 +311,23 @@ function storeItem(p: StoreProject): RawItem {
     img: storeCover(p),
     store: storeOf(p),
     whiteLabel: isWhiteLabel(p) || undefined,
+  };
+}
+
+function brandItem(p: BrandProject): RawItem {
+  const images = numbered(
+    p.slug,
+    p.boards.map((_, i) => i + 1),
+    "webp",
+  );
+  return {
+    slug: p.slug,
+    title: `${p.name} — brand identity`,
+    img: images[0]!,
+    images,
+    imageAlts: p.boards.map((board) => `${p.name} brand identity: ${board}`),
+    showAllImages: true,
+    galleryAspect: "landscape",
   };
 }
 
@@ -575,6 +595,7 @@ const RAW: RawWork = {
       },
     ],
     Branding: [
+      ...BRAND_PROJECTS.map(brandItem),
       {
         slug: "brand-identity-design-collection",
         title: "Brand identity design collection",

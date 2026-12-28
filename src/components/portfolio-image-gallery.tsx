@@ -5,10 +5,12 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 
 export function PortfolioImageGallery({
   images,
+  alts,
   title,
   itemLabel = "thumbnail",
 }: {
   images: string[];
+  alts?: string[];
   title: string;
   itemLabel?: string;
 }) {
@@ -45,7 +47,7 @@ export function PortfolioImageGallery({
             >
               <MediaImage
                 src={src}
-                alt={`${title}, design ${index + 1} of ${images.length}`}
+                alt={alts?.[index] ?? `${title}, design ${index + 1} of ${images.length}`}
                 loading={index < 4 ? "eager" : "lazy"}
                 decoding="async"
                 draggable={false}
@@ -96,7 +98,7 @@ export function PortfolioImageGallery({
               <MediaImage
                 key={images[active]}
                 src={images[active]}
-                alt={`${title}, design ${active + 1} of ${images.length}, enlarged`}
+                alt={`${alts?.[active] ?? `${title}, design ${active + 1} of ${images.length}`}, enlarged`}
                 className="max-h-[calc(100dvh-15rem)] w-full object-contain"
                 draggable={false}
               />

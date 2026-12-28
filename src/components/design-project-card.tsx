@@ -16,6 +16,8 @@ export function DesignProjectCard({
   const isThumbnail = item.subcategory === "Thumbnails";
   const isBook = item.slug === "book-cover-design-portfolio";
   const isLogo = item.slug === "logo-design-folio";
+  // One brand's boards are landscape, so their card is too.
+  const isBrandSet = item.subcategory === "Branding" && item.galleryAspect === "landscape";
   const label = isSocial
     ? "Social media design"
     : isBanner
@@ -46,7 +48,7 @@ export function DesignProjectCard({
     <>
       <div
         className={
-          isThumbnail
+          isThumbnail || isBrandSet
             ? "relative aspect-video overflow-hidden bg-muted"
             : isMenu
               ? "relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-muted p-8"

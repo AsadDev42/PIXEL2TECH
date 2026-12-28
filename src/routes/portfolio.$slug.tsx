@@ -420,6 +420,17 @@ function CategoryShowcase({ item, images }: { item: PortfolioItem; images: strin
     return <PortfolioImageGallery images={item.images} title={item.title} />;
   }
 
+  if (item.imageAlts && item.images?.length) {
+    return (
+      <PortfolioImageGallery
+        images={item.images}
+        alts={item.imageAlts}
+        title={item.title}
+        itemLabel="board"
+      />
+    );
+  }
+
   if (item.showAllImages && item.images?.length) {
     return <ImageCollection item={item} images={item.images} />;
   }

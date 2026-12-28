@@ -32,7 +32,7 @@ export const STATIC_LASTMOD: Record<string, string> = {
   "/saad": "2026-10-27",
   "/usama-farooq": "2026-11-15",
   "/services": "2026-11-13",
-  "/portfolio": "2026-11-09",
+  "/portfolio": "2026-12-28",
   "/contact": "2026-11-09",
   "/privacy-policy": PRIVACY_UPDATED.iso,
   "/terms-and-conditions": TERMS_UPDATED.iso,

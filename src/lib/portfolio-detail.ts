@@ -1,4 +1,5 @@
 import type { FaqItem } from "@/components/faq";
+import { BRAND_PROJECTS, listed } from "@/lib/brand-projects";
 import { AUTOMATION_PROJECTS, AUTOMATION_SUBCATEGORIES } from "@/lib/automation-projects";
 import { STORE_PROJECTS, isStore } from "@/lib/store-projects";
 import { pickFromBank, slugHash } from "@/lib/portfolio-copy";
@@ -1759,6 +1760,26 @@ const DETAIL_OVERRIDES: Record<string, ProjectDetail> = {
     relatedServices: ["Video Editing & Ads", "Social Media & Email"],
   },
 };
+
+for (const p of BRAND_PROJECTS) {
+  const collection = DETAIL_OVERRIDES["brand-identity-design-collection"]!;
+  DETAIL_OVERRIDES[p.slug] = {
+    ...collection,
+    process: [
+      { title: "Mark and wordmark", body: p.mark },
+      {
+        title: "Color and type",
+        body: `A palette of ${listed(p.colors)}, with ${listed(p.fonts)} for type.`,
+      },
+      {
+        title: "The brand in use",
+        body: `The identity is shown on ${listed(p.applications)}, so it can be judged where customers would meet it.`,
+      },
+    ],
+    technologies: ["Vector artwork", "Color and type systems", "Product and merchandise mockups"],
+    whyItMatters: p.need,
+  };
+}
 
 warnOnUnknownSlugs("portfolio-detail", Object.keys(DETAIL_OVERRIDES));
 

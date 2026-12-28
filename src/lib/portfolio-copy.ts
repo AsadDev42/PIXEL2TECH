@@ -1,3 +1,4 @@
+import { BRAND_PROJECTS, listed, type BrandProject } from "@/lib/brand-projects";
 import { bookCoverAssets } from "@/assets/book-cover-assets";
 import { AUTOMATION_PROJECTS, AUTOMATION_SUBCATEGORIES } from "@/lib/automation-projects";
 import { STORE_PROJECTS } from "@/lib/store-projects";
@@ -54,11 +55,37 @@ export function pickFromBank<T>(arr: readonly T[], seed: number, offset = 0): T 
   return arr[(seed + offset * 7919) % arr.length]!;
 }
 
+/** Copy for one brand identity set, built only from what its boards show. */
+function brandCopy(p: BrandProject): ProjectCopy {
+  return {
+    metaTitle: `${p.name} brand identity design | Pixel2Tech`,
+    metaDescription: `${p.name} brand identity for ${p.field}: logo, color palette, typography and mockups of the brand in use.`,
+    summary: `Logo, color, type and applications for ${p.field}.`,
+    overview: `A brand identity set for ${p.name}, ${p.field}. The boards cover the logo, the color palette, the typefaces and the identity applied to ${listed(p.applications)}.`,
+    challenge: p.need,
+    approach: `${p.mark} The palette is ${listed(p.colors)}, set in ${listed(p.fonts)}.`,
+    outcome:
+      "The set presents the identity as a whole: the mark, the palette, the typefaces and mockups of the brand in use.",
+    results: [
+      { label: "In this set", value: `${p.boards.length} identity boards` },
+      { label: "Typefaces", value: p.fonts.join(", ") },
+      { label: "Shown on", value: listed(p.applications) },
+    ],
+    deliverables: [
+      "Logo and wordmark",
+      "Color palette",
+      "Typography system",
+      "Application mockups",
+    ],
+  };
+}
+
 /**
  * Hand-written copy for real client projects. Keep claims to what we actually
  * delivered; add numbers only when the client has agreed to share them.
  */
 const COPY_OVERRIDES: Record<string, ProjectCopy> = {
+  ...Object.fromEntries(BRAND_PROJECTS.map((p) => [p.slug, brandCopy(p)])),
   "jacques-international-social-media-post-designs": {
     metaTitle: "Jacques International social media post designs | Pixel2Tech",
     metaDescription:
