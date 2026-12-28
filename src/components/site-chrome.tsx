@@ -6,42 +6,26 @@ import {
   ArrowRight,
   ArrowUp,
   ArrowUpRight,
-  BookOpen,
   Brain,
-  Building2,
   ChevronDown,
   Clapperboard,
-  ClipboardCheck,
   Cog,
-  Compass,
+  CornerDownRight,
   Globe,
   Handshake,
   Layers,
   LayoutGrid,
-  LifeBuoy,
-  ListChecks,
   Megaphone,
   Menu,
-  Newspaper,
   Palette,
   Receipt,
   Search,
-  ShieldCheck,
   ShoppingBag,
-  Sparkle,
-  Star,
-  TrendingUp,
-  UserPlus,
-  UserRound,
-  Users,
   X,
   type LucideIcon,
 } from "lucide-react";
 import { SERVICE_GROUPS, getAnyServicePage, serviceLabel } from "@/lib/specialist-services";
 import { useOpenStagger } from "@/lib/use-anime";
-import { getLatestPostSummaries } from "@/lib/blog-index";
-import officeStudioAsset from "@/assets/opt-office-studio-2-800.webp.asset.json";
-import klingAsset from "@/assets/kling-o1-800.webp.asset.json";
 import { BookCallButton } from "@/components/book-call-button";
 import logoAsset from "@/assets/pixel2tech-logo.png.asset.json";
 import logoDarkAsset from "@/assets/pixel2tech-logo-dark.png.asset.json";
@@ -102,51 +86,9 @@ type NavChild =
 type NavItem = {
   label: string;
   to: StaticTo;
-  /** The child that points at `to` is the group's overview link. */
+  /** Only Services has a menu: a full-width panel with the service families as columns. */
   children?: readonly NavChild[];
-  /** Two columns of sub-pages, with the group's other pages in a side rail. */
-  wide?: boolean;
-  /** Full-width panel with the service families as columns (Services only). */
-  mega?: boolean;
-  /** Picture cards beside the links, like the latest articles next to Resources. */
-  feature?: { title: string; cards: MenuCard[] | "latest-posts" };
 };
-
-type MenuCard = {
-  label: string;
-  desc: string;
-  to: StaticTo | `/services/${string}`;
-  img: string;
-  /** Descriptive alt text for the card image (Seobility: no empty alt). */
-  alt: string;
-};
-
-const ABOUT_CARDS: MenuCard[] = [
-  {
-    label: "Our creative team",
-    desc: "Meet the designers, developers and editors",
-    to: "/our-people",
-    img: officeStudioAsset.url,
-    alt: "Pixel2Tech designers and developers working at their desks",
-  },
-  {
-    label: "AI-powered creative",
-    desc: "AI images and video ads, checked by people",
-    to: "/services/ai-creative",
-    img: klingAsset.url,
-    alt: "AI video still generated with Kling O1",
-  },
-];
-
-function latestPostCards(): MenuCard[] {
-  return getLatestPostSummaries(2).map((p) => ({
-    label: p.title,
-    desc: p.tag,
-    to: `/blog/${p.slug}` as StaticTo,
-    img: p.img,
-    alt: p.imgAlt,
-  }));
-}
 
 const SERVICE_MENU: Record<(typeof SERVICES)[number], { icon: LucideIcon; description: string }> = {
   "Branding & Design": { icon: Palette, description: "Logo, color palette and brand guidelines" },
@@ -185,20 +127,54 @@ const SERVICE_MENU_GROUPS = SERVICE_GROUPS.map((g) => ({
   entries: g.items.map((i) => serviceMenuEntry(i.slug, i.label)),
 }));
 
-const SERVICE_RAIL: readonly NavChild[] = [
+/** White label sits inside Services: the main page first, then the pages under it. */
+const WHITE_LABEL_TITLE = "White label for agencies";
+const WHITE_LABEL_MENU: readonly NavChild[] = [
+  {
+    kind: "page",
+    label: "White label agency",
+    to: "/white-label-agency",
+    icon: Handshake,
+    description: "Everything we deliver under your name",
+  },
+  {
+    kind: "page",
+    label: "White label web development",
+    to: "/white-label-web-development",
+    icon: CornerDownRight,
+    description: "Shopify, WordPress and custom builds",
+  },
+  {
+    kind: "page",
+    label: "White label design",
+    to: "/white-label-design",
+    icon: CornerDownRight,
+    description: "Graphics, branding and video",
+  },
+  {
+    kind: "page",
+    label: "White label marketing",
+    to: "/white-label-marketing",
+    icon: CornerDownRight,
+    description: "Social, paid ads, email and content",
+  },
+  {
+    kind: "page",
+    label: "White label SEO",
+    to: "/white-label-seo",
+    icon: CornerDownRight,
+    description: "Part of white label marketing",
+  },
+];
+
+/** Closing links of the Services menu. */
+const SERVICE_END_LINKS: readonly NavChild[] = [
   {
     kind: "page",
     label: "All services",
     to: "/services",
     icon: LayoutGrid,
     description: "Every service on one page",
-  },
-  {
-    kind: "page",
-    label: "White label agency",
-    to: "/white-label-agency",
-    icon: Handshake,
-    description: "Design, web, marketing and SEO for agencies",
   },
   {
     kind: "page",
@@ -209,188 +185,27 @@ const SERVICE_RAIL: readonly NavChild[] = [
   },
 ];
 
-// Every page from the footer sits under the section it belongs to.
+/** The Services accordion in the mobile menu, in the same order as the desktop columns. */
+const SERVICE_DRAWER: { title?: string; nested?: boolean; links: readonly NavChild[] }[] = [
+  ...SERVICE_MENU_GROUPS.map((g) => ({ title: g.title, links: g.entries })),
+  { title: WHITE_LABEL_TITLE, nested: true, links: WHITE_LABEL_MENU },
+  { links: SERVICE_END_LINKS },
+];
+
+// Five items only. Every other page is linked from the Services menu or the footer.
 const NAV: readonly NavItem[] = [
   { label: "Home", to: "/" },
   {
-    label: "About",
-    to: "/about",
-    feature: { title: "Inside Pixel2Tech", cards: ABOUT_CARDS },
-    children: [
-      {
-        kind: "page",
-        label: "About us",
-        to: "/about",
-        icon: Users,
-        description: "Our team and way of working",
-      },
-      {
-        kind: "page",
-        label: "Our people",
-        to: "/our-people",
-        icon: UserRound,
-        description: "The designers, developers and editors",
-      },
-      {
-        kind: "page",
-        label: "Reviews",
-        to: "/reviews",
-        icon: Star,
-        description: "Clients on working with us, on video",
-      },
-      {
-        kind: "page",
-        label: "Trust center",
-        to: "/trust-center",
-        icon: ShieldCheck,
-        description: "Ownership, data and how we work",
-      },
-      {
-        kind: "page",
-        label: "Careers",
-        to: "/careers",
-        icon: UserPlus,
-        description: "Show us your work and apply",
-      },
-      {
-        kind: "page",
-        label: "Press and media kit",
-        to: "/press",
-        icon: Newspaper,
-        description: "Company overview and media contact",
-      },
-    ],
-  },
-  {
     label: "Services",
     to: "/services",
-    mega: true,
-    children: [...SERVICE_MENU_GROUPS.flatMap((g) => g.entries), ...SERVICE_RAIL],
-  },
-  {
-    label: "White label",
-    to: "/white-label-agency",
     children: [
-      {
-        kind: "page",
-        label: "White label agency",
-        to: "/white-label-agency",
-        icon: Handshake,
-        description: "Everything we deliver under your name",
-      },
-      {
-        kind: "page",
-        label: "White label web development",
-        to: "/white-label-web-development",
-        icon: Globe,
-        description: "Shopify, WordPress and custom builds",
-      },
-      {
-        kind: "page",
-        label: "White label design",
-        to: "/white-label-design",
-        icon: Palette,
-        description: "Graphics, branding and video",
-      },
-      {
-        kind: "page",
-        label: "White label marketing",
-        to: "/white-label-marketing",
-        icon: Megaphone,
-        description: "Social, paid ads, email and content",
-      },
-      {
-        kind: "page",
-        label: "White label SEO",
-        to: "/white-label-seo",
-        icon: Search,
-        description: "Part of white label marketing",
-      },
+      ...SERVICE_MENU_GROUPS.flatMap((g) => g.entries),
+      ...WHITE_LABEL_MENU,
+      ...SERVICE_END_LINKS,
     ],
   },
-  {
-    label: "Portfolio",
-    to: "/portfolio",
-    children: [
-      {
-        kind: "page",
-        label: "All work",
-        to: "/portfolio",
-        icon: LayoutGrid,
-        description: "Brand, web, social, video and software projects",
-      },
-      {
-        kind: "page",
-        label: "Customer stories",
-        to: "/results",
-        icon: TrendingUp,
-        description: "What changed after past projects",
-      },
-    ],
-  },
-  {
-    label: "Resources",
-    to: "/blog",
-    feature: { title: "Latest articles", cards: "latest-posts" },
-    children: [
-      {
-        kind: "page",
-        label: "Blog",
-        to: "/blog",
-        icon: BookOpen,
-        description: "Every article, newest first",
-      },
-      {
-        kind: "page",
-        label: "Guides",
-        to: "/guides",
-        icon: Compass,
-        description: "Buyer guides grouped by topic",
-      },
-      {
-        kind: "page",
-        label: "Playbooks",
-        to: "/playbooks",
-        icon: ListChecks,
-        description: "Checklists, briefs and routines",
-      },
-      {
-        kind: "page",
-        label: "Industries",
-        to: "/industries",
-        icon: Building2,
-        description: "The businesses we design and build for",
-      },
-      {
-        kind: "page",
-        label: "Pricing",
-        to: "/pricing",
-        icon: Receipt,
-        description: "How we scope and quote a project",
-      },
-      {
-        kind: "page",
-        label: "Free Shopify checklist",
-        to: "/resources/shopify-store-checklist",
-        icon: ClipboardCheck,
-        description: "See your store through a shopper's eyes",
-      },
-      {
-        kind: "page",
-        label: "What's new",
-        to: "/whats-new",
-        icon: Sparkle,
-        description: "New services, pages and articles",
-      },
-      {
-        kind: "page",
-        label: "Help center",
-        to: "/help-center",
-        icon: LifeBuoy,
-        description: "Answers about working with us",
-      },
-    ],
-  },
+  { label: "Portfolio", to: "/portfolio" },
+  { label: "About", to: "/about" },
   { label: "Contact", to: "/contact" },
 ];
 
@@ -411,11 +226,6 @@ function childPath(child: NavChild) {
 function isGroupActive(pathname: string, item: NavItem) {
   if (isActive(pathname, item.to)) return true;
   return item.children?.some((c) => isActive(pathname, childPath(c))) ?? false;
-}
-
-/** Sub-links of a group, without the overview link that repeats the group's own page. */
-function subLinks(item: NavItem) {
-  return (item.children ?? []).filter((c) => !(c.kind === "page" && c.to === item.to));
 }
 
 function ChildLink({
@@ -461,7 +271,7 @@ function ChildLink({
   );
 }
 
-/** Desktop dropdown: opens on mouse hover, keyboard focus or the chevron button. */
+/** The Services menu: opens on mouse hover, keyboard focus or the chevron button. */
 function NavDropdown({
   item,
   active,
@@ -472,7 +282,6 @@ function NavDropdown({
   item: NavItem;
   active: boolean;
   pathname: string;
-  /** Owned by the nav, so opening one menu always closes the others. */
   openMenu: string | null;
   setOpenMenu: React.Dispatch<React.SetStateAction<string | null>>;
 }) {
@@ -482,10 +291,6 @@ function NavDropdown({
   useOpenStagger(panelRef, open);
   const menuId = useId();
   const lastPointer = useRef("");
-  const children = item.children ?? [];
-  const overview = children.find((c) => c.kind === "page" && c.to === item.to);
-  const railLinks = item.wide ? children.filter((c) => c.kind === "page") : [];
-  const listLinks = item.wide ? children.filter((c) => c.kind !== "page") : children;
 
   const show = () => setOpenMenu(item.label);
   const hide = () => setOpenMenu((current) => (current === item.label ? null : current));
@@ -506,38 +311,6 @@ function NavDropdown({
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- hide only depends on the stable setter and label
   }, [open]);
-
-  const renderChild = (child: NavChild) => {
-    // The overview link only counts as current on the exact page, not its sub-pages.
-    const current =
-      child === overview ? pathname === item.to : isActive(pathname, childPath(child));
-    const Icon = child.icon;
-    return (
-      <ChildLink
-        child={child}
-        current={current}
-        className={`group/item flex items-center gap-3 rounded-2xl p-2 transition-colors hover:bg-muted focus-visible:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring ${
-          current ? "bg-muted" : ""
-        }`}
-      >
-        <span
-          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-colors ${
-            current
-              ? "bg-primary text-primary-foreground"
-              : "bg-primary/10 text-primary group-hover/item:bg-primary group-hover/item:text-primary-foreground"
-          }`}
-        >
-          <Icon className="h-5 w-5" aria-hidden="true" />
-        </span>
-        <span className="min-w-0">
-          <span className="block text-sm font-medium text-foreground">{child.label}</span>
-          <span className="mt-1 block text-xs font-normal leading-snug text-muted-foreground">
-            {child.description}
-          </span>
-        </span>
-      </ChildLink>
-    );
-  };
 
   const compactChild = (child: NavChild) => {
     const current = isActive(pathname, childPath(child));
@@ -576,121 +349,14 @@ function NavDropdown({
     </Link>
   );
 
-  if (item.mega) {
-    // AI and marketing share the third column, as both lists are short.
-    const [creative, production, ...rest] = SERVICE_MENU_GROUPS;
-    const columns = [[creative!], [production!], rest];
-    return (
-      <div
-        ref={ref}
-        // Static, so the panel below positions against the sticky header and spans its width.
-        className="static"
-        onPointerEnter={(e) => {
-          if (e.pointerType === "mouse") show();
-        }}
-        onPointerLeave={(e) => {
-          if (e.pointerType === "mouse") hide();
-        }}
-        onBlur={(e) => {
-          if (!e.currentTarget.contains(e.relatedTarget as Node | null)) hide();
-        }}
-      >
-        <div className="flex items-center gap-1">
-          <Link
-            to={item.to}
-            aria-current={pathname === item.to ? "page" : undefined}
-            className="relative whitespace-nowrap py-2 transition-colors hover:text-primary"
-          >
-            <span className={active ? "font-medium" : ""}>{item.label}</span>
-            {active && (
-              <span
-                aria-hidden="true"
-                className="absolute -bottom-1 left-0 h-[2px] w-full bg-foreground"
-              />
-            )}
-          </Link>
-          <button
-            type="button"
-            onPointerDown={(e) => {
-              lastPointer.current = e.pointerType;
-            }}
-            onClick={() => {
-              if (lastPointer.current === "mouse" || !open) show();
-              else hide();
-              lastPointer.current = "";
-            }}
-            aria-expanded={open}
-            aria-controls={menuId}
-            aria-label={`More ${item.label} pages`}
-            className="inline-flex h-8 w-5 items-center justify-center rounded-full text-muted-foreground transition hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-          >
-            <ChevronDown
-              className={`h-3.5 w-3.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
-              aria-hidden="true"
-            />
-          </button>
-        </div>
-
-        <div
-          id={menuId}
-          // The transparent top padding bridges the gap to the header edge, so hover holds.
-          className={`absolute inset-x-0 top-[calc(100%-1.25rem)] z-50 pt-5 transition-[opacity,transform] duration-200 ease-out motion-reduce:transition-none ${
-            open
-              ? "visible translate-y-0 opacity-100"
-              : "pointer-events-none invisible -translate-y-1 opacity-0"
-          }`}
-        >
-          <div className="border-b border-border bg-background shadow-[0_24px_60px_-20px_rgba(10,13,31,0.3)]">
-            <div
-              ref={panelRef}
-              className="mx-auto grid max-h-[calc(100dvh-6rem)] max-w-7xl grid-cols-[1fr_1fr_1fr_14rem] gap-6 overflow-y-auto px-10 py-8"
-            >
-              {columns.map((groups, i) => (
-                <div key={i} className="min-w-0 space-y-6">
-                  {groups.map((g) => (
-                    <div key={g.key}>
-                      {groupHeading(g)}
-                      <ul className="mt-3 grid gap-1">
-                        {g.entries.map((child) => (
-                          <li key={childPath(child)} data-stagger>
-                            {compactChild(child)}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              ))}
-              <div className="flex min-w-0 flex-col rounded-2xl bg-muted/50 p-2">
-                <ul className="grid gap-1">
-                  {SERVICE_RAIL.map((child) => (
-                    <li key={childPath(child)} data-stagger>
-                      {renderChild(child)}
-                    </li>
-                  ))}
-                </ul>
-                <div className="mt-auto p-2">
-                  <p className="text-sm font-medium text-foreground">Not sure where to start?</p>
-                  <Link
-                    to="/contact"
-                    className="mt-1 inline-flex min-h-11 items-center gap-1 rounded text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                  >
-                    Talk to us <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
+  // AI and marketing share the third column, as both lists are short.
+  const [creative, production, ...rest] = SERVICE_MENU_GROUPS;
+  const columns = [[creative!], [production!], rest];
   return (
     <div
       ref={ref}
-      className="relative"
-      // Touch taps also fire pointerenter; only a real mouse should open on hover.
+      // Static, so the panel below positions against the sticky header and spans its width.
+      className="static"
       onPointerEnter={(e) => {
         if (e.pointerType === "mouse") show();
       }}
@@ -721,7 +387,6 @@ function NavDropdown({
             lastPointer.current = e.pointerType;
           }}
           onClick={() => {
-            // Hover has already opened it for a mouse, so a click must not close it again.
             if (lastPointer.current === "mouse" || !open) show();
             else hide();
             lastPointer.current = "";
@@ -740,96 +405,63 @@ function NavDropdown({
 
       <div
         id={menuId}
-        className={`absolute left-1/2 top-full z-50 origin-top -translate-x-1/2 pt-4 transition duration-200 ease-out motion-reduce:transition-none ${
-          item.wide ? "w-[58rem]" : item.feature ? "w-[46rem]" : "w-[22rem]"
-        } ${
+        // The transparent top padding bridges the gap to the header edge, so hover holds.
+        className={`absolute inset-x-0 top-[calc(100%-1.25rem)] z-50 pt-5 transition-[opacity,transform] duration-200 ease-out motion-reduce:transition-none ${
           open
-            ? "visible translate-y-0 scale-100 opacity-100"
-            : "pointer-events-none invisible -translate-y-1 scale-[0.98] opacity-0"
+            ? "visible translate-y-0 opacity-100"
+            : "pointer-events-none invisible -translate-y-1 opacity-0"
         }`}
       >
-        <div
-          ref={panelRef}
-          className={`rounded-3xl border border-border bg-background p-2 shadow-[0_24px_60px_-20px_rgba(10,13,31,0.3)] ${
-            item.wide || item.feature ? "flex gap-2" : ""
-          }`}
-        >
-          <ul
-            className={
-              item.wide
-                ? "grid flex-1 grid-cols-2 gap-1"
-                : item.feature
-                  ? "grid w-72 shrink-0 content-start gap-1"
-                  : "grid gap-1"
-            }
+        <div className="border-b border-border bg-background shadow-[0_24px_60px_-20px_rgba(10,13,31,0.3)]">
+          <div
+            ref={panelRef}
+            className="mx-auto grid max-h-[calc(100dvh-6rem)] max-w-7xl grid-cols-[1fr_1fr_1fr_16rem] gap-6 overflow-y-auto px-10 py-8"
           >
-            {listLinks.map((child) => (
-              <li key={childPath(child)} data-stagger>
-                {renderChild(child)}
-              </li>
+            {columns.map((groups, i) => (
+              <div key={i} className="min-w-0 space-y-6">
+                {groups.map((g) => (
+                  <div key={g.key}>
+                    {groupHeading(g)}
+                    <ul className="mt-3 grid gap-1">
+                      {g.entries.map((child) => (
+                        <li key={childPath(child)} data-stagger>
+                          {compactChild(child)}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
             ))}
-          </ul>
-          {item.feature && <MenuFeature feature={item.feature} />}
-          {item.wide && (
-            <div className="flex w-64 shrink-0 flex-col rounded-2xl bg-muted/50 p-2">
-              <ul className="grid gap-1">
-                {railLinks.map((child) => (
-                  <li key={childPath(child)} data-stagger>
-                    {renderChild(child)}
+            <div className="min-w-0 self-start rounded-2xl bg-muted/50 p-3">
+              <p className="inline-flex min-h-10 items-center rounded-full bg-primary/10 px-4 text-sm font-medium text-primary">
+                {WHITE_LABEL_TITLE}
+              </p>
+              <ul className="mt-3 grid gap-1">
+                {WHITE_LABEL_MENU.map((child, i) => (
+                  <li key={childPath(child)} data-stagger className={i > 0 ? "pl-4" : undefined}>
+                    {compactChild(child)}
                   </li>
                 ))}
               </ul>
-              <div className="mt-auto p-2">
-                <p className="text-sm font-medium text-foreground">Not sure where to start?</p>
-                <Link
-                  to="/contact"
-                  className="mt-1 inline-flex min-h-11 items-center gap-1 rounded text-sm font-medium text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                >
-                  Talk to us <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              </div>
+              <ul className="mt-3 border-t border-border pt-2">
+                {SERVICE_END_LINKS.map((child) => (
+                  <li key={childPath(child)} data-stagger>
+                    <ChildLink
+                      child={child}
+                      current={pathname === childPath(child)}
+                      className="inline-flex min-h-11 items-center gap-2 rounded-xl px-2 text-sm font-semibold text-foreground transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      {child.label}
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </ChildLink>
+                  </li>
+                ))}
+              </ul>
             </div>
-          )}
+          </div>
         </div>
       </div>
-    </div>
-  );
-}
-
-/** Picture cards in a dropdown, beside its links. */
-function MenuFeature({ feature }: { feature: NonNullable<NavItem["feature"]> }) {
-  const cards = feature.cards === "latest-posts" ? latestPostCards() : feature.cards;
-  return (
-    <div className="min-w-0 flex-1 border-l border-border p-3">
-      <p className="px-1 text-xs font-medium text-muted-foreground">{feature.title}</p>
-      <ul className="mt-3 grid grid-cols-2 gap-3">
-        {cards.map((card) => (
-          <li key={card.to} data-stagger className="min-w-0">
-            <Link
-              to={card.to as StaticTo}
-              className="group block rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-            >
-              <span className="block aspect-[16/10] overflow-hidden rounded-xl bg-muted">
-                <MediaImage
-                  src={card.img}
-                  alt={card.alt}
-                  width={400}
-                  height={250}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-full w-full object-cover"
-                />
-              </span>
-              <span className="mt-3 block text-sm font-medium leading-snug text-foreground group-hover:text-primary">
-                {card.label}
-              </span>
-              <span className="mt-1 block text-xs leading-snug text-muted-foreground">
-                {card.desc}
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ul>
     </div>
   );
 }
@@ -839,13 +471,7 @@ export function SiteNav() {
   const [open, setOpen] = useState(false);
   const [bookingOpen, setBookingOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
-  // A menu's own page wins over a menu that only lists it (the Services rail
-  // also links to the white label agency page).
-  const activeGroup =
-    (
-      NAV.find((n) => n.children && n.to === pathname) ??
-      NAV.find((n) => n.children && isGroupActive(pathname, n))
-    )?.label ?? null;
+  const activeGroup = NAV.find((n) => n.children && isGroupActive(pathname, n))?.label ?? null;
   const [mobileGroup, setMobileGroup] = useState<string | null>(activeGroup);
 
   // Close menu on route change; keep the current page's group expanded in the drawer.
@@ -1074,49 +700,52 @@ export function SiteNav() {
                     }`}
                   >
                     <ul className="ml-4 flex flex-col gap-1 overflow-hidden border-l border-border pl-3">
-                      {subLinks(n).map((c, ci) => {
-                        const current = isActive(pathname, childPath(c));
-                        // In the services list, a family name heads the first entry of each family.
-                        const family = n.mega
-                          ? SERVICE_MENU_GROUPS.find(
-                              (g) => g.entries[0] && childPath(g.entries[0]) === childPath(c),
-                            )
-                          : undefined;
-                        const railStart =
-                          n.mega && c.kind === "page" && subLinks(n)[ci - 1]?.kind !== "page";
-                        return (
-                          <li key={childPath(c)}>
-                            {(family || railStart) && (
-                              <p className="px-3 pb-1 pt-4 text-xs font-medium text-muted-foreground">
-                                {family ? family.title : "More"}
-                              </p>
-                            )}
-                            <ChildLink
-                              child={c}
-                              current={current}
-                              className={`flex min-h-11 items-center justify-between rounded-xl px-3 text-base font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
-                                current
-                                  ? "bg-muted text-foreground"
-                                  : "text-foreground/70 active:bg-muted/60"
-                              }`}
+                      {SERVICE_DRAWER.flatMap((section) =>
+                        section.links.map((c, ci) => {
+                          const current =
+                            childPath(c) === n.to
+                              ? pathname === n.to
+                              : isActive(pathname, childPath(c));
+                          return (
+                            <li
+                              key={childPath(c)}
+                              className={section.nested && ci > 0 ? "pl-4" : undefined}
                             >
-                              <span className="flex min-w-0 items-center gap-3">
-                                <c.icon
-                                  className="h-4 w-4 shrink-0 text-primary"
-                                  aria-hidden="true"
-                                />
-                                {c.label}
-                              </span>
-                              {current && (
-                                <span
-                                  aria-hidden="true"
-                                  className="h-2 w-2 rounded-full bg-brand"
-                                />
-                              )}
-                            </ChildLink>
-                          </li>
-                        );
-                      })}
+                              {ci === 0 &&
+                                (section.title ? (
+                                  <p className="px-3 pb-1 pt-4 text-xs font-medium text-muted-foreground">
+                                    {section.title}
+                                  </p>
+                                ) : (
+                                  <span className="my-2 block h-px bg-border" aria-hidden="true" />
+                                ))}
+                              <ChildLink
+                                child={c}
+                                current={current}
+                                className={`flex min-h-11 items-center justify-between rounded-xl px-3 text-base font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
+                                  current
+                                    ? "bg-muted text-foreground"
+                                    : "text-foreground/70 active:bg-muted/60"
+                                }`}
+                              >
+                                <span className="flex min-w-0 items-center gap-3">
+                                  <c.icon
+                                    className="h-4 w-4 shrink-0 text-primary"
+                                    aria-hidden="true"
+                                  />
+                                  {c.label}
+                                </span>
+                                {current && (
+                                  <span
+                                    aria-hidden="true"
+                                    className="h-2 w-2 rounded-full bg-brand"
+                                  />
+                                )}
+                              </ChildLink>
+                            </li>
+                          );
+                        }),
+                      )}
                     </ul>
                   </div>
                 </div>
@@ -1187,14 +816,24 @@ const FOOTER_NAV: { title: string; links: FooterLink[] }[] = [
     ],
   },
   {
+    title: "White label",
+    links: [
+      { label: "White label agency", to: "/white-label-agency" },
+      { label: "White label web development", to: "/white-label-web-development" },
+      { label: "White label design", to: "/white-label-design" },
+      { label: "White label marketing", to: "/white-label-marketing" },
+      { label: "White label SEO", to: "/white-label-seo" },
+    ],
+  },
+  {
     title: "Company",
     links: [
       { label: "About us", to: "/about" },
-      { label: "Our work", to: "/portfolio" },
       { label: "Our people", to: "/our-people" },
       { label: "Reviews", to: "/reviews" },
-      { label: "Pricing", to: "/pricing" },
       { label: "Careers", to: "/careers" },
+      { label: "Press and media kit", to: "/press" },
+      { label: "Trust center", to: "/trust-center" },
       { label: "Contact", to: "/contact" },
     ],
   },
@@ -1203,21 +842,19 @@ const FOOTER_NAV: { title: string; links: FooterLink[] }[] = [
     links: [
       { label: "Blog", to: "/blog" },
       { label: "Guides", to: "/guides" },
+      { label: "Playbooks", to: "/playbooks" },
+      { label: "Industries", to: "/industries" },
+      { label: "Pricing", to: "/pricing" },
       { label: "Customer stories", to: "/results" },
-      { label: "Shopify checklist", to: "/resources/shopify-store-checklist" },
+      { label: "Free Shopify checklist", to: "/resources/shopify-store-checklist" },
+      { label: "What's new", to: "/whats-new" },
       { label: "Help center", to: "/help-center" },
-      { label: "Trust center", to: "/trust-center" },
       { label: "Company facts", to: "/llm-info" },
     ],
   },
   {
     title: "Solutions",
     links: [
-      { label: "White label agency", to: "/white-label-agency" },
-      { label: "White label web development", to: "/white-label-web-development" },
-      { label: "White label design", to: "/white-label-design" },
-      { label: "White label marketing", to: "/white-label-marketing" },
-      { label: "White label SEO", to: "/white-label-seo" },
       { label: "Shopify development", to: "/shopify-development-agency" },
       { label: "Outsource video editing", to: "/outsource-video-editing" },
       { label: "Wedding video editing", to: "/wedding-video-editing-services" },
@@ -1387,7 +1024,7 @@ export function SiteFooter() {
           </div>
           <nav
             aria-label="Footer navigation"
-            className="mt-8 grid items-start gap-3 sm:grid-cols-2 lg:grid-cols-4"
+            className="mt-8 grid items-start gap-3 sm:grid-cols-2 lg:grid-cols-5"
           >
             {FOOTER_NAV.map((column) => (
               <FooterNavColumn key={column.title} {...column} />
