@@ -1763,6 +1763,7 @@ const DETAIL_OVERRIDES: Record<string, ProjectDetail> = {
 
 for (const p of BRAND_PROJECTS) {
   const collection = DETAIL_OVERRIDES["brand-identity-design-collection"]!;
+  const inUse = p.applications.length > 0;
   DETAIL_OVERRIDES[p.slug] = {
     ...collection,
     process: [
@@ -1771,12 +1772,20 @@ for (const p of BRAND_PROJECTS) {
         title: "Color and type",
         body: `A palette of ${listed(p.colors)}, with ${listed(p.fonts)} for type.`,
       },
-      {
-        title: "The brand in use",
-        body: `The identity is shown on ${listed(p.applications)}, so it can be judged where customers would meet it.`,
-      },
+      ...(inUse
+        ? [
+            {
+              title: "The brand in use",
+              body: `The identity is shown on ${listed(p.applications)}, so it can be judged where customers would meet it.`,
+            },
+          ]
+        : []),
     ],
-    technologies: ["Vector artwork", "Color and type systems", "Product and merchandise mockups"],
+    technologies: [
+      "Vector artwork",
+      "Color and type systems",
+      ...(inUse ? ["Application mockups"] : []),
+    ],
     whyItMatters: p.need,
   };
 }

@@ -19,6 +19,11 @@ export type BrandProject = {
   applications: string[];
   /** One label per image, used as alt text. */
   boards: string[];
+  /**
+   * Image numbers kept off the site because their mockup carries a different logo from the
+   * identity boards. Remove a number once a corrected image replaces that file.
+   */
+  hidden?: number[];
 };
 
 export const BRAND_PROJECTS: BrandProject[] = [
@@ -135,11 +140,12 @@ export const BRAND_PROJECTS: BrandProject[] = [
     slug: "matt-designs-brand-identity",
     name: "Matt Designs",
     field: "a brand and graphic design studio",
-    need: "The studio's own identity has to feel friendly and bold, and repeat well as a pattern on merchandise.",
+    need: "The studio's own identity has to feel friendly and bold, and repeat well as a pattern.",
     mark: "A rounded double arch makes the M, and a semicircular bowl underneath makes the D.",
     colors: ["#0B215D", "#0062E3", "#1798FF", "#F4F7FC"],
     fonts: ["Nunito Rounded", "Outfit"],
-    applications: ["stickers and badges", "business cards", "headwear and apparel", "social posts"],
+    applications: ["stickers and badges", "social posts"],
+    hidden: [7, 8, 9, 10],
     boards: [
       "cover with the logo",
       "symbol anatomy",
@@ -163,7 +169,8 @@ export const BRAND_PROJECTS: BrandProject[] = [
     mark: "The letter a and a rising arrow are joined inside a geometric square.",
     colors: ["#0B2FD6", "#1D4BFF", "#090E1C", "#E6E8EE", "#FFFFFF"],
     fonts: ["Plus Jakarta Sans", "Space Grotesk"],
-    applications: ["app icons", "stationery", "a vehicle and event flags", "merchandise"],
+    applications: ["app icons"],
+    hidden: [8, 9, 10, 11, 12, 13],
     boards: [
       "cover with the primary logo",
       "logo concept",
@@ -184,11 +191,12 @@ export const BRAND_PROJECTS: BrandProject[] = [
     slug: "hexcode-brand-identity",
     name: "Hexcode",
     field: "a software development company",
-    need: "The identity has to sit as naturally inside a code editor as on a poster or an access badge.",
+    need: "The identity has to sit as naturally inside a code editor as on an app store page.",
     mark: "The symbol is drawn on a 45 degree grid, with angular cuts that point forward.",
     colors: ["#6CF794", "#0BB071", "#044727", "#ECEFEF", "#070908", "#FFFFFF"],
     fonts: ["Sora", "JetBrains Mono"],
-    applications: ["app store screens", "outdoor posters", "stationery and badges", "merchandise"],
+    applications: ["app store screens", "social posts"],
+    hidden: [9, 10, 11, 12, 13, 14, 15],
     boards: [
       "cover with the logo",
       "brand manifesto",
@@ -212,16 +220,12 @@ export const BRAND_PROJECTS: BrandProject[] = [
     slug: "wresns-brand-identity",
     name: "wresns",
     field: "a technology company",
-    need: "A technology brand needs a mark that stays crisp as an app icon and holds its own across a building wall.",
+    need: "A technology brand needs a mark that stays crisp at small sizes and holds its own at large ones.",
     mark: "Interlocking chevrons form a W, paired with a lowercase wordmark.",
     colors: ["#0D56F2", "#2587FF", "#07122B", "#0F141E", "#F4F6FA", "#FFFFFF"],
     fonts: ["Space Grotesk", "Plus Jakarta Sans"],
-    applications: [
-      "business cards",
-      "app icon and laptop",
-      "a brand wall",
-      "a brand book and tote",
-    ],
+    applications: [],
+    hidden: [7, 8, 9, 10, 11, 12],
     boards: [
       "cover with the primary logo",
       "logo concept",
@@ -245,7 +249,8 @@ export const BRAND_PROJECTS: BrandProject[] = [
     mark: "Three rounded shapes fan upward at 45 degrees beside a lowercase wordmark.",
     colors: ["#0043FF", "#130073", "#E2E2E2"],
     fonts: ["Audiowide", "DM Sans"],
-    applications: ["app icon", "digital billboards", "stationery", "transit posters"],
+    applications: [],
+    hidden: [7, 8, 9, 10, 11],
     boards: [
       "cover with the logo",
       "concept and brand pillars",
@@ -265,11 +270,12 @@ export const BRAND_PROJECTS: BrandProject[] = [
     slug: "nvision-brand-identity",
     name: "Nvision",
     field: "an optical and digital vision brand",
-    need: "The identity has to suggest focus and clarity on screens, print and large exhibition banners.",
+    need: "The identity has to suggest focus and clarity on screens and in print.",
     mark: "An angular monogram with parallel diagonal cuts sits beside the wordmark.",
     colors: ["#350B9B", "#7A3FE4", "#B696F5", "#141318"],
     fonts: ["Onest", "Instrument Sans"],
-    applications: ["posters and expo banners", "business cards", "a mobile screen", "merchandise"],
+    applications: ["campaign posters"],
+    hidden: [8, 9, 10, 11, 12],
     boards: [
       "cover with the logo",
       "brand vision and pillars",
@@ -287,6 +293,13 @@ export const BRAND_PROJECTS: BrandProject[] = [
     ],
   },
 ];
+
+/** The images the site shows, with their file numbers. */
+export function shownBoards(p: BrandProject): { n: number; label: string }[] {
+  return p.boards
+    .map((label, i) => ({ n: i + 1, label }))
+    .filter(({ n }) => !p.hidden?.includes(n));
+}
 
 /** "a, b and c" */
 export function listed(items: string[]): string {

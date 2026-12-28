@@ -20,7 +20,7 @@ import { swishtagAssets } from "@/assets/swishtag-assets";
 import { bookCoverAssets } from "@/assets/book-cover-assets";
 import { SITE } from "@/lib/site-config";
 import videoHost from "@/lib/portfolio-video-host.json";
-import { BRAND_PROJECTS, type BrandProject } from "@/lib/brand-projects";
+import { BRAND_PROJECTS, shownBoards, type BrandProject } from "@/lib/brand-projects";
 
 export type VideoOrientation = "vertical" | "landscape";
 
@@ -315,9 +315,10 @@ function storeItem(p: StoreProject): RawItem {
 }
 
 function brandItem(p: BrandProject): RawItem {
+  const boards = shownBoards(p);
   const images = numbered(
     p.slug,
-    p.boards.map((_, i) => i + 1),
+    boards.map((board) => board.n),
     "webp",
   );
   return {
@@ -325,7 +326,7 @@ function brandItem(p: BrandProject): RawItem {
     title: `${p.name} — brand identity`,
     img: images[0]!,
     images,
-    imageAlts: p.boards.map((board) => `${p.name} brand identity: ${board}`),
+    imageAlts: boards.map((board) => `${p.name} brand identity: ${board.label}`),
     showAllImages: true,
     galleryAspect: "landscape",
   };

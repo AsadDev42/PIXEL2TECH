@@ -1,4 +1,4 @@
-import { BRAND_PROJECTS, listed, type BrandProject } from "@/lib/brand-projects";
+import { BRAND_PROJECTS, listed, shownBoards, type BrandProject } from "@/lib/brand-projects";
 import { bookCoverAssets } from "@/assets/book-cover-assets";
 import { AUTOMATION_PROJECTS, AUTOMATION_SUBCATEGORIES } from "@/lib/automation-projects";
 import { STORE_PROJECTS } from "@/lib/store-projects";
@@ -57,25 +57,36 @@ export function pickFromBank<T>(arr: readonly T[], seed: number, offset = 0): T 
 
 /** Copy for one brand identity set, built only from what its boards show. */
 function brandCopy(p: BrandProject): ProjectCopy {
+  // Some sets show guideline boards only, with nothing to say about use.
+  const inUse = p.applications.length > 0;
   return {
     metaTitle: `${p.name} brand identity design | Pixel2Tech`,
-    metaDescription: `${p.name} brand identity for ${p.field}: logo, color palette, typography and mockups of the brand in use.`,
-    summary: `Logo, color, type and applications for ${p.field}.`,
-    overview: `A brand identity set for ${p.name}, ${p.field}. The boards cover the logo, the color palette, the typefaces and the identity applied to ${listed(p.applications)}.`,
+    metaDescription: inUse
+      ? `${p.name} brand identity for ${p.field}: logo, color palette, typography and mockups of the brand in use.`
+      : `${p.name} brand identity for ${p.field}: logo, color palette and typography.`,
+    summary: inUse
+      ? `Logo, color, type and applications for ${p.field}.`
+      : `Logo, color and type for ${p.field}.`,
+    overview: `A brand identity set for ${p.name}, ${p.field}. ${
+      inUse
+        ? `The boards cover the logo, the color palette, the typefaces and the identity applied to ${listed(p.applications)}.`
+        : "The boards cover the logo, the color palette and the typefaces."
+    }`,
     challenge: p.need,
     approach: `${p.mark} The palette is ${listed(p.colors)}, set in ${listed(p.fonts)}.`,
-    outcome:
-      "The set presents the identity as a whole: the mark, the palette, the typefaces and mockups of the brand in use.",
+    outcome: inUse
+      ? "The set presents the identity as a whole: the mark, the palette, the typefaces and mockups of the brand in use."
+      : "The set presents the identity as a whole: the mark, the palette and the typefaces.",
     results: [
-      { label: "In this set", value: `${p.boards.length} identity boards` },
+      { label: "In this set", value: `${shownBoards(p).length} identity boards` },
       { label: "Typefaces", value: p.fonts.join(", ") },
-      { label: "Shown on", value: listed(p.applications) },
+      ...(inUse ? [{ label: "Shown on", value: listed(p.applications) }] : []),
     ],
     deliverables: [
       "Logo and wordmark",
       "Color palette",
       "Typography system",
-      "Application mockups",
+      ...(inUse ? ["Application mockups"] : []),
     ],
   };
 }
