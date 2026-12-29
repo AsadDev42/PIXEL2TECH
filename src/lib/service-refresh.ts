@@ -4,16 +4,19 @@ import nayyerRoomMockup from "@/assets/nayyer-mockup-18.png.asset.json";
 import adCreativeSchema from "@/lib/service-schemas/ad-creative-design.json";
 import brandingSchema from "@/lib/service-schemas/branding-and-design.json";
 import conceptSchema from "@/lib/service-schemas/concept-creation.json";
+import designSystemsSchema from "@/lib/service-schemas/design-systems.json";
 import ebookSchema from "@/lib/service-schemas/ebook-and-report-design.json";
 import illustrationSchema from "@/lib/service-schemas/illustration-design.json";
 import packagingSchema from "@/lib/service-schemas/packaging-design.json";
 import presentationSchema from "@/lib/service-schemas/presentation-design.json";
 import printSchema from "@/lib/service-schemas/print-design.json";
 import socialSchema from "@/lib/service-schemas/social-media-design.json";
+import websiteSchema from "@/lib/service-schemas/website-development.json";
+import commerceSchema from "@/lib/service-schemas/wordpress-and-shopify.json";
 
 /**
- * December 2026 content and SEO refresh for nine creative design pages: the
- * page copy, meta tags and ready-made JSON-LD supplied by the SEO team.
+ * December 2026 content and SEO refresh for twelve service pages: the page
+ * copy, meta tags and ready-made JSON-LD supplied by the SEO team.
  *
  * - Page copy keeps the existing template. The new sections ("signs", "why"
  *   and "compared") reuse the existing card styles.
@@ -34,11 +37,22 @@ export const REFRESH_ENGLISH_ONLY: ReadonlySet<string> = new Set([
   "concept-creation",
   "print-design",
   "packaging-design",
+  "website-development",
+  "wordpress-and-shopify",
+  "design-systems",
 ]);
 
 type AudienceKey = "startups" | "smbs" | "dtc" | "agencies";
 
-export type RefreshCard = { title: string; desc: string; links?: readonly InlineLink[] };
+export type RefreshCard = {
+  title: string;
+  desc: string;
+  links?: readonly InlineLink[];
+  /** Links inside the card heading. */
+  titleLinks?: readonly InlineLink[];
+  /** Card image under /public. Illustrative artwork is labelled inside the image. */
+  image?: { src: string; alt: string };
+};
 
 type ImagePosition = "top" | "center" | "bottom";
 
@@ -72,15 +86,29 @@ export type ServiceRefresh = {
   fit: string;
   tags?: string[];
   what: { heading: string; intro?: string; whenHelps?: string; cards: RefreshCard[] };
-  signs?: { heading: string; items: string[] };
+  signs?: {
+    heading: string;
+    items: string[];
+    /** Link shown under the list. */
+    link?: { label: string; to: "/website-redesign-services" };
+  };
   why: { heading: string; intro: string; cards: RefreshCard[] };
   compared: { heading: string; intro: string; cards: RefreshCard[] };
   /** H2 above the project cards, or above the working sample when no projects exist. */
   workHeading?: string;
   /** Alt text for the hero image and for each project card, keyed by portfolio slug. */
   alts?: { hero: string; cards: Record<string, string> };
-  /** A real portfolio image for the hero, when the default one does not match its alt text. */
-  hero?: { slug: string; src: string; position?: ImagePosition };
+  /**
+   * A hero image that matches the supplied alt text. `slug` is the portfolio
+   * project it comes from and links to; illustrative artwork has none.
+   */
+  hero?: { slug?: string; src: string; position?: ImagePosition; caption?: string };
+  /** Page-specific social sharing image under /public (1200x630). */
+  ogImage?: string;
+  /** Brief for a page without project cards; replaces the shared first-phase box. */
+  brief?: { body: string; inputs: string[] };
+  /** New introduction for the working sample on a page without project cards. */
+  example?: { scenario: string };
   /** Project card overrides, keyed by portfolio slug. */
   projects?: Record<string, RefreshProject>;
   /** Date of the last content change (YYYY-MM-DD), used as the sitemap lastmod. */
@@ -1731,6 +1759,676 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
     ctaBody:
       "Tell us about your product, the number of variants and your manufacturer. We'll reply within one business day with next steps.",
     schema: packagingSchema,
+  },
+
+  /* ---------------------------------------------------------------------- */
+  "website-development": {
+    crumb: "Web design",
+    metaTitle: "Website Design Services & Web Design Agency | Pixel2Tech",
+    metaDescription:
+      "Website design services for startups and small businesses. Custom, responsive sites designed and built in one team, with SEO basics at launch. Fixed quote.",
+    ogTitle: "Website Design Services | Pixel2Tech",
+    ogDescription:
+      "Custom, responsive websites planned around your customers, designed and built in one team, with SEO basics at launch.",
+    ogImageAlt: "Pixel2Tech website design on desktop and mobile",
+    ogImage: "/service-heroes/website-development-og.jpg",
+    h1: "Website Design Services That Turn Visitors Into Enquiries",
+    intro:
+      "A fast, responsive website planned around how your customers decide, designed in your brand and built by the same team, with SEO basics in place at launch.",
+    quick: {
+      text: "Website design services plan, design and build a website that explains your business and turns visitors into leads. Pixel2Tech is a web design agency that maps your pages and wireframes first, designs for phones first and builds the site in house, for a fixed quote.",
+    },
+    fit: "Startups and small businesses whose website is slow, hard to update or not bringing in enquiries.",
+    what: {
+      heading: "What our website design services include",
+      intro:
+        "We start with your customers and what each page must do. Then we plan, design and build the site, and hand over a website your team can update.",
+      cards: [
+        {
+          title: "Sitemap and website wireframes",
+          desc: "We plan the pages and what each one needs to do before design starts, so the site follows how your customers decide.",
+          image: {
+            src: "/service-cards/website-development/wireframes.webp",
+            alt: "Website wireframe and sitemap for a small business site",
+          },
+        },
+        {
+          title: "Custom, responsive web design",
+          desc: "Custom layouts designed for phones first, then tablets and large screens, in your brand.",
+          image: {
+            src: "/service-cards/website-development/responsive.webp",
+            alt: "Custom responsive web design on phone, tablet and desktop",
+          },
+        },
+        {
+          title: "Landing page design",
+          desc: "Focused landing pages for campaigns, launches and ads, built to turn clicks into enquiries.",
+          image: {
+            src: "/service-cards/website-development/landing-page.webp",
+            alt: "Landing page design for a product launch",
+          },
+        },
+        {
+          title: "Development and CMS",
+          desc: "Built in React, Next.js or custom code, with an editor for the content your team changes often.",
+          image: {
+            src: "/service-cards/website-development/cms.webp",
+            alt: "Website editor for updating pages",
+          },
+        },
+        {
+          title: "On page SEO, forms and tracking",
+          desc: "Titles, meta, headings, structured data, an XML sitemap, enquiry forms and analytics events in place at launch.",
+          image: {
+            src: "/service-cards/website-development/seo-forms.webp",
+            alt: "Enquiry form with on page SEO and tracking checklist",
+          },
+        },
+        {
+          title: "Launch, handover and maintenance",
+          desc: "Domain, hosting and redirects set up for launch, with optional website maintenance after go live.",
+          image: {
+            src: "/service-cards/website-development/launch.webp",
+            alt: "Website launch checklist with domain, hosting and redirects",
+          },
+        },
+      ],
+    },
+    signs: {
+      heading: "Signs your website needs a redesign",
+      items: [
+        "Visitors leave before they understand what you do.",
+        "The site looks fine on a laptop but breaks on a phone.",
+        "Every small text change needs a developer.",
+        "You get traffic, but very few enquiries.",
+      ],
+      link: { label: "See website redesign", to: "/website-redesign-services" },
+    },
+    why: {
+      heading: "Why businesses choose Pixel2Tech as their web design agency",
+      intro:
+        "A good website is clear before it's clever. We plan the pages first, then design and build them around your customers.",
+      cards: [
+        {
+          title: "Wireframes before design",
+          desc: "You approve the page plan and wireframes first, so the design is built on the right structure.",
+        },
+        {
+          title: "Design and development in one team",
+          desc: "The same team designs and builds your site, so nothing is lost between a designer and a developer.",
+        },
+        {
+          title: "Ready for Google from day one",
+          desc: "SEO basics, fast pages and clean structure are part of every build, not an extra.",
+        },
+        {
+          title: "Easy for your team to update",
+          desc: "You get an editor for the pages you change often, plus a short handover on how to use it.",
+        },
+        {
+          title: "One fixed quote",
+          desc: "The price, revision rounds and timeline are agreed in writing before work starts.",
+        },
+      ],
+    },
+    compared: {
+      heading: "Website design options compared",
+      intro:
+        "Most businesses choose between a DIY website builder, a freelance web designer, a large web design agency or a team like ours. Here's how they differ.",
+      cards: [
+        {
+          title: "DIY website builders",
+          desc: "Cheap and quick to start. You do the design and writing yourself, templates look like thousands of others, and growing the site gets harder over time.",
+        },
+        {
+          title: "Freelance web designers",
+          desc: "Good for a simple site. Design, development, SEO and support often sit with different people, and timelines depend on one person.",
+        },
+        {
+          title: "Large web design agencies",
+          desc: "Strong strategy and big teams, with budgets and timelines built for large companies.",
+        },
+        {
+          title: "Pixel2Tech",
+          desc: "Planning, design, development, SEO basics and launch from one team that can also handle your branding, content and marketing. One fixed quote. 140+ projects shipped and a 4.9 client rating.",
+          links: [
+            SERVICE_LINK("branding", "branding-and-design"),
+            SERVICE_LINK("content", "copywriting"),
+            SERVICE_LINK("marketing", "campaign-strategy"),
+          ],
+        },
+      ],
+    },
+    workHeading: "Relevant project work",
+    alts: {
+      hero: "Website design services: responsive website on desktop and mobile by Pixel2Tech",
+      cards: {
+        "cargo-health-wordpress-website": "carGO Health medical courier website",
+        "acely-website": "Acely education website",
+        "reacon-group-website": "Reacon Group B2B website",
+      },
+    },
+    hero: {
+      slug: "cargo-health-wordpress-website",
+      src: "/service-heroes/website-development.webp",
+      caption: "From our portfolio · carGO Health website",
+    },
+    projects: {
+      "cargo-health-wordpress-website": {
+        title: "carGO Health website",
+        note: "A medical courier website with clear paths for prospects, existing customers and drivers. Delivered as agency partner work.",
+      },
+      "acely-website": {
+        title: "Acely website",
+        note: "An education website organising exam information, product explanations and trial entry points. Delivered as agency partner work.",
+      },
+      "reacon-group-website": {
+        title: "Reacon Group website",
+        note: "A custom B2B website explaining print, packaging, mailing and data communications services. Delivered as agency partner work.",
+      },
+    },
+    updated: "2026-12-29",
+    who: {
+      heading: "Who our website design services are for",
+      audiences: {
+        startups:
+          "You need a marketing site that explains the product clearly and is easy to change as your positioning shifts.",
+        smbs: "Your current site is slow, hard to update or doesn't turn visitors into enquiries.",
+        dtc: "You need landing pages or a brand site next to your store, built to the same standard.",
+        agencies:
+          "You need a development partner to build the sites your team designs and sells to clients.",
+      },
+      links: {
+        agencies: [{ text: "development partner", to: "/white-label-web-development" }],
+      },
+    },
+    process: {
+      heading: "How our web design process works",
+      steps: [
+        {
+          title: "Plan the pages",
+          desc: "We agree your goals, audience and sitemap, then wireframe the key pages.",
+        },
+        {
+          title: "Design the look",
+          desc: "We design the main pages in your brand, mobile first, and you approve them before the build.",
+        },
+        {
+          title: "Build and test",
+          desc: "We build the site, add content, forms and tracking, and test it on phones and desktop.",
+        },
+        {
+          title: "Launch and hand over",
+          desc: "We launch the site with redirects and SEO basics in place, then hand over logins and files.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How website design pricing works",
+      intro:
+        "We don't publish a price list, because a five page brochure site and a custom site with bookings and payments are different jobs. You get a fixed quote in writing before any work starts.",
+      drivers: [
+        "Number of pages and unique page templates",
+        "Custom design, or adapting an existing layout",
+        "Integrations such as booking, payments, forms or a CRM",
+        "Whether copywriting and photography are included",
+        "Content and URL migration from your current site",
+      ],
+      thirdParty: {
+        title: "Third party costs listed",
+        desc: "Hosting, domains, apps, stock assets and paid tools are separate from our fee unless the proposal says they are included.",
+      },
+    },
+    faqHeading: "Website design services FAQs",
+    faqLinks: {
+      4: [SERVICE_LINK("Copywriting", "copywriting")],
+      5: [SERVICE_LINK("WordPress or Shopify", "wordpress-and-shopify")],
+    },
+    ctaTitle: "Get a fixed quote for your website",
+    ctaBody:
+      "Tell us what your website needs to do and your launch date. We'll reply within one business day with next steps.",
+    schema: websiteSchema,
+  },
+
+  /* ---------------------------------------------------------------------- */
+  "design-systems": {
+    crumb: "Design systems",
+    metaTitle: "Design System Agency: Figma & React Systems | Pixel2Tech",
+    metaDescription:
+      "Design system agency for startups and product teams. Figma design systems, design tokens, coded React components and documentation. Get a fixed quote.",
+    ogTitle: "Design System Agency | Pixel2Tech",
+    ogDescription:
+      "Interface audit, design tokens, a Figma component library and coded React components, documented for your team.",
+    ogImageAlt: "Pixel2Tech design system with Figma components and design tokens",
+    ogImage: "/service-heroes/design-systems-og.jpg",
+    h1: "Design System Agency for Startups and Small Product Teams",
+    intro:
+      "Stop rebuilding the same button five different ways. One Figma library, shared design tokens and coded React components your designers and developers both use.",
+    quick: {
+      text: "A design system is a shared set of components, design tokens and rules that keeps every screen of a product consistent. Pixel2Tech is a design system agency that audits your interface, builds a Figma design system and matching React components, and documents how to use them, for a fixed quote.",
+    },
+    fit: "Startups and small product teams whose screens no longer match, and teams that design faster than they can build.",
+    what: {
+      heading: "What our design system services include",
+      intro:
+        "We start with what you already have, agree the rules, then build a library your team can use from the next sprint.",
+      cards: [
+        {
+          title: "Interface audit",
+          desc: "An inventory of the buttons, forms, colours and type styles in your product today, with duplicates and conflicts marked.",
+          image: {
+            src: "/service-cards/design-systems/audit.webp",
+            alt: "Interface audit with duplicate buttons and colours marked",
+          },
+        },
+        {
+          title: "Design tokens",
+          desc: "Named values for colour, type, spacing, corner radius and shadows, set up in Figma and exported for your codebase.",
+          image: {
+            src: "/service-cards/design-systems/tokens.webp",
+            alt: "Design tokens for colour, type and spacing in Figma",
+          },
+        },
+        {
+          title: "Figma component library",
+          desc: "Buttons, inputs, cards, navigation, modals and the other components you use, with the variants and states each one needs.",
+          image: {
+            src: "/service-cards/design-systems/figma-library.webp",
+            alt: "Figma component library with button and input variants",
+          },
+        },
+        {
+          title: "Coded React components",
+          desc: "The same components built as a React component library, styled from the tokens and ready for your developers to import.",
+          titleLinks: [SERVICE_LINK("Coded React components", "custom-platforms-and-apps")],
+          image: {
+            src: "/service-cards/design-systems/react.webp",
+            alt: "Coded React components styled from design tokens",
+          },
+        },
+        {
+          title: "Design system documentation",
+          desc: "Usage notes for each component that say when to use it, which states it has and its accessibility requirements.",
+          image: {
+            src: "/service-cards/design-systems/documentation.webp",
+            alt: "Design system documentation page for a button component",
+          },
+        },
+        {
+          title: "Governance for small teams",
+          desc: "A simple process for proposing, reviewing and releasing changes, sized for a team without a dedicated design system group.",
+          image: {
+            src: "/service-cards/design-systems/governance.webp",
+            alt: "Design system change process: propose, review and release",
+          },
+        },
+      ],
+    },
+    signs: {
+      heading: "Signs your product needs a design system",
+      items: [
+        "Every new screen has slightly different buttons, spacing and colours.",
+        "Designers and developers argue about which version is correct.",
+        "New features take longer because parts are rebuilt each time.",
+        "Your website, app and emails no longer look like the same brand.",
+      ],
+    },
+    why: {
+      heading: "Why teams choose Pixel2Tech for design system consulting",
+      intro:
+        "A design system only works if your team actually uses it. We build one that fits your size, your stack and your pace.",
+      cards: [
+        {
+          title: "Audit first, not a blank page",
+          desc: "We start from the interface you already have, so the system reflects your real product.",
+        },
+        {
+          title: "Figma and code from one team",
+          desc: "The same team builds the Figma design system and the React components, so design and code stay in sync.",
+          titleLinks: [SERVICE_LINK("Figma and code from one team", "ui-ux-design")],
+        },
+        {
+          title: "Tokens shared by design and code",
+          desc: "One set of design tokens drives both Figma and your codebase, so a colour change happens once.",
+        },
+        {
+          title: "Sized for small teams",
+          desc: "We start with the components you use most and keep the process light enough to maintain.",
+        },
+        {
+          title: "Accessible by default",
+          desc: "Contrast, focus states and keyboard behaviour are part of every component, not an afterthought.",
+        },
+      ],
+    },
+    compared: {
+      heading: "Design system options compared",
+      intro:
+        "Most teams choose between a free UI kit, a freelance UI designer, a large design system agency or a team like ours. Here's how they differ.",
+      cards: [
+        {
+          title: "Free UI kits and templates",
+          desc: "Quick to start. They don't match your brand or product, and developers still have to build the components.",
+        },
+        {
+          title: "Freelance UI designers",
+          desc: "Good for a Figma library. Coded components, tokens in your codebase and documentation usually need other people.",
+        },
+        {
+          title: "Large design system agencies",
+          desc: "Deep expertise and big teams, with budgets and timelines built for enterprise products.",
+        },
+        {
+          title: "Pixel2Tech",
+          desc: "Audit, tokens, Figma library, React components and documentation from one team, sized for startups and small product teams, with a fixed quote. 140+ projects shipped and a 4.9 client rating.",
+        },
+      ],
+    },
+    workHeading: "Start with an audit of what you have",
+    brief: {
+      body: "Share your Figma files or links to your live product, and tell us which screens your team builds most often. We audit the current interface, agree the tokens and build the core components before the library grows.",
+      inputs: [
+        "Figma files or links to live screens",
+        "Brand guide and current CSS or theme",
+        "Your front end stack and who maintains it",
+      ],
+    },
+    example: {
+      scenario:
+        "An illustrative example for a fictional client portal: one primary button with shared tokens, states and usage notes that behave the same in Figma and in code. This is an example of the deliverable, not a client result.",
+    },
+    alts: {
+      hero: "Design system agency: Figma component library and design tokens by Pixel2Tech",
+      cards: {},
+    },
+    hero: {
+      src: "/service-heroes/design-systems.webp",
+      caption: "Illustrative design system · not client work",
+    },
+    updated: "2026-12-29",
+    who: {
+      heading: "Who our design system services are for",
+      audiences: {
+        startups:
+          "Your product has grown, and each new screen uses slightly different buttons, spacing and colours.",
+        smbs: "Your website, customer portal and marketing pages were built by different people and no longer look related.",
+        dtc: "Your store, landing pages and emails need shared components, so a new campaign doesn't start from a blank file.",
+        agencies:
+          "You want a component library and tokens to reuse across client builds, or a partner to build one for a client.",
+      },
+      links: {
+        smbs: [
+          SERVICE_LINK("Your website, customer portal and marketing pages", "website-development"),
+        ],
+      },
+    },
+    process: {
+      heading: "How our design system process works",
+      steps: [
+        {
+          title: "Audit the interface",
+          desc: "We inventory your current screens and mark repeated patterns, duplicates and conflicts.",
+        },
+        {
+          title: "Agree the tokens",
+          desc: "We define colour, type, spacing and other tokens and set them up in Figma.",
+        },
+        {
+          title: "Build the components",
+          desc: "We build the core components in Figma and, if included, in React, reviewing them with your team.",
+        },
+        {
+          title: "Document and hand over",
+          desc: "You get the library, tokens, documentation and a simple process for future changes.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How design system pricing works",
+      intro:
+        "We don't publish a price list, because a core library for one product and a multi brand system are different jobs. You get a fixed quote in writing before any work starts.",
+      drivers: [
+        "Number of components and the variants each one needs",
+        "Figma only, or Figma plus coded React components",
+        "Starting from an existing product, or from a new brand",
+        "Number of themes or brands the system supports",
+        "How much documentation and team training you need",
+      ],
+      thirdParty: {
+        title: "Third party costs listed",
+        desc: "Figma seats, fonts, icon sets and paid tools are separate from our fee unless the proposal says they are included.",
+      },
+    },
+    faqHeading: "Design system FAQs",
+    ctaTitle: "Get a fixed quote for your design system",
+    ctaBody:
+      "Share your Figma files or product links and your front end stack. We'll reply within one business day with next steps.",
+    schema: designSystemsSchema,
+  },
+
+  /* ---------------------------------------------------------------------- */
+  "wordpress-and-shopify": {
+    crumb: "WordPress & Shopify",
+    metaTitle: "Shopify & WordPress Development Services | Pixel2Tech",
+    metaDescription:
+      "Shopify development services and WordPress development for growing brands: store setup, themes, apps, migrations and speed fixes. Get a fixed quote.",
+    ogTitle: "Shopify and WordPress Development | Pixel2Tech",
+    ogDescription:
+      "Store setup, custom themes, apps, migrations and speed fixes on Shopify and WordPress, from one team.",
+    ogImageAlt: "Pixel2Tech Shopify store and WordPress website on desktop and mobile",
+    ogImage: "/service-heroes/wordpress-and-shopify-og.jpg",
+    h1: "Shopify and WordPress Development Services for Growing Brands",
+    intro:
+      "Stores and websites set up properly from day one, or fixed when they've become slow and fragile. Store setup, themes, apps, migrations and speed in one team.",
+    quick: {
+      text: "Shopify development services and WordPress development cover building, customising and fixing online stores and websites on these two platforms. Pixel2Tech is a WordPress development agency and Shopify team that handles store setup, custom themes, apps, migrations and speed fixes, for a fixed quote.",
+    },
+    fit: "Brands launching a store, and businesses whose Shopify or WordPress site has become slow, hard to edit or hard to grow.",
+    what: {
+      heading: "What our Shopify and WordPress development includes",
+      intro:
+        "We start with what you sell, how customers buy and what your team needs to edit. Then we build or fix the store and hand it over ready to run.",
+      cards: [
+        {
+          title: "Shopify store setup service",
+          desc: "Shopify configured with your products, navigation, shipping, taxes and payment settings, ready to take orders.",
+          titleLinks: [{ text: "Shopify store setup service", to: "/shopify-development-agency" }],
+          image: {
+            src: "/service-cards/wordpress-and-shopify/store-setup.webp",
+            alt: "Shopify store setup with products, shipping and payments",
+          },
+        },
+        {
+          title: "Shopify theme development",
+          desc: "An existing theme adapted to your brand, or Shopify custom theme development where the theme falls short.",
+          image: {
+            src: "/service-cards/wordpress-and-shopify/theme.webp",
+            alt: "Shopify custom theme development of a collection page",
+          },
+        },
+        {
+          title: "WordPress and WooCommerce development",
+          desc: "WordPress sites and WooCommerce stores with custom themes and editable pages your team can manage.",
+          image: {
+            src: "/service-cards/wordpress-and-shopify/wordpress.webp",
+            alt: "WordPress and WooCommerce site built with editable pages",
+          },
+        },
+        {
+          title: "Shopify app and WordPress plugin development",
+          desc: "The apps and plugins you need, installed and configured, plus custom ones when nothing existing does the job.",
+          image: {
+            src: "/service-cards/wordpress-and-shopify/apps.webp",
+            alt: "Apps and plugins installed and configured on a store",
+          },
+        },
+        {
+          title: "Shopify and WordPress speed optimisation",
+          desc: "Front end clean up, image handling and on page SEO for stores and sites that load slowly on mobile.",
+          links: [SERVICE_LINK("on page SEO", "seo-and-search-growth")],
+          image: {
+            src: "/service-cards/wordpress-and-shopify/speed.webp",
+            alt: "Speed clean up checklist for a store on mobile",
+          },
+        },
+        {
+          title: "Shopify migration",
+          desc: "Moves from WooCommerce, WordPress or another platform to Shopify, with products, customers and URL redirects planned.",
+          image: {
+            src: "/service-cards/wordpress-and-shopify/migration.webp",
+            alt: "WooCommerce to Shopify migration with URL redirects",
+          },
+        },
+      ],
+    },
+    signs: {
+      heading: "Signs your store or site needs a developer",
+      items: [
+        "Pages take too long to load on mobile.",
+        "Old apps and plugins have left code that slows everything down.",
+        "Your team can't update products or pages without help.",
+        "You're outgrowing WooCommerce and want to move to Shopify.",
+      ],
+    },
+    why: {
+      heading: "Why brands choose Pixel2Tech for Shopify and WordPress",
+      intro: "The right platform, set up the right way, saves you months of fixes later.",
+      cards: [
+        {
+          title: "Shopify and WordPress in one team",
+          desc: "We recommend the platform that fits your business, not the only one we know.",
+        },
+        {
+          title: "Built for selling",
+          desc: "Product and collection pages, product schema and checkout settings designed to help shoppers compare and buy.",
+        },
+        {
+          title: "Clean, fast stores",
+          desc: "We remove leftover app code, compress images and keep themes light, so pages load fast on phones.",
+        },
+        {
+          title: "Migrations without lost traffic",
+          desc: "Products, customers and URLs are mapped before the move, with redirects in place on launch day.",
+        },
+        {
+          title: "Editable after launch",
+          desc: "Your team gets sections and templates they can update without calling a developer.",
+        },
+      ],
+    },
+    compared: {
+      heading: "Shopify and WordPress development options compared",
+      intro:
+        "Most brands choose between a freelance developer, an offshore development company, a large Shopify Plus agency or a team like ours. Here's how they differ.",
+      cards: [
+        {
+          title: "Freelance developers",
+          desc: "Good for small fixes. Large builds and migrations depend on one person, and design or SEO support is usually missing.",
+        },
+        {
+          title: "Offshore development companies",
+          desc: "Low hourly rates, but work joins a queue, project managers change often, and you manage the details yourself.",
+        },
+        {
+          title: "Large Shopify Plus agencies",
+          desc: "Strong for enterprise brands, with minimum budgets and timelines built for large stores.",
+        },
+        {
+          title: "Pixel2Tech",
+          desc: "Shopify and WordPress builds, migrations and speed fixes from one team that also designs, writes and markets, with a fixed quote. 140+ projects shipped and a 4.9 client rating.",
+          links: [SERVICE_LINK("designs, writes and markets", "website-development")],
+        },
+      ],
+    },
+    workHeading: "Relevant project work",
+    alts: {
+      hero: "Shopify and WordPress development: store and website on desktop and mobile",
+      cards: {
+        "histreet-shopify-store": "Hi Street footwear Shopify store",
+        "unze-london-shopify-store": "Unze London Shopify catalogue",
+        "cargo-health-wordpress-website": "carGO Health WordPress website",
+      },
+    },
+    hero: {
+      slug: "histreet-shopify-store",
+      src: "/service-heroes/wordpress-and-shopify.webp",
+      caption: "From our portfolio · Hi Street store and carGO Health website",
+    },
+    projects: {
+      "histreet-shopify-store": {
+        title: "Hi Street Shopify store",
+        note: "A footwear storefront with style based navigation, collection filters and size guidance.",
+      },
+      "unze-london-shopify-store": {
+        title: "Unze London Shopify store",
+        note: "A Shopify catalogue organised around departments, product categories and variant choices.",
+      },
+      "cargo-health-wordpress-website": {
+        title: "carGO Health website",
+        note: "A WordPress service website for healthcare logistics, delivered as agency partner work.",
+      },
+    },
+    updated: "2026-12-29",
+    who: {
+      heading: "Who our Shopify and WordPress development is for",
+      audiences: {
+        startups: "You're launching your first store and want it set up properly from day one.",
+        smbs: "Your WordPress site has become slow or fragile, or you want to start selling online.",
+        dtc: "Your Shopify store works, but product pages, speed or tracking need fixing before you spend more on ads.",
+        agencies:
+          "You need white label Shopify and WordPress development for client stores, under your agency's name.",
+      },
+      links: {
+        agencies: [
+          {
+            text: "white label Shopify and WordPress development",
+            to: "/white-label-web-development",
+          },
+        ],
+      },
+    },
+    process: {
+      heading: "How our Shopify and WordPress development works",
+      steps: [
+        {
+          title: "Review the store and goals",
+          desc: "We look at your current site or plans, your products and the apps you use, and agree the scope.",
+        },
+        {
+          title: "Design and plan",
+          desc: "We agree the theme, page templates and any migration plan before development starts.",
+        },
+        {
+          title: "Build and test",
+          desc: "We build, configure apps and test browsing, editing and checkout on phones and desktop.",
+        },
+        {
+          title: "Launch and hand over",
+          desc: "We launch with redirects in place and show your team how to manage products and pages.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How Shopify and WordPress pricing works",
+      intro:
+        "We don't publish a price list, because a theme tweak and a full platform migration are different jobs. You get a fixed quote in writing before any work starts.",
+      drivers: [
+        "Shopify or WordPress, and a customised theme or a custom one",
+        "Number of product, collection and page templates",
+        "Apps, plugins and integrations to configure",
+        "Product, customer and content migration from another platform",
+        "Speed, tracking or SEO fixes on an existing store",
+      ],
+      thirdParty: {
+        title: "Third party costs listed",
+        desc: "Shopify plans, paid themes, apps, premium plugins, hosting and domains are separate from our fee unless the proposal says they are included.",
+      },
+    },
+    faqHeading: "Shopify and WordPress development FAQs",
+    ctaTitle: "Get a fixed quote for your store or website",
+    ctaBody:
+      "Tell us your platform, what needs to change and your deadline. We'll reply within one business day with next steps.",
+    schema: commerceSchema,
   },
 };
 

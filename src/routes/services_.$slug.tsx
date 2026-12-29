@@ -32,6 +32,7 @@ import {
   PRICING_POINTS,
   SERVICE_PAGES,
   SERVICE_PROCESS,
+  getUnrefreshedServicePage,
   type AudienceKey,
   type ServicePageCopy,
   type ServiceTitle,
@@ -99,14 +100,14 @@ const CORE_FIRST_PHASE: Record<"search" | "platform", ServiceView["firstPhase"]>
 };
 
 /**
- * `refreshed: false` returns a specialist page as it was before the SEO refresh.
+ * `refreshed: false` returns a page as it was before the SEO refresh.
  * Translated URLs use it for pages whose new copy exists in English only.
  */
 function getServiceView(slug: string, refreshed = true): ServiceView | undefined {
   const found = getAnyServicePage(slug);
   if (!found) return undefined;
   if (found.kind === "core") {
-    const page = found.page;
+    const page = (!refreshed && getUnrefreshedServicePage(slug)) || found.page;
     return {
       ...page,
       icon: SERVICE_ICONS[page.title],
@@ -160,6 +161,7 @@ export const Route = createFileRoute("/services_/$slug")({
     const refresh = page.refresh;
     if (refresh) {
       // Supplied SEO set: one JSON-LD graph (WebPage, BreadcrumbList, Service, FAQPage).
+      const ogImage = refresh.ogImage ? `${SITE.url}${refresh.ogImage}` : OG_IMAGE;
       return {
         meta: [
           { title: refresh.metaTitle },
@@ -169,10 +171,10 @@ export const Route = createFileRoute("/services_/$slug")({
           { property: "og:description", content: refresh.ogDescription },
           { property: "og:type", content: "website" },
           { property: "og:url", content: url },
-          { property: "og:image", content: OG_IMAGE },
+          { property: "og:image", content: ogImage },
           { property: "og:image:alt", content: refresh.ogImageAlt },
           { name: "twitter:card", content: "summary_large_image" },
-          { name: "twitter:image", content: OG_IMAGE },
+          { name: "twitter:image", content: ogImage },
           { name: "twitter:image:alt", content: refresh.ogImageAlt },
           { name: "twitter:title", content: refresh.ogTitle },
           { name: "twitter:description", content: refresh.ogDescription },
@@ -286,6 +288,53 @@ const IMAGE_POSITION = {
 } as const;
 const SECTION = "scroll-mt-32 py-16 md:py-24";
 
+/** A hero image supplied by a page refresh, linked to its project when it has one. */
+function HeroFigure({
+  src,
+  alt,
+  caption,
+  slug,
+}: {
+  src: string;
+  alt: string;
+  caption: string | undefined;
+  slug: string | undefined;
+}) {
+  const image = (
+    <div className="relative aspect-[16/10] overflow-hidden bg-muted">
+      <MediaImage
+        src={src}
+        alt={alt}
+        width={1280}
+        height={800}
+        loading="eager"
+        decoding="async"
+        className="h-full w-full object-cover"
+      />
+    </div>
+  );
+  return (
+    <figure className="overflow-hidden rounded-2xl border border-border bg-background">
+      {slug ? (
+        <Link
+          to="/portfolio/$slug"
+          params={{ slug }}
+          className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary"
+        >
+          {image}
+        </Link>
+      ) : (
+        image
+      )}
+      {caption && (
+        <figcaption className="border-t border-border px-4 py-3 text-xs leading-relaxed text-muted-foreground">
+          {caption}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 function ServiceLandingPage() {
   const { slug, refreshed } = Route.useLoaderData();
   const { code: locale } = useContext(I18nContext);
@@ -335,7 +384,7 @@ function ServiceLandingPage() {
   const whenHelps = r ? r.what.whenHelps : story?.problem;
   // The hero shows a different image of the first project than its card does,
   // unless the refresh names a real image that matches the supplied alt text.
-  const heroItem = (r?.hero && getItemBySlug(r.hero.slug)) || work[0]?.item;
+  const heroItem = (r?.hero?.slug && getItemBySlug(r.hero.slug)) || work[0]?.item;
   const heroSrc = r?.hero?.src ?? (r && heroItem?.images?.[1] ? heroItem.images[1] : heroItem?.img);
   // Related services from the same family first, so the next click stays on topic.
   const otherServices = (group?.items ?? [])
@@ -464,7 +513,14 @@ function ServiceLandingPage() {
             </div>
 
             <div data-enter className="min-w-0 lg:col-span-6">
-              {page.core ? (
+              {r?.hero && (page.core || work.length === 0) ? (
+                <HeroFigure
+                  src={r.hero.src}
+                  alt={r.alts?.hero ?? page.title}
+                  caption={r.hero.caption}
+                  slug={r.hero.slug}
+                />
+              ) : page.core ? (
                 <ServiceVisual title={page.parent} priority />
               ) : work.length === 0 ? (
                 <ServiceScopePreview title={page.title} outputs={page.deliverables} />
@@ -563,11 +619,26 @@ function ServiceLandingPage() {
           <ol className="grid gap-x-10 sm:grid-cols-2 lg:col-span-8">
             {page.deliverables.map((d, i) => (
               <li key={d.title} className="min-w-0 border-t border-border pb-8 pt-6">
+                {r?.what.cards[i]?.image && (
+                  <MediaImage
+                    src={r.what.cards[i]!.image!.src}
+                    alt={r.what.cards[i]!.image!.alt}
+                    width={800}
+                    height={500}
+                    loading="lazy"
+                    decoding="async"
+                    className="mb-4 aspect-[16/10] w-full rounded-xl border border-border bg-muted object-cover"
+                  />
+                )}
                 <span aria-hidden="true" className="text-sm font-medium tabular-nums text-primary">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-3 text-xl font-semibold leading-snug tracking-tight">
-                  {d.title}
+                  {r?.what.cards[i]?.titleLinks ? (
+                    <LinkedText text={d.title} links={r.what.cards[i]!.titleLinks!} />
+                  ) : (
+                    d.title
+                  )}
                 </h3>
                 <p className={`mt-2 ${BODY}`}>
                   {r?.what.cards[i]?.links ? (
@@ -593,11 +664,22 @@ function ServiceLandingPage() {
             <h2 id={id("signs-title")} className={`${H2_SIDE} lg:col-span-5`}>
               {r.signs.heading}
             </h2>
-            <ul className="list-disc space-y-3 pl-5 text-base leading-relaxed text-muted-foreground marker:text-primary lg:col-span-7">
-              {r.signs.items.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+            <div className="lg:col-span-7">
+              <ul className="list-disc space-y-3 pl-5 text-base leading-relaxed text-muted-foreground marker:text-primary">
+                {r.signs.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+              {r.signs.link && (
+                <Link
+                  to={r.signs.link.to}
+                  className={`mt-4 inline-flex min-h-11 items-center gap-2 rounded text-sm font-medium text-foreground underline decoration-primary/50 underline-offset-4 transition hover:decoration-primary ${FOCUS_RING}`}
+                >
+                  {r.signs.link.label}
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              )}
+            </div>
           </div>
         </section>
       )}
@@ -630,7 +712,13 @@ function ServiceLandingPage() {
                     >
                       0{i + 1}
                     </span>
-                    <h3 className="text-base text-foreground">{card.title}</h3>
+                    <h3 className="text-base text-foreground">
+                      {card.titleLinks ? (
+                        <LinkedText text={card.title} links={card.titleLinks} />
+                      ) : (
+                        card.title
+                      )}
+                    </h3>
                   </div>
                   <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                     {card.links ? <LinkedText text={card.desc} links={card.links} /> : card.desc}
@@ -858,14 +946,20 @@ function ServiceLandingPage() {
           ) : (
             <div className="mt-8 grid gap-6 rounded-3xl border border-border bg-background p-6 sm:p-8 md:grid-cols-[1.4fr_1fr]">
               <div>
-                <p className={EYEBROW}>Shape the first phase</p>
-                <h3 className="mt-3 text-2xl font-medium">{page.firstPhase.heading}</h3>
-                <p className={`mt-4 ${BODY}`}>{page.firstPhase.body}</p>
+                {r?.brief ? (
+                  <p className="text-base leading-relaxed text-muted-foreground">{r.brief.body}</p>
+                ) : (
+                  <>
+                    <p className={EYEBROW}>Shape the first phase</p>
+                    <h3 className="mt-3 text-2xl font-medium">{page.firstPhase.heading}</h3>
+                    <p className={`mt-4 ${BODY}`}>{page.firstPhase.body}</p>
+                  </>
+                )}
               </div>
               <div className="rounded-2xl bg-muted/50 p-5">
                 <p className="text-sm font-medium">Useful inputs for the brief</p>
                 <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
-                  {page.firstPhase.inputs.map((item) => (
+                  {(r?.brief?.inputs ?? page.firstPhase.inputs).map((item) => (
                     <li key={item} className="flex gap-2">
                       <Check size={16} className="mt-1 shrink-0 text-primary" aria-hidden="true" />
                       {item}
@@ -890,11 +984,13 @@ function ServiceLandingPage() {
               <h3 id={id("example-title")} className="mt-3 text-2xl font-semibold">
                 {example.title}
               </h3>
-              <p className={`mt-4 ${BODY}`}>{example.scenario}</p>
-              <p className="mt-3 text-sm text-muted-foreground">
-                Created to explain the deliverable. This is not a client case study or a measured
-                result.
-              </p>
+              <p className={`mt-4 ${BODY}`}>{r?.example?.scenario ?? example.scenario}</p>
+              {!r?.example && (
+                <p className="mt-3 text-sm text-muted-foreground">
+                  Created to explain the deliverable. This is not a client case study or a measured
+                  result.
+                </p>
+              )}
               {page.slug === "illustration-design" && (
                 <svg
                   role="img"
@@ -924,7 +1020,7 @@ function ServiceLandingPage() {
                   </div>
                 ))}
               </dl>
-              <p className={`mt-5 ${BODY}`}>{example.acceptance}</p>
+              {!r?.example && <p className={`mt-5 ${BODY}`}>{example.acceptance}</p>}
             </article>
           )}
         </div>

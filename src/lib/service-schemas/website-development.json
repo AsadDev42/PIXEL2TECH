@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/website-development#webpage",
+      "url": "https://pixel2tech.com/services/website-development",
+      "name": "Website Design Services & Web Design Agency | Pixel2Tech",
+      "headline": "Website Design Services That Turn Visitors Into Enquiries",
+      "description": "Website design services for startups and small businesses. Custom, responsive sites designed and built in one team, with SEO basics at launch. Fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/website-development#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/website-development#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/website-development#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Specialized production services",
+          "item": "https://pixel2tech.com/services#specialized-production-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Web design",
+          "item": "https://pixel2tech.com/services/website-development"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/website-development#service",
+      "name": "Website design services",
+      "serviceType": "Website design services",
+      "description": "Website design services from a web design agency: sitemap and website wireframes, custom responsive web design, landing page design, development and CMS, on page SEO, forms and tracking, launch, handover and website maintenance.",
+      "url": "https://pixel2tech.com/services/website-development",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Website design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sitemap and website wireframes"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom, responsive web design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Landing page design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Development and CMS"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "On page SEO, forms and tracking"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Launch, handover and maintenance"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/website-development#faq",
+      "url": "https://pixel2tech.com/services/website-development",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/website-development#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is web design?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Web design is planning and designing how a website looks and works: the pages, layout, colours, type and the path a visitor takes to contact you or buy. Good web design makes a site easy to use on any device and turns visitors into enquiries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a website cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of pages and templates, custom design or an adapted layout, integrations and whether content is included. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the pages, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the average cost of website design for a small business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how many pages you need and what the site must do. A simple brochure site costs far less than a site with bookings, payments or a large blog. We scope it with you and put a fixed price in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to build a website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of pages, the integrations and how quickly content and feedback come in. A small business site moves faster than a large custom build. We set the timeline and review points in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you write the website content?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can. Copywriting and photography can be added to the scope, or we work with the content your team supplies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which platform will you build on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We build in React, Next.js or custom code, with an editor for the content your team changes often. If you need WordPress or Shopify, we build on those too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the website and files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Logins, files and code transfer to you once the project is paid in full, as described in your proposal."
+          }
+        }
+      ]
+    }
+  ]
+}

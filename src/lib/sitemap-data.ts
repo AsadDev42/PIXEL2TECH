@@ -3,7 +3,8 @@ import { POST_INDEX } from "@/lib/blog-index";
 import { PRIVACY_UPDATED, TERMS_UPDATED } from "@/lib/legal-dates";
 import { toISODate, type PostMeta } from "@/lib/blog-types";
 import { ALL_ITEMS } from "@/lib/portfolio-data";
-import { SERVICES, SITE, serviceAnchor } from "@/lib/site-config";
+import { SITE } from "@/lib/site-config";
+import { SERVICE_PAGES } from "@/lib/service-pages";
 import { SPECIALIST_PAGES } from "@/lib/specialist-services";
 import { LOCALES, approvedLocalizedPages, localizedPath, pageAlternates } from "@/lib/i18n";
 
@@ -70,11 +71,11 @@ export function pageEntries(): SitemapEntry[] {
       { path: "/", changefreq: "weekly", priority: "1.0" },
       { path: "/about", changefreq: "monthly", priority: "0.8" },
       { path: "/services", changefreq: "monthly", priority: "0.9" },
-      ...SERVICES.map((title) => ({
-        path: `/services/${serviceAnchor(title)}`,
+      ...SERVICE_PAGES.map((page) => ({
+        path: `/services/${page.slug}`,
         changefreq: "monthly" as const,
         priority: "0.8",
-        lastmod: SERVICE_PAGES_LASTMOD,
+        lastmod: page.refresh?.updated ?? SERVICE_PAGES_LASTMOD,
       })),
       ...SPECIALIST_PAGES.map((page) => ({
         path: `/services/${page.slug}`,

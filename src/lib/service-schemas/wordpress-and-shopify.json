@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/wordpress-and-shopify#webpage",
+      "url": "https://pixel2tech.com/services/wordpress-and-shopify",
+      "name": "Shopify & WordPress Development Services | Pixel2Tech",
+      "headline": "Shopify and WordPress Development Services for Growing Brands",
+      "description": "Shopify development services and WordPress development for growing brands: store setup, themes, apps, migrations and speed fixes. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/wordpress-and-shopify#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/wordpress-and-shopify#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/wordpress-and-shopify#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Specialized production services",
+          "item": "https://pixel2tech.com/services#specialized-production-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "WordPress & Shopify",
+          "item": "https://pixel2tech.com/services/wordpress-and-shopify"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/wordpress-and-shopify#service",
+      "name": "Shopify and WordPress development services",
+      "serviceType": "Shopify and WordPress development services",
+      "description": "Shopify development services and WordPress development: Shopify store setup, Shopify theme development, WordPress and WooCommerce development, Shopify app and WordPress plugin development, speed optimisation and Shopify migration.",
+      "url": "https://pixel2tech.com/services/wordpress-and-shopify",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Shopify and WordPress development services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Shopify store setup service"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Shopify theme development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "WordPress and WooCommerce development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Shopify app and WordPress plugin development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Shopify and WordPress speed optimisation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Shopify migration"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/wordpress-and-shopify#faq",
+      "url": "https://pixel2tech.com/services/wordpress-and-shopify",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/wordpress-and-shopify#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Shopify vs WordPress: which is better for my business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shopify is usually better if selling products online is your main goal, because payments, shipping and stock are built in. WordPress suits content heavy and service websites, or stores that need more custom control with WooCommerce. We recommend one after hearing your plans."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Shopify vs WooCommerce: which should we choose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shopify is simpler to run, with hosting, security and checkout handled for you. WooCommerce runs on WordPress and gives more control, but needs more upkeep. For most growing stores we suggest Shopify, unless your content or custom needs point to WooCommerce."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a Shopify store cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the theme, the number of page templates, apps and any migration. We don't publish a price list. After a free scoping call we send a written proposal with a fixed price, the deliverables, the revision rounds and a timeline. Shopify plan and app fees are separate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a WordPress website cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of pages, the theme, plugins and integrations. We scope it with you and put a fixed price in writing. Hosting, premium plugins and domains are separate from our fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you migrate our store from WooCommerce to Shopify?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We move products, customers and content, and plan URL redirects so you keep your search traffic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can our team edit the site after launch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We set up editable sections, pages and product templates, and show your team how to update them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you build custom Shopify apps or WordPress plugins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when an existing app or plugin can't do the job. We scope custom work separately, so you know the cost before we start."
+          }
+        }
+      ]
+    }
+  ]
+}

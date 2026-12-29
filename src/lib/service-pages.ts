@@ -1191,14 +1191,22 @@ const COPY: Record<ServiceTitle, ServicePageCopy> = {
   },
 };
 
+const BASE_SERVICE_PAGES: ServicePage[] = SERVICES.map((title) => ({
+  ...COPY[title],
+  title,
+  slug: serviceAnchor(title),
+}));
+
 /** Every service page, in the canonical /services order. */
-export const SERVICE_PAGES: ServicePage[] = SERVICES.map((title) =>
-  applyRefresh({
-    ...COPY[title],
-    title,
-    slug: serviceAnchor(title),
-  }),
-);
+export const SERVICE_PAGES: ServicePage[] = BASE_SERVICE_PAGES.map(applyRefresh);
+
+/**
+ * A core page as it was before its SEO refresh. Translated URLs show it while
+ * the refreshed copy exists in English only (see REFRESH_ENGLISH_ONLY).
+ */
+export function getUnrefreshedServicePage(slug: string): ServicePage | undefined {
+  return BASE_SERVICE_PAGES.find((p) => p.slug === slug);
+}
 
 export function getServicePage(slug: string): ServicePage | undefined {
   return SERVICE_PAGES.find((p) => p.slug === slug);

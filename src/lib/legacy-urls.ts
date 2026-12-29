@@ -140,6 +140,7 @@ export const LEGACY_SITEMAPS = {
  * Keys are normalised paths.
  */
 const REDIRECT_MAP: Record<string, string> = {
+  "website-redesign": "/website-redesign-services",
   ...LEGACY_SITEMAPS,
 
   // /for-agencies became /white-label-agency (December 2026).

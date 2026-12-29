@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://pixel2tech.com/services/design-systems#webpage",
+      "url": "https://pixel2tech.com/services/design-systems",
+      "name": "Design System Agency: Figma & React Systems | Pixel2Tech",
+      "headline": "Design System Agency for Startups and Small Product Teams",
+      "description": "Design system agency for startups and product teams. Figma design systems, design tokens, coded React components and documentation. Get a fixed quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/#website"
+      },
+      "about": {
+        "@id": "https://pixel2tech.com/services/design-systems#service"
+      },
+      "breadcrumb": {
+        "@id": "https://pixel2tech.com/services/design-systems#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pixel2tech.com/services/design-systems#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pixel2tech.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://pixel2tech.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Specialized production services",
+          "item": "https://pixel2tech.com/services#specialized-production-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Design systems",
+          "item": "https://pixel2tech.com/services/design-systems"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://pixel2tech.com/services/design-systems#service",
+      "name": "Design system services",
+      "serviceType": "Design system services",
+      "description": "Design system services and consulting for startups and small product teams: interface audit, design tokens, Figma component library, coded React components, design system documentation and governance.",
+      "url": "https://pixel2tech.com/services/design-systems",
+      "provider": {
+        "@id": "https://pixel2tech.com/#organization"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups, small businesses, online stores and agencies"
+      },
+      "termsOfService": "https://pixel2tech.com/terms-and-conditions",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Design system services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Interface audit"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Design tokens"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Figma component library"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Coded React components"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Design system documentation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Governance for small teams"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pixel2tech.com/services/design-systems#faq",
+      "url": "https://pixel2tech.com/services/design-systems",
+      "isPartOf": {
+        "@id": "https://pixel2tech.com/services/design-systems#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a design system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A design system is a shared set of rules and parts for building a product: design tokens for colour, type and spacing, a component library in Figma and code, and documentation on how to use them. It keeps every screen consistent and makes new features faster to build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you create a design system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We start with an audit of your current interface, agree the design tokens, build the core components in Figma and, if needed, in React, then write usage notes and a simple process for future changes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a design system and a style guide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A style guide shows colours, fonts and logo rules. A design system goes further, with reusable components, tokens shared between design and code, and documentation that tells your team how to build new screens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a design system cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the number of components, whether you need Figma only or coded React components too, and how much documentation you need. After a free scoping call we send a written proposal with a fixed price, the deliverables, the revision rounds and a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to build a design system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the size of your product and the scope. Many teams start with the core components and grow the library over time. We set the timeline in the proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you code the components or only design them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both, if you need it. We design the components in Figma and can build matching React components styled from the same tokens, ready for your developers to import."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with our in-house developers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We follow your existing stack, review the components with your developers and hand over a library they can maintain."
+          }
+        }
+      ]
+    }
+  ]
+}
