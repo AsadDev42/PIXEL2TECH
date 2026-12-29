@@ -189,27 +189,51 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Static ad designs",
+          image: {
+            src: "/service-cards/ad-creative-design/static-ads.webp",
+            alt: "Single-image ad with one headline and one button",
+          },
           desc: "Single-image ads for Meta, Google Display and LinkedIn, including Facebook ad design, with one message and one call to action per design.",
         },
         {
           title: "Carousel ads",
+          image: {
+            src: "/service-cards/ad-creative-design/carousel-ads.webp",
+            alt: "Three-card carousel ad showing product, feature and steps",
+          },
           desc: "Multi-card ads that walk through products, features or steps, with each card readable on its own.",
         },
         {
           title: "Creative video ads",
+          image: {
+            src: "/service-cards/ad-creative-design/video-ads.webp",
+            alt: "Video ad on a phone with captions and an edit timeline",
+          },
           desc: "Short video ads cut from your footage or built from product shots and motion graphics, with captions for people who watch with the sound off.",
           links: [SERVICE_LINK("motion graphics", "motion-design")],
         },
         {
           title: "Test variations",
+          image: {
+            src: "/service-cards/ad-creative-design/test-variations.webp",
+            alt: "Three versions of one ad with different hooks",
+          },
           desc: "Several hooks, headlines or images on the same core ad, so you can see which angle gets results.",
         },
         {
           title: "Placement sizes",
+          image: {
+            src: "/service-cards/ad-creative-design/placement-sizes.webp",
+            alt: "One ad laid out in 1:1, 4:5, 9:16 and 300×250 sizes",
+          },
           desc: "Every approved design laid out for the placements you run, such as 1:1, 4:5, 9:16 and the standard Google Display sizes.",
         },
         {
           title: "Banner ad design",
+          image: {
+            src: "/service-cards/ad-creative-design/banner-ads.webp",
+            alt: "Web banner ads in wide, tall and square formats",
+          },
           desc: "Web banner ad design and affiliate banner sets in tall, square and wide formats for display networks and partners.",
         },
       ],
@@ -361,26 +385,50 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Social media post design",
+          image: {
+            src: "/service-cards/social-media-design/post.webp",
+            alt: "Single-image social media feed post announcing something new",
+          },
           desc: "Single-image feed posts for launches, offers, tips and announcements, sized for each platform.",
         },
         {
           title: "Instagram carousel design",
+          image: {
+            src: "/service-cards/social-media-design/carousel.webp",
+            alt: "Instagram carousel slide with three numbered steps",
+          },
           desc: "Multi-slide posts for guides, routines and product comparisons, with one point per slide.",
         },
         {
           title: "Stories",
+          image: {
+            src: "/service-cards/social-media-design/stories.webp",
+            alt: "Three vertical story frames with safe areas marked",
+          },
           desc: "Vertical 9:16 story frames with space kept clear for stickers, links and platform buttons.",
         },
         {
           title: "Profile covers and highlights",
+          image: {
+            src: "/service-cards/social-media-design/covers.webp",
+            alt: "Profile cover image with highlight icons",
+          },
           desc: "Cover images, banners and highlight icons for your Facebook, LinkedIn, YouTube and Instagram profiles.",
         },
         {
           title: "Editable templates",
+          image: {
+            src: "/service-cards/social-media-design/templates.webp",
+            alt: "Editable post template with named layers",
+          },
           desc: "Post and story templates in Figma, or in Canva if your team works there, so new posts keep the same style.",
         },
         {
           title: "A visual style for your feed",
+          image: {
+            src: "/service-cards/social-media-design/feed-style.webp",
+            alt: "Feed style board with colours, type, photo treatment and grid",
+          },
           desc: "Rules for colors, type, photo treatment and layout, so every post looks like it comes from the same brand.",
         },
       ],
@@ -538,26 +586,50 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Pitch deck design",
+          image: {
+            src: "/service-cards/presentation-design/pitch-deck.webp",
+            alt: "Pitch deck slides for problem, product, market and ask",
+          },
           desc: "Investor decks where the problem, product, market, business model and ask each get a clear slide.",
         },
         {
           title: "Sales decks",
+          image: {
+            src: "/service-cards/presentation-design/sales-deck.webp",
+            alt: "Sales deck slide with offer, proof, pricing and next steps",
+          },
           desc: "Decks your sales team can present or send, with slides for the offer, proof, pricing and next steps.",
         },
         {
           title: "PowerPoint presentation templates",
+          image: {
+            src: "/service-cards/presentation-design/templates.webp",
+            alt: "Slide master with title, column, chart and quote layouts",
+          },
           desc: "PowerPoint, Google Slides and Keynote templates with master layouts, so your team builds new decks in the same style.",
         },
         {
           title: "Infographics and data visualization",
+          image: {
+            src: "/service-cards/presentation-design/infographics.webp",
+            alt: "Bar chart, donut chart and process graphic for slides",
+          },
           desc: "Charts, diagrams and process graphics built from your numbers, with one main point per chart.",
         },
         {
           title: "Deck redesign",
+          image: {
+            src: "/service-cards/presentation-design/redesign.webp",
+            alt: "Crowded slide before and a clear slide after redesign",
+          },
           desc: "Your existing content rebuilt with professional PPT design, with text cut down so each slide makes one point.",
         },
         {
           title: "Editable source files",
+          image: {
+            src: "/service-cards/presentation-design/source-files.webp",
+            alt: "Deck files for PowerPoint, Google Slides, Keynote and Figma",
+          },
           desc: "Native PowerPoint, Google Slides, Keynote or Figma files your team can update, with fonts and images organized.",
         },
       ],
@@ -701,27 +773,51 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Brand illustrations",
+          image: {
+            src: "/service-cards/illustration-design/brand.webp",
+            alt: "Flat brand illustration of a person presenting a website",
+          },
           desc: "Hero scenes, characters and visual metaphors that explain what you do and make your brand easy to spot.",
         },
         {
           title: "Custom icon sets",
+          image: {
+            src: "/service-cards/illustration-design/icons.webp",
+            alt: "Set of twelve line icons drawn in one style",
+          },
           desc: "Icons for websites, apps and documents, drawn on the same grid and stroke so they stay clear at small sizes.",
         },
         {
           title: "Spot illustrations",
+          image: {
+            src: "/service-cards/illustration-design/spot.webp",
+            alt: "Small spot drawings of a rocket, a light bulb and a paper plane",
+          },
           desc: "Small drawings that break up long pages, explain a feature or guide the eye to the next step.",
         },
         {
           title: "Editorial illustration",
+          image: {
+            src: "/service-cards/illustration-design/editorial.webp",
+            alt: "Article layout with an illustration of a person searching a path",
+          },
           desc: "Artwork for blog posts, reports and articles that shows the idea behind the headline.",
         },
         {
           title: "Book illustration",
+          image: {
+            src: "/service-cards/illustration-design/book.webp",
+            alt: "Illustrated book cover and inside spread",
+          },
           desc: "Covers and inside pages for children's books, guides and branded books, prepared for print and eBook.",
           links: [SERVICE_LINK("eBook", "ebook-and-report-design")],
         },
         {
           title: "Packaging illustration",
+          image: {
+            src: "/service-cards/illustration-design/packaging.webp",
+            alt: "Box and jar with a leaf pattern illustration",
+          },
           desc: "Artwork for labels, boxes and merchandise, sized for the files your printer needs.",
         },
       ],
@@ -861,27 +957,51 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "eBooks and lead magnets",
+          image: {
+            src: "/service-cards/ebook-and-report-design/ebook.webp",
+            alt: "Lead magnet eBook cover with a download button",
+          },
           desc: "Lead magnet eBooks and guides with a strong cover, clear chapters and calls to action that bring readers back to your site.",
         },
         {
           title: "Whitepapers and reports",
+          image: {
+            src: "/service-cards/ebook-and-report-design/whitepaper.webp",
+            alt: "Whitepaper pages with headings, a pull quote and a chart",
+          },
           desc: "White paper design and business reports with clear headings, pull quotes and data that supports the argument.",
         },
         {
           title: "Annual and impact reports",
+          image: {
+            src: "/service-cards/ebook-and-report-design/annual-report.webp",
+            alt: "Annual report spread with a story and key results chart",
+          },
           desc: "Annual report design with a clear story, key numbers on the first pages and a layout your board and investors can scan.",
         },
         {
           title: "Charts and infographics",
+          image: {
+            src: "/service-cards/ebook-and-report-design/charts.webp",
+            alt: "Report charts: trend, share, comparison and table",
+          },
           desc: "Charts, tables and infographics built from your numbers, with one main point per chart.",
           links: [SERVICE_LINK("infographics", "illustration-design")],
         },
         {
           title: "Book covers and interiors",
+          image: {
+            src: "/service-cards/ebook-and-report-design/book-layout.webp",
+            alt: "Book cover beside two inside pages",
+          },
           desc: "Ebook cover design and inside page layouts for books and guides, prepared for print and digital.",
         },
         {
           title: "Templates for later editions",
+          image: {
+            src: "/service-cards/ebook-and-report-design/editions.webp",
+            alt: "Report covers that share one template across editions",
+          },
           desc: "Editable templates, so next year's report or the next eBook keeps the same look.",
         },
       ],
@@ -1031,27 +1151,51 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Logo and wordmark",
+          image: {
+            src: "/service-cards/branding-and-design/logo.webp",
+            alt: "Sample logo, icon and short version on light and dark",
+          },
           desc: "A main logo, a short version and an icon that work at small sizes, on dark and light backgrounds.",
         },
         {
           title: "Colour and typography",
+          image: {
+            src: "/service-cards/branding-and-design/colour-type.webp",
+            alt: "Brand colour palette with heading, body and button type",
+          },
           desc: "A colour palette and font pairing with clear rules for headings, body text and buttons.",
         },
         {
           title: "Brand guidelines",
+          image: {
+            src: "/service-cards/branding-and-design/guidelines.webp",
+            alt: "Brand guidelines page showing logo clear space",
+          },
           desc: "A brand guidelines document that shows your team how to use the logo, colours, type and images.",
         },
         {
           title: "Social and ad templates",
+          image: {
+            src: "/service-cards/branding-and-design/templates.webp",
+            alt: "Post, story and ad templates in one identity",
+          },
           desc: "Post, story and ad templates in your new identity, so your team can publish on brand from the first week.",
           links: [SERVICE_LINK("ad templates", "ad-creative-design")],
         },
         {
           title: "Print artwork",
+          image: {
+            src: "/service-cards/branding-and-design/print.webp",
+            alt: "Letterhead, business cards and signage in one identity",
+          },
           desc: "Business cards, stationery, signage and packaging prepared as print ready files.",
         },
         {
           title: "UI/UX design",
+          image: {
+            src: "/service-cards/branding-and-design/ui-ux.webp",
+            alt: "Website and app screens using one brand identity",
+          },
           desc: "Your identity applied to website and app screens, so the brand feels the same online.",
         },
       ],
@@ -1202,26 +1346,50 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Campaign concepts",
+          image: {
+            src: "/service-cards/concept-creation/concepts.webp",
+            alt: "Three campaign concept cards with headlines and visuals",
+          },
           desc: "Written campaign concepts, each with a core idea, a headline and a note on how it answers your brief.",
         },
         {
           title: "Moodboards",
+          image: {
+            src: "/service-cards/concept-creation/moodboard.webp",
+            alt: "Moodboard with colour, type and image references",
+          },
           desc: "Mood board design for each concept: colour, type, photography and references that show how it will look.",
         },
         {
           title: "Key visual design",
+          image: {
+            src: "/service-cards/concept-creation/key-visual.webp",
+            alt: "Campaign key visual with headline and product shape",
+          },
           desc: "A finished hero image or layout for the chosen concept, which your ads, posts and print pieces build on.",
         },
         {
           title: "Ad scripts and storyboards",
+          image: {
+            src: "/service-cards/concept-creation/storyboard.webp",
+            alt: "Four-frame video ad storyboard with script lines",
+          },
           desc: "Ad script writing and frame by frame storyboards for video ads, so editors and creators know what to shoot and cut.",
         },
         {
           title: "Launch ideas",
+          image: {
+            src: "/service-cards/concept-creation/launch-plan.webp",
+            alt: "Launch plan across website, email, social posts and paid ads",
+          },
           desc: "A plan for how the campaign runs across your website, email, social posts and paid ads.",
         },
         {
           title: "Sample formats",
+          image: {
+            src: "/service-cards/concept-creation/formats.webp",
+            alt: "One campaign idea shown as a page header, story and ads",
+          },
           desc: "The chosen concept shown in a few ad sizes, social posts or a page header, so you can judge it in real formats.",
         },
       ],
@@ -1396,26 +1564,50 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Brochures and catalogues",
+          image: {
+            src: "/service-cards/print-design/brochures.webp",
+            alt: "Folded brochure and a catalogue product page",
+          },
           desc: "Brochure design and catalog design with clear sections, product pages and room for prices that change.",
         },
         {
           title: "Flyers and leaflets",
+          image: {
+            src: "/service-cards/print-design/flyers.webp",
+            alt: "Flyer and leaflet promoting an open weekend",
+          },
           desc: "Flyer and leaflet design that gets one offer across fast, for doors, counters and events.",
         },
         {
           title: "Restaurant menus",
+          image: {
+            src: "/service-cards/print-design/menu.webp",
+            alt: "Restaurant menu with categories and price rows",
+          },
           desc: "Restaurant menu design with clear categories and price rows, for print and table use.",
         },
         {
           title: "Business cards and stationery",
+          image: {
+            src: "/service-cards/print-design/stationery.webp",
+            alt: "Letterhead, envelope and business cards",
+          },
           desc: "Business cards, letterheads and envelopes that match your logo and colours.",
         },
         {
           title: "Signage and banners",
+          image: {
+            src: "/service-cards/print-design/signage.webp",
+            alt: "Shop sign and a roll up banner",
+          },
           desc: "Shop signs, roll up banners and trade show banners that read from a distance.",
         },
         {
           title: "Print ready files",
+          image: {
+            src: "/service-cards/print-design/print-ready.webp",
+            alt: "Print artwork with bleed, crop marks and CMYK checks",
+          },
           desc: "Press ready PDFs with bleed, crop marks and CMYK colour, plus editable source files.",
         },
       ],
@@ -1593,26 +1785,50 @@ export const SERVICE_REFRESH: Record<string, ServiceRefresh> = {
       cards: [
         {
           title: "Product label design",
+          image: {
+            src: "/service-cards/packaging-design/labels.webp",
+            alt: "Labels on a bottle, a jar and a pouch",
+          },
           desc: "Labels for bottles, jars, pouches and tubes, with room for ingredients, barcodes and required text.",
         },
         {
           title: "Box and bag design",
+          image: {
+            src: "/service-cards/packaging-design/box-bag.webp",
+            alt: "Product box and carrier bag design",
+          },
           desc: "Box design, mailer boxes, carrier bags and sleeves that look right on a shelf and at the door.",
         },
         {
           title: "Dieline setup",
+          image: {
+            src: "/service-cards/packaging-design/dieline.webp",
+            alt: "Box dieline with cut lines and fold lines",
+          },
           desc: "Artwork placed on your manufacturer's dieline. If you only have measurements, we draw a basic dieline for them to confirm.",
         },
         {
           title: "Packaging mockups",
+          image: {
+            src: "/service-cards/packaging-design/mockups.webp",
+            alt: "Packaged products arranged on two shelves",
+          },
           desc: "Realistic product and shelf mockups for approval, your website and pre launch ads.",
         },
         {
           title: "Merchandise design",
+          image: {
+            src: "/service-cards/packaging-design/merch.webp",
+            alt: "Branded t shirt, tote bag, cup and sticker",
+          },
           desc: "Merch design for t shirts, tote bags, cups and stickers that match your packaging.",
         },
         {
           title: "Production files",
+          image: {
+            src: "/service-cards/packaging-design/production-files.webp",
+            alt: "Print files named by product and variant",
+          },
           desc: "Print files for each product and variant, organised and named for your supplier.",
         },
       ],
